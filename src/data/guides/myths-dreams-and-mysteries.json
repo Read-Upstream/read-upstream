@@ -1,0 +1,80 @@
+{
+ "slug": "myths-dreams-and-mysteries",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mircea Eliade, a historian of religion, compares the myths and symbols of ancient and traditional peoples with modern life. He looks at myths of paradise, time, the earth mother and initiation, and argues that these patterns still live in modern dreams and culture.",
+ "whyNow": "It is a readable introduction to Eliade's ideas on myth. A club can talk about where myths live today.",
+ "setting": {
+  "place": "Traditional cultures and the modern world",
+  "time": "Published 1957; English 1960"
+ },
+ "themes": [
+  "Myth",
+  "Religion",
+  "Symbols",
+  "Modernity"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which myth struck you most?",
+    "Where do you see myths today?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the myth of paradise?",
+    "How do traditional peoples see time?",
+    "What is initiation?",
+    "How does modern life echo myth?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What stories shape your family?",
+    "How do you talk with kids about myths?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Find a myth in a modern movie."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Myths, Dreams and Mysteries (editions)",
+   "url": "https://openlibrary.org/works/OL43284922W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Myths, dreams, and mysteries; the encounter between contemporary faiths and archaic realities. Translated by Philip Mairet.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106014425836",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

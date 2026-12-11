@@ -1,0 +1,74 @@
+{
+ "slug": "the-napping-house",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Audrey Wood's picture book, illustrated by Don Wood, is a cumulative story set in a cozy house on a rainy day. A snoring granny, a dreaming child, a dozing dog, a snoozing cat and a slumbering mouse pile up on the bed, until a wakeful flea bites the mouse and everyone wakes up.",
+ "whyNow": "It is a classic bedtime read-aloud with glowing pictures.",
+ "setting": {
+  "place": "A cozy house on a rainy day",
+  "time": "Published 1984"
+ },
+ "themes": [
+  "Sleep",
+  "Family",
+  "Humor",
+  "Cause and effect"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Read it slowly, then fast at the end.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who woke up first?",
+    "What happened to the bed?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who is on the bed?",
+    "What does the flea do?",
+    "How do the colors change?",
+    "Why is the ending funny?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What are your family's naptime habits?",
+    "How do you help kids wind down?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Build a pile of stuffed animals and act it out."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Napping House (editions)",
+   "url": "https://openlibrary.org/works/OL547418W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

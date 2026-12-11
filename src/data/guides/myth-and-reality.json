@@ -1,0 +1,85 @@
+{
+ "slug": "myth-and-reality",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mircea Eliade explains what myths meant to traditional peoples: true, sacred stories of how the world and its customs began, which were relived through ritual. He studies myths of creation, the end of the world and renewal, and how they survive in modern life.",
+ "whyNow": "It is a clear, short introduction to the study of myth.",
+ "setting": {
+  "place": "Traditional cultures",
+  "time": "Published 1963"
+ },
+ "themes": [
+  "Myth",
+  "Religion",
+  "Ritual",
+  "Time"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is a myth to Eliade?",
+    "What myths survive today?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why are myths true for those who tell them?",
+    "What are origin myths?",
+    "How do rituals renew the world?",
+    "What happened to myth in modern times?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What rituals renew your family?",
+    "How do you talk with kids about sacred stories?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Tell your family's origin story."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Myth and Reality (editions)",
+   "url": "https://openlibrary.org/works/OL748604W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Myth and Reality (facts)",
+   "url": "https://www.wikidata.org/wiki/Q60971558",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Myth and reality.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x030039655",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

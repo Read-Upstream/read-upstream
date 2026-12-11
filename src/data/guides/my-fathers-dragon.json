@@ -1,0 +1,85 @@
+{
+ "slug": "my-fathers-dragon",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ruth Stiles Gannett's short novel is told by a narrator about his father, Elmer Elevator, as a boy. Elmer runs away to Wild Island to rescue a baby dragon held captive by the animals, using chewing gum, lollipops and a toothbrush to outwit tigers, a rhinoceros and a lion.",
+ "whyNow": "It is a funny, clever adventure, a perfect first chapter book to read aloud.",
+ "setting": {
+  "place": "Wild Island",
+  "time": "Published 1948"
+ },
+ "themes": [
+  "Adventure",
+  "Cleverness",
+  "Kindness",
+  "Animals"
+ ],
+ "kids": {
+  "ages": "Alone from 7; aloud from 4",
+  "short": "4 and up",
+  "mode": "Read a chapter a night; look at the map together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would you pack to rescue a dragon?",
+    "Which trick was best?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Elmer go to Wild Island?",
+    "How does he use each item?",
+    "Why is the dragon captive?",
+    "What makes Elmer brave?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What adventures did you dream of?",
+    "How do you read aloud to kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Pack a rescue bag with five things."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "My Father’s Dragon (editions)",
+   "url": "https://openlibrary.org/works/OL2688555W",
+   "by": "Open Library"
+  },
+  {
+   "label": "My Father’s Dragon (facts)",
+   "url": "https://www.wikidata.org/wiki/Q11291108",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "My father's dragon /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000021974618",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

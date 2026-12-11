@@ -1,0 +1,74 @@
+{
+ "slug": "nana-akua-goes-to-school",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Tricia Elam Walker's picture book, illustrated by April Harrison, follows Zura, who wants to bring her grandmother, Nana Akua, to school for Grandparents Day. But Nana has traditional facial markings from Ghana, and Zura worries her classmates will stare. Nana finds a way to share their meaning.",
+ "whyNow": "It is a warm story about heritage, difference and family pride.",
+ "setting": {
+  "place": "An American school",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Heritage",
+  "Difference",
+  "Grandparents",
+  "Pride"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Talk about your own family's traditions.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why was Zura worried?",
+    "What did Nana bring to school?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What do Nana's markings mean?",
+    "How does Nana explain them?",
+    "How do the kids respond?",
+    "How does Zura feel at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What traditions does your family carry?",
+    "How do you teach kids to respect difference?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Bring a grandparent's story to school or dinner."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Nana Akua Goes to School (editions)",
+   "url": "https://openlibrary.org/works/OL20758461W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

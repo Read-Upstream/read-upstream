@@ -1,0 +1,85 @@
+{
+ "slug": "national-velvet",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Enid Bagnold's novel follows Velvet Brown, a fourteen-year-old butcher's daughter in an English village who loves horses. She wins a piebald horse in a raffle and, with the help of Mi Taylor, her father's assistant, trains him and disguises herself as a boy to ride in the Grand National steeplechase.",
+ "whyNow": "It is a classic story about dreams, courage and a girl and her horse.",
+ "setting": {
+  "place": "A village in Sussex, England, and Aintree",
+  "time": "The 1930s; published 1935"
+ },
+ "themes": [
+  "Dreams",
+  "Courage",
+  "Horses",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it, then watch the 1944 film.",
+  "notes": [
+   "A dangerous race."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Would you ride in the Grand National?",
+    "What did you think of Mi?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Velvet win the Pie?",
+    "Why must she disguise herself?",
+    "What does her mother teach her?",
+    "What happens after the race?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What big dream did you have as a kid?",
+    "How do you support your kids' dreams?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about the Grand National."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "National Velvet (editions)",
+   "url": "https://openlibrary.org/works/OL1165902W",
+   "by": "Open Library"
+  },
+  {
+   "label": "National Velvet (facts)",
+   "url": "https://www.wikidata.org/wiki/Q17104435",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "\"National Velvet\".",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uiug.30112070630246",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

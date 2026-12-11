@@ -1,0 +1,79 @@
+{
+ "slug": "mythology",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Edith Hamilton retells the great myths of ancient Greece and Rome, along with a few Norse tales. She covers the gods of Olympus, the creation of the world, heroes like Perseus, Theseus, Hercules and Jason, the Trojan War and the wanderings of Odysseus.",
+ "whyNow": "It is the classic introduction to Greek myth for families. Read one myth at a time.",
+ "setting": {
+  "place": "Ancient Greece, Rome and Scandinavia",
+  "time": "Published 1942"
+ },
+ "themes": [
+  "Myth",
+  "Heroes",
+  "Gods",
+  "Fate"
+ ],
+ "kids": {
+  "ages": "Alone from 12; aloud from 10",
+  "short": "10 and up",
+  "mode": "Read one myth aloud each week.",
+  "notes": [
+   "Violence, gods' affairs and cruelty."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which myth was your favorite?",
+    "Which god or hero would you be?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do the Greek gods behave?",
+    "What makes a hero?",
+    "Why did the Trojan War happen?",
+    "How do Norse myths differ?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which myths did you learn as a kid?",
+    "How do myths shape our language?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Find a Greek god in a modern brand name."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Mythology (editions)",
+   "url": "https://openlibrary.org/works/OL24773981W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Mythology (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3290146",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

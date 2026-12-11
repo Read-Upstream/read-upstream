@@ -1,0 +1,68 @@
+{
+ "slug": "nachos-nachos-the-story-behind-the-worlds-favorite-snack",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Sandra Nickel's picture book, illustrated by Oliver Dominguez, tells the true story of Ignacio 'Nacho' Anaya, a restaurant worker in Piedras Negras, Mexico, who invented nachos in 1940 when a group of hungry visitors arrived after the cook had gone home.",
+ "whyNow": "It is a fun, true story about creativity and food.",
+ "setting": {
+  "place": "Piedras Negras, Mexico",
+  "time": "1940; published 2020"
+ },
+ "themes": [
+  "Creativity",
+  "Food",
+  "Hospitality",
+  "Invention"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Make nachos together after reading.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Would you have thought of nachos?",
+    "What's your favorite snack?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Nacho have to invent something?",
+    "What did he use?",
+    "How did nachos spread?",
+    "Why didn't Nacho get rich?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has your family improvised a meal?",
+    "How do you encourage creativity?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Invent a new snack together."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

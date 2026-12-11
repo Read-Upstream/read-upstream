@@ -1,0 +1,90 @@
+{
+ "slug": "neuromancer",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "William Gibson's novel follows Case, a burned-out computer hacker in a near-future Japan whose nervous system has been damaged so he can no longer jack into cyberspace. A mysterious employer repairs him for one last job, alongside Molly, a razor-fingered street samurai, which leads them to a powerful artificial intelligence.",
+ "whyNow": "It is the founding cyberpunk novel, which gave us the word 'cyberspace'. A club can talk about technology and humanity.",
+ "setting": {
+  "place": "Chiba City, the Sprawl, Istanbul and an orbital colony",
+  "time": "The near future; published 1984"
+ },
+ "themes": [
+  "Technology",
+  "Identity",
+  "Power",
+  "Addiction"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for older teens.",
+  "notes": [
+   "Drug use, violence, sex and language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of cyberspace?",
+    "Did Gibson predict our world?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Wintermute want?",
+    "How has technology changed bodies?",
+    "Who is in control?",
+    "What does the ending mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does technology shape your family's life?",
+    "What should machines never decide?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw your idea of cyberspace."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Neuromancer (editions)",
+   "url": "https://openlibrary.org/works/OL27258W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Neuromancer (facts)",
+   "url": "https://www.wikidata.org/wiki/Q662029",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Neuromancer /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044135011930",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Hugo Award, 1985",
+  "Nebula Award, 1985",
+  "Philip K. Dick Award, 1985"
+ ]
+}
