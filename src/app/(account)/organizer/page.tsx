@@ -32,7 +32,7 @@ export default async function OrganizerTab() {
     <div className="page py-8">
       <PageTitle title="Organizer Dashboard" />
       {boards.map(({ club, view, d }, i) => (
-        <section key={club.slug} aria-labelledby={`org-${club.slug}`} className={i ? "mt-16 border-t border-line pt-10" : "mt-6"}>
+        <section key={club.slug} aria-labelledby={`org-${club.slug}`} className={i ? "mt-16 pt-10" : "mt-6"}>
           <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
             <h2 id={`org-${club.slug}`} className="min-w-0 scroll-mt-20 text-headline">{club.name}</h2>
             <Link href={`/c/${club.slug}/organize`} className="btn-secondary btn-sm shrink-0"><IconEdit />Edit club</Link>

@@ -77,7 +77,7 @@ export default async function MyBookClubsTab({ searchParams }: PageProps<"/me/cl
         const isOrganizer = club.role === "organizer";
         const past = (c?.meetings ?? []).filter((m) => m.date < today && m.book_title).reverse();
         return (
-          <section key={club.slug} id={`club-${club.slug}`} aria-label={club.name} className={`scroll-mt-20 ${i ? "mt-14 border-t border-line pt-10" : "mt-8"}`}>
+          <section key={club.slug} id={`club-${club.slug}`} aria-label={club.name} className={`scroll-mt-20 ${i ? "mt-14 pt-10" : "mt-8"}`}>
             <EventRow
               href={`/c/${club.slug}`}
               art={<AudienceIcon audience={club.audience as Audience} size={44} />}

@@ -44,6 +44,18 @@
     [
       "text-2xl / text-xl",
       "text-heading / text-subheading"
+    ],
+    [
+      "text-display",
+      "text-title"
+    ],
+    [
+      "text-lg",
+      "text-base (body) / text-subheading (serif lines)"
+    ],
+    [
+      "border-t / border-b / divide-y (dividers)",
+      "spacing: mt-*, py-*, space-y-*"
     ]
   ]
 }

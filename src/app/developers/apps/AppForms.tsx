@@ -153,7 +153,7 @@ export function AppEditor({ app }: { app: App }) {
             <button type="button" className="btn-secondary" onClick={() => setEditing(false)}>Cancel</button>
           </div>
         </form>
-        <div className="mt-6 border-t border-line pt-4">
+        <div className="mt-6 pt-4">
           {!sure ? (
             <button type="button" className="btn-secondary btn-sm" onClick={() => setSure(true)}>Delete app</button>
           ) : (

@@ -25,7 +25,7 @@ export const PROVO = {
     "Partisan books welcome if they are the most rigorous of their kind, with balance across camps",
   ],
   format: [
-    "Each of us in turn rates the book, 1 to 5 whole stars, and makes his own points while the others chime in",
+    "Each of us in turn rates the book from 1 to 5 and makes his own points while the others chime in",
     "Go round until everyone is done",
     "Together we pick the next book and date, no vote",
     "Fill in the record before we leave",

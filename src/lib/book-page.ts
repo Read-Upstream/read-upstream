@@ -25,14 +25,19 @@ export type ClubRecord = {
   place?: string;
   href?: string;
   year: number;
+  /** The meeting date (ISO), for clubs that met on Read Upstream. Imported histories only know the year. */
+  date?: string;
   rating: number | null;
   ratedBy?: number;
   questions: string[];
   meetingId?: string;
 };
 
-/** One member's review or star rating that they chose to show everyone. `by` is a first name, or null if they chose no name. */
-export type BookReview = { club: string; clubHref?: string; by: string | null; stars: number | null; text: string | null; at: string };
+/** One member's review or rating that they chose to show everyone. `by` is a first name, or null if they chose no name. */
+export type BookReview = { club: string; clubHref?: string; by: string | null; stars: number | null; text: string | null; at: string; read: ReadWhen };
+
+/** When a club read a book: the meeting date where we have it, otherwise the year. */
+export type ReadWhen = { year: number; date?: string };
 
 /** How many reviews the book page shows before linking to /books/[slug]/reviews. That page exists only past this. */
 export const REVIEWS_ON_BOOK_PAGE = 6;
@@ -56,6 +61,7 @@ export async function clubRecordsFor(b: Book): Promise<ClubRecord[]> {
         place: c.virtual ? "Virtual" : c.town ?? c.place ?? undefined,
         href: `/c/${c.slug}/m/${m.number}`,
         year: Number(m.date.slice(0, 4)),
+        date: m.date,
         rating: m.results.avg_stars,
         ratedBy: m.results.finished_count,
         // P12: only the questions on the public meeting record. Questions members add before a meeting stay members-only.
@@ -73,13 +79,13 @@ export async function clubRecordsFor(b: Book): Promise<ClubRecord[]> {
   return out.sort((a, b) => b.year - a.year);
 }
 
-/** Every review and star rating members chose to show everyone for this book, newest first. */
+/** Every review and rating members chose to show everyone for this book, newest first. */
 export async function bookReviewsFor(clubs: ClubRecord[]): Promise<BookReview[]> {
   const ids = clubs.flatMap((o) => (o.meetingId ? [o.meetingId] : []));
   const takes = await publicReviewsFor(ids).catch(() => ({}) as Awaited<ReturnType<typeof publicReviewsFor>>);
   const clubHref = (href?: string) => href?.replace(/\/m\/\d+$/, "");
   return clubs
-    .flatMap((o) => (o.meetingId ? (takes[o.meetingId] ?? []).map((t) => ({ club: o.club, clubHref: clubHref(o.href), by: firstName(t.by), stars: t.stars, text: t.text, at: t.at })) : []))
+    .flatMap((o) => (o.meetingId ? (takes[o.meetingId] ?? []).map((t) => ({ club: o.club, clubHref: clubHref(o.href), by: firstName(t.by), stars: t.stars, text: t.text, at: t.at, read: { year: o.year, date: o.date } })) : []))
     .sort((a, b) => b.at.localeCompare(a.at));
 }
 

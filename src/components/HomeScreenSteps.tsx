@@ -60,7 +60,7 @@ export function HomeScreenSteps({ compact = false }: { compact?: boolean }) {
       <div className="flex items-center gap-3">
         <Mark size={compact ? 36 : 44} />
         <div>
-          <h2 id="hs-title" className={compact ? "text-lg" : "text-heading"}>Put Read Upstream on your home screen</h2>
+          <h2 id="hs-title" className={compact ? "text-subheading" : "text-heading"}>Put Read Upstream on your home screen</h2>
           <p className="text-sm text-fg-muted">It opens like an app, with no app store and nothing to update.</p>
         </div>
       </div>

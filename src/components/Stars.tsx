@@ -3,7 +3,7 @@ const STAR = "M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7
 /** 1 to 5 stars; halves (e.g. 4.5, a club's own past rating) show a half-filled star. */
 export function Stars({ value, size = 18, label }: { value: number; size?: number; label?: string }) {
   return (
-    <span role="img" aria-label={label ?? `${value} out of 5 stars`} className="inline-flex gap-0.5">
+    <span role="img" aria-label={label ?? `Rated ${value} out of 5`} className="inline-flex gap-0.5">
       {[1, 2, 3, 4, 5].map((n) => {
         const full = n <= value;
         const half = !full && n - 0.5 <= value;

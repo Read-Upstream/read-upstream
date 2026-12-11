@@ -26,7 +26,7 @@ export default async function VocabularySheet({ params }: PageProps<"/books/[slu
         titleClassName="serif print:text-headline"
         action={<PrintButton label="Print this sheet" />}
       >
-        <p className="mt-1 text-lg">{b.t} · {b.a}</p>
+        <p className="mt-1 text-base">{b.t} · {b.a}</p>
         <p className="mt-3 text-fg-muted print:text-sm">
           Less common words that come up several times in the book. Look each one up together, or write what you think it means from the story.
           Name: ______________________
@@ -34,7 +34,7 @@ export default async function VocabularySheet({ params }: PageProps<"/books/[slu
       </PageTitle>
       <table className="w-full border-collapse text-left">
         <thead>
-          <tr className="border-b-2 border-line-strong">
+          <tr>
             <th className="w-40 py-2 pr-3 font-semibold">Word</th>
             <th className="w-20 py-2 pr-3 text-right font-semibold">Times</th>
             <th className="py-2 font-semibold">What it means</th>
@@ -42,8 +42,8 @@ export default async function VocabularySheet({ params }: PageProps<"/books/[slu
         </thead>
         <tbody>
           {words.map((w) => (
-            <tr key={w.w} className="border-b border-line">
-              <td className="serif py-3 pr-3 text-lg">{w.w}</td>
+            <tr key={w.w}>
+              <td className="serif py-3 pr-3 text-subheading">{w.w}</td>
               <td className="py-3 pr-3 text-right tabular-nums text-fg-muted">{w.n}</td>
               <td className="py-3" />
             </tr>

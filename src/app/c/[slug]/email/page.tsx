@@ -96,7 +96,7 @@ export default async function EmailClubPage({ params }: PageProps<"/c/[slug]/ema
       {recent.length > 0 && (
         <section className="mt-10" aria-labelledby="sent">
           <h2 id="sent" className="text-subheading">Sent lately</h2>
-          <ul className="mt-2 divide-y divide-line">
+          <ul className="mt-2">
             {recent.map((e) => (
               <li key={e.id} className="py-2 text-sm">
                 <span className="font-semibold">{e.subject}</span>

@@ -87,7 +87,7 @@ export function buildTemplate(kind: TemplateKind, d: TemplateData): Template {
         label: "Recap",
         meetingId: l?.id ?? null,
         subject: `Thanks for coming: ${l?.title ?? "[book]"}`,
-        body: `Hi everyone,\n\nThanks to everyone who came to talk about ${l?.title ?? "[book]"}.\n\nIf you haven't yet, add your stars and a line about the book. It takes a minute and goes into the club's record: ${meetingUrl(d, l)}${up}\n\n${sign}`,
+        body: `Hi everyone,\n\nThanks to everyone who came to talk about ${l?.title ?? "[book]"}.\n\nIf you haven't yet, add your rating and a line about the book. It takes a minute and goes into the club's record: ${meetingUrl(d, l)}${up}\n\n${sign}`,
       };
     }
     case "vote_open":

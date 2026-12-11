@@ -264,7 +264,7 @@ body:has([data-subnav="account"]) [data-section="account"] {
 }
 /* Search results and type-ahead suggestions under a field. */
 @utility result-list {
-  @apply divide-y divide-line overflow-hidden rounded-md border border-line bg-surface;
+  @apply overflow-hidden rounded-md border border-line bg-surface;
 }
 /* A plain tag that links to more (a theme, a genre). Not a choice: that's a chip. */
 @utility tag {

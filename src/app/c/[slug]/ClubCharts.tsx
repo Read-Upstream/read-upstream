@@ -76,7 +76,7 @@ export function ClubCharts({ past, since }: { past: Meeting[]; since: string | n
               max={5}
               format={(v) => `${one(v)} ★`}
             />
-            <p className="mt-3 text-xs text-fg-muted">Out of 5 stars, oldest first.</p>
+            <p className="mt-3 text-xs text-fg-muted">Ratings out of 5, oldest first.</p>
           </figure>
         )}
         {kindRows.length > 0 && (
@@ -115,7 +115,7 @@ function Columns({ rows, unit }: { rows: { label: string; value: number }[]; uni
   const every = rows.length > 10 ? 2 : 1;
   return (
     <>
-      <div className="mt-4 flex h-40 items-end gap-0.5 border-b border-line-strong" role="img" aria-label={rows.map((r) => `${r.label}: ${r.value} ${r.value === 1 ? unit : `${unit}s`}`).join(", ")}>
+      <div /* token-exempt: the chart's baseline, not a divider */ className="mt-4 flex h-40 items-end gap-0.5 border-b border-line-strong" role="img" aria-label={rows.map((r) => `${r.label}: ${r.value} ${r.value === 1 ? unit : `${unit}s`}`).join(", ")}>
         {rows.map((r) => (
           <div key={r.label} className="group flex h-full min-w-0 flex-1 flex-col justify-end" title={`${r.label}: ${r.value} ${r.value === 1 ? unit : `${unit}s`}`}>
             <span className="text-center text-xs text-fg-muted">{r.value || ""}</span>

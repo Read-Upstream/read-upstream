@@ -91,7 +91,7 @@ export function MembersGet({ headingId = "members" }: { headingId?: string }) {
 export function ClubBenefits({ kind }: { kind: "new" | "existing" }) {
   const items = kind === "existing" ? EXISTING : NEW;
   return (
-    <section className="mt-16 border-t border-line pt-10" aria-labelledby="get">
+    <section className="mt-16 pt-10" aria-labelledby="get">
       <h2 id="get" className="text-headline">{kind === "existing" ? "What your club gets when you bring it" : "What your club gets"}</h2>
       <ul className="mt-6 grid gap-x-10 gap-y-8 md:grid-cols-2">
         {items.map(({ icon, title, lead, href, cta }) => (
@@ -99,7 +99,7 @@ export function ClubBenefits({ kind }: { kind: "new" | "existing" }) {
             <span className="shrink-0">{icon}</span>
             <div>
               <h3 className="text-heading">{title}</h3>
-              <p className="mt-1 text-lg">
+              <p className="mt-1 text-base">
                 {lead}
                 {href && (
                   <>
@@ -112,7 +112,7 @@ export function ClubBenefits({ kind }: { kind: "new" | "existing" }) {
           </li>
         ))}
       </ul>
-      <div className="mt-8 border-t border-line pt-5">
+      <div className="mt-8 pt-5">
         <p className="label">Also included</p>
         <ul className="mt-2 grid gap-x-6 gap-y-1.5 sm:grid-cols-2">
           {ALSO[kind].map((m) => (
@@ -123,7 +123,7 @@ export function ClubBenefits({ kind }: { kind: "new" | "existing" }) {
           ))}
         </ul>
       </div>
-      <div className="mt-12 border-t border-line pt-10">
+      <div className="mt-12 pt-10">
         <MembersGet />
       </div>
       <p className="mt-8 text-fg-muted">

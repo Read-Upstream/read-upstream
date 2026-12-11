@@ -113,11 +113,11 @@ export default async function MarathonsPage() {
                 <span className="serif text-headline leading-none text-accent-text" aria-hidden="true">{i + 1}</span>
               </div>
               <p className="serif mt-3 text-subheading leading-tight">{x.title}</p>
-              <p className="mt-1.5 text-[0.95rem]">{x.body}</p>
+              <p className="mt-1.5">{x.body}</p>
             </li>
           ))}
         </ol>
-        <div className="mt-12 max-w-reading border-t border-line pt-5">
+        <div className="mt-12 max-w-reading pt-5">
           <p className="label">Also included</p>
           <ul className="mt-2 grid gap-x-6 gap-y-1.5 sm:grid-cols-2">
             {OTHER.map((x) => (

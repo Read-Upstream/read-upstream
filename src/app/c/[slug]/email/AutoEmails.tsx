@@ -26,7 +26,7 @@ export function AutoEmails({ slug, initial, from, me, voting, previews, on }: Pr
 
   const rows: { key: keyof Auto; title: string; when: string }[] = [
     { key: "announce", title: voting ? "We picked" : "Next book", when: "When you set the next book. Starts with the next book you set from now on." },
-    { key: "recap", title: "Recap", when: "The day after each meeting, with a link to add stars and a short review." },
+    { key: "recap", title: "Recap", when: "The day after each meeting, with a link to add a rating and a short review." },
     { key: "welcome", title: "Welcome", when: "To each new member when they join. Only they get it." },
   ];
 
@@ -52,7 +52,7 @@ export function AutoEmails({ slug, initial, from, me, voting, previews, on }: Pr
         Turn on the ones you want, and they send themselves at the right moment. They count toward the 2 a day, and they skip anyone who turned club emails off.
         {!on && " They'll start once club emails are switched on for Read Upstream."}
       </p>
-      <div className="card mt-3 divide-y divide-line">
+      <div className="card mt-3">
         {rows.map((r) => (
           <div key={r.key} className="p-4">
             <label className="flex cursor-pointer items-start gap-3">

@@ -62,7 +62,7 @@ export function ProposalList({
         <li key={p.id} className="flex gap-3">
           <Cover src={p.cover_url} title={p.title} author={p.author} className="w-12" />
           <div className="min-w-0 flex-1">
-            <p className="serif text-lg leading-tight">{p.title}</p>
+            <p className="serif text-subheading leading-tight">{p.title}</p>
             {p.author && <p className="text-sm text-fg-muted">{p.author}</p>}
             {p.note && <p className="mt-1 text-sm">&ldquo;{p.note}&rdquo;</p>}
             <p className="mt-0.5 text-xs text-fg-muted">Proposed by {p.by ?? "a former member"}</p>

@@ -33,7 +33,7 @@ export async function GET(_req: Request, ctx: RouteContext<"/c/[slug]/download">
   const c = await getChapter(slug);
   if (!c) return new Response("Not found", { status: 404 });
   const today = todayISO();
-  const head = ["No.", "Date", "Title", "Author", "Club rating", "Members rated", "Finished", "Average stars", "Questions it raised", "Who should read it", "Books mentioned"];
+  const head = ["No.", "Date", "Title", "Author", "Club rating", "Members rated", "Finished", "Average rating", "Questions it raised", "Who should read it", "Books mentioned"];
   const rows = c.meetings
     .filter((m) => m.date < today && m.book_title)
     .map((m) => [

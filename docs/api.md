@@ -86,7 +86,7 @@ token=rut_...
 |---|---|
 | `reading:read` (default) | Read the member's clubs, meetings, RSVPs, attendance and finished books, and receive those webhooks |
 | `reviews:read` | Also read their star ratings, and receive reviews and discussion questions in webhooks |
-| `reading:write` | RSVP and mark books finished (with stars and a review) for them |
+| `reading:write` | RSVP and mark books finished (with a rating and a review) for them |
 
 Your app always sees the member's id and display name. It never sees their
 email, their password, other members' names or reviews, organizer links or

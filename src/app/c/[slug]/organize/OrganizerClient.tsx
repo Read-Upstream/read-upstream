@@ -499,7 +499,7 @@ function Setup({
 
       {act.error && <p role="alert" className="mt-4 font-semibold">{act.error}</p>}
 
-      <div className="mt-8 flex flex-wrap items-center gap-3 border-t border-line pt-6">
+      <div className="mt-8 flex flex-wrap items-center gap-3 pt-6">
         {step < 4 ? (
           <>
             <button type="button" onClick={save} disabled={act.pending} className="btn-primary px-8">
@@ -581,7 +581,7 @@ function ShareStep({ auth, view }: { auth: Auth; view: OrganizerView }) {
   const url = `${origin}/c/${view.chapter.slug}`;
   return (
     <>
-      <p className="text-lg">
+      <p className="text-base">
         Your club page is live. Send it to the three or four people you have in mind. That&rsquo;s the whole invitation.
       </p>
       <div className="card p-5">
@@ -753,7 +753,7 @@ function Meetings({ auth, view, setView }: { auth: Auth; view: OrganizerView; se
                     {meetingDateLabel(m) ? ` · ${meetingDateLabel(m)}` : ""}
                     {m.date < todayISO() ? " · past" : ""}
                   </p>
-                  <p className="serif text-lg leading-tight">{m.book_title ?? "Book to be chosen"}</p>
+                  <p className="serif text-subheading leading-tight">{m.book_title ?? "Book to be chosen"}</p>
                   {m.book_author && <p className="text-sm text-fg-muted">{m.book_author}</p>}
                   {m.date <= todayISO() && !m.imported && (
                     <Link href={`/c/${c.slug}/m/${m.number}#came`} className="link text-sm">Who came</Link>
@@ -1160,7 +1160,7 @@ function Signups({ view }: { view: OrganizerView }) {
           <p className="text-fg-muted">No one yet. People who sign up on your club page show up here.</p>
         ) : (
           <>
-            <ul className="divide-y divide-line">
+            <ul>
               {list.map((s) => (
                 <li key={s.email} className="flex flex-wrap justify-between gap-x-4 py-2">
                   <span>
@@ -1261,7 +1261,7 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
         {view.members.length === 0 ? (
           <p className="mt-2 text-fg-muted">Nobody has joined with an account yet. Send the invite link above.</p>
         ) : (
-          <ul className="mt-3 divide-y divide-line">
+          <ul className="mt-3">
             {view.members.map((m) => (
               <li key={m.id} className="flex flex-wrap items-center gap-x-3 gap-y-1 py-2.5">
                 <span className="min-w-0 flex-1 font-semibold">
@@ -1472,14 +1472,14 @@ function HistoryStep({
 
       {n > 0 && (
         <section className="card p-4" aria-labelledby="hist-preview">
-          <h2 id="hist-preview" className="text-lg">
+          <h2 id="hist-preview" className="text-subheading">
             {n} {n === 1 ? "book" : "books"}, No. {start} to No. {start + n - 1}
           </h2>
           <p className="text-sm text-fg-muted">
             Oldest first{parsed.reversed ? " (we flipped your list)" : ""}.
             {parsed.skipped ? ` ${parsed.skipped} ${parsed.skipped === 1 ? "line" : "lines"} skipped.` : ""} Check a few, then save.
           </p>
-          <ol className="mt-3 max-h-80 divide-y divide-line overflow-y-auto">
+          <ol className="mt-3 max-h-80 overflow-y-auto">
             {parsed.rows.map((r, i) => {
               const label = meetingDateLabel({ date: placed[i].date, date_precision: placed[i].precision }, { weekday: false });
               const future = r.date !== null && r.date >= today;
@@ -1522,7 +1522,7 @@ function BringMembersStep({ auth, view }: { auth: Auth; view: OrganizerView }) {
   const text = groupText(view, inviteUrl);
   return (
     <>
-      <p className="text-lg">
+      <p className="text-base">
         Your club&rsquo;s page is live. Paste this into your group text or email, or show the QR code at your next meeting.
       </p>
       <div className="card p-5">
@@ -1604,7 +1604,7 @@ function MixSection({ auth, view, setView }: { auth: Auth; view: OrganizerView; 
       <div className="card mt-4 p-5">
         {editing ? (
           <>
-            <div className="divide-y divide-line">
+            <div>
               {GENRES.map((g) => {
                 const tags = TAGS.filter((t) => t.genre === g.code);
                 const chosen = [g.code, ...tags.map((t) => t.id)].filter((k) => shares[k] != null).length;

@@ -152,7 +152,7 @@ be the first one your app sees for that meeting.
 | `meetings` | on | RSVPs and attendance |
 | `hosting` | on | meetings hosted |
 | `marathons` | on | read-aloud marathons |
-| `reviews` | off | adds stars and review text to `book.finished` |
+| `reviews` | off | adds the rating and review text to `book.finished` |
 | `questions` | off | discussion questions the member wrote |
 
 The member can change topics at any time on Read Upstream; your app doesn't

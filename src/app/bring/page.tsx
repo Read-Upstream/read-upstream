@@ -22,7 +22,7 @@ const CLUB_TOOLS = [
   { icon: CalendarIcon, title: "Dates that stick", body: "Members add each meeting to their calendar in one tap, whatever day and time you meet." },
   { icon: KeyIcon, title: "Members and invites", body: "Invite by link or QR code. Decide whether only organizers or any member can invite. Share the running of it with co-organizers." },
   { icon: ListIcon, title: "Book proposals and lists", body: "Members propose books; you make one the next book in a tap. Browse books that many trusted best-book lists agree on." },
-  { icon: RecordIcon, title: "A record of every meeting", body: "Two minutes on your phones: stars, the questions it raised, who should read it. Download your whole record any time." },
+  { icon: RecordIcon, title: "A record of every meeting", body: "Two minutes on your phones: ratings, the questions it raised, who should read it. Download your whole record any time." },
 ];
 
 const STEPS = [
@@ -46,7 +46,7 @@ export default function BringPage() {
   const d = sampleDashboard();
   return (
     <div className="page py-10 sm:py-14">
-      <PageTitle title={<>Your club isn&rsquo;t the only one reading upstream.</>} titleClassName="max-w-reading leading-tight sm:text-display" />
+      <PageTitle title={<>Your club isn&rsquo;t the only one reading upstream.</>} titleClassName="max-w-reading leading-tight" />
       <div className="flex flex-wrap items-center gap-3">
         <Link href="/start?existing=1" className="btn-primary">Bring your club</Link>
         <Link href="/clubs" className="btn-secondary">See what clubs are reading</Link>
@@ -58,7 +58,7 @@ export default function BringPage() {
           A club that has met for years, as its organizer sees it. Every number comes from what your club already does:
           who came, who finished, how they rated it. This one is a made-up club with invented members.
         </p>
-        <div className="mt-6 border-t-2 border-dashed border-line-strong pt-4 sm:rounded-lg sm:border-2 sm:p-6">
+        <div className="mt-6 sm:rounded-lg sm:border-2 sm:border-dashed sm:border-line-strong sm:p-6">
           <p className="eyebrow">Sample club · invented data</p>
           <h3 className="mt-1 text-headline">{SAMPLE_CLUB.name}</h3>
           <p className="mt-1 text-fg-muted">
@@ -76,7 +76,7 @@ export default function BringPage() {
           {CLUB_TOOLS.map(({ icon: Icon, title, body }) => (
             <li key={title} className="card p-5">
               <Icon size={36} />
-              <p className="mt-3 text-lg font-semibold">{title}</p>
+              <p className="mt-3 text-base font-semibold">{title}</p>
               <p className="mt-1 text-fg-muted">{body}</p>
             </li>
           ))}
@@ -103,7 +103,7 @@ export default function BringPage() {
 
       <section className="mt-16 max-w-reading" aria-labelledby="faq">
         <h2 id="faq" className="text-headline">Questions organizers ask</h2>
-        <dl className="mt-4 divide-y divide-line border-y border-line">
+        <dl className="mt-4">
           {FAQ.map(([q, a]) => (
             <div key={q} className="py-4">
               <dt className="font-semibold">{q}</dt>

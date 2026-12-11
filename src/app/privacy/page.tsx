@@ -51,7 +51,7 @@ export default function Privacy() {
         items={[
           <><strong>Your name, email and password.</strong> Your password is stored scrambled; nobody at Read Upstream can read it.</>,
           <><strong>Your clubs and meetings:</strong> which clubs you&rsquo;re in, whether you&rsquo;re coming, and the books you propose.</>,
-          <><strong>Meeting records:</strong> the stars, the questions a book raised, and who should read it. These are kept without names.</>,
+          <><strong>Meeting records:</strong> the ratings, the questions a book raised, and who should read it. These are kept without names.</>,
           <><strong>Your email settings.</strong> Every email we send has a link to stop them, and you can switch them off in <Link href="/me/settings" className="link">My Account › Settings</Link>.</>,
         ]}
       />

@@ -41,7 +41,7 @@ export function MobileMenu() {
   const close = () => setOpenOn(null);
 
   const tabList = (of: Section, tabs: SubTab[]) => (
-    <ul className="border-l border-line pl-4">
+    <ul className="pl-4">
       {tabs.map((t) => (
         <li key={t.href}>
           <NavLink href={t.href} also={t.also} current={section === of ? undefined : false} className="flex min-h-11 items-center font-normal">{t.label}</NavLink>
@@ -58,17 +58,17 @@ export function MobileMenu() {
         </svg>
       </button>
       {open && (
-        <div id={id} className="absolute inset-x-0 top-full z-40 border-b border-line bg-page shadow-md">
+        <div id={id} className="absolute inset-x-0 top-full z-40 bg-page shadow-md">
           <nav aria-label="Menu" className="page py-3 text-base font-semibold" onClick={(e) => (e.target as HTMLElement).closest("a") && close()}>
             <ul>
               {SECTIONS.map((sec, i) => (
-                <li key={sec.section} className={i ? "mt-2 border-t border-line pt-2" : undefined}>
+                <li key={sec.section} className={i ? "mt-2 pt-2" : undefined}>
                   <SectionLink section={sec.section} href={sec.href} className="flex min-h-11 items-center">{sec.label}</SectionLink>
                   {tabList(sec.section, sec.tabs)}
                 </li>
               ))}
               {signedIn ? (
-                <li className="mt-2 border-t border-line pt-2">
+                <li className="mt-2 pt-2">
                   <SectionLink section="account" href={myAccountHref(who)} className="flex min-h-11 items-center">My Account</SectionLink>
                   {who && <p className="-mt-1 mb-1 text-sm font-normal text-fg-muted">Signed in as {who.name}</p>}
                   {tabList("account", accountTabs(Boolean(who?.organizer)))}
@@ -77,7 +77,7 @@ export function MobileMenu() {
                   </button>
                 </li>
               ) : (
-                <li className="mt-2 border-t border-line pt-2">
+                <li className="mt-2 pt-2">
                   <Link href="/signin" className="flex min-h-11 items-center text-fg no-underline">Sign in</Link>
                   <Link href="/signup" className="flex min-h-11 items-center text-fg no-underline">Sign up</Link>
                 </li>

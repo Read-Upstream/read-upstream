@@ -188,7 +188,7 @@ export default async function ClubsPage() {
       {loved.length > 0 && (
         <section className="mt-14" aria-labelledby="top">
           <h2 id="top" className="text-headline">Clubs loved these</h2>
-          <p className="mt-1 text-fg-muted">Rated 4 stars or more, averaged across every club that read it.</p>
+          <p className="mt-1 text-fg-muted">Rated 4 out of 5 or more, averaged across every club that read it.</p>
           <div className="mt-4">
             <BookCarousel books={loved} label="Books clubs loved" />
           </div>
@@ -198,7 +198,7 @@ export default async function ClubsPage() {
       {shared.length > 0 && (
         <section className="mt-14" aria-labelledby="shared">
           <h2 id="shared" className="text-headline">Read by more than one club</h2>
-          <ul className="mt-4 divide-y divide-line border-y border-line">
+          <ul className="mt-4">
             {shared.map((rs) => {
               const first = rs[0].m;
               const rated = rs.map((r) => r.rating).filter((x): x is number => x !== null);
@@ -207,7 +207,7 @@ export default async function ClubsPage() {
                 <li key={first.id} className="flex items-center gap-4 py-3">
                   <Cover src={first.book_cover_url} title={first.book_title!} author={first.book_author} className="w-10" />
                   <div className="min-w-0 flex-1">
-                    <p className="serif text-lg leading-tight">{first.book_title}</p>
+                    <p className="serif text-subheading leading-tight">{first.book_title}</p>
                     <p className="text-sm text-fg-muted">{[...new Set(rs.map((r) => r.club.name))].join(", ")}</p>
                   </div>
                   {avg ? <Stars value={avg} size={16} /> : null}
@@ -235,9 +235,9 @@ export default async function ClubsPage() {
         </section>
       )}
 
-      <section className="mt-16 border-t border-line pt-10" aria-labelledby="join">
+      <section className="mt-16 pt-10" aria-labelledby="join">
         <h2 id="join" className="text-headline">Your club isn&rsquo;t the only one reading upstream</h2>
-        <p className="mt-3 max-w-2xl text-lg">
+        <p className="mt-3 max-w-2xl text-base">
           Already in a book club? Bring it here, with its name, schedule and every book you&rsquo;ve read. Starting fresh? Three
           people and a book is enough.
         </p>
@@ -258,7 +258,7 @@ function ReadCard({ r }: { r: Read }) {
         <Cover src={r.m.book_cover_url} title={r.m.book_title!} author={r.m.book_author} className="w-16" />
         <div className="min-w-0">
           <p className="text-sm text-fg-muted">{r.club.name}{label ? ` · ${label}` : ""}</p>
-          <p className="serif text-lg leading-tight text-fg">{r.m.book_title}</p>
+          <p className="serif text-subheading leading-tight text-fg">{r.m.book_title}</p>
           {r.m.book_author && <p className="text-sm text-fg-muted">{r.m.book_author}</p>}
           {r.rating ? <div className="mt-1"><Stars value={r.rating} size={14} /></div> : null}
           {r.m.notes?.questions[0] ? <p className="mt-2 text-sm">&ldquo;{r.m.notes.questions[0]}&rdquo;</p> : null}

@@ -23,3 +23,6 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 - **Book rows.** Every horizontal row of book covers is `BookCarousel`, full device width (the default `bleed`), with covers bottom-aligned so the text under them lines up.
 - **One page width.** Every page's outer box is `page` (see /design-system).
 - **One page title.** Every page's title is `<PageTitle>` (`src/components/PageTitle.tsx`), with its breadcrumbs, lead and main action. The gap under it to the first row of controls is the `space.title` token on every page, so don't add a top margin to what follows. Never put an eyebrow above a page title (Jordan, 11 Dec); lint fails on a hand-made `<h1>` and on an eyebrow right above one.
+- **Seven type styles.** `text-title`, `text-headline`, `text-heading`, `text-subheading`, `text-base`, `text-sm`, `text-xs`, and nothing else (Jordan, 11 Dec). `text-display` and `text-lg` are retired; lint fails on them and on one-off `text-[…]` sizes.
+- **No divider lines.** No `border-t`/`border-b`/`border-y`, `divide-y` or `<hr>` anywhere (Jordan, 11 Dec). Separate sections and rows with spacing. Cards keep their outline; a chart's baseline is marked `token-exempt`.
+- **Ratings, not stars.** User-facing text says "rating" ("rated 4 out of 5"), never "stars" (Jordan, 11 Dec). The star icons and the API's `stars` field stay.

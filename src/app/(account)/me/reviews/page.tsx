@@ -37,7 +37,7 @@ export default async function MyReviewsTab() {
       </PageTitle>
       {reviews.length ? (
         <>
-          <ul className="divide-y divide-line border-y border-line">
+          <ul>
             {reviews.map(({ c, m, h }) => (
               <li key={m.id} className="flex gap-4 py-5">
                 <Link href={`/c/${c.slug}/m/${m.number}`} className="shrink-0 no-underline" tabIndex={-1} aria-hidden="true">
@@ -45,7 +45,7 @@ export default async function MyReviewsTab() {
                 </Link>
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-                    <Link href={`/c/${c.slug}/m/${m.number}`} className="serif text-lg leading-tight text-fg no-underline hover:underline">
+                    <Link href={`/c/${c.slug}/m/${m.number}`} className="serif text-subheading leading-tight text-fg no-underline hover:underline">
                       {m.book_title}
                     </Link>
                     {h!.stars ? <Stars value={h!.stars} size={14} label={`You gave it ${h!.stars} out of 5`} /> : null}
@@ -72,7 +72,7 @@ export default async function MyReviewsTab() {
       ) : (
         <div className="card mt-6 p-5">
           <p className="serif text-subheading">No reviews yet.</p>
-          <p className="mt-1 text-fg-muted">After a meeting, open it and add your take: your stars and a few words. They show up here.</p>
+          <p className="mt-1 text-fg-muted">After a meeting, open it and add your take: your rating and a few words. They show up here.</p>
         </div>
       )}
     </div>

@@ -66,6 +66,18 @@ const STANDARDS: { rule: string; why: string; use: ReactNode; lint?: boolean }[]
     lint: true,
   },
   {
+    rule: "Seven type styles",
+    why: "Fewer sizes make every page calmer and easier to scan: a heading looks like a heading everywhere, and body text is one size.",
+    use: <>Only the seven type tokens below: <Code>text-title</Code>, <Code>text-headline</Code>, <Code>text-heading</Code>, <Code>text-subheading</Code>, <Code>text-base</Code>, <Code>text-sm</Code>, <Code>text-xs</Code>. The homepage hero is <Code>text-title</Code> like every page title; a lead paragraph is body size. No one-off <Code>{"text-[…]"}</Code> sizes.</>,
+    lint: true,
+  },
+  {
+    rule: "No divider lines",
+    why: "Lines between sections and rows add clutter without adding meaning. Space does the same job and lets the page breathe.",
+    use: <>Separate sections with margin and padding (<Code>mt-*</Code>, <Code>pt-*</Code>), and list rows with <Code>py-*</Code> or <Code>space-y-*</Code>. No <Code>border-t</Code>, <Code>border-b</Code>, <Code>border-y</Code>, <Code>divide-y</Code> or <Code>{"<hr>"}</Code>. Cards keep their outline; a chart keeps its baseline.{/* token-exempt: names the rule, not a divider */}</>,
+    lint: true,
+  },
+  {
     rule: "Book rows drift left, edge to edge",
     why: "A row of books reads as a current carrying books past, the same on every page. Nobody has to find the scroll.",
     use: <><Code>{"<BookCarousel>"}</Code> for every horizontal row of books. It has no switches: it always runs the full width of the device and always drifts. It stops for a hand on it and for anyone who asks for less motion.</>,
@@ -119,7 +131,7 @@ const STANDARDS: { rule: string; why: string; use: ReactNode; lint?: boolean }[]
 
 function Section({ id, title, intro, children }: { id: string; title: string; intro?: ReactNode; children: ReactNode }) {
   return (
-    <section id={id} aria-labelledby={`${id}-h`} className="scroll-mt-6 border-t border-line pt-10">
+    <section id={id} aria-labelledby={`${id}-h`} className="scroll-mt-6 pt-10">
       <h2 id={`${id}-h`} className="text-headline">{title}</h2>
       {intro && <div className="mt-3 max-w-2xl text-fg-muted">{intro}</div>}
       <div className="mt-6">{children}</div>
@@ -142,7 +154,7 @@ function BothThemes({ children, className = "" }: { children: ReactNode; classNa
 }
 
 function Code({ children }: { children: ReactNode }) {
-  return <code className="rounded-sm bg-line/60 px-1 py-0.5 font-mono text-[0.85em]">{children}</code>;
+  return <code className="rounded-sm bg-line/60 px-1 py-0.5 font-mono">{children}</code>;
 }
 
 function Ratio({ v, min }: { v: number; min: number }) {
@@ -262,7 +274,7 @@ export default function DesignSystem() {
           <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {Object.entries(tokens.brand).map(([k, c]) => (
               <li key={k} className="card overflow-hidden">
-                <div className="h-20 border-b border-line" style={{ background: c.value }} />
+                <div className="h-20" style={{ background: c.value }} />
                 <div className="p-4">
                   <p className="font-semibold">{c.name}</p>
                   <p className="font-mono text-sm text-fg-muted">{c.value}</p>
@@ -276,7 +288,7 @@ export default function DesignSystem() {
           <div className="mt-4 overflow-x-auto">
             <table className="w-full min-w-[40rem] text-left text-sm">
               <thead>
-                <tr className="border-b border-fg">
+                <tr>
                   <th className="py-2 pr-4 font-semibold">Token</th>
                   <th className="py-2 pr-4 font-semibold">Light</th>
                   <th className="py-2 pr-4 font-semibold">Dark</th>
@@ -285,7 +297,7 @@ export default function DesignSystem() {
               </thead>
               <tbody>
                 {COLORS.map(([k, c]) => (
-                  <tr key={k} className="border-b border-line align-top">
+                  <tr key={k} className="align-top">
                     <td className="py-3 pr-4">
                       <Code>{k}</Code>
                     </td>
@@ -316,7 +328,7 @@ export default function DesignSystem() {
           <div className="overflow-x-auto">
             <table className="w-full min-w-[34rem] text-left text-sm">
               <thead>
-                <tr className="border-b border-fg">
+                <tr>
                   <th className="py-2 pr-4 font-semibold">Text or mark</th>
                   <th className="py-2 pr-4 font-semibold">On</th>
                   <th className="py-2 pr-4 font-semibold">Needs</th>
@@ -326,7 +338,7 @@ export default function DesignSystem() {
               </thead>
               <tbody>
                 {(tokens.contrastPairs as [ColorName, ColorName, number][]).map(([a, b, min]) => (
-                  <tr key={a + b} className="border-b border-line">
+                  <tr key={a + b}>
                     <td className="py-2 pr-4"><Code>{a}</Code></td>
                     <td className="py-2 pr-4"><Code>{b}</Code></td>
                     <td className="py-2 pr-4">{min}:1</td>
@@ -342,7 +354,7 @@ export default function DesignSystem() {
           </p>
         </Section>
 
-        <Section id="type" title="Type" intro="Newsreader (weight 500) for headlines, book titles and numerals. Inter for everything else. Headline sizes are fluid: one token covers phone to desktop.">
+        <Section id="type" title="Type" intro="Seven type styles, no more. Newsreader (weight 500) for headlines, book titles and numerals. Inter for everything else. Headline sizes are fluid: one token covers phone to desktop.">
           <div className="grid gap-4 sm:grid-cols-2">
             {Object.entries(tokens.font).map(([k, f]) => (
               <div key={k} className="card p-5">
@@ -352,7 +364,7 @@ export default function DesignSystem() {
               </div>
             ))}
           </div>
-          <ul className="mt-8 divide-y divide-line border-y border-line">
+          <ul className="mt-8">
             {Object.entries(tokens.text).map(([k, t]) => (
               <li key={k} className="grid gap-2 py-5 md:grid-cols-[12rem_1fr] md:items-baseline">
                 <div className="text-sm">
@@ -623,7 +635,7 @@ export default function DesignSystem() {
                 <Code>{"<BookCarousel>"}</Code> for every horizontal row of books, on every page. It always runs edge to edge of the device
                 (the window, or the screen inside a <Code>{"<DemoPhone>"}</Code>) and always drifts slowly left; there are no switches to turn
                 either off. It opens on the middle book (or <Code>center</Code>), loops when scrolled, stops for a hand on it, and has arrow
-                buttons on wider screens. When every book fits on screen it sits still. Each book can carry a link, stars and a short note; give{" "}
+                buttons on wider screens. When every book fits on screen it sits still. Each book can carry a link, a rating and a short note; give{" "}
                 <Code>noteTitle</Code> the full detail behind the note (&ldquo;3 clubs&rdquo; lists every club on hover).
               </p>
               <div className="mt-4">
@@ -825,14 +837,14 @@ export default function DesignSystem() {
           <div className="overflow-x-auto">
             <table className="w-full min-w-[28rem] text-left text-sm">
               <thead>
-                <tr className="border-b border-fg">
+                <tr>
                   <th className="py-2 pr-4 font-semibold">Was</th>
                   <th className="py-2 font-semibold">Now</th>
                 </tr>
               </thead>
               <tbody>
                 {retired.retired.map(([a, b]) => (
-                  <tr key={a} className="border-b border-line">
+                  <tr key={a}>
                     <td className="py-2 pr-4"><Code>{a}</Code></td>
                     <td className="py-2"><Code>{b}</Code></td>
                   </tr>

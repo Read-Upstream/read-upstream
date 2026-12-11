@@ -104,7 +104,7 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
                 {placeLine.town && <span className="text-fg-muted"> · {placeLine.town}</span>}
               </span>
             ) : (
-              <span className="text-lg">{where}</span>
+              <span className="text-base">{where}</span>
             )}
           </li>
         )}
@@ -189,7 +189,7 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
             </div>
           </div>
           {tonight && (tonight.results.members_rated > 0 || tonight.notes) ? (
-            <div className="mt-5 border-t border-line pt-4">
+            <div className="mt-5 pt-4">
               <MeetingRecord m={tonight} />
             </div>
           ) : null}
@@ -268,24 +268,24 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
           {past.map((m) =>
             m.imported && !m.notes && !m.results.members_rated ? (
               // From the club's old list: one compact line.
-              <li key={m.id} id={`m${m.number}`} className="flex scroll-mt-4 items-center gap-4 border-b border-line pb-4">
+              <li key={m.id} id={`m${m.number}`} className="flex scroll-mt-4 items-center gap-4 pb-4">
                 <Cover src={m.book_cover_url} title={m.book_title ?? "Untitled"} author={m.book_author} className="w-12 shrink-0" />
                 <div className="min-w-0 flex-1">
                   <p className="text-sm text-fg-muted">
                     No. {m.number}
                     {meetingDateLabel(m, { weekday: false }) ? ` · ${meetingDateLabel(m, { weekday: false })}` : ""}
                   </p>
-                  <p className="serif text-lg leading-tight">{m.book_title}</p>
+                  <p className="serif text-subheading leading-tight">{m.book_title}</p>
                   {m.book_author && <p className="text-sm text-fg-muted">{m.book_author}</p>}
                 </div>
-                {m.club_rating ? <Stars value={m.club_rating} size={16} label={`The club rated it ${m.club_rating} out of 5 stars`} /> : null}
+                {m.club_rating ? <Stars value={m.club_rating} size={16} label={`The club rated it ${m.club_rating} out of 5`} /> : null}
               </li>
             ) : (
               <li key={m.id} id={`m${m.number}`} className="card scroll-mt-4 p-5">
                 <Link href={`/c/${c.slug}/m/${m.number}`} className="block no-underline text-fg hover:opacity-80">
                   <MeetingHeader m={m} />
                 </Link>
-                <div className="mt-4 border-t border-line pt-4">
+                <div className="mt-4 pt-4">
                   <MeetingRecord m={m} />
                   {takes?.[m.id]?.length ? <Takes takes={takes[m.id]} /> : null}
                 </div>
@@ -307,7 +307,7 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
         </div>
       )}
       {!member && (
-        <p className="mt-12 border-t border-line pt-4 text-sm text-fg-muted">
+        <p className="mt-12 pt-4 text-sm text-fg-muted">
           {signedIn ? (
             <>Want to join? Ask a member for an invite link.</>
           ) : (
@@ -334,7 +334,7 @@ function Takes({ takes }: { takes: Take[] }) {
               <span className="font-semibold">{t.by ?? "A member"}</span>
               {t.stars ? <Stars value={t.stars} size={14} label={`${t.stars} out of 5`} /> : null}
             </p>
-            {t.review && <p className="serif mt-0.5 max-w-reading text-lg leading-snug">&ldquo;{t.review}&rdquo;</p>}
+            {t.review && <p className="serif mt-0.5 max-w-reading text-subheading leading-snug">&ldquo;{t.review}&rdquo;</p>}
           </li>
         ))}
       </ul>

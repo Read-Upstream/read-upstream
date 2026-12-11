@@ -114,7 +114,7 @@ function RsvpCard({ slug, number, myId, rsvps, count, forFamilies }: Props) {
       )}
       {error && <p role="alert" className="mt-2 font-semibold">{error}</p>}
 
-      <div className="mt-5 border-t border-line pt-4">
+      <div className="mt-5 pt-4">
         <p className="font-semibold">
           {count.yes === 0
             ? "No one has said yes yet."
@@ -155,7 +155,7 @@ function QuestionsCard({ slug, number, past, myId, canRun, questions }: Props) {
         <p className="mt-4 text-fg-muted">No questions yet.</p>
       )}
       {canRun && hidden.length > 0 && (
-        <div className="mt-4 border-t border-line pt-3">
+        <div className="mt-4 pt-3">
           <p className="text-sm font-semibold">Hidden from members</p>
           <ul className="mt-2 space-y-2">
             {hidden.map((q) => (
@@ -166,7 +166,7 @@ function QuestionsCard({ slug, number, past, myId, canRun, questions }: Props) {
       )}
       {!past && (
         <form
-          className="mt-5 space-y-2 border-t border-line pt-4"
+          className="mt-5 space-y-2 pt-4"
           onSubmit={(e) => {
             e.preventDefault();
             run(() => addQuestion(slug, number, text), () => setText(""));
@@ -187,7 +187,7 @@ function QuestionsCard({ slug, number, past, myId, canRun, questions }: Props) {
 function QuestionItem({ q, mine, canRun, onChange }: { q: Question; mine: boolean; canRun: boolean; onChange: (c: "hide" | "show" | "delete") => void }) {
   return (
     <li>
-      <p className="serif text-lg leading-snug">{q.body}</p>
+      <p className="serif text-subheading leading-snug">{q.body}</p>
       <p className="mt-0.5 flex flex-wrap gap-3 text-xs text-fg-muted">
         <span>{mine ? "You" : q.by ?? "A former member"}</span>
         {canRun && (
@@ -392,9 +392,9 @@ function ReviewCard({ slug, number, myId, myName, clubName, reviews, shareLinks 
               <button type="button" className="chip" aria-pressed={finished === false} onClick={() => { setFinished(false); setStars(null); }}>Didn&rsquo;t finish</button>
             </div>
             {finished && (
-              <div className="flex flex-wrap gap-1" role="group" aria-label="Stars">
+              <div className="flex flex-wrap gap-1" role="group" aria-label="Rating">
                 {[1, 2, 3, 4, 5].map((n) => (
-                  <button key={n} type="button" className="chip min-w-11 px-3" aria-pressed={stars === n} aria-label={`${n} ${n === 1 ? "star" : "stars"}`} onClick={() => setStars(n)}>
+                  <button key={n} type="button" className="chip min-w-11 px-3" aria-pressed={stars === n} aria-label={`Rate it ${n} out of 5`} onClick={() => setStars(n)}>
                     {n}★
                   </button>
                 ))}
@@ -417,14 +417,14 @@ function ReviewCard({ slug, number, myId, myName, clubName, reviews, shareLinks 
         </>
       )}
       {others.length > 0 && (
-        <ul className="mt-5 space-y-4 border-t border-line pt-4">
+        <ul className="mt-5 space-y-4 pt-4">
           {others.map((r) => (
             <li key={r.person_id}>
               <p className="flex flex-wrap items-center gap-2 text-sm font-semibold">
                 {r.name}
                 {r.stars ? <Stars value={r.stars} size={14} /> : <span className="font-normal text-fg-muted">didn&rsquo;t finish</span>}
               </p>
-              {r.review && <p className="serif mt-1 text-lg leading-snug">{r.review}</p>}
+              {r.review && <p className="serif mt-1 text-subheading leading-snug">{r.review}</p>}
             </li>
           ))}
         </ul>

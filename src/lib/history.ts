@@ -302,6 +302,11 @@ export function publicDateLabel(m: Pick<Meeting, "date" | "date_precision">) {
 }
 
 /** "June 2018" for a club's founded month. */
+/** When a club read a book, for "Read by …": "November 2026" from a meeting date, or just the year (Jordan, 11 Dec). */
+export function readLabel(r: { year: number; date?: string }) {
+  return r.date ? monthLabel(r.date) : String(r.year);
+}
+
 export function monthLabel(isoDate: string) {
   return new Intl.DateTimeFormat("en-US", { timeZone: "UTC", month: "long", year: "numeric" }).format(new Date(isoDate + "T12:00:00Z"));
 }

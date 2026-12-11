@@ -47,13 +47,13 @@ export function CompareTable({ books, actions }: { books: Book[]; actions?: (b: 
         </thead>
         <tbody>
           {keys.map((k) => (
-            <tr key={k} className="border-t border-line">
+            <tr key={k}>
               <th scope="row" className="py-2 pr-2 text-left font-semibold">{k}</th>
               {rows.map((r, i) => <td key={books[i].id} className="px-2 py-2">{r[k]}</td>)}
             </tr>
           ))}
           {actions && (
-            <tr className="border-t border-line">
+            <tr>
               <td />
               {books.map((b) => <td key={b.id} className="px-2 py-3 align-top">{actions(b)}</td>)}
             </tr>

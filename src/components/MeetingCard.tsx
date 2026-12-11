@@ -14,14 +14,14 @@ export function ResultsLine({ m }: { m: Meeting }) {
     // The club's own rating from before it moved here.
     return m.club_rating ? (
       <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
-        <Stars value={m.club_rating} label={`The club rated it ${m.club_rating} out of 5 stars`} />
+        <Stars value={m.club_rating} label={`The club rated it ${m.club_rating} out of 5`} />
         <span className="text-sm text-fg-muted">Club rating, {m.club_rating}</span>
       </p>
     ) : null;
   }
   return (
     <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
-      {r.avg_stars ? <Stars value={r.avg_stars} label={`Rated ${r.avg_stars} out of 5 stars by those who finished`} /> : null}
+      {r.avg_stars ? <Stars value={r.avg_stars} label={`Rated ${r.avg_stars} out of 5 by those who finished`} /> : null}
       <span className="text-sm text-fg-muted">
         {r.finished_count} of {r.members_rated} finished
       </span>

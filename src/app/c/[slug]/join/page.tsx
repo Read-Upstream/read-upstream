@@ -65,7 +65,7 @@ export default async function Join({ params, searchParams }: PageProps<"/c/[slug
         </div>
       ) : (
         <div className="mt-6">
-          <p className="text-lg">Create an account to join. It takes a minute, costs nothing and works for every club you&rsquo;re in.</p>
+          <p className="text-base">Create an account to join. It takes a minute, costs nothing and works for every club you&rsquo;re in.</p>
           <div className="card mt-4 p-5">
             <AuthForm mode="signup" next={here} kidsNote={isKidsClub(c.audience)} />
           </div>
