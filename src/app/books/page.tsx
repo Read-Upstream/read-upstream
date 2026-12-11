@@ -6,6 +6,7 @@ import { Cover } from "@/components/Cover";
 import { BOOKS, bookBySlug, bookHref, coverFor } from "@/lib/books";
 import { BookFinder } from "./BookFinder";
 import { catalogProps } from "./catalog";
+import { PageTitle } from "@/components/PageTitle";
 
 /** Served from cache, refreshed at most once a minute. */
 export const revalidate = 60;
@@ -24,7 +25,7 @@ export default async function BooksPage() {
   return (
     <>
       <div className="page py-10">
-        <h1 className="text-title">Books for book clubs</h1>
+        <PageTitle title="Books for book clubs" />
         <BookFinder {...catalog} guided={guides.map((g) => g.slug)}>
           <section className="mt-10" aria-labelledby="guided-h">
             <h2 id="guided-h" className="text-headline">With a club guide</h2>

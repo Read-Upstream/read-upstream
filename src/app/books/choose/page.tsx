@@ -4,7 +4,7 @@ import { BOOKS, bookBySlug, type Book } from "@/lib/books";
 import { CompareTable } from "@/components/book/Compare";
 import { Picker } from "./Picker";
 import { StartForm } from "./StartForm";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageTitle } from "@/components/PageTitle";
 
 export const metadata: Metadata = {
   title: "Help us choose: compare books and vote",
@@ -20,9 +20,12 @@ export default async function ChoosePage({ searchParams }: PageProps<"/books/cho
   const without = (s: string) => `/books/choose?b=${slugs.filter((x) => x !== s).join(",")}`;
   return (
     <div className="page py-10">
-      <Breadcrumbs items={[{ label: "Books", href: "/books" }, { label: "Help us choose" }]} />
-      <h1 className="mt-2 serif text-title">Help us choose</h1>
-      <p className="mt-3 max-w-2xl text-lg">Put two to four candidate books side by side, then send your club one link to vote.</p>
+      <PageTitle
+        crumbs={[{ label: "Books", href: "/books" }, { label: "Help us choose" }]}
+        title="Help us choose"
+        titleClassName="serif"
+        lead="Put two to four candidate books side by side, then send your club one link to vote."
+      />
 
       {books.length > 0 && (
         <div className="mt-8">

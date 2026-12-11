@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Breadcrumbs, clubRoot } from "@/components/Breadcrumbs";
+import { clubRoot } from "@/components/Breadcrumbs";
 import { IconEdit } from "@/components/Icons";
 import { notFound, redirect } from "next/navigation";
 import { organizerAccess } from "@/lib/organizer";
@@ -10,6 +10,7 @@ import { dashboardFor } from "@/lib/dashboard";
 import { monthLabel } from "@/lib/history";
 import { OrganizerGate } from "../organize/OrganizerGate";
 import { ClubDashboard } from "./ClubDashboard";
+import { PageTitle } from "@/components/PageTitle";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
@@ -40,24 +41,24 @@ export default async function DashboardPage({ params, searchParams }: PageProps<
 
   return (
     <div className="page py-10">
-      <Breadcrumbs items={[clubRoot(true, slug), { label: c.name, href: `/c/${slug}` }, { label: "Dashboard" }]} className="mb-6" />
-      <div className="flex flex-wrap items-end justify-between gap-4">
-        <div className="min-w-0">
-          <p className="eyebrow">Organizer dashboard</p>
-          <h1 className="mt-1 text-title">{c.name}</h1>
-          <p className="mt-1 text-fg-muted">
-            {d.since ? `Meeting since ${monthLabel(d.since)}` : "Hasn't met yet"}
-            {c.schedule ? ` · ${c.schedule}` : ""} · {plural(d.growth.total, "member")}
-          </p>
-        </div>
-        <div className="flex flex-wrap gap-2">
-          <Link href={`/c/${slug}`} className="btn-quiet btn-sm">Club page</Link>
-          <Link href={organize} className="btn-secondary btn-sm"><IconEdit />Edit</Link>
-        </div>
-      </div>
+      <PageTitle
+        crumbs={[clubRoot(true, slug), { label: c.name, href: `/c/${slug}` }, { label: "Dashboard" }]}
+        title={c.name}
+        action={
+          <div className="flex flex-wrap gap-2">
+            <Link href={`/c/${slug}`} className="btn-quiet btn-sm">Club page</Link>
+            <Link href={organize} className="btn-secondary btn-sm"><IconEdit />Edit</Link>
+          </div>
+        }
+      >
+        <p className="mt-1 text-fg-muted">
+          {d.since ? `Meeting since ${monthLabel(d.since)}` : "Hasn't met yet"}
+          {c.schedule ? ` · ${c.schedule}` : ""} · {plural(d.growth.total, "member")}
+        </p>
+      </PageTitle>
 
       {others.length > 1 && (
-        <nav aria-label="Your clubs" className="mt-5 flex flex-wrap gap-2">
+        <nav aria-label="Your clubs" className="flex flex-wrap gap-2">
           {others.map((o) => (
             <Link key={o.slug} href={`/c/${o.slug}/dashboard`} className="chip no-underline" aria-current={o.slug === slug ? "page" : undefined} aria-pressed={o.slug === slug}>
               {o.name}

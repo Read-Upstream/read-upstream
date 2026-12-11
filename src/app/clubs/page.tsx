@@ -13,6 +13,7 @@ import { BookCarousel, type CarouselBook } from "@/components/BookCarousel";
 import { CardRow } from "@/components/CardRow";
 import { ClubsMap } from "@/components/ClubsMap";
 import type { ChapterWithMeetings, Meeting } from "@/lib/types";
+import { PageTitle } from "@/components/PageTitle";
 
 /** Served from cache, refreshed at most once a minute (Jordan, 10 Dec: clicks were slow on fully dynamic pages). */
 export const revalidate = 60;
@@ -100,18 +101,21 @@ export default async function ClubsPage() {
 
   return (
     <div className="page py-10 sm:py-14">
-      <p className="eyebrow">The network</p>
-      <h1 className="mt-2 max-w-reading text-title">What clubs are reading</h1>
-      <p className="mt-3 max-w-2xl text-lg">
-        Book clubs led by parents, keeping their families reading. Every club&rsquo;s shelf, ratings and the questions its books
-        raised are open to the others, so your next pick is never a guess.
-      </p>
-      <p className="mt-2 text-fg-muted">
-        {clubs.length} {clubs.length === 1 ? "club" : "clubs"} · {reads.length} {reads.length === 1 ? "book" : "books"} read together
-        {planned.length > 0 && ` · ${planned.length} planned`}
-      </p>
+      <PageTitle
+        title="What clubs are reading"
+        titleClassName="max-w-reading"
+        lead={<>
+          Book clubs led by parents, keeping their families reading. Every club&rsquo;s shelf, ratings and the questions its books
+          raised are open to the others, so your next pick is never a guess.
+        </>}
+      >
+        <p className="mt-2 text-fg-muted">
+          {clubs.length} {clubs.length === 1 ? "club" : "clubs"} · {reads.length} {reads.length === 1 ? "book" : "books"} read together
+          {planned.length > 0 && ` · ${planned.length} planned`}
+        </p>
+      </PageTitle>
 
-      <section className="mt-10" aria-labelledby="clubs">
+      <section aria-labelledby="clubs">
         <CardRow label="The clubs" heading={<h2 id="clubs" className="text-headline">The clubs</h2>}>
           {clubs.map((c) => {
             const past = c.meetings.filter((m) => m.date < today && m.book_title);

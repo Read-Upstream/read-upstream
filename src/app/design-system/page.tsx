@@ -17,6 +17,7 @@ import { EventRow } from "@/components/EventRow";
 import { IconLists, IconGoRound, IconChapter, IconRecord, IconInvite, IconRate, CurrentDivider } from "@/components/Icons";
 import { CalendarIcon, ShareIcon, PinIcon, KeyIcon, FishBullet } from "@/components/ClubIcons";
 import { SITE } from "@/lib/site";
+import { PageTitle } from "@/components/PageTitle";
 
 /** One real book for each cover frame (ids from src/data/books.json). */
 const COVER_SHAPES: [string, number, CoverShape][] = [
@@ -57,6 +58,12 @@ const STANDARDS: { rule: string; why: string; use: ReactNode; lint?: boolean }[]
     rule: "One body width",
     why: "Every page lines up with the header and footer, so moving between pages never jumps.",
     use: <><Code>page</Code> on every page&rsquo;s outer box. Narrow things sit inside it, on the left: <Code>page-form</Code>, <Code>page-reading</Code>.</>,
+    lint: true,
+  },
+  {
+    rule: "One page title",
+    why: "Every page starts the same way: the title, then the first row of controls at the same distance on every page, so Books and Book lists (and every other page) line up as you move between them.",
+    use: <><Code>{"<PageTitle>"}</Code> for every page&rsquo;s title, with its breadcrumbs, lead and main action. Breadcrumbs sit <Code>space.crumbs</Code> (16px) above the title; whatever comes next sits <Code>space.title</Code> (32px) below the block and drops its own top margin. No eyebrow above a page title: say it under the title instead.</>,
     lint: true,
   },
   {
@@ -152,17 +159,19 @@ function Ratio({ v, min }: { v: number; min: number }) {
 export default function DesignSystem() {
   return (
     <div className="page py-10">
-      <p className="eyebrow">Read Upstream</p>
-      <h1 className="mt-2 text-title">Design system</h1>
-      <p className="mt-4 max-w-2xl text-lg">
-        Every colour, size and component on readupstream.org comes from this system. It is open source like the rest of the site, so
-        anyone starting a club, or building on our code, can use it.
-      </p>
-      <p className="mt-3 max-w-2xl text-fg-muted">
-        Use the moon or sun button in the header to see the whole site, including this page, in dark mode.
-      </p>
+      <PageTitle
+        title="Design system"
+        lead={<>
+          Every colour, size and component on readupstream.org comes from this system. It is open source like the rest of the site, so
+          anyone starting a club, or building on our code, can use it.
+        </>}
+      >
+        <p className="mt-3 max-w-2xl text-fg-muted">
+          Use the moon or sun button in the header to see the whole site, including this page, in dark mode.
+        </p>
+      </PageTitle>
 
-      <nav aria-label="On this page" className="mt-8">
+      <nav aria-label="On this page">
         <ul className="flex flex-wrap gap-2">
           {SECTIONS.map(([id, label]) => (
             <li key={id}>
@@ -360,7 +369,7 @@ export default function DesignSystem() {
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
             <div className="card p-5">
               <p className="eyebrow">Eyebrow</p>
-              <p className="help"><Code>eyebrow</Code>: a small label above a headline.</p>
+              <p className="help"><Code>eyebrow</Code>: a small label inside a card or above a section&rsquo;s heading. Never above a page title (<Code>{"<PageTitle>"}</Code>).</p>
             </div>
             <div className="card p-5">
               <p>

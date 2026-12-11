@@ -7,7 +7,7 @@ import { monthLabel } from "@/lib/history";
 import { IconEdit } from "@/components/Icons";
 import { ClubDashboard } from "@/app/c/[slug]/dashboard/ClubDashboard";
 import { requireAccount } from "../me/account";
-import { PageTop } from "../me/PageTop";
+import { PageTitle } from "@/components/PageTitle";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Organizer dashboard · My Account", robots: { index: false } };
@@ -30,7 +30,7 @@ export default async function OrganizerTab() {
 
   return (
     <div className="page py-8">
-      <PageTop title="Organizer Dashboard" />
+      <PageTitle title="Organizer Dashboard" />
       {boards.map(({ club, view, d }, i) => (
         <section key={club.slug} aria-labelledby={`org-${club.slug}`} className={i ? "mt-16 border-t border-line pt-10" : "mt-6"}>
           <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">

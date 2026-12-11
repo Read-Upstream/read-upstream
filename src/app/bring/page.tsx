@@ -4,6 +4,7 @@ import { shareMeta } from "@/lib/share";
 import { CalendarIcon, KeyIcon, ListIcon, RecordIcon, ShareIcon, ShelfIcon } from "@/components/ClubIcons";
 import { CLUBS } from "@/data/club-reads";
 import { MembersGet } from "@/components/ClubBenefits";
+import { PageTitle } from "@/components/PageTitle";
 
 export const metadata: Metadata = shareMeta({
   path: "/bring",
@@ -57,13 +58,13 @@ export default function BringPage() {
   const flagship = CLUBS.find((c) => c.key === "bentonville");
   return (
     <div className="page py-10 sm:py-14">
-      <p className="eyebrow">For book clubs that already meet</p>
-      <h1 className="mt-2 max-w-reading text-title leading-tight sm:text-display">Your club isn&rsquo;t the only one reading upstream.</h1>
-      <p className="serif mt-4 max-w-2xl text-subheading leading-snug sm:text-heading">
-        Join a network of book clubs, led by parents, keeping their families reading in a post-literate age. See what other clubs
-        read, how they rated it, and the questions it raised. Bring your club&rsquo;s history with you. Free forever, no ads.
-      </p>
-      <div className="mt-8 flex flex-wrap items-center gap-3">
+      <PageTitle title={<>Your club isn&rsquo;t the only one reading upstream.</>} titleClassName="max-w-reading leading-tight sm:text-display">
+        <p className="serif mt-4 max-w-2xl text-subheading leading-snug sm:text-heading">
+          Join a network of book clubs, led by parents, keeping their families reading in a post-literate age. See what other clubs
+          read, how they rated it, and the questions it raised. Bring your club&rsquo;s history with you. Free forever, no ads.
+        </p>
+      </PageTitle>
+      <div className="flex flex-wrap items-center gap-3">
         <Link href="/start?existing=1" className="btn-primary">Bring your club</Link>
         <Link href="/clubs" className="btn-secondary">See what clubs are reading</Link>
       </div>

@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { shareMeta } from "@/lib/share";
 import { SITE } from "@/lib/site";
 import { Mark } from "@/components/Mark";
+import { PageTitle } from "@/components/PageTitle";
 
 export const metadata: Metadata = shareMeta({
   path: "/about",
@@ -14,10 +15,11 @@ export default function About() {
   return (
     <div className="page page-reading py-12">
       <Mark size={64} />
-      <h1 className="mt-4 text-title">About Read Upstream</h1>
-      <p className="serif mt-6 text-heading leading-snug">{SITE.vision}</p>
+      <PageTitle title="About Read Upstream" className="mt-4">
+        <p className="serif mt-6 text-heading leading-snug">{SITE.vision}</p>
+      </PageTitle>
 
-      <h2 className="mt-10 text-heading">Our mission</h2>
+      <h2 className="text-heading">Our mission</h2>
       <p className="mt-2 text-lg">{SITE.mission}</p>
 
       <h2 className="mt-10 text-heading">Who runs it</h2>

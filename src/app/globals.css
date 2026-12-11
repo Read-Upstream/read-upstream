@@ -130,6 +130,15 @@ select.field {
   & > * { max-width: var(--container-reading); }
 }
 
+/* A page's title block: what <PageTitle> draws (src/components/PageTitle.tsx). The gap under it to the first row of
+   controls or content is the space.title token on every page, so whatever comes next drops its own top margin
+   (Jordan, 11 Dec: the gap under "Book lists" and under "Books for book clubs" must be the same). No eyebrow above
+   a page title, ever. */
+@utility page-title {
+  margin-bottom: var(--spacing-title);
+  & + * { margin-top: 0 !important; }
+}
+
 /* Buttons. Use on <button> or <a>. One primary per view. */
 @utility btn {
   @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-md px-5 font-semibold no-underline transition-colors disabled:cursor-not-allowed disabled:opacity-60 aria-disabled:pointer-events-none aria-disabled:opacity-40;

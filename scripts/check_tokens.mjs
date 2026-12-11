@@ -7,6 +7,7 @@
 //  - one-off versions of the shared patterns on /design-system#standards: a text size on a <Cover>, a
 //    hand-made small ghost button, a clickable or choosable card built by hand, a <details> that isn't a
 //    .disclosure, and force-dynamic on a page that every visitor sees the same way
+//  - a page title drawn by hand (<h1>) instead of <PageTitle>, or an eyebrow right above a page title
 //  - a placeholder that could pass for a real answer, or a field prefilled with one (/design-system#placeholders)
 // Exempt a line with a `token-exempt` comment that says why.
 import { readFileSync, readdirSync, statSync } from "node:fs";
@@ -33,7 +34,10 @@ const checks = [
   [/className="card\b[^"]*hover:border/, "clickable card: use `card-link`"],
   [/className="card\b[^"]*has-\[:checked\]:ring/, "card you choose: use `option-card`"],
   [/^\s*<details(?![^>]*\bdisclosure\b)/, "show-more: use <details className=\"disclosure\"> with the label in <summary>"],
+  [/<h1\b/, "page title: use <PageTitle> from @/components/PageTitle, so the gap to the first row of controls is the same on every page (Jordan, 11 Dec)"],
 ];
+/** Files allowed to draw an <h1> themselves: the component, and share images (not pages). */
+const H1_OK = (f) => f === "src/components/PageTitle.tsx" || /opengraph-image\.tsx$|\/og\.tsx$/.test(f);
 
 /** Pages that show each person their own things (or sign them in) and so must render per request. Every other
  *  page is the same for everyone: cache it (`export const revalidate = 60`), never force-dynamic. */
@@ -90,8 +94,15 @@ const files = [];
 let bad = 0;
 for (const f of files) {
   if (ALLOW.has(f) || SKIP_DIRS.test(f) || f.endsWith(".json")) continue;
-  readFileSync(f, "utf8").split("\n").forEach((line, i) => {
+  const lines = readFileSync(f, "utf8").split("\n");
+  lines.forEach((line, i) => {
     if (line.includes("token-exempt")) return;
+    // No eyebrow above a page title (Jordan, 11 Dec): say it under the title, in PageTitle's lead or children.
+    if (f.endsWith(".tsx") && /className="eyebrow\b/.test(line) && /<PageTitle\b|<h1\b/.test(lines[i + 1] ?? "")) {
+      console.error(`${f}:${i + 1}: eyebrow above a page title: drop it, or say it under the title (PageTitle lead or children)\n    ${line.trim().slice(0, 140)}`);
+      bad++;
+      return;
+    }
     if (/export const dynamic = "force-dynamic"/.test(line) && f.endsWith("/page.tsx") && !PER_PERSON_PAGES.has(f)) {
       console.error(`${f}:${i + 1}: a page everyone sees the same way is cached: use \`export const revalidate = 60\`, not force-dynamic\n    ${line.trim()}`);
       bad++;
@@ -107,6 +118,7 @@ for (const f of files) {
     }
     for (const [re, why] of checks) {
       if (re.source.includes("<details") && DETAILS_OK.has(f)) continue;
+      if (re.source.includes("<h1") && (H1_OK(f) || !f.endsWith(".tsx"))) continue;
       if (re.test(line)) {
         console.error(`${f}:${i + 1}: ${why}\n    ${line.trim().slice(0, 140)}`);
         bad++;

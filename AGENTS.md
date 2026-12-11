@@ -22,3 +22,4 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 - **Fish bullets.** Bulleted lists use `list-fish`, never hyphens, dashes or `list-disc` (lint fails on them).
 - **Book rows.** Every horizontal row of book covers is `BookCarousel`, full device width (the default `bleed`), with covers bottom-aligned so the text under them lines up.
 - **One page width.** Every page's outer box is `page` (see /design-system).
+- **One page title.** Every page's title is `<PageTitle>` (`src/components/PageTitle.tsx`), with its breadcrumbs, lead and main action. The gap under it to the first row of controls is the `space.title` token on every page, so don't add a top margin to what follows. Never put an eyebrow above a page title (Jordan, 11 Dec); lint fails on a hand-made `<h1>` and on an eyebrow right above one.

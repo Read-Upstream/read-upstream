@@ -15,6 +15,7 @@ import { FishBullet } from "@/components/ClubIcons";
 import { IconFriends, IconInvite, IconOpenBook, IconPhone } from "@/components/Icons";
 import { daysUntil } from "@/lib/seasons";
 import { bookMarathon } from "@/lib/book-marathon";
+import { PageTitle } from "@/components/PageTitle";
 
 export const revalidate = 600;
 
@@ -66,13 +67,15 @@ export default async function MarathonsPage() {
   const now = new Date();
   return (
     <div className="page py-10">
-      <p className="eyebrow">Read-a-thons</p>
-      <h1 className="mt-2 max-w-reading text-title">Read a whole book aloud, together</h1>
-      <p className="mt-4 max-w-2xl text-lg">
-        One book, cover to cover, in a day or a weekend. One voice at a time, and everyone reads. The{" "}
-        <Link href="/lists" className="link">book lists</Link> help you choose; a read-a-thon is how you read one together.
-      </p>
-      <div className="mt-6 flex flex-wrap gap-3">
+      <PageTitle
+        title="Read a whole book aloud, together"
+        titleClassName="max-w-reading"
+        lead={<>
+          One book, cover to cover, in a day or a weekend. One voice at a time, and everyone reads. The{" "}
+          <Link href="/lists" className="link">book lists</Link> help you choose; a read-a-thon is how you read one together.
+        </>}
+      />
+      <div className="flex flex-wrap gap-3">
         <Link href="/read-a-thons/invite" className="btn-primary">Plan one and invite people</Link>
         <a href="#playbook" className="btn-secondary">How to run one</a>
       </div>

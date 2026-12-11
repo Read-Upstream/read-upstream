@@ -1,4 +1,4 @@
-import { Breadcrumbs, clubRoot, meetingCrumb } from "@/components/Breadcrumbs";
+import { clubRoot, meetingCrumb } from "@/components/Breadcrumbs";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getChapter } from "@/lib/db";
@@ -13,6 +13,7 @@ import { SITE } from "@/lib/site";
 import { MeetingHeader } from "@/components/MeetingCard";
 import { OrganizerGate } from "../../../organize/OrganizerGate";
 import { CancelForm } from "./CancelForm";
+import { PageTitle } from "@/components/PageTitle";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Cancel a meeting", robots: { index: false, follow: false }, referrer: "no-referrer" };
@@ -33,9 +34,9 @@ export default async function CancelMeetingPage({ params, searchParams }: PagePr
   if ("error" in plan) {
     return (
       <div className="page py-10">
-        <Breadcrumbs items={[clubRoot(true, slug), { label: c.name, href: `/c/${slug}` }, { label: `No. ${n}`, href: back }, { label: "Cancel" }]} />
-        <h1 className="mt-4 text-heading">Cancel a meeting</h1>
-        <p className="mt-3">{plan.error}</p>
+        <PageTitle crumbs={[clubRoot(true, slug), { label: c.name, href: `/c/${slug}` }, { label: `No. ${n}`, href: back }, { label: "Cancel" }]} title="Cancel a meeting">
+          <p className="mt-3">{plan.error}</p>
+        </PageTitle>
       </div>
     );
   }
@@ -56,9 +57,8 @@ export default async function CancelMeetingPage({ params, searchParams }: PagePr
 
   return (
     <div className="page py-10">
-      <Breadcrumbs items={[clubRoot(true, slug), { label: c.name, href: `/c/${slug}` }, meetingCrumb(slug, m), { label: "Cancel" }]} />
-      <h1 className="mt-4 text-title">Cancel this meeting</h1>
-      <div className="card mt-6 p-5">
+      <PageTitle crumbs={[clubRoot(true, slug), { label: c.name, href: `/c/${slug}` }, meetingCrumb(slug, m), { label: "Cancel" }]} title="Cancel this meeting" />
+      <div className="card p-5">
         <MeetingHeader m={m} time={time} tz={c.virtual ? c.time_zone : null} />
       </div>
       <CancelForm

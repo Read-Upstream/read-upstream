@@ -4,7 +4,7 @@ import { Cover } from "@/components/Cover";
 import { bookById, bookHref } from "@/lib/books";
 import { MARATHONS } from "@/lib/marathons";
 import { creditedCovers } from "@/lib/covers";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageTitle } from "@/components/PageTitle";
 
 export const metadata: Metadata = {
   title: "Cover picture credits",
@@ -20,13 +20,16 @@ export default function CoverCreditsPage() {
   });
   return (
     <div className="page page-reading py-10">
-      <Breadcrumbs items={[{ label: "Books", href: "/books" }, { label: "Cover picture credits" }]} />
-      <h1 className="mt-2 serif text-title">Cover picture credits</h1>
-      <p className="mt-3 text-lg">
-        Most covers come from Open Library, Google Books, the Internet Archive and the Library of Congress. When none of
-        them has one, we use a public-domain or openly licensed picture of the book or its subject from Wikimedia Commons.
-        These are those pictures and their credits.
-      </p>
+      <PageTitle
+        crumbs={[{ label: "Books", href: "/books" }, { label: "Cover picture credits" }]}
+        title="Cover picture credits"
+        titleClassName="serif"
+        lead={<>
+          Most covers come from Open Library, Google Books, the Internet Archive and the Library of Congress. When none of
+          them has one, we use a public-domain or openly licensed picture of the book or its subject from Wikimedia Commons.
+          These are those pictures and their credits.
+        </>}
+      />
       {rows.length === 0 ? (
         <p className="mt-8 text-fg-muted">None yet.</p>
       ) : (

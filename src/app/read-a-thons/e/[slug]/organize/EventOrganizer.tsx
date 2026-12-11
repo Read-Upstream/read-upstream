@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Breadcrumbs, eventsRoot } from "@/components/Breadcrumbs";
+import { eventsRoot } from "@/components/Breadcrumbs";
 import { useEffect, useMemo, useState, useSyncExternalStore, useTransition } from "react";
 import QRCode from "qrcode";
 import { useRouter } from "next/navigation";
@@ -13,6 +13,7 @@ import { Fact, SavedFacts } from "@/components/Saved";
 import type { OrganizerEvent } from "@/lib/marathon-events";
 import { HELPS, chaperonesStillNeeded, dateLabel, eventTitle, type Response } from "@/lib/marathon-event-types";
 import { QR_COLORS } from "@/design/brand";
+import { PageTitle } from "@/components/PageTitle";
 
 function going(r: Response, date: string | null) {
   if (!date) return true;
@@ -104,10 +105,12 @@ export function EventOrganizer({
   if (editing)
     return (
       <div className="page py-10">
-        <Breadcrumbs items={[eventsRoot, { label: eventTitle(bookTitle), href: `/read-a-thons/e/${slug}` }, { label: "Edit the invite" }]} />
-        <button type="button" className="link mt-3 text-sm" onClick={() => setEditing(false)}>Back to organizer tools</button>
-        <h1 className="mt-3 text-title">Edit the invite</h1>
-        <div className="mt-6">
+        <PageTitle
+          crumbs={[eventsRoot, { label: eventTitle(bookTitle), href: `/read-a-thons/e/${slug}` }, { label: "Edit the invite" }]}
+          title="Edit the invite"
+          action={<button type="button" className="btn-quiet btn-sm" onClick={() => setEditing(false)}>Back to organizer tools</button>}
+        />
+        <div>
           <EventForm
             edit={{ slug, orgKey, details: d, priv: ev.priv, visibility: ev.visibility, finalDate: ev.finalDate }}
             covers={covers}
@@ -123,10 +126,13 @@ export function EventOrganizer({
 
   return (
     <div className="@container page py-10">
-      <Breadcrumbs items={[eventsRoot, { label: eventTitle(bookTitle), href: `/read-a-thons/e/${slug}` }, { label: "Organizer tools" }]} className="mb-6" />
-      <p className="eyebrow">Read-a-thon organizer · private</p>
-      <h1 className="mt-2 text-title">{eventTitle(bookTitle)}</h1>
-      <div className="mt-4 flex flex-wrap gap-3">
+      <PageTitle
+        crumbs={[eventsRoot, { label: eventTitle(bookTitle), href: `/read-a-thons/e/${slug}` }, { label: "Organizer tools" }]}
+        title={eventTitle(bookTitle)}
+      >
+        <p className="mt-1 text-fg-muted">Organizer tools. Only people with your organizer link see this page.</p>
+      </PageTitle>
+      <div className="flex flex-wrap gap-3">
         <button type="button" className="btn-secondary" onClick={() => setEditing(true)}>Edit the invite</button>
         <Link href={`/read-a-thons/e/${slug}`} className="btn-quiet">See the invite as families will</Link>
       </div>
