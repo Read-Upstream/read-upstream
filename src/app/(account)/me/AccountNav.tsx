@@ -1,21 +1,19 @@
 "use client";
 
 import { useEffect } from "react";
-import { SubNav } from "@/components/SubNav";
+import { useRouter } from "next/navigation";
 import { accountTabs } from "@/components/sections";
-import { rememberWho, WhoChip } from "@/components/Who";
+import { SubNav } from "@/components/SubNav";
+import { rememberWho } from "@/components/Who";
 
 /**
- * The My Account sub-menu, right under the header: who is signed in at the left, the tabs at the right (Organizer
- * only for organizers). Also on the pages of a club you're in and on read-a-thon invites when signed in (their
- * layouts). Its tabs are prefetched in full, so moving between them doesn't wait on the server (Jordan, 11 Dec).
+ * Marks a page as part of My Account (its own pages, a club you're in, a read-a-thon invite when signed in), and
+ * keeps the name and organizer flag the header's avatar and My Account dropdown read (Who) up to date.
  */
 export function AccountNav({ organizer, name }: { organizer: boolean; name: string }) {
-  // Keep the name and organizer flag the other sub-menus and the header read (Who) up to date.
+  const router = useRouter();
   useEffect(() => rememberWho({ name, organizer }), [name, organizer]);
-  return (
-    <SubNav section="account" label="My Account" tabs={accountTabs(organizer)} prefetch>
-      <WhoChip name={name} />
-    </SubNav>
-  );
+  // Every My Account tab, in full, so moving between them doesn't wait on the server (Jordan, 11 Dec).
+  useEffect(() => accountTabs(organizer).forEach((t) => router.prefetch(t.href)), [organizer, router]);
+  return <SubNav section="account" />;
 }

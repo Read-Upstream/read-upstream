@@ -3,6 +3,7 @@ import { clubEmailsOn } from "@/lib/club-email";
 import { emailOn } from "@/lib/email";
 import { remindersOn } from "@/lib/members";
 import { HomeScreenSteps } from "@/components/HomeScreenSteps";
+import { ThemeToggle } from "@/components/ThemeToggle";
 import { AccountSettings } from "../AccountSettings";
 import { ConnectedApps } from "../ConnectedApps";
 import { RemindersToggle } from "../RemindersToggle";
@@ -12,7 +13,7 @@ import { requireAccount } from "../account";
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Settings · My Account", robots: { index: false } };
 
-/** My Account › Settings: Your account, Connected apps, then Put Read Upstream on your home screen (Jordan, 11 Dec). */
+/** My Account › Settings: Your account, Appearance (light or dark), Connected apps, then Put Read Upstream on your home screen (Jordan, 11 Dec). */
 export default async function SettingsTab({ searchParams }: PageProps<"/me/settings">) {
   const { me, clubs } = await requireAccount("/me/settings");
   const { error } = await searchParams;
@@ -37,6 +38,14 @@ export default async function SettingsTab({ searchParams }: PageProps<"/me/setti
           ) : null
         }
       />
+      {/* Light and dark moved here from the header, where your initials now sit (Jordan, 11 Dec). */}
+      <section className="mt-10" aria-labelledby="appearance">
+        <h2 id="appearance" className="text-heading">Appearance</h2>
+        <div className="card mt-3 flex flex-wrap items-center justify-between gap-3 p-5">
+          <p className="text-fg-muted">Light or dark. Remembered on this device.</p>
+          <ThemeToggle label className="btn-secondary btn-sm" />
+        </div>
+      </section>
       <ConnectedApps personId={me.id} error={typeof error === "string" ? error : undefined} />
       <div className="mt-10">
         <HomeScreenSteps />

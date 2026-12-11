@@ -18,8 +18,8 @@ function subscribe(cb: () => void) {
   };
 }
 
-/** Switches between light and dark; the choice is remembered on this device. The header's is an icon button; the
- *  phone menu's (MobileMenu) is `label`led with words. */
+/** Switches between light and dark; the choice is remembered on this device. On My Account › Settings, `label`led
+ *  with words (it left the header for your initials; Jordan, 11 Dec). */
 export function ThemeToggle({ className = "", label = false }: { className?: string; label?: boolean }) {
   const theme = useSyncExternalStore<Theme | null>(
     subscribe,
