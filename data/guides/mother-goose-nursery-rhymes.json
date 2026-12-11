@@ -1,0 +1,39 @@
+{
+ "summary": "Scott Gustafson's large collection gathers dozens of classic nursery rhymes, such as 'Hey Diddle Diddle', 'Little Bo Peep' and 'Old Mother Hubbard', each with a richly detailed oil painting.",
+ "whyNow": "It is a beautiful treasury of rhymes to share from babyhood.",
+ "setting": [
+  "The nursery",
+  "Traditional rhymes in a modern illustrated edition"
+ ],
+ "themes": [
+  "Rhymes",
+  "Play",
+  "Tradition",
+  "Imagination"
+ ],
+ "kids": {
+  "ages": "Aloud from 0",
+  "short": "0 and up",
+  "mode": "Read a few rhymes each night.",
+  "notes": [
+   "A few old rhymes are violent."
+  ]
+ },
+ "open": [
+  "Which rhyme is your favorite?",
+  "What did you notice in the paintings?"
+ ],
+ "big": [
+  "Why do rhymes last for centuries?",
+  "What stories do the pictures tell?",
+  "Which rhymes are silly?",
+  "Which rhyme would you act out?"
+ ],
+ "home": [
+  "Which rhymes did your parents say to you?",
+  "How do you share rhymes with little ones?"
+ ],
+ "last": [
+  "Learn a new rhyme and say it together."
+ ]
+}

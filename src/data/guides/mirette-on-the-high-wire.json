@@ -1,0 +1,82 @@
+{
+ "slug": "mirette-on-the-high-wire",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Emily Arnold McCully's picture book is set in a Paris boarding house in the 1890s. Mirette, the owner's daughter, wants to learn tightrope walking from a guest, the great Bellini, who has lost his nerve. When Bellini freezes on a wire high over the city, Mirette steps out to help him.",
+ "whyNow": "It is a lovely story about courage, fear and friendship.",
+ "setting": {
+  "place": "Paris",
+  "time": "The 1890s; published 1992"
+ },
+ "themes": [
+  "Courage",
+  "Fear",
+  "Friendship",
+  "Practice"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Walk a line on the floor together after reading.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Would you walk the high wire?",
+    "How did Mirette help Bellini?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Bellini stop walking?",
+    "How does Mirette practice?",
+    "What happens on the wire?",
+    "Who is braver?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has a child helped you be brave?",
+    "How do you help kids face fear?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Practice walking on a line or a curb."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Mirette on the High Wire (editions)",
+   "url": "https://openlibrary.org/works/OL69363W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Mirette on the High Wire (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1938094",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1993"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "the-mitten",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jan Brett retells a Ukrainian folktale. Nicki loses a white mitten that his grandmother knitted, and one by one, animals squeeze inside it to keep warm: a mole, a rabbit, a hedgehog, an owl, a badger, a fox, a bear and finally a tiny mouse, who makes the bear sneeze.",
+ "whyNow": "It is a cozy winter read-aloud with beautiful borders.",
+ "setting": {
+  "place": "A snowy Ukrainian forest",
+  "time": "A folktale; published 1989"
+ },
+ "themes": [
+  "Sharing",
+  "Winter",
+  "Animals",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Look at the side borders to guess who's coming next.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which animal was the funniest?",
+    "What happened when the bear sneezed?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Baba knit white mittens?",
+    "How do all the animals fit?",
+    "What do the borders show?",
+    "What did Baba notice?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did your grandparents make for you?",
+    "How do you share space?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Act it out with a blanket as the mitten."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Mitten (editions)",
+   "url": "https://openlibrary.org/works/OL13933W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

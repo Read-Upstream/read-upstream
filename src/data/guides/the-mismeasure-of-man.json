@@ -1,0 +1,88 @@
+{
+ "slug": "the-mismeasure-of-man",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Stephen Jay Gould, a Harvard paleontologist, criticizes the history of attempts to rank human groups by intelligence, from measuring skulls in the 1800s to IQ tests in the 1900s. He argues that bias shaped the results and that intelligence can't be captured in a single number.",
+ "whyNow": "It is a famous, controversial critique of science and race. A club can weigh it against its critics.",
+ "setting": {
+  "place": "The history of science",
+  "time": "Published 1981; revised 1996"
+ },
+ "themes": [
+  "Science",
+  "Bias",
+  "Intelligence",
+  "Race"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "For adults and older teens.",
+  "notes": [
+   "Discussion of racist science."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did Gould persuade you?",
+    "What do his critics say?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did bias shape skull measurements?",
+    "What is reification?",
+    "What is wrong with a single IQ number?",
+    "How did The Bell Curve debate revive it?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do we judge intelligence?",
+    "How do you teach kids to spot bias?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read a critique of Gould alongside him."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Mismeasure of Man (editions)",
+   "url": "https://openlibrary.org/works/OL473565W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Mismeasure of Man (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1473730",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The mismeasure of man /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.31822026111302",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "National Book Critics Circle Award for General Nonfiction, 1981"
+ ]
+}

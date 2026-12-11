@@ -1,0 +1,68 @@
+{
+ "slug": "mother-goose-nursery-rhymes",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Scott Gustafson's large collection gathers dozens of classic nursery rhymes, such as 'Hey Diddle Diddle', 'Little Bo Peep' and 'Old Mother Hubbard', each with a richly detailed oil painting.",
+ "whyNow": "It is a beautiful treasury of rhymes to share from babyhood.",
+ "setting": {
+  "place": "The nursery",
+  "time": "Traditional rhymes in a modern illustrated edition"
+ },
+ "themes": [
+  "Rhymes",
+  "Play",
+  "Tradition",
+  "Imagination"
+ ],
+ "kids": {
+  "ages": "Aloud from 0",
+  "short": "0 and up",
+  "mode": "Read a few rhymes each night.",
+  "notes": [
+   "A few old rhymes are violent."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which rhyme is your favorite?",
+    "What did you notice in the paintings?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do rhymes last for centuries?",
+    "What stories do the pictures tell?",
+    "Which rhymes are silly?",
+    "Which rhyme would you act out?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which rhymes did your parents say to you?",
+    "How do you share rhymes with little ones?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn a new rhyme and say it together."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

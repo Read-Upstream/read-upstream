@@ -1,0 +1,80 @@
+{
+ "slug": "more-happy-than-not",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Adam Silvera's novel follows Aaron Soto, a sixteen-year-old in the Bronx still reeling from his father's suicide and his own suicide attempt. When he falls for a new friend, Thomas, and his feelings bring trouble, he considers a procedure at the Leteo Institute that can erase memories.",
+ "whyNow": "It is a powerful novel about identity, grief and memory.",
+ "setting": {
+  "place": "The Bronx, New York",
+  "time": "The near present; published 2015"
+ },
+ "themes": [
+  "Identity",
+  "Memory",
+  "Grief",
+  "Love",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it alongside your teen.",
+  "notes": [
+   "Suicide, a violent attack, homophobia and language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Would you erase a painful memory?",
+    "What did the twist do to you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the Leteo procedure promise?",
+    "Why does Aaron want to forget?",
+    "How do his friends react?",
+    "What does the title mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help a teen who is struggling?",
+    "What memories make you who you are?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write about a memory you'd never give up."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "More Happy Than Not (editions)",
+   "url": "https://openlibrary.org/works/OL20004466W",
+   "by": "Open Library"
+  },
+  {
+   "label": "More Happy Than Not (facts)",
+   "url": "https://www.wikidata.org/wiki/Q134366293",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

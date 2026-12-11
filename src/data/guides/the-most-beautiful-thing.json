@@ -1,0 +1,69 @@
+{
+ "slug": "the-most-beautiful-thing",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Kao Kalia Yang's picture book, illustrated by Khoa Le, is based on her own childhood in a Hmong refugee family in Minnesota. When young Kalia wishes for braces and new things her family can't afford, her grandmother, who has only one tooth, helps her see what is truly beautiful.",
+ "whyNow": "It is a tender story about family, poverty and gratitude.",
+ "setting": {
+  "place": "Minnesota",
+  "time": "The 1980s; published 2020"
+ },
+ "themes": [
+  "Family",
+  "Gratitude",
+  "Grandparents",
+  "Refugees",
+  "Beauty"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Talk about what is most beautiful in your family.",
+  "notes": [
+   "Poverty and the grandmother's hard past."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is the most beautiful thing?",
+    "What did Grandma teach Kalia?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Kalia want braces?",
+    "How did Grandma lose her teeth?",
+    "What does Grandma's smile mean?",
+    "What does Kalia learn?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does your family have that money can't buy?",
+    "What did your grandparents teach you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Ask a grandparent about their childhood."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
