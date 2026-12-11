@@ -1,0 +1,85 @@
+{
+ "slug": "peter-pan",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "J.M. Barrie's story follows Peter Pan, the boy who won't grow up. He flies with the fairy Tinker Bell into the London nursery of Wendy, John and Michael Darling and takes them to Neverland, where they meet the Lost Boys, mermaids and the pirate Captain Hook.",
+ "whyNow": "It is a timeless story about childhood and growing up. A family can talk about why Peter won't grow up.",
+ "setting": {
+  "place": "London and Neverland",
+  "time": "The early 1900s; play 1904, novel 1911"
+ },
+ "themes": [
+  "Childhood",
+  "Growing up",
+  "Adventure",
+  "Imagination"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 6",
+  "short": "6 and up",
+  "mode": "Read it aloud; talk about the dated portrayal of Native people.",
+  "notes": [
+   "Fights with pirates and dated portrayals of Native Americans."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Would you go to Neverland?",
+    "Why did Wendy go home?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why won't Peter grow up?",
+    "What does Wendy want?",
+    "Who is Captain Hook afraid of?",
+    "What is sad about Peter?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you miss about being a kid?",
+    "How do you help kids grow up well?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw your own Neverland."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Peter Pan (editions)",
+   "url": "https://openlibrary.org/works/OL4126195W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Peter Pan (facts)",
+   "url": "https://www.wikidata.org/wiki/Q19032697",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Peter Pan, ebook #16",
+   "url": "https://www.gutenberg.org/ebooks/16",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "pastoralia",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "George Saunders's short stories include the title novella, about a man who works in a theme park as a caveman in a fake cave, and stories of struggling people in strange, slightly broken versions of America, told with dark humor and tenderness.",
+ "whyNow": "It is a funny and sad collection. A club can read one story per meeting.",
+ "setting": {
+  "place": "A strange America",
+  "time": "The present; published 2000"
+ },
+ "themes": [
+  "Work",
+  "Dignity",
+  "Kindness",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for older teens.",
+  "notes": [
+   "Language, violence and a ghost."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which story stayed with you?",
+    "What did you think of the cave job?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the caveman keep his job?",
+    "How does Saunders use humor?",
+    "What do his characters want?",
+    "Where is the kindness?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What jobs have you hated?",
+    "How do you keep dignity at work?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a story about a strange job."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Pastoralia (editions)",
+   "url": "https://openlibrary.org/works/OL549672W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Pastoralia (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7143062",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Pastoralia : stories /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015048578085",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

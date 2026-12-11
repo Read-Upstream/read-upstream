@@ -1,0 +1,79 @@
+{
+ "slug": "the-paper-bag-princess",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Robert Munsch's picture book, illustrated by Michael Martchenko, follows Princess Elizabeth, whose castle and clothes are burned by a dragon, who carries off Prince Ronald. Wearing only a paper bag, she outsmarts the dragon to rescue Ronald, who complains that she looks a mess.",
+ "whyNow": "It is a funny twist on the fairy tale about cleverness and self-respect.",
+ "setting": {
+  "place": "A castle and a dragon's cave",
+  "time": "Published 1980"
+ },
+ "themes": [
+  "Cleverness",
+  "Courage",
+  "Self-respect",
+  "Fairy tales"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Talk about what the princess decides at the end.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Elizabeth trick the dragon?",
+    "Was she right about Ronald?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Elizabeth wear a paper bag?",
+    "How does she use her wits?",
+    "What does Ronald care about?",
+    "Why doesn't she marry him?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach kids self-respect?",
+    "What makes someone worth marrying?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw your own paper bag outfit."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Paper Bag Princess (editions)",
+   "url": "https://openlibrary.org/works/OL88684W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Paper Bag Princess (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7756015",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

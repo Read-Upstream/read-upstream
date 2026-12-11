@@ -1,0 +1,68 @@
+{
+ "slug": "packs-strength-in-numbers",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Hannah Salyer's picture book shows animals that live and work in groups: wolves in packs, bees in hives, fish in schools, elephants in herds and more. Each spread explains how they help each other, and ends by showing that people are stronger together too.",
+ "whyNow": "It is a beautiful nonfiction book about cooperation in nature.",
+ "setting": {
+  "place": "Habitats around the world",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Cooperation",
+  "Animals",
+  "Nature",
+  "Community"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Learn one fact about each group.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which animal group did you like best?",
+    "How are people like a pack?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do wolves work together?",
+    "Why do fish swim in schools?",
+    "What does a herd do for elephants?",
+    "How are we stronger together?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What is your family's pack?",
+    "How do you teach kids to cooperate?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Do a family chore together as a team."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

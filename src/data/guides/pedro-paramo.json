@@ -1,0 +1,86 @@
+{
+ "slug": "pedro-paramo",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Juan Rulfo's short novel follows Juan Preciado, who goes to the town of Comala to find his father, Pedro Páramo, as his mother asked before she died. He finds a ghost town full of murmuring voices of the dead, who tell the story of Pedro, a ruthless landowner, and the woman he loved.",
+ "whyNow": "It is a haunting masterpiece that inspired García Márquez. A club can talk about power, love and death.",
+ "setting": {
+  "place": "Comala, Mexico",
+  "time": "The early 1900s; published 1955"
+ },
+ "themes": [
+  "Death",
+  "Power",
+  "Love",
+  "Memory",
+  "Guilt"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for older readers; it is short but tricky.",
+  "notes": [
+   "Violence, incest and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "When did you realize the characters were dead?",
+    "What did you think of Pedro?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Juan go to Comala?",
+    "How did Pedro gain power?",
+    "What does Susana mean to him?",
+    "Why is the town dead?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you know about your parents' pasts?",
+    "How does a powerful person hurt a town?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw a map of Comala."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Pedro Páramo (editions)",
+   "url": "https://openlibrary.org/works/OL1731119W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Pedro Páramo (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1427966",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Pedro Páramo /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015049704359",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

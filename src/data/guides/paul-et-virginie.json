@@ -1,0 +1,86 @@
+{
+ "slug": "paul-et-virginie",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jacques-Henri Bernardin de Saint-Pierre's short novel tells of Paul and Virginie, two children raised by their mothers on the island of Mauritius, in natural innocence. They grow up and fall in love, but Virginie is sent to France to be educated, and on her return, her ship is wrecked within sight of shore.",
+ "whyNow": "It was a huge best seller and a classic of sentimental literature. A club can talk about innocence and society.",
+ "setting": {
+  "place": "Mauritius and France",
+  "time": "The 1700s; published 1788"
+ },
+ "themes": [
+  "Innocence",
+  "Nature",
+  "Love",
+  "Society",
+  "Loss"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read it with older kids.",
+  "notes": [
+   "Slavery is part of the setting; Virginie drowns."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did Virginie go to France?",
+    "Was the ending too sad?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does nature shape the children?",
+    "What does society do to them?",
+    "Why does Virginie refuse to undress to swim?",
+    "How is slavery shown?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What innocence do you want to protect?",
+    "How do you talk with kids about loss?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up Mauritius on a map."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Paul et Virginie (editions)",
+   "url": "https://openlibrary.org/works/OL8470737W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Paul et Virginie (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2293012",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Paul and Virginia from the French of J.B.H. de Saint Pierre, ebook #10859",
+   "url": "https://www.gutenberg.org/ebooks/10859",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

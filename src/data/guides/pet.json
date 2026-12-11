@@ -1,0 +1,80 @@
+{
+ "slug": "pet",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Akwaeke Emezi's novel is set in Lucille, a city that believes it has rid itself of all monsters. Jam, a Black transgender girl who doesn't always speak aloud, meets Pet, a creature who comes out of her mother's painting to hunt a monster, which may be hiding in her best friend's house.",
+ "whyNow": "It is a striking story about seeing evil that a community won't admit.",
+ "setting": {
+  "place": "Lucille, a city in a hopeful future",
+  "time": "The future; published 2019"
+ },
+ "themes": [
+  "Evil",
+  "Truth",
+  "Community",
+  "Courage",
+  "Identity"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read it alongside your teen; it deals with child abuse.",
+  "notes": [
+   "Child abuse is implied."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Pet?",
+    "Why didn't the adults see the monster?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Lucille think monsters are gone?",
+    "How does Jam find the courage to act?",
+    "What does Pet stand for?",
+    "How do we see hidden evil?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids speak up about harm?",
+    "Why do communities look away?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write about an angel or creature who protects."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Pet (editions)",
+   "url": "https://openlibrary.org/works/OL20150134W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Pet (facts)",
+   "url": "https://www.wikidata.org/wiki/Q104835665",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
