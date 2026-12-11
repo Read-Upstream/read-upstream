@@ -1,0 +1,86 @@
+{
+ "slug": "the-education-of-henry-adams",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Henry Adams, grandson and great-grandson of presidents, writes of himself in the third person, looking back on his life from Boston in the 1840s through the Civil War, Washington and Harvard to the turn of the century. He argues that his traditional education left him unprepared for a world transformed by science, technology and power, which he pictures as the dynamo.",
+ "whyNow": "It is a classic American autobiography about change and education. A club can talk about what prepares us for a changing world.",
+ "setting": {
+  "place": "Boston, Washington, London and Paris",
+  "time": "1838 to 1905; published 1907"
+ },
+ "themes": [
+  "Education",
+  "Change",
+  "Technology",
+  "Power",
+  "History"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "A demanding adult book.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why does Adams write about himself as 'he'?",
+    "What did you make of the dynamo and the Virgin?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Adams think his education failed?",
+    "What does the dynamo stand for?",
+    "How did the Civil War shape him?",
+    "Is his pessimism justified?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did your education leave out?",
+    "How do you prepare kids for a changing world?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would Adams make of AI?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Education of Henry Adams (editions)",
+   "url": "https://openlibrary.org/works/OL24220W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Education of Henry Adams (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7731604",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Education of Henry Adams, ebook #2044",
+   "url": "https://www.gutenberg.org/ebooks/2044",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

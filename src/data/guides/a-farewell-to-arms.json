@@ -1,0 +1,88 @@
+{
+ "slug": "a-farewell-to-arms",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ernest Hemingway's novel follows Frederic Henry, an American lieutenant in the ambulance corps of the Italian army in World War I, who falls in love with Catherine Barkley, an English nurse. After the disastrous retreat from Caporetto, he deserts and flees with her to Switzerland, where their happiness is cut short.",
+ "whyNow": "It is one of the great novels of World War I and of love. A club can talk about war, love and loss in Hemingway's spare style.",
+ "setting": {
+  "place": "Northern Italy and Switzerland",
+  "time": "1916 to 1918; published 1929"
+ },
+ "themes": [
+  "Love",
+  "War",
+  "Loss",
+  "Desertion",
+  "Fate"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "For older teens, ideally alongside school reading.",
+  "notes": [
+   "War violence.",
+   "A death in childbirth.",
+   "Sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Hemingway's style?",
+    "Did you believe in Frederic and Catherine's love?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Frederic desert?",
+    "What does the rain mean in the book?",
+    "How does the war change love?",
+    "What does the ending say?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has something you loved been taken away?",
+    "How do you talk with kids about loss?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is it a love story or a war story?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Farewell To Arms (editions)",
+   "url": "https://openlibrary.org/works/OL63072W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Farewell To Arms (facts)",
+   "url": "https://www.wikidata.org/wiki/Q235795",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A farewell to arms, ebook #75201",
+   "url": "https://www.gutenberg.org/ebooks/75201",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

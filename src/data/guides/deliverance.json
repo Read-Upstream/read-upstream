@@ -1,0 +1,86 @@
+{
+ "slug": "deliverance",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "James Dickey's novel follows four Atlanta suburban men who take a canoe trip down a wild river in north Georgia before it is dammed. A brutal encounter with two mountain men turns the trip into a fight for survival, and the narrator, Ed Gentry, must do things he never imagined.",
+ "whyNow": "It is a tense, violent novel about masculinity, civilization and nature. A club of adults can talk about what we would do when tested.",
+ "setting": {
+  "place": "The Cahulawassee River in north Georgia",
+  "time": "The early 1970s; published 1970"
+ },
+ "themes": [
+  "Survival",
+  "Masculinity",
+  "Nature",
+  "Violence",
+  "Guilt"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "A rape and killings."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Had you seen the film?",
+    "Which of the four men did you identify with?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do the men go on the trip?",
+    "How does Ed change?",
+    "Were their choices after the attack right?",
+    "What does the river mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you been tested beyond what you expected?",
+    "How do you talk with sons about manhood?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What is Ed delivered from?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Deliverance (editions)",
+   "url": "https://openlibrary.org/works/OL14856962W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Deliverance (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3043384",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Deliverance /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015038911056",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

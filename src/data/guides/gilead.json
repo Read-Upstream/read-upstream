@@ -1,0 +1,80 @@
+{
+ "slug": "gilead",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Marilynne Robinson's novel is a long letter from John Ames, an elderly Congregationalist minister in the small town of Gilead, Iowa, in 1956, to his young son, whom he won't live to see grow up. He writes of his father and grandfather, both preachers, of grace and the beauty of ordinary life, and of his wary love for his namesake, the prodigal Jack Boughton.",
+ "whyNow": "It is a luminous, quiet novel about faith, fatherhood and forgiveness. A club of parents will find it deeply moving.",
+ "setting": {
+  "place": "Gilead, Iowa",
+  "time": "1956, with memories back to the Civil War; published 2004"
+ },
+ "themes": [
+  "Faith",
+  "Fathers and sons",
+  "Grace",
+  "Forgiveness",
+  "Mortality"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "A thoughtful older teen could read it with a parent.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What passage did you want to read aloud?",
+    "What did you think of Jack?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does John Ames want his son to know?",
+    "Why is forgiving Jack so hard for him?",
+    "How does Robinson write about grace?",
+    "What does the town of Gilead stand for?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you write in a letter to your child?",
+    "How do you pass faith on?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What is the balm in Gilead?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Gilead (editions)",
+   "url": "https://openlibrary.org/works/OL1875009W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Gilead (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5561577",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

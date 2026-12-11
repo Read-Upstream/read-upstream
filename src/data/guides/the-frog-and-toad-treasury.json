@@ -1,0 +1,68 @@
+{
+ "slug": "the-frog-and-toad-treasury",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Arnold Lobel's collection gathers his three early-reader books about Frog and Toad, best friends who share everyday adventures: losing a button, waiting for mail, flying a kite, eating too many cookies, and always showing how much they care for each other.",
+ "whyNow": "These are among the most loved early readers ever written, gentle and funny, and they teach friendship without preaching.",
+ "setting": {
+  "place": "Frog's and Toad's houses and the countryside",
+  "time": "Published 1970 to 1976"
+ },
+ "themes": [
+  "Friendship",
+  "Kindness",
+  "Patience",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Alone from 6; aloud from 3",
+  "short": "3 and up",
+  "mode": "Read aloud to little ones, then let them read it to you.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which story is your favorite?",
+    "Are you more like Frog or Toad?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Frog cheer up Toad?",
+    "Why can't they stop eating cookies?",
+    "What makes them good friends?",
+    "What does Toad learn about waiting?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who is your Frog or Toad?",
+    "How do you teach kids to be good friends?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a letter to a friend."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

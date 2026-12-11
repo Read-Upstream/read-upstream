@@ -1,0 +1,74 @@
+{
+ "slug": "the-day-the-crayons-quit",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Drew Daywalt's picture book, illustrated by Oliver Jeffers, tells of Duncan, who finds a stack of letters from his crayons. Red is overworked, Beige feels ignored, Black wants to color more than outlines, and Blue is worn down to a stub. Duncan has to find a way to make them all happy.",
+ "whyNow": "It is a very funny book about feelings and creativity, and kids love the crayons' complaints.",
+ "setting": {
+  "place": "Duncan's school desk",
+  "time": "Published 2013"
+ },
+ "themes": [
+  "Feelings",
+  "Creativity",
+  "Fairness",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "A great read-aloud; let kids do the crayon voices.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which crayon's letter was funniest?",
+    "What is your favorite color to use?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is each crayon upset?",
+    "How does Duncan solve the problem?",
+    "Is it fair to always use red for apples?",
+    "What would your crayons say?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who in your family feels overworked or overlooked?",
+    "How do you encourage creative risks?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a letter from your favorite crayon."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Day the Crayons Quit (editions)",
+   "url": "https://openlibrary.org/works/OL17104369W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

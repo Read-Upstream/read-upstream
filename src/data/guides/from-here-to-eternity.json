@@ -1,0 +1,87 @@
+{
+ "slug": "from-here-to-eternity",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "James Jones's novel follows soldiers at Schofield Barracks in Hawaii in 1941, especially Private Robert E. Lee Prewitt, a bugler and boxer who refuses to fight on his company's boxing team and is punished for it, and First Sergeant Milt Warden, who begins an affair with his captain's wife, in the months before Pearl Harbor.",
+ "whyNow": "It is a raw, powerful novel about the peacetime Army and individual integrity. A club can talk about conformity, honor and the cost of standing firm.",
+ "setting": {
+  "place": "Schofield Barracks and Honolulu, Hawaii",
+  "time": "1941; published 1951"
+ },
+ "themes": [
+  "Integrity",
+  "Conformity",
+  "Love",
+  "The Army",
+  "Honor"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "Brutal beatings in a stockade and a killing.",
+   "Sexual content and prostitution; strong language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Had you seen the film?",
+    "Which man did you admire more, Prewitt or Warden?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why won't Prewitt box?",
+    "What does the 'treatment' say about the Army?",
+    "How does Pearl Harbor change everything?",
+    "What does the title mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you stood firm when everyone pushed you to bend?",
+    "How do you teach kids integrity?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Was Prewitt right?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "From Here to Eternity (editions)",
+   "url": "https://openlibrary.org/works/OL3000715W",
+   "by": "Open Library"
+  },
+  {
+   "label": "From Here to Eternity (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2469771",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "From here to eternity.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005711711",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

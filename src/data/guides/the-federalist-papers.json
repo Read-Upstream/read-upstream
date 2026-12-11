@@ -1,0 +1,86 @@
+{
+ "slug": "the-federalist-papers",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Written in 1787 and 1788 by Alexander Hamilton, James Madison and John Jay under the pen name Publius, these 85 essays urged New Yorkers to ratify the new U.S. Constitution. They explain why the union needs a stronger national government, how separation of powers and checks and balances guard liberty, and how a large republic can control factions.",
+ "whyNow": "They remain the best guide to what the Constitution's framers intended. A club can read a few key essays, such as Nos. 10, 51 and 78, and talk about government today.",
+ "setting": {
+  "place": "New York and the new United States",
+  "time": "1787 to 1788"
+ },
+ "themes": [
+  "Self-government",
+  "Separation of powers",
+  "Liberty",
+  "Factions",
+  "Union"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read a few essays with an older teen studying government.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which essay did you read, and what struck you?",
+    "Did the framers' worries sound modern?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is Madison's answer to factions in No. 10?",
+    "Why does No. 51 say 'ambition must be made to counteract ambition'?",
+    "What does Hamilton say about the courts?",
+    "What would Publius say about our politics now?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach your kids about the Constitution?",
+    "Where do you see factions in your own community?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is the Constitution still working as designed?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Federalist Papers (editions)",
+   "url": "https://openlibrary.org/works/OL16688567W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Federalist Papers (facts)",
+   "url": "https://www.wikidata.org/wiki/Q858036",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Federalist Papers, ebook #1404",
+   "url": "https://www.gutenberg.org/ebooks/1404",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

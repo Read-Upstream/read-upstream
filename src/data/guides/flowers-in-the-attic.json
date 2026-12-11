@@ -1,0 +1,87 @@
+{
+ "slug": "flowers-in-the-attic",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "V. C. Andrews's gothic novel follows the four Dollanganger children, who after their father's death are taken by their mother to her wealthy parents' mansion in Virginia and locked in an attic, hidden from their cruel grandmother while their mother tries to win back her inheritance. The years pass, and they begin to suspect the worst.",
+ "whyNow": "It was a scandalous bestseller that many readers remember from their teens. A club of adults can talk about why it gripped a generation.",
+ "setting": {
+  "place": "Foxworth Hall, Virginia",
+  "time": "The 1950s; published 1979"
+ },
+ "themes": [
+  "Captivity",
+  "Family betrayal",
+  "Survival",
+  "Siblings",
+  "Abuse"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult book, despite its popularity with teens.",
+  "notes": [
+   "Incest between siblings.",
+   "Child abuse, poisoning and a death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you read this as a teen? How does it read now?",
+    "What kept you turning pages?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the mother betray her children?",
+    "What does the grandmother want?",
+    "How do the children keep hope?",
+    "Why was the book so popular with young readers?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which books did you read secretly as a teen?",
+    "How do you talk with teens about dark books?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is the book a thriller or a tragedy?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Flowers in the Attic (editions)",
+   "url": "https://openlibrary.org/works/OL134834W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Flowers in the Attic (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2567606",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Flowers in the attic /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000055901444",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
