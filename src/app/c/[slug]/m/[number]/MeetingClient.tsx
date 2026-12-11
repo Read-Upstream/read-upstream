@@ -349,27 +349,30 @@ function ReviewCard({ slug, number, myId, myName, clubName, reviews, shareLinks 
                   <ShareReview links={shareLinks} review={text.trim()} stars={stars} />
                 </div>
               )}
-              <fieldset className="mt-4">
-                <legend className="label">Who sees it</legend>
-                <div className="mt-2 flex flex-wrap gap-2">
-                  {SHOWN.map(([v, label]) => (
-                    <button key={v} type="button" className="chip" aria-pressed={shown === v} disabled={pending} onClick={() => { setShown(v); save(v); }}>
-                      {label}
-                    </button>
-                  ))}
-                </div>
-                <p className="mt-2 text-sm text-fg-muted">
-                  {shown === "members"
-                    ? "Only members of your club see it, with your name."
-                    : "It shows on this meeting's page and the book's page on Read Upstream. Members always see your name."}
-                </p>
-              </fieldset>
             </>
           ) : (
             <p className="flex items-center gap-2">
               {stars ? <Stars value={stars} size={16} label={`${stars} out of 5`} /> : <span className="text-fg-muted">Didn&rsquo;t finish</span>}
-              <span className="text-sm text-fg-muted">Add a sentence or two to share it with other clubs.</span>
+              <span className="text-sm text-fg-muted">Add a sentence or two to say why.</span>
             </p>
+          )}
+          {/* Stars alone show on the book's page too, so a stars-only take gets the same choice. */}
+          {(text.trim() || stars) && (
+            <fieldset className="mt-4">
+              <legend className="label">Who sees it</legend>
+              <div className="mt-2 flex flex-wrap gap-2">
+                {SHOWN.map(([v, label]) => (
+                  <button key={v} type="button" className="chip" aria-pressed={shown === v} disabled={pending} onClick={() => { setShown(v); save(v); }}>
+                    {label}
+                  </button>
+                ))}
+              </div>
+              <p className="mt-2 text-sm text-fg-muted">
+                {shown === "members"
+                  ? "Only members of your club see it, with your name."
+                  : "It shows on this meeting's page and the book's page on Read Upstream. Members always see your name."}
+              </p>
+            </fieldset>
           )}
           {error && <p role="alert" className="mt-2 font-semibold">{error}</p>}
           <div className="mt-4 flex items-center gap-3">
