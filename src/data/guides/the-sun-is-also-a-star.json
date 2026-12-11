@@ -1,0 +1,80 @@
+{
+ "slug": "the-sun-is-also-a-star",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Nicola Yoon's novel follows Natasha, a Jamaican-born girl who believes in science and is about to be deported from New York, and Daniel, a Korean American poet who believes in fate. They meet on Natasha's last day, and over twelve hours, Daniel tries to convince her that they belong together.",
+ "whyNow": "It is a romantic, thoughtful story about fate, family and immigration.",
+ "setting": {
+  "place": "New York City",
+  "time": "A single day in the present; published 2016"
+ },
+ "themes": [
+  "Love",
+  "Fate",
+  "Immigration",
+  "Family",
+  "Science"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "A good read for a teen who loves romance.",
+  "notes": [
+   "Mild language and kissing."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Do you believe in fate?",
+    "What did you think of the ending?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Natasha trust science?",
+    "What does Daniel's family want for him?",
+    "How do the side stories connect?",
+    "What does the title mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How did you meet your spouse?",
+    "What do you want for your kids' futures?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write about a day that changed your life."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Sun Is Also a Star (editions)",
+   "url": "https://openlibrary.org/works/OL18199565W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Sun Is Also a Star (facts)",
+   "url": "https://www.wikidata.org/wiki/Q57235477",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

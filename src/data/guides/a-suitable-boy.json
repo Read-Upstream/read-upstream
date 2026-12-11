@@ -1,0 +1,86 @@
+{
+ "slug": "a-suitable-boy",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Vikram Seth's very long novel is set in newly independent India in the early 1950s. Mrs. Rupa Mehra seeks a suitable husband for her younger daughter, Lata, who is drawn to three very different men. Around this story, four families face politics, religion, land reform and love.",
+ "whyNow": "It is a huge, warm, absorbing novel about family and a nation. A club can take it in parts.",
+ "setting": {
+  "place": "Brahmpur and other Indian cities",
+  "time": "1951 to 1952; published 1993"
+ },
+ "themes": [
+  "Marriage",
+  "Family",
+  "Religion",
+  "Politics",
+  "India"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "For patient older readers; it is over 1,300 pages.",
+  "notes": [
+   "Religious riots, violence and some sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which suitor would you have chosen?",
+    "Which family did you like?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What makes a boy suitable?",
+    "How does Lata decide?",
+    "How does politics shape the families?",
+    "What does the book show about Hindu-Muslim relations?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How did you choose your spouse?",
+    "How much should families influence marriage?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make a list of what makes someone suitable."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Suitable Boy (editions)",
+   "url": "https://openlibrary.org/works/OL11930W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Suitable Boy (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2918491",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A suitable boy /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000045778544",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

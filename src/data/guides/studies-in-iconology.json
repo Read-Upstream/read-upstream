@@ -1,0 +1,80 @@
+{
+ "slug": "studies-in-iconology",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Erwin Panofsky, a German-born art historian who taught at Princeton, explains how to read the meaning of images in Renaissance art. He sets out three levels, from what is shown to its story and its deeper cultural meaning, studying themes like Father Time and blind Cupid.",
+ "whyNow": "It is a founding work of how we interpret art. A club can practice reading a painting together.",
+ "setting": {
+  "place": "Renaissance Europe",
+  "time": "Published 1939"
+ },
+ "themes": [
+  "Art",
+  "Symbols",
+  "Meaning",
+  "The Renaissance"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults; it is scholarly.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What painting would you like to read now?",
+    "Which theme surprised you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are Panofsky's three levels?",
+    "Why is Cupid blind?",
+    "How did Father Time take his form?",
+    "Can art be over-read?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What symbols hang in your home?",
+    "How do you teach kids to look at art?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Pick a painting and describe all three levels."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Studies in Iconology (editions)",
+   "url": "https://openlibrary.org/works/OL1174512W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Studies in iconology; humanistic themes in the art of the renaissance,",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x002706025",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

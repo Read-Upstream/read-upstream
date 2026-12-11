@@ -1,0 +1,86 @@
+{
+ "slug": "a-study-of-history",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Arnold J. Toynbee's twelve-volume work compares about two dozen civilizations across history. He argues that civilizations rise by responding creatively to challenges, led by a creative minority, and decline when that minority stops creating and rules by force, not through outside attack.",
+ "whyNow": "It is a vast, ambitious theory of history that was once hugely influential. A club can read the abridgement.",
+ "setting": {
+  "place": "Civilizations across world history",
+  "time": "Published 1934 to 1961"
+ },
+ "themes": [
+  "History",
+  "Civilization",
+  "Challenge",
+  "Decline",
+  "Religion"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults; start with the abridgement.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Do you find Toynbee's theory convincing?",
+    "Which civilization interested you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is challenge and response?",
+    "Why do civilizations decline?",
+    "What role does religion play?",
+    "Why do historians criticize Toynbee?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Is our civilization rising or declining?",
+    "How do you teach kids history?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Name one challenge your community faces."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Study of History (editions)",
+   "url": "https://openlibrary.org/works/OL1108523W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Study of History (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1193697",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A study of history.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=coo.31924014085009",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

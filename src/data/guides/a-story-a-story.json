@@ -1,0 +1,77 @@
+{
+ "slug": "a-story-a-story",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Gail E. Haley's picture book retells an African tale about how Ananse the spider man won the stories of the world. Nyame, the Sky God, keeps all the stories in a box, and Ananse buys them by capturing a leopard, hornets and a fairy, using his wits.",
+ "whyNow": "It is a lively trickster tale about where stories come from, with bold woodcuts.",
+ "setting": {
+  "place": "West Africa, among the Ashanti",
+  "time": "A folktale; published 1970"
+ },
+ "themes": [
+  "Stories",
+  "Cleverness",
+  "Tricksters",
+  "Folktales"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read it aloud and tell your own story after.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Ananse trick each creature?",
+    "What story would you want from the box?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the Sky God keep the stories?",
+    "How does Ananse use his wits?",
+    "What is the price of the stories?",
+    "Why are stories valuable?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What stories were told in your family?",
+    "How do you pass stories down?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Tell a story you've never told before."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Story, a Story (editions)",
+   "url": "https://openlibrary.org/works/OL2928981W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1971"
+ ]
+}

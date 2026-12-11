@@ -1,0 +1,88 @@
+{
+ "slug": "the-story-of-mankind",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Hendrik Willem van Loon, a Dutch American historian, wrote this lively history of the world for his grandsons. It runs from the earliest life through Egypt, Greece, Rome, the Middle Ages and the Renaissance to the First World War, with his own drawings.",
+ "whyNow": "It is the very first Newbery Medal winner, a friendly guided tour of history. A family can read a chapter a week.",
+ "setting": {
+  "place": "The whole world",
+  "time": "From the beginning to 1921; published 1921"
+ },
+ "themes": [
+  "History",
+  "Civilization",
+  "Progress",
+  "Curiosity"
+ ],
+ "kids": {
+  "ages": "Alone from 11; aloud from 9",
+  "short": "9 and up",
+  "mode": "Read a chapter aloud; later editions add recent history.",
+  "notes": [
+   "It reflects the European view of its time."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which era did you enjoy most?",
+    "What did you think of the drawings?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does van Loon think history teaches?",
+    "How does he see progress?",
+    "What does he leave out?",
+    "How would you write it today?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What history did you love as a kid?",
+    "How do you make history fun?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw a timeline of your family."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Story of Mankind (editions)",
+   "url": "https://openlibrary.org/works/OL1425607W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Story of Mankind (facts)",
+   "url": "https://www.wikidata.org/wiki/Q13802568",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Story of Mankind, ebook #754",
+   "url": "https://www.gutenberg.org/ebooks/754",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1922"
+ ]
+}

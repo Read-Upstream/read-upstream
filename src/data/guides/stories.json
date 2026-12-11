@@ -1,0 +1,75 @@
+{
+ "slug": "stories",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Anton Chekhov's short stories, written in Russia from the 1880s to 1904, include 'The Lady with the Dog', 'Ward No. 6', 'Gooseberries' and 'The Bishop'. They show ordinary people, clerks, doctors, peasants and landowners, with quiet sympathy and open endings.",
+ "whyNow": "They are among the greatest short stories ever written. A club can read one or two per meeting.",
+ "setting": {
+  "place": "Russia",
+  "time": "The 1880s to 1904"
+ },
+ "themes": [
+  "Ordinary life",
+  "Love",
+  "Loneliness",
+  "Compassion",
+  "Truth"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Start with 'The Lady with the Dog' or 'Gooseberries'.",
+  "notes": [
+   "Adultery and some grim scenes."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which story stayed with you?",
+    "Did the open endings frustrate you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why doesn't Chekhov judge his characters?",
+    "What does 'Gooseberries' say about happiness?",
+    "How do the endings work?",
+    "What is Chekhov's sympathy?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What ordinary moment changed you?",
+    "How do you see the good in difficult people?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a story with no ending."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [
+  {
+   "label": "Stories /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h25q4s08t",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

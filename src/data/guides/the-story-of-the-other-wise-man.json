@@ -1,0 +1,80 @@
+{
+ "slug": "the-story-of-the-other-wise-man",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Henry van Dyke's story tells of Artaban, a fourth wise man who sets out with three jewels for the newborn king. He is delayed helping a dying man and misses the others, and over thirty-three years he gives away his treasures to help those in need, finding the king only at the end of his life.",
+ "whyNow": "It is a moving Christmas classic about the meaning of giving. A family can read it aloud each December.",
+ "setting": {
+  "place": "Persia, Bethlehem, Egypt and Jerusalem",
+  "time": "The time of Jesus; published 1895"
+ },
+ "themes": [
+  "Giving",
+  "Faith",
+  "Compassion",
+  "Searching"
+ ],
+ "kids": {
+  "ages": "Alone from 10; aloud from 8",
+  "short": "8 and up",
+  "mode": "Read it aloud during Advent.",
+  "notes": [
+   "Violence against children and a death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would you have done with the jewels?",
+    "Did Artaban find the king?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Artaban stop to help?",
+    "Was his search a failure?",
+    "What does the king tell him at the end?",
+    "What does this say about faith?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What gift have you given that cost you something?",
+    "How do you teach kids giving?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Give something away this week."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Story Of The Other Wise Man (editions)",
+   "url": "https://openlibrary.org/works/OL2254120W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Story of the Other Wise Man, ebook #10679",
+   "url": "https://www.gutenberg.org/ebooks/10679",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

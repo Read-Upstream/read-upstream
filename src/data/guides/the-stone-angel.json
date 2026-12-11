@@ -1,0 +1,86 @@
+{
+ "slug": "the-stone-angel",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Margaret Laurence's novel is narrated by Hagar Shipley, a proud, fierce woman of ninety in a Canadian prairie town. As her son and his wife plan to put her in a nursing home, she runs away to an abandoned cannery and remembers her hard life, her marriage and the loss of her favorite son.",
+ "whyNow": "It is a great Canadian novel about pride, aging and grace. A club can talk about parents growing old.",
+ "setting": {
+  "place": "Manawaka, Manitoba, and the Pacific coast",
+  "time": "The 1960s and memories back to the 1880s; published 1964"
+ },
+ "themes": [
+  "Pride",
+  "Aging",
+  "Family",
+  "Grief",
+  "Grace"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "A son's death, illness and some sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you like Hagar?",
+    "What did her pride cost her?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why can't Hagar show love?",
+    "What is the stone angel?",
+    "Why does she run away?",
+    "What changes in the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How will you care for your aging parents?",
+    "What do you need to forgive?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Call an older relative this week."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Stone Angel (editions)",
+   "url": "https://openlibrary.org/works/OL10612116W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Stone Angel (facts)",
+   "url": "https://www.wikidata.org/wiki/Q17096633",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The stone angel.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000631633",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
