@@ -73,6 +73,7 @@ This is everything a new Claude needs to pick up Read Upstream with no access to
 | Supabase | Live | Project "Read Upstream", connected to Vercel through the Supabase → Vercel integration (sets SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY / SUPABASE_SECRET_KEY, POSTGRES_URL, POSTGRES_URL_NON_POOLING, NEXT_PUBLIC_SUPABASE_URL). Service key used server-side only; RLS on every table. |
 | Namecheap | Live | Registrar for readupstream.org (DNS points at Vercel). |
 | Resend (email) | **Pending Jordan** | Chosen 9 Dec. Sending domain `mail.readupstream.org`; DNS in Namecheap: `send.mail` MX + SPF, `resend._domainkey.mail` DKIM; key goes in Vercel as `RESEND_API_KEY`. Until it exists, every email feature sends nothing (code is merged). After setup: verify a real password-reset email. Free tier = 100/day. |
+| Anthropic (Claude) | **Pending Jordan** | Added 11 Dec for the reading-history paste box on Edit club: Claude reads a messy pasted list (email threads, Goodreads shelves) into books with month and year. Key goes in Vercel as `ANTHROPIC_API_KEY`. Without it the box still works with the rule-based reader (one book per line). Model `claude-opus-5-5`, low effort, one call per paste. |
 | ElevenLabs | Set up on Mac | Key in `Desktop/21st Century Parenting Foundation/Read Upstream/video-voice/.env` (gitignored) and macOS Keychain. Used via Remote Control on the Mac. Clips committed to `scripts/voice/`. |
 | CRON_SECRET | In Vercel | Protects the cron route. |
 | Notion | Jordan's workspace | Brand Strategy Session copy for Read Upstream. |
