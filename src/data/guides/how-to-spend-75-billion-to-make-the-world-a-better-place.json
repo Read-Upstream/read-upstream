@@ -1,0 +1,74 @@
+{
+ "slug": "how-to-spend-75-billion-to-make-the-world-a-better-place",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Bjørn Lomborg presents the findings of the Copenhagen Consensus, where leading economists ranked solutions to the world's problems, such as malnutrition, malaria, education, climate change and clean water, by how much good each dollar would do.",
+ "whyNow": "It is a practical, debatable look at doing the most good.",
+ "setting": {
+  "place": "The world",
+  "time": "Published 2013"
+ },
+ "themes": [
+  "Priorities",
+  "Poverty",
+  "Economics",
+  "Charity"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with older teens and debate.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which priority surprised you?",
+    "Do you agree with the ranking?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do they rank solutions?",
+    "Why is nutrition high?",
+    "How do they treat climate?",
+    "What would critics say?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your family decide where to give?",
+    "How do you weigh competing needs?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Rank your own top three world problems."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "How to Spend $75 Billion to Make the World a Better Place (editions)",
+   "url": "https://openlibrary.org/works/OL22664350W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

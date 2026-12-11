@@ -1,0 +1,85 @@
+{
+ "slug": "how-the-steel-was-tempered",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Nikolai Ostrovsky's novel, based on his own life, follows Pavel Korchagin, a poor young man from Ukraine who fights in the Russian Civil War and devotes himself to building the Soviet state despite terrible injuries and illness that leave him blind and paralyzed.",
+ "whyNow": "It is a famous Soviet novel about sacrifice and willpower, shaped by its politics.",
+ "setting": {
+  "place": "Ukraine and the Soviet Union",
+  "time": "1910s to 1920s; published 1932 to 1934"
+ },
+ "themes": [
+  "Sacrifice",
+  "Willpower",
+  "Revolution",
+  "Ideology"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with history in mind.",
+  "notes": [
+   "War violence and propaganda."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Is Pavel a hero?",
+    "What did his sacrifice cost?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Pavel find his cause?",
+    "What does 'tempered' steel mean?",
+    "How does illness change him?",
+    "How is the novel propaganda?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you sacrifice for?",
+    "How do you read books written for a state?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about Ostrovsky's life."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "How the Steel Was Tempered (Как закалялась сталь) (editions)",
+   "url": "https://openlibrary.org/works/OL5174423W",
+   "by": "Open Library"
+  },
+  {
+   "label": "How the Steel Was Tempered (Как закалялась сталь) (facts)",
+   "url": "https://www.wikidata.org/wiki/Q63707",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "How the steel was tempered : a novel in two parts /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106010053731",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "slug": "ideas-and-opinions",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "This collection gathers Albert Einstein's essays, speeches and letters on science, religion, politics, education, pacifism, Zionism and the atomic bomb, along with popular explanations of relativity.",
+ "whyNow": "It shows a great scientist thinking about the whole of life.",
+ "setting": {
+  "place": "Europe and America",
+  "time": "1900s to 1950s; published 1954"
+ },
+ "themes": [
+  "Science",
+  "Religion",
+  "Peace",
+  "Freedom"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read short pieces together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which essay did you like?",
+    "What was Einstein's religion?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does he say about education?",
+    "How does he see science and religion?",
+    "What did he think of the bomb?",
+    "How does he explain relativity?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does science shape your beliefs?",
+    "What would you ask Einstein?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read 'The World as I See It' together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Ideas and Opinions (editions)",
+   "url": "https://openlibrary.org/works/OL1214250W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Ideas and opinions. Based on Mein Weltbild,",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x006027661",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

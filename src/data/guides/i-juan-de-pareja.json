@@ -1,0 +1,83 @@
+{
+ "slug": "i-juan-de-pareja",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Elizabeth Borton de Treviño's novel is narrated by Juan de Pareja, an enslaved man of African descent who became the assistant of the Spanish painter Diego Velázquez in the 1600s. Forbidden by law to paint, Juan secretly learns, and their bond grows into friendship.",
+ "whyNow": "It is a Newbery winner about art, slavery and friendship.",
+ "setting": {
+  "place": "Seville and Madrid, Spain, and Rome",
+  "time": "The 1600s; published 1965"
+ },
+ "themes": [
+  "Art",
+  "Slavery",
+  "Friendship",
+  "Faith"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it and look at Velázquez's paintings.",
+  "notes": [
+   "Slavery and its cruelty."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Juan learn to paint?",
+    "Was Velázquez a friend?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why can't Juan paint?",
+    "What does Velázquez see in him?",
+    "What happens in Rome?",
+    "How does Juan win his freedom?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What talent did you pursue in secret?",
+    "How do you talk with kids about slavery?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look at Velázquez's portrait of Juan de Pareja."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "I, Juan de Pareja (editions)",
+   "url": "https://openlibrary.org/works/OL8034648W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "I, Juan de Pareja /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015000916933",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1966"
+ ]
+}

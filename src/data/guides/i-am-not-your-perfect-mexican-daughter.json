@@ -1,0 +1,74 @@
+{
+ "slug": "i-am-not-your-perfect-mexican-daughter",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Erika L. Sánchez's novel follows Julia Reyes, a fifteen-year-old in Chicago whose older sister Olga, the 'perfect Mexican daughter,' has just been killed in an accident. Julia, who wants to be a writer, clashes with her grieving mother and uncovers secrets about Olga's life.",
+ "whyNow": "It is a funny, raw novel about grief, family and mental health.",
+ "setting": {
+  "place": "Chicago and Mexico",
+  "time": "Published 2017"
+ },
+ "themes": [
+  "Grief",
+  "Family",
+  "Mental health",
+  "Identity"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read it with your teen.",
+  "notes": [
+   "A suicide attempt, a death, sexual content and strong language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Julia fair to her mother?",
+    "What was Olga's secret?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Julia feel she fails?",
+    "What does she find in Olga's room?",
+    "How does she get help?",
+    "What does Mexico give her?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What expectations did your parents have?",
+    "How do you talk about mental health?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write in a journal like Julia."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "I Am Not Your Perfect Mexican Daughter (editions)",
+   "url": "https://openlibrary.org/works/OL19068751W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

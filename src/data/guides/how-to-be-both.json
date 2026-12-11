@@ -1,0 +1,83 @@
+{
+ "slug": "how-to-be-both",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ali Smith's novel has two halves that can be read in either order. In one, George, a teenage girl in Cambridge, grieves her mother, who loved a fresco by Francesco del Cossa. In the other, the ghost of the 15th-century Italian painter tells of their own life and watches George.",
+ "whyNow": "It is an inventive, prize-winning novel about art, grief and doubleness.",
+ "setting": {
+  "place": "Cambridge, England, and Ferrara, Italy",
+  "time": "The 2010s and the 1460s; published 2014"
+ },
+ "themes": [
+  "Grief",
+  "Art",
+  "Gender",
+  "Time"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Grief and some sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which half did you read first?",
+    "What does 'both' mean?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did George's mother see in the fresco?",
+    "Who is Francesco?",
+    "How do the halves connect?",
+    "Does the order matter?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you remember someone you lost?",
+    "How does art change you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look at the Palazzo Schifanoia frescoes."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "How to Be Both (editions)",
+   "url": "https://openlibrary.org/works/OL17063057W",
+   "by": "Open Library"
+  },
+  {
+   "label": "How to Be Both (facts)",
+   "url": "https://www.wikidata.org/wiki/Q19364465",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Baileys Women's Prize for Fiction, 2015",
+  "Goldsmiths Prize, 2014"
+ ]
+}

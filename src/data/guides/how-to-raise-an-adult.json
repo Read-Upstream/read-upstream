@@ -1,0 +1,74 @@
+{
+ "slug": "how-to-raise-an-adult",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Julie Lythcott-Haims, a former Stanford dean of freshmen, argues that overprotective, overinvolved parenting leaves young adults anxious and unable to cope. She offers practical ways to teach kids independence, chores, resilience and their own paths.",
+ "whyNow": "It is a practical, timely book about letting kids grow up.",
+ "setting": {
+  "place": "American families",
+  "time": "Published 2015"
+ },
+ "themes": [
+  "Parenting",
+  "Independence",
+  "Resilience",
+  "Success"
+ ],
+ "kids": {
+  "ages": "Not for kids",
+  "short": "Adults",
+  "mode": "A parenting book.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Do you see yourself in the book?",
+    "What will you change?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is 'overparenting'?",
+    "What harm does it do?",
+    "Which skills should kids learn?",
+    "What about college admissions?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did your parents let you do?",
+    "Which chore can your child take on?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Give your kids one new responsibility this week."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "How to Raise an Adult (editions)",
+   "url": "https://openlibrary.org/works/OL19668504W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

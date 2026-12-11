@@ -1,0 +1,74 @@
+{
+ "slug": "if-you-give-a-moose-a-muffin",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Laura Numeroff's picture book, illustrated by Felicia Bond, follows a chain of events: if you give a moose a muffin, he'll want jam, then more muffins, then a trip to the store, then a puppet show, until he's back where he started.",
+ "whyNow": "It is a funny, circular story about cause and effect.",
+ "setting": {
+  "place": "A boy's house",
+  "time": "Published 1991"
+ },
+ "themes": [
+  "Cause and effect",
+  "Hospitality",
+  "Humor",
+  "Imagination"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Read it aloud and guess what comes next.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would the moose want next?",
+    "Did the boy get tired?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does one thing lead to another?",
+    "What does the moose make?",
+    "Why does it end with muffins?",
+    "What would you give?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What chain of events happened in your day?",
+    "How do you host guests?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Bake muffins together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "If You Give a Moose a Muffin (editions)",
+   "url": "https://openlibrary.org/works/OL61429W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

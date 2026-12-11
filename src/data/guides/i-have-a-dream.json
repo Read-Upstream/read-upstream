@@ -1,0 +1,74 @@
+{
+ "slug": "i-have-a-dream",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Martin Luther King Jr. gave this speech at the March on Washington for Jobs and Freedom on August 28, 1963. Speaking from the steps of the Lincoln Memorial, he called on America to live up to its promise and shared his dream of a nation where his children would be judged by their character.",
+ "whyNow": "It is one of the most important speeches in American history.",
+ "setting": {
+  "place": "The Lincoln Memorial, Washington, D.C.",
+  "time": "August 28, 1963"
+ },
+ "themes": [
+  "Equality",
+  "Justice",
+  "Hope",
+  "Freedom"
+ ],
+ "kids": {
+  "ages": "Aloud from 8",
+  "short": "8 and up",
+  "mode": "Listen to the recording together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which part moved you most?",
+    "Has the dream come true?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the 'bad check'?",
+    "Why mention Lincoln?",
+    "Where does King look for hope?",
+    "How does the speech end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What's your dream for your kids?",
+    "How do you talk about civil rights?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Listen to the speech."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "I Have A Dream (editions)",
+   "url": "https://openlibrary.org/works/OL30521204W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

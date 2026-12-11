@@ -1,0 +1,85 @@
+{
+ "slug": "i-capture-the-castle",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Dodie Smith's novel is the journal of seventeen-year-old Cassandra Mortmain, who lives with her eccentric, poor family in a crumbling English castle in the 1930s. Her father is a blocked writer, her sister Rose is desperate to marry money, and two rich young Americans arrive to change everything.",
+ "whyNow": "It is a funny, charming coming-of-age novel.",
+ "setting": {
+  "place": "A Suffolk castle",
+  "time": "The 1930s; published 1948"
+ },
+ "themes": [
+  "Growing up",
+  "First love",
+  "Family",
+  "Writing"
+ ],
+ "kids": {
+  "ages": "Alone from 12",
+  "short": "12 and up",
+  "mode": "Fine for teens.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Whom should Cassandra love?",
+    "What did you think of Topaz?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is the family poor?",
+    "What does Rose want?",
+    "How do they cure the father's block?",
+    "Is the ending right?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Did you keep a journal?",
+    "How did your first love go?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Start a journal like Cassandra's."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "I Capture the Castle (editions)",
+   "url": "https://openlibrary.org/works/OL16326219W",
+   "by": "Open Library"
+  },
+  {
+   "label": "I Capture the Castle (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3221362",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "I capture the castle /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015011432674",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
