@@ -1,0 +1,80 @@
+{
+ "slug": "simon-vs-the-homo-sapiens-agenda",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Becky Albertalli's novel follows Simon Spier, a sixteen-year-old in Georgia who is gay but not out. He is secretly emailing with an anonymous boy at his school, Blue. When a classmate finds the emails and blackmails him, Simon must decide how and when to come out.",
+ "whyNow": "It is a funny, sweet romance about identity, friendship and telling the truth.",
+ "setting": {
+  "place": "Shady Creek, outside Atlanta, Georgia",
+  "time": "The present; published 2015"
+ },
+ "themes": [
+  "Identity",
+  "Love",
+  "Friendship",
+  "Coming out",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read it alongside your teen; families may want to talk about its themes.",
+  "notes": [
+   "Teen romance, drinking and language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you guess who Blue was?",
+    "What did you think of Martin?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Simon afraid to come out?",
+    "What does Blue mean to him?",
+    "How do his friends respond?",
+    "Who should decide when someone shares a secret?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you want your kids to share hard news with you?",
+    "How do you respond to a teen's secrets?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write an email to someone you admire."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Simon vs. the Homo Sapiens Agenda (editions)",
+   "url": "https://openlibrary.org/works/OL17357353W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Simon vs. the Homo Sapiens Agenda (facts)",
+   "url": "https://www.wikidata.org/wiki/Q25344686",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

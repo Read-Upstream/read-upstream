@@ -1,0 +1,82 @@
+{
+ "slug": "smoky-night",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Eve Bunting's picture book, with collage art by David Diaz, follows Daniel and his mother during the Los Angeles riots of 1992. They flee a fire in their building, and when Daniel's cat goes missing along with the cat of a Korean neighbor they never speak to, the shared crisis brings them together.",
+ "whyNow": "It is a powerful book about riots, fear and learning to get along.",
+ "setting": {
+  "place": "Los Angeles",
+  "time": "1992; published 1994"
+ },
+ "themes": [
+  "Neighbors",
+  "Fear",
+  "Riots",
+  "Getting along"
+ ],
+ "kids": {
+  "ages": "Aloud from 5",
+  "short": "5 and up",
+  "mode": "Read it and talk about what happened in 1992.",
+  "notes": [
+   "Looting, a fire and fear."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Daniel feel during the riot?",
+    "What did the cats teach the neighbors?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why are people rioting?",
+    "Why didn't Daniel's mom shop at Mrs. Kim's?",
+    "How do the cats become friends?",
+    "What changes at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about unrest?",
+    "Who is a neighbor you don't know yet?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Introduce yourself to a neighbor."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Smoky Night (editions)",
+   "url": "https://openlibrary.org/works/OL97618W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Smoky Night (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7546185",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1995"
+ ]
+}

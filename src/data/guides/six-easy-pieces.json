@@ -1,0 +1,80 @@
+{
+ "slug": "six-easy-pieces",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "This book collects six of Richard Feynman's lectures from his famous introductory physics course at Caltech in the early 1960s. He explains atoms, basic physics, how physics relates to other sciences, energy, gravity and quantum behavior, with humor and clarity.",
+ "whyNow": "It is the friendliest introduction to physics by one of its greatest teachers.",
+ "setting": {
+  "place": "Caltech, California",
+  "time": "Lectures 1961 to 1963; published 1994"
+ },
+ "themes": [
+  "Physics",
+  "Science",
+  "Curiosity",
+  "Learning"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read the first lecture with a curious teen.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which lecture made the most sense?",
+    "What surprised you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Feynman say everything is made of atoms?",
+    "What is energy?",
+    "Why is gravity so strange?",
+    "What makes quantum behavior odd?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What science questions do you still have?",
+    "How do you encourage curiosity?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Explain one idea from the book to someone else."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Six Easy Pieces (editions)",
+   "url": "https://openlibrary.org/works/OL514626W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Six easy pieces : essentials of physics, explained by its most brilliant teacher /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015034522352",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

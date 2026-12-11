@@ -1,0 +1,83 @@
+{
+ "slug": "skellig",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "David Almond's novel follows Michael, a boy whose family has just moved house while his newborn sister is seriously ill. In the crumbling garage, he finds a strange, grumpy man covered in dust and dead flies, who has something like wings. With his neighbor Mina, Michael cares for him.",
+ "whyNow": "It is a haunting, beautiful story about love, hope and wonder.",
+ "setting": {
+  "place": "Newcastle, England",
+  "time": "The present; published 1998"
+ },
+ "themes": [
+  "Hope",
+  "Wonder",
+  "Family",
+  "Illness",
+  "Friendship"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it alongside your child.",
+  "notes": [
+   "A baby's serious illness."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What do you think Skellig is?",
+    "What did you think of Mina?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Michael care for Skellig?",
+    "How is Skellig linked to the baby?",
+    "What does Mina teach about Blake and birds?",
+    "What does the ending mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids when someone is sick?",
+    "Where do you find wonder?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read a William Blake poem."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Skellig (editions)",
+   "url": "https://openlibrary.org/works/OL469112W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Skellig (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3962486",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Carnegie Medal, 1998"
+ ]
+}

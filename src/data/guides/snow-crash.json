@@ -1,0 +1,86 @@
+{
+ "slug": "snow-crash",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Neal Stephenson's novel is set in a near-future Los Angeles where governments have collapsed and corporations run everything. Hiro Protagonist, a pizza delivery driver and hacker, explores the Metaverse, a virtual world, and with Y.T., a teenage courier, uncovers a virus that can crash both computers and human minds.",
+ "whyNow": "It is a wild, funny cyberpunk classic that named the Metaverse. A club can talk about technology and power.",
+ "setting": {
+  "place": "Los Angeles and the Metaverse",
+  "time": "The near future; published 1992"
+ },
+ "themes": [
+  "Technology",
+  "Language",
+  "Power",
+  "Religion",
+  "Freedom"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for older teens.",
+  "notes": [
+   "Violence, a sexual encounter with a minor, drug references and language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Would you want to live in the Metaverse?",
+    "What did you think of Hiro?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is Snow Crash?",
+    "How does language work like a virus?",
+    "What happens when corporations replace government?",
+    "Did the book predict our world?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does technology shape our minds?",
+    "What online world do your kids live in?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Design your own avatar."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Snow Crash (editions)",
+   "url": "https://openlibrary.org/works/OL38485W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Snow Crash (facts)",
+   "url": "https://www.wikidata.org/wiki/Q768389",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Snow crash /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015032093240",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
