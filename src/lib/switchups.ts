@@ -11,9 +11,10 @@ import tagsData from "@/data/book-tags.json";
 import type { ChapterWithMeetings } from "./types";
 
 /**
- * Weekly "switch it up" picks: catalog books chosen for what would diversify a club's
- * reading most, given its target mix. Six for organizer tools; up to 20 for the club page's
- * book row. Same picks all week; new ones each Monday.
+ * "Switch it up" picks: catalog books chosen for what would diversify a club's reading most,
+ * given its target mix. Six for organizer tools; up to 20 for the club page's book row.
+ * The same picks until the club next meets; new ones after each meeting (Jordan, 10 Dec: not
+ * every Monday, since the club only changes what it has read when it meets).
  */
 
 type Book = { id: number; t: string; a: string; y: number | null; c?: number; l?: string[]; k?: boolean };
@@ -48,11 +49,10 @@ for (const b of BOOKS) if (!BY_TITLE.has(norm(b.t))) BY_TITLE.set(norm(b.t), b);
 
 const era = (y: number | null) => (y == null ? "old" : y < 1900 ? "old" : y < 1980 ? "mid" : "new");
 
-/** Monday of this week (Mountain time), used as the weekly seed. */
-export function weekOf(iso = todayISO()) {
-  const d = new Date(iso + "T12:00:00Z");
-  d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7));
-  return d.toISOString().slice(0, 10);
+/** Which round of picks a club is on: one per meeting held so far, used as the seed. */
+export function picksRound(c: ChapterWithMeetings, today = todayISO()) {
+  const held = c.meetings.filter((m) => m.date < today);
+  return held.length ? `after-${held[held.length - 1].number}` : "start";
 }
 
 function seeded(seed: string) {
@@ -101,7 +101,7 @@ export function mixReport(c: ChapterWithMeetings, today = todayISO()): MixReport
   return { window: past.length - unknown, counts, unknown, eras };
 }
 
-export function weeklyPicks(c: ChapterWithMeetings, mix: Mix, exclude: string[] = [], week = weekOf(), count = COUNT): Pick[] {
+export function switchUpPicks(c: ChapterWithMeetings, mix: Mix, exclude: string[] = [], round = picksRound(c), count = COUNT): Pick[] {
   const targets = Object.entries(mix.targets);
   if (!targets.length) return [];
   const rep = mixReport(c);
@@ -121,7 +121,7 @@ export function weeklyPicks(c: ChapterWithMeetings, mix: Mix, exclude: string[] 
   }
 
   const seen = new Set([...c.meetings.map((m) => m.book_title ?? ""), ...exclude].filter(Boolean).map(norm));
-  const rand = seeded(`${c.id}:${week}`);
+  const rand = seeded(`${c.id}:${round}`);
   const eraOrder = (["old", "mid", "new"] as const).slice().sort((a, b) => rep.eras[a] - rep.eras[b]);
   // Grown-ups' clubs never get picture books or early readers (see age-fit.ts for why the list test
   // alone let "Where the Wild Things Are" through to a dads' club); kids' clubs get books to read with kids.

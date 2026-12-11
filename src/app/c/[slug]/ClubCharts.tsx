@@ -17,16 +17,8 @@ const ratingOf = (m: Meeting) => m.results.avg_stars || m.club_rating || null;
 export function ClubCharts({ past, since }: { past: Meeting[]; since: string | null }) {
   // Oldest first, books only.
   const books = past.filter((m) => m.book_title).slice().sort((a, b) => a.date.localeCompare(b.date));
-  if (books.length < MIN_BOOKS) {
-    return books.length ? (
-      <section className="mt-12" aria-labelledby="numbers">
-        <h2 id="numbers" className="text-heading">Our reading, in numbers</h2>
-        <p className="mt-2 text-fg-muted">
-          Charts of what we read, how we rated it and what kinds of books we choose start after our {MIN_BOOKS === 3 ? "third" : `${MIN_BOOKS}th`} book.
-        </p>
-      </section>
-    ) : null;
-  }
+  // No charts yet, no section (Jordan, 10 Dec): it appears after the club's third book.
+  if (books.length < MIN_BOOKS) return null;
 
   const rated = books.filter((m) => ratingOf(m));
   const avg = rated.length ? rated.reduce((s, m) => s + (ratingOf(m) as number), 0) / rated.length : null;

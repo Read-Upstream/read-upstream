@@ -18,7 +18,7 @@ const TOP: Callout[] = [
   {
     icon: ListIcon,
     title: "Members propose the next book",
-    body: "Anyone in the club can suggest a book and everyone votes. Weekly switch-up picks from your club's reading mix keep good options coming.",
+    body: "Anyone in the club can suggest a book and everyone votes. Switch-up picks after each meeting, from your club's reading mix keep good options coming.",
   },
   {
     icon: CalendarIcon,

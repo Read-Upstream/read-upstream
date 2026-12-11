@@ -12,8 +12,7 @@ import { BookPicker, type PickedBook } from "@/components/BookPicker";
 import { Cover } from "@/components/Cover";
 import { BookCarousel } from "@/components/BookCarousel";
 import { CopyShare } from "@/components/CopyShare";
-import { ListIcon, ShareIcon } from "@/components/ClubIcons";
-import { HomeScreenSteps } from "@/components/HomeScreenSteps";
+import { ListIcon } from "@/components/ClubIcons";
 import { QR_COLORS } from "@/design/brand";
 
 const noop = () => () => {};
@@ -106,7 +105,6 @@ export function MemberArea({
   proposals,
   myId,
   isOrganizer,
-  inviteCode,
   forKids,
   memberCount,
   joined,
@@ -120,7 +118,6 @@ export function MemberArea({
   proposals: Proposal[];
   myId: string;
   isOrganizer: boolean;
-  inviteCode: string | null;
   forKids: boolean;
   memberCount: number;
   joined: boolean;
@@ -281,13 +278,13 @@ export function MemberArea({
 
       {picks.length > 0 && (
         <section aria-labelledby="switch-up">
-          <h3 id="switch-up" className="text-subheading">This week&rsquo;s switch-up picks</h3>
+          <h3 id="switch-up" className="text-subheading">Switch-up picks</h3>
           <p className="mt-1 text-sm text-fg-muted">
-            {picks.length} books for the kinds your club has read least of lately. New ones every Monday.
+            {picks.length} books for the kinds your club has read least of lately. New ones after each meeting.
           </p>
           <div className="mt-4">
             <BookCarousel
-              label="This week's switch-up picks"
+              label="Switch-up picks"
               books={picks.map((p) => {
                 const already = proposals.some((x) => x.title.toLowerCase() === p.title.toLowerCase());
                 return {
@@ -303,7 +300,7 @@ export function MemberArea({
                       disabled={pending || already}
                       onClick={() =>
                         start(async () => {
-                          const r = await proposeBook(slug, { title: p.title, author: p.author, note: "From this week's switch-up picks" });
+                          const r = await proposeBook(slug, { title: p.title, author: p.author, note: "From the switch-up picks" });
                           setPickError(r.ok ? "" : r.error);
                           router.refresh();
                         })
@@ -321,19 +318,6 @@ export function MemberArea({
         </section>
       )}
 
-      {inviteCode && (
-        <div className="card p-5">
-          <div className="flex items-center gap-2">
-            <ShareIcon size={26} />
-            <h3 className="text-subheading">Invite someone</h3>
-          </div>
-          <div className="mt-2">
-            <InvitePanel slug={slug} code={inviteCode} clubName={clubName} />
-          </div>
-        </div>
-      )}
-
-      {joined && <HomeScreenSteps compact />}
     </section>
   );
 }

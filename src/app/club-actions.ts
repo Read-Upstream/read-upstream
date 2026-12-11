@@ -470,14 +470,14 @@ export async function setProposalCap(a: Auth, cap: number | null): Promise<Resul
   return refreshed(a);
 }
 
-/** Organizer adds one of this week's picks to the proposed books. */
+/** Organizer adds one of the current switch-up picks to the proposed books. */
 export async function proposePick(a: Auth, title: string, author: string): Promise<Result> {
   const base = await organizerAccess(a.slug, a.key);
   if (!base) return NO_ACCESS;
   const v = await withExtras(base);
   const pick = v.picks.find((p) => p.title === title && p.author === author);
-  if (!pick) return { ok: false, error: "That pick isn't on this week's list anymore." };
-  await addProposal({ chapter_id: v.chapter.id, person_id: v.me?.id ?? null, title: pick.title, author: pick.author, cover_url: null, note: "From this week's switch-up picks" });
+  if (!pick) return { ok: false, error: "That pick isn't on the list anymore. New picks come after each meeting." };
+  await addProposal({ chapter_id: v.chapter.id, person_id: v.me?.id ?? null, title: pick.title, author: pick.author, cover_url: null, note: "From the switch-up picks" });
   return refreshed(a);
 }
 
