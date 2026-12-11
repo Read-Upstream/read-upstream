@@ -1,0 +1,88 @@
+{
+ "slug": "2666",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Roberto Bolaño's huge final novel, published after his death, is in five parts linked by the fictional Mexican border city of Santa Teresa, where hundreds of women are being murdered. Critics hunting a reclusive German novelist, a professor, a reporter and the novelist himself are all drawn there.",
+ "whyNow": "It is a vast, dark masterpiece about violence and the twentieth century.",
+ "setting": {
+  "place": "Santa Teresa, Mexico, and Europe",
+  "time": "The twentieth century; published 2004"
+ },
+ "themes": [
+  "Violence",
+  "Evil",
+  "Art",
+  "Mystery"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "18 and up",
+  "mode": "For adults only.",
+  "notes": [
+   "Extremely graphic descriptions of murders of women and sexual violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who is Archimboldi?",
+    "Why so many murders?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What draws the critics to Santa Teresa?",
+    "What does Fate see?",
+    "What does Archimboldi's war reveal?",
+    "Why no solution?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do we face evil we cannot fix?",
+    "Why read dark books?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Discuss one part at a time."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "2666 (editions)",
+   "url": "https://openlibrary.org/works/OL16071085W",
+   "by": "Open Library"
+  },
+  {
+   "label": "2666 (facts)",
+   "url": "https://www.wikidata.org/wiki/Q219437",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "2666 /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015082755987",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "National Book Critics Circle Award for Fiction, 2008"
+ ]
+}

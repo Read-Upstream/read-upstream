@@ -1,0 +1,82 @@
+{
+ "slug": "abraham-lincoln",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ingri and Edgar Parin d'Aulaire's picture book biography tells Abraham Lincoln's life from his birth in a Kentucky log cabin through his boyhood on the frontier, his work as a rail splitter and lawyer, to his presidency during the Civil War.",
+ "whyNow": "It is a classic, beautifully illustrated introduction to Lincoln.",
+ "setting": {
+  "place": "Kentucky, Indiana, Illinois and Washington",
+  "time": "1809 to 1865; published 1939"
+ },
+ "themes": [
+  "Leadership",
+  "Honesty",
+  "Freedom",
+  "Hard work"
+ ],
+ "kids": {
+  "ages": "Read aloud from 5",
+  "short": "5 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Some dated portrayals of Black and Native people."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did young Abe love?",
+    "Why is Lincoln remembered?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Abe learn to read?",
+    "What jobs did he have?",
+    "Why did he oppose slavery?",
+    "How has the book aged?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which leaders do you want your kids to admire?",
+    "What did you learn about Lincoln as a child?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the Gettysburg Address together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Abraham Lincoln (editions)",
+   "url": "https://openlibrary.org/works/OL4771372W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Abraham Lincoln (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4669003",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1940"
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "absalom-absalom",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "William Faulkner's novel pieces together, through several narrators in 1909 and 1910, the story of Thomas Sutpen, a poor man who arrived in Mississippi in 1833 determined to build a plantation and a dynasty. His design collapses through the Civil War, slavery, incest and murder, as his children destroy one another.",
+ "whyNow": "It is one of the great, most demanding American novels about the South's past.",
+ "setting": {
+  "place": "Jefferson, Mississippi, and Harvard",
+  "time": "1833 to 1910; published 1936"
+ },
+ "themes": [
+  "The South",
+  "Race",
+  "Family",
+  "Memory"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Slavery, racism, murder and incest."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was Sutpen's design?",
+    "Why does Quentin care so much?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Henry kill Bon?",
+    "Who is Charles Bon?",
+    "What does Rosa Coldfield resent?",
+    "Why do the narrators disagree?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does the past haunt your family?",
+    "What does the South mean to you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw the Sutpen family tree as you read."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Absalom, Absalom! (editions)",
+   "url": "https://openlibrary.org/works/OL82928W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Absalom, Absalom! (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2181982",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Absalom, Absalom!",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015066053276",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

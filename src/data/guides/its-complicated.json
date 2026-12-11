@@ -1,0 +1,80 @@
+{
+ "slug": "its-complicated",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "danah boyd, a researcher at Microsoft, spent years interviewing American teens about social media. She argues that teens use networked media to do what teens have always done, socialize, flirt and form identities, and that adult panic about privacy, bullying and addiction is often misplaced.",
+ "whyNow": "It helps parents understand teens' online lives.",
+ "setting": {
+  "place": "The United States",
+  "time": "Published 2014"
+ },
+ "themes": [
+  "Teens",
+  "Social media",
+  "Privacy",
+  "Identity"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "16 and up",
+  "mode": "For parents.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about teens online?",
+    "Is adult panic justified?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do teens go online?",
+    "What does privacy mean to them?",
+    "What is the 'digital native' myth?",
+    "How should adults respond?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with your teen about social media?",
+    "What were your teen hangouts?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Ask your teen to show you their favorite app."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "It's Complicated (editions)",
+   "url": "https://openlibrary.org/works/OL17048668W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "It's complicated : the social lives of networked teens /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044126858059",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

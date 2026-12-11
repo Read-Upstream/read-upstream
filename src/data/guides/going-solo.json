@@ -1,0 +1,74 @@
+{
+ "slug": "going-solo",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Eric Klinenberg, a sociologist, examines the dramatic rise in people living alone in the United States and around the world. He argues that living alone is often a choice made possible by wealth and independence, and not simply a sign of loneliness.",
+ "whyNow": "It is an eye-opening look at a big social change.",
+ "setting": {
+  "place": "The United States and beyond",
+  "time": "Published 2012"
+ },
+ "themes": [
+  "Solitude",
+  "Independence",
+  "Family",
+  "Society"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Is living alone a sign of freedom or loneliness?",
+    "Why has it grown?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who lives alone?",
+    "How do cities support them?",
+    "What about elderly people alone?",
+    "How is this different from isolation?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you stay connected to relatives who live alone?",
+    "Would you live alone?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit a relative or neighbor who lives alone."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Going Solo (editions)",
+   "url": "https://openlibrary.org/works/OL18161931W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

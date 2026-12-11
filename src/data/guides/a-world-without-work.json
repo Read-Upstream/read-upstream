@@ -1,0 +1,68 @@
+{
+ "slug": "a-world-without-work",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Daniel Susskind, an Oxford economist, argues that new technologies, especially artificial intelligence, may eventually leave far fewer jobs for people. He explores how society might share prosperity and find meaning when work can no longer do both.",
+ "whyNow": "It asks how families and societies would live if work became scarce.",
+ "setting": {
+  "place": "The modern world",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Technology",
+  "Work",
+  "Meaning",
+  "Fairness"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Will machines take your job?",
+    "What would you do without work?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is this time different?",
+    "What is the 'big state'?",
+    "How should income be shared?",
+    "Where would meaning come from?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What should your kids study?",
+    "What does work give your family?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Discuss which jobs in your family could be automated."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "after-the-spike",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Dean Spears and Michael Geruso, economists who study population, argue that the world's population will peak within decades and then fall, perhaps steeply, because people everywhere are having fewer children. They explore what that would mean and why it deserves attention.",
+ "whyNow": "It makes a timely case about falling birth rates.",
+ "setting": {
+  "place": "The world",
+  "time": "Published 2025"
+ },
+ "themes": [
+  "Population",
+  "Family",
+  "Future",
+  "Progress"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Is depopulation a problem?",
+    "Why are people having fewer children?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "When will population peak?",
+    "What would fewer people mean for progress?",
+    "Can policy raise birth rates?",
+    "How do they answer environmental worries?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How did your family decide how many children to have?",
+    "What future do you want for your grandchildren?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare family sizes across your family's generations."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "After the Spike (editions)",
+   "url": "https://openlibrary.org/works/OL42397051W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

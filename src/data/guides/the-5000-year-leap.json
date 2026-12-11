@@ -1,0 +1,74 @@
+{
+ "slug": "the-5000-year-leap",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "W. Cleon Skousen's book argues that the American Founders drew on 28 principles, such as natural law, virtue, limited government and free enterprise, which produced a 'leap' in human progress greater than in the previous five thousand years.",
+ "whyNow": "It is a popular conservative primer on the Founding, though historians dispute many of its claims.",
+ "setting": {
+  "place": "The United States",
+  "time": "Published 1981"
+ },
+ "themes": [
+  "Freedom",
+  "Government",
+  "Virtue",
+  "Founding"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it alongside other histories.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which principle matters most?",
+    "Are the claims fair?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is natural law?",
+    "Why does virtue matter to Skousen?",
+    "What does he say about property?",
+    "What do historians criticize?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which founding principles do you teach?",
+    "How do you check a book's claims?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the Declaration of Independence and compare."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The 5000 Year Leap (editions)",
+   "url": "https://openlibrary.org/works/OL5478659W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
