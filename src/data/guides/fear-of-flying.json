@@ -1,0 +1,85 @@
+{
+ "slug": "fear-of-flying",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Erica Jong's novel follows Isadora Wing, a young New York poet traveling to a psychoanalytic conference in Vienna with her husband. Restless and full of fantasies, she runs off with an English analyst on a road trip across Europe, searching for freedom and herself.",
+ "whyNow": "It is a frank, funny feminist landmark of the 1970s.",
+ "setting": {
+  "place": "Vienna and across Europe",
+  "time": "The early 1970s; published 1973"
+ },
+ "themes": [
+  "Freedom",
+  "Sexuality",
+  "Marriage",
+  "Identity"
+ ],
+ "kids": {
+  "ages": "Not for kids",
+  "short": "Adults",
+  "mode": "Adults only.",
+  "notes": [
+   "Explicit sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was Isadora afraid of?",
+    "Did she find freedom?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does she leave Bennett?",
+    "What does Adrian offer?",
+    "What is she looking for?",
+    "How did the book change attitudes?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How have women's lives changed since the 1970s?",
+    "What does freedom mean in marriage?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Discuss the book's influence."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Fear of Flying (editions)",
+   "url": "https://openlibrary.org/works/OL10504086W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Fear of Flying (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1088550",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Fear of flying; a novel.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015011702308",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

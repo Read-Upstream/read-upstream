@@ -1,0 +1,85 @@
+{
+ "slug": "far-from-the-madding-crowd",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Thomas Hardy's novel follows Bathsheba Everdene, an independent young woman who inherits a farm in rural Wessex. She is courted by three very different men: the loyal shepherd Gabriel Oak, the obsessive farmer William Boldwood and the dashing soldier Sergeant Troy.",
+ "whyNow": "It is a rich, romantic novel about independence and love.",
+ "setting": {
+  "place": "Wessex, rural England",
+  "time": "The 1860s; published 1874"
+ },
+ "themes": [
+  "Love",
+  "Independence",
+  "Loyalty",
+  "Pride"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Fine for teens.",
+  "notes": [
+   "A death in childbirth and a murder."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Whom should Bathsheba have married?",
+    "What did Gabriel teach her?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Bathsheba send the valentine?",
+    "What does Troy offer?",
+    "What happens to Fanny Robin?",
+    "How does Gabriel stay loyal?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What makes a good partner?",
+    "How do you teach kids loyalty?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Watch the 2015 film and compare."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Far from the Madding Crowd (editions)",
+   "url": "https://openlibrary.org/works/OL44995W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Far from the Madding Crowd (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5642996",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Far from the Madding Crowd, ebook #107",
+   "url": "https://www.gutenberg.org/ebooks/107",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

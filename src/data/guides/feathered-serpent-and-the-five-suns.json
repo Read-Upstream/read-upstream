@@ -1,0 +1,74 @@
+{
+ "slug": "feathered-serpent-and-the-five-suns",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Duncan Tonatiuh's picture book retells an Aztec creation myth. After four suns and four worlds have ended, the feathered serpent god Quetzalcóatl journeys to Mictlán, the land of the dead, to recover the bones of past humans and create new people for the fifth sun.",
+ "whyNow": "It is a vivid introduction to Mexican mythology, in Mixtec-inspired art.",
+ "setting": {
+  "place": "Ancient Mexico and the underworld",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Creation",
+  "Myth",
+  "Courage",
+  "Sacrifice"
+ ],
+ "kids": {
+  "ages": "Aloud from 5",
+  "short": "5 and up",
+  "mode": "Read it aloud and study the art.",
+  "notes": [
+   "The land of the dead."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Quetzalcóatl trick the lord of the dead?",
+    "Why five suns?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What happened to the first four worlds?",
+    "Who rules Mictlán?",
+    "How are new people made?",
+    "What does the myth teach?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which creation stories does your family tell?",
+    "How do you teach kids about other cultures' myths?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw in the style of the codices."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Feathered Serpent and the Five Suns (editions)",
+   "url": "https://openlibrary.org/works/OL21683350W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

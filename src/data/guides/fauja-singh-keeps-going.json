@@ -1,0 +1,74 @@
+{
+ "slug": "fauja-singh-keeps-going",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Simran Jeet Singh's picture book tells the true story of Fauja Singh, born in Punjab, India, with legs too weak to walk until he was five. He kept going all his life, and at age one hundred became the oldest person to run a full marathon.",
+ "whyNow": "It is an inspiring true story about perseverance at any age.",
+ "setting": {
+  "place": "Punjab, India, and London",
+  "time": "1911 to 2011; published 2020"
+ },
+ "themes": [
+  "Perseverance",
+  "Faith",
+  "Age",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read it aloud.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Fauja keep going?",
+    "What would you do at one hundred?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What was hard for Fauja as a child?",
+    "Who believed in him?",
+    "Why did he start running?",
+    "How does his Sikh faith help?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who in your family never gives up?",
+    "How do you help kids keep going?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Go for a family walk or run."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Fauja Singh Keeps Going (editions)",
+   "url": "https://openlibrary.org/works/OL21586822W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

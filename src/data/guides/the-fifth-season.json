@@ -1,0 +1,88 @@
+{
+ "slug": "the-fifth-season",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "N.K. Jemisin's novel is set on the Stillness, a supercontinent wracked by catastrophic earthquakes and long 'Seasons' of disaster. Orogenes, people who can control the earth's energy, are feared and enslaved. Essun, an orogene in hiding, sets out to find her daughter after her husband kills their son and flees, as a new Season begins.",
+ "whyNow": "It is a Hugo winner, a brilliant and devastating fantasy about oppression and survival.",
+ "setting": {
+  "place": "The Stillness",
+  "time": "The far future; published 2015"
+ },
+ "themes": [
+  "Oppression",
+  "Motherhood",
+  "Survival",
+  "Power"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Child murder, slavery, sexual content and violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who is 'you' in the story?",
+    "What did the twist reveal?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are orogenes?",
+    "What is the Fulcrum?",
+    "How are the three storylines connected?",
+    "What does the obelisk do?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do societies treat people they fear?",
+    "What would you do to find your child?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the second book, The Obelisk Gate."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Fifth Season (editions)",
+   "url": "https://openlibrary.org/works/OL17363125W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Fifth Season (facts)",
+   "url": "https://www.wikidata.org/wiki/Q25217632",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The fifth season /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h29z8m",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Hugo Award for Best Novel, 2016"
+ ]
+}

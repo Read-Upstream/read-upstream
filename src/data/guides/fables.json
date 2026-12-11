@@ -1,0 +1,88 @@
+{
+ "slug": "fables",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Arnold Lobel's book offers twenty short original fables, each one page with a picture and a moral, about animals such as a crocodile who loves wallpaper, an elephant who reads to his son and a bad kangaroo.",
+ "whyNow": "It is a Caldecott winner, wry and wise.",
+ "setting": {
+  "place": "An animal world",
+  "time": "Published 1980"
+ },
+ "themes": [
+  "Wisdom",
+  "Humor",
+  "Morals",
+  "Character"
+ ],
+ "kids": {
+  "ages": "Aloud from 5",
+  "short": "5 and up",
+  "mode": "Read one fable a night.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which moral was best?",
+    "Which animal was silliest?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the crocodile's problem?",
+    "What does the bad kangaroo learn?",
+    "Are the morals always serious?",
+    "What would your fable be?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which sayings do you live by?",
+    "How do you teach kids lessons with stories?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a one-page fable together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Fables (editions)",
+   "url": "https://openlibrary.org/works/OL15688509W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Fables (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5427936",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Fables /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000703499",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1981"
+ ]
+}

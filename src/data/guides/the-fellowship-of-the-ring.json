@@ -1,0 +1,79 @@
+{
+ "slug": "the-fellowship-of-the-ring",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "J.R.R. Tolkien's first volume of The Lord of the Rings follows Frodo Baggins, a hobbit who inherits the One Ring, a weapon of the Dark Lord Sauron. With Gandalf the wizard, his friend Sam and seven companions of the Fellowship, Frodo sets out from the Shire to destroy it.",
+ "whyNow": "It begins the great fantasy epic about friendship, courage and temptation.",
+ "setting": {
+  "place": "Middle-earth",
+  "time": "Published 1954"
+ },
+ "themes": [
+  "Friendship",
+  "Courage",
+  "Temptation",
+  "Duty"
+ ],
+ "kids": {
+  "ages": "Alone from 10; aloud from 8",
+  "short": "8 and up",
+  "mode": "Read it aloud together.",
+  "notes": [
+   "Battles and frightening creatures."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who is your favorite companion?",
+    "Why must the Ring be destroyed?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Gandalf refuse the Ring?",
+    "What happens in Moria?",
+    "What does Galadriel show Frodo?",
+    "Why does the Fellowship break?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who would be in your fellowship?",
+    "How do you resist temptation?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw a map of Frodo's journey."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Fellowship of the Ring (editions)",
+   "url": "https://openlibrary.org/works/OL14933414W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Fellowship of the Ring (facts)",
+   "url": "https://www.wikidata.org/wiki/Q208002",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

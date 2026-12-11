@@ -1,0 +1,79 @@
+{
+ "slug": "far-from-the-tree",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Andrew Solomon interviewed hundreds of families whose children are profoundly different from their parents: children who are deaf, have dwarfism, Down syndrome, autism, schizophrenia or severe disabilities, are prodigies, were conceived in rape, became criminals or are transgender. He explores how parents come to love and accept them.",
+ "whyNow": "It is a vast, compassionate book about love and difference.",
+ "setting": {
+  "place": "Families in America and beyond",
+  "time": "Published 2012"
+ },
+ "themes": [
+  "Love",
+  "Difference",
+  "Identity",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Not for kids",
+  "short": "Adults",
+  "mode": "For adults.",
+  "notes": [
+   "Discussion of rape, crime and severe illness."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which family moved you most?",
+    "What did you learn about acceptance?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are horizontal identities?",
+    "How do parents move from grief to love?",
+    "What does Solomon learn about himself?",
+    "What does the deaf community teach?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How is your child different from you?",
+    "How do you accept what you didn't expect?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read one chapter together with your partner."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Far from the Tree (editions)",
+   "url": "https://openlibrary.org/works/OL16654793W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Far from the Tree (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7165186",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

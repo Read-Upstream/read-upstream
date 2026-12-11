@@ -1,0 +1,85 @@
+{
+ "slug": "the-face-of-battle",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Keegan, a military historian, examines what it was actually like to fight in three battles: Agincourt in 1415, Waterloo in 1815 and the Somme in 1916. He looks at weapons, wounds, fear and how ordinary soldiers stood their ground.",
+ "whyNow": "It is a classic that changed how war history is written.",
+ "setting": {
+  "place": "Agincourt, Waterloo and the Somme",
+  "time": "1415 to 1916; published 1976"
+ },
+ "themes": [
+  "War",
+  "Courage",
+  "Fear",
+  "History"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read with older teens.",
+  "notes": [
+   "Graphic descriptions of combat."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which battle surprised you?",
+    "Why did soldiers stand and fight?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did archers win at Agincourt?",
+    "What happened to the squares at Waterloo?",
+    "Why was the Somme so deadly?",
+    "How has battle changed?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who in your family fought?",
+    "How do you talk with kids about war?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit a war memorial."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Face of Battle (editions)",
+   "url": "https://openlibrary.org/works/OL816407W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Face of Battle (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3796292",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The face of battle /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015007696753",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
