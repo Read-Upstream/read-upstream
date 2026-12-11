@@ -1,0 +1,80 @@
+{
+ "slug": "the-crisis-of-islam",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Bernard Lewis, a historian of the Middle East, wrote this short book after the attacks of September 11, 2001. He traces the history of relations between Islam and the West, the roots of anti-Western resentment and the rise of radical movements like al-Qaeda.",
+ "whyNow": "It is a brief, much-debated history of Islam and the West.",
+ "setting": {
+  "place": "The Middle East and the West",
+  "time": "Published 2003"
+ },
+ "themes": [
+  "Religion",
+  "History",
+  "Conflict",
+  "Politics"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Read alongside other perspectives.",
+  "notes": [
+   "Discussion of terrorism."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Lewis argue?",
+    "Which critics would disagree?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the history of the caliphate?",
+    "How did colonialism affect the region?",
+    "What is Wahhabism?",
+    "What does Lewis predict?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about 9/11?",
+    "How do you learn about other faiths?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read a Muslim scholar's response."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Crisis of Islam (editions)",
+   "url": "https://openlibrary.org/works/OL5856486W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The crisis of Islam : holy war and unholy terror /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015056269494",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

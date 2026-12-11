@@ -1,0 +1,88 @@
+{
+ "slug": "daniel-boone",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "James Daugherty's biography, illustrated with his own bold drawings, tells the life of Daniel Boone, the frontiersman who explored and settled Kentucky in the 1700s. It celebrates Boone as a hero, and its portrayal of Native Americans is outdated and one-sided.",
+ "whyNow": "It is a Newbery winner, best read with a critical eye.",
+ "setting": {
+  "place": "Pennsylvania, North Carolina and Kentucky",
+  "time": "1734 to 1820; published 1939"
+ },
+ "themes": [
+  "Frontier",
+  "Courage",
+  "Exploration",
+  "History"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it together and discuss how Native people are portrayed.",
+  "notes": [
+   "Violence and racist portrayals of Native Americans."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Boone a hero?",
+    "Whose story is missing?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Boone go to Kentucky?",
+    "What was the Wilderness Road?",
+    "How is his capture by the Shawnee told?",
+    "How would a Shawnee historian tell it?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you read old books with stereotypes?",
+    "Who were the pioneers in your family?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read a Shawnee account of the period."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Daniel Boone (editions)",
+   "url": "https://openlibrary.org/works/OL2813212W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Daniel Boone (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5216607",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Daniel Boone /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015027551236",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1940"
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "darkness-visible",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "William Styron's short memoir describes his descent into severe depression in 1985, at age sixty, from the first symptoms in Paris to the brink of suicide, his hospitalization and his recovery. He writes to help others understand an illness that words barely capture.",
+ "whyNow": "It is a brief, honest classic about depression.",
+ "setting": {
+  "place": "Connecticut and Paris",
+  "time": "1985; published 1990"
+ },
+ "themes": [
+  "Depression",
+  "Recovery",
+  "Honesty",
+  "Hope"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Read it with older teens if depression touches your family.",
+  "notes": [
+   "Suicidal thoughts and severe depression."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Styron help you understand?",
+    "What saved him?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does depression begin for him?",
+    "Why does he dislike the word 'depression'?",
+    "What happens in the hospital?",
+    "What does the title mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk about mental illness at home?",
+    "Who can you call for help?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Share a mental health resource with your family."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Darkness Visible (editions)",
+   "url": "https://openlibrary.org/works/OL86535W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Darkness Visible (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3064079",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Darkness visible : a memoir of madness /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076002858194",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

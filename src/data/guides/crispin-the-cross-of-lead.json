@@ -1,0 +1,88 @@
+{
+ "slug": "crispin-the-cross-of-lead",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Avi's novel is set in England in 1377. A thirteen-year-old peasant boy known only as 'Asta's son' is declared a 'wolf's head,' anyone may kill him, after his mother dies. He flees with her lead cross, learns his name is Crispin and joins a juggler named Bear, who teaches him freedom.",
+ "whyNow": "It is a Newbery winner, an exciting medieval adventure.",
+ "setting": {
+  "place": "Medieval England",
+  "time": "1377; published 2002"
+ },
+ "themes": [
+  "Freedom",
+  "Identity",
+  "Courage",
+  "Mentorship"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it aloud together.",
+  "notes": [
+   "Violence and murder."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Bear teach Crispin?",
+    "What's written on the cross?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Crispin hunted?",
+    "Who is Bear?",
+    "What is his secret?",
+    "How does Crispin become free?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who taught you to be brave?",
+    "What does freedom mean?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about the Peasants' Revolt."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Crispin: The Cross of Lead (editions)",
+   "url": "https://openlibrary.org/works/OL16813162W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Crispin: The Cross of Lead (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5186028",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Crispin : the cross of lead /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015056265724",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 2003"
+ ]
+}

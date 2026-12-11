@@ -1,0 +1,74 @@
+{
+ "slug": "confucius-from-the-heart",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Yu Dan, a Chinese media professor, turned her television lectures on the Analects of Confucius into a hugely popular book. She applies Confucius's sayings to modern life, focusing on inner peace, friendship, ambition and how to live well.",
+ "whyNow": "It is a bestselling, accessible introduction to Confucius.",
+ "setting": {
+  "place": "Modern China",
+  "time": "Published 2006"
+ },
+ "themes": [
+  "Wisdom",
+  "Contentment",
+  "Friendship",
+  "Character"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read alongside the Analects.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which saying helped you?",
+    "Is it true to Confucius?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Yu Dan say about the heart?",
+    "How does she see friendship?",
+    "What critics said?",
+    "How is Confucius relevant?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which wise sayings guide your family?",
+    "How do you find inner peace?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read a few Analects together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Confucius from the Heart (于丹《论语》心得) (editions)",
+   "url": "https://openlibrary.org/works/OL20376690W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

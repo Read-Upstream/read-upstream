@@ -1,0 +1,85 @@
+{
+ "slug": "darkness-at-noon",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Arthur Koestler's novel follows Nikolai Rubashov, an old Bolshevik revolutionary imprisoned by the regime he helped build, during Stalin's purges of the 1930s. Interrogated by an old comrade and a ruthless young officer, he is brought to confess to crimes he did not commit.",
+ "whyNow": "It is a chilling classic about totalitarianism and conscience.",
+ "setting": {
+  "place": "A Soviet prison",
+  "time": "The late 1930s; published 1940"
+ },
+ "themes": [
+  "Totalitarianism",
+  "Conscience",
+  "Truth",
+  "Ideology"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with older teens.",
+  "notes": [
+   "Imprisonment and executions."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did Rubashov confess?",
+    "Can the ends justify the means?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who are Ivanov and Gletkin?",
+    "What does Rubashov remember?",
+    "What is the tapping code?",
+    "What does he realize before he dies?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you sacrificed truth for a cause?",
+    "How do you teach kids about tyranny?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about the Moscow show trials."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Darkness at Noon (editions)",
+   "url": "https://openlibrary.org/works/OL804246W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Darkness at Noon (facts)",
+   "url": "https://www.wikidata.org/wiki/Q73580",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Darkness at noon /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000674427",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

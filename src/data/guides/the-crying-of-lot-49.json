@@ -1,0 +1,85 @@
+{
+ "slug": "the-crying-of-lot-49",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Thomas Pynchon's short novel follows Oedipa Maas, a California housewife named executor of her ex-lover's estate. She stumbles on clues to the Tristero, a secret underground postal system that may go back centuries, or may be a hoax or her own paranoia.",
+ "whyNow": "It is Pynchon's shortest, funniest novel, about paranoia and meaning.",
+ "setting": {
+  "place": "Southern California",
+  "time": "The 1960s; published 1966"
+ },
+ "themes": [
+  "Paranoia",
+  "Meaning",
+  "Communication",
+  "Conspiracy"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Drug use and some sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Is the Tristero real?",
+    "What is lot 49?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Oedipa find?",
+    "What is W.A.S.T.E.?",
+    "What does the play show?",
+    "Why end before the auction?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you tell a pattern from a coincidence?",
+    "Why do conspiracies attract people?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look for a muted post horn in the world around you."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Crying of Lot 49 (editions)",
+   "url": "https://openlibrary.org/works/OL2636665W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Crying of Lot 49 (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2344707",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The crying of lot 49.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015035329427",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

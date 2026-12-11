@@ -1,0 +1,88 @@
+{
+ "slug": "the-dark-frigate",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Charles Boardman Hawes's adventure novel follows Philip Marsham, a young English sailor in the 1600s who joins the crew of the Rose of Devon. When the ship is seized by pirates, Philip is forced to sail with them and must find a way back to honest life.",
+ "whyNow": "It is a Newbery-winning swashbuckler.",
+ "setting": {
+  "place": "England and the Atlantic",
+  "time": "The 1600s; published 1923"
+ },
+ "themes": [
+  "Adventure",
+  "Honor",
+  "Piracy",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Alone from 11",
+  "short": "11 and up",
+  "mode": "Read it aloud for the old-fashioned language.",
+  "notes": [
+   "Violence and hangings."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Philip stay honest?",
+    "Who was the worst pirate?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Philip go to sea?",
+    "How do pirates take the ship?",
+    "What does Philip do among them?",
+    "How does he escape?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What adventure would you take?",
+    "How do you stay good in bad company?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn some sailing terms from the book."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Dark Frigate (editions)",
+   "url": "https://openlibrary.org/works/OL2575594W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Dark Frigate (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7728939",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Dark Frigate, ebook #50598",
+   "url": "https://www.gutenberg.org/ebooks/50598",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1924"
+ ]
+}

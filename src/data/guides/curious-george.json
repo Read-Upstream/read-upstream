@@ -1,0 +1,79 @@
+{
+ "slug": "curious-george",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "H.A. Rey and Margret Rey's picture book follows George, a curious little monkey captured in Africa by the Man with the Yellow Hat and taken to the city. His curiosity gets him into trouble, from calling the fire department to floating away on balloons.",
+ "whyNow": "It is a classic about curiosity and mischief.",
+ "setting": {
+  "place": "Africa and a big city",
+  "time": "Published 1941"
+ },
+ "themes": [
+  "Curiosity",
+  "Mischief",
+  "Adventure",
+  "Kindness"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Read it aloud.",
+  "notes": [
+   "George is captured from the wild; worth talking about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was George's funniest trouble?",
+    "Was it okay to take George from Africa?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does George get in trouble?",
+    "What happens with the phone?",
+    "How does he escape prison?",
+    "Where does he end up?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you handle a curious child?",
+    "What mischief did you get into?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about the Reys' escape from Paris on bicycles."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Curious George (editions)",
+   "url": "https://openlibrary.org/works/OL2023849W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Curious George (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5194776",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
