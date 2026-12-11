@@ -17,8 +17,7 @@ import {
 } from "@/lib/marathons";
 import { ReadingSchedule } from "@/components/ReadingSchedule";
 
-/** `chartOnly` shows just the wall chart for the book's first format (the demo's step 1); the planning form is hidden. */
-export function Planner({ m, chartOnly = false }: { m: Marathon; chartOnly?: boolean }) {
+export function Planner({ m }: { m: Marathon }) {
   const [presetId, setPresetId] = useState(m.presets[0]?.id ?? "");
   const [plan, setPlan] = useState<Plan>(() => planFromPreset(m.presets[0]));
   const { days, night } = useMemo(() => schedule(m, plan), [m, plan]);
@@ -45,7 +44,6 @@ export function Planner({ m, chartOnly = false }: { m: Marathon; chartOnly?: boo
 
   return (
     <div className="@container">
-      {!chartOnly && (
       <section className="card p-5 print:hidden" aria-labelledby="plan-h">
         <h2 id="plan-h" className="text-heading">Plan your read-a-thon</h2>
         <p className="mt-1 text-fg-muted">
@@ -197,9 +195,8 @@ export function Planner({ m, chartOnly = false }: { m: Marathon; chartOnly?: boo
 
         <Replan m={m} plan={plan} onChange={(replan) => set({ replan })} />
       </section>
-      )}
 
-      <section className={chartOnly ? "" : "mt-8"} aria-labelledby="wall-h">
+      <section className="mt-8" aria-labelledby="wall-h">
         <div className="flex flex-wrap items-end justify-between gap-3 print:hidden">
           <h2 id="wall-h" className="text-heading">Wall chart</h2>
           <button type="button" className="btn-secondary" onClick={() => window.print()}>

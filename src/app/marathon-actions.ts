@@ -4,6 +4,7 @@ import { headers } from "next/headers";
 import { createHash } from "crypto";
 import { slugify } from "@/lib/clubs";
 import { getMarathon } from "@/lib/marathons";
+import { MAX_PAGES, MIN_PAGES, OWN_BOOK_ID, bookMarathon, type OwnBook } from "@/lib/book-marathon";
 import { isValidISODate } from "@/lib/dates";
 import {
   addResponse,
@@ -43,7 +44,17 @@ export type EventFormState = { status: "idle" | "error"; message: string; field?
  * their changes (Jordan, 10 Dec: "The changes I'm making ... are not saving").
  */
 function parseEvent(form: FormData, isNew: boolean): { details: EventDetails; priv: EventPrivate } | { field: string; message: string } {
-  const m = getMarathon(String(form.get("marathonId") ?? ""));
+  const id = String(form.get("marathonId") ?? "");
+  let book: OwnBook | undefined;
+  if (id === OWN_BOOK_ID) {
+    const title = clean(form.get("bookTitle"), 200);
+    const pages = Math.round(Number(form.get("bookPages")));
+    if (!title) return { field: "marathonId", message: "Choose a book." };
+    if (!Number.isFinite(pages) || pages < MIN_PAGES || pages > MAX_PAGES)
+      return { field: "bookPages", message: `Add about how many pages the book has (${MIN_PAGES} to ${MAX_PAGES}).` };
+    book = { title, author: clean(form.get("bookAuthor"), 100), pages };
+  }
+  const m = book ? bookMarathon(book) : getMarathon(id);
   if (!m) return { field: "marathonId", message: "Choose a book." };
   const preset = m.presets.find((p) => p.id === form.get("presetId")) ?? m.presets[0];
   const group = clean(form.get("group"), 80);
@@ -77,6 +88,7 @@ function parseEvent(form: FormData, isNew: boolean): { details: EventDetails; pr
   return {
     details: {
       marathonId: m.id,
+      ...(book ? { book } : {}),
       presetId: preset.id,
       group,
       host,
@@ -116,7 +128,8 @@ export async function createMarathonEvent(_prev: EventFormState, form: FormData)
   if (clean(form.get("website"), 100)) return { status: "error", message: "Something went wrong. Please try again." };
   const p = parseEvent(form, true);
   if ("field" in p) return { status: "error", ...p };
-  const base = `${slugify(p.details.group).slice(0, 40) || "group"}-${p.details.marathonId}`.replace(/-+$/g, "");
+  const bookPart = p.details.book ? slugify(p.details.book.title).slice(0, 30) : p.details.marathonId;
+  const base = `${slugify(p.details.group).slice(0, 40) || "group"}-${bookPart}`.replace(/-+$/g, "");
   const r = await createEvent({ baseSlug: base, details: p.details, priv: p.priv, ipHash: await ipHash(), where: await whereOf(form, p.details.town) });
   if (r === "rate_limited") return { status: "error", message: "That's a lot of new read-a-thons from here today. Please try again tomorrow." };
   return { status: "ok", slug: r.slug, key: r.key };

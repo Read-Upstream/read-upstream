@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import { claimEvent, organizerEvent } from "@/lib/marathon-events";
+import { claimEvent, organizerEvent, popularCovers } from "@/lib/marathon-events";
 import { currentPerson } from "@/lib/members";
-import { getMarathon } from "@/lib/marathons";
+import { eventMarathon } from "@/lib/book-marathon";
 import { EventGate } from "./EventGate";
 import { EventOrganizer } from "./EventOrganizer";
 
@@ -21,6 +21,7 @@ export default async function EventOrganizePage({ params, searchParams }: PagePr
   const me = ev && key ? await currentPerson() : null;
   if (me) await claimEvent(slug, key, me.id);
   if (!ev) return <EventGate slug={slug} tried={Boolean(key)} />;
-  const m = getMarathon(ev.details.marathonId)!;
-  return <EventOrganizer slug={slug} orgKey={key} initial={ev} bookTitle={m.title} isNew={isNew === "1"} startEditing={edit === "1"} />;
+  const m = eventMarathon(ev.details)!;
+  const covers = await popularCovers();
+  return <EventOrganizer slug={slug} orgKey={key} initial={ev} bookTitle={m.title} isNew={isNew === "1"} startEditing={edit === "1"} covers={covers} />;
 }
