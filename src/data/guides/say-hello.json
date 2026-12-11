@@ -1,0 +1,74 @@
+{
+ "slug": "say-hello",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Rachel Isadora's picture book follows Carmelita, who walks through her city neighborhood with her mother and her dog, Manny, to visit her abuela. Along the way, she greets her neighbors in their own languages: hola, salaam, ciao, ni hao and more.",
+ "whyNow": "It is a cheerful book about friendly neighborhoods and many languages.",
+ "setting": {
+  "place": "A city neighborhood",
+  "time": "Published 2010"
+ },
+ "themes": [
+  "Neighbors",
+  "Languages",
+  "Friendliness",
+  "Community"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Say each hello together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How many ways to say hello can you learn?",
+    "Who would you greet in your neighborhood?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What languages does Carmelita hear?",
+    "Why does she say hello to everyone?",
+    "Who is her favorite neighbor?",
+    "What does Manny do?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Do you know your neighbors?",
+    "How do you teach kids to be friendly?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn hello in three new languages."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Say Hello! (editions)",
+   "url": "https://openlibrary.org/works/OL497640W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

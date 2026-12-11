@@ -1,0 +1,85 @@
+{
+ "slug": "the-second-shift",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Arlie Hochschild, a Berkeley sociologist, studied couples in which both partners worked full time. She found that most women came home to a 'second shift' of housework and childcare, adding up to an extra month of work a year, and explored the tensions this caused in marriages.",
+ "whyNow": "It is a landmark study that still shapes talk about work and family. A couple can read it together.",
+ "setting": {
+  "place": "The San Francisco Bay Area",
+  "time": "The 1980s; published 1989"
+ },
+ "themes": [
+  "Marriage",
+  "Work",
+  "Gender",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "For parents mainly.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Does your home have a second shift?",
+    "Which couple did you recognize?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the second shift?",
+    "Why do men and women see housework differently?",
+    "What are 'family myths'?",
+    "How has it changed since 1989?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your family share work?",
+    "What do your kids learn from it?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make a chart of who does what at home."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Second Shift (editions)",
+   "url": "https://openlibrary.org/works/OL2627285W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Second Shift (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7762955",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The second shift : working parents and the revolution at home /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015039060663",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

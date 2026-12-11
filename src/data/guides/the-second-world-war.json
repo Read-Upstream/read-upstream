@@ -1,0 +1,86 @@
+{
+ "slug": "the-second-world-war",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Winston Churchill's six-volume history tells of the war he led Britain through, from the failures of the 1930s to victory in 1945. Drawing on his own papers, he writes about the fall of France, the Battle of Britain, his alliance with Roosevelt and Stalin, and the plans for peace.",
+ "whyNow": "It is the war told by one of its great leaders. A club can read the volume about 1940, Their Finest Hour.",
+ "setting": {
+  "place": "Britain, Europe and the world",
+  "time": "1919 to 1945; published 1948 to 1953"
+ },
+ "themes": [
+  "War",
+  "Leadership",
+  "Courage",
+  "Alliance",
+  "History"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read the abridged one-volume edition with a teen.",
+  "notes": [
+   "War violence and loss."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which chapter gripped you?",
+    "What did you learn about leadership?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Churchill view the 1930s?",
+    "What made 1940 Britain's finest hour?",
+    "How did he deal with Stalin?",
+    "How is his history also a defense of himself?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What makes a leader in a crisis?",
+    "How do you teach kids about the war?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read one of Churchill's 1940 speeches aloud."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Second World War (editions)",
+   "url": "https://openlibrary.org/works/OL134333W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Second World War (facts)",
+   "url": "https://www.wikidata.org/wiki/Q209788",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Second World War.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=inu.39000013220632",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "science-and-civilisation-in-china",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Joseph Needham, a Cambridge biochemist, led a huge, multi-volume study of science and technology in China. It shows that China invented paper, printing, gunpowder, the compass and much more long before Europe, and asks why modern science arose in Europe instead, known as the Needham Question.",
+ "whyNow": "It is one of the great scholarly works of the twentieth century. A club can dip into one volume.",
+ "setting": {
+  "place": "China",
+  "time": "From ancient times to the 1600s; published 1954 to today"
+ },
+ "themes": [
+  "Science",
+  "Invention",
+  "China",
+  "History",
+  "Civilization"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults; pick one topic of interest.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which Chinese invention surprised you?",
+    "How would you answer the Needham Question?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did China invent first?",
+    "Why didn't modern science emerge in China?",
+    "How did inventions travel west?",
+    "Is the question even fair?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach kids about other civilizations?",
+    "What invention matters most to you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make a simple compass with a magnet and needle."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Science and Civilisation in China (editions)",
+   "url": "https://openlibrary.org/works/OL1186505W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Science and Civilisation in China (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7433621",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Science and civilisation in China /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x004353477",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

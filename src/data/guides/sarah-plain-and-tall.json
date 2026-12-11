@@ -1,0 +1,89 @@
+{
+ "slug": "sarah-plain-and-tall",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Patricia MacLachlan's short novel is narrated by Anna, who lives on the prairie with her widowed father and her little brother Caleb. Papa advertises for a wife, and Sarah, a woman from Maine who misses the sea, comes to visit for a month, and the children hope she will stay.",
+ "whyNow": "It is a short, tender story about loss, love and finding a new family.",
+ "setting": {
+  "place": "The prairie, probably Kansas",
+  "time": "The late 1800s; published 1985"
+ },
+ "themes": [
+  "Family",
+  "Loss",
+  "Love",
+  "Home",
+  "Belonging"
+ ],
+ "kids": {
+  "ages": "Alone from 7; aloud from 6",
+  "short": "6 and up",
+  "mode": "A perfect short read-aloud.",
+  "notes": [
+   "A mother's death is remembered."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you want Sarah to stay?",
+    "What did Sarah miss about the sea?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Papa write to Sarah?",
+    "How does Sarah bring the sea to the prairie?",
+    "Why is Caleb afraid?",
+    "What does Sarah decide?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids with a new family member?",
+    "What place do you miss?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw something you'd bring from your favorite place."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Sarah, Plain and Tall (editions)",
+   "url": "https://openlibrary.org/works/OL2949977W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Sarah, Plain and Tall (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7422004",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Sarah, plain and tall /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000058961582",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1986"
+ ]
+}
