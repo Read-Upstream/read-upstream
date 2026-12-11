@@ -1,6 +1,6 @@
 import { shareMeta } from "@/lib/share";
 import Link from "next/link";
-import { Suspense, type CSSProperties, type ReactNode } from "react";
+import { Fragment, Suspense, type CSSProperties, type ReactNode } from "react";
 import { HeroCurrent } from "@/components/Mark";
 import {
   IconChapter,
@@ -435,28 +435,38 @@ export default async function Home() {
         </h2>
         <p className="serif mt-4 max-w-2xl text-heading leading-snug">The decline of reading is the biggest cultural shift of our time.</p>
 
-        <ul className="mt-10 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
-          {STATS.map((s) => {
-            const Icon = STAT_ICON[s.icon];
-            return (
-              <li
-                key={s.figure}
-                className={`flex flex-col rounded-lg border p-4 sm:p-5 ${s.highlight ? "band border-band" : "border-line bg-surface"}`}
-              >
-                <div className={`self-start ${s.highlight ? "rounded-md bg-page p-1" : ""}`}>
-                  <Icon className="size-8 sm:size-10" />
-                </div>
-                <p className={`serif mt-3 text-subheading leading-none whitespace-nowrap sm:mt-4 sm:text-headline ${s.highlight ? "text-accent" : "text-fg"}`}>
-                  {s.figure}
-                </p>
-                <p className="mt-2 text-sm sm:mt-3 sm:text-base">
-                  {s.body}
-                  <Ref k={s.source} onInk={s.highlight} />
-                </p>
-              </li>
-            );
-          })}
-        </ul>
+        {/* 2x2: screen time and reading time across, adults and kids down. On phones each row's name sits above its pair. */}
+        <div className="mt-10 grid max-w-5xl grid-cols-2 gap-3 sm:grid-cols-[auto_1fr_1fr] sm:gap-4">
+          <span className="hidden sm:block" />
+          <p className="eyebrow">Screen time</p>
+          <p className="eyebrow">Reading time</p>
+          {(["adults", "kids"] as const).map((row) => (
+            <Fragment key={row}>
+              <p className="eyebrow col-span-2 mt-3 sm:col-span-1 sm:mt-0 sm:self-center sm:pr-2">{row === "adults" ? "Adults" : "Kids"}</p>
+              {(["screen", "reading"] as const).map((col) => {
+                const s = STATS.find((x) => x.row === row && x.col === col)!;
+                const Icon = STAT_ICON[s.icon];
+                return (
+                  <div
+                    key={col}
+                    className={`flex flex-col rounded-lg border p-4 sm:p-5 ${s.highlight ? "band border-band" : "border-line bg-surface"}`}
+                  >
+                    <div className={`self-start ${s.highlight ? "rounded-md bg-page p-1" : ""}`}>
+                      <Icon className="size-8 sm:size-10" />
+                    </div>
+                    <p className={`serif mt-3 text-subheading leading-none whitespace-nowrap sm:mt-4 sm:text-headline ${s.highlight ? "text-accent" : "text-fg"}`}>
+                      {s.figure}
+                    </p>
+                    <p className="mt-2 text-sm sm:mt-3 sm:text-base">
+                      {s.body}
+                      <Ref k={s.source} onInk={s.highlight} />
+                    </p>
+                  </div>
+                );
+              })}
+            </Fragment>
+          ))}
+        </div>
 
         <div className="mt-14">
           <QuoteCarousel
