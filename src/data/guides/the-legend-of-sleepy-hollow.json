@@ -1,0 +1,85 @@
+{
+ "slug": "the-legend-of-sleepy-hollow",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Washington Irving's story is set in a Dutch village in the Hudson Valley around 1790. Ichabod Crane, a gangly, superstitious schoolmaster, courts the rich Katrina Van Tassel against the rowdy Brom Bones, and rides home one night pursued by the Headless Horseman.",
+ "whyNow": "It is a classic American ghost story, spooky and funny.",
+ "setting": {
+  "place": "Sleepy Hollow, New York",
+  "time": "Around 1790; published 1820"
+ },
+ "themes": [
+  "Superstition",
+  "Rivalry",
+  "Humor",
+  "Folklore"
+ ],
+ "kids": {
+  "ages": "Alone from 10; aloud from 8",
+  "short": "8 and up",
+  "mode": "Read it aloud in the fall.",
+  "notes": [
+   "A spooky chase."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was the Horseman real?",
+    "Who won Katrina?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Ichabod superstitious?",
+    "What does he really want?",
+    "Who is Brom Bones?",
+    "What's the pumpkin about?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which ghost stories did you grow up with?",
+    "How do you enjoy scary stories safely?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Tell ghost stories by flashlight."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Legend of Sleepy Hollow (editions)",
+   "url": "https://openlibrary.org/works/OL63985W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Legend of Sleepy Hollow (facts)",
+   "url": "https://www.wikidata.org/wiki/Q72309",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Legend of Sleepy Hollow, ebook #41",
+   "url": "https://www.gutenberg.org/ebooks/41",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

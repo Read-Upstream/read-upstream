@@ -1,0 +1,74 @@
+{
+ "slug": "life-at-the-bottom-the-worldview-that-makes-the-underclass",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Theodore Dalrymple, the pen name of a British prison and hospital doctor, writes essays drawn from his patients in a poor English city. He argues that ideas spread by intellectuals, about personal responsibility, family and crime, have harmed the poor most of all.",
+ "whyNow": "It is a provocative set of essays about poverty and culture.",
+ "setting": {
+  "place": "An English city's slums and prisons",
+  "time": "Published 2001"
+ },
+ "themes": [
+  "Poverty",
+  "Responsibility",
+  "Culture",
+  "Crime"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Domestic violence, crime and drug use."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which essay struck you?",
+    "Where did you disagree?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Dalrymple blame?",
+    "How do his patients explain themselves?",
+    "What's his view of intellectuals?",
+    "What might critics say?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do ideas affect behavior?",
+    "How do you teach responsibility?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare with a book that argues the opposite."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [
+  {
+   "label": "Life at the bottom : the worldview that makes the underclass /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015054122554",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

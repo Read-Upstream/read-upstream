@@ -1,0 +1,79 @@
+{
+ "slug": "library-lion",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Michelle Knudsen's picture book, illustrated by Kevin Hawkes, is about a lion who walks into a library. The head librarian, Miss Merriweather, lets him stay as long as he follows the rules, until he roars to get help when she falls.",
+ "whyNow": "It is a gentle book about rules and when to break them.",
+ "setting": {
+  "place": "A public library",
+  "time": "Published 2006"
+ },
+ "themes": [
+  "Rules",
+  "Helping",
+  "Libraries",
+  "Kindness"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read it aloud, then visit the library.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did the lion roar?",
+    "Should he have been sent away?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are the library's rules?",
+    "Why does Mr. McBee dislike the lion?",
+    "When is it okay to break a rule?",
+    "How does the story end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you broken a rule for good?",
+    "What do you love about libraries?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit your library."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Library Lion (editions)",
+   "url": "https://openlibrary.org/works/OL167006W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Library Lion (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6542512",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

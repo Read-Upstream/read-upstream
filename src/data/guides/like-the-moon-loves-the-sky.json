@@ -1,0 +1,74 @@
+{
+ "slug": "like-the-moon-loves-the-sky",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Hena Khan's picture book, illustrated by Saffa Khan, is a mother's gentle list of wishes for her child, each one a hope for the child's life. It was inspired by the Arabic word 'inshallah,' meaning 'if God wills.'",
+ "whyNow": "It is a tender, lovely bedtime book about a parent's hopes.",
+ "setting": {
+  "place": "A family's home and the wide world",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Love",
+  "Hope",
+  "Family",
+  "Faith"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Read it at bedtime.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which wish did you like best?",
+    "What would you wish for someone you love?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does 'inshallah' mean?",
+    "What does the mother hope for?",
+    "How do the pictures show love?",
+    "Why compare love to the moon and sky?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you wish for your kids?",
+    "How does faith shape your hopes?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a list of wishes for each other."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Like the Moon Loves the Sky (editions)",
+   "url": "https://openlibrary.org/works/OL20744862W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

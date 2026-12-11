@@ -1,0 +1,68 @@
+{
+ "slug": "letters-speeches-and-writings-of-george-washington",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "This collection gathers George Washington's writings, including wartime letters, the Newburgh address, his inaugural addresses, the Farewell Address and letters about his life at Mount Vernon.",
+ "whyNow": "It shows Washington's character and leadership in his own words.",
+ "setting": {
+  "place": "Virginia, the Revolutionary War and New York and Philadelphia",
+  "time": "1750s to 1799"
+ },
+ "themes": [
+  "Leadership",
+  "Duty",
+  "Union",
+  "Character"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read selections together.",
+  "notes": [
+   "His slaveholding."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about Washington?",
+    "What did the Farewell Address warn?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did he stop the Newburgh conspiracy?",
+    "Why did he step down?",
+    "What did he fear about parties?",
+    "How did he view slavery?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What makes a leader trustworthy?",
+    "How do you teach kids to give up power gracefully?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the Farewell Address together."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

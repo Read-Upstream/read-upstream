@@ -1,0 +1,85 @@
+{
+ "slug": "le-pere-goriot",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Honoré de Balzac's novel is set in a shabby Paris boarding house in 1819. Old Goriot has given all his money to his two daughters, who married into high society and now ignore him. Eugène de Rastignac, an ambitious young law student, watches and learns how Paris really works from the criminal Vautrin.",
+ "whyNow": "It is a great, sharp novel about money, ambition and a father's love.",
+ "setting": {
+  "place": "Paris",
+  "time": "1819; published 1835"
+ },
+ "themes": [
+  "Ambition",
+  "Money",
+  "Fathers and daughters",
+  "Society"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "A death and a planned murder."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did Goriot's daughters deserve him?",
+    "What will Rastignac become?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Goriot give everything away?",
+    "What does Vautrin teach?",
+    "Who comes to the funeral?",
+    "What does Rastignac's challenge to Paris mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do parents give too much?",
+    "What does success cost?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Rastignac's last lines aloud."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Le Père Goriot (editions)",
+   "url": "https://openlibrary.org/works/OL85047W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Le Père Goriot (facts)",
+   "url": "https://www.wikidata.org/wiki/Q240617",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Father Goriot, ebook #1237",
+   "url": "https://www.gutenberg.org/ebooks/1237",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

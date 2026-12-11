@@ -1,0 +1,85 @@
+{
+ "slug": "the-liberal-imagination",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Lionel Trilling's essays examine literature and politics, arguing that American liberals needed the complexity and doubt that great novels teach. He writes on Huckleberry Finn, Henry James, Fitzgerald, Freud, the Kinsey Report and the novel of manners.",
+ "whyNow": "It is a classic of American literary criticism.",
+ "setting": {
+  "place": "Mid-century America",
+  "time": "Published 1950"
+ },
+ "themes": [
+  "Literature",
+  "Politics",
+  "Ideas",
+  "Criticism"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which essay stood out?",
+    "Is Trilling still right?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Trilling find in Huck Finn?",
+    "Why does he value complexity?",
+    "What is the novel of manners?",
+    "How does Freud fit?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which novel changed your views?",
+    "How do books shape politics?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Huck Finn alongside the essay."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Liberal Imagination (editions)",
+   "url": "https://openlibrary.org/works/OL76871W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Liberal Imagination (facts)",
+   "url": "https://www.wikidata.org/wiki/Q30610027",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The liberal imagination; essays on literature and society.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015038904531",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

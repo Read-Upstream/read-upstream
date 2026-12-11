@@ -1,0 +1,68 @@
+{
+ "slug": "letters-and-writings-of-benjamin-franklin",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "This collection gathers Benjamin Franklin's writings, including pieces from Poor Richard's Almanack, his Autobiography, essays, letters and satires on science, virtue, thrift and politics.",
+ "whyNow": "It shows Franklin's wit, curiosity and practical wisdom.",
+ "setting": {
+  "place": "Philadelphia, London and Paris",
+  "time": "1720s to 1790"
+ },
+ "themes": [
+  "Wisdom",
+  "Science",
+  "Self-improvement",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Read short pieces together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which saying did you like?",
+    "Was Franklin funny?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are his thirteen virtues?",
+    "How did he approach science?",
+    "What do the satires mock?",
+    "What did he think of slavery late in life?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What self-improvement habits do you have?",
+    "Which sayings did you grow up with?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Try Franklin's virtue chart for a week."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

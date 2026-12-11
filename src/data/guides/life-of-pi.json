@@ -1,0 +1,82 @@
+{
+ "slug": "life-of-pi",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Yann Martel's novel follows Pi Patel, a boy from Pondicherry, India, who practices Hinduism, Christianity and Islam at once. When the ship carrying his family's zoo to Canada sinks, Pi is stranded for 227 days in a lifeboat with a Bengal tiger named Richard Parker.",
+ "whyNow": "It is a Booker winner about survival, faith and storytelling.",
+ "setting": {
+  "place": "Pondicherry and the Pacific Ocean",
+  "time": "The 1970s; published 2001"
+ },
+ "themes": [
+  "Faith",
+  "Survival",
+  "Storytelling",
+  "Truth"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Fine for teens.",
+  "notes": [
+   "Animal violence and an implied human death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which story do you believe?",
+    "What did Richard Parker mean to Pi?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Pi follow three religions?",
+    "How does he survive?",
+    "What is the floating island?",
+    "Which story is 'better'?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do stories help us survive?",
+    "How does your family talk about faith?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Watch the film and compare."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Life of Pi (editions)",
+   "url": "https://openlibrary.org/works/OL2827199W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Life of Pi (facts)",
+   "url": "https://www.wikidata.org/wiki/Q374204",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Booker Prize, 2002"
+ ]
+}

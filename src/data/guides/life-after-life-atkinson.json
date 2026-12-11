@@ -1,0 +1,82 @@
+{
+ "slug": "life-after-life-atkinson",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Kate Atkinson's novel follows Ursula Todd, born in England in 1910, who dies and is born again, over and over. Each life takes a different path, through the flu pandemic, the Blitz and Nazi Germany, as she slowly senses she might change history.",
+ "whyNow": "It is an inventive, moving novel about chance, war and second chances.",
+ "setting": {
+  "place": "England and Germany",
+  "time": "1910 to the 1940s; published 2013"
+ },
+ "themes": [
+  "Chance",
+  "Death",
+  "War",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Many deaths, the Blitz, sexual assault and domestic abuse."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which life did you like best?",
+    "Could Ursula change history?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Ursula keep dying?",
+    "What does she sense?",
+    "What's the Blitz life like?",
+    "Why kill Hitler?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What choice changed your life?",
+    "How do you think about chance?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about the London Blitz."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Life After Life (editions)",
+   "url": "https://openlibrary.org/works/OL16810448W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Life After Life (facts)",
+   "url": "https://www.wikidata.org/wiki/Q16386674",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Costa Novel Award, 2013"
+ ]
+}
