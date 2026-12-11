@@ -27,7 +27,7 @@ const TOP: Callout[] = [
   {
     icon: ShareIcon,
     title: "Invite anyone with one link",
-    body: "Members tap Copy invite link and send it. A friend sees everything they need and joins in a minute.",
+    body: "Members tap Share invite link and send it. A friend sees everything they need and joins in a minute.",
   },
 ];
 
@@ -43,7 +43,7 @@ const OTHER = [
 ];
 
 /**
- * The demo shows the page as a member sees it, so the RSVP button and Copy invite link are in
+ * The demo shows the page as a member sees it, so the RSVP button and Share invite link are in
  * the phone, but with only what visitors may see: publicClub drops the venue, schedule and exact
  * dates, and the member details are empty. Add to calendar is left out, since with only the month
  * its buttons can't turn on. The invite code is a placeholder (the phone is inert).
@@ -58,7 +58,7 @@ export function ChapterPreview({ chapter }: { chapter?: ChapterWithMeetings | nu
     <div className="grid items-start gap-10 md:grid-cols-[320px_1fr] md:gap-14">
       {c && (
         <DemoPhone label={`Example: the ${c.name} page, as a member sees it on a phone`} className="mx-auto">
-          <ClubPageView c={c} signedIn role={null} member={DEMO_MEMBER} nextDetails={null} nextAddress={null} nextRsvp={DEMO_RSVP} calendar={false} />
+          <ClubPageView c={c} signedIn role={null} member={DEMO_MEMBER} nextDetails={null} nextAddress={null} nextRsvp={DEMO_RSVP} demo />
         </DemoPhone>
       )}
 

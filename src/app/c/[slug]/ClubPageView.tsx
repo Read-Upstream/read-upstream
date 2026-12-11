@@ -45,11 +45,12 @@ export type ClubPageViewProps = {
   memberArea?: ReactNode;
   /** Just joined: show how to put Read Upstream on the home screen, at the very bottom. */
   homeScreen?: boolean;
-  /** The homepage demo turns this off: it shows only the month, so the buttons would sit there greyed out. */
-  calendar?: boolean;
+  /** The homepage demo: no add to calendar (it shows only the month, so the buttons would sit there greyed out),
+   *  and the invite button a phone gets (Share invite link) even on a computer. */
+  demo?: boolean;
 };
 
-export function ClubPageView({ c: club, signedIn, role, member, nextDetails: details, nextAddress, nextRsvp, memberArea, homeScreen = false, calendar = true, takes }: ClubPageViewProps) {
+export function ClubPageView({ c: club, signedIn, role, member, nextDetails: details, nextAddress, nextRsvp, memberArea, homeScreen = false, demo = false, takes }: ClubPageViewProps) {
   // Visitors see the city and the month; the venue, schedule and times are for members.
   const c = member ? club : publicClub(club);
   const nextDetails = member ? details : null;
@@ -134,6 +135,7 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
           shareLabel="Share invite link"
           copyLabel="Copy invite link"
           shareFirst
+          asPhone={demo}
           secondary
           className="mt-4"
         />
@@ -176,7 +178,7 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
             <Link href={`/c/${c.slug}/m/${next.number}`} className={member && !(tonight && nextVideo) ? "btn-primary" : "btn-secondary"}>
               {member ? "RSVP" : "Meeting details"}
             </Link>
-            {member && calendar && !isUndated(next.date) && (
+            {member && !demo && !isUndated(next.date) && (
               <CalendarButtons slug={c.slug} number={next.number} signedIn={signedIn} dated={next.date_precision === "day"} className="order-last mt-2" />
             )}
           </div>
