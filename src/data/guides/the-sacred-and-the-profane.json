@@ -1,0 +1,85 @@
+{
+ "slug": "the-sacred-and-the-profane",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mircea Eliade, a historian of religion, explains how religious people have experienced the world as divided into the sacred and the ordinary. He describes sacred space, such as temples and the center of the world, and sacred time, such as festivals that repeat the creation.",
+ "whyNow": "It is a short, influential introduction to how religion shapes the world. A club can talk about what is sacred to them.",
+ "setting": {
+  "place": "Religions around the world",
+  "time": "Published 1957"
+ },
+ "themes": [
+  "Religion",
+  "Sacred space",
+  "Time",
+  "Myth"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Good for a teen interested in religion.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What place is sacred to you?",
+    "Did Eliade's view make sense?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is a hierophany?",
+    "What makes space sacred?",
+    "How do festivals renew time?",
+    "What has modern life lost?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What rituals mark your family's year?",
+    "How do you teach kids reverence?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit a place that feels sacred to you."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Sacred and the Profane (editions)",
+   "url": "https://openlibrary.org/works/OL748585W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Sacred and the Profane (facts)",
+   "url": "https://www.wikidata.org/wiki/Q66738102",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The sacred and the profane : the nature of religion /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015020405406",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

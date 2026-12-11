@@ -1,0 +1,83 @@
+{
+ "slug": "salt-to-the-sea",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ruta Sepetys's novel follows four young people fleeing the Soviet advance through East Prussia in 1945: Joana, a Lithuanian nurse; Florian, a Prussian with a secret; Emilia, a pregnant Polish girl; and Alfred, a German sailor. They all head for the ship Wilhelm Gustloff, whose sinking became the deadliest disaster in maritime history.",
+ "whyNow": "It is a gripping story of a forgotten tragedy. A family can learn about refugees then and now.",
+ "setting": {
+  "place": "East Prussia and the Baltic Sea",
+  "time": "January 1945; published 2016"
+ },
+ "themes": [
+  "Refugees",
+  "Survival",
+  "Guilt",
+  "Courage",
+  "War"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read it alongside your teen.",
+  "notes": [
+   "War violence, rape and many deaths."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which narrator did you care about most?",
+    "What did you learn about the Gustloff?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What secret does each character carry?",
+    "Why is Alfred so unsettling?",
+    "Why is this disaster forgotten?",
+    "What does the title mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you carry if you had to flee?",
+    "How do you talk with kids about refugees?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up the Wilhelm Gustloff."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Salt to the Sea (editions)",
+   "url": "https://openlibrary.org/works/OL17359139W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Salt to the Sea (facts)",
+   "url": "https://www.wikidata.org/wiki/Q23013809",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Carnegie Medal, 2017"
+ ]
+}

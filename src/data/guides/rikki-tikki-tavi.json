@@ -1,0 +1,74 @@
+{
+ "slug": "rikki-tikki-tavi",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Rudyard Kipling's story, from The Jungle Book, follows Rikki-tikki-tavi, a young mongoose taken in by an English family in India. In the garden, he fights Nag and Nagaina, two deadly cobras, to protect the family and their little boy, Teddy.",
+ "whyNow": "It is a thrilling tale of courage and loyalty.",
+ "setting": {
+  "place": "A bungalow garden in India",
+  "time": "The late 1800s; published 1894"
+ },
+ "themes": [
+  "Courage",
+  "Loyalty",
+  "Protection",
+  "Nature"
+ ],
+ "kids": {
+  "ages": "Alone from 8; aloud from 6",
+  "short": "6 and up",
+  "mode": "Read it aloud; it's exciting.",
+  "notes": [
+   "Fights with snakes and the killing of the cobras."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Rikki beat the cobras?",
+    "Which animal did you like best?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Rikki protect the family?",
+    "How does he use his wits?",
+    "What does Darzee do?",
+    "What makes Rikki brave?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you protect?",
+    "How do you teach kids courage?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn facts about mongooses and cobras."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Rikki-Tikki-Tavi (editions)",
+   "url": "https://openlibrary.org/works/OL20139W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

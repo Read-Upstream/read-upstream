@@ -1,0 +1,89 @@
+{
+ "slug": "salvage-the-bones",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jesmyn Ward's novel follows Esch, a fourteen-year-old girl in a poor Black family in coastal Mississippi, over the twelve days before and after Hurricane Katrina. She is secretly pregnant, her brother Skeetah cares for his prize pit bull and her puppies, and the family prepares for the storm.",
+ "whyNow": "It is a fierce, lyrical novel about family, love and survival.",
+ "setting": {
+  "place": "Bois Sauvage, Mississippi",
+  "time": "August 2005; published 2011"
+ },
+ "themes": [
+  "Family",
+  "Survival",
+  "Motherhood",
+  "Love",
+  "Poverty"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults and older teens.",
+  "notes": [
+   "Teen pregnancy, sex, dogfighting and violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who did you admire most?",
+    "What did you think of Skeetah and China?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Esch see Medea?",
+    "What does China the dog mean?",
+    "How does the family survive the storm?",
+    "What does it mean to salvage the bones?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does your family do in a crisis?",
+    "How do you talk with teens about pregnancy?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make a family emergency plan."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Salvage the Bones (editions)",
+   "url": "https://openlibrary.org/works/OL16086740W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Salvage the Bones (facts)",
+   "url": "https://www.wikidata.org/wiki/Q24037621",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Salvage the bones : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015089676657",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "National Book Award for Fiction, 2011"
+ ]
+}

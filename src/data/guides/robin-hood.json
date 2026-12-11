@@ -1,0 +1,74 @@
+{
+ "slug": "robin-hood",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Roger Lancelyn Green retells the legends of Robin Hood, the outlaw of Sherwood Forest who robs from the rich to give to the poor. With Little John, Friar Tuck, Will Scarlet and Maid Marian, he outwits the Sheriff of Nottingham and serves the true king, Richard.",
+ "whyNow": "It is a classic retelling full of adventure, archery and justice.",
+ "setting": {
+  "place": "Sherwood Forest, England",
+  "time": "The time of King Richard"
+ },
+ "themes": [
+  "Justice",
+  "Courage",
+  "Friendship",
+  "Loyalty"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 7",
+  "short": "7 and up",
+  "mode": "Read it aloud, a tale a night.",
+  "notes": [
+   "Fights and some killings."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which adventure was best?",
+    "Who was your favorite merry man?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Is Robin a hero or a thief?",
+    "How does he outwit the Sheriff?",
+    "Why is he loyal to Richard?",
+    "How did Robin meet Little John?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When is it right to break a law?",
+    "What makes someone a hero?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Practice archery or target throwing."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Robin Hood (editions)",
+   "url": "https://openlibrary.org/works/OL8127317W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

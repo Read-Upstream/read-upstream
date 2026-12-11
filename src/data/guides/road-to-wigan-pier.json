@@ -1,0 +1,86 @@
+{
+ "slug": "road-to-wigan-pier",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "George Orwell traveled to the industrial north of England in 1936 and described the life of coal miners and the unemployed: their cramped homes, dangerous work and poverty. In the second half, he argues for socialism, while criticizing many socialists for their snobbery.",
+ "whyNow": "It is a vivid, honest report on poverty and a provocative essay. A club can talk about class.",
+ "setting": {
+  "place": "Wigan, Sheffield and northern England",
+  "time": "1936; published 1937"
+ },
+ "themes": [
+  "Poverty",
+  "Work",
+  "Class",
+  "Socialism",
+  "Honesty"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read Part One together.",
+  "notes": [
+   "Descriptions of squalor and poverty."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which description stayed with you?",
+    "Do you agree with Orwell?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What was life in the mines like?",
+    "Why does Orwell criticize socialists?",
+    "How does class divide the English?",
+    "Is there a Wigan Pier?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What hard work has your family done?",
+    "How do you teach kids about poverty?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about a coal miner's day."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Road to Wigan Pier (editions)",
+   "url": "https://openlibrary.org/works/OL1168126W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Road to Wigan Pier (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1197966",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The road to Wigan Pier,",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=dul1.ark:/13960/t6j159n78",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

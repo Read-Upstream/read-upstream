@@ -1,0 +1,89 @@
+{
+ "slug": "runaway",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Alice Munro's collection of eight stories follows women in small-town and rural Canada at turning points: running away from or toward a marriage, a lover or a home. Three stories follow one woman, Juliet, through her life.",
+ "whyNow": "It is a superb collection by a Nobel laureate. A club can read one or two stories each time.",
+ "setting": {
+  "place": "Rural Ontario and British Columbia",
+  "time": "The 1960s to the 2000s; published 2004"
+ },
+ "themes": [
+  "Choices",
+  "Marriage",
+  "Escape",
+  "Regret",
+  "Women"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Affairs and some death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which story stayed with you?",
+    "Did Carla run away?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Carla come back?",
+    "How does Juliet's life change?",
+    "What does running away mean?",
+    "How does Munro use time?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When did you almost run away?",
+    "What choices shaped your life?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write about a turning point in your life."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Runaway (editions)",
+   "url": "https://openlibrary.org/works/OL931680W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Runaway (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3797308",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Runaway : stories /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015059552748",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Giller Prize, 2004"
+ ]
+}
