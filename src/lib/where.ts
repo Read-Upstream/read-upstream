@@ -1,7 +1,7 @@
 /**
  * Where a club meets: in person (a place) or online (a video call). A club is one
  * or the other. The video link is private to members; the public only ever sees
- * "Online".
+ * "Virtual".
  */
 
 /** The time zones offered to online clubs, US first. Any IANA zone is accepted. */

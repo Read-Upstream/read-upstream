@@ -113,7 +113,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
               <li className="flex items-center gap-2">
                 <VideoIcon size={22} />
                 <span>
-                  Online, by video call
+                  Virtual, by video call
                   {!role && !past && <span className="text-fg-muted"> · Members get the link</span>}
                 </span>
               </li>

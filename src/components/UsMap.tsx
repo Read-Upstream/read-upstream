@@ -43,7 +43,7 @@ function Pin() {
 }
 
 /**
- * pins: clubs that meet in person. dots: read-a-thons. online: clubs that meet by video call, shown as one pin
+ * pins: clubs that meet in person. dots: read-a-thons. online: virtual clubs, which meet by video call, shown as one pin
  * on a computer to the right of the map (the map widens to make room).
  */
 export function UsMap({ pins, dots = [], online = [], className = "" }: { pins: MapPin[]; dots?: MapDot[]; online?: string[]; className?: string }) {
@@ -56,7 +56,7 @@ export function UsMap({ pins, dots = [], online = [], className = "" }: { pins: 
   });
   const said = [
     pins.length ? `book clubs in ${pins.map((p) => p.label).join(" and ")}` : "",
-    online.length ? `${online.length === 1 ? "a book club" : `${online.length} book clubs`} online` : "",
+    online.length ? `${online.length === 1 ? "a book club" : `${online.length} book clubs`} meeting virtually` : "",
     dots.length ? `read-a-thons in ${[...new Set(dots.map((d) => d.label))].join(" and ")}` : "",
   ].filter(Boolean);
   return (
@@ -91,7 +91,7 @@ export function UsMap({ pins, dots = [], online = [], className = "" }: { pins: 
           <path d="M-14 40 L-20 62 H20 L14 40 M-34 64 H34" fill="none" stroke="var(--fg)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
           <g transform="translate(0 18)"><Pin /></g>
           <text y="108" textAnchor="middle" className="serif" fontSize="36" fill="var(--fg)" stroke="var(--page)" strokeWidth="7" paintOrder="stroke">
-            Online
+            Virtual
           </text>
         </g>
       )}

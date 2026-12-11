@@ -128,7 +128,7 @@ export default async function Me({ searchParams }: { searchParams: Promise<Recor
             </>
           }
           title={m!.book_title ?? "Book to be chosen"}
-          sub={`${club.name}${c?.virtual ? " · Online" : (d?.place ?? c?.place) ? ` · ${d?.place ?? c?.place}` : c?.town ? ` · ${c.town}` : ""}`}
+          sub={`${club.name}${c?.virtual ? " · Virtual" : (d?.place ?? c?.place) ? ` · ${d?.place ?? c?.place}` : c?.town ? ` · ${c.town}` : ""}`}
           status={a ? ANSWER[a] : "RSVP now"}
           statusStrong={!a}
           manage={organizer ? { href: `/c/${club.slug}/organize`, label: "Edit" } : undefined}
