@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { shareMeta } from "@/lib/share";
 import { BookGrid, BookTile } from "@/components/BookTile";
@@ -30,6 +31,15 @@ export default async function BooksPage() {
         how hard it is, questions for your meeting, and what other clubs thought. Plus {club.added.length.toLocaleString()} more that clubs
         here added themselves.
       </p>
+
+      {/* The lists are how books are ranked, not a separate place to go: this is the way in (Jordan, 11 Dec). */}
+      <Link href="/lists#choose" className="card-link mt-6 flex max-w-xl items-center justify-between gap-4 px-4 py-3">
+        <span>
+          <span className="font-semibold">Ranked by {LISTS.length} trusted book lists</span>
+          <span className="block text-sm text-fg-muted">Turn lists on and off, filter by genre, era and length.</span>
+        </span>
+        <span className="link shrink-0 whitespace-nowrap">Choose lists</span>
+      </Link>
 
       <div className="mt-8 max-w-xl">
         <BookSearch books={index} />
