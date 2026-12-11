@@ -20,7 +20,7 @@ import { difficultyRows, type BookContext, type CopyKind } from "@/lib/book-page
 import { SITE } from "@/lib/site";
 import { foundationTopic, summaryFor } from "@/lib/book-summaries";
 import { ProposeButton } from "@/components/book/ProposeButton";
-import { SuggestForm } from "@/components/book/SuggestForm";
+import { SuggestChangeButton } from "@/components/Feedback";
 import { IconAudiobook, IconBuy, IconEbook, IconLibrary, IconTypeset } from "@/components/Icons";
 import { coverShape, foundCover } from "@/lib/covers";
 
@@ -768,8 +768,8 @@ export function AboutModule({ ctx }: ModuleProps) {
         <Heading>Status</Heading>
         <p className="mt-2">
           {status && <><span className="badge">{status}</span>{" "}</>}
-          {g && "Checked against the sources below. Spot a mistake? Suggest a change below and we’ll fix it, with credit to you in the changelog."}
-          {!g && "No club guide yet; the lists and numbers are built automatically. A full guide is on the way. Spot a mistake? Suggest a change below."}
+          {g && <>Checked against the sources below. Spot a mistake? <SuggestChangeButton /> and we&rsquo;ll fix it, with credit to you in the changelog.</>}
+          {!g && <>No club guide yet; the lists and numbers are built automatically. A full guide is on the way. Spot a mistake? <SuggestChangeButton />.</>}
         </p>
         {g && <p className="mt-2 text-sm text-fg-muted">Version {g.version} · updated {g.updated}</p>}
 
@@ -819,7 +819,6 @@ export function AboutModule({ ctx }: ModuleProps) {
             </ul>
           </>
         )}
-        <div className="mt-6 first:mt-0"><SuggestForm slug={b.slug} title={b.t} /></div>
       </div>
       <p className="text-xs text-fg-muted md:col-span-2">
         <span className="font-semibold">Cite this page:</span> Read Upstream. &ldquo;{b.t}: for book clubs.&rdquo;{g ? ` Version ${g.version}.` : ""}{" "}
