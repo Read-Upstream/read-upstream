@@ -1,0 +1,79 @@
+{
+ "slug": "dear-martin",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Nic Stone's novel follows Justyce McAllister, a Black honors student at an elite Atlanta prep school who is handcuffed by a police officer while helping his ex-girlfriend. He begins writing letters to Dr. Martin Luther King Jr. to make sense of racism, and then a tragedy strikes.",
+ "whyNow": "It is a powerful, short novel about race, justice and nonviolence.",
+ "setting": {
+  "place": "Atlanta",
+  "time": "Published 2017"
+ },
+ "themes": [
+  "Race",
+  "Justice",
+  "Police",
+  "Identity"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read it with your teen.",
+  "notes": [
+   "Police violence, a shooting and strong language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Would Dr. King's way work for Justyce?",
+    "How did Manny's death change him?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Justyce write to Dr. King?",
+    "What do the class debates show?",
+    "How does his friend Jared behave?",
+    "What happens with SJ?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about police and race?",
+    "What does nonviolence mean to you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read 'Letter from Birmingham Jail.'"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Dear Martin (editions)",
+   "url": "https://openlibrary.org/works/OL17876380W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Dear Martin (facts)",
+   "url": "https://www.wikidata.org/wiki/Q105753302",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

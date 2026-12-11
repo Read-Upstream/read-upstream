@@ -1,0 +1,79 @@
+{
+ "slug": "daughter-of-smoke-bone",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Laini Taylor's fantasy follows Karou, a blue-haired art student in Prague who was raised by Brimstone, a chimaera who trades wishes for teeth. When dark handprints appear on portals around the world and she meets Akiva, a seraph warrior, Karou learns the truth about who she is.",
+ "whyNow": "It is a gorgeous, romantic fantasy about love and war.",
+ "setting": {
+  "place": "Prague, Marrakesh and the world of Eretz",
+  "time": "Published 2011"
+ },
+ "themes": [
+  "Love",
+  "Identity",
+  "War",
+  "Hope"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Fine for teens.",
+  "notes": [
+   "Violence and some sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why does Brimstone collect teeth?",
+    "Who was Karou before?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are chimaera and seraphim?",
+    "How does Akiva know Karou?",
+    "What is Karou's secret?",
+    "What does the ending reveal?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you wish for?",
+    "How do you talk about forbidden love?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look at photos of Prague."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Daughter of Smoke & Bone (editions)",
+   "url": "https://openlibrary.org/works/OL16103268W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Daughter of Smoke & Bone (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5227917",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

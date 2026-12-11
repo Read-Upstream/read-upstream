@@ -1,0 +1,74 @@
+{
+ "slug": "diary-of-a-wimpy-kid-book-1",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jeff Kinney's illustrated novel is the journal of Greg Heffley, a scrawny, scheming middle schooler who wants to be popular. He drags his loyal best friend Rowley through schemes and embarrassments, and the dreaded Cheese Touch.",
+ "whyNow": "It is a hugely popular, funny book about middle school.",
+ "setting": {
+  "place": "Greg's town and middle school",
+  "time": "Published 2007"
+ },
+ "themes": [
+  "Friendship",
+  "Popularity",
+  "Humor",
+  "Growing up"
+ ],
+ "kids": {
+  "ages": "Alone from 8",
+  "short": "8 and up",
+  "mode": "Great for reluctant readers.",
+  "notes": [
+   "Greg is often selfish; mild bullying."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Greg a good friend?",
+    "What is the Cheese Touch?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Greg want to be popular?",
+    "How does he treat Rowley?",
+    "What does Greg do at the end?",
+    "Why is it a 'journal,' not a diary?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What was middle school like for you?",
+    "How do you talk with kids about being a good friend?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Keep a comic journal for a week."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Diary of a Wimpy Kid, Book 1 (editions)",
+   "url": "https://openlibrary.org/works/OL28596896W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

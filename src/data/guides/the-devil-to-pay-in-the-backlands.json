@@ -1,0 +1,85 @@
+{
+ "slug": "the-devil-to-pay-in-the-backlands",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "João Guimarães Rosa's Brazilian epic is a long monologue by Riobaldo, an old former bandit of the backlands, the sertão. He tells of his life among outlaw gangs, his love for his comrade Diadorim and his fear that he made a pact with the Devil.",
+ "whyNow": "It is one of the great Brazilian novels, about good, evil and love.",
+ "setting": {
+  "place": "The sertão of Brazil",
+  "time": "Published 1956"
+ },
+ "themes": [
+  "Good and evil",
+  "Love",
+  "Violence",
+  "Faith"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Violence and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did Riobaldo make a pact?",
+    "Who was Diadorim?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Riobaldo tell his story?",
+    "What is the sertão like?",
+    "What does he feel for Diadorim?",
+    "What does the ending reveal?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you think about evil?",
+    "What would you confess in your old age?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look at photos of the Brazilian backlands."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Devil to Pay in the Backlands (editions)",
+   "url": "https://openlibrary.org/works/OL20844323W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Devil to Pay in the Backlands (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1891393",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The devil to pay in the Backlands : \"The devil in the street, in the middle of the whirlwind\" /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015054021780",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

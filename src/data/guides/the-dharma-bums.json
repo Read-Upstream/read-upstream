@@ -1,0 +1,85 @@
+{
+ "slug": "the-dharma-bums",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jack Kerouac's novel, based on his own life, follows Ray Smith, a young writer exploring Buddhism, and his friend Japhy Ryder, a poet and mountain climber modeled on Gary Snyder. They climb mountains in California, hold wild parties and dream of a 'rucksack revolution' of wandering seekers.",
+ "whyNow": "It is a joyful Beat novel about the search for meaning.",
+ "setting": {
+  "place": "California and the Pacific Northwest",
+  "time": "The mid-1950s; published 1958"
+ },
+ "themes": [
+  "Spirituality",
+  "Freedom",
+  "Nature",
+  "Friendship"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Drinking and sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is a dharma bum?",
+    "Did Ray find peace?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Japhy teach Ray?",
+    "What happens on the mountain?",
+    "What is the rucksack revolution?",
+    "What does Desolation Peak give Ray?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where do you go to find peace?",
+    "How do you search for meaning?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Go on a hike and talk about big questions."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Dharma Bums (editions)",
+   "url": "https://openlibrary.org/works/OL65897W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Dharma Bums (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1493270",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Dharma bums /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015002792605",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
