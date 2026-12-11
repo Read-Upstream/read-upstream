@@ -9,6 +9,7 @@ import { CalendarButtons } from "@/components/CalendarButtons";
 import { Cover } from "@/components/Cover";
 import { Stars } from "@/components/Stars";
 import { CopyShare } from "@/components/CopyShare";
+import { IconEdit } from "@/components/Icons";
 import { HomeScreenSteps } from "@/components/HomeScreenSteps";
 import { AudienceIcon, CalendarIcon, PinIcon, ShelfIcon, VideoIcon } from "@/components/ClubIcons";
 import { videoLabel, zoneShort } from "@/lib/where";
@@ -73,19 +74,7 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
 
   return (
     <div className="@container page py-10">
-      {!demo && <Breadcrumbs items={[clubRoot(Boolean(role)), { label: c.name }]} className="mb-6" />}
-      {role === "organizer" && (
-        <div className="card mb-6 flex flex-wrap items-center justify-between gap-3 p-4">
-          <p className="text-sm">
-            <span className="font-semibold">You organize this club.</span>{" "}
-            <span className="text-fg-muted">Reading stats, attendance, members and what&rsquo;s next.</span>
-          </p>
-          <span className="flex flex-wrap gap-2">
-            <Link href={`/me#dash-${c.slug}`} className="btn-primary btn-sm">Dashboard</Link>
-            <Link href={`/c/${c.slug}/organize`} className="btn-secondary btn-sm">Edit club</Link>
-          </span>
-        </div>
-      )}
+      {!demo && <Breadcrumbs items={[clubRoot(Boolean(role), c.slug), { label: c.name }]} className="mb-6" />}
       <div className="flex items-center gap-3">
         <AudienceIcon audience={c.audience} size={44} />
         <p className="eyebrow">
@@ -93,7 +82,15 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
           {c.ages ? ` · ${c.ages}` : ""}
         </p>
       </div>
-      <h1 className="mt-2 text-title">{c.name}</h1>
+      {/* Organizers get Edit club on the title's row; the "You organize this club" banner is gone (Jordan, 11 Dec). */}
+      <div className="mt-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+        <h1 className="min-w-0 text-title">{c.name}</h1>
+        {role === "organizer" && !demo && (
+          <Link href={`/c/${c.slug}/organize`} className="btn-secondary btn-sm shrink-0">
+            <IconEdit />Edit club
+          </Link>
+        )}
+      </div>
       {c.about && <p className="serif mt-2 text-subheading leading-snug">{c.about}</p>}
       <ul className="mt-4 space-y-1.5">
         {where && (

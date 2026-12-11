@@ -95,7 +95,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
 
   return (
     <div className="page py-10">
-      <Breadcrumbs items={[clubRoot(Boolean(role)), { label: c.name, href: `/c/${c.slug}` }, meetingCrumb(c.slug, m, false)]} />
+      <Breadcrumbs items={[clubRoot(Boolean(role), c.slug), { label: c.name, href: `/c/${c.slug}` }, meetingCrumb(c.slug, m, false)]} />
       <header className="mt-6 flex gap-5 sm:gap-8">
         <Cover
           src={m.book_cover_url}

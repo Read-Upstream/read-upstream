@@ -33,7 +33,7 @@ export default async function CancelMeetingPage({ params, searchParams }: PagePr
   if ("error" in plan) {
     return (
       <div className="page py-10">
-        <Breadcrumbs items={[clubRoot(true), { label: c.name, href: `/c/${slug}` }, { label: `No. ${n}`, href: back }, { label: "Cancel" }]} />
+        <Breadcrumbs items={[clubRoot(true, slug), { label: c.name, href: `/c/${slug}` }, { label: `No. ${n}`, href: back }, { label: "Cancel" }]} />
         <h1 className="mt-4 text-heading">Cancel a meeting</h1>
         <p className="mt-3">{plan.error}</p>
       </div>
@@ -56,7 +56,7 @@ export default async function CancelMeetingPage({ params, searchParams }: PagePr
 
   return (
     <div className="page py-10">
-      <Breadcrumbs items={[clubRoot(true), { label: c.name, href: `/c/${slug}` }, meetingCrumb(slug, m), { label: "Cancel" }]} />
+      <Breadcrumbs items={[clubRoot(true, slug), { label: c.name, href: `/c/${slug}` }, meetingCrumb(slug, m), { label: "Cancel" }]} />
       <h1 className="mt-4 text-title">Cancel this meeting</h1>
       <div className="card mt-6 p-5">
         <MeetingHeader m={m} time={time} tz={c.virtual ? c.time_zone : null} />

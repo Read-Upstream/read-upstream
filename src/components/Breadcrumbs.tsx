@@ -4,7 +4,7 @@ import { Fragment } from "react";
 export type Crumb = { label: string; href?: string };
 
 /**
- * Where this page sits: My Events › Dad Book Club › No. 2 (Jordan, 11 Dec). Every crumb but the last is a link;
+ * Where this page sits: My Account › Dad Book Club › No. 2 (Jordan, 11 Dec). Every crumb but the last is a link;
  * the last is the page you're on. Sits at the top of the page box, above the page's own heading.
  */
 export function Breadcrumbs({ items, className = "" }: { items: Crumb[]; className?: string }) {
@@ -37,10 +37,15 @@ export function Breadcrumbs({ items, className = "" }: { items: Crumb[]; classNa
   );
 }
 
-/** The first crumb for a club's pages: My Events for someone in the club (it lists their clubs), else all book clubs. */
-export function clubRoot(inClub: boolean): Crumb {
-  return inClub ? { label: "My Events", href: "/me" } : { label: "Book clubs", href: "/clubs" };
+/** The first crumb for a club's pages: My Account for someone in the club (its Book Club tab), else all book clubs. */
+export function clubRoot(inClub: boolean, slug?: string): Crumb {
+  return inClub
+    ? { label: "My Account", href: slug ? `/me/clubs?club=${encodeURIComponent(slug)}` : "/me/clubs" }
+    : { label: "Book clubs", href: "/clubs" };
 }
+
+/** The first crumb for a read-a-thon you organize: My Account's Events tab. */
+export const eventsRoot: Crumb = { label: "My Account", href: "/me/events" };
 
 /** "No. 2 · How the West Won", the crumb for one meeting. */
 export function meetingCrumb(slug: string, m: { number: number; book_title: string | null }, link = true): Crumb {

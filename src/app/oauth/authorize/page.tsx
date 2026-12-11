@@ -74,7 +74,7 @@ export default async function Authorize({ searchParams }: { searchParams: Promis
         <p className="mt-1 text-fg-muted">Your email or password, other members&rsquo; names or reviews, organizer links, or meeting addresses.</p>
       </section>
       <p className="mt-4 text-sm text-fg-muted">
-        You can disconnect it any time from My Events → Connected apps. You&rsquo;ll go back to {host}.
+        You can disconnect it any time from My Account → Settings → Connected apps. You&rsquo;ll go back to {host}.
       </p>
       <div className="mt-6 flex flex-wrap gap-3">
         <form action={approveApp.bind(null, ask)}>

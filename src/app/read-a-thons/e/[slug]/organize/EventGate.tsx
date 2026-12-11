@@ -33,7 +33,7 @@ export function EventGate({ slug, tried, signedInAs }: { slug: string; tried: bo
       {signedInAs ? (
         <p className="mt-3">
           This read-a-thon isn&rsquo;t linked to your account ({signedInAs}) yet, usually because it was made while signed out.
-          Paste the private organizer link you saved when you made it, once, and from then on it opens from My Events on any
+          Paste the private organizer link you saved when you made it, once, and from then on it opens from My Account on any
           device.
         </p>
       ) : (

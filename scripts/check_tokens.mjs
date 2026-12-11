@@ -39,6 +39,10 @@ const checks = [
  *  page is the same for everyone: cache it (`export const revalidate = 60`), never force-dynamic. */
 const PER_PERSON_PAGES = new Set([
   "src/app/me/page.tsx",
+  "src/app/me/dashboard/page.tsx",
+  "src/app/me/clubs/page.tsx",
+  "src/app/me/events/page.tsx",
+  "src/app/me/settings/page.tsx",
   "src/app/signin/page.tsx",
   "src/app/signup/page.tsx",
   "src/app/reset/page.tsx",
