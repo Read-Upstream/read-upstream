@@ -59,6 +59,35 @@ const ALSO = {
   existing: ["Keep your name, day and time", "Invite by link or QR code", "Share the running of it with co-organizers", "Download your club’s record any time"],
 };
 
+/** What members get when their organizer runs the club here (Jordan, 10 Dec). On /start and /bring. */
+const MEMBERS = [
+  ["The next book, date and place, always", "One link they can check any time, instead of scrolling back through a group chat. Only members see the address."],
+  ["Meetings on their calendar", "Add each meeting to their phone's calendar in one tap, and RSVP so you know who's coming."],
+  ["A say in what's next", "Members propose books and, if you like, vote on the next one."],
+  ["Their own reading record", "Every book they've read with the club, their ratings and reviews, and the meetings they came to, on My Events."],
+  ["Free, private, no ads", "No ads, no affiliate links, and their email is never shown, shared or sold."],
+] as const;
+
+export function MembersGet({ headingId = "members" }: { headingId?: string }) {
+  return (
+    <div>
+      <h2 id={headingId} className="text-headline">What your members get</h2>
+      <p className="mt-2 max-w-2xl text-fg-muted">When you run your club on Read Upstream, everyone in it gets this too, free.</p>
+      <ul className="mt-6 grid gap-x-10 gap-y-5 md:grid-cols-2">
+        {MEMBERS.map(([title, body]) => (
+          <li key={title} className="flex gap-3">
+            <FishBullet size={20} className="mt-1 shrink-0" />
+            <span>
+              <span className="block font-semibold">{title}</span>
+              <span className="block text-fg-muted">{body}</span>
+            </span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 export function ClubBenefits({ kind }: { kind: "new" | "existing" }) {
   const items = kind === "existing" ? EXISTING : NEW;
   return (
@@ -93,6 +122,9 @@ export function ClubBenefits({ kind }: { kind: "new" | "existing" }) {
             </li>
           ))}
         </ul>
+      </div>
+      <div className="mt-12 border-t border-line pt-10">
+        <MembersGet />
       </div>
       <p className="mt-8 text-fg-muted">
         No ads, no affiliate links. See a club in action: <Link href="/c/provo-dads" className="link">Dad Book Club</Link> in Provo.

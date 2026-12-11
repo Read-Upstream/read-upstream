@@ -93,7 +93,7 @@ function EditAccount({ name, email, onDone }: { name: string; email: string; onD
           {err("current") && <p role="alert" className="mt-1 font-semibold">{err("current")}</p>}
         </div>
       )}
-      {state.status === "error" && !state.field && <p role="alert" className="font-semibold">{state.message}</p>}
+      {state.status === "error" && <p role="alert" className="font-semibold">{state.field ? `Not saved yet. ${state.message}` : state.message}</p>}
       <div className="flex flex-wrap gap-3">
         <button type="submit" disabled={pending} className="btn-primary">{pending ? "Saving…" : "Save"}</button>
         <button type="button" onClick={onDone} className="btn-quiet">Cancel</button>

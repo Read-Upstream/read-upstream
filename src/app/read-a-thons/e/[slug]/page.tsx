@@ -19,11 +19,12 @@ export async function generateMetadata({ params }: PageProps<"/read-a-thons/e/[s
   return shareMeta({ path: `/read-a-thons/e/${ev.slug}`, title, description, robots: { index: false, follow: true } });
 }
 
-export default async function EventPage({ params }: PageProps<"/read-a-thons/e/[slug]">) {
+export default async function EventPage({ params, searchParams }: PageProps<"/read-a-thons/e/[slug]">) {
   const { slug } = await params;
+  const saved = (await searchParams).saved === "1";
   const ev = await getEvent(slug);
   const m = ev && getMarathon(ev.details.marathonId);
   if (!ev || !m) notFound();
   const cover = await marathonCover(m).catch(() => null);
-  return <EventInviteView ev={ev} m={m} cover={cover} top={<OrganizerBar slug={ev.slug} />} />;
+  return <EventInviteView ev={ev} m={m} cover={cover} top={<OrganizerBar slug={ev.slug} saved={saved} />} />;
 }
