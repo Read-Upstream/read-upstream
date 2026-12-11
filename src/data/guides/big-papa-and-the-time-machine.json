@@ -1,0 +1,74 @@
+{
+ "slug": "big-papa-and-the-time-machine",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Daniel Bernstrom's picture book follows a boy who is nervous about his first day of school. His grandfather, Big Papa, takes him for a ride in his old car, a 'time machine,' and tells stories of times in his own life when he was scared but went anyway.",
+ "whyNow": "It is a loving picture book about courage passed down through generations.",
+ "setting": {
+  "place": "A city and Big Papa's memories",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Courage",
+  "Family",
+  "History",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Read aloud from 4",
+  "short": "4 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Gentle mention of hard times in the past."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "When were you scared but went anyway?",
+    "Where would you go in a time machine?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is the boy scared?",
+    "What stories does Big Papa tell?",
+    "What gave Big Papa courage?",
+    "How does the boy feel at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What stories of courage do you share with your kids?",
+    "When did a grandparent help you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Ask a grandparent about a time they were brave."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Big Papa and the Time Machine (editions)",
+   "url": "https://openlibrary.org/works/OL20644885W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

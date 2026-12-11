@@ -1,0 +1,74 @@
+{
+ "slug": "barnyard-dance",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Sandra Boynton's rhyming board book calls a square dance in the barnyard: the cow, pig, sheep, horse and other animals stomp, twirl, bow and promenade until everyone is tired out.",
+ "whyNow": "It is a bouncy read-aloud for babies and toddlers.",
+ "setting": {
+  "place": "A barnyard",
+  "time": "Published 1993"
+ },
+ "themes": [
+  "Dancing",
+  "Animals",
+  "Rhythm",
+  "Fun"
+ ],
+ "kids": {
+  "ages": "Read aloud from 1",
+  "short": "1 and up",
+  "mode": "Perfect for toddlers.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which animal danced best?",
+    "Can you stomp like a cow?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who plays the fiddle?",
+    "What moves do the animals make?",
+    "Who is tired at the end?",
+    "Why is the rhythm fun?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you bring music into reading?",
+    "What songs did you dance to as a child?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Do the barnyard dance together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Barnyard Dance! (editions)",
+   "url": "https://openlibrary.org/works/OL1738489W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

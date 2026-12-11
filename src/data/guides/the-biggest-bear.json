@@ -1,0 +1,82 @@
+{
+ "slug": "the-biggest-bear",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Lynd Ward's picture book follows Johnny Orchard, who wants a bearskin for his family's barn. Instead he brings home a cute bear cub, which grows into an enormous bear that eats everything in sight, and Johnny must find it a new home.",
+ "whyNow": "It is a classic about growing responsibility and doing right by an animal.",
+ "setting": {
+  "place": "A farm near the woods",
+  "time": "Published 1952"
+ },
+ "themes": [
+  "Responsibility",
+  "Animals",
+  "Family",
+  "Growing up"
+ ],
+ "kids": {
+  "ages": "Read aloud from 4",
+  "short": "4 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Mild peril; Johnny nearly has to shoot the bear."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would you do with a pet bear?",
+    "How does it end happily?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Johnny want a bearskin?",
+    "What trouble does the bear cause?",
+    "What do the neighbors say?",
+    "Where does the bear go?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When must kids give up something they love?",
+    "How do you teach responsibility for pets?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw the bear at three different sizes."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Biggest Bear (editions)",
+   "url": "https://openlibrary.org/works/OL15641933W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Biggest Bear (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7717877",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1953"
+ ]
+}

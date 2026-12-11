@@ -1,0 +1,85 @@
+{
+ "slug": "becoming",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Michelle Obama's memoir traces her life from a childhood on Chicago's South Side through Princeton and Harvard Law, a law career, marriage to Barack Obama and motherhood, to eight years as First Lady.",
+ "whyNow": "It is a candid, popular memoir about family, work and ambition.",
+ "setting": {
+  "place": "Chicago and Washington",
+  "time": "1964 to 2017; published 2018"
+ },
+ "themes": [
+  "Family",
+  "Ambition",
+  "Identity",
+  "Service"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Fine for teens.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you most?",
+    "What does 'becoming' mean?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did her family shape her?",
+    "What did she face at Princeton?",
+    "How did she balance career and kids?",
+    "What was hardest about the White House?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who shaped your becoming?",
+    "What do you want your kids to become?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Share a story about your own parents' sacrifices."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Becoming (editions)",
+   "url": "https://openlibrary.org/works/OL17930367W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Becoming (facts)",
+   "url": "https://www.wikidata.org/wiki/Q50282028",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Becoming /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2tb0xx7p",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

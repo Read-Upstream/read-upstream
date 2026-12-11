@@ -1,0 +1,68 @@
+{
+ "slug": "a-bear-name-bjorn",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Delphine Perret's book tells six short, quiet stories about Björn, a bear who lives in the forest. He enjoys his days, visits his friends, considers a sofa, and thinks about the simple things that make life good.",
+ "whyNow": "It is a gentle, funny early chapter book about contentment.",
+ "setting": {
+  "place": "A forest",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Contentment",
+  "Friendship",
+  "Nature",
+  "Simple joys"
+ ],
+ "kids": {
+  "ages": "Read aloud from 5",
+  "short": "5 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which story was your favorite?",
+    "What makes Björn happy?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Björn do each day?",
+    "Who are his friends?",
+    "Why does he think about the sofa?",
+    "What does he enjoy about winter?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What simple joys does your family share?",
+    "How do you rest?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Take a slow walk in the woods like Björn."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

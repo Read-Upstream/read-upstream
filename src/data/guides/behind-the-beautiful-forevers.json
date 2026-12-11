@@ -1,0 +1,88 @@
+{
+ "slug": "behind-the-beautiful-forevers",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Katherine Boo's nonfiction follows families in Annawadi, a slum beside Mumbai's international airport, over several years. A teenage garbage trader named Abdul, an ambitious mother named Asha and others chase better lives, until an accusation sends one family into India's courts.",
+ "whyNow": "It is a gripping, reported story of poverty, hope and corruption.",
+ "setting": {
+  "place": "Annawadi, Mumbai, India",
+  "time": "2007 to 2011; published 2012"
+ },
+ "themes": [
+  "Poverty",
+  "Hope",
+  "Justice",
+  "Corruption"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for older teens and adults.",
+  "notes": [
+   "Suicide, violence and abuse."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Whose story moved you most?",
+    "What keeps people poor?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What happened with Fatima?",
+    "How does Asha rise?",
+    "What does the justice system do?",
+    "What are the 'beautiful forevers'?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach kids about global poverty?",
+    "What would help Annawadi?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about one charity working in Mumbai."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Behind the Beautiful Forevers (editions)",
+   "url": "https://openlibrary.org/works/OL16262891W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Behind the Beautiful Forevers (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4880827",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Behind the beautiful forevers /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044126836345",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "National Book Award for Nonfiction, 2012"
+ ]
+}

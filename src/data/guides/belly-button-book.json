@@ -1,0 +1,74 @@
+{
+ "slug": "belly-button-book",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Sandra Boynton's board book shows a group of happy hippos who are proud of their belly buttons, which they call 'bee-bos,' as they splash and dance at the beach.",
+ "whyNow": "It is a silly, joyful board book for babies.",
+ "setting": {
+  "place": "A beach",
+  "time": "Published 2005"
+ },
+ "themes": [
+  "Bodies",
+  "Joy",
+  "Play",
+  "Silliness"
+ ],
+ "kids": {
+  "ages": "Read aloud from 1",
+  "short": "1 and up",
+  "mode": "Perfect for babies.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Where is your belly button?",
+    "What do the hippos call it?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What do the hippos do?",
+    "Who is the baby hippo?",
+    "What makes it funny?",
+    "Can you sing it?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What silly games do you play with your baby?",
+    "What book did you love as a toddler?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Play a belly button game at bath time."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Belly Button Book! (editions)",
+   "url": "https://openlibrary.org/works/OL15852691W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
