@@ -20,7 +20,7 @@ export default async function EmailClubPage({ params }: PageProps<"/c/[slug]/ema
   const [c, me] = await Promise.all([getChapter(slug), currentPerson()]);
   if (!c) notFound();
 
-  const back = <Breadcrumbs items={[clubRoot(Boolean(me)), { label: c.name, href: `/c/${c.slug}` }, { label: "Email the club" }]} />;
+  const back = <Breadcrumbs items={[clubRoot(Boolean(me), c.slug), { label: c.name, href: `/c/${c.slug}` }, { label: "Email the club" }]} />;
   if (!me) {
     return (
       <div className="page py-10">

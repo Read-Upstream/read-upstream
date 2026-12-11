@@ -51,7 +51,7 @@ export default function Privacy() {
           <><strong>Your name, email and password.</strong> Your password is stored scrambled; nobody at Read Upstream can read it.</>,
           <><strong>Your clubs and meetings:</strong> which clubs you&rsquo;re in, whether you&rsquo;re coming, and the books you propose.</>,
           <><strong>Meeting records:</strong> the stars, the questions a book raised, and who should read it. These are kept without names.</>,
-          <><strong>Your email settings.</strong> Every email we send has a link to stop them, and you can switch them off on <Link href="/me" className="link">My Events</Link>.</>,
+          <><strong>Your email settings.</strong> Every email we send has a link to stop them, and you can switch them off in <Link href="/me/settings" className="link">My Account › Settings</Link>.</>,
         ]}
       />
 
@@ -77,7 +77,7 @@ export default function Privacy() {
       </p>
       <p className="mt-3">
         If you choose to connect another app to your account, such as {SITE.supporters[0].name}, it sees only what that connection
-        says it will, and you can disconnect it any time from <Link href="/me#connected-apps" className="link">My Events</Link>.
+        says it will, and you can disconnect it any time from <Link href="/me/settings#connected-apps" className="link">My Account › Settings</Link>.
       </p>
       <p className="mt-3">
         The site is open source, so anyone can check exactly what it stores in the{" "}

@@ -16,13 +16,13 @@ export async function approveApp(ask: { clientId: string; redirectUri: string; s
   if (!me) redirect("/signin");
   // Check everything again: the form's values came through the browser.
   const app = await appByClientId(ask.clientId);
-  if (!app || app.disabled || !app.redirect_uris.includes(ask.redirectUri) || !/^[A-Za-z0-9_-]{43,128}$/.test(ask.challenge)) redirect("/me#connected-apps");
+  if (!app || app.disabled || !app.redirect_uris.includes(ask.redirectUri) || !/^[A-Za-z0-9_-]{43,128}$/.test(ask.challenge)) redirect("/me/settings#connected-apps");
   const code = await createCode(app, me.id, parseScopes(ask.scopes.join(" ")), ask.redirectUri, ask.challenge);
   redirect(back(ask.redirectUri, { code }, ask.state));
 }
 
 export async function denyApp(ask: { clientId: string; redirectUri: string; state: string }) {
   const app = await appByClientId(ask.clientId);
-  if (!app || !app.redirect_uris.includes(ask.redirectUri)) redirect("/me");
+  if (!app || !app.redirect_uris.includes(ask.redirectUri)) redirect("/me/settings");
   redirect(back(ask.redirectUri, { error: "access_denied" }, ask.state));
 }

@@ -64,7 +64,7 @@ const MEMBERS = [
   ["The next book, date and place, always", "One link they can check any time, instead of scrolling back through a group chat. Only members see the address."],
   ["Meetings on their calendar", "Add each meeting to their phone's calendar in one tap, and RSVP so you know who's coming."],
   ["A say in what's next", "Members propose books and, if you like, vote on the next one."],
-  ["Their own reading record", "Every book they've read with the club, their ratings and reviews, and the meetings they came to, on My Events."],
+  ["Their own reading record", "Every book they've read with the club, their ratings and reviews, and the meetings they came to, in My Account."],
   ["Free, private, no ads", "No ads, no affiliate links, and their email is never shown, shared or sold."],
 ] as const;
 

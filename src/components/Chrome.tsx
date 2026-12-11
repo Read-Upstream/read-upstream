@@ -3,25 +3,26 @@ import { Mark } from "./Mark";
 import { AccountLink } from "./AccountLink";
 import { ThemeToggle } from "./ThemeToggle";
 import { NavLink } from "./NavLink";
+import { MobileMenu } from "./MobileMenu";
 import { SITE } from "@/lib/site";
 
 export function Header() {
   return (
-    <header className="border-b border-line print:hidden">
-      <div className="page flex flex-wrap items-center justify-between gap-x-2 gap-y-1 py-3 sm:gap-4">
+    <header className="relative border-b border-line print:hidden">
+      <div className="page flex items-center justify-between gap-x-2 gap-y-1 py-3 sm:flex-wrap sm:gap-4">
         <Link href="/" className="flex items-center gap-1.5 no-underline sm:gap-2" aria-label="Read Upstream, home">
           <Mark size={36} className="size-8 sm:size-9" />
           <span className="serif text-lg whitespace-nowrap text-fg sm:text-subheading">Read Upstream</span>
         </Link>
-        <nav className="flex flex-wrap items-center gap-x-2 text-sm font-semibold whitespace-nowrap sm:gap-4">
-          {/* Books and Lists are the page links (Jordan, 11 Dec); read-a-thons are reached from the homepage hero,
-              My Events and the footer. On phones they fit at 360px signed in only with the tighter phone gaps,
-              mark and wordmark above, and with the theme switch moved to the footer. */}
+        {/* Books and Lists are the page links (Jordan, 11 Dec); read-a-thons are reached from the homepage hero,
+            My Account and the footer. Phones get a menu button instead (Jordan, 11 Dec): MobileMenu. */}
+        <nav className="hidden flex-wrap items-center gap-4 text-sm font-semibold whitespace-nowrap sm:flex">
           <NavLink href="/books">Books</NavLink>
           <NavLink href="/lists">Lists</NavLink>
           <AccountLink />
-          <ThemeToggle className="-mr-2 hidden sm:inline-flex" />
+          <ThemeToggle className="-mr-2" />
         </nav>
+        <MobileMenu />
       </div>
     </header>
   );
@@ -54,8 +55,6 @@ export function Footer() {
             <Link href="/developers" className="text-on-band underline">Developers</Link>
             <Link href="/privacy" className="text-on-band underline">Privacy</Link>
           </p>
-          {/* Phones: the header has no room for the theme switch, so it lives here. */}
-          <ThemeToggle className="text-on-band sm:hidden" label />
         </div>
       </div>
     </footer>

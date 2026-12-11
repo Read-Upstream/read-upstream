@@ -28,9 +28,9 @@ export default async function DashboardPage({ params, searchParams }: PageProps<
   const me = await currentPerson();
   const view = await organizerAccess(slug, key);
   if (!view) return <OrganizerGate slug={slug} tried={Boolean(key)} signedIn={Boolean(me)} />;
-  // Signed-in organizers have every club's dashboard on My Events (Jordan, 11 Dec). This page stays for
-  // organizer links that carry a key, which work without an account.
-  if (me && !key) redirect(`/me#dash-${slug}`);
+  // Signed-in organizers have every club's dashboard on My Account › Dashboard (Jordan, 11 Dec). This page
+  // stays for organizer links that carry a key, which work without an account.
+  if (me && !key) redirect(`/me/dashboard?club=${encodeURIComponent(slug)}`);
 
   const [d, myClubs] = await Promise.all([dashboardFor(view), me ? clubsOf(me.id) : Promise.resolve([])]);
   const c = view.chapter;
@@ -40,7 +40,7 @@ export default async function DashboardPage({ params, searchParams }: PageProps<
 
   return (
     <div className="page py-10">
-      <Breadcrumbs items={[clubRoot(true), { label: c.name, href: `/c/${slug}` }, { label: "Dashboard" }]} className="mb-6" />
+      <Breadcrumbs items={[clubRoot(true, slug), { label: c.name, href: `/c/${slug}` }, { label: "Dashboard" }]} className="mb-6" />
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div className="min-w-0">
           <p className="eyebrow">Organizer dashboard</p>

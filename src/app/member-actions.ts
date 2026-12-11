@@ -110,6 +110,14 @@ export async function signOut() {
   await endSession();
 }
 
+/** For the phone menu: who is signed in, and whether they organize a club (the Dashboard tab). */
+export async function accountMenu(): Promise<{ name: string; organizer: boolean } | null> {
+  const me = await currentPerson();
+  if (!me) return null;
+  const clubs = await clubsOf(me.id);
+  return { name: me.name, organizer: clubs.some((c) => c.role === "organizer") };
+}
+
 // ---------- Joining ----------
 
 export async function joinClub(slug: string, code: string): Promise<{ ok: true } | { ok: false; error: string }> {

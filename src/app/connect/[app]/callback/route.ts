@@ -15,7 +15,7 @@ import {
 
 export const dynamic = "force-dynamic";
 
-const back = (q: string) => Response.redirect(`${siteUrl()}/me?${q}#connected-apps`, 303);
+const back = (q: string) => Response.redirect(`${siteUrl()}/me/settings?${q}#connected-apps`, 303);
 
 /** The app sends the member back here with a code; trade it for a link token. */
 export async function GET(req: Request, { params }: { params: Promise<{ app: string }> }) {
@@ -23,7 +23,7 @@ export async function GET(req: Request, { params }: { params: Promise<{ app: str
   const app = appConfig();
   if (!app || app.id !== appId) return new Response("Not found", { status: 404 });
   const me = await currentPerson();
-  if (!me) return Response.redirect(`${siteUrl()}/signin?next=/me`, 303);
+  if (!me) return Response.redirect(`${siteUrl()}/signin?next=/me/settings`, 303);
 
   const url = new URL(req.url);
   const jar = await cookies();

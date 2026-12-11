@@ -1,6 +1,6 @@
 "use client";
 
-import { useActionState, useEffect, useState } from "react";
+import { useActionState, useEffect, useState, type ReactNode } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { deleteMyAccount, saveAccount, type AccountState } from "@/app/member-actions";
@@ -8,12 +8,13 @@ import { Fact, SavedFacts } from "@/components/Saved";
 
 const IDLE: AccountState = { status: "idle", message: "" };
 
-/** Your account on /me: name, email and password (Saved, then edit), and deleting the account. */
-export function AccountSettings({ name, email }: { name: string; email: string }) {
+/** Your account on My Account › Settings: name, email and password (Saved, then edit), the email switches,
+ *  and deleting the account. `first` drops the top margin when it opens the page. */
+export function AccountSettings({ name, email, emails, first = false }: { name: string; email: string; emails?: ReactNode; first?: boolean }) {
   const [editing, setEditing] = useState(false);
   const router = useRouter();
   return (
-    <section className="mt-10" aria-labelledby="your-account">
+    <section className={first ? "" : "mt-10"} aria-labelledby="your-account">
       <h2 id="your-account" className="text-heading">Your account</h2>
       {editing ? (
         <EditAccount
@@ -34,6 +35,7 @@ export function AccountSettings({ name, email }: { name: string; email: string }
           </Fact>
         </SavedFacts>
       )}
+      {emails}
       <DeleteAccount />
     </section>
   );

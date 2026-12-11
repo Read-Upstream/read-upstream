@@ -14,10 +14,10 @@ const plural = (n: number, word: string, many = `${word}s`) => `${n} ${n === 1 ?
 
 /**
  * One club's organizer dashboard, everything under its title: next meeting, stats, attendance, reading,
- * members, picking and growth. My Events shows one for each club you organize (Jordan chose one combined
- * page, 11 Dec); /c/[slug]/dashboard still shows it on its own for organizer links that use a key.
+ * members, picking and growth. My Account's Dashboard tab shows one club at a time, picked with the club
+ * toggle (Jordan, 11 Dec); /c/[slug]/dashboard still shows it on its own for organizer links that use a key.
  * `idp` keeps heading ids unique when several clubs share a page. `next={false}` leaves out the Next
- * meeting card where the page already shows that meeting (My Events' Coming up).
+ * meeting card where the page already shows that meeting.
  */
 export function ClubDashboard({
   d,

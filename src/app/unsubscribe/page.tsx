@@ -13,8 +13,8 @@ export default async function UnsubscribePage({ searchParams }: PageProps<"/unsu
       <h1 className="text-heading">Stop club emails</h1>
       <p className="mt-3 text-fg-muted">
         You won&rsquo;t get emails that organizers send to your clubs. Meeting reminders are separate, and you can change both on{" "}
-        <Link href="/me" className="link">
-          My Events
+        <Link href="/me/settings" className="link">
+          My Account › Settings
         </Link>
         .
       </p>
@@ -22,9 +22,9 @@ export default async function UnsubscribePage({ searchParams }: PageProps<"/unsu
         <UnsubscribeButton p={p} t={t} />
       ) : (
         <p className="mt-6">
-          This link is missing a part. Sign in and turn off club emails on{" "}
-          <Link href="/me" className="link">
-            My Events
+          This link is missing a part. Sign in and turn off club emails in{" "}
+          <Link href="/me/settings" className="link">
+            My Account › Settings
           </Link>
           .
         </p>
