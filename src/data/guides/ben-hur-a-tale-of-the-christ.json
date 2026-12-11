@@ -1,0 +1,86 @@
+{
+ "slug": "ben-hur-a-tale-of-the-christ",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Lew Wallace's novel follows Judah Ben-Hur, a Jewish prince in Jerusalem betrayed by his Roman boyhood friend Messala, sent to the galleys and his family imprisoned. He rises again to defeat Messala in a great chariot race, and his story crosses with the life of Jesus, leading him to faith.",
+ "whyNow": "It was the best-selling American novel of the 1800s and a great adventure of revenge and faith. A club can talk about forgiveness and grace.",
+ "setting": {
+  "place": "Jerusalem, the Mediterranean and Antioch",
+  "time": "The time of Jesus; published 1880"
+ },
+ "themes": [
+  "Revenge",
+  "Forgiveness",
+  "Faith",
+  "Friendship",
+  "Freedom"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "A good family read in an abridged edition, then watch the 1959 film.",
+  "notes": [
+   "Violence in the galleys and the chariot race; leprosy."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Had you seen the film?",
+    "Which part was most exciting?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Messala turn on Judah?",
+    "How does Judah's thirst for revenge change?",
+    "What does Jesus mean to him?",
+    "What does the book say about Rome?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you wanted revenge, and what did you do?",
+    "How do you teach kids forgiveness?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is revenge or forgiveness the stronger force?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Ben-Hur: A Tale of the Christ (editions)",
+   "url": "https://openlibrary.org/works/OL25649164W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Ben-Hur: A Tale of the Christ (facts)",
+   "url": "https://www.wikidata.org/wiki/Q816528",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Ben-Hur: A tale of the Christ, ebook #2145",
+   "url": "https://www.gutenberg.org/ebooks/2145",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "slug": "the-autobiography-of-malcolm-x",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Told to the journalist Alex Haley, Malcolm X's autobiography follows his childhood in Michigan after his father's violent death, his life as a hustler and criminal in Boston and Harlem, his conversion to the Nation of Islam in prison, his rise as its fiery spokesman, his break with it after a pilgrimage to Mecca, and the threats that preceded his assassination in 1965.",
+ "whyNow": "It is one of the great American autobiographies about transformation. A club can talk about race, faith, anger and change.",
+ "setting": {
+  "place": "Lansing, Boston, Harlem, prison and Mecca",
+  "time": "1925 to 1965; published 1965"
+ },
+ "themes": [
+  "Transformation",
+  "Race",
+  "Faith",
+  "Anger",
+  "Self-education"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "A powerful read for an older teen and parent.",
+  "notes": [
+   "Crime, drug use and violence.",
+   "Harsh views on white people that Malcolm later revises."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about Malcolm's life?",
+    "How did he change, and when?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did prison and reading change him?",
+    "Why did he break with Elijah Muhammad?",
+    "What did Mecca teach him?",
+    "How do you compare him with Martin Luther King Jr.?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has a book changed your life?",
+    "How do you talk with kids about anger and justice?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What did Malcolm leave America?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Autobiography of Malcolm X (editions)",
+   "url": "https://openlibrary.org/works/OL36522668W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

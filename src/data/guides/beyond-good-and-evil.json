@@ -1,0 +1,86 @@
+{
+ "slug": "beyond-good-and-evil",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Friedrich Nietzsche's book attacks the assumptions of past philosophers and of Christian morality. He argues that what we call good and evil grew out of the resentments and interests of different kinds of people, calls for 'free spirits' who create their own values, and contrasts 'master morality' with 'slave morality'.",
+ "whyNow": "It is a provocative, influential book that challenges readers of faith and no faith. A club can argue about where morality comes from.",
+ "setting": {
+  "place": "Europe in the late 1800s",
+  "time": "Published 1886"
+ },
+ "themes": [
+  "Morality",
+  "Truth",
+  "Power",
+  "Religion",
+  "Freedom of mind"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult philosophy book.",
+  "notes": [
+   "Harsh views on religion, women and democracy."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What idea provoked you most?",
+    "What did you find dangerous, and what wise?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Nietzsche mean by master and slave morality?",
+    "Why does he distrust philosophers?",
+    "What is a 'free spirit'?",
+    "How have his ideas been misused?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where do your family's values come from?",
+    "How do you help teens think about morality?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Can anyone live beyond good and evil?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Beyond Good and Evil (editions)",
+   "url": "https://openlibrary.org/works/OL98174W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Beyond Good and Evil (facts)",
+   "url": "https://www.wikidata.org/wiki/Q579794",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Jenseits von Gut und Böse, ebook #7204",
+   "url": "https://www.gutenberg.org/ebooks/7204",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

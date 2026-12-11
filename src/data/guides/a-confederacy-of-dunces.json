@@ -1,0 +1,80 @@
+{
+ "slug": "a-confederacy-of-dunces",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Kennedy Toole's comic novel follows Ignatius J. Reilly, a huge, lazy, pompous thirty-year-old in New Orleans who lives with his mother, scorns the modern world, and is forced to find a job after she crashes her car. His disastrous turns at a trouser factory and as a hot-dog vendor set off chaos across the city. Toole died before it was published, in 1980.",
+ "whyNow": "It is one of the funniest American novels. A club can laugh together and talk about the sad story behind it.",
+ "setting": {
+  "place": "New Orleans",
+  "time": "The early 1960s; published 1980"
+ },
+ "themes": [
+  "Comedy",
+  "Misfits",
+  "Mothers and sons",
+  "Work",
+  "Pride"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "An older teen with a sense of humor will love it.",
+  "notes": [
+   "Crude humor and some sexual references."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which scene made you laugh hardest?",
+    "Did you feel any sympathy for Ignatius?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is Ignatius rebelling against?",
+    "How do all the storylines come together?",
+    "What does the book say about work?",
+    "How does knowing Toole's story change your reading?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who is the Ignatius in your family?",
+    "How do you teach kids to laugh at themselves?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Who are the dunces?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Confederacy of Dunces (editions)",
+   "url": "https://openlibrary.org/works/OL3501731W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Confederacy of Dunces (facts)",
+   "url": "https://www.wikidata.org/wiki/Q627749",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
