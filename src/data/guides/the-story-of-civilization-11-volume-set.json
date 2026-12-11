@@ -1,0 +1,83 @@
+{
+ "slug": "the-story-of-civilization-11-volume-set",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Will and Ariel Durant spent about forty years writing these eleven volumes, a history of the world from ancient Egypt and Asia to the age of Napoleon. They weave politics, art, religion, science and daily life into one long story.",
+ "whyNow": "It is the most readable vast history ever written. A club can read one volume, or dip into the parts they love.",
+ "setting": {
+  "place": "The world",
+  "time": "From ancient times to 1815; published 1935 to 1975"
+ },
+ "themes": [
+  "History",
+  "Civilization",
+  "Art",
+  "Religion",
+  "Philosophy"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Pick one volume about an era your teen loves.",
+  "notes": [
+   "Some sexual content and violence in history."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which volume did you choose?",
+    "What era fascinates you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do the Durants tell history?",
+    "What makes a civilization?",
+    "Which great figure did they bring alive?",
+    "What does history teach us?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What era would you want to live in?",
+    "How do you make history part of family life?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read The Lessons of History, their short summary."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Story of Civilization (11 Volume Set) (editions)",
+   "url": "https://openlibrary.org/works/OL1073905W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Story of Civilization (11 Volume Set) (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3595765",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for General Nonfiction, 1968 (Rousseau and Revolution)"
+ ]
+}

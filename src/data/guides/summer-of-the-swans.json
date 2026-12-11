@@ -1,0 +1,88 @@
+{
+ "slug": "summer-of-the-swans",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Betsy Byars's novel follows fourteen-year-old Sara Godfrey, who is moody and unhappy with herself one summer in West Virginia. When her younger brother Charlie, who has an intellectual disability and doesn't speak, goes missing after trying to find the swans, Sara's search changes how she sees herself.",
+ "whyNow": "It is a short, honest story about growing up and loving a sibling with a disability.",
+ "setting": {
+  "place": "A small town in West Virginia",
+  "time": "The late 1960s; published 1970"
+ },
+ "themes": [
+  "Siblings",
+  "Disability",
+  "Growing up",
+  "Self-image"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Read it alongside your child.",
+  "notes": [
+   "A missing child causes worry."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did you feel when Charlie was lost?",
+    "How did Sara change?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Sara unhappy?",
+    "What do the swans mean to Charlie?",
+    "How does Joe help?",
+    "What does Sara learn?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help siblings understand each other?",
+    "When did you stop being moody as a teen?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write about a day you felt different."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Summer of the Swans (editions)",
+   "url": "https://openlibrary.org/works/OL279226W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Summer of the Swans (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7637530",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The summer of the swans /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015013326023",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1971"
+ ]
+}

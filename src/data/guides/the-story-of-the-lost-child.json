@@ -1,0 +1,80 @@
+{
+ "slug": "the-story-of-the-lost-child",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Elena Ferrante's fourth and final Neapolitan novel, translated by Ann Goldstein, follows Elena Greco, now a successful writer, who leaves her husband and returns to Naples. Her lifelong friendship with Lila continues as both become mothers, and then Lila's young daughter disappears.",
+ "whyNow": "It is a powerful end to the great saga of a friendship. A club can talk about friendship across a lifetime.",
+ "setting": {
+  "place": "Naples and Florence",
+  "time": "The late 1970s to 2000s; published 2014"
+ },
+ "themes": [
+  "Friendship",
+  "Motherhood",
+  "Loss",
+  "Writing",
+  "Naples"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "18 and up",
+  "mode": "For adults; read the first three novels first.",
+  "notes": [
+   "Violence, sex, the disappearance of a child and language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did you feel about the ending?",
+    "Who did you side with, Elena or Lila?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Elena return to Naples?",
+    "How does motherhood change them?",
+    "What happens to Tina?",
+    "Who is the brilliant friend?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What friendship has lasted your whole life?",
+    "How do you handle rivalry with a friend?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a letter to your oldest friend."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Story of the Lost Child (editions)",
+   "url": "https://openlibrary.org/works/OL17264238W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Story of the Lost Child (facts)",
+   "url": "https://www.wikidata.org/wiki/Q55517827",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

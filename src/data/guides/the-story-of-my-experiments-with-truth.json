@@ -1,0 +1,86 @@
+{
+ "slug": "the-story-of-my-experiments-with-truth",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mohandas Gandhi's autobiography, written in Gujarati in the 1920s, tells of his life up to 1921: his childhood and early marriage, his studies in London, his twenty years in South Africa fighting discrimination, and his experiments with diet, celibacy, simple living and nonviolent resistance.",
+ "whyNow": "It is an honest, searching account of how a man tried to live by truth. A club can talk about discipline and conscience.",
+ "setting": {
+  "place": "India, London and South Africa",
+  "time": "1869 to 1921; published 1925 to 1929"
+ },
+ "themes": [
+  "Truth",
+  "Nonviolence",
+  "Self-discipline",
+  "Faith",
+  "Justice"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read it with your teen and talk about Gandhi's flaws too.",
+  "notes": [
+   "Child marriage and some harsh views on sex and family."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What experiment of Gandhi's interested you?",
+    "Did anything trouble you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why call life an experiment with truth?",
+    "How did South Africa change him?",
+    "What is satyagraha?",
+    "What were his blind spots?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What truth do you try to live by?",
+    "How do you teach kids self-discipline?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Try one small experiment in simple living."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Story of My Experiments with Truth (સત્યના પ્રયોગો અથવા આત્મકથા) (editions)",
+   "url": "https://openlibrary.org/works/OL32193455W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Story of My Experiments with Truth (સત્યના પ્રયોગો અથવા આત્મકથા) (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2719827",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The story of my experiments with truth.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002137969",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

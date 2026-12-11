@@ -1,0 +1,80 @@
+{
+ "slug": "summer-of-the-monkeys",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Wilson Rawls's novel follows Jay Berry Lee, a fourteen-year-old boy in the Oklahoma Ozarks in the 1890s. When a group of trained monkeys escape from a circus train, he sets out to catch them for a reward, hoping to buy a pony and a gun, but decides to use the money for his sister's crippled leg.",
+ "whyNow": "It is a warm, funny adventure about family and sacrifice from the author of Where the Red Fern Grows.",
+ "setting": {
+  "place": "The Ozarks of Oklahoma",
+  "time": "The 1890s; published 1976"
+ },
+ "themes": [
+  "Family",
+  "Sacrifice",
+  "Adventure",
+  "Faith",
+  "Animals"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 8",
+  "short": "8 and up",
+  "mode": "A great family read-aloud.",
+  "notes": [
+   "Some peril, and a monkey gets drunk."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which monkey was your favorite?",
+    "What would you do with the reward?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is catching the monkeys so hard?",
+    "What does Grandpa teach Jay Berry?",
+    "Why does he give up his dream?",
+    "What role does faith play?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What have you given up for family?",
+    "How do you teach kids generosity?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Plan how to catch a monkey."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Summer of the Monkeys (editions)",
+   "url": "https://openlibrary.org/works/OL465359W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Summer of the Monkeys (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7637525",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

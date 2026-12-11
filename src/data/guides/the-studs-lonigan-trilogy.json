@@ -1,0 +1,81 @@
+{
+ "slug": "the-studs-lonigan-trilogy",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "James T. Farrell's three novels, Young Lonigan, The Young Manhood of Studs Lonigan and Judgment Day, follow William 'Studs' Lonigan, an Irish American boy on Chicago's South Side, from 1916 into the Depression. His tough-guy dreams and the narrow world around him lead him into drinking, idleness and an early death.",
+ "whyNow": "It is a powerful portrait of a wasted life and a neighborhood. A club can talk about what shapes a young man.",
+ "setting": {
+  "place": "Chicago's South Side",
+  "time": "1916 to 1931; published 1932 to 1935"
+ },
+ "themes": [
+  "Manhood",
+  "Neighborhood",
+  "Faith",
+  "Prejudice",
+  "Waste"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Sexual assault, racism, drinking, violence and language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you pity Studs?",
+    "What could have saved him?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does his neighborhood shape Studs?",
+    "What does the church offer him?",
+    "Why does he waste his chances?",
+    "What is Farrell saying about America?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What shapes boys most in your town?",
+    "How do you keep a teen from drifting?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a different ending for Studs."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Studs Lonigan Trilogy (editions)",
+   "url": "https://openlibrary.org/works/OL45232468W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Studs Lonigan trilogy: Young Lonigan, The young manhood of Studs Lonigan, Judgement day.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015019133209",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

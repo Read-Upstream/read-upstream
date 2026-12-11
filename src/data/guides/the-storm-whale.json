@@ -1,0 +1,74 @@
+{
+ "slug": "the-storm-whale",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Benji Davies's picture book follows Noi, a boy who lives by the sea with his father, a fisherman who works long days. After a storm, Noi finds a baby whale on the beach and secretly takes it home to the bathtub, until his father finds it and they return it to the sea.",
+ "whyNow": "It is a gentle, beautiful book about loneliness, love and letting go.",
+ "setting": {
+  "place": "A seaside cottage",
+  "time": "Published 2013"
+ },
+ "themes": [
+  "Loneliness",
+  "Fathers and sons",
+  "Letting go",
+  "Nature"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "A quiet bedtime book.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did Noi hide the whale?",
+    "How did his dad feel?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Noi lonely?",
+    "Why must the whale go back?",
+    "What does his father learn?",
+    "What happens at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you notice when your child feels lonely?",
+    "What do you give up to work?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw a picture of the sea."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Storm Whale (editions)",
+   "url": "https://openlibrary.org/works/OL19747010W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

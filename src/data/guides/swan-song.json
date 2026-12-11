@@ -1,0 +1,79 @@
+{
+ "slug": "swan-song",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Robert McCammon's post-apocalyptic novel begins with a nuclear war that destroys America. A young girl named Swan, who has a mysterious power to make things grow, travels the ruined land with Josh, a former wrestler, while a demonic figure called the Man with the Scarlet Eye and a brutal army hunt her.",
+ "whyNow": "It is a sprawling epic of good and evil after the end of the world. A club can talk about hope and human nature.",
+ "setting": {
+  "place": "A ruined America",
+  "time": "After a nuclear war; published 1987"
+ },
+ "themes": [
+  "Good and evil",
+  "Hope",
+  "Survival",
+  "Faith"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults and older teens.",
+  "notes": [
+   "Graphic violence, gore, sexual violence and language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Swan?",
+    "Who was the scariest villain?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is Swan's gift?",
+    "What does the glass ring show?",
+    "Why do some survivors turn cruel?",
+    "How does hope survive?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you save if the world ended?",
+    "How do you talk with kids about fear?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Plant something together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Swan Song (editions)",
+   "url": "https://openlibrary.org/works/OL3909679W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Swan Song (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4359794",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

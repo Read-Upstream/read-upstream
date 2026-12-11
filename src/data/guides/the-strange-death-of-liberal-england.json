@@ -1,0 +1,85 @@
+{
+ "slug": "the-strange-death-of-liberal-england",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "George Dangerfield's lively history argues that Britain's Liberal Party and its values were already collapsing between 1910 and 1914, before the First World War. He describes the crises of the time: the fight over the House of Lords, the suffragettes, Irish Home Rule and violent strikes.",
+ "whyNow": "It is a vivid, witty history of a society coming apart. A club can talk about parallels with today.",
+ "setting": {
+  "place": "Britain and Ireland",
+  "time": "1910 to 1914; published 1935"
+ },
+ "themes": [
+  "Politics",
+  "Protest",
+  "Decline",
+  "History"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Descriptions of protest violence and force-feeding."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which crisis interested you most?",
+    "Do you see parallels today?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Dangerfield say Liberal England died?",
+    "What did the suffragettes want?",
+    "How did Ireland divide Britain?",
+    "Do historians agree with him?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has a society you know come apart?",
+    "How do you talk with kids about protest?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up one suffragette's story."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Strange Death of Liberal England (editions)",
+   "url": "https://openlibrary.org/works/OL3365796W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Strange Death of Liberal England (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7766900",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The strange death of Liberal England /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005214708",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "slug": "the-strange-career-of-jim-crow",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "C. Vann Woodward, a Southern historian, argues that the strict system of racial segregation in the South was not ancient but came mostly in the 1890s and 1900s, after a period when other paths seemed possible. If it was made, he says, it could be unmade.",
+ "whyNow": "Martin Luther King Jr. called it the historical bible of the civil rights movement. A club can talk about how history shapes the present.",
+ "setting": {
+  "place": "The American South",
+  "time": "1865 to the 1950s; published 1955"
+ },
+ "themes": [
+  "Segregation",
+  "History",
+  "Race",
+  "Change",
+  "Law"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Good for a teen studying civil rights.",
+  "notes": [
+   "Racism and violence are described."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about segregation's history?",
+    "Does the argument hold up?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does it matter when Jim Crow began?",
+    "What other paths were possible?",
+    "How did laws create segregation?",
+    "How did the book help the civil rights movement?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What in your community was made and could be unmade?",
+    "How do you teach kids about Jim Crow?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up when segregation laws came to your state."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Strange Career of Jim Crow (editions)",
+   "url": "https://openlibrary.org/works/OL3938920W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The strange career of Jim Crow /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002452251",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
