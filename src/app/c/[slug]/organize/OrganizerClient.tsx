@@ -20,7 +20,6 @@ import {
   setBookPicking,
   setMix,
   setProposalCap,
-  proposePick,
   type DetailsInput,
 } from "@/app/club-actions";
 import { InvitePanel, ProposalList } from "../MemberArea";
@@ -1704,39 +1703,7 @@ function MixSection({ auth, view, setView }: { auth: Auth; view: OrganizerView; 
       </div>
 
       {view.mix && !view.listed && (
-        <p className="card mt-4 p-5">Switch-up picks are for clubs listed on What clubs are reading. Turn listing on under Details to get them.</p>
-      )}
-      {view.picks.length > 0 && (
-        <div className="card mt-4 p-5">
-          <h3 className="text-subheading">Switch-up picks</h3>
-          {act.error && !editing && <p role="alert" className="mt-2 font-semibold">{act.error}</p>}
-          <ul className="mt-3 divide-y divide-line">
-            {view.picks.map((p) => (
-              <li key={p.id} className="flex flex-wrap items-center gap-x-3 gap-y-1 py-3">
-                <span className="min-w-0 flex-1">
-                  <span className="serif block text-lg leading-tight">{p.title}</span>
-                  <span className="block text-sm text-fg-muted">
-                    {p.author}
-                    {p.year ? `, ${p.year}` : ""}
-                  </span>
-                  <span className="block text-xs text-fg-muted">{p.reason}</span>
-                </span>
-                {view.proposals.some((x) => x.title === p.title) ? (
-                  <span className="text-sm text-fg-muted">Proposed</span>
-                ) : (
-                  <button
-                    type="button"
-                    disabled={act.pending}
-                    onClick={() => act.run(() => proposePick(auth, p.title, p.author))}
-                    className="btn-secondary btn-sm"
-                  >
-                    Propose
-                  </button>
-                )}
-              </li>
-            ))}
-          </ul>
-        </div>
+        <p className="card mt-4 p-5">Switch-up picks show on the club page for clubs listed on What clubs are reading. Turn listing on under Details to get them.</p>
       )}
     </section>
   );

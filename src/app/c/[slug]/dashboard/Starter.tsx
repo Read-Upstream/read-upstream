@@ -69,7 +69,7 @@ export function Starter({
           </p>
           <div className="mt-4">
             <p className="text-sm">Invite people with this link. It adds them to {clubName}.</p>
-            <CopyShare url={inviteUrl} title={clubName} text={`Join ${clubName} on Read Upstream`} copyLabel="Copy invite link" className="mt-2" secondary />
+            <CopyShare url={inviteUrl} title={clubName} text={`Join ${clubName} on Read Upstream`} copyLabel="Copy invite link" shareFirst className="mt-2" secondary />
           </div>
           {s.newest.length > 0 && (
             <>

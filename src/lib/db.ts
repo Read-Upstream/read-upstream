@@ -5,6 +5,7 @@ import path from "path";
 import { createHash, randomBytes, randomUUID, timingSafeEqual } from "crypto";
 import type { Chapter, ChapterWithMeetings, Meeting, Notes, Results } from "./types";
 import { SEED_CHAPTERS, SEED_MEETINGS } from "./seed";
+import { mergeRatings } from "./rating-merge";
 import { UNDATED, todayISO } from "./dates";
 import { bookCover } from "./books";
 
@@ -56,7 +57,7 @@ type MeetingExtras = "date_precision" | "club_rating" | "imported";
 // The newer columns are optional so older local files (and the seed) still load.
 type MeetingRow = Omit<Meeting, "notes" | "results" | MeetingExtras> & Partial<Pick<Meeting, MeetingExtras>>;
 export type NewMeeting = Omit<MeetingRow, "id" | "chapter_id">;
-type RatingRow = { id: string; meeting_id: string; device_id: string; finished: boolean; stars: number | null };
+type RatingRow = { id: string; meeting_id: string; device_id: string; finished: boolean; stars: number | null; updated_at?: string };
 type NotesRow = Notes & { meeting_id: string };
 export type InterestInput = { zip: string; email: string; wants: string; intent: string; ip_hash: string };
 
@@ -457,11 +458,11 @@ function strip(c: ChapterRow): Chapter {
 }
 
 /** Members' own reviews count toward a book's results the same way as anonymous ratings. */
-async function reviewRatingsFor(ids: string[]): Promise<{ meeting_id: string; finished: boolean; stars: number | null }[]> {
+async function reviewRatingsFor(ids: string[]): Promise<{ meeting_id: string; person_id: string; finished: boolean; stars: number | null }[]> {
   if (!ids.length) return [];
   const client = serviceClient();
   if (client) {
-    const { data, error } = await client.from("member_reviews").select("meeting_id, finished, stars").in("meeting_id", ids);
+    const { data, error } = await client.from("member_reviews").select("meeting_id, person_id, finished, stars").in("meeting_id", ids);
     if (error) {
       // Before migration 0008 has run, the table doesn't exist yet.
       console.error("member_reviews", error.message);
@@ -472,11 +473,27 @@ async function reviewRatingsFor(ids: string[]): Promise<{ meeting_id: string; fi
   return ((await loadLocal()).member_reviews ?? []).filter((r) => ids.includes(r.meeting_id));
 }
 
+/** Who was marked as coming to each meeting, so anonymous ratings aren't counted on top of the same people's reviews. */
+async function attendeesFor(ids: string[]): Promise<{ meeting_id: string; person_id: string }[]> {
+  if (!ids.length) return [];
+  const client = serviceClient();
+  if (client) {
+    const { data, error } = await client.from("attendance").select("meeting_id, person_id").in("meeting_id", ids);
+    if (error) {
+      console.error("attendance", error.message);
+      return [];
+    }
+    return data ?? [];
+  }
+  return ((await loadLocal()).attendance ?? []).filter((r) => ids.includes(r.meeting_id));
+}
+
 async function assemble(chapter: ChapterRow): Promise<ChapterWithMeetings> {
   const s = store();
   const meetings = await s.meetings(chapter.id);
   const ids = meetings.map((m) => m.id);
-  const [notes, ratings, reviews] = await Promise.all([s.notesFor(ids), s.ratingsFor(ids), reviewRatingsFor(ids)]);
+  const [notes, ratings, reviews, came] = await Promise.all([s.notesFor(ids), s.ratingsFor(ids), reviewRatingsFor(ids), attendeesFor(ids)]);
+  const merged = mergeRatings(ratings, reviews, came);
   return {
     ...strip(chapter),
     meetings: meetings.map((m) => {
@@ -498,8 +515,8 @@ async function assemble(chapter: ChapterRow): Promise<ChapterWithMeetings> {
               updated_at: n.updated_at,
             }
           : null,
-        // Anonymous ratings from the shared record plus signed-in members' reviews.
-        results: summarize([...ratings, ...reviews].filter((r) => r.meeting_id === m.id)),
+        // Anonymous ratings from the shared record plus signed-in members' reviews, one per person (rating-merge.ts).
+        results: summarize(merged.filter((r) => r.meeting_id === m.id)),
       };
     }),
   };

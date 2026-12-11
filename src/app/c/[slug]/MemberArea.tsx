@@ -34,7 +34,7 @@ export function InvitePanel({ slug, code, clubName }: { slug: string; code: stri
     <div>
       <p className="text-sm">Send this link, or let them scan the code from your phone. It takes them straight to joining.</p>
       <div className="mt-3 flex flex-wrap gap-2">
-        <CopyShare url={url} title={clubName} text={`Join me at ${clubName} on Read Upstream:`} shareLabel="Send invite" copyLabel="Copy invite link" className="contents" />
+        <CopyShare url={url} title={clubName} text={`Join me at ${clubName} on Read Upstream:`} shareLabel="Send invite" copyLabel="Copy invite link" shareFirst className="contents" />
         <button type="button" onClick={() => setShow((s) => !s)} className="btn-secondary">
           {show ? "Hide QR code" : "Show QR code"}
         </button>
