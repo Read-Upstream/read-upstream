@@ -231,6 +231,10 @@ select.field {
   @apply font-sans text-xs font-semibold tracking-[0.14em] uppercase;
   color: var(--fg-muted);
 }
+/* A genre: its icon and name (<GenreTag> in src/components/GenreIcons.tsx). Soft fill, no outline. */
+@utility genre-tag {
+  @apply inline-flex items-center gap-1.5 rounded-full bg-accent/15 px-2.5 py-0.5 font-sans text-sm text-fg whitespace-nowrap;
+}
 @utility badge {
   @apply inline-flex items-center rounded-sm bg-accent/30 px-1.5 py-0.5 font-sans text-xs font-semibold text-fg no-underline;
 }

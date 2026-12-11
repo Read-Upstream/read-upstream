@@ -6,6 +6,7 @@ import data from "@/data/books.json";
 import { Cover } from "@/components/Cover";
 import { catalogCover } from "@/lib/covers";
 import { BOOKS as BOOK_PAGES, LIST_SHORT } from "@/lib/books";
+import { GenreIcon } from "@/components/GenreIcons";
 import { ERAS, GENRE_OPTIONS, KINDS, LENGTHS, REGIONS, type Facts, type Option } from "@/lib/catalog-facts";
 
 /**
@@ -226,6 +227,7 @@ export function FilterBar({ picked, counts, toggles, pick, clearFilter, filterin
                       <li key={o.id}>
                         <label className={`flex min-h-11 cursor-pointer items-center gap-3 px-4 py-2 hover:bg-page ${n === 0 && !sel.has(o.id) ? "text-fg-muted" : ""}`}>
                           <input type="checkbox" checked={sel.has(o.id)} onChange={() => pick(f.id, o.id)} className="check" />
+                          {f.id === "g" && <GenreIcon code={o.id} className="size-5 shrink-0" />}
                           <span className="flex-1 text-sm leading-snug">{o.label}</span>
                           <span className="text-xs text-fg-muted">{n.toLocaleString()}</span>
                         </label>

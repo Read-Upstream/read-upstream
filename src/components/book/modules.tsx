@@ -21,6 +21,8 @@ import { SITE } from "@/lib/site";
 import { foundationTopic, summaryFor } from "@/lib/book-summaries";
 import { ProposeButton } from "@/components/book/ProposeButton";
 import { SuggestChangeButton } from "@/components/Feedback";
+import { GenreTag } from "@/components/GenreIcons";
+import bookGenres from "@/data/book-genres.json";
 import { IconAudiobook, IconBuy, IconEbook, IconLibrary, IconTypeset } from "@/components/Icons";
 import { coverShape, foundCover } from "@/lib/covers";
 
@@ -61,6 +63,7 @@ export function HeaderModule({ ctx, titleAs = "h1" }: ModuleProps & { titleAs?: 
   const { b, guide: g } = ctx;
   const url = `${SITE.url}${bookHref(b)}`;
   const summary = g?.summary ?? summaryFor(b.slug);
+  const genre = (bookGenres as Record<string, string>)[String(b.id)];
   return (
     <div className="flex flex-col gap-6 sm:flex-row sm:items-start">
       <Cover src={coverFor(b, "L")} title={b.t} author={b.a} credit={foundCover(b.id)?.cr} shape={coverShape(b.id)} className="w-36 shrink-0 sm:w-44" />
@@ -72,8 +75,9 @@ export function HeaderModule({ ctx, titleAs = "h1" }: ModuleProps & { titleAs?: 
           {b.a}
           {b.y !== null && <span className="text-fg-muted"> · {yearLabel(b.y)}</span>}
         </p>
-        {(statusLabel(ctx) || ctx.publicDomain || ctx.kids) && (
-          <div className="mt-3 flex flex-wrap gap-2">
+        {(statusLabel(ctx) || ctx.publicDomain || ctx.kids || genre) && (
+          <div className="mt-3 flex flex-wrap items-center gap-2">
+            {genre && <GenreTag code={genre} />}
             {statusLabel(ctx) && <span className="badge">{statusLabel(ctx)}</span>}
             {ctx.publicDomain && <span className="badge">Public domain</span>}
             {ctx.kids && <span className="badge">Kids</span>}

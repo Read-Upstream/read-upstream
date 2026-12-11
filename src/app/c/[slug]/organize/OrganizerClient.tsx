@@ -45,6 +45,7 @@ import { Cover } from "@/components/Cover";
 import { CopyShare } from "@/components/CopyShare";
 import { AudienceIcon, CalendarIcon, KeyIcon, ListIcon, RecordIcon, ShareIcon, ShelfIcon } from "@/components/ClubIcons";
 import { GENRES, defaultMix } from "@/lib/genres";
+import { GenreIcon } from "@/components/GenreIcons";
 import { TAGS, mixLabel } from "@/lib/tag-list";
 import { TIME_ZONES, isTimeZone } from "@/lib/where";
 import { PageTitle } from "@/components/PageTitle";
@@ -1611,7 +1612,8 @@ function MixSection({ auth, view, setView }: { auth: Auth; view: OrganizerView; 
                 return (
                   <details key={g.code} className="group py-1" open={chosen > 0 || undefined}>
                     <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 font-semibold">
-                      <span>
+                      <span className="flex items-center gap-2">
+                        <GenreIcon code={g.code} className="size-5 shrink-0" />
                         {g.label}
                         {chosen > 0 && <span className="ml-2 text-sm font-normal text-fg-muted">{chosen} chosen</span>}
                       </span>

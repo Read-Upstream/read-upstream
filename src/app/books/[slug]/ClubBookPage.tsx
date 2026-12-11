@@ -6,7 +6,7 @@ import { guideFor } from "@/data/book-guides";
 import { bookReviewsFor, clubRecordsFor, copiesFor, type BookContext } from "@/lib/book-page";
 import { clubBookRow, type ClubBook } from "@/lib/club-books";
 import { isPublicDomain, yearLabel } from "@/lib/books";
-import { genreLabel } from "@/lib/genres";
+import { GenreTag } from "@/components/GenreIcons";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 
 /** The page for a book a club added that isn't on any best-book list yet. */
@@ -20,7 +20,6 @@ export async function ClubBookPage({ c }: { c: ClubBook }) {
   const facts = [
     c.y ? `First published ${yearLabel(c.y)}` : null,
     c.pages ? `About ${c.pages.toLocaleString()} pages` : null,
-    c.genre ? genreLabel(c.genre) : null,
   ].filter(Boolean);
   return (
     <div className="page py-10">
@@ -32,7 +31,8 @@ export async function ClubBookPage({ c }: { c: ClubBook }) {
           {/* A book page's own cover header, like HeaderModule's; the badges sit under the title, never above it (Jordan, 11 Dec). */}
           <h1 className="text-title">{c.t}{/* token-exempt: book page cover header, matches HeaderModule */}</h1>
           {c.a && <p className="mt-1 text-lg text-fg-muted">{c.a}</p>}
-          <div className="mt-3 flex flex-wrap gap-2">
+          <div className="mt-3 flex flex-wrap items-center gap-2">
+            {c.genre && <GenreTag code={c.genre} />}
             <span className="badge">New to the catalog</span>
             {publicDomain && <span className="badge">Public domain</span>}
           </div>
