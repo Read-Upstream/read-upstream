@@ -441,3 +441,15 @@ export async function historyOf(personId: string): Promise<Record<string, Histor
   for (const r of rev) out[r.meeting_id] = { meeting_id: r.meeting_id, attended: out[r.meeting_id]?.attended ?? false, finished: r.finished, stars: r.stars, review: r.review?.trim() || null };
   return out;
 }
+
+/** Clears a meeting's RSVPs, e.g. when it is cancelled and its book waits for a new date. */
+export async function clearRsvps(meetingId: string) {
+  const db = serviceClient();
+  if (db) {
+    must(await db.from("rsvps").delete().eq("meeting_id", meetingId));
+    return;
+  }
+  await mutate((l) => {
+    l.rsvps = (l.rsvps ?? []).filter((r) => r.meeting_id !== meetingId);
+  });
+}
