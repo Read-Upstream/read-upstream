@@ -318,6 +318,8 @@ export async function claimGuestSpots(chapterId: string, personId: string, email
 
 /** Who sees a member's take: their club only, everyone with their name, or everyone without it. */
 export type Shown = "members" | "name" | "anonymous";
+/** Visitors see only a reviewer's first name (Jordan, 11 Dec); members of the club see the full name. */
+export const firstName = (name: string | null | undefined) => name?.trim().split(/\s+/)[0] || null;
 export type Review = { person_id: string; name: string; finished: boolean; stars: number | null; review: string | null; shown: Shown; updated_at: string };
 
 export async function reviewsFor(meetingId: string): Promise<Review[]> {
@@ -365,7 +367,7 @@ export async function publicReviewsFor(meetingIds: string[]): Promise<Record<str
   for (const r of rows) {
     const text = r.review?.trim() || null;
     if (!text && !r.stars) continue;
-    (out[r.meeting_id] ??= []).push({ text, by: r.shown === "name" ? r.name : null, stars: r.stars, at: r.updated_at });
+    (out[r.meeting_id] ??= []).push({ text, by: r.shown === "name" ? firstName(r.name) : null, stars: r.stars, at: r.updated_at });
   }
   return out;
 }
@@ -401,7 +403,7 @@ export async function takesFor(meetingIds: string[], member: boolean): Promise<R
     if (!r.finished || (!r.stars && !r.review?.trim())) continue;
     const shown = r.shown ?? "members";
     if (!member && shown === "members") continue;
-    const by = member ? r.name ?? "A member" : shown === "name" ? r.name : null;
+    const by = member ? r.name ?? "A member" : shown === "name" ? firstName(r.name) : null;
     (out[r.meeting_id] ??= []).push({ by, stars: r.stars, review: r.review?.trim() || null });
   }
   return out;

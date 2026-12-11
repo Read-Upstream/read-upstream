@@ -188,7 +188,7 @@ export async function saveReview(
   const stars = finished && input.stars ? Math.max(1, Math.min(5, Math.round(Number(input.stars)))) : null;
   if (finished && !stars) return fail("Choose 1 to 5 stars.");
   const review = String(input.review ?? "").trim().slice(0, 600) || null;
-  const shown: Shown = input.shown === "name" || input.shown === "anonymous" ? input.shown : "members";
+  const shown: Shown = input.shown === "members" || input.shown === "anonymous" ? input.shown : "name";
   await setReview(a.m.id, a.me.id, { finished, stars, review, shown });
   await trackMeeting(a.me.id, slug, a.m.id, "book.finished", { finished, stars: stars ?? undefined, review: review ?? undefined });
   revalidatePath(`/c/${slug}/m/${number}`);

@@ -308,8 +308,11 @@ function DetailsCard({ slug, number, isOrganizer, members, details, defaults }: 
   );
 }
 
+/** What visitors see of your name: the first name only (the same rule as `firstName` in lib/meetings). */
+const firstName = (name: string) => name.trim().split(/\s+/)[0] || name;
+
 const SHOWN: [Shown, string][] = [
-  ["name", "Everyone, with my name"],
+  ["name", "Everyone, with my first name"],
   ["anonymous", "Everyone, without my name"],
   ["members", "Only my club"],
 ];
@@ -319,7 +322,7 @@ function ReviewCard({ slug, number, myId, myName, clubName, reviews, shareLinks 
   const [finished, setFinished] = useState<boolean | null>(mine ? mine.finished : null);
   const [stars, setStars] = useState<number | null>(mine?.stars ?? null);
   const [text, setText] = useState(mine?.review ?? "");
-  const [shown, setShown] = useState<Shown>(mine?.shown ?? "anonymous");
+  const [shown, setShown] = useState<Shown>(mine?.shown ?? "name");
   const [editing, setEditing] = useState(!mine);
   const [saved, setSaved] = useState(false);
   const { pending, error, run } = useRun();
@@ -342,7 +345,7 @@ function ReviewCard({ slug, number, myId, myName, clubName, reviews, shareLinks 
             <>
               <p className="label">{shown === "members" ? "How your club sees it" : "How visitors see it"}</p>
               <div className="mt-2 rounded-lg border border-line bg-page p-4">
-                <ReviewQuote r={{ text: text.trim(), by: shown === "anonymous" ? null : myName, club: clubName, stars }} />
+                <ReviewQuote r={{ text: text.trim(), by: shown === "anonymous" ? null : shown === "name" ? firstName(myName) : myName, club: clubName, stars }} />
               </div>
               {shareLinks.length > 0 && (
                 <div className="mt-3">
@@ -370,7 +373,7 @@ function ReviewCard({ slug, number, myId, myName, clubName, reviews, shareLinks 
               <p className="mt-2 text-sm text-fg-muted">
                 {shown === "members"
                   ? "Only members of your club see it, with your name."
-                  : "It shows on this meeting's page and the book's page on Read Upstream. Members always see your name."}
+                  : "It shows on this meeting's page and the book's page on Read Upstream. Members always see your full name."}
               </p>
             </fieldset>
           )}
@@ -382,7 +385,7 @@ function ReviewCard({ slug, number, myId, myName, clubName, reviews, shareLinks 
         </div>
       ) : (
         <>
-          <p className="mt-1 text-sm text-fg-muted">Members see your name with your review. The club&rsquo;s average shows once three people have finished.</p>
+          <p className="mt-1 text-sm text-fg-muted">Your stars and review show on Read Upstream with your first name; you can change who sees them after you save. The club&rsquo;s average shows once three people have finished.</p>
           <form
             className="mt-4 space-y-4"
             onSubmit={(e) => {

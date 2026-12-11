@@ -137,7 +137,7 @@ without dates keep only their order).
 | `GET /me/meetings?when=upcoming\|past\|all` | `reading:read` | `{ club, meeting, rsvp, hosting, attended, finished, stars? }` per meeting (`stars` with `reviews:read`) |
 | `GET /me/reading` | `reading:read` | The same rows, for books they finished |
 | `POST /me/meetings/{id}/rsvp` | `reading:write` | Body `{ "answer": "yes" \| "maybe" \| "no", "guests": 0 }`. Upcoming meetings only |
-| `POST /me/meetings/{id}/review` | `reading:write` | Body `{ "finished": true, "stars": 4, "review": "..." }`. From the meeting day on. Reviews from apps are seen by the club only |
+| `POST /me/meetings/{id}/review` | `reading:write` | Body `{ "finished": true, "stars": 4, "review": "..." }`. From the meeting day on. A new review shows on Read Upstream with the member's first name, as on the site; an update keeps who the member chose to show it to |
 
 ## Webhooks
 
