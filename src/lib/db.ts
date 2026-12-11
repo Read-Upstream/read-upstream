@@ -186,8 +186,11 @@ function supabaseStore(client: SupabaseClient): Store {
 
 export type SuggestionRow = {
   id: string;
-  book_slug: string;
-  book_title: string;
+  /** null for feedback from a page that isn't a book page (migration 0040). */
+  book_slug: string | null;
+  book_title: string | null;
+  /** The page the feedback came from (migration 0040). */
+  page_path?: string | null;
   section: string;
   body: string;
   name: string | null;

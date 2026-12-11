@@ -14,7 +14,7 @@ export type CarouselBook = {
   t: string;
   a: string;
   src: string | null;
-  note: string;
+  note?: string;
   noteTitle?: string;
   href?: string;
   rating?: number | null;
@@ -212,10 +212,12 @@ function BookBody({ b }: { b: CarouselBook }) {
         {b.a && <span className="text-fg-muted"> {b.a}</span>}
       </p>
       {b.rating ? <div className="mt-1"><Stars value={b.rating} size={14} /></div> : null}
-      <p className="mt-1 line-clamp-1 text-xs text-fg-muted" title={b.noteTitle}>
-        {b.noteTitle ? <span className="cursor-help underline decoration-dotted underline-offset-2">{b.note}</span> : b.note}
-        {b.noteTitle && <span className="sr-only">: {b.noteTitle}</span>}
-      </p>
+      {b.note ? (
+        <p className="mt-1 line-clamp-1 text-xs text-fg-muted" title={b.noteTitle}>
+          {b.noteTitle ? <span className="cursor-help underline decoration-dotted underline-offset-2">{b.note}</span> : b.note}
+          {b.noteTitle && <span className="sr-only">: {b.noteTitle}</span>}
+        </p>
+      ) : null}
     </>
   );
   const linked = b.href ? <Link href={b.href} className="block no-underline">{body}</Link> : body;

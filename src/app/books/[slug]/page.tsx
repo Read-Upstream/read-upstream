@@ -9,6 +9,7 @@ import { ModuleRun, PAGE_SECTIONS, planPage } from "@/components/book/layout";
 import { after } from "next/server";
 import { clubBookBySlug, refreshClubBookLookups } from "@/lib/club-books";
 import { ClubBookPage } from "./ClubBookPage";
+import { FeedbackBook } from "@/components/Feedback";
 
 // The same for every visitor: cached, and refreshed at most once a minute.
 export const revalidate = 60;
@@ -70,6 +71,7 @@ export default async function BookPage({ params }: PageProps<"/books/[slug]">) {
 
   return (
     <div className="page py-10">
+      <FeedbackBook slug={b.slug} title={b.t} />
       <p className="eyebrow">
         <Link href="/books" className="hover:underline">Books</Link> · For book clubs
       </p>

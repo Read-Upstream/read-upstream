@@ -23,6 +23,7 @@ import {
 import { ChapterPreview } from "@/components/ChapterPreview";
 import { BookCarousel } from "@/components/BookCarousel";
 import { Cover } from "@/components/Cover";
+import { ReadCountLegend } from "@/components/ReadCount";
 import { RecordDemo } from "@/components/RecordDemo";
 import { FeatureCallouts, type Callout } from "@/components/FeatureCallouts";
 import { AudienceIcon, PinIcon, RecordIcon, ShelfIcon } from "@/components/ClubIcons";
@@ -136,7 +137,22 @@ const WHY_CLUB: [typeof IconMonthly, string][] = [
   [IconExample, "Positive influence on your kids"],
 ];
 
-function Tool({ n, icon, title, lead, children }: { n: number; icon: ReactNode; title: string; lead: string; children: ReactNode }) {
+function Tool({
+  n,
+  icon,
+  title,
+  lead,
+  aside,
+  children,
+}: {
+  n: number;
+  icon: ReactNode;
+  title: string;
+  lead: string;
+  /** A note on the right of the title row, such as a legend for what follows. */
+  aside?: ReactNode;
+  children: ReactNode;
+}) {
   return (
     <li className="border-t border-line py-10 first:border-t-0">
       <div className="flex items-start gap-4">
@@ -149,9 +165,12 @@ function Tool({ n, icon, title, lead, children }: { n: number; icon: ReactNode; 
             {n}
           </span>
         </div>
-        <div>
-          <h3 className="text-headline">{title}</h3>
-          <p className="mt-1 max-w-2xl text-lg">{lead}</p>
+        <div className="min-w-0 flex-1 lg:flex lg:items-start lg:justify-between lg:gap-8">
+          <div>
+            <h3 className="text-headline">{title}</h3>
+            <p className="mt-1 max-w-2xl text-lg">{lead}</p>
+          </div>
+          {aside && <div className="mt-3 lg:mt-2 lg:max-w-72 lg:shrink-0">{aside}</div>}
         </div>
       </div>
       <div className="mt-6">{children}</div>
@@ -226,7 +245,7 @@ function centreOut<T>(groups: T[][]): { items: T[]; center: number } {
   return { items: [...before, ...(groups[0] ?? []), ...right.flat()], center: before.length };
 }
 
-type ClubRead = { t: string; a: string; note: string; rating: number | null; cover: string | null; date: string };
+type ClubRead = { t: string; a: string; rating: number | null; cover: string | null; date: string };
 type HomeClub = Awaited<ReturnType<typeof homepageClubs>>[number];
 
 /** Every book our clubs have read and recorded: the two most recent in the middle, then the best-rated fanning out to either side. */
@@ -238,14 +257,16 @@ function clubReads(clubs: HomeClub[]) {
       .map((m) => ({
         t: m.book_title!,
         a: m.book_author ?? "",
-        note: m.date_precision === "none" ? c.name : `${c.name} · ${m.date.slice(0, 4)}`,
         rating: m.club_rating ?? m.results.avg_stars,
         cover: m.book_cover_url,
         date: m.date,
       })),
   );
-  const recent = [...all].sort((x, y) => y.date.localeCompare(x.date)).slice(0, 2);
-  const rest = all.filter((b) => !recent.includes(b)).sort((x, y) => (y.rating ?? 0) - (x.rating ?? 0)).slice(0, 40);
+  // One tile per book, its latest reading: the badge on the cover says how many times it has been read.
+  const once = new Set<string>();
+  const books = [...all].sort((x, y) => y.date.localeCompare(x.date)).filter((b) => !once.has(titleKey(b.t)) && once.add(titleKey(b.t)));
+  const recent = books.slice(0, 2);
+  const rest = books.filter((b) => !recent.includes(b)).sort((x, y) => (y.rating ?? 0) - (x.rating ?? 0)).slice(0, 40);
   return centreOut<ClubRead>([recent.reverse(), ...rest.map((b) => [b])]);
 }
 
@@ -269,7 +290,7 @@ async function ClubRow({ clubs }: { clubs: HomeClub[] }) {
     <BookCarousel
       label="Books existing Read Upstream book clubs have read"
       center={center + 0.5}
-      books={items.map((b, i) => ({ t: b.t, a: b.a, src: covers[i], note: b.note, href: clubReadHref(b.t, added) }))}
+      books={items.map((b, i) => ({ t: b.t, a: b.a, src: covers[i], href: clubReadHref(b.t, added) }))}
     />
   );
 }
@@ -280,7 +301,7 @@ function ClubRowFallback({ clubs }: { clubs: HomeClub[] }) {
     <BookCarousel
       label="Books existing Read Upstream book clubs have read"
       center={center + 0.5}
-      books={items.map((b) => ({ t: b.t, a: b.a, src: b.cover, note: b.note, href: clubReadHref(b.t) }))}
+      books={items.map((b) => ({ t: b.t, a: b.a, src: b.cover, href: clubReadHref(b.t) }))}
     />
   );
 }
@@ -634,6 +655,7 @@ export default async function Home() {
             n={2}
             icon={<IconLists className="size-14" />}
             title="Book lists you can trust"
+            aside={<ReadCountLegend />}
             lead="Turn trusted best-book lists on and off. Books rise by how many of your chosen lists agree, so the next pick is never a guess."
           >
             <div className="space-y-6">

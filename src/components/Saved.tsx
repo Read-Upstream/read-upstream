@@ -16,6 +16,7 @@ export function SavedFacts({
   editLabel = "Edit",
   note,
   preview = false,
+  row = false,
   className = "card p-5",
 }: {
   children: ReactNode;
@@ -26,22 +27,34 @@ export function SavedFacts({
   editLabel?: string;
   /** A line above the facts, e.g. "Only for this meeting." */
   note?: ReactNode;
+  /** All the facts in one row, with Edit as the last column (Your account on My Events). */
+  row?: boolean;
   className?: string;
 }) {
+  const edit = (onEdit || preview) && (
+    <button type="button" onClick={onEdit} className="btn-secondary btn-sm shrink-0">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="size-4" aria-hidden="true">
+        <path d="M4 20h4L19 9l-4-4L4 16z" />
+        <path d="M13.5 6.5l4 4" />
+      </svg>
+      {editLabel}
+    </button>
+  );
+  if (row)
+    return (
+      <div className={className}>
+        <dl className="grid items-center gap-x-8 gap-y-4 sm:grid-cols-[1fr_1.6fr_1fr_auto]">
+          {children}
+          {edit && <div className="sm:justify-self-end">{edit}</div>}
+        </dl>
+      </div>
+    );
   return (
     <div className={className}>
       {(note || onEdit || preview) && (
         <div className="mb-4 flex flex-wrap items-start justify-between gap-3">
           {note ? <div className="min-w-0 flex-1 text-sm text-fg-muted">{note}</div> : <span />}
-          {(onEdit || preview) && (
-            <button type="button" onClick={onEdit} className="btn-secondary btn-sm shrink-0">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="size-4" aria-hidden="true">
-                <path d="M4 20h4L19 9l-4-4L4 16z" />
-                <path d="M13.5 6.5l4 4" />
-              </svg>
-              {editLabel}
-            </button>
-          )}
+          {edit}
         </div>
       )}
       <dl className="grid gap-x-8 gap-y-4 sm:grid-cols-2">{children}</dl>
