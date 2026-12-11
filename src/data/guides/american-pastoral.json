@@ -1,0 +1,88 @@
+{
+ "slug": "american-pastoral",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Philip Roth's novel is narrated by Nathan Zuckerman, who imagines the life of Seymour 'Swede' Levov, a golden Jewish athlete from Newark who seemed to live the American dream. In 1968 his teenage daughter Merry bombs the local post office in protest against the Vietnam War, and his life collapses.",
+ "whyNow": "It is a powerful novel about the American dream and its undoing.",
+ "setting": {
+  "place": "Newark and rural New Jersey",
+  "time": "The 1940s to the 1970s; published 1997"
+ },
+ "themes": [
+  "The American dream",
+  "Family",
+  "Violence",
+  "Loss"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Bombing deaths, sexual content and violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What went wrong for the Swede?",
+    "Is it anyone's fault?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Merry bomb the post office?",
+    "What does the Swede believe in?",
+    "What does Dawn want?",
+    "What does the dinner party reveal?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you handle a child who rejects your values?",
+    "What is your American dream?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up Newark's history in the 1960s."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "American Pastoral (editions)",
+   "url": "https://openlibrary.org/works/OL74666W",
+   "by": "Open Library"
+  },
+  {
+   "label": "American Pastoral (facts)",
+   "url": "https://www.wikidata.org/wiki/Q470057",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "American pastoral /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015054073070",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for Fiction, 1998"
+ ]
+}

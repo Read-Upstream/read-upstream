@@ -1,0 +1,85 @@
+{
+ "slug": "the-american-political-tradition",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Richard Hofstadter's essays profile American political leaders from the Founders through Jefferson, Jackson, Lincoln and Wilson to Franklin Roosevelt. He argues that beneath their disagreements, they shared a common faith in property, opportunity and capitalism.",
+ "whyNow": "It is a classic, sharp work of American political history.",
+ "setting": {
+  "place": "The United States",
+  "time": "From the 1780s to the 1940s; published 1948"
+ },
+ "themes": [
+  "Politics",
+  "Leadership",
+  "Capitalism",
+  "Ideas"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which portrait surprised you?",
+    "Did they really share one faith?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Hofstadter see Lincoln?",
+    "What was Jackson's legacy?",
+    "How does he judge FDR?",
+    "Is he fair?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which leader do you admire most?",
+    "What political tradition did your family hold?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read one profile and debate it."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The American Political Tradition (editions)",
+   "url": "https://openlibrary.org/works/OL2465581W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The American Political Tradition (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7713535",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The American political tradition : and the men who made it /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015038908417",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

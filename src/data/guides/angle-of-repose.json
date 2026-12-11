@@ -1,0 +1,88 @@
+{
+ "slug": "angle-of-repose",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Wallace Stegner's novel is narrated by Lyman Ward, a retired historian in a wheelchair, who is writing about his grandparents: Susan Burling Ward, a genteel artist and writer from the East, and Oliver Ward, an engineer who takes her across the mining and irrigation frontiers of the American West in the 1870s to 1890s.",
+ "whyNow": "It is a great novel about marriage and the American West.",
+ "setting": {
+  "place": "Grass Valley, California; the American West",
+  "time": "The 1870s to 1890s and 1970; published 1971"
+ },
+ "themes": [
+  "Marriage",
+  "The West",
+  "Family",
+  "Regret"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "A child's death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is an angle of repose?",
+    "Who was to blame?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Susan go west?",
+    "What did Oliver dream of?",
+    "What happened to Agnes?",
+    "Why is Lyman writing this?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does your marriage rest on?",
+    "Which family history would you write?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look at the illustrations of Mary Hallock Foote, who inspired Susan."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Angle of Repose (editions)",
+   "url": "https://openlibrary.org/works/OL478213W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Angle of Repose (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4763360",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Angle of repose /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015020734268",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for Fiction, 1972"
+ ]
+}

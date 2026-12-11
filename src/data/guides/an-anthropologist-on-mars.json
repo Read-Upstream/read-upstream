@@ -1,0 +1,85 @@
+{
+ "slug": "an-anthropologist-on-mars",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Oliver Sacks's book tells seven stories of people with neurological conditions who adapt in remarkable ways: a surgeon with Tourette's syndrome, a painter who lost color vision, a man who regained sight in middle age and Temple Grandin, the autistic scientist who described herself as 'an anthropologist on Mars.'",
+ "whyNow": "It is a humane, fascinating look at how minds adapt.",
+ "setting": {
+  "place": "The United States and Canada",
+  "time": "Published 1995"
+ },
+ "themes": [
+  "The brain",
+  "Difference",
+  "Adaptation",
+  "Identity"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which story amazed you?",
+    "What does 'normal' mean?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does the surgeon work with Tourette's?",
+    "What happened to the color-blind painter?",
+    "Why was regaining sight so hard?",
+    "What did Temple Grandin teach Sacks?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids appreciate different minds?",
+    "What strength came from a difficulty in your life?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about Temple Grandin's work with animals."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "An Anthropologist on Mars (editions)",
+   "url": "https://openlibrary.org/works/OL1811905W",
+   "by": "Open Library"
+  },
+  {
+   "label": "An Anthropologist on Mars (facts)",
+   "url": "https://www.wikidata.org/wiki/Q49063",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "An anthropologist on Mars : seven paradoxical tales /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=ien.35556027351246",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "the-antichrist",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Friedrich Nietzsche's late polemic attacks Christianity as a religion of weakness and resentment that, he argues, turned against life and strength. He contrasts Jesus himself with the church that Paul built, and calls for a 'revaluation of all values.'",
+ "whyNow": "It is one of Nietzsche's fiercest works and essential to understanding his thought.",
+ "setting": {
+  "place": "Europe",
+  "time": "Written 1888; published 1895"
+ },
+ "themes": [
+  "Religion",
+  "Values",
+  "Power",
+  "Critique"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "A harsh attack on Christian faith."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Is Nietzsche fair to Christianity?",
+    "What does he admire?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does he see Jesus?",
+    "What does he blame Paul for?",
+    "What is the revaluation of values?",
+    "What does he mean by 'life'?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you respond to attacks on your beliefs?",
+    "What values do you want to pass on?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Discuss one argument and how a believer might answer."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Antichrist (editions)",
+   "url": "https://openlibrary.org/works/OL28765991W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Antichrist (facts)",
+   "url": "https://www.wikidata.org/wiki/Q538396",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Antichrist, ebook #19322",
+   "url": "https://www.gutenberg.org/ebooks/19322",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

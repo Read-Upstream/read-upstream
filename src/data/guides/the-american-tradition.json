@@ -1,0 +1,80 @@
+{
+ "slug": "the-american-tradition",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Clarence Carson's book sets out the principles he saw at the root of American life: individualism, limited constitutional government, free enterprise, voluntary community and religious faith. He traces their history and warns of their erosion in the twentieth century.",
+ "whyNow": "It is a conservative primer on America's founding principles.",
+ "setting": {
+  "place": "The United States",
+  "time": "A twentieth-century primer"
+ },
+ "themes": [
+  "Freedom",
+  "Government",
+  "Faith",
+  "Tradition"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which principle matters most?",
+    "Has America lost its tradition?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Carson mean by individualism?",
+    "Why limited government?",
+    "What role does religion play?",
+    "What eroded the tradition?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which American values do you teach your kids?",
+    "What tradition do you defend?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the Bill of Rights together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The American Tradition (editions)",
+   "url": "https://openlibrary.org/works/OL18540598W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The American tradition,",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.b4390905",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

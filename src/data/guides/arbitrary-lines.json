@@ -1,0 +1,74 @@
+{
+ "slug": "arbitrary-lines",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "M. Nolan Gray, a city planner, argues that zoning laws in American cities, which dictate what can be built where, have driven up housing costs, deepened segregation and sprawl, and harmed the environment. He calls for abolishing zoning and offers alternatives.",
+ "whyNow": "It is a clear, provocative case for rethinking how cities grow.",
+ "setting": {
+  "place": "American cities",
+  "time": "Published 2022"
+ },
+ "themes": [
+  "Housing",
+  "Cities",
+  "Fairness",
+  "Freedom"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Is zoning the problem?",
+    "What would your town look like without it?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Where did zoning come from?",
+    "How does it raise rents?",
+    "How did it segregate cities?",
+    "What does Gray propose instead?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Could your kids afford to live near you?",
+    "What rules shape your neighborhood?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up your town's zoning map."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Arbitrary Lines (editions)",
+   "url": "https://openlibrary.org/works/OL26909168W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

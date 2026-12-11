@@ -1,0 +1,79 @@
+{
+ "slug": "animalia",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Graeme Base's alphabet book fills each page with richly detailed paintings of animals and objects beginning with the same letter, set to alliterative phrases. A small boy is hidden in each picture for readers to find.",
+ "whyNow": "It is a dazzling alphabet book for searching and wordplay.",
+ "setting": {
+  "place": "An imagined animal world",
+  "time": "Published 1986"
+ },
+ "themes": [
+  "Letters",
+  "Animals",
+  "Wordplay",
+  "Observation"
+ ],
+ "kids": {
+  "ages": "Read aloud from 3",
+  "short": "3 and up",
+  "mode": "Fine for all ages.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Where is the boy?",
+    "How many things can you find for each letter?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Which page has the most objects?",
+    "Can you say the phrases fast?",
+    "Which animals are new to you?",
+    "How long did it take to paint?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you make letters fun?",
+    "What picture books did you pore over?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make your own alliterative page."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Animalia (editions)",
+   "url": "https://openlibrary.org/works/OL14047W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Animalia (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4765006",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "answer-to-job",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Carl Jung's late book is a personal response to the Book of Job. He argues that Job's suffering reveals a God not yet fully conscious, and that God's becoming human in Christ answers Job, leading to a wider reflection on good and evil in the divine.",
+ "whyNow": "It is a bold, controversial meditation on God and suffering.",
+ "setting": {
+  "place": "The Bible and the psyche",
+  "time": "Published 1952"
+ },
+ "themes": [
+  "Suffering",
+  "God",
+  "Good and evil",
+  "Consciousness"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is Jung's answer?",
+    "Do you agree with his reading?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Jung see in Job?",
+    "Why the Incarnation?",
+    "What does he say about the Book of Revelation?",
+    "How does Mary fit in?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you face the problem of suffering?",
+    "What did Job teach you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Job 38 to 42 alongside Jung's book."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Answer to Job (editions)",
+   "url": "https://openlibrary.org/works/OL8050160W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Answer to Job (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3622451",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Answer to Job;",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=umn.31951001529306p",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

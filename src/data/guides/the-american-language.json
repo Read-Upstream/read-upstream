@@ -1,0 +1,80 @@
+{
+ "slug": "the-american-language",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "H. L. Mencken's study, first published in 1919 and revised many times, argues that American English had become a language of its own, distinct from British English. With wit and huge learning, he collects its slang, spellings, pronunciation and borrowed words.",
+ "whyNow": "It is a lively, landmark study of how Americans speak.",
+ "setting": {
+  "place": "The United States",
+  "time": "First edition 1919"
+ },
+ "themes": [
+  "Language",
+  "Identity",
+  "Change",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about American English?",
+    "Which word history was best?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did American English change?",
+    "What words came from other languages?",
+    "What does Mencken say about slang?",
+    "Is he right about British English?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What family words do you use?",
+    "How has language changed in your life?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make a list of your family's own words."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The American Language (editions)",
+   "url": "https://openlibrary.org/works/OL2629638W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The American Language, ebook #43376",
+   "url": "https://www.gutenberg.org/ebooks/43376",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

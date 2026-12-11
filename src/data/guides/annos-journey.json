@@ -1,0 +1,74 @@
+{
+ "slug": "annos-journey",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mitsumasa Anno's wordless picture book follows a traveler on horseback through the villages, farms and cities of northern Europe. Hidden in each detailed page are famous paintings, fairy tales and scenes for readers to find.",
+ "whyNow": "It is a beautiful book to pore over again and again.",
+ "setting": {
+  "place": "Northern Europe",
+  "time": "Published 1977"
+ },
+ "themes": [
+  "Travel",
+  "Observation",
+  "Art",
+  "Discovery"
+ ],
+ "kids": {
+  "ages": "Read aloud from 3",
+  "short": "3 and up",
+  "mode": "Fine for all ages.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you find hidden?",
+    "Where would you travel?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Where does the traveler begin?",
+    "Which fairy tales are hidden?",
+    "What famous paintings do you see?",
+    "How do the seasons change?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you encourage kids to look closely?",
+    "Where would you go on a journey?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw a page with things hidden in it."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Anno's Journey (editions)",
+   "url": "https://openlibrary.org/works/OL4297777W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

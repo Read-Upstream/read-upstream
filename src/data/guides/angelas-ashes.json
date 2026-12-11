@@ -1,0 +1,82 @@
+{
+ "slug": "angelas-ashes",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Frank McCourt's memoir tells of his childhood in grinding poverty, first in Brooklyn and then in the slums of Limerick, Ireland, in the 1930s and 1940s. His father drinks away every wage, his mother Angela struggles to keep the children alive, and Frank finds humor and hope as he dreams of returning to America.",
+ "whyNow": "It is a funny, heartbreaking memoir of poverty and survival.",
+ "setting": {
+  "place": "Brooklyn and Limerick, Ireland",
+  "time": "The 1930s and 1940s; published 1996"
+ },
+ "themes": [
+  "Poverty",
+  "Family",
+  "Faith",
+  "Hope"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read with older teens.",
+  "notes": [
+   "Deaths of children, alcoholism and some sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How does Frank keep his humor?",
+    "What do you think of his father?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Angela sacrifice?",
+    "How does the Church shape Frank?",
+    "Why does Frank save money?",
+    "What does America mean to him?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk about hard times in your family's past?",
+    "What does a parent owe a child?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Share a story of hardship your family overcame."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Angela's Ashes (editions)",
+   "url": "https://openlibrary.org/works/OL27634W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Angela's Ashes (facts)",
+   "url": "https://www.wikidata.org/wiki/Q892456",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for Biography, 1997"
+ ]
+}

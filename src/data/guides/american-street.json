@@ -1,0 +1,74 @@
+{
+ "slug": "american-street",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ibi Zoboi's novel follows Fabiola Toussaint, a Haitian teen who arrives in Detroit expecting a new life, but her mother is detained by immigration officials. Living with her loud cousins on the corner of American Street and Joy Road, Fabiola is drawn into a dangerous choice.",
+ "whyNow": "It is a powerful story of immigration, family and the American dream.",
+ "setting": {
+  "place": "Detroit, Michigan",
+  "time": "Published 2017"
+ },
+ "themes": [
+  "Immigration",
+  "Family",
+  "Faith",
+  "Choice"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read with older teens.",
+  "notes": [
+   "Drugs, violence and abuse."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would you have done?",
+    "Who is Papa Legba?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is her mother detained?",
+    "What are her cousins like?",
+    "What deal does Fabiola make?",
+    "What does the ending mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does the American dream mean to your family?",
+    "What would you risk for family?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about Haitian Vodou spirits in the book."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "American Street (editions)",
+   "url": "https://openlibrary.org/works/OL19671639W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "and-now-miguel",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Joseph Krumgold's novel is narrated by Miguel Chavez, a twelve-year-old boy in a family of sheep ranchers in New Mexico. He longs to be old enough to go with the men when they drive the flocks to summer pasture in the Sangre de Cristo Mountains, and he prays to San Ysidro for his wish.",
+ "whyNow": "It is a quiet, heartfelt story about growing up.",
+ "setting": {
+  "place": "Taos, New Mexico",
+  "time": "Published 1953"
+ },
+ "themes": [
+  "Growing up",
+  "Family",
+  "Work",
+  "Faith"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why does Miguel want to go?",
+    "How does his wish come true?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Miguel do to prove himself?",
+    "Why does his brother go to the army?",
+    "What is the lamb story?",
+    "What does Miguel learn?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When did you feel ready to grow up?",
+    "How do you show kids they are trusted?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit a farm and help with a chore."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "...And Now Miguel (editions)",
+   "url": "https://openlibrary.org/works/OL184431W",
+   "by": "Open Library"
+  },
+  {
+   "label": "...And Now Miguel (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4545051",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "...and now Miguel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015024086715",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1954"
+ ]
+}

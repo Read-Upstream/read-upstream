@@ -1,0 +1,82 @@
+{
+ "slug": "the-ants",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Bert Hölldobler and Edward O. Wilson's encyclopedic study covers everything known about ants: their evolution, anatomy, communication by chemical signals, social organization, castes, warfare, farming and slavemaking, across thousands of species.",
+ "whyNow": "It is the landmark scientific book on ants.",
+ "setting": {
+  "place": "Ant colonies worldwide",
+  "time": "Published 1990"
+ },
+ "themes": [
+  "Nature",
+  "Science",
+  "Society",
+  "Cooperation"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "17 and up",
+  "mode": "A reference for adults and keen students.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you most about ants?",
+    "Are ants like people?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do ants communicate?",
+    "What is a superorganism?",
+    "How do leafcutter ants farm?",
+    "Why are ants so successful?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What can kids learn from watching ants?",
+    "Which creature fascinated you as a child?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Watch an anthill for ten minutes and take notes."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Ants (editions)",
+   "url": "https://openlibrary.org/works/OL3474970W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Ants (facts)",
+   "url": "https://www.wikidata.org/wiki/Q740913",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for General Nonfiction, 1991"
+ ]
+}
