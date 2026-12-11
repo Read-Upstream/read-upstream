@@ -1,0 +1,88 @@
+{
+ "slug": "the-guns-of-august",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Barbara Tuchman's history tells how Europe stumbled into the First World War, from the funeral of Edward VII in 1910 to the first month of fighting in August 1914, when German armies swept through Belgium and were stopped at the Marne.",
+ "whyNow": "It is a Pulitzer-winning, gripping history of how wars begin.",
+ "setting": {
+  "place": "Europe",
+  "time": "1910 to 1914; published 1962"
+ },
+ "themes": [
+  "War",
+  "Leadership",
+  "Mistakes",
+  "Diplomacy"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read it with older teens.",
+  "notes": [
+   "War violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Could the war have been avoided?",
+    "Which leader made the worst mistake?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What was the Schlieffen Plan?",
+    "Why did Britain enter?",
+    "What happened at the Marne?",
+    "Why did Kennedy read this during the Cuban Missile Crisis?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do conflicts escalate in families?",
+    "How do you teach kids about WWI?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Trace the German invasion on a map."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Guns of August (editions)",
+   "url": "https://openlibrary.org/works/OL3378548W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Guns of August (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2417024",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The guns of August /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000027584",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for General Nonfiction, 1963"
+ ]
+}

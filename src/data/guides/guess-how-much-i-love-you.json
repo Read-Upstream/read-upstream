@@ -1,0 +1,79 @@
+{
+ "slug": "guess-how-much-i-love-you",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Sam McBratney's picture book, illustrated by Anita Jeram, follows Little Nutbrown Hare and Big Nutbrown Hare at bedtime. They try to measure their love, with outstretched arms and high hops, until Little Hare says he loves Big Hare right up to the moon.",
+ "whyNow": "It is a classic, tender bedtime book.",
+ "setting": {
+  "place": "A meadow at bedtime",
+  "time": "Published 1994"
+ },
+ "themes": [
+  "Love",
+  "Bedtime",
+  "Family",
+  "Play"
+ ],
+ "kids": {
+  "ages": "Aloud from 1",
+  "short": "1 and up",
+  "mode": "Read it at bedtime.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How much do you love someone?",
+    "Who loves more?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do the hares measure love?",
+    "What does the moon mean?",
+    "What does Big Hare say last?",
+    "Can love be measured?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you say I love you?",
+    "What's your bedtime ritual?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Act out the hares' measurements."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Guess How Much I Love You (editions)",
+   "url": "https://openlibrary.org/works/OL1857737W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Guess How Much I Love You (facts)",
+   "url": "https://www.wikidata.org/wiki/Q278995",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

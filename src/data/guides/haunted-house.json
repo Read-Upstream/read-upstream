@@ -1,0 +1,74 @@
+{
+ "slug": "haunted-house",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jan Pieńkowski's pop-up book follows a doctor who visits a haunted house. In every room, from the hall to the kitchen, bathroom and attic, flaps and pop-ups reveal ghosts, monsters and spooky surprises.",
+ "whyNow": "It is a classic, playful pop-up book for brave little readers.",
+ "setting": {
+  "place": "A haunted house",
+  "time": "Published 1979"
+ },
+ "themes": [
+  "Spooky fun",
+  "Surprise",
+  "Humor",
+  "Curiosity"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Open the flaps together, gently.",
+  "notes": [
+   "Mild spooky pictures."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which pop-up surprised you?",
+    "Was it too scary?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What's in the kitchen?",
+    "Who lives in the attic?",
+    "Why does the doctor visit?",
+    "What's the scariest room?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which spooky stories did you like as a child?",
+    "How do you help kids enjoy being a little scared?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make your own pop-up card."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Haunted House (editions)",
+   "url": "https://openlibrary.org/works/OL28776912W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

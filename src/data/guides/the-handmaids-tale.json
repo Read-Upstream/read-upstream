@@ -1,0 +1,90 @@
+{
+ "slug": "the-handmaids-tale",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Margaret Atwood's novel is narrated by Offred, a woman in the Republic of Gilead, a theocracy that has overthrown the United States. In a world of falling birthrates, fertile women are forced to bear children for powerful men, and Offred remembers her lost husband and daughter while looking for a way out.",
+ "whyNow": "It is a chilling, prize-winning novel about power and women's freedom.",
+ "setting": {
+  "place": "Gilead, in what was Cambridge, Massachusetts",
+  "time": "The near future; published 1985"
+ },
+ "themes": [
+  "Power",
+  "Freedom",
+  "Women",
+  "Religion",
+  "Resistance"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for older teens and adults.",
+  "notes": [
+   "Sexual violence, executions and oppression."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Gilead happen?",
+    "Did Offred escape?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the Ceremony?",
+    "What does 'Nolite te bastardes carborundorum' mean?",
+    "Who is Moira?",
+    "What do the Historical Notes reveal?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do freedoms erode?",
+    "How do you talk about rights with teens?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the Historical Notes aloud and discuss."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Handmaid’s Tale (editions)",
+   "url": "https://openlibrary.org/works/OL675783W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Handmaid’s Tale (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1541914",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The handmaid's tale /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000013408435",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Governor General's Award for English-language Fiction, 1985",
+  "Arthur C. Clarke Award, 1987"
+ ]
+}

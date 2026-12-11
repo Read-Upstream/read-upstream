@@ -1,0 +1,79 @@
+{
+ "slug": "hairy-maclary-from-donaldsons-dairy",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Lynley Dodd's rhyming picture book follows Hairy Maclary, a scruffy little dog who sets off for a walk and is joined by his friends Hercules Morse, Bottomley Potts, Muffin McLay, Bitzer Maloney and Schnitzel von Krumm, until they meet the terrible Scarface Claw.",
+ "whyNow": "It is a bouncy, funny read-aloud from New Zealand.",
+ "setting": {
+  "place": "A New Zealand town",
+  "time": "Published 1983"
+ },
+ "themes": [
+  "Friendship",
+  "Rhythm",
+  "Humor",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Read it aloud and enjoy the names.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which dog was your favorite?",
+    "Who is Scarface Claw?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who joins Hairy Maclary?",
+    "How do the rhymes build?",
+    "What happens when they meet the cat?",
+    "Where do they run?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What pet names did your family have?",
+    "What books did you love as a kid?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make up a rhyming name for your pet."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Hairy Maclary from Donaldson's Dairy (editions)",
+   "url": "https://openlibrary.org/works/OL15852327W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Hairy Maclary from Donaldson's Dairy (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5639616",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

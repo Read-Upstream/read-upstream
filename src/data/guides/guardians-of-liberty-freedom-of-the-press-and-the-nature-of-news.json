@@ -1,0 +1,68 @@
+{
+ "slug": "guardians-of-liberty-freedom-of-the-press-and-the-nature-of-news",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Linda Barrett Osborne's history for young readers traces freedom of the press in America, from colonial printers and the First Amendment through abolitionist papers, muckrakers, the civil rights movement and the Pentagon Papers to today's debates over 'fake news.'",
+ "whyNow": "It is a clear, timely guide to the free press.",
+ "setting": {
+  "place": "The United States",
+  "time": "1700s to today; published 2020"
+ },
+ "themes": [
+  "Free press",
+  "Truth",
+  "Democracy",
+  "History"
+ ],
+ "kids": {
+  "ages": "Alone from 12",
+  "short": "12 and up",
+  "mode": "Read it with your teen.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why does a free press matter?",
+    "How do you tell real news from fake?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What was the Zenger trial?",
+    "How did muckrakers change America?",
+    "What were the Pentagon Papers?",
+    "What's the press's job today?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where does your family get news?",
+    "How do you teach media literacy?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare one story in three news sources."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

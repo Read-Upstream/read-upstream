@@ -1,0 +1,74 @@
+{
+ "slug": "hansel-and-gretel",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Rika Lesser's retelling of the Grimm fairy tale, illustrated by Paul O. Zelinsky, follows Hansel and Gretel, abandoned in the forest by their father and stepmother. They find a house made of sweets, where a witch plans to eat them, until Gretel tricks her.",
+ "whyNow": "It is a beautifully illustrated version of the classic tale.",
+ "setting": {
+  "place": "A forest",
+  "time": "Published 1984"
+ },
+ "themes": [
+  "Courage",
+  "Cleverness",
+  "Siblings",
+  "Folktales"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read it aloud.",
+  "notes": [
+   "Abandonment and a witch who wants to eat children."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Gretel save Hansel?",
+    "Why did they leave the children?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Hansel find the way home the first time?",
+    "What's the house made of?",
+    "How does Gretel trick the witch?",
+    "Why go home at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do siblings protect each other?",
+    "How do you read scary fairy tales with kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Build a gingerbread house."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Hansel and Gretel (editions)",
+   "url": "https://openlibrary.org/works/OL104400W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

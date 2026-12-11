@@ -1,0 +1,79 @@
+{
+ "slug": "guards-guards",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Terry Pratchett's Discworld novel follows the Night Watch of Ankh-Morpork, a drunken captain, Sam Vimes, and his hopeless officers, joined by Carrot, a very large human raised by dwarfs. When a secret society summons a dragon to install a puppet king, the Watch must save the city.",
+ "whyNow": "It is a very funny fantasy satire about power and doing the right thing.",
+ "setting": {
+  "place": "Ankh-Morpork on the Discworld",
+  "time": "Published 1989"
+ },
+ "themes": [
+  "Power",
+  "Duty",
+  "Humor",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Fine for teens.",
+  "notes": [
+   "Comic violence and drinking."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which Watchman was best?",
+    "Who's the real ruler?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do they summon a dragon?",
+    "What makes Carrot honest?",
+    "How does Vimes change?",
+    "What does Vetinari understand?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does doing your duty mean?",
+    "How do you share humor with kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the next Watch book."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Guards! Guards! (editions)",
+   "url": "https://openlibrary.org/works/OL453735W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Guards! Guards! (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2078564",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

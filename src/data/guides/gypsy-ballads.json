@@ -1,0 +1,85 @@
+{
+ "slug": "gypsy-ballads",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Federico García Lorca's poetry collection, Romancero gitano, uses the old Spanish ballad form to tell dreamlike, violent and sensual stories of Andalusia's Roma people, with the moon, the Civil Guard, knives, horses and longing.",
+ "whyNow": "It is one of the most beloved books of Spanish poetry.",
+ "setting": {
+  "place": "Andalusia, Spain",
+  "time": "Published 1928"
+ },
+ "themes": [
+  "Love",
+  "Death",
+  "Andalusia",
+  "Myth"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read a few ballads aloud.",
+  "notes": [
+   "Violence and sensuality."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which ballad did you like?",
+    "What does the moon mean?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who is the Civil Guard?",
+    "What happens in 'Romance sonámbulo'?",
+    "How does Lorca use color?",
+    "How did the book make Lorca famous?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which poems move you?",
+    "How do you share poetry in another language?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read 'Verde que te quiero verde' aloud in Spanish."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Gypsy Ballads (editions)",
+   "url": "https://openlibrary.org/works/OL10342791W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Gypsy Ballads (facts)",
+   "url": "https://www.wikidata.org/wiki/Q584556",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The gypsy ballads;",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=wu.89003765732",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

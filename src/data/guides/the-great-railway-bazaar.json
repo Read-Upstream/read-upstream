@@ -1,0 +1,85 @@
+{
+ "slug": "the-great-railway-bazaar",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Paul Theroux's travel book follows his four-month train journey in 1973 from London across Europe, Turkey, Iran, Afghanistan, India, Southeast Asia and Japan, and back through the Soviet Union on the Trans-Siberian Railway, with sharp, often cranky portraits of his fellow passengers.",
+ "whyNow": "It is a classic of modern travel writing.",
+ "setting": {
+  "place": "Europe and Asia by train",
+  "time": "1973; published 1975"
+ },
+ "themes": [
+  "Travel",
+  "Curiosity",
+  "Loneliness",
+  "Culture"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Some crude remarks and sexual references."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which train would you ride?",
+    "Was Theroux likeable?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Theroux love about trains?",
+    "Who are the strangest passengers?",
+    "How does he see Asia?",
+    "Why is the trip back so lonely?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What's your favorite trip?",
+    "How do you travel with curiosity?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Plan an imaginary train journey."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Great Railway Bazaar (editions)",
+   "url": "https://openlibrary.org/works/OL37643W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Great Railway Bazaar (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7737904",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The great railway bazaar : by train through Asia /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000048584920",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "harry-potter-and-the-half-blood-prince",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "J.K. Rowling's sixth Harry Potter novel follows Harry's sixth year at Hogwarts, where he finds an old potions book annotated by the mysterious Half-Blood Prince and has private lessons with Dumbledore exploring Voldemort's past and his Horcruxes, as Draco Malfoy carries out a secret mission.",
+ "whyNow": "It is a gripping, tragic setup for the finale.",
+ "setting": {
+  "place": "Hogwarts",
+  "time": "Published 2005"
+ },
+ "themes": [
+  "Trust",
+  "Death",
+  "Love",
+  "Choices"
+ ],
+ "kids": {
+  "ages": "Alone from 11",
+  "short": "11 and up",
+  "mode": "Read it after Order of the Phoenix.",
+  "notes": [
+   "A major death and violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who is the Half-Blood Prince?",
+    "Was Snape good or bad?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are Horcruxes?",
+    "What is Draco's mission?",
+    "What happens in the cave?",
+    "Why does Dumbledore trust Snape?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you trust someone?",
+    "How do you talk with kids about death?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw a map of Hogwarts."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Harry Potter and the Half-Blood Prince (editions)",
+   "url": "https://openlibrary.org/works/OL82565W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Harry Potter and the Half-Blood Prince (facts)",
+   "url": "https://www.wikidata.org/wiki/Q46887",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Harry Potter and the Half-Blood Prince /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000057186061",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
