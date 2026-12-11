@@ -1,0 +1,87 @@
+{
+ "slug": "a-prayer-for-owen-meany",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Irving's novel is narrated by John Wheelwright, remembering his best friend Owen Meany, a tiny boy with a strange, high voice in a small New Hampshire town in the 1950s and 1960s. After Owen accidentally kills John's mother with a foul ball, Owen comes to believe he is God's instrument, and his faith shapes both their lives toward a surprising end.",
+ "whyNow": "It is a big, funny and moving novel about faith and friendship. A club can talk about destiny, belief and the Vietnam years.",
+ "setting": {
+  "place": "Gravesend, New Hampshire, and Toronto",
+  "time": "The 1950s to 1987; published 1989"
+ },
+ "themes": [
+  "Faith",
+  "Friendship",
+  "Destiny",
+  "Grief",
+  "Vietnam"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "A mother's accidental death.",
+   "Sexual content and strong language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Owen?",
+    "Did the ending move you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Is Owen God's instrument?",
+    "How does John's faith depend on Owen?",
+    "What does the book say about the Vietnam War?",
+    "Why does Irving write Owen's words in capitals?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who has strengthened your faith?",
+    "How do you talk with kids about destiny?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Do you believe in signs?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Prayer for Owen Meany (editions)",
+   "url": "https://openlibrary.org/works/OL14858723W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Prayer for Owen Meany (facts)",
+   "url": "https://www.wikidata.org/wiki/Q13911",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A prayer for Owen Meany : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015020746155",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

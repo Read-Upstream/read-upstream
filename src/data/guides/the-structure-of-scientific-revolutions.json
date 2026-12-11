@@ -1,0 +1,86 @@
+{
+ "slug": "the-structure-of-scientific-revolutions",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Thomas Kuhn, a physicist turned historian of science, argues that science does not progress by steady accumulation. Instead, scientists work within a shared 'paradigm' until problems pile up, and then a revolution overturns it, as when Copernicus, Newton or Einstein changed how scientists saw the world.",
+ "whyNow": "It is one of the most influential books of the twentieth century and gave us the phrase 'paradigm shift'. A club can talk about how knowledge changes and how we know what we know.",
+ "setting": {
+  "place": "The history of science, from Aristotle to Einstein",
+  "time": "Published 1962"
+ },
+ "themes": [
+  "Paradigms",
+  "Scientific change",
+  "Truth",
+  "Community",
+  "Revolution"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "A dense book for an older teen who loves science or philosophy.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did the book change how you think about science?",
+    "Which example of a revolution stuck with you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is a paradigm, in Kuhn's sense?",
+    "Is science progress toward truth, in Kuhn's view?",
+    "Why do scientists resist new ideas?",
+    "Where else do you see paradigm shifts?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has your own paradigm shifted?",
+    "How do you teach kids to change their minds?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is the scientific method as objective as we think?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Structure of Scientific Revolutions (editions)",
+   "url": "https://openlibrary.org/works/OL3259254W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Structure of Scientific Revolutions (facts)",
+   "url": "https://www.wikidata.org/wiki/Q951060",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The structure of scientific revolutions.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015066440804",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

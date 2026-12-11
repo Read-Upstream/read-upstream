@@ -1,0 +1,87 @@
+{
+ "slug": "swiss-family-robinson",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "A Swiss pastor, his wife and their four sons are shipwrecked on a tropical island on their way to a new colony. Using what they salvage, their wits and their faith, they build a treehouse home, farm, hunt and explore, and over many years make the island a home. Johann David Wyss wrote it to teach his own sons.",
+ "whyNow": "It is a classic family adventure about ingenuity, hard work and togetherness. It's perfect for reading aloud with kids who love building and exploring.",
+ "setting": {
+  "place": "A tropical island in the East Indies",
+  "time": "About ten years; published 1812"
+ },
+ "themes": [
+  "Family",
+  "Ingenuity",
+  "Faith",
+  "Hard work",
+  "Nature"
+ ],
+ "kids": {
+  "ages": "Alone from 10; aloud from 7",
+  "short": "7 and up",
+  "mode": "A great family read-aloud; an abridged edition works well for younger kids.",
+  "notes": [
+   "Much hunting of animals.",
+   "Some outdated ideas about nature and gender roles."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would you have built first?",
+    "Which son are you most like?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does the father teach his sons?",
+    "What does the family learn from the island?",
+    "How does faith shape their life?",
+    "Would they want to be rescued?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What could your family build together?",
+    "How do you teach kids to be resourceful?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Would you stay on the island?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Swiss Family Robinson (editions)",
+   "url": "https://openlibrary.org/works/OL15406011W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Swiss Family Robinson (facts)",
+   "url": "https://www.wikidata.org/wiki/Q665715",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Swiss Family Robinson, ebook #3836",
+   "url": "https://www.gutenberg.org/ebooks/3836",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "a-separate-peace",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Knowles's novel is narrated by Gene Forrester, looking back on his last years at a New England boarding school during World War II, and his friendship with Phineas, a brilliant, carefree athlete. Gene's hidden envy leads to a moment on a tree branch that changes both their lives.",
+ "whyNow": "It is a classic about friendship, envy and guilt, often read in high school. A parent and teen can talk about rivalry and growing up.",
+ "setting": {
+  "place": "Devon School, New Hampshire",
+  "time": "1942 to 1943; published 1959"
+ },
+ "themes": [
+  "Friendship",
+  "Envy",
+  "Guilt",
+  "Innocence",
+  "War"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "A great book for a parent and teen to read together.",
+  "notes": [
+   "A serious injury and a death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you trust Gene as a narrator?",
+    "What did you think of Finny?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Did Gene mean to jog the branch?",
+    "Why can't Finny believe Gene's envy?",
+    "How does the war hang over the boys?",
+    "What is the 'separate peace'?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has envy hurt a friendship of yours?",
+    "How do you help kids handle rivalry?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is Gene forgiven?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Separate Peace (editions)",
+   "url": "https://openlibrary.org/works/OL267913W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Separate Peace (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4659417",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A separate peace; a novel.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015054096089",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

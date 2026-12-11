@@ -1,0 +1,87 @@
+{
+ "slug": "sons-and-lovers",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "D. H. Lawrence's semi-autobiographical novel follows Paul Morel, son of a coal miner in the English Midlands, whose mother pours her love and ambition into him after her marriage sours. As Paul grows up and becomes an artist, his bond with his mother stands between him and the women he loves, Miriam and Clara.",
+ "whyNow": "It is one of the great novels of family and class in England. A club can talk about mothers and sons, love and independence.",
+ "setting": {
+  "place": "Bestwood, a mining town in Nottinghamshire, England",
+  "time": "The 1880s to the early 1900s; published 1913"
+ },
+ "themes": [
+  "Mothers and sons",
+  "Love",
+  "Class",
+  "Art",
+  "Independence"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "Domestic violence and a father's drinking.",
+   "Sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you make of Gertrude Morel?",
+    "Which of Paul's loves did you root for?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Mrs. Morel's love shape Paul?",
+    "Is Walter Morel a villain?",
+    "Why can't Paul commit to Miriam?",
+    "What does the ending mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do parents hold on, and let go?",
+    "What do you want your sons to know about love?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is Paul free at the end?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Sons and Lovers (editions)",
+   "url": "https://openlibrary.org/works/OL81295W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Sons and Lovers (facts)",
+   "url": "https://www.wikidata.org/wiki/Q80771",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Sons and Lovers, ebook #217",
+   "url": "https://www.gutenberg.org/ebooks/217",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

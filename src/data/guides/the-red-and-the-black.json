@@ -1,0 +1,86 @@
+{
+ "slug": "the-red-and-the-black",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Stendhal's novel follows Julien Sorel, the clever, ambitious son of a carpenter in provincial France after Napoleon's fall. Knowing the army is closed to him, he chooses the Church as his path up, and climbs through a love affair with the mayor's wife and a career in Paris, until his ambition destroys him.",
+ "whyNow": "It is one of the first great psychological novels and a portrait of ambition. A club can talk about class, hypocrisy and what we're willing to become to rise.",
+ "setting": {
+  "place": "Verrières, Besançon and Paris, France",
+  "time": "1820s; published 1830"
+ },
+ "themes": [
+  "Ambition",
+  "Class",
+  "Hypocrisy",
+  "Love",
+  "Self-invention"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "Adultery and a shooting."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Julien?",
+    "Which of his two loves did you find more convincing?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What do the red and the black stand for?",
+    "Why does Julien admire Napoleon?",
+    "Is Julien a hypocrite, or the society?",
+    "Why does he act as he does at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you have given up to get ahead?",
+    "How do you talk with kids about ambition?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is Julien a hero or a villain?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Red and the Black (editions)",
+   "url": "https://openlibrary.org/works/OL733640W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Red and the Black (facts)",
+   "url": "https://www.wikidata.org/wiki/Q192649",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Le rouge et le noir: chronique du XIXe siècle, ebook #798",
+   "url": "https://www.gutenberg.org/ebooks/798",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

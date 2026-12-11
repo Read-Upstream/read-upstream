@@ -1,0 +1,83 @@
+{
+ "slug": "the-tale-of-despereaux",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Kate DiCamillo's fairy tale follows Despereaux Tilling, a tiny mouse with big ears who loves music, stories and the human Princess Pea, and is banished to the castle dungeon for it. His story twists together with those of Roscuro, a rat who longs for light, and Miggery Sow, a servant girl who dreams of being a princess.",
+ "whyNow": "It is a warm, wise fairy tale about courage, forgiveness and the power of stories, perfect for reading aloud.",
+ "setting": {
+  "place": "The Kingdom of Dor, a castle and its dungeon",
+  "time": "Once upon a time; published 2003"
+ },
+ "themes": [
+  "Courage",
+  "Forgiveness",
+  "Light and darkness",
+  "Love",
+  "Stories"
+ ],
+ "kids": {
+  "ages": "Alone from 8; aloud from 6",
+  "short": "6 and up",
+  "mode": "A lovely family read-aloud; the narrator talks to the reader.",
+  "notes": [
+   "The queen dies of shock when a rat falls in her soup; some dark dungeon scenes."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who was your favorite character?",
+    "Did you like when the narrator spoke to you, the reader?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What makes Despereaux brave?",
+    "Why does Roscuro want revenge?",
+    "What does Mig want most?",
+    "Why is forgiveness so important at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you been brave when you were scared?",
+    "How do you teach kids to forgive?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What does light mean in this story?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Tale of Despereaux (editions)",
+   "url": "https://openlibrary.org/works/OL468677W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Tale of Despereaux (facts)",
+   "url": "https://www.wikidata.org/wiki/Q16833450",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 2004"
+ ]
+}

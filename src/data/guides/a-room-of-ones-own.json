@@ -1,0 +1,86 @@
+{
+ "slug": "a-room-of-ones-own",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Virginia Woolf's extended essay, based on lectures she gave at Cambridge women's colleges in 1928, argues that a woman must have money and a room of her own if she is to write fiction. She imagines Shakespeare's gifted sister, Judith, and asks why history holds so few women writers.",
+ "whyNow": "It is a founding text of modern feminism, witty and wide-ranging. A club can talk about creativity, independence and what makes great work possible.",
+ "setting": {
+  "place": "Cambridge, London, and the history of literature",
+  "time": "Published 1929"
+ },
+ "themes": [
+  "Women and writing",
+  "Independence",
+  "Money and freedom",
+  "Creativity",
+  "History"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "A short read for an older teen who likes to write.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Judith Shakespeare?",
+    "Which line or idea stayed with you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Woolf insist on money and a room?",
+    "What stopped women from writing in the past?",
+    "What does she mean by an 'androgynous' mind?",
+    "Is her argument still true?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does your 'room of your own' look like?",
+    "How do you make space for your kids to create?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would Woolf say to writers today?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Room of One's Own (editions)",
+   "url": "https://openlibrary.org/works/OL39379W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Room of One's Own (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1204366",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A room of one's own /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2j960j8h",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

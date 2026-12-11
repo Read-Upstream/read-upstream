@@ -1,0 +1,89 @@
+{
+ "slug": "sylvester-and-the-magic-pebble",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "William Steig's picture book tells of Sylvester Duncan, a young donkey who finds a magic red pebble that grants wishes. When a lion frightens him, he wishes he were a rock, and turns into one, unable to touch the pebble to change back, while his parents search and grieve, until a picnic a year later.",
+ "whyNow": "It is a gentle, moving story about family love and loss, with a happy ending. Young children feel it deeply.",
+ "setting": {
+  "place": "Oatsdale, a country village",
+  "time": "Through a year of seasons; published 1969"
+ },
+ "themes": [
+  "Family love",
+  "Loss",
+  "Wishes",
+  "Seasons",
+  "Hope"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "A read-aloud picture book; sensitive kids may need comfort in the sad middle.",
+  "notes": [
+   "The parents' grief over a missing child may upset young children."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did you feel when Sylvester became a rock?",
+    "What would you wish for?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why couldn't Sylvester wish himself back?",
+    "How did his parents feel?",
+    "Why does the family put the pebble away?",
+    "What happens to the seasons in the pictures?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you do when a child gets lost or scared?",
+    "What would your family wish for?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What is more important than a magic pebble?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Sylvester and the Magic Pebble (editions)",
+   "url": "https://openlibrary.org/works/OL15164270W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Sylvester and the Magic Pebble (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3960741",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Sylvester and the magic pebble /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015003659235",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1970"
+ ]
+}
