@@ -1,0 +1,79 @@
+{
+ "slug": "kensukes-kingdom",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Michael Morpurgo's novel follows Michael, a boy sailing around the world with his parents, who is washed overboard with his dog Stella and lands on a Pacific island. There he meets Kensuke, an old Japanese man who has lived there alone since the Second World War, caring for the orangutans.",
+ "whyNow": "It is a moving adventure about friendship and survival.",
+ "setting": {
+  "place": "A Pacific island",
+  "time": "Published 1999"
+ },
+ "themes": [
+  "Survival",
+  "Friendship",
+  "Nature",
+  "War's aftermath"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Read it aloud together.",
+  "notes": [
+   "Peril and a past war loss."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did Kensuke stay?",
+    "How did they become friends?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Michael survive at first?",
+    "Why is Kensuke unfriendly?",
+    "What happened to his family?",
+    "What does Michael promise?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who has become an unlikely friend?",
+    "How do you talk with kids about war?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about orangutans."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Kensuke's Kingdom (editions)",
+   "url": "https://openlibrary.org/works/OL42746W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Kensuke's Kingdom (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3226700",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

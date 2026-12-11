@@ -1,0 +1,88 @@
+{
+ "slug": "the-known-world",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Edward P. Jones's novel is set in Manchester County, Virginia, in the 1850s. Henry Townsend, a Black former slave, becomes a slaveholder himself. When he dies young, the order of his plantation and the lives of everyone connected to it begin to fall apart.",
+ "whyNow": "It is a Pulitzer winner and a vast, haunting novel about slavery.",
+ "setting": {
+  "place": "Manchester County, Virginia",
+  "time": "The 1850s; published 2003"
+ },
+ "themes": [
+  "Slavery",
+  "Power",
+  "Freedom",
+  "Morality"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Slavery's violence, cruelty and sexual abuse."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How could Henry own slaves?",
+    "Which character stayed with you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Henry learn from William Robbins?",
+    "What happens to Moses?",
+    "How does Caldonia manage?",
+    "Why the title?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about slavery?",
+    "How does power change people?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about free Black slaveholders in history."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Known World (editions)",
+   "url": "https://openlibrary.org/works/OL4112932W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Known World (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7744892",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The known world /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uiug.30112065416197",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for Fiction, 2004"
+ ]
+}

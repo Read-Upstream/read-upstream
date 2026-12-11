@@ -1,0 +1,88 @@
+{
+ "slug": "king-of-the-wind",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Marguerite Henry's novel tells the story of Agba, a mute Moroccan stable boy, and the Arabian stallion Sham, sent as a gift to the King of France in the 1700s. Through cruelty and hardship in France and England, Agba never leaves the horse, who becomes the Godolphin Arabian, an ancestor of Thoroughbred racehorses.",
+ "whyNow": "It is a Newbery winner about loyalty and a great horse.",
+ "setting": {
+  "place": "Morocco, France and England",
+  "time": "The 1700s; published 1948"
+ },
+ "themes": [
+  "Loyalty",
+  "Horses",
+  "Perseverance",
+  "Faith"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Great for horse lovers.",
+  "notes": [
+   "Cruelty to animals and hardship."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did Agba never give up?",
+    "What did Sham become?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Agba mute?",
+    "What happens in France?",
+    "How do they reach England?",
+    "What is Sham's legacy?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What animal have you loved?",
+    "How do you teach loyalty?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up the Godolphin Arabian."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "King of the Wind (editions)",
+   "url": "https://openlibrary.org/works/OL1480383W",
+   "by": "Open Library"
+  },
+  {
+   "label": "King of the Wind (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6412400",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "King of the Wind /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=ufl.31262046395066",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1949"
+ ]
+}

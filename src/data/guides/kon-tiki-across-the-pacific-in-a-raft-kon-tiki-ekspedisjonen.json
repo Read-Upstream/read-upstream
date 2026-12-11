@@ -1,0 +1,80 @@
+{
+ "slug": "kon-tiki-across-the-pacific-in-a-raft-kon-tiki-ekspedisjonen",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Thor Heyerdahl tells how he and five companions built a balsa-wood raft in Peru in 1947 and sailed it 101 days across the Pacific to Polynesia, to show that ancient South Americans could have made the trip.",
+ "whyNow": "It is a thrilling true adventure about the sea.",
+ "setting": {
+  "place": "Peru and the Pacific Ocean",
+  "time": "1947; published 1948"
+ },
+ "themes": [
+  "Adventure",
+  "Courage",
+  "Science",
+  "Teamwork"
+ ],
+ "kids": {
+  "ages": "Alone from 11",
+  "short": "11 and up",
+  "mode": "Read it aloud together.",
+  "notes": [
+   "Storms and a shark encounter."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Would you have sailed?",
+    "What was the scariest moment?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Heyerdahl make the trip?",
+    "How did they build the raft?",
+    "What sea life did they see?",
+    "Was his theory right?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What adventure would you take?",
+    "How do you handle danger?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Build a small balsa raft and float it."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Kon-Tiki: Across the Pacific in a Raft (Kon-Tiki ekspedisjonen) (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1758118",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Kon-Tiki: across the Pacific by raft.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.31822013500723",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

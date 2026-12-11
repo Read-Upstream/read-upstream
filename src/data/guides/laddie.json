@@ -1,0 +1,74 @@
+{
+ "slug": "laddie",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Gene Stratton-Porter's novel is narrated by Little Sister, the youngest of twelve children on an Indiana farm in the late 1800s. She adores her brother Laddie, who falls in love with the Princess, the daughter of a proud, secretive English family on the neighboring farm.",
+ "whyNow": "It is a warm, wholesome family novel.",
+ "setting": {
+  "place": "Rural Indiana",
+  "time": "The late 1800s; published 1913"
+ },
+ "themes": [
+  "Family",
+  "Love",
+  "Nature",
+  "Faith"
+ ],
+ "kids": {
+  "ages": "Alone from 10; aloud from 8",
+  "short": "8 and up",
+  "mode": "Read it aloud together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you love about Little Sister?",
+    "What was the Pryors' secret?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Laddie win the Princess?",
+    "What does Little Sister learn?",
+    "How does the family handle trouble?",
+    "What is the Pryors' secret?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What was your family like growing up?",
+    "How do older siblings shape younger ones?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Go on a nature walk and name plants."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Laddie (editions)",
+   "url": "https://openlibrary.org/works/OL42380W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

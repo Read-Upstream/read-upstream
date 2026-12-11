@@ -1,0 +1,88 @@
+{
+ "slug": "kira-kira",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Cynthia Kadohata's novel follows Katie Takeshima, whose Japanese American family moves from Iowa to Georgia in the 1950s for work in poultry plants. Her older sister Lynn teaches her to see the world as kira-kira, glittering. When Lynn becomes seriously ill, Katie must hold the family together.",
+ "whyNow": "It is a Newbery winner about sisters and grief.",
+ "setting": {
+  "place": "Iowa and Georgia",
+  "time": "The 1950s; published 2004"
+ },
+ "themes": [
+  "Sisters",
+  "Grief",
+  "Work",
+  "Prejudice"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it with your child; it's sad.",
+  "notes": [
+   "A sister's illness and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What does kira-kira mean?",
+    "How did Katie change?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the family move?",
+    "What is life like in the plants?",
+    "How does Katie care for Lynn?",
+    "How do the parents cope?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do siblings shape us?",
+    "How do you talk with kids about illness?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Find something glittering on a walk."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Kira-Kira (editions)",
+   "url": "https://openlibrary.org/works/OL3295462W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Kira-Kira (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6414737",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Kira-kira /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015003322865",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 2005"
+ ]
+}

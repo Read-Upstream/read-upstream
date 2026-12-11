@@ -1,0 +1,82 @@
+{
+ "slug": "kittens-first-full-moon",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Kevin Henkes's picture book follows a little kitten who sees her first full moon and thinks it's a bowl of milk. She tries again and again to reach it, gets tired, wet and hungry, and comes home to a real bowl of milk.",
+ "whyNow": "It is a simple, lovely Caldecott winner about trying.",
+ "setting": {
+  "place": "A farm at night",
+  "time": "Published 2004"
+ },
+ "themes": [
+  "Persistence",
+  "Curiosity",
+  "Home",
+  "Night"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Read it at bedtime.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did she think the moon was milk?",
+    "What did she find at home?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How many times does she try?",
+    "What happens at the pond?",
+    "How does she feel?",
+    "Why is the ending happy?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you kept trying?",
+    "What makes home special?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look at the moon together tonight."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Kitten’s First Full Moon (editions)",
+   "url": "https://openlibrary.org/works/OL469272W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Kitten’s First Full Moon (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3225411",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 2005"
+ ]
+}

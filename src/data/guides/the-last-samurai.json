@@ -1,0 +1,85 @@
+{
+ "slug": "the-last-samurai",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Helen DeWitt's novel follows Sibylla, a brilliant, struggling single mother in London, and her son Ludo, a prodigy who reads Greek, Japanese and Arabic by age six. Sibylla raises him on Kurosawa's Seven Samurai in place of a father, and Ludo sets out to find his real one, testing candidate fathers along the way.",
+ "whyNow": "It is a dazzling, funny novel about genius, learning and what a child needs.",
+ "setting": {
+  "place": "London",
+  "time": "The 1980s and 1990s; published 2000"
+ },
+ "themes": [
+  "Genius",
+  "Parenthood",
+  "Learning",
+  "Fathers"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Some strong language and adult themes."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Sibylla a good mother?",
+    "Which candidate father did you like?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why Seven Samurai?",
+    "What does Ludo want?",
+    "How does he test the men?",
+    "What makes a father?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you nurture a gifted child?",
+    "Who were the father figures in your life?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Watch Seven Samurai together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Last Samurai (editions)",
+   "url": "https://openlibrary.org/works/OL221348W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Last Samurai (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7745995",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Last samurai /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015050244972",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

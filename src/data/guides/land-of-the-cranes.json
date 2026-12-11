@@ -1,0 +1,74 @@
+{
+ "slug": "land-of-the-cranes",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Aida Salazar's novel in verse follows nine-year-old Betita, who loves her father's stories that their family are cranes from Aztlán. When her father is deported to Mexico, Betita and her pregnant mother are detained in a family detention center, where she holds on to hope through poems and drawings.",
+ "whyNow": "It is a moving, important book about immigration and family.",
+ "setting": {
+  "place": "Los Angeles and a detention center",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Immigration",
+  "Family",
+  "Hope",
+  "Poetry"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Read it with your child and talk about it.",
+  "notes": [
+   "Family separation and harsh detention conditions."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did poems help Betita?",
+    "Why cranes?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is Aztlán?",
+    "How is Betita's father taken?",
+    "What happens in the detention center?",
+    "How do the women support each other?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about immigration?",
+    "What does your family's migration story look like?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Fold paper cranes."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Land of the Cranes (editions)",
+   "url": "https://openlibrary.org/works/OL20758953W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

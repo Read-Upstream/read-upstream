@@ -1,0 +1,74 @@
+{
+ "slug": "katy-and-the-big-snow",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Virginia Lee Burton's picture book follows Katy, a strong red crawler tractor who plows snow for the city of Geoppolis. When a huge blizzard buries the town, only Katy can dig out the roads so the police, doctors and firemen can work.",
+ "whyNow": "It is a classic, cozy book about hard work and helping.",
+ "setting": {
+  "place": "The city of Geoppolis",
+  "time": "Published 1943"
+ },
+ "themes": [
+  "Helping",
+  "Hard work",
+  "Community",
+  "Strength"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Read it on a snowy day.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Where did Katy go first?",
+    "Who needed her help?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Katy wait?",
+    "Who does she help?",
+    "How does the map show the town?",
+    "Why does she keep going?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help your community?",
+    "What did you love to do in snow?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw a map of your town."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Katy and the Big Snow (editions)",
+   "url": "https://openlibrary.org/works/OL3253358W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "kitchen",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Banana Yoshimoto's short novel follows Mikage Sakurai, a young woman in Tokyo whose grandmother, her last relative, has died. She finds comfort in kitchens and moves in with her friend Yuichi and his warm, transgender mother Eriko, until a new loss draws Mikage and Yuichi together.",
+ "whyNow": "It is a tender, short novel about grief and finding family.",
+ "setting": {
+  "place": "Tokyo",
+  "time": "Published 1988"
+ },
+ "themes": [
+  "Grief",
+  "Family",
+  "Comfort",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "Grief and a murder off the page."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why kitchens?",
+    "What did Eriko mean to Mikage?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Mikage cope?",
+    "How does Yuichi's family welcome her?",
+    "What happens to Eriko?",
+    "Why does Mikage deliver food?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which room comforts you?",
+    "How do chosen families form?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Cook a favorite comfort dish."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Kitchen (editions)",
+   "url": "https://openlibrary.org/works/OL2637599W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Kitchen (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2246971",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Kitchen /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x030008381",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
