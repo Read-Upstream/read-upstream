@@ -1,0 +1,68 @@
+{
+ "slug": "problems-in-chinas-socialist-economy",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Xue Muqiao, a senior Chinese economist, wrote this book in 1979 as China began its economic reforms after Mao. He argued that China should use markets, prices and incentives within socialism, and it sold millions of copies as officials studied it.",
+ "whyNow": "It is a key document of China's turn to reform. A club can talk about how China changed.",
+ "setting": {
+  "place": "China",
+  "time": "Published 1979"
+ },
+ "themes": [
+  "Economics",
+  "Reform",
+  "Socialism",
+  "China"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults interested in economics.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about China's economy in 1979?",
+    "How did this book matter?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What problems did Xue see?",
+    "Why did he favor markets within socialism?",
+    "How did reform change China?",
+    "What did it leave unchanged?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does economic change affect families?",
+    "How do you teach kids about other economies?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare China's economy in 1979 and today."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

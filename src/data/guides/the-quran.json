@@ -1,0 +1,81 @@
+{
+ "slug": "the-quran",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "The Quran is the holy book of Islam, which Muslims believe was revealed by God to the Prophet Muhammad in Arabic over twenty-three years. Its 114 chapters, or suras, speak of God's oneness, mercy and justice, the prophets from Adam to Jesus, and how to live. This English translation is by M.A.S. Abdel Haleem.",
+ "whyNow": "It is the scripture of nearly two billion people. A club can read it to understand Islam and their Muslim neighbors.",
+ "setting": {
+  "place": "Mecca and Medina, Arabia",
+  "time": "Revealed 610 to 632; this translation 2004"
+ },
+ "themes": [
+  "Faith",
+  "God",
+  "Mercy",
+  "Justice",
+  "Prophets"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read a short sura together, such as the first.",
+  "notes": [
+   "Passages on war and punishment."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you?",
+    "Which passage stayed with you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the Quran say about God?",
+    "Which prophets does it share with the Bible?",
+    "What is the role of mercy?",
+    "How do Muslims read it?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you know about your Muslim neighbors?",
+    "How do you teach kids about other faiths?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the first sura, Al-Fatiha, together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Quran (editions)",
+   "url": "https://openlibrary.org/works/OL16929357W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Qur'an /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044133772822",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
