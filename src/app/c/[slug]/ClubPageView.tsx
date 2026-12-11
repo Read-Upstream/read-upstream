@@ -127,8 +127,11 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
       {member?.inviteCode && (
         <CopyShare
           url={`${SITE.url}/c/${c.slug}/join?i=${encodeURIComponent(member.inviteCode)}`}
+          title={c.name}
+          text={`Join me at ${c.name} on Read Upstream:`}
+          shareLabel="Share invite link"
           copyLabel="Copy invite link"
-          copyOnly
+          shareFirst
           secondary
           className="mt-4"
         />
