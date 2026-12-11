@@ -1,0 +1,88 @@
+{
+ "slug": "the-amazing-adventures-of-kavalier-clay",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Michael Chabon's novel follows two Jewish cousins: Josef Kavalier, who escapes Nazi-occupied Prague in 1939 as a young magician, and Sammy Clay of Brooklyn. Together they create a comic book hero, the Escapist, during the golden age of comics, while war, love and loss shape their lives.",
+ "whyNow": "It is an exuberant, moving novel about art, escape and family.",
+ "setting": {
+  "place": "Prague, New York and Antarctica",
+  "time": "1939 to 1954; published 2000"
+ },
+ "themes": [
+  "Escape",
+  "Art",
+  "Family",
+  "Loss"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Wartime loss and some sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What does Joe want to escape?",
+    "Who is the Escapist?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Joe leave Prague?",
+    "What do comics give the cousins?",
+    "Why does Joe go to Antarctica?",
+    "What does Sammy hide?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you escape into?",
+    "How do families make up for loss?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw your own comic book hero."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Amazing Adventures of Kavalier & Clay (editions)",
+   "url": "https://openlibrary.org/works/OL119436W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Amazing Adventures of Kavalier & Clay (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2705230",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The amazing adventures of Kavalier & Clay : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046459338",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for Fiction, 2001"
+ ]
+}

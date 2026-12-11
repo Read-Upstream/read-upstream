@@ -1,0 +1,74 @@
+{
+ "slug": "all-because-you-matter",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Tami Charles's lyrical picture book, illustrated by Bryan Collier, speaks to a Black child, telling them they matter: they come from a long line of ancestors and dreams, and even on hard days, when the news is frightening, their life is precious.",
+ "whyNow": "It is a loving affirmation for children.",
+ "setting": {
+  "place": "The United States",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Self-worth",
+  "Love",
+  "History",
+  "Hope"
+ ],
+ "kids": {
+  "ages": "Read aloud from 3",
+  "short": "3 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Gentle mention of injustice in the news."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What makes you matter?",
+    "Which picture spoke to you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who are the ancestors?",
+    "How do the pictures tell history?",
+    "What happens on hard days?",
+    "What hope does it give?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you tell your children they matter?",
+    "What words did you need as a child?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a letter to your child about why they matter."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "All Because You Matter (editions)",
+   "url": "https://openlibrary.org/works/OL21887623W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

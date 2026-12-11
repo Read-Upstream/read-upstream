@@ -1,0 +1,85 @@
+{
+ "slug": "aesops-fables",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Aesop's Fables are short tales, credited to a storyteller in ancient Greece, in which animals speak and act to teach a lesson: the tortoise and the hare, the fox and the grapes, the boy who cried wolf, the ant and the grasshopper and many more. William Caxton printed them in English in 1484.",
+ "whyNow": "They are timeless lessons in wisdom and character.",
+ "setting": {
+  "place": "Ancient Greece",
+  "time": "Told from the sixth century BC; printed in English 1484"
+ },
+ "themes": [
+  "Wisdom",
+  "Character",
+  "Honesty",
+  "Consequences"
+ ],
+ "kids": {
+  "ages": "Read aloud from 3",
+  "short": "3 and up",
+  "mode": "Perfect for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which fable is your favorite?",
+    "What is the lesson?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did the tortoise win?",
+    "What does 'sour grapes' mean?",
+    "Why did no one believe the boy?",
+    "Who was wiser, the ant or the grasshopper?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which fable lesson do your kids need most?",
+    "What fable do you remember?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Act out a fable together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Aesop's Fables (editions)",
+   "url": "https://openlibrary.org/works/OL15004651W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Aesop's Fables (facts)",
+   "url": "https://www.wikidata.org/wiki/Q28419657",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Aesop's Fables; a new translation, ebook #11339",
+   "url": "https://www.gutenberg.org/ebooks/11339",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "almagest",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ptolemy's great work on astronomy, written in Alexandria in the second century AD, sets out a mathematical model of the universe with the Earth at the center and the sun, moon, planets and stars moving in circles and epicycles around it. It also includes a catalog of over a thousand stars.",
+ "whyNow": "It is the foundation of astronomy for fourteen centuries.",
+ "setting": {
+  "place": "Alexandria, Egypt",
+  "time": "About 150 AD; printed in Latin from 1515"
+ },
+ "themes": [
+  "Science",
+  "Astronomy",
+  "Mathematics",
+  "Order"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "17 and up",
+  "mode": "Better for keen students and adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did Ptolemy's model last so long?",
+    "What did he get right?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is an epicycle?",
+    "How did he predict planets?",
+    "What is in the star catalog?",
+    "Why was Copernicus a revolution?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach kids that science changes?",
+    "What do you see in the night sky?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Track a planet across the sky for a month."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Almagest (editions)",
+   "url": "https://openlibrary.org/works/OL19288421W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Almagest (facts)",
+   "url": "https://www.wikidata.org/wiki/Q155952",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

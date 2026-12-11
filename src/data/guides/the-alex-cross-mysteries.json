@@ -1,0 +1,68 @@
+{
+ "slug": "the-alex-cross-mysteries",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "James Patterson's series, beginning with Along Came a Spider in 1993, follows Alex Cross, a psychologist and detective with the Washington, DC, police and later the FBI, as he hunts serial killers while raising his children with his grandmother, Nana Mama.",
+ "whyNow": "It is a hugely popular, fast-paced crime series.",
+ "setting": {
+  "place": "Washington, DC",
+  "time": "Published 1993 onward"
+ },
+ "themes": [
+  "Justice",
+  "Family",
+  "Evil",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "18 and up",
+  "mode": "For adults only.",
+  "notes": [
+   "Graphic violence and sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What makes Cross a good detective?",
+    "Which villain scared you most?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Cross balance work and family?",
+    "Who is Nana Mama?",
+    "Who is Gary Soneji?",
+    "Why are short chapters so gripping?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you protect your family?",
+    "Why do we love crime stories?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Discuss which book to read first."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

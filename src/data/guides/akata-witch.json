@@ -1,0 +1,79 @@
+{
+ "slug": "akata-witch",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Nnedi Okorafor's novel follows Sunny Nwazue, a twelve-year-old girl born in New York to Nigerian parents and now living in Nigeria. Albino, and an outsider, she discovers she is one of the Leopard People, with magical powers, and joins three friends to hunt a serial killer who uses dark magic.",
+ "whyNow": "It is an exciting fantasy steeped in West African culture.",
+ "setting": {
+  "place": "Aba, Nigeria",
+  "time": "Published 2011"
+ },
+ "themes": [
+  "Identity",
+  "Friendship",
+  "Magic",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Alone from 12",
+  "short": "12 and up",
+  "mode": "Fine for kids and teens.",
+  "notes": [
+   "Ritual killings and frightening magic."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is Sunny's power?",
+    "Which friend did you like best?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are Leopard People?",
+    "Why does Sunny feel like an outsider?",
+    "Who is Black Hat Otokoto?",
+    "What is juju?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids embrace what makes them different?",
+    "What legends did your family tell?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about Nsibidi, the script in the book."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Akata Witch (editions)",
+   "url": "https://openlibrary.org/works/OL16116603W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Akata Witch (facts)",
+   "url": "https://www.wikidata.org/wiki/Q16826483",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "aeneid",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Virgil's epic poem tells of Aeneas, a Trojan prince who escapes the burning city of Troy carrying his father and leading his son. Driven by fate and the gods, he wanders the Mediterranean, loves and leaves Queen Dido of Carthage, visits the underworld and fights a war in Italy to found the people who will build Rome.",
+ "whyNow": "It is the great epic of Rome and of duty.",
+ "setting": {
+  "place": "Troy, Carthage and Italy",
+  "time": "Written 29 to 19 BC"
+ },
+ "themes": [
+  "Duty",
+  "Fate",
+  "War",
+  "Founding"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "War violence and Dido's suicide."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Aeneas right to leave Dido?",
+    "What is pietas?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Aeneas leave Troy?",
+    "What does he see in the underworld?",
+    "Why does Juno hate him?",
+    "What does the ending mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you owe your family and country?",
+    "What duty is hardest for you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Book 2, the fall of Troy, aloud."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [
+  {
+   "label": "The Aeneid /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076000482047",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
