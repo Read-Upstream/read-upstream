@@ -1,0 +1,85 @@
+{
+ "slug": "the-fratricides",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Nikos Kazantzakis's novel is set in a Greek mountain village during the civil war of the late 1940s. Father Yanaros, an old priest, is caught between the royalist army and the communist rebels, and tries desperately to bring peace to brothers killing brothers.",
+ "whyNow": "It is a passionate novel about faith and civil war.",
+ "setting": {
+  "place": "A Greek mountain village",
+  "time": "The late 1940s; published 1963"
+ },
+ "themes": [
+  "Civil war",
+  "Faith",
+  "Peace",
+  "Brotherhood"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "War violence and executions."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Could Father Yanaros succeed?",
+    "Who is right?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the priest argue with God?",
+    "How does each side see him?",
+    "What does he try to do?",
+    "What does the ending mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do families split over politics?",
+    "What does peace require?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about the Greek Civil War."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Fratricides (editions)",
+   "url": "https://openlibrary.org/works/OL34005720W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Fratricides (facts)",
+   "url": "https://www.wikidata.org/wiki/Q137782545",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The fratricides",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106001540316",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

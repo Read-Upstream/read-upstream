@@ -1,0 +1,85 @@
+{
+ "slug": "finnegans-wake",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "James Joyce's last book, written over seventeen years, is a dream-novel in an invented language of puns and dozens of tongues. It circles around HCE, a Dublin pub-keeper, his wife ALP, who is also the River Liffey, and their children, and its last sentence flows back into its first.",
+ "whyNow": "It is the most famously difficult novel in English, best read aloud.",
+ "setting": {
+  "place": "Dublin and the world of dreams",
+  "time": "Published 1939"
+ },
+ "themes": [
+  "Language",
+  "Dream",
+  "History",
+  "Rebirth"
+ ],
+ "kids": {
+  "ages": "Not for kids",
+  "short": "Adults",
+  "mode": "For adventurous adult readers.",
+  "notes": [
+   "Bawdy wordplay throughout."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you make of the language?",
+    "Did reading aloud help?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who is HCE?",
+    "What is the River Liffey doing in the book?",
+    "Why does it end mid-sentence?",
+    "How does Joyce play with words?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you tackle something that seems impossible?",
+    "What do you dream about?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read ALP's final monologue aloud."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Finnegans Wake (editions)",
+   "url": "https://openlibrary.org/works/OL86319W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Finnegans Wake (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6507",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Finnegans wake",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000090304",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

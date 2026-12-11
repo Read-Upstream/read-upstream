@@ -1,0 +1,80 @@
+{
+ "slug": "forever",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Judy Blume's novel follows Katherine and Michael, high school seniors in New Jersey who fall in love and decide to have sex for the first time. Blume wrote it frankly and responsibly, and it became one of the most challenged books in American libraries.",
+ "whyNow": "It is a frank, landmark novel about first love and first sex.",
+ "setting": {
+  "place": "New Jersey",
+  "time": "The 1970s; published 1975"
+ },
+ "themes": [
+  "First love",
+  "Sexuality",
+  "Responsibility",
+  "Change"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it before your teen, then talk.",
+  "notes": [
+   "Explicit sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Is first love forever?",
+    "Did Katherine make the right choices?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do they decide to have sex?",
+    "How does Katherine prepare?",
+    "What happens with Theo?",
+    "What does the ending say?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with teens about sex?",
+    "What did you learn from your first love?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Discuss why this book is so often challenged."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Forever (editions)",
+   "url": "https://openlibrary.org/works/OL1838409W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Forever... : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000566847",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

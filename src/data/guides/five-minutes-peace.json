@@ -1,0 +1,74 @@
+{
+ "slug": "five-minutes-peace",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jill Murphy's picture book follows Mrs. Large, a tired elephant mother, who sneaks off for just five minutes of peace in a bubble bath. Her three children follow her one by one, with a recorder, a book and toys, until they all climb in.",
+ "whyNow": "It is a funny, loving book every parent recognizes.",
+ "setting": {
+  "place": "The Large family's home",
+  "time": "Published 1986"
+ },
+ "themes": [
+  "Family",
+  "Rest",
+  "Humor",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Read it at bath time.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did Mrs. Large get her peace?",
+    "How many minutes did she get?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does she want peace?",
+    "What do the children bring?",
+    "What happens in the bath?",
+    "How does she feel?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you find five minutes of peace?",
+    "How do kids show love?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Give Mom or Dad five quiet minutes."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Five Minutes Peace (editions)",
+   "url": "https://openlibrary.org/works/OL496120W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

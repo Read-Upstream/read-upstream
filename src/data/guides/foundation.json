@@ -1,0 +1,85 @@
+{
+ "slug": "foundation",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Isaac Asimov's first Foundation novel, a set of linked stories, imagines a Galactic Empire about to collapse. Mathematician Hari Seldon predicts a long dark age and founds a colony of scholars on the planet Terminus. Leaders like Salvor Hardin and Hober Mallow must survive the 'Seldon crises' by cleverness rather than force.",
+ "whyNow": "It is a classic of science fiction about history, reason and power.",
+ "setting": {
+  "place": "The planet Terminus",
+  "time": "Far future; published 1951"
+ },
+ "themes": [
+  "History",
+  "Reason",
+  "Power",
+  "Prediction"
+ ],
+ "kids": {
+  "ages": "Alone from 12",
+  "short": "12 and up",
+  "mode": "Fine for teens who like big ideas.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Can history be predicted?",
+    "Was Hardin wise?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is psychohistory?",
+    "Why is violence 'the last refuge of the incompetent'?",
+    "How does religion become a tool?",
+    "How do traders win?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do civilizations fall?",
+    "How do you solve problems without force?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the next book in the series."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Foundation (editions)",
+   "url": "https://openlibrary.org/works/OL46125W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Foundation (facts)",
+   "url": "https://www.wikidata.org/wiki/Q753894",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Foundation.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000059688501",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

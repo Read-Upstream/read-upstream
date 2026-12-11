@@ -1,0 +1,85 @@
+{
+ "slug": "flatland",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Edwin A. Abbott's short satirical novel is narrated by A Square, who lives in Flatland, a two-dimensional world where women are lines and social rank depends on how many sides you have. When a Sphere visits from the third dimension, A Square glimpses a larger reality and is jailed for preaching it.",
+ "whyNow": "It is a clever classic about dimensions and narrow minds.",
+ "setting": {
+  "place": "Flatland, a two-dimensional world",
+  "time": "Published 1884"
+ },
+ "themes": [
+  "Perspective",
+  "Mathematics",
+  "Society",
+  "Truth"
+ ],
+ "kids": {
+  "ages": "Alone from 12",
+  "short": "12 and up",
+  "mode": "Read it with paper and pencil handy.",
+  "notes": [
+   "Satirical Victorian sexism."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Could you imagine a fourth dimension?",
+    "What was Abbott mocking?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do Flatlanders see each other?",
+    "Why are women lines?",
+    "What does the Sphere show him?",
+    "Why is A Square jailed?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has a new idea changed how you saw things?",
+    "How do you handle closed-minded people?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw how a sphere would look passing through Flatland."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Flatland (editions)",
+   "url": "https://openlibrary.org/works/OL118388W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Flatland (facts)",
+   "url": "https://www.wikidata.org/wiki/Q728312",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Flatland: A Romance of Many Dimensions, ebook #201",
+   "url": "https://www.gutenberg.org/ebooks/201",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

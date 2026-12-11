@@ -1,0 +1,88 @@
+{
+ "slug": "flowers-for-algernon",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Daniel Keyes's novel is told through the progress reports of Charlie Gordon, a gentle man with an intellectual disability who undergoes an experimental surgery that has already made a lab mouse, Algernon, a genius. Charlie's intelligence soars, he discovers how people have treated him, and then he sees Algernon begin to decline.",
+ "whyNow": "It is a Nebula winner and a heartbreaking classic about intelligence and dignity.",
+ "setting": {
+  "place": "New York City",
+  "time": "Published 1966"
+ },
+ "themes": [
+  "Intelligence",
+  "Dignity",
+  "Loneliness",
+  "Science"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read it with your teen.",
+  "notes": [
+   "Some sexual content and cruelty."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Charlie happier before?",
+    "What did Algernon mean to him?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do Charlie's reports change?",
+    "How did his 'friends' treat him?",
+    "What does he learn about his family?",
+    "What is the last line asking?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do we treat people with disabilities?",
+    "Is intelligence the most important thing?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the original short story."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Flowers for Algernon (editions)",
+   "url": "https://openlibrary.org/works/OL515754W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Flowers for Algernon (facts)",
+   "url": "https://www.wikidata.org/wiki/Q122463813",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Flowers for Algernon /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015040597794",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Nebula Award for Best Novel, 1966"
+ ]
+}

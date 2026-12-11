@@ -1,0 +1,85 @@
+{
+ "slug": "follow-your-heart-va-dove-ti-porta-il-cuore",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Susanna Tamaro's short novel is a series of letters an old woman in Trieste writes to her granddaughter, who has left for America after they quarreled. Alone in her house with her dog, she reveals the secrets of her marriage, her daughter and her life, and urges the girl to follow her heart.",
+ "whyNow": "It is a tender, bestselling novel about family and regret.",
+ "setting": {
+  "place": "Trieste, Italy",
+  "time": "Published 1994"
+ },
+ "themes": [
+  "Family",
+  "Regret",
+  "Love",
+  "Truth"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "Adultery, a daughter's death and family secrets."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was the grandmother's secret?",
+    "Will the granddaughter forgive her?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does she write?",
+    "What happened to her daughter Ilaria?",
+    "What does she regret?",
+    "What does 'follow your heart' mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you tell your grandchildren?",
+    "What do you regret not saying?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a letter to a grandparent or grandchild."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Follow Your Heart (Va' dove ti porta il cuore) (editions)",
+   "url": "https://openlibrary.org/works/OL2068499W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Follow Your Heart (Va' dove ti porta il cuore) (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4007116",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Follow your heart /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015034543366",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

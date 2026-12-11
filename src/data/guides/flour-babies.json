@@ -1,0 +1,88 @@
+{
+ "slug": "flour-babies",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Anne Fine's novel follows Simon Martin, a big, rowdy fourteen-year-old in the bottom class at a London school. For the science fair, his class must care for six-pound bags of flour as if they were babies for three weeks. Simon becomes surprisingly attached and starts thinking about the father who left him.",
+ "whyNow": "It is a Carnegie winner, funny and touching, about responsibility and fathers.",
+ "setting": {
+  "place": "A London school",
+  "time": "Published 1992"
+ },
+ "themes": [
+  "Responsibility",
+  "Fathers",
+  "Growing up",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did Simon love his flour baby?",
+    "Why did his father leave?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What's the experiment for?",
+    "How do the boys treat their babies?",
+    "What does Simon learn about his mother?",
+    "What does he decide?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does being a parent take?",
+    "How do you talk with kids about absent parents?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Try caring for a flour baby for a week."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Flour Babies (editions)",
+   "url": "https://openlibrary.org/works/OL17739823W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Flour Babies (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5462012",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Flour babies /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=inu.30000106601234",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Carnegie Medal, 1992"
+ ]
+}
