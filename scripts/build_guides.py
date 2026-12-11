@@ -49,7 +49,8 @@ def main() -> None:
             e = {"olWork": d["olWork"]} if d.get("olWork") else {}
         else:
             sys.exit(f"{f}: no book with slug {slug} (a club-added book needs a \"title\" field)")
-        sources = []
+        # Hand-listed sources in the draft (publisher or review pages for books open data doesn't cover) come first.
+        sources = [{"label": s["label"], "url": s["url"], "by": s["by"]} for s in d.get("sources", [])]
         a = ANALYSIS / f"{slug}.json"
         if a.exists():
             src = json.loads(a.read_text())["source"]
