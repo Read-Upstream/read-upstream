@@ -1,0 +1,74 @@
+{
+ "slug": "poems",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Paul Celan, a Jewish poet from Romania whose parents died in Nazi camps, wrote in German, the language of his mother and her killers. His poems, including the famous 'Death Fugue', bear witness to the Holocaust in dense, haunting language.",
+ "whyNow": "They are among the most important poems of the twentieth century. A club can read 'Death Fugue' slowly together.",
+ "setting": {
+  "place": "Romania, Vienna and Paris",
+  "time": "Written 1940s to 1970"
+ },
+ "themes": [
+  "Holocaust",
+  "Grief",
+  "Memory",
+  "Language"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults; read with a guide.",
+  "notes": [
+   "The Holocaust and grief."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did 'Death Fugue' affect you?",
+    "Why are the poems so hard?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Celan write in German?",
+    "What is the fugue form?",
+    "How does he bear witness?",
+    "Can poetry speak of the Holocaust?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you remember the dead?",
+    "How do you teach kids about the Holocaust?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read one poem aloud twice, slowly."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Poems (editions)",
+   "url": "https://openlibrary.org/works/OL1398769W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

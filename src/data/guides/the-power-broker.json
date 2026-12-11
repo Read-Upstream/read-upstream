@@ -1,0 +1,89 @@
+{
+ "slug": "the-power-broker",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Robert A. Caro's huge biography tells how Robert Moses, who never held elected office, shaped New York for forty years. He built parks, beaches, bridges, highways and housing, using authorities he controlled, and in the process displaced hundreds of thousands of people and remade the city.",
+ "whyNow": "It is one of the greatest books ever written about power. A club can take it in parts.",
+ "setting": {
+  "place": "New York City and Long Island",
+  "time": "1888 to 1981; published 1974"
+ },
+ "themes": [
+  "Power",
+  "Cities",
+  "Ambition",
+  "Democracy",
+  "Justice"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults; it is very long.",
+  "notes": [
+   "Discussion of racism and displacement."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about Moses?",
+    "Was he a hero or a villain?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Moses gain power without being elected?",
+    "What did he build?",
+    "Who paid the price?",
+    "How does power corrupt?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who has power in your town?",
+    "How do you teach kids about power?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Find something Moses built on a map."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Power Broker (editions)",
+   "url": "https://openlibrary.org/works/OL4195871W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Power Broker (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7757917",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The power broker: Robert Moses and the fall of New York /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015006757952",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for Biography, 1975"
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "slug": "play-dreams-and-imitation-in-childhood",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jean Piaget, the Swiss psychologist, studied his own three children closely to show how babies and young children learn to imitate, play and imagine. He argues that pretend play and imitation are how children develop the ability to think in symbols.",
+ "whyNow": "It is a classic of child psychology. Parents can watch their own children's play differently.",
+ "setting": {
+  "place": "Switzerland",
+  "time": "Published 1945"
+ },
+ "themes": [
+  "Play",
+  "Childhood",
+  "Learning",
+  "Imagination"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For parents; it is technical.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you notice about your kids' play?",
+    "Which observation struck you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does imitation start?",
+    "What is symbolic play?",
+    "How do dreams fit in?",
+    "What do children learn by pretending?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What pretend games did your kids play?",
+    "How do you encourage imaginative play?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Watch your child play for twenty minutes and take notes."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Play, Dreams and Imitation in Childhood (editions)",
+   "url": "https://openlibrary.org/works/OL1303742W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Play, dreams, and imitation in childhood /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015013729515",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

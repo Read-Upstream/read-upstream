@@ -1,0 +1,85 @@
+{
+ "slug": "the-pilgrims-progress",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Bunyan, a Puritan preacher, wrote this allegory partly in prison. Christian, burdened by sin, leaves the City of Destruction and journeys toward the Celestial City, passing through the Slough of Despond, Vanity Fair and the Valley of the Shadow of Death, and meeting figures like Evangelist, Faithful and Giant Despair.",
+ "whyNow": "It was for centuries the most-read book in English after the Bible. A family can read it aloud and talk about the Christian life.",
+ "setting": {
+  "place": "An allegorical landscape",
+  "time": "Published 1678"
+ },
+ "themes": [
+  "Faith",
+  "Journey",
+  "Temptation",
+  "Perseverance"
+ ],
+ "kids": {
+  "ages": "Alone from 11; aloud from 8",
+  "short": "8 and up",
+  "mode": "Read a children's version aloud first.",
+  "notes": [
+   "Faithful is executed at Vanity Fair."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which place on the journey stood out?",
+    "Who was your favorite companion?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is Christian's burden?",
+    "What is Vanity Fair?",
+    "How does he escape Giant Despair?",
+    "What does the river crossing mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What places on your own journey do you recognize?",
+    "How do you help kids persevere?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw a map of Christian's journey."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Pilgrim’s Progress (editions)",
+   "url": "https://openlibrary.org/works/OL107195W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Pilgrim’s Progress (facts)",
+   "url": "https://www.wikidata.org/wiki/Q268211",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Pilgrim's Progress from this world to that which is to come, ebook #131",
+   "url": "https://www.gutenberg.org/ebooks/131",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
