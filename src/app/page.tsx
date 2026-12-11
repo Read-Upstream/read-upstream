@@ -580,7 +580,7 @@ export default async function Home() {
                           <div className="min-w-0 flex-1">
                             <Link href={`/c/${c.slug}`} className="serif text-subheading leading-tight hover:underline">{c.name}</Link>
                             <p className="text-sm text-fg-muted">{AUDIENCE_LABEL[c.audience]} · {where} · {when}</p>
-                            <GenreTags codes={focus} label="Mostly reads:" className="mt-1" />
+                            <GenreTags codes={focus} className="mt-1.5" />
                           </div>
                           {upcoming && c.open_signup && (
                             <Link href={`/c/${c.slug}`} className="btn-secondary btn-sm shrink-0 whitespace-nowrap">Sign up</Link>
