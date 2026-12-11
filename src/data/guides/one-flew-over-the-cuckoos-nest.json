@@ -1,0 +1,87 @@
+{
+ "slug": "one-flew-over-the-cuckoos-nest",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ken Kesey's novel is narrated by Chief Bromden, a huge Native American patient pretending to be deaf and mute in an Oregon psychiatric ward run by the cold, controlling Nurse Ratched. When the brash Randle McMurphy arrives, faking insanity to escape a work farm, he challenges her rule and wakes the men up, at a terrible cost.",
+ "whyNow": "It is a classic about freedom, conformity and institutional power. A club can talk about rebellion, sanity and authority.",
+ "setting": {
+  "place": "A psychiatric hospital in Oregon",
+  "time": "Around 1960; published 1962"
+ },
+ "themes": [
+  "Freedom",
+  "Conformity",
+  "Power",
+  "Sanity",
+  "Rebellion"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "For older teens, with a parent.",
+  "notes": [
+   "Strong language and sexual content.",
+   "Electroshock, lobotomy and suicide."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Had you seen the film?",
+    "What did you think of Nurse Ratched?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Is McMurphy a hero?",
+    "Why does Chief pretend to be deaf?",
+    "What is the 'Combine'?",
+    "How does the book treat women?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you challenged an unfair authority?",
+    "How do you help kids push back wisely?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Who is sane in this book?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "One Flew Over the Cuckoo’s Nest (editions)",
+   "url": "https://openlibrary.org/works/OL2944469W",
+   "by": "Open Library"
+  },
+  {
+   "label": "One Flew Over the Cuckoo’s Nest (facts)",
+   "url": "https://www.wikidata.org/wiki/Q857313",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "One flew over the cuckoo's nest /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015031589412",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

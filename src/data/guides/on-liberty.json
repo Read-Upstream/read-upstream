@@ -1,0 +1,86 @@
+{
+ "slug": "on-liberty",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Stuart Mill's essay argues that society may limit a person's freedom only to prevent harm to others, never for their own good. He defends freedom of thought and speech, even for views we think false, and freedom of individual lifestyle, warning against the 'tyranny of the majority'.",
+ "whyNow": "It is the classic defense of free speech and individual liberty, and more argued about than ever. A club can test its principles on today's debates.",
+ "setting": {
+  "place": "Victorian England",
+  "time": "Published 1859"
+ },
+ "themes": [
+  "Liberty",
+  "Free speech",
+  "Individuality",
+  "Harm",
+  "Democracy"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "A short classic for an older teen and parent to argue about.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which argument persuaded you most?",
+    "Where did you want to push back?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the harm principle? Is it enough?",
+    "Why does Mill defend speech he thinks is false?",
+    "What does he mean by the tyranny of the majority?",
+    "How would Mill handle social media?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where do you draw lines on speech at home?",
+    "How do you teach kids to disagree?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is Mill right?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "On Liberty (editions)",
+   "url": "https://openlibrary.org/works/OL1068091W",
+   "by": "Open Library"
+  },
+  {
+   "label": "On Liberty (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1055881",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "On Liberty, ebook #34901",
+   "url": "https://www.gutenberg.org/ebooks/34901",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "nostromo",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Joseph Conrad's novel is set in Costaguana, an imaginary South American republic, where a British-owned silver mine drives politics, revolution and greed. Nostromo, an Italian dockworker trusted by everyone, is given a load of silver to hide from rebels, and the treasure slowly corrupts him and those around him.",
+ "whyNow": "It is Conrad's biggest novel, about money, power and empire. A club ready for a challenge can talk about how wealth corrupts.",
+ "setting": {
+  "place": "Sulaco, in the imaginary republic of Costaguana",
+  "time": "Around 1900; published 1904"
+ },
+ "themes": [
+  "Greed",
+  "Power",
+  "Empire",
+  "Corruption",
+  "Reputation"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "A demanding adult novel.",
+  "notes": [
+   "Revolutionary violence and torture."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was the book hard going? What kept you reading?",
+    "Which character interested you most?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the silver do to the people around it?",
+    "Why does Nostromo hide the silver?",
+    "What does the book say about foreign capital?",
+    "Is anyone uncorrupted?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has money changed someone you know?",
+    "How do you teach kids about integrity?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is Nostromo a hero?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Nostromo (editions)",
+   "url": "https://openlibrary.org/works/OL38700W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Nostromo (facts)",
+   "url": "https://www.wikidata.org/wiki/Q430248",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Nostromo: A Tale of the Seaboard, ebook #2021",
+   "url": "https://www.gutenberg.org/ebooks/2021",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

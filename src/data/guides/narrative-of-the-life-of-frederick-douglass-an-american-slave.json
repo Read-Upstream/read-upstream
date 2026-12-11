@@ -1,0 +1,81 @@
+{
+ "slug": "narrative-of-the-life-of-frederick-douglass-an-american-slave",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Frederick Douglass tells of his life as an enslaved person in Maryland: separated from his mother as a baby, whipped and starved, he secretly learned to read, fought back against a cruel 'slave breaker', and in 1838 escaped to freedom in the North, becoming a leading abolitionist.",
+ "whyNow": "It is one of the most important American books, short, powerful and clear. Families can read it together and talk about freedom and the power of reading.",
+ "setting": {
+  "place": "Maryland and Massachusetts",
+  "time": "1818 to 1841; published 1845"
+ },
+ "themes": [
+  "Freedom",
+  "Literacy",
+  "Courage",
+  "Slavery",
+  "Faith and hypocrisy"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "A short classic for a parent and teen to read together.",
+  "notes": [
+   "Graphic whippings and cruelty."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which scene hit you hardest?",
+    "What surprised you about Douglass?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why was reading so dangerous to slaveholders?",
+    "What changed after Douglass fought Covey?",
+    "How does he expose religious hypocrisy?",
+    "Why doesn't he describe his escape?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does reading give your kids?",
+    "How do you teach them about slavery?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What does freedom mean to Douglass?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Narrative of the Life of Frederick Douglass, an American Slave (editions)",
+   "url": "https://openlibrary.org/works/OL8345235W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Narrative of the Life of Frederick Douglass, an American Slave, ebook #23",
+   "url": "https://www.gutenberg.org/ebooks/23",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

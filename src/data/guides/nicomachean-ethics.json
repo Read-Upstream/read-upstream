@@ -1,0 +1,86 @@
+{
+ "slug": "nicomachean-ethics",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Aristotle's lectures on ethics, written in the 300s BC, ask what the good life is. He argues that happiness comes from living with virtue, which is a habit learned by practice, and that most virtues are a middle path, as courage lies between cowardice and recklessness. He also writes at length about friendship.",
+ "whyNow": "It is one of the founding books of moral thought and still practical. A club can talk about character, habit and friendship.",
+ "setting": {
+  "place": "Ancient Athens",
+  "time": "Written in the 300s BC"
+ },
+ "themes": [
+  "Virtue",
+  "Happiness",
+  "Habit",
+  "Friendship",
+  "The good life"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read in parts with an older teen; the friendship books are a great start.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which idea seemed most useful today?",
+    "What did you think of the golden mean?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is happiness, for Aristotle?",
+    "How do we become virtuous?",
+    "What are Aristotle's three kinds of friendship?",
+    "Is the good life the same for everyone?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which virtue are you trying to build?",
+    "How do you build character in your kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Who is your friend of virtue?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Nicomachean Ethics (editions)",
+   "url": "https://openlibrary.org/works/OL8273964W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Nicomachean Ethics (facts)",
+   "url": "https://www.wikidata.org/wiki/Q474537",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Nicomachean ethics.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106007392985",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "slug": "oh-the-places-youll-go",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Dr. Seuss's last book published in his lifetime speaks directly to the reader, setting off on life's journey with brains in their head and feet in their shoes. It promises great heights and warns of slumps, lonely times and the Waiting Place, and ends with encouragement to keep going.",
+ "whyNow": "It is the classic graduation gift, and good for any age. Read it at a milestone.",
+ "setting": {
+  "place": "Life's journey",
+  "time": "Published 1990"
+ },
+ "themes": [
+  "Encouragement",
+  "Choices",
+  "Perseverance",
+  "Adventure",
+  "Growing up"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read it aloud at a birthday, a graduation or a hard day.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Where do you want to go?",
+    "What did you think of the Waiting Place?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Seuss include slumps and lonely times?",
+    "What is the Waiting Place, and why is it bad?",
+    "What does the book say about choices?",
+    "Why do graduates love it?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When were you stuck in a Waiting Place?",
+    "How do you encourage your kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Kid, you'll move mountains!"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Oh, the Places You’ll Go! (editions)",
+   "url": "https://openlibrary.org/works/OL15395272W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Oh, the Places You’ll Go! (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7080395",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

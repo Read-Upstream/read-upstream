@@ -1,0 +1,87 @@
+{
+ "slug": "perfume-das-parfum",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Patrick Süskind's novel follows Jean-Baptiste Grenouille, born in the stench of 1700s Paris with no scent of his own but the most extraordinary sense of smell in the world. Apprenticed to a perfumer, he becomes obsessed with capturing the perfect scent, and turns to murder to make it.",
+ "whyNow": "It is a dark, strange, dazzling novel about obsession and genius. A club of adults can talk about art, evil and what makes us human.",
+ "setting": {
+  "place": "Paris and Grasse, France",
+  "time": "The 1700s; published 1985"
+ },
+ "themes": [
+  "Obsession",
+  "Genius",
+  "Evil",
+  "The senses",
+  "Identity"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "Murders of young women.",
+   "Sexual content and a disturbing ending."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Süskind make you smell the book?",
+    "What did you make of the ending?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Grenouille want?",
+    "Is he a monster, an artist or both?",
+    "What does the book say about how scent shapes us?",
+    "Why does the crowd react as it does?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which smells take you back to childhood?",
+    "How do you talk with kids about evil?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What is the perfect scent?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Perfume (Das Parfum) (editions)",
+   "url": "https://openlibrary.org/works/OL10834W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Perfume (Das Parfum) (facts)",
+   "url": "https://www.wikidata.org/wiki/Q459303",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Perfume : the story of a murderer /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015062454726",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

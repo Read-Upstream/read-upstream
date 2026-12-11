@@ -1,0 +1,87 @@
+{
+ "slug": "never-let-me-go",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Kazuo Ishiguro's novel is narrated by Kathy H., looking back on her childhood at Hailsham, an English boarding school, with her friends Ruth and Tommy. Slowly she reveals the truth about who the students are and what they were raised for, and how they spent the short time they had.",
+ "whyNow": "It is a quiet, devastating novel about love, memory and what makes us human. A club will want to talk about it for hours.",
+ "setting": {
+  "place": "Hailsham and the English countryside",
+  "time": "The late 1990s, in an alternate England; published 2005"
+ },
+ "themes": [
+  "Humanity",
+  "Love",
+  "Memory",
+  "Acceptance",
+  "Ethics of science"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "An older teen and parent could read and discuss it together.",
+  "notes": [
+   "Sexual content.",
+   "Illness and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "When did you understand what Hailsham was?",
+    "How did Kathy's calm voice affect you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why don't the students rebel?",
+    "What was the point of their art?",
+    "What does the book say about what makes a person?",
+    "Is Kathy at peace at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you want to spend the time you have?",
+    "How do you talk with kids about science and ethics?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What does the title mean?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Never Let Me Go (editions)",
+   "url": "https://openlibrary.org/works/OL59038W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Never Let Me Go (facts)",
+   "url": "https://www.wikidata.org/wiki/Q951587",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Never let me go /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h27940w7z",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
