@@ -1,0 +1,86 @@
+{
+ "slug": "she-a-history-of-adventure",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "H. Rider Haggard's novel follows Horace Holly, a Cambridge scholar, and his ward Leo Vincey, who travel to a lost kingdom in Africa. They find Ayesha, 'She-who-must-be-obeyed', a beautiful, immortal queen who has waited two thousand years for her lost love, and believes Leo is him reborn.",
+ "whyNow": "It is one of the best-selling adventure novels ever. A club can also talk about its imperial and racial views.",
+ "setting": {
+  "place": "Cambridge and a lost kingdom in East Africa",
+  "time": "The 1880s; published 1887"
+ },
+ "themes": [
+  "Immortality",
+  "Power",
+  "Love",
+  "Adventure",
+  "Empire"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read it alongside your teen; talk about its racism.",
+  "notes": [
+   "Racist portrayals of Africans, violence and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Ayesha?",
+    "Would you want to live forever?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Ayesha wait for Leo?",
+    "What is the Pillar of Life?",
+    "How does the book portray Africans?",
+    "What does power do to Ayesha?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would immortality cost?",
+    "How do you read old books with offensive parts?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare She with another lost-world story."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "She: A History of Adventure (editions)",
+   "url": "https://openlibrary.org/works/OL17453W",
+   "by": "Open Library"
+  },
+  {
+   "label": "She: A History of Adventure (facts)",
+   "url": "https://www.wikidata.org/wiki/Q640513",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "She, ebook #3155",
+   "url": "https://www.gutenberg.org/ebooks/3155",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "slug": "silver-sword",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ian Serraillier's novel, based on true events, follows the Balicki children, Ruth, Edek and Bronia, after their parents are taken by the Nazis in Warsaw. With Jan, an orphan boy who carries a silver paper knife, they cross war-torn Europe on foot to find their father in Switzerland.",
+ "whyNow": "It is a gripping, hopeful story of children surviving war together.",
+ "setting": {
+  "place": "Warsaw, Poland, to Switzerland",
+  "time": "1940 to 1946; published 1956"
+ },
+ "themes": [
+  "Family",
+  "Courage",
+  "Survival",
+  "War",
+  "Hope"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 8",
+  "short": "8 and up",
+  "mode": "Read it with a map of Europe.",
+  "notes": [
+   "War, hunger and danger."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which child did you admire most?",
+    "What does the silver sword mean?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Ruth care for the others?",
+    "Why is Jan so wild?",
+    "Who helps them along the way?",
+    "What keeps them going?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you do to find your family?",
+    "How do you talk with kids about war?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Trace their journey on a map."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [
+  {
+   "label": "The silver sword /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076001749501",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "shadow-and-act",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ralph Ellison, author of Invisible Man, gathers essays and interviews on literature, music and American culture. He writes about Richard Wright, the blues, jazz musicians like Charlie Christian and Charlie Parker, and the richness of Black American life, which he insists is central to American culture.",
+ "whyNow": "It is a brilliant collection about art, race and American identity.",
+ "setting": {
+  "place": "Oklahoma City and New York",
+  "time": "Writings from the 1940s to 1960s; published 1964"
+ },
+ "themes": [
+  "Art",
+  "Race",
+  "Music",
+  "American identity",
+  "Literature"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Good for a teen who loves jazz or writing.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which essay stayed with you?",
+    "What did you learn about jazz?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Ellison say Black culture is central to America?",
+    "How does he see the blues?",
+    "How does he differ from Richard Wright?",
+    "What does art do for identity?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What music shaped your family?",
+    "How do you teach kids about American culture?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Listen to a Charlie Christian record."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Shadow and Act (editions)",
+   "url": "https://openlibrary.org/works/OL495475W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Shadow and Act (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7460624",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Shadow and act /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015027232688",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

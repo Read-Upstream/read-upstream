@@ -1,0 +1,86 @@
+{
+ "slug": "shakuntala",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Kalidasa's Sanskrit play, written around the fifth century, tells of King Dushyanta, who falls in love with Shakuntala, a young woman raised in a forest hermitage, and marries her. Because of a sage's curse, the king forgets her, until a fisherman finds the ring he gave her in the belly of a fish.",
+ "whyNow": "It is the most celebrated play of classical India. A club can read it aloud and talk about love and memory.",
+ "setting": {
+  "place": "A forest hermitage and a royal court in ancient India",
+  "time": "Around the 4th or 5th century"
+ },
+ "themes": [
+  "Love",
+  "Memory",
+  "Nature",
+  "Fate",
+  "Duty"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read it aloud as a family play.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of the curse?",
+    "Did the king deserve forgiveness?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the king forget?",
+    "What does the ring mean?",
+    "How does nature mourn Shakuntala?",
+    "How does the play end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has someone forgotten you?",
+    "How do you forgive?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Act out the scene with the ring."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Shakuntala (editions)",
+   "url": "https://openlibrary.org/works/OL10368087W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Shakuntala (facts)",
+   "url": "https://www.wikidata.org/wiki/Q320594",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Shakuntala, and other writings.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106010311790",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

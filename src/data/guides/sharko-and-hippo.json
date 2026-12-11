@@ -1,0 +1,74 @@
+{
+ "slug": "sharko-and-hippo",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Elliott Kalan's picture book, illustrated by Tim Miller, follows two best friends, Sharko and Hippo, on a fishing trip. Sharko grumbles while Hippo stays patient, and when trouble arrives, the two have to figure out how to work together.",
+ "whyNow": "It is a funny book about friendship, patience and working together.",
+ "setting": {
+  "place": "A lake",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Friendship",
+  "Patience",
+  "Teamwork",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Use grumpy and calm voices.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Are you more like Sharko or Hippo?",
+    "Which part was funniest?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Sharko grumpy?",
+    "How does Hippo stay calm?",
+    "How do they work together?",
+    "What makes them good friends?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you stay patient with your kids?",
+    "What do you do when a friend is grumpy?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Go on a pretend fishing trip."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Sharko and Hippo (editions)",
+   "url": "https://openlibrary.org/works/OL21892988W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

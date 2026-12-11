@@ -1,0 +1,80 @@
+{
+ "slug": "show-me-a-sign",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ann Clare LeZotte's novel follows Mary Lambert, a deaf girl on Martha's Vineyard in 1805, where so many people are deaf that almost everyone signs. Grieving her brother's death, she is kidnapped by a young scientist who wants to study the cause of the island's deafness.",
+ "whyNow": "It is a gripping historical novel by a deaf author about disability, community and courage.",
+ "setting": {
+  "place": "Martha's Vineyard, Massachusetts, and Boston",
+  "time": "1805; published 2020"
+ },
+ "themes": [
+  "Deafness",
+  "Community",
+  "Courage",
+  "Grief",
+  "Prejudice"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Learn some sign language together.",
+  "notes": [
+   "Kidnapping, cruelty and racism against Wampanoag and Black islanders."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you admire about Mary?",
+    "What did you learn about the island?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is deafness normal on the island?",
+    "How does Andrew Noble see Mary?",
+    "How does Mary show courage?",
+    "What does the book say about prejudice?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach kids about disability?",
+    "What makes a community welcoming?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn to sign your name."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Show Me a Sign (editions)",
+   "url": "https://openlibrary.org/works/OL20652117W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Show Me a Sign (facts)",
+   "url": "https://www.wikidata.org/wiki/Q125304767",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

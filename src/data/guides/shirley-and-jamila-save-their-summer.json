@@ -1,0 +1,74 @@
+{
+ "slug": "shirley-and-jamila-save-their-summer",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Gillian Goerz's graphic novel follows Jamila, who has just moved to a new neighborhood and wants to avoid summer camp. She teams up with Shirley, a brilliant and odd kid detective, and the two solve a neighborhood mystery while becoming friends.",
+ "whyNow": "It is a fun, modern friendship mystery with a nod to Sherlock Holmes.",
+ "setting": {
+  "place": "A city neighborhood",
+  "time": "One summer; published 2020"
+ },
+ "themes": [
+  "Friendship",
+  "Mystery",
+  "Belonging",
+  "Summer"
+ ],
+ "kids": {
+  "ages": "Alone from 8",
+  "short": "8 and up",
+  "mode": "Great for kids who love comics and mysteries.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who was your favorite detective?",
+    "Did you solve the mystery first?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Jamila want to avoid camp?",
+    "How is Shirley different?",
+    "How do they work together?",
+    "What makes them friends?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids make friends after a move?",
+    "What summer adventures did you have?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make up a neighborhood mystery."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Shirley and Jamila Save Their Summer (editions)",
+   "url": "https://openlibrary.org/works/OL21882663W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
