@@ -77,7 +77,7 @@ export default function Privacy() {
       </p>
       <p className="mt-3">
         If you choose to connect another app to your account, such as {SITE.supporters[0].name}, it sees only what that connection
-        says it will, and you can disconnect it any time from <Link href="/me/connections" className="link">your connections</Link>.
+        says it will, and you can disconnect it any time from <Link href="/me#connected-apps" className="link">My Events</Link>.
       </p>
       <p className="mt-3">
         The site is open source, so anyone can check exactly what it stores in the{" "}

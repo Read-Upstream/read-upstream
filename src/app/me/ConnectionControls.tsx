@@ -42,9 +42,9 @@ export function HistoryAsk({ appName }: { appName: string }) {
   const router = useRouter();
   const [pending, start] = useTransition();
   const [done, setDone] = useState<string | null>(null);
-  if (done) return <p className="card mt-6 p-5">{done}</p>;
+  if (done) return <p className="inset mt-4">{done}</p>;
   return (
-    <div className="card mt-6 p-5">
+    <div className="inset mt-4">
       <p className="font-semibold">Send what you&rsquo;ve already read too?</p>
       <p className="mt-1 text-fg-muted">
         Your clubs, the books you finished and the meetings you went to before today. It&rsquo;s sent once.

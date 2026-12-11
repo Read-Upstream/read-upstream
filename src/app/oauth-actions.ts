@@ -16,7 +16,7 @@ export async function approveApp(ask: { clientId: string; redirectUri: string; s
   if (!me) redirect("/signin");
   // Check everything again: the form's values came through the browser.
   const app = await appByClientId(ask.clientId);
-  if (!app || app.disabled || !app.redirect_uris.includes(ask.redirectUri) || !/^[A-Za-z0-9_-]{43,128}$/.test(ask.challenge)) redirect("/me/connections");
+  if (!app || app.disabled || !app.redirect_uris.includes(ask.redirectUri) || !/^[A-Za-z0-9_-]{43,128}$/.test(ask.challenge)) redirect("/me#connected-apps");
   const code = await createCode(app, me.id, parseScopes(ask.scopes.join(" ")), ask.redirectUri, ask.challenge);
   redirect(back(ask.redirectUri, { code }, ask.state));
 }
