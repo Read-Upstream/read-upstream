@@ -25,10 +25,13 @@ export function AccountSettings({ name, email }: { name: string; email: string }
           }}
         />
       ) : (
-        <SavedFacts className="card mt-3 p-5" onEdit={() => setEditing(true)}>
+        // One row: Name, Email, Password, Edit (Jordan, 10 Dec).
+        <SavedFacts row className="card mt-3 p-5" onEdit={() => setEditing(true)}>
           <Fact label="Name">{name}</Fact>
-          <Fact label="Email">{email}</Fact>
-          <Fact label="Password">Set. Change it with Edit, or <Link href="/forgot" className="link">reset it by email</Link>.</Fact>
+          <Fact label="Email"><span className="break-words">{email}</span></Fact>
+          <Fact label="Password">
+            <button type="button" onClick={() => setEditing(true)} className="link">Change password</button>
+          </Fact>
         </SavedFacts>
       )}
       <DeleteAccount />
@@ -89,7 +92,7 @@ function EditAccount({ name, email, onDone }: { name: string; email: string; onD
         <div>
           <label htmlFor="acct-current" className="label">Current password</label>
           <input id="acct-current" name="current" type="password" autoComplete="current-password" required className="field sm:max-w-md" />
-          <p className="help">To change your email or password, confirm it&rsquo;s you.</p>
+          <p className="help">To change your email or password, confirm it&rsquo;s you. Forgot it? <Link href="/forgot" className="link">Reset it by email</Link>.</p>
           {err("current") && <p role="alert" className="mt-1 font-semibold">{err("current")}</p>}
         </div>
       )}
