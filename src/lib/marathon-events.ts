@@ -421,3 +421,24 @@ export async function marathonCover(m: Pick<Marathon, "id" | "title" | "traditio
   if (m.shelf === "Scripture") return null;
   return cachedCover(m.title, m.tradition);
 }
+
+/**
+ * Read-a-thons that have happened, by the book read: every invite whose date was set and has passed, listed or
+ * not, private or not. Only the count leaves this function, never a group, town or link. For the read-count
+ * badges on covers (src/lib/read-counts.ts).
+ */
+export async function heldReadathonBooks(): Promise<{ title: string; date: string }[]> {
+  let rows: Pick<EventRow, "marathon_id" | "final_date">[] = [];
+  const db = serviceClient();
+  if (db) {
+    const { data, error } = await db.from("marathon_events").select("marathon_id, final_date").not("final_date", "is", null);
+    if (error) throw new Error(error.message);
+    rows = data ?? [];
+  } else rows = (await loadLocal()).events;
+  const today = new Date().toISOString().slice(0, 10);
+  const titles = new Map(MARATHONS.map((m) => [m.id, m.title]));
+  return rows.flatMap((e) => {
+    const title = titles.get(e.marathon_id);
+    return title && e.final_date && e.final_date < today ? [{ title, date: e.final_date }] : [];
+  });
+}

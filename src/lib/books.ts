@@ -4,6 +4,9 @@
  */
 import data from "@/data/books.json";
 import { catalogCover, coverFromId, coverFromIsbn, foundCover } from "@/lib/covers";
+import { slugify, titleKey } from "@/lib/title-key";
+
+export { slugify, titleKey };
 
 export type BookList = { id: string; name: string; by: string; url: string | null; audience: string; note?: string };
 export type BookRow = {
@@ -55,17 +58,6 @@ export const CAMPS: { id: string; name: string; blurb: string; lists: string[] }
   { id: "medals", name: "Medals", blurb: "The American Library Association’s annual prizes", lists: ["newbery", "caldecott"] },
 ];
 
-export function slugify(s: string) {
-  return s
-    .normalize("NFKD")
-    .replace(/[̀-ͯ]/g, "")
-    .replace(/[’']/g, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-|-$/g, "")
-    .slice(0, 80);
-}
-
 function lastName(a: string) {
   const first = a.split(/,| and | with /)[0].trim();
   return first.split(/\s+/).pop() ?? first;
@@ -96,9 +88,6 @@ export function bookById(id: number) {
 }
 
 /** Normalised title for matching club meeting records (free text) to list books. */
-export function titleKey(t: string) {
-  return slugify(t.replace(/^(the|a|an)\s+/i, "").replace(/[:(].*$/, ""));
-}
 const BY_TITLE = new Map<string, Book>();
 for (const b of BOOKS) if (!BY_TITLE.has(titleKey(b.t))) BY_TITLE.set(titleKey(b.t), b);
 export function bookByTitle(t: string | null | undefined) {

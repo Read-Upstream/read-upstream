@@ -16,11 +16,12 @@ import { bookMap } from "@/lib/book-map";
 import { shelvesFor } from "@/lib/themes";
 import { LAND_PATH } from "@/data/world-land";
 import { BOOKS, bookHref, readWithKids, coverFor, LIST_COUNT_HISTOGRAM, LIST_SHORT, LISTS, yearLabel } from "@/lib/books";
-import { difficultyRows, type BookContext } from "@/lib/book-page";
+import { difficultyRows, type BookContext, type CopyKind } from "@/lib/book-page";
 import { SITE } from "@/lib/site";
 import { foundationTopic, summaryFor } from "@/lib/book-summaries";
 import { ProposeButton } from "@/components/book/ProposeButton";
 import { SuggestForm } from "@/components/book/SuggestForm";
+import { IconAudiobook, IconBuy, IconEbook, IconLibrary, IconTypeset } from "@/components/Icons";
 import { coverShape, foundCover } from "@/lib/covers";
 
 export type ModuleProps = { ctx: BookContext };
@@ -722,19 +723,33 @@ export function ClubsModule({ ctx }: ModuleProps) {
   );
 }
 
+const COPY_ICONS: Record<CopyKind, typeof IconLibrary> = {
+  ebook: IconEbook,
+  typeset: IconTypeset,
+  audiobook: IconAudiobook,
+  library: IconLibrary,
+  buy: IconBuy,
+};
+
 export function CopiesModule({ ctx }: ModuleProps) {
   const { copies } = ctx;
   return (
     <>
       <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {[...copies.free, copies.library, ...(copies.buy ? [copies.buy] : [])].map((c) => (
-          <li key={c.label}>
-            <a href={c.href} className="card-link h-full p-4" rel="noopener" target="_blank">
-              <span className="font-semibold">{c.label}</span>
-              <span className="mt-1 block text-sm text-fg-muted">{c.note}</span>
-            </a>
-          </li>
-        ))}
+        {[...copies.free, copies.library, ...(copies.buy ? [copies.buy] : [])].map((c) => {
+          const Icon = COPY_ICONS[c.kind];
+          return (
+            <li key={c.label}>
+              <a href={c.href} className="card-link flex h-full items-center gap-4 p-4" rel="noopener" target="_blank">
+                <Icon className="size-12 shrink-0" />
+                <span>
+                  <span className="font-semibold">{c.label}</span>
+                  <span className="mt-1 block text-sm text-fg-muted">{c.note}</span>
+                </span>
+              </a>
+            </li>
+          );
+        })}
       </ul>
       {ctx.publicDomain && (
         <p className="mt-3 text-sm text-fg-muted">Translations and modern editions may still be in copyright; this book&rsquo;s original text is free to read.</p>
@@ -804,15 +819,12 @@ export function AboutModule({ ctx }: ModuleProps) {
             </ul>
           </>
         )}
-        <h3 className="mt-6 text-subheading">Cite this page</h3>
-        <p className="mt-2 rounded-md border border-line bg-surface p-3 text-sm">
-          Read Upstream. &ldquo;{b.t}: for book clubs.&rdquo;{g ? ` Version ${g.version}.` : ""} {new Date().getUTCFullYear()}. {url}. CC BY 4.0.
-        </p>
-        <div className="mt-4 flex flex-wrap gap-3">
-          <a href={`${bookHref(b)}/json`} className="btn-secondary btn-sm">Download JSON</a>
-        </div>
-        <div className="mt-6"><SuggestForm slug={b.slug} title={b.t} /></div>
+        <div className="mt-6 first:mt-0"><SuggestForm slug={b.slug} title={b.t} /></div>
       </div>
+      <p className="text-xs text-fg-muted md:col-span-2">
+        <span className="font-semibold">Cite this page:</span> Read Upstream. &ldquo;{b.t}: for book clubs.&rdquo;{g ? ` Version ${g.version}.` : ""}{" "}
+        {new Date().getUTCFullYear()}. {url}. CC BY 4.0. <a href={`${bookHref(b)}/json`} className="link">Download this page as JSON</a>.
+      </p>
     </div>
   );
 }

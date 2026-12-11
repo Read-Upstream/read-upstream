@@ -87,17 +87,20 @@ export function marathonFor(b: Book) {
 }
 
 /** Free and library copies first. The one retail link is a plain link: Read Upstream earns nothing from it. */
+export type CopyKind = "ebook" | "typeset" | "audiobook" | "library" | "buy";
+export type Copy = { label: string; href: string; note: string; kind: CopyKind };
+
 export function copiesFor(b: Book, gutenbergUrl?: string) {
   const q = encodeURIComponent(`${b.t} ${b.a}`);
-  const free: { label: string; href: string; note: string }[] = [];
+  const free: Copy[] = [];
   if (isPublicDomain(b)) {
-    free.push({ label: "Project Gutenberg", href: gutenbergUrl ?? `https://www.gutenberg.org/ebooks/search/?query=${q}`, note: "Free ebook and plain text" });
-    free.push({ label: "Standard Ebooks", href: `https://standardebooks.org/ebooks?query=${encodeURIComponent(b.t)}`, note: "Free, carefully typeset ebook" });
-    free.push({ label: "LibriVox", href: `https://librivox.org/search?q=${encodeURIComponent(b.t)}&search_form=advanced`, note: "Free audiobook read by volunteers" });
+    free.push({ label: "Project Gutenberg", href: gutenbergUrl ?? `https://www.gutenberg.org/ebooks/search/?query=${q}`, note: "Free ebook and plain text", kind: "ebook" });
+    free.push({ label: "Standard Ebooks", href: `https://standardebooks.org/ebooks?query=${encodeURIComponent(b.t)}`, note: "Free, carefully typeset ebook", kind: "typeset" });
+    free.push({ label: "LibriVox", href: `https://librivox.org/search?q=${encodeURIComponent(b.t)}&search_form=advanced`, note: "Free audiobook read by volunteers", kind: "audiobook" });
   }
-  const library = { label: "Find it in a library", href: `https://search.worldcat.org/search?q=${q}`, note: "WorldCat shows libraries near you" };
+  const library: Copy = { label: "Find it in a library", href: `https://search.worldcat.org/search?q=${q}`, note: "WorldCat shows libraries near you", kind: "library" };
   const amazon = amazonPage(b) ?? b.amz ?? null;
-  const buy = amazon ? { label: "Buy a copy", href: amazon, note: "Plain link, no affiliate code" } : null;
+  const buy: Copy | null = amazon ? { label: "Buy a copy", href: amazon, note: "Plain link, no affiliate code", kind: "buy" } : null;
   return { free, library, buy };
 }
 
