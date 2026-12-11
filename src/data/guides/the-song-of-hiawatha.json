@@ -1,0 +1,81 @@
+{
+ "slug": "the-song-of-hiawatha",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Henry Wadsworth Longfellow's epic poem tells of Hiawatha, an Ojibwe hero, his boyhood with his grandmother Nokomis, his adventures and his love for Minnehaha. It draws loosely on Native American legends, retold in a famous drumbeat rhythm. 'By the shores of Gitche Gumee, / By the shining Big-Sea-Water.'",
+ "whyNow": "It is one of the most famous American poems. A family can also talk about how it mixes and reshapes Native stories.",
+ "setting": {
+  "place": "The shores of Lake Superior",
+  "time": "A legendary past; published 1855"
+ },
+ "themes": [
+  "Legend",
+  "Nature",
+  "Love",
+  "Loss",
+  "Native America"
+ ],
+ "kids": {
+  "ages": "Alone from 10; aloud from 7",
+  "short": "7 and up",
+  "mode": "Read 'Hiawatha's Childhood' aloud together.",
+  "notes": [
+   "Minnehaha's death by famine; an outsider's view of Native stories."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What part did you like most?",
+    "Can you feel the rhythm?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Hiawatha learn from nature?",
+    "Why does Minnehaha die?",
+    "What happens at the end?",
+    "How does Longfellow use Native legends?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What poems did you memorize as a kid?",
+    "Who should tell a people's stories?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Memorize the opening lines."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Song of Hiawatha (editions)",
+   "url": "https://openlibrary.org/works/OL495872W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Song of Hiawatha, ebook #19",
+   "url": "https://www.gutenberg.org/ebooks/19",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

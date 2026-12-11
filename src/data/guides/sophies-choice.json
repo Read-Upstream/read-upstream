@@ -1,0 +1,89 @@
+{
+ "slug": "sophies-choice",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "William Styron's novel is narrated by Stingo, a young Southern writer in Brooklyn in 1947. He befriends Sophie, a Polish Catholic survivor of Auschwitz, and her brilliant, unstable lover Nathan, and slowly learns Sophie's secret: the terrible choice she was forced to make at the camp.",
+ "whyNow": "It is a powerful, controversial novel about guilt, evil and survival.",
+ "setting": {
+  "place": "Brooklyn and Auschwitz",
+  "time": "1947 and the war years; published 1979"
+ },
+ "themes": [
+  "Guilt",
+  "Evil",
+  "Survival",
+  "Love",
+  "Memory"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "18 and up",
+  "mode": "For adults.",
+  "notes": [
+   "The Holocaust, suicide, mental illness, sex and abuse."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did you feel about Sophie's choice?",
+    "What did you think of Nathan?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Sophie hide her past?",
+    "What is Stingo learning?",
+    "How does the book face Auschwitz?",
+    "Could Sophie ever be free of guilt?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you carry guilt you didn't deserve?",
+    "How do you teach kids about the Holocaust?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read a survivor's own account alongside it."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Sophie’s Choice (editions)",
+   "url": "https://openlibrary.org/works/OL86543W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Sophie’s Choice (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1524588",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Sophie's choice /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106006152380",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "National Book Award for Fiction, 1980"
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "song-and-dance-man",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Karen Ackerman's picture book, illustrated by Stephen Gammell, follows three grandchildren who climb to the attic with their grandpa. He opens his old trunk, puts on his tap shoes and bowler hat, and performs his vaudeville songs, dances and jokes, just as he did long ago.",
+ "whyNow": "It is a joyful story about grandparents and the stories they carry.",
+ "setting": {
+  "place": "Grandpa's attic",
+  "time": "Published 1988"
+ },
+ "themes": [
+  "Grandparents",
+  "Memory",
+  "Performance",
+  "Joy"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Ask a grandparent what they used to do.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would you find in Grandpa's trunk?",
+    "Would you like to tap dance?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is vaudeville?",
+    "How does Grandpa feel when he performs?",
+    "Why does he miss the old days?",
+    "What do the kids learn?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What talents did your grandparents have?",
+    "How do you keep family stories alive?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Put on a show for a grandparent."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Song and Dance Man (editions)",
+   "url": "https://openlibrary.org/works/OL3470523W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Song and Dance Man (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7561070",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1989"
+ ]
+}

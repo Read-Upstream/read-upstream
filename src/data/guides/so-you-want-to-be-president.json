@@ -1,0 +1,82 @@
+{
+ "slug": "so-you-want-to-be-president",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Judith St. George's picture book, illustrated with caricatures by David Small, shares funny and surprising facts about American presidents: their names, pets, sizes, jobs, families and quirks, and the one thing they all promised to do.",
+ "whyNow": "It is a funny, fact-filled introduction to the presidency.",
+ "setting": {
+  "place": "The White House",
+  "time": "From Washington to the 2000s; published 2000"
+ },
+ "themes": [
+  "Presidents",
+  "History",
+  "Leadership",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Aloud from 6",
+  "short": "6 and up",
+  "mode": "Pick a president and learn more.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which fact was funniest?",
+    "Would you want to be president?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What do presidents have in common?",
+    "What are the good and bad parts of the job?",
+    "What is the oath of office?",
+    "Who was your favorite?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What makes a good leader?",
+    "How do you teach kids civics?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn the presidential oath."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "So You Want to Be President? (editions)",
+   "url": "https://openlibrary.org/works/OL1959558W",
+   "by": "Open Library"
+  },
+  {
+   "label": "So You Want to Be President? (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7549687",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 2001"
+ ]
+}

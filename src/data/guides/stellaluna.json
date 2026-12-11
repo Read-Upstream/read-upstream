@@ -1,0 +1,79 @@
+{
+ "slug": "stellaluna",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Janell Cannon's picture book follows Stellaluna, a baby fruit bat who is separated from her mother and lands in a bird's nest. She tries to live like a bird, eating bugs and sleeping at night, until she finds her mother and learns how she and the birds can be different and still be friends.",
+ "whyNow": "It is a gentle story about friendship across differences, with facts about bats at the back.",
+ "setting": {
+  "place": "A forest",
+  "time": "Published 1993"
+ },
+ "themes": [
+  "Friendship",
+  "Difference",
+  "Belonging",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read the bat notes at the end together.",
+  "notes": [
+   "An owl attack separates mother and baby."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How is Stellaluna different from the birds?",
+    "Did you like the ending?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Stellaluna try to act like a bird?",
+    "How do the birds treat her?",
+    "What does she learn from her mother?",
+    "How can friends be so different?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach kids to accept differences?",
+    "When have you felt you didn't fit?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn three facts about bats."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Stellaluna (editions)",
+   "url": "https://openlibrary.org/works/OL86707W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Stellaluna (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7607168",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

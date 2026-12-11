@@ -1,0 +1,74 @@
+{
+ "slug": "spiritual-lives-of-the-great-composers",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Patrick Kavanaugh, a composer and conductor, profiles composers such as Bach, Handel, Haydn, Mozart, Beethoven, Mendelssohn, Dvorak and Stravinsky, telling how faith shaped their lives and their music.",
+ "whyNow": "It is an encouraging book linking faith and music. A family can listen to each composer as they read.",
+ "setting": {
+  "place": "Europe and America",
+  "time": "1600s to the 1900s; published 1992"
+ },
+ "themes": [
+  "Faith",
+  "Music",
+  "Creativity",
+  "Character"
+ ],
+ "kids": {
+  "ages": "Alone from 11; aloud from 10",
+  "short": "10 and up",
+  "mode": "Listen to a piece by each composer.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which composer's story moved you?",
+    "Which piece did you love?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did faith shape Bach's music?",
+    "How did Handel write Messiah?",
+    "How did composers face hard lives?",
+    "Can music be prayer?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What music lifts your spirit?",
+    "How do you share music with kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Listen to the Hallelujah Chorus together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Spiritual Lives of the Great Composers (editions)",
+   "url": "https://openlibrary.org/works/OL1982314W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
