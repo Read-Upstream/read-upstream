@@ -583,25 +583,14 @@ function safeEqual(a: string, b: string) {
   return ab.length === bb.length && timingSafeEqual(ab, bb);
 }
 
-/** Returns the chapter and meeting if the record key is right, otherwise null.
- *  Pass `trusted` only after checking some other way (a signed-in member of this club). */
-export async function authorize(slug: string, number: number, key: string, trusted = false) {
+/** The chapter and one of its meetings. Call only after checking the caller is a signed-in member of this club. */
+export async function meetingInClub(slug: string, number: number) {
   const c = await store().chapterBySlug(slug);
   if (!c) return null;
-  if (!trusted && (!key || !safeEqual(c.record_key, key.trim()))) return null;
   const full = await assemble(c);
   const meeting = full.meetings.find((m) => m.number === number);
   if (!meeting) return null;
   return { chapter: full, meeting };
-}
-
-export async function myRating(meetingId: string, deviceId: string) {
-  const r = (await store().ratingsFor([meetingId])).find((x) => x.device_id === deviceId);
-  return r ? { finished: r.finished, stars: r.stars } : null;
-}
-
-export async function setRating(meetingId: string, deviceId: string, finished: boolean, stars: number | null) {
-  await store().upsertRating({ meeting_id: meetingId, device_id: deviceId, finished, stars: finished ? stars : null });
 }
 
 export async function updateNotes(chapter: ChapterWithMeetings, meeting: Meeting, u: NoteUpdate) {
@@ -700,7 +689,6 @@ export type OrganizerView = {
   listed: boolean;
   /** Whether the shared pages may show the club yet (0034): a new club needs a meeting here that 3+ people finished and rated. */
   shared: boolean;
-  recordKey: string;
   email: string | null;
   setupDone: boolean;
   inviteCode: string;
@@ -725,7 +713,6 @@ export async function chapterPrivate(slug: string) {
   if (!c) return null;
   return {
     id: c.id,
-    recordKey: c.record_key,
     inviteCode: c.invite_code ?? "",
     whoCanInvite: (c.who_can_invite ?? "organizers") as "organizers" | "members",
     invitePrompt: c.invite_prompt !== false,
@@ -755,7 +742,6 @@ export async function organizerViewFor(slug: string): Promise<OrganizerView | nu
     existing: Boolean(c.existing_club),
     listed: c.listed !== false,
     shared: statusOf(c) === "approved" || earnedSharedSpot(chapter.meetings),
-    recordKey: c.record_key,
     email: c.organizer_email ?? null,
     setupDone: c.setup_done !== false,
     inviteCode: c.invite_code ?? "",

@@ -1,12 +1,13 @@
 import type { ReactNode } from "react";
 import { DemoPhone } from "@/components/DemoPhone";
-import { RecordClient } from "@/app/c/[slug]/m/[number]/record/RecordClient";
+import { RecordClient } from "@/app/c/[slug]/m/[number]/RecordClient";
+import { MeetingHeader } from "@/components/MeetingCard";
 import { todayISO } from "@/lib/dates";
 import type { ChapterWithMeetings, Meeting } from "@/lib/types";
 
 /**
- * Homepage section 4: the real meeting record form (RecordClient, the same component as
- * /c/[slug]/m/[number]/record) in a DemoPhone, so it changes whenever the form does.
+ * Homepage section 4: the real meeting record form (RecordClient, the same component members fill in
+ * on the meeting page, /c/[slug]/m/[number]) in a DemoPhone, so it changes whenever the form does.
  * It shows the club's latest filled-in record. A club with none yet gets a sample meeting.
  * Demo mode: it never reads from or saves to the server.
  */
@@ -42,19 +43,23 @@ export function RecordDemo({ chapter, aside }: { chapter?: ChapterWithMeetings |
   const recorded = [...meetings].reverse().find((m) => m.date < today && !m.imported && (m.notes?.questions.length ?? 0) > 0) ?? null;
   const meeting = recorded ?? SAMPLE;
   const next = recorded ? meetings.find((m) => m.number === recorded.number + 1) ?? null : null;
-  // The "your rating" card shows one phone that has already rated, so the stars are visible.
-  const mine = { finished: true, stars: Math.round(meeting.results.avg_stars ?? 4) };
 
   return (
     <div className="grid items-start gap-10 md:grid-cols-[320px_1fr] md:gap-14">
       <DemoPhone label={`Example: the meeting record for ${meeting.book_title ?? "a book"}, as it looks on a phone`} className="mx-auto">
-        <RecordClient
-          demo
-          refInfo={{ slug: chapter?.slug ?? "demo", number: meeting.number, key: "" }}
-          chapterName={chapter?.name ?? "Your book club"}
-          meetingTime={chapter?.meeting_time ?? null}
-          initial={{ meeting, next, myRating: mine }}
-        />
+        <div className="page page-form pb-16 pt-6">
+          <p className="eyebrow">{chapter?.name ?? "Your book club"} · Meeting record</p>
+          <div className="mt-3">
+            <MeetingHeader m={meeting} time={chapter?.meeting_time ?? null} />
+          </div>
+          <RecordClient
+            demo
+            slug={chapter?.slug ?? "demo"}
+            number={meeting.number}
+            meetingTime={chapter?.meeting_time ?? null}
+            initial={{ meeting, next }}
+          />
+        </div>
       </DemoPhone>
       {aside}
     </div>

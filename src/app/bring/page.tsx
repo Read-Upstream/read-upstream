@@ -47,7 +47,7 @@ const STEPS = [
 const FAQ = [
   ["Does it cost anything?", "No. Read Upstream is a program of the 21st Century Parenting Foundation. It’s free forever, with no ads and no affiliate links, and the code is open source."],
   ["Do we have to stop using our group text?", "No. Keep talking wherever you talk. Your club page is the one link for the facts: the next book, the date, and everything you’ve read."],
-  ["Do members need an account?", "Anyone can see your page and fill in a meeting’s record on their phone. Members create a free account to join, propose books and see member-only tools. Kids join through a parent."],
+  ["Do members need an account?", "Anyone can see your page. Members create a free account to join, propose books, fill in each meeting’s record and see member-only tools. Kids join through a parent."],
   ["Can we leave?", "Any time. Download your club’s record as a spreadsheet file, and it’s yours."],
   ["When does our club show up on What clubs are reading?", "After your first meeting on Read Upstream that 3 or more people finish and rate. Until then your page, with your whole history, is yours to share. It keeps the list to real clubs."],
   ["Can we keep our club private?", "Your page is public, like a sign on the door. You can keep your club off What clubs are reading, and if you meet at home, the street address never goes on the page."],

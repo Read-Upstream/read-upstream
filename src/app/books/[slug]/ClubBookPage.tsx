@@ -3,7 +3,7 @@ import { Cover } from "@/components/Cover";
 import { FeedbackBook } from "@/components/Feedback";
 import { ClubsModule, CopiesModule, QuestionsModule } from "@/components/book/modules";
 import { guideFor } from "@/data/book-guides";
-import { clubRecordsFor, copiesFor, type BookContext } from "@/lib/book-page";
+import { bookReviewsFor, clubRecordsFor, copiesFor, type BookContext } from "@/lib/book-page";
 import { clubBookRow, type ClubBook } from "@/lib/club-books";
 import { isPublicDomain, yearLabel } from "@/lib/books";
 import { genreLabel } from "@/lib/genres";
@@ -12,9 +12,10 @@ import { genreLabel } from "@/lib/genres";
 export async function ClubBookPage({ c }: { c: ClubBook }) {
   const b = clubBookRow(c, 0);
   const clubs = await clubRecordsFor(b);
+  const reviews = await bookReviewsFor(clubs);
   const publicDomain = isPublicDomain(b);
   const guide = guideFor(c.slug);
-  const ctx = { b, clubs, copies: copiesFor(b), publicDomain, guide } as unknown as BookContext;
+  const ctx = { b, clubs, reviews, copies: copiesFor(b), publicDomain, guide } as unknown as BookContext;
   const facts = [
     c.y ? `First published ${yearLabel(c.y)}` : null,
     c.pages ? `About ${c.pages.toLocaleString()} pages` : null,
@@ -38,7 +39,7 @@ export async function ClubBookPage({ c }: { c: ClubBook }) {
           {facts.length > 0 && <p className="mt-3">{facts.join(" · ")}</p>}
           <p className="mt-3 max-w-2xl text-fg-muted">
             {c.clubs === 1 ? "A club" : `${c.clubs} clubs`} on Read Upstream added this book, so it joined the catalog. It isn&rsquo;t on any of
-            the best-book lists we track yet. As more clubs read it, their ratings and questions collect here.
+            the best-book lists we track yet. As more clubs read it, their members’ reviews, ratings and questions collect here.
           </p>
         </div>
       </div>

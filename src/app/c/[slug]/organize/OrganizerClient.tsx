@@ -3,7 +3,6 @@
 import { EditActions, Fact, SavedFacts } from "@/components/Saved";
 import { useEffect, useMemo, useState, useSyncExternalStore, useTransition } from "react";
 import Link from "next/link";
-import QRCode from "qrcode";
 import {
   deleteMeetingAction,
   dismissProposal,
@@ -42,7 +41,6 @@ import { AddressInput, type AddressValue } from "@/components/AddressInput";
 import { Cover } from "@/components/Cover";
 import { CopyShare } from "@/components/CopyShare";
 import { AudienceIcon, CalendarIcon, KeyIcon, ListIcon, RecordIcon, ShareIcon, ShelfIcon } from "@/components/ClubIcons";
-import { QR_COLORS } from "@/design/brand";
 import { GENRES, defaultMix } from "@/lib/genres";
 import { TAGS, mixLabel } from "@/lib/tag-list";
 import { TIME_ZONES, isTimeZone } from "@/lib/where";
@@ -635,7 +633,7 @@ function Dashboard({ auth, view, setView }: { auth: Auth; view: OrganizerView; s
           <CopyShare url={url} text={inviteText(view, url)} title={c.name} shareLabel="Share" className="mt-4" />
           <p className="mt-3 text-xs text-fg-muted">Anyone can see this page. To let people join and propose books, send the invite link under Members and invites.</p>
         </section>
-        {recordable && <RecordCard auth={auth} view={view} m={recordable} tonight={Boolean(tonight)} />}
+        {recordable && <RecordCard auth={auth} m={recordable} tonight={Boolean(tonight)} />}
         <section className="card p-5" aria-labelledby="emailclub">
           <h2 id="emailclub" className="text-subheading">Email the club</h2>
           <p className="mt-2 text-sm">
@@ -691,18 +689,7 @@ function Dashboard({ auth, view, setView }: { auth: Auth; view: OrganizerView; s
   );
 }
 
-function RecordCard({ auth, view, m, tonight }: { auth: Auth; view: OrganizerView; m: Meeting; tonight: boolean }) {
-  const origin = useOrigin();
-  const url = `${origin}/c/${auth.slug}/m/${m.number}/record?k=${encodeURIComponent(view.recordKey)}`;
-  const [qr, setQr] = useState<string | null>(null);
-  const [show, setShow] = useState(false);
-  useEffect(() => {
-    if (!show) return;
-    QRCode.toDataURL(url, { margin: 1, width: 320, color: QR_COLORS })
-      .then(setQr)
-      .catch(() => setQr(null));
-  }, [show, url]);
-
+function RecordCard({ auth, m, tonight }: { auth: Auth; m: Meeting; tonight: boolean }) {
   return (
     <section className="card p-5" aria-labelledby="rec">
       <div className="flex items-center gap-2">
@@ -710,18 +697,11 @@ function RecordCard({ auth, view, m, tonight }: { auth: Auth; view: OrganizerVie
         <h2 id="rec" className="text-subheading">{tonight ? "Today’s record" : `Record for No. ${m.number}`}</h2>
       </div>
       <p className="mt-2 text-sm">
-        At the end of the meeting, everyone opens this on their phone. Record code:{" "}
-        <span className="font-mono font-semibold">{view.recordKey}</span>
+        At the end of the meeting, members open the meeting page on their phones, signed in, and fill in the record together.
       </p>
-      <div className="mt-4 flex flex-wrap gap-2">
-        <button type="button" onClick={() => setShow((s) => !s)} className="btn-primary">
-          {show ? "Hide QR code" : "Show QR code"}
-        </button>
-        <CopyShare url={url} copyLabel="Copy link" shareLabel="Send" title="Meeting record" className="contents" />
-      </div>
-      {show && qr && (
-        <img src={qr} alt="QR code that opens the meeting record" width={240} height={240} className="mx-auto mt-4 rounded-md" />
-      )}
+      <Link href={`/c/${auth.slug}/m/${m.number}#record`} className="btn-primary mt-4">
+        Open the record
+      </Link>
     </section>
   );
 }
