@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useSyncExternalStore, useTransition } from "react";
 import { signOut } from "@/app/member-actions";
+import { NavLink } from "./NavLink";
 
 const subscribe = () => () => {};
 
@@ -25,7 +26,7 @@ export function AccountLink() {
     );
   return (
     <>
-      <Link href="/me" className="text-fg hover:underline">My Events</Link>
+      <NavLink href="/me">My Events</NavLink>
       <button
         type="button"
         disabled={pending}

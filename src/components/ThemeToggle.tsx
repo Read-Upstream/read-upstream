@@ -18,8 +18,9 @@ function subscribe(cb: () => void) {
   };
 }
 
-/** Header button that switches between light and dark. The choice is remembered on this device. */
-export function ThemeToggle() {
+/** Switches between light and dark; the choice is remembered on this device. The header's is an icon button; the
+ *  footer's (phones, where the header has no room) is `label`led with words, in the footer's colours. */
+export function ThemeToggle({ className = "", label = false }: { className?: string; label?: boolean }) {
   const theme = useSyncExternalStore<Theme | null>(
     subscribe,
     () => (document.documentElement.dataset.theme as Theme) ?? "light",
@@ -29,7 +30,7 @@ export function ThemeToggle() {
   return (
     <button
       type="button"
-      className="icon-btn -mr-2"
+      className={`${label ? "inline-flex min-h-10 items-center gap-2 text-sm underline" : "icon-btn"} ${className}`}
       aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
       title={theme === "dark" ? "Light mode" : "Dark mode"}
       onClick={() => {
@@ -50,6 +51,7 @@ export function ThemeToggle() {
           <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" />
         </svg>
       )}
+      {label && (theme === "dark" ? "Light mode" : "Dark mode")}
     </button>
   );
 }
