@@ -1,0 +1,85 @@
+{
+ "slug": "gates-of-fire",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Steven Pressfield's novel tells of the Battle of Thermopylae in 480 BC through Xeones, a squire who survives the battle. He recounts his life and his years in Sparta, the training and philosophy of the Spartans, and the last stand of King Leonidas and his three hundred.",
+ "whyNow": "It is a vivid, intense novel about courage and brotherhood.",
+ "setting": {
+  "place": "Sparta and Thermopylae",
+  "time": "480 BC; published 1998"
+ },
+ "themes": [
+  "Courage",
+  "Brotherhood",
+  "Duty",
+  "War"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with older teens.",
+  "notes": [
+   "Graphic battle violence and some sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is the opposite of fear?",
+    "Who was your favorite Spartan?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Xeones go to Sparta?",
+    "How are Spartans trained?",
+    "Why do the 300 stay?",
+    "What does Xerxes learn?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you fight for?",
+    "How do you teach courage?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Herodotus on Thermopylae."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Gates of Fire (editions)",
+   "url": "https://openlibrary.org/works/OL497486W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Gates of Fire (facts)",
+   "url": "https://www.wikidata.org/wiki/Q477670",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Gates of fire : an epic novel of the Battle of Thermopylae /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015066856652",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

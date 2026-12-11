@@ -1,0 +1,79 @@
+{
+ "slug": "fungus-the-bogeyman",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Raymond Briggs's comic-style picture book follows Fungus, a bogeyman who lives underground in a damp, slimy world where everything disgusting is good. Each night he goes up to scare people, but he begins to wonder what the point of it all is.",
+ "whyNow": "It is a gloriously gross, funny and thoughtful book.",
+ "setting": {
+  "place": "Bogeydom, underground",
+  "time": "Published 1977"
+ },
+ "themes": [
+  "Humor",
+  "Purpose",
+  "Difference",
+  "Gross-out fun"
+ ],
+ "kids": {
+  "ages": "Alone from 7; aloud from 5",
+  "short": "5 and up",
+  "mode": "Enjoy the grossness together.",
+  "notes": [
+   "Lots of gross humor."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was the grossest part?",
+    "Why does Fungus scare people?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is life like in Bogeydom?",
+    "Why does Fungus wonder about his job?",
+    "How are bogeys different from us?",
+    "What's the point of his work?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does your work mean to you?",
+    "Why do kids love gross stories?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Invent your own monster world."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Fungus the Bogeyman (editions)",
+   "url": "https://openlibrary.org/works/OL462824W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Fungus the Bogeyman (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5509185",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

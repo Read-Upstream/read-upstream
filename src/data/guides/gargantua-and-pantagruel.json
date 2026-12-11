@@ -1,0 +1,85 @@
+{
+ "slug": "gargantua-and-pantagruel",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "François Rabelais's comic novels follow the giant Gargantua and his son Pantagruel, with their trickster friend Panurge, through enormous meals, battles, schooling, the Abbey of Thélème, whose rule is 'Do what you will,' and a voyage to consult an oracle.",
+ "whyNow": "It is a wild, bawdy Renaissance satire full of learning and laughter.",
+ "setting": {
+  "place": "France and imaginary lands",
+  "time": "Published 1532 to 1564"
+ },
+ "themes": [
+  "Humor",
+  "Education",
+  "Freedom",
+  "Satire"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Bawdy, crude and scatological humor."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which episode made you laugh?",
+    "What is Thélème?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How is Gargantua educated?",
+    "Who is Panurge?",
+    "Should Panurge marry?",
+    "What does Rabelais mock?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does humor help you think?",
+    "What would your ideal school be?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the Abbey of Thélème chapters."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Gargantua and Pantagruel (editions)",
+   "url": "https://openlibrary.org/works/OL20526311W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Gargantua and Pantagruel (facts)",
+   "url": "https://www.wikidata.org/wiki/Q822290",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Gargantua and Pantagruel, Books I-II.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000003048894",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

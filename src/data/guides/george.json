@@ -1,0 +1,74 @@
+{
+ "slug": "george",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Alex Gino's novel follows Melissa, a fourth grader whom everyone knows as George, who knows she is a girl. When her class puts on the play Charlotte's Web, she wants to play Charlotte, and with her best friend Kelly's help she finds a way to show everyone who she is. Later editions are titled Melissa.",
+ "whyNow": "It is a gentle middle-grade novel about a transgender child.",
+ "setting": {
+  "place": "A school and home",
+  "time": "Published 2015"
+ },
+ "themes": [
+  "Identity",
+  "Friendship",
+  "Family",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Read it with your child and talk about it.",
+  "notes": [
+   "Gender identity themes and some bullying."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Kelly help?",
+    "How did Melissa's family react?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Melissa want to be Charlotte?",
+    "What happens at the play?",
+    "How does her mom respond?",
+    "What does the zoo trip mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your family talk about gender?",
+    "How do you support a child who feels different?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Charlotte's Web together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "George (editions)",
+   "url": "https://openlibrary.org/works/OL26393213W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

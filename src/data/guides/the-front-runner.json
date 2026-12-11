@@ -1,0 +1,85 @@
+{
+ "slug": "the-front-runner",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Patricia Nell Warren's novel follows Harlan Brown, a former Marine and closeted track coach at a small college, who falls in love with Billy Sive, an openly gay young runner training for the 1976 Olympics, as they face prejudice, publicity and danger.",
+ "whyNow": "It is a groundbreaking gay love story and sports novel.",
+ "setting": {
+  "place": "A college in New York and the Montreal Olympics",
+  "time": "The 1970s; published 1974"
+ },
+ "themes": [
+  "Love",
+  "Prejudice",
+  "Sport",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Sexual content, homophobia and a shooting."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Harlan change?",
+    "Did the ending feel inevitable?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Harlan closeted?",
+    "What does Billy demand?",
+    "How does the public react?",
+    "What happens at the Olympics?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How have attitudes changed since the 1970s?",
+    "How do sports treat gay athletes today?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about real gay Olympic athletes."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Front Runner (editions)",
+   "url": "https://openlibrary.org/works/OL1674787W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Front Runner (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7735370",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The front runner /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015000622127",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

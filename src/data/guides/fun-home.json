@@ -1,0 +1,79 @@
+{
+ "slug": "fun-home",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Alison Bechdel's graphic memoir tells of growing up in a Pennsylvania funeral home run by her father, Bruce, an English teacher obsessed with restoring their Victorian house. Soon after Alison came out as a lesbian in college, she learned that her father had secret relationships with men, and he died weeks later, possibly by suicide.",
+ "whyNow": "It is a landmark graphic memoir about family, secrets and identity.",
+ "setting": {
+  "place": "Beech Creek, Pennsylvania",
+  "time": "The 1960s to 1980s; published 2006"
+ },
+ "themes": [
+  "Family",
+  "Secrets",
+  "Identity",
+  "Literature"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults and older teens.",
+  "notes": [
+   "Sexual content, nudity, a possible suicide and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Alison want from her father?",
+    "How do books shape the memoir?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is the house so important?",
+    "What did her father hide?",
+    "How does Alison come out?",
+    "Was his death an accident?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did you learn about your parents later?",
+    "How do families keep secrets?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "See the musical adaptation."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Fun Home (editions)",
+   "url": "https://openlibrary.org/works/OL1835957W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Fun Home (facts)",
+   "url": "https://www.wikidata.org/wiki/Q428680",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

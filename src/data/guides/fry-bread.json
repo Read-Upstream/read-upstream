@@ -1,0 +1,77 @@
+{
+ "slug": "fry-bread",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Kevin Noble Maillard's picture book, illustrated by Juana Martinez-Neal, celebrates fry bread as food, shape, sound, color, history and family for Native Americans, showing a modern Native family gathering to cook and share it. An author's note explains its history.",
+ "whyNow": "It is a Sibert winner and a warm celebration of Native family life.",
+ "setting": {
+  "place": "A Native American family's kitchen",
+  "time": "Published 2019"
+ },
+ "themes": [
+  "Family",
+  "Food",
+  "Heritage",
+  "History"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read it aloud and then cook together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is fry bread to this family?",
+    "What food is special to your family?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does fry bread mean in each section?",
+    "Who is in the family?",
+    "What history does the note tell?",
+    "Why is it 'us'?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What food tells your family's story?",
+    "How do you teach kids about Native history?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make fry bread with the recipe in the book."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Fry Bread (editions)",
+   "url": "https://openlibrary.org/works/OL20612919W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Robert F. Sibert Informational Book Medal, 2020"
+ ]
+}

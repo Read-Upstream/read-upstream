@@ -1,0 +1,80 @@
+{
+ "slug": "the-general-theory-of-employment-interest-and-money",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Maynard Keynes's book, written during the Great Depression, argues that economies can get stuck with high unemployment because total demand is too low, and that governments should spend to restore it. It transformed economics and government policy.",
+ "whyNow": "It is one of the most influential economics books ever written.",
+ "setting": {
+  "place": "Britain and the world economy",
+  "time": "Published 1936"
+ },
+ "themes": [
+  "Economics",
+  "Unemployment",
+  "Government",
+  "Demand"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Better for adults; read a guide alongside.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Keynes change?",
+    "Is he still right?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is effective demand?",
+    "What are 'animal spirits'?",
+    "Why might savings hurt?",
+    "How did governments use his ideas?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do recessions affect families?",
+    "What should government do in a downturn?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about the New Deal."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The General Theory of Employment, Interest, and Money (editions)",
+   "url": "https://openlibrary.org/works/OL35951W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The general theory of employment, interest and money.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=dul1.ark:/13960/t0wq5534b",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

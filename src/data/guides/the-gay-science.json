@@ -1,0 +1,79 @@
+{
+ "slug": "the-gay-science",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Friedrich Nietzsche's book of aphorisms, poems and short essays celebrates 'joyful wisdom.' It contains his famous announcement that 'God is dead,' introduces the idea of eternal recurrence and urges readers to live boldly and create their own values.",
+ "whyNow": "It is one of Nietzsche's most important and readable books.",
+ "setting": {
+  "place": "Philosophy",
+  "time": "Published 1882, expanded 1887"
+ },
+ "themes": [
+  "Meaning",
+  "Faith",
+  "Freedom",
+  "Joy"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did 'God is dead' mean?",
+    "Would you live your life again forever?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who is the madman?",
+    "What is eternal recurrence?",
+    "What is 'gay' science?",
+    "How should we live after God?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does faith shape your values?",
+    "What brings you joy?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Discuss the madman passage."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Gay Science (editions)",
+   "url": "https://openlibrary.org/works/OL98164W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Gay Science (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1061693",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

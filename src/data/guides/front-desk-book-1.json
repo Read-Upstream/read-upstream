@@ -1,0 +1,74 @@
+{
+ "slug": "front-desk-book-1",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Kelly Yang's novel follows ten-year-old Mia Tang, whose Chinese immigrant parents manage a run-down motel in California for a cruel owner. Mia runs the front desk, helps hide other immigrants and writes letters to fight injustice, while dreaming of becoming a writer.",
+ "whyNow": "It is a warm, funny book about immigration, work and standing up.",
+ "setting": {
+  "place": "Anaheim, California",
+  "time": "The 1990s; published 2018"
+ },
+ "themes": [
+  "Immigration",
+  "Family",
+  "Justice",
+  "Writing"
+ ],
+ "kids": {
+  "ages": "Alone from 8",
+  "short": "8 and up",
+  "mode": "Read it with your child.",
+  "notes": [
+   "Racism, poverty and a robbery."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Mia stand up to Mr. Yao?",
+    "What did writing give her?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do the Tangs work so hard?",
+    "Who are the 'weeklies'?",
+    "How does Mia help Hank?",
+    "What does the contest bring?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What is your family's immigration story?",
+    "How do you teach kids to speak up?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a letter about something unfair."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Front Desk, Book 1 (editions)",
+   "url": "https://openlibrary.org/works/OL44581759W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

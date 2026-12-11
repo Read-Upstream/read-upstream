@@ -1,0 +1,74 @@
+{
+ "slug": "genius",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Hans Eysenck, a British psychologist, studies creative genius in science and art. He argues that genius combines high intelligence with particular personality traits, and explores links between creativity, psychoticism and the conditions that produce great work.",
+ "whyNow": "It is a provocative psychological study of creativity.",
+ "setting": {
+  "place": "Psychology research",
+  "time": "Published 1995"
+ },
+ "themes": [
+  "Creativity",
+  "Intelligence",
+  "Personality",
+  "Science"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is genius?",
+    "Did Eysenck convince you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Eysenck define creativity?",
+    "What is psychoticism?",
+    "Is genius born or made?",
+    "Where would critics disagree?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you nurture creativity in kids?",
+    "Who is a genius you admire?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about a genius's childhood."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Genius (editions)",
+   "url": "https://openlibrary.org/works/OL771837W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

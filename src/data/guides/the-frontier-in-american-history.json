@@ -1,0 +1,80 @@
+{
+ "slug": "the-frontier-in-american-history",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Frederick Jackson Turner's essays, beginning with his famous 1893 paper 'The Significance of the Frontier in American History,' argue that the advancing frontier, and the availability of free land, shaped American democracy, individualism and character.",
+ "whyNow": "It is the classic, much-debated frontier thesis.",
+ "setting": {
+  "place": "The American West",
+  "time": "Written 1893 to 1920"
+ },
+ "themes": [
+  "The frontier",
+  "Democracy",
+  "Identity",
+  "History"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Read the 1893 essay with a teen.",
+  "notes": [
+   "Ignores or dismisses Native Americans."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Is the frontier thesis right?",
+    "What did Turner leave out?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does the frontier shape Americans?",
+    "What happens when it closes?",
+    "How do historians critique Turner?",
+    "Is there a frontier today?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you think shaped American character?",
+    "Which frontier stories did you grow up with?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Map the frontier line in different decades."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Frontier in American History (editions)",
+   "url": "https://openlibrary.org/works/OL1417901W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Frontier in American History, ebook #22994",
+   "url": "https://www.gutenberg.org/ebooks/22994",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

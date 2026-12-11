@@ -1,0 +1,79 @@
+{
+ "slug": "the-garden-of-abdul-gasazi",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Chris Van Allsburg's first picture book follows Alan, who is dog-sitting Miss Hester's dog Fritz when Fritz runs into the garden of Abdul Gasazi, a retired magician who hates dogs. Alan finds Gasazi, who says he has turned Fritz into a duck.",
+ "whyNow": "It is a mysterious, beautifully drawn book about magic and belief.",
+ "setting": {
+  "place": "A magician's garden",
+  "time": "Published 1979"
+ },
+ "themes": [
+  "Magic",
+  "Belief",
+  "Responsibility",
+  "Mystery"
+ ],
+ "kids": {
+  "ages": "Aloud from 5",
+  "short": "5 and up",
+  "mode": "Read it aloud and look closely.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Fritz really a duck?",
+    "Is Gasazi a real magician?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Alan follow Fritz?",
+    "What does Gasazi say?",
+    "What does Fritz have at the end?",
+    "What do you believe?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you decide what's real?",
+    "What responsibility did you have as a kid?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw your own magical garden."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Garden of Abdul Gasazi (editions)",
+   "url": "https://openlibrary.org/works/OL3743766W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Garden of Abdul Gasazi (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7735834",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

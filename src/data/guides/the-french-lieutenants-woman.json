@@ -1,0 +1,85 @@
+{
+ "slug": "the-french-lieutenants-woman",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Fowles's novel is set in Lyme Regis in 1867. Charles Smithson, a gentleman amateur scientist engaged to a proper young woman, becomes obsessed with Sarah Woodruff, a mysterious outcast said to have been abandoned by a French officer. A playful modern narrator interrupts and offers more than one ending.",
+ "whyNow": "It is a clever, romantic novel that plays with Victorian fiction.",
+ "setting": {
+  "place": "Lyme Regis, England",
+  "time": "1867; published 1969"
+ },
+ "themes": [
+  "Freedom",
+  "Desire",
+  "Society",
+  "Storytelling"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which ending did you prefer?",
+    "Who is Sarah really?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Charles fall for Sarah?",
+    "What does the narrator do?",
+    "How does Darwin figure in?",
+    "What is freedom for Sarah?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do social rules limit love?",
+    "How do you choose an ending?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit or look up the Cobb at Lyme Regis."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The French Lieutenant’s Woman (editions)",
+   "url": "https://openlibrary.org/works/OL15010W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The French Lieutenant’s Woman (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1268075",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The French lieutenant's woman.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=inu.30000011354887",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
