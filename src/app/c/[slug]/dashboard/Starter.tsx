@@ -12,12 +12,15 @@ export function Starter({
   organize,
   inviteUrl,
   clubName,
+  idp = "",
 }: {
   d: Dashboard;
   s: StarterData;
   slug: string;
   organize: string;
   inviteUrl: string;
+  /** Keeps heading ids unique when several clubs share a page (My Events). */
+  idp?: string;
   clubName: string;
 }) {
   const done = s.steps.filter((x) => x.done).length;
@@ -26,9 +29,9 @@ export function Starter({
   return (
     <>
       <div className="mt-6 grid gap-4 md:grid-cols-[3fr_2fr]">
-        <section aria-labelledby="steps" className="card p-5">
+        <section aria-labelledby={`steps${idp}`} className="card p-5">
           <div className="flex flex-wrap items-baseline justify-between gap-2">
-            <h2 id="steps" className="text-heading">Getting started</h2>
+            <h2 id={`steps${idp}`} className="text-heading">Getting started</h2>
             <p className="text-sm text-fg-muted">{done} of {s.steps.length} done</p>
           </div>
           <div className="mt-3 h-2 rounded-full bg-line" role="progressbar" aria-valuemin={0} aria-valuemax={s.steps.length} aria-valuenow={done} aria-label="Steps done">
@@ -61,8 +64,8 @@ export function Starter({
           </ul>
         </section>
 
-        <section aria-labelledby="whos-in" className="card p-5">
-          <h2 id="whos-in" className="text-heading">Who&rsquo;s in</h2>
+        <section aria-labelledby={`whos-in${idp}`} className="card p-5">
+          <h2 id={`whos-in${idp}`} className="text-heading">Who&rsquo;s in</h2>
           <p className="mt-1 text-fg-muted">
             {d.growth.total} {d.growth.total === 1 ? "member" : "members"}
             {d.signups ? ` · ${d.signups.total} email ${d.signups.total === 1 ? "sign-up" : "sign-ups"}` : ""}
@@ -104,8 +107,8 @@ export function Starter({
       </div>
 
       {s.meetings.length > 0 && (
-        <section aria-labelledby="first" className="card mt-6 p-5">
-          <h2 id="first" className="text-heading">Your first {s.meetings.length === 1 ? "meeting" : "meetings"}</h2>
+        <section aria-labelledby={`first${idp}`} className="card mt-6 p-5">
+          <h2 id={`first${idp}`} className="text-heading">Your first {s.meetings.length === 1 ? "meeting" : "meetings"}</h2>
           <div className="mt-3 overflow-x-auto">
             <table className="w-full text-left text-sm">
               <thead className="text-xs text-fg-muted">
@@ -139,8 +142,8 @@ export function Starter({
       )}
 
       {s.signs.length > 0 && (
-        <section aria-labelledby="signs" className="card mt-6 p-5">
-          <h2 id="signs" className="text-heading">Early signs</h2>
+        <section aria-labelledby={`signs${idp}`} className="card mt-6 p-5">
+          <h2 id={`signs${idp}`} className="text-heading">Early signs</h2>
           <ul className="mt-3 grid gap-4 md:grid-cols-2">
             {s.signs.map((x) => (
               <li key={x.label} className="flex gap-3">

@@ -49,6 +49,7 @@ const PER_PERSON_PAGES = new Set([
   "src/app/developers/apps/page.tsx",
   "src/app/c/[slug]/page.tsx", // the member area under the public club page
   "src/app/c/[slug]/m/[number]/page.tsx", // your RSVP and review
+  "src/app/c/[slug]/m/[number]/cancel/page.tsx", // organizers only, with their own email
   "src/app/c/[slug]/m/[number]/record/page.tsx",
   "src/app/c/[slug]/organize/page.tsx",
   "src/app/c/[slug]/email/page.tsx",

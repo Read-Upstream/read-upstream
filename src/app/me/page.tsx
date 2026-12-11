@@ -3,7 +3,6 @@ import { YourTime } from "@/components/YourTime";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
-import { clubsOf, currentPerson, remindersOn } from "@/lib/members";
 import { RemindersToggle } from "./RemindersToggle";
 import { ClubEmailsToggle } from "./ClubEmailsToggle";
 import { clubEmailsOn } from "@/lib/club-email";
@@ -20,12 +19,18 @@ import { storeLinksForTitle } from "@/lib/store-links";
 import { AccountSettings } from "./AccountSettings";
 import { ConnectedApps } from "./ConnectedApps";
 import { HomeScreenSteps } from "@/components/HomeScreenSteps";
-import { getChapter } from "@/lib/db";
 import { detailsFor, historyOf, myRsvps, type Answer } from "@/lib/meetings";
+import { clubsOf, currentPerson, remindersOn } from "@/lib/members";
+import { RsvpSummary } from "@/components/RsvpSummary";
+import { dashboardFor, type Upcoming } from "@/lib/dashboard";
+import { getChapter, organizerViewFor } from "@/lib/db";
+import { ClubDashboard } from "@/app/c/[slug]/dashboard/ClubDashboard";
+import { IconEdit } from "@/components/Icons";
+import { monthLabel } from "@/lib/history";
 import { Stars } from "@/components/Stars";
 import { addDays, todayISO } from "@/lib/dates";
 import { Cover } from "@/components/Cover";
-import { marathonCover, marathonsOrganizedBy } from "@/lib/marathon-events";
+import { marathonCover, marathonsOrganizedBy, replyCountsFor } from "@/lib/marathon-events";
 import { dateLabel } from "@/lib/marathon-event-types";
 
 const ANSWER: Record<Answer, string> = { yes: "You're coming", maybe: "You said maybe", no: "You can't make it" };
@@ -37,11 +42,12 @@ export default async function Me({ searchParams }: { searchParams: Promise<Recor
   const q = await searchParams;
   const me = await currentPerson();
   if (!me) redirect("/signin?next=/me");
-  const [clubs, reminders, clubEmails, marathons] = await Promise.all([
+  const [clubs, reminders, clubEmails, marathons, replies] = await Promise.all([
     clubsOf(me.id),
     remindersOn(me.id),
     clubEmailsOn(me.id),
     marathonsOrganizedBy(me.id),
+    replyCountsFor(me.id),
   ]);
   const today = todayISO();
   const nexts = await Promise.all(
@@ -82,6 +88,20 @@ export default async function Me({ searchParams }: { searchParams: Promise<Recor
     .sort((a, b) => a.m!.date.localeCompare(b.m!.date));
 
   const roles = new Map(clubs.map((c) => [c.slug, c.role]));
+  // Every club you organize gets its dashboard on this page (Jordan chose one combined page, 11 Dec).
+  // Its next meeting's RSVPs and what it still needs show on that meeting's row in Coming up.
+  const dashboards = (
+    await Promise.all(
+      clubs
+        .filter((c) => c.role === "organizer")
+        .map(async (club) => {
+          const view = await organizerViewFor(club.slug);
+          return view ? { club, view, d: await dashboardFor(view) } : null;
+        }),
+    )
+  ).filter((x) => x !== null);
+  const dashOf = new Map(dashboards.map((x) => [x.club.slug, x.d]));
+
   // Club meetings and read-a-thons share one "Coming up" list, soonest first, in one row format.
   const meetingRows = upcoming.map(({ club, c, m, invited }) => {
     const d = invited ? undefined : details[m!.id];
@@ -89,6 +109,8 @@ export default async function Me({ searchParams }: { searchParams: Promise<Recor
     // A time only when the day is set: a tentative date shows just its month.
     const time = m!.date_precision === "day" ? d?.start_time ?? c?.meeting_time ?? null : null;
     const organizer = roles.get(club.slug) === "organizer";
+    const dn = organizer ? dashOf.get(club.slug)?.next : null;
+    const next = dn && dn.number === m!.number ? dn : null;
     return {
       key: `m-${m!.id}`,
       when: m!.date,
@@ -109,7 +131,8 @@ export default async function Me({ searchParams }: { searchParams: Promise<Recor
           sub={`${club.name}${c?.virtual ? " · Virtual" : (d?.place ?? c?.place) ? ` · ${d?.place ?? c?.place}` : c?.town ? ` · ${c.town}` : ""}`}
           status={a ? ANSWER[a] : "RSVP now"}
           statusStrong={!a}
-          manage={organizer ? { href: `/c/${club.slug}/dashboard` } : undefined}
+          manage={organizer ? { href: `/c/${club.slug}/organize`, label: "Edit" } : undefined}
+          more={next ? <OrganizerNext n={next} dash={`#dash-${club.slug}`} /> : undefined}
         />
       ),
     };
@@ -137,6 +160,15 @@ export default async function Me({ searchParams }: { searchParams: Promise<Recor
           sub={[m.group, m.town].filter(Boolean).join(" · ")}
           status={past ? "You organized it" : "You're organizing"}
           manage={{ href: `/read-a-thons/e/${m.slug}/organize` }}
+          more={
+            past ? undefined : (
+              <p className="text-sm text-fg-muted">
+                {replies[m.slug]?.families
+                  ? `${replies[m.slug].families} ${replies[m.slug].families === 1 ? "family has" : "families have"} replied · ${replies[m.slug].readers} ${replies[m.slug].readers === 1 ? "reader" : "readers"}`
+                  : "No replies yet"}
+              </p>
+            )
+          }
         />
       ),
     };
@@ -146,8 +178,14 @@ export default async function Me({ searchParams }: { searchParams: Promise<Recor
 
   return (
     <div className="page py-10">
-      <p className="eyebrow">Signed in as {me.name}</p>
-      <h1 className="mt-1 text-title">My Events</h1>
+      {/* Planning a read-a-thon sits up top as a ghost button (Jordan, 11 Dec). */}
+      <div className="flex flex-wrap items-end justify-between gap-4">
+        <div className="min-w-0">
+          <p className="eyebrow">Signed in as {me.name}</p>
+          <h1 className="mt-1 text-title">My Events</h1>
+        </div>
+        <Link href="/read-a-thons" className="btn-secondary btn-sm">Plan a read-a-thon</Link>
+      </div>
 
       {coming.length > 0 && (
         <section className="mt-6" aria-labelledby="coming-up">
@@ -160,9 +198,12 @@ export default async function Me({ searchParams }: { searchParams: Promise<Recor
         </section>
       )}
 
-      {clubs.length > 0 && <h2 className="mt-10 text-heading">Book clubs</h2>}
+      <div className="mt-10 flex flex-wrap items-center justify-between gap-3">
+        <h2 className="text-heading">Book clubs</h2>
+        <Link href="/start" className="btn-quiet btn-sm">Start a book club</Link>
+      </div>
       {clubs.length === 0 ? (
-        <div className="card mt-6 p-5">
+        <div className="card mt-3 p-5">
           <p className="serif text-subheading">You&rsquo;re not in a book club yet.</p>
           <p className="mt-1 text-fg-muted">Open an invite link from a friend, or start one yourself.</p>
         </div>
@@ -175,7 +216,7 @@ export default async function Me({ searchParams }: { searchParams: Promise<Recor
                 art={<AudienceIcon audience={c.audience as Audience} size={44} />}
                 title={c.name}
                 sub={`${AUDIENCE_LABEL[c.audience as Audience] ?? "Book club"} · ${c.role === "organizer" ? "Organizer" : "Member"}`}
-                manage={c.role === "organizer" ? { href: `/c/${c.slug}/dashboard` } : undefined}
+                manage={c.role === "organizer" ? { href: `#dash-${c.slug}`, label: "Dashboard" } : undefined}
               />
             </li>
           ))}
@@ -193,10 +234,33 @@ export default async function Me({ searchParams }: { searchParams: Promise<Recor
         </section>
       )}
 
-      <div className="mt-6 flex flex-wrap gap-3">
-        <Link href="/start" className="btn-secondary">Start a book club with your community</Link>
-        <Link href="/read-a-thons/invite" className="btn-quiet">Plan a read-a-thon</Link>
-      </div>
+      {dashboards.map(({ club, view, d }) => (
+        <section key={club.slug} id={`dash-${club.slug}`} className="mt-12 scroll-mt-6" aria-labelledby={`dash-h-${club.slug}`}>
+          <div className="flex flex-wrap items-end justify-between gap-4 border-t border-line pt-6">
+            <div className="min-w-0">
+              <p className="eyebrow">Organizer dashboard</p>
+              <h2 id={`dash-h-${club.slug}`} className="mt-1 text-heading">{club.name}</h2>
+              <p className="mt-1 text-fg-muted">
+                {d.since ? `Meeting since ${monthLabel(d.since)}` : "Hasn't met yet"}
+                {view.chapter.schedule ? ` · ${view.chapter.schedule}` : ""} · {d.growth.total} {d.growth.total === 1 ? "member" : "members"}
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-2">
+              <Link href={`/c/${club.slug}`} className="btn-quiet btn-sm">Club page</Link>
+              <Link href={`/c/${club.slug}/organize`} className="btn-secondary btn-sm"><IconEdit />Edit</Link>
+            </div>
+          </div>
+          <ClubDashboard
+            d={d}
+            slug={club.slug}
+            organize={`/c/${club.slug}/organize`}
+            clubName={club.name}
+            inviteCode={view.inviteCode}
+            idp={`-${club.slug}`}
+            next={!d.next}
+          />
+        </section>
+      ))}
 
       {read.length > 0 && (
         <section className="mt-10" aria-labelledby="my-reading">
@@ -257,5 +321,18 @@ export default async function Me({ searchParams }: { searchParams: Promise<Recor
         <HomeScreenSteps />
       </div>
     </div>
+  );
+}
+
+/** On My Events, under a meeting you organize: who's coming, and what the meeting still needs. */
+function OrganizerNext({ n, dash }: { n: Upcoming; dash: string }) {
+  return (
+    <>
+      <RsvpSummary rsvp={n.rsvp} />
+      {n.missing.length > 0 && <p className="mt-2 text-sm font-semibold">Still needs {n.missing.join(", ")}</p>}
+      <p className="relative z-10 mt-2 text-sm">
+        <Link href={dash} className="link">Club dashboard</Link>
+      </p>
+    </>
   );
 }

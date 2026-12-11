@@ -186,6 +186,12 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
         </p>
       )}
 
+      {role === "organizer" && !past && !m.imported && !m.notes && !m.results.members_rated && (
+        <p className="mt-6 text-sm text-fg-muted">
+          Can&rsquo;t go ahead? <Link href={`/c/${c.slug}/m/${m.number}/cancel`} className="link">Cancel this meeting</Link>
+        </p>
+      )}
+
       {(past || meetsToday) && !m.imported && (
         <section className="mt-8" aria-labelledby="record">
           <h2 id="record" className="text-heading">The record</h2>
