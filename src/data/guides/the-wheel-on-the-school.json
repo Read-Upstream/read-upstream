@@ -1,0 +1,89 @@
+{
+ "slug": "the-wheel-on-the-school",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Meindert DeJong's novel is set in Shora, a Dutch fishing village where no storks come to nest. Lina, one of six schoolchildren, wonders why, and their teacher sets them to find a wagon wheel to put on the school roof so storks can nest there. Their search draws in the whole village, old and young.",
+ "whyNow": "It is a warm, gentle classic about curiosity, community and generations working together.",
+ "setting": {
+  "place": "Shora, a village in the Netherlands",
+  "time": "The early 1900s; published 1954"
+ },
+ "themes": [
+  "Community",
+  "Curiosity",
+  "Teamwork",
+  "Generations",
+  "Nature"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 7",
+  "short": "7 and up",
+  "mode": "A lovely family read-aloud.",
+  "notes": [
+   "A storm at sea and some peril."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which child's search did you enjoy most?",
+    "Have you ever seen a stork?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does wondering matter?",
+    "How do the old people help?",
+    "What does Janus learn?",
+    "How does the village come together?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What could your neighborhood do together?",
+    "How do you encourage kids to wonder?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Wonder about something today."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Wheel on the School (editions)",
+   "url": "https://openlibrary.org/works/OL4456983W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Wheel on the School (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7774397",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The wheel on the school /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015024085220",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1955"
+ ]
+}

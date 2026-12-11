@@ -1,0 +1,89 @@
+{
+ "slug": "when-you-reach-me",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Rebecca Stead's novel follows Miranda, a sixth grader in New York City in 1979, whose best friend Sal suddenly stops talking to her after a stranger punches him. Then she starts receiving mysterious notes that seem to know the future, and a puzzle unfolds that involves time travel, a laughing man on her corner, and her favorite book, A Wrinkle in Time.",
+ "whyNow": "It is a clever, moving mystery about friendship and kindness. Families can read it and talk about its twist.",
+ "setting": {
+  "place": "The Upper West Side, New York City",
+  "time": "1978 to 1979; published 2009"
+ },
+ "themes": [
+  "Friendship",
+  "Time",
+  "Kindness",
+  "Mystery",
+  "Growing up"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "A great read for a middle schooler; parents will enjoy it too.",
+  "notes": [
+   "A death in a traffic accident."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "When did you figure out the notes?",
+    "What did you think of Miranda's mom?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Sal stop talking to Miranda?",
+    "Who is the laughing man?",
+    "How does the book connect to A Wrinkle in Time?",
+    "How does Miranda change?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has a friendship changed suddenly for you?",
+    "How do you teach kids to notice others?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would you write in a note to the past?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "When You Reach Me (editions)",
+   "url": "https://openlibrary.org/works/OL16066279W",
+   "by": "Open Library"
+  },
+  {
+   "label": "When You Reach Me (facts)",
+   "url": "https://www.wikidata.org/wiki/Q15052505",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "When you reach me /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076002915184",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 2010"
+ ]
+}

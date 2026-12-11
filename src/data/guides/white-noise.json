@@ -1,0 +1,86 @@
+{
+ "slug": "white-noise",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Don DeLillo's novel follows Jack Gladney, a professor who founded the field of 'Hitler studies' at a Midwestern college, his fourth wife Babette and their blended family. Their life of supermarkets, TV and fear of death is upended by an 'airborne toxic event', a chemical cloud, and by Babette's secret use of an experimental drug meant to remove the fear of dying.",
+ "whyNow": "It is a funny, eerie satire of modern American life that feels prophetic. A club can talk about media, consumer culture and death.",
+ "setting": {
+  "place": "A Midwestern college town",
+  "time": "The early 1980s; published 1985"
+ },
+ "themes": [
+  "Fear of death",
+  "Consumer culture",
+  "Media",
+  "Family",
+  "Technology"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "A shooting, an affair and drug use."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which scene made you laugh?",
+    "What did you make of the airborne toxic event?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the 'white noise' of the title?",
+    "Why is everyone so afraid of death?",
+    "What does the supermarket mean?",
+    "How does the book feel after recent events?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What fills your family's background noise?",
+    "How do you talk with kids about death?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Would you take Dylar?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "White Noise (editions)",
+   "url": "https://openlibrary.org/works/OL1921196W",
+   "by": "Open Library"
+  },
+  {
+   "label": "White Noise (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2623505",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "White noise /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106011994289",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
