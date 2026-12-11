@@ -1,0 +1,80 @@
+{
+ "slug": "the-lincoln-douglas-debates",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "These are the seven debates between Abraham Lincoln and Stephen A. Douglas during the 1858 Illinois Senate race. They argue about slavery's spread into the territories, popular sovereignty, the Dred Scott decision and whether a 'house divided' can stand.",
+ "whyNow": "It is a primary source on the central issue of American history.",
+ "setting": {
+  "place": "Illinois",
+  "time": "1858"
+ },
+ "themes": [
+  "Slavery",
+  "Democracy",
+  "Debate",
+  "Union"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read a debate aloud, taking parts.",
+  "notes": [
+   "Racist language and arguments of the era."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who won the debates?",
+    "What surprised you about Lincoln?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is popular sovereignty?",
+    "What is the Freeport Doctrine?",
+    "How do they view Black Americans?",
+    "Why did Lincoln lose but gain?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you argue fairly?",
+    "How do you teach kids about slavery?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Hold a family debate with timed turns."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Lincoln-Douglas Debates (editions)",
+   "url": "https://openlibrary.org/works/OL72810W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Lincoln-Douglas debates;",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=loc.ark:/13960/t4vh5p93g",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

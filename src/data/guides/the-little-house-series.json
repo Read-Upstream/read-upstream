@@ -1,0 +1,68 @@
+{
+ "slug": "the-little-house-series",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Laura Ingalls Wilder's series tells the story of her pioneer childhood in the 1870s and 1880s, from the Big Woods of Wisconsin to Kansas, Minnesota and the Dakota Territory, with Pa, Ma, Mary, Carrie and later Almanzo Wilder.",
+ "whyNow": "It is a beloved series about family, work and the frontier. A family should also talk about how it treats Native Americans.",
+ "setting": {
+  "place": "Wisconsin, Kansas, Minnesota and Dakota Territory",
+  "time": "The 1870s and 1880s; published 1932 to 1943"
+ },
+ "themes": [
+  "Family",
+  "Pioneers",
+  "Work",
+  "Hardship"
+ ],
+ "kids": {
+  "ages": "Alone from 8; aloud from 6",
+  "short": "6 and up",
+  "mode": "Read aloud and talk about how Native people are portrayed.",
+  "notes": [
+   "Stereotyped portrayal of Native Americans, illness and hardship."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which book was your favorite?",
+    "Would you have liked pioneer life?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do the Ingalls make a home?",
+    "Why does Pa keep moving?",
+    "How does Mary's blindness change things?",
+    "How are Native people shown?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What chores did you have as a child?",
+    "How do you read old books with stereotypes?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make butter or maple candy."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "lincoln-a-photobiography",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Russell Freedman's biography tells Abraham Lincoln's life from his frontier boyhood to his presidency and assassination, using many photographs and prints to show the man and his times.",
+ "whyNow": "It is a clear, honest Newbery-winning biography.",
+ "setting": {
+  "place": "Kentucky, Indiana, Illinois and Washington",
+  "time": "1809 to 1865; published 1987"
+ },
+ "themes": [
+  "Leadership",
+  "Slavery",
+  "War",
+  "Character"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it together and study the photos.",
+  "notes": [
+   "War deaths and an assassination."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which photo stood out?",
+    "What surprised you about Lincoln?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Lincoln educate himself?",
+    "How did his views on slavery change?",
+    "What did the war cost him?",
+    "Why is he remembered?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What makes a great leader?",
+    "How do you teach kids about history?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the Gettysburg Address aloud."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Lincoln: A Photobiography (editions)",
+   "url": "https://openlibrary.org/works/OL85966W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Lincoln: A Photobiography (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6550442",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Lincoln : a photobiography /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015012979434",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1988"
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "llama-llama-red-pajama",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Anna Dewdney's rhyming picture book follows Baby Llama, who is tucked in by Mama and then can't wait for her to come back. He calls, whimpers and finally wails until Mama rushes up and reassures him she's always near.",
+ "whyNow": "It is a cozy bedtime book about missing mom.",
+ "setting": {
+  "place": "A llama's bedroom",
+  "time": "Published 2005"
+ },
+ "themes": [
+  "Bedtime",
+  "Patience",
+  "Love",
+  "Fear"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Read it at bedtime.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Baby Llama feel?",
+    "What did Mama say?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Baby Llama worry?",
+    "What is Mama doing downstairs?",
+    "How does Mama comfort him?",
+    "What helps you fall asleep?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What's your bedtime routine?",
+    "How do you help kids feel safe at night?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make up a bedtime rhyme together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Llama Llama Red Pajama (editions)",
+   "url": "https://openlibrary.org/works/OL15145243W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Llama Llama Red Pajama (facts)",
+   "url": "https://www.wikidata.org/wiki/Q140907152",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "lives",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Plutarch, a Greek writer of the Roman era, wrote the Parallel Lives, biographies pairing famous Greeks and Romans, such as Theseus and Romulus, Alexander and Caesar, and Demosthenes and Cicero. He focused on character, telling revealing stories to show virtue and vice.",
+ "whyNow": "It is an ancient classic that shaped how readers for centuries thought about leadership and character.",
+ "setting": {
+  "place": "Ancient Greece and Rome",
+  "time": "Written around 100 AD"
+ },
+ "themes": [
+  "Character",
+  "Leadership",
+  "Virtue",
+  "History"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Kids can start with a retelling.",
+  "notes": [
+   "Wars, murders and political violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which life interested you most?",
+    "Who was the best leader?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why pair a Greek with a Roman?",
+    "What does Plutarch value?",
+    "Which stories reveal character best?",
+    "How reliable is he?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Whose character do you admire?",
+    "How do you teach kids about virtue?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the life of Alexander together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Lives (editions)",
+   "url": "https://openlibrary.org/works/OL15436853W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Lives (facts)",
+   "url": "https://www.wikidata.org/wiki/Q842337",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Lives. Clough's translation.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.hn3jb8",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

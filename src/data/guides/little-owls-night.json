@@ -1,0 +1,74 @@
+{
+ "slug": "little-owls-night",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Divya Srinivasan's picture book follows Little Owl through the night forest, visiting Hedgehog, Possum, Bat and other nighttime animals. As dawn comes he asks his mother how night ends, and falls asleep as she describes the sunrise.",
+ "whyNow": "It is a gentle, beautiful bedtime book about the night.",
+ "setting": {
+  "place": "A forest at night",
+  "time": "Published 2011"
+ },
+ "themes": [
+  "Night",
+  "Nature",
+  "Bedtime",
+  "Wonder"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Read it at bedtime.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which animal did you like?",
+    "What does morning look like?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who does Little Owl visit?",
+    "Why hasn't he seen the day?",
+    "How does Mama describe dawn?",
+    "Why does he fall asleep?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you love about night?",
+    "What's your bedtime ritual?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Go outside at dusk and listen."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Little Owl's Night (editions)",
+   "url": "https://openlibrary.org/works/OL19363109W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

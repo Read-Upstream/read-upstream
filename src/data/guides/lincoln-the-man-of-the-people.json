@@ -1,0 +1,80 @@
+{
+ "slug": "lincoln-the-man-of-the-people",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Edwin Markham's poem honors Abraham Lincoln as a man shaped by the frontier and the common people. It was read at the dedication of the Lincoln Memorial in 1922.",
+ "whyNow": "It is a short, stirring poem about Lincoln's character.",
+ "setting": {
+  "place": "The American frontier",
+  "time": "Early 1900s"
+ },
+ "themes": [
+  "Leadership",
+  "Democracy",
+  "Character",
+  "Memory"
+ ],
+ "kids": {
+  "ages": "Aloud from 9",
+  "short": "9 and up",
+  "mode": "Read it aloud together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which image of Lincoln stuck with you?",
+    "Why is he 'of the people'?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does nature shape Lincoln in the poem?",
+    "What qualities does Markham praise?",
+    "Why read it at the Memorial?",
+    "How does it compare to the Gettysburg Address?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which leader do you admire?",
+    "How do you teach kids about Lincoln?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit or look at the Lincoln Memorial."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Lincoln, The Man of the People (editions)",
+   "url": "https://openlibrary.org/works/OL1522088W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Lincoln, the man of the people /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uiuo.ark:/13960/t2s46q17n",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
