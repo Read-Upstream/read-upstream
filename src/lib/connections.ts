@@ -58,7 +58,7 @@ export const TOPICS = [
   { id: "meetings", label: "My RSVPs and the meetings I went to", on: true },
   { id: "hosting", label: "Meetings I host", on: true },
   { id: "marathons", label: "Read-a-thons I reply to", on: true },
-  { id: "reviews", label: "My star ratings and reviews", on: false },
+  { id: "reviews", label: "My ratings and reviews", on: false },
   { id: "questions", label: "Discussion questions I write", on: false },
 ] as const;
 export type Topic = (typeof TOPICS)[number]["id"];
@@ -349,7 +349,7 @@ export function meetingShape(c: Chapter, m: Meeting, startTime?: string | null) 
 /** Scopes a member grants a developer app (docs/api.md), and the activity topics each one covers. */
 export const SCOPES = {
   "reading:read": { label: "See your clubs, meetings, RSVPs and the books you've read", topics: ["clubs", "books", "meetings", "hosting", "marathons"] as Topic[] },
-  "reviews:read": { label: "See your star ratings, reviews and discussion questions", topics: ["reviews", "questions"] as Topic[] },
+  "reviews:read": { label: "See your ratings, reviews and discussion questions", topics: ["reviews", "questions"] as Topic[] },
   "reading:write": { label: "RSVP and mark books finished for you", topics: [] as Topic[] },
 } as const;
 export type Scope = keyof typeof SCOPES;

@@ -112,8 +112,6 @@
   --font-serif: var(--font-newsreader), Georgia, serif;
   --font-sans: var(--font-inter), system-ui, sans-serif;
   --text-*: initial;
-  --text-display: clamp(2.6rem, 1.9rem + 3vw, 3.75rem);
-  --text-display--line-height: 1.05;
   --text-title: clamp(2.25rem, 1.95rem + 1.25vw, 3rem);
   --text-title--line-height: 1.1;
   --text-headline: clamp(1.875rem, 1.7rem + 0.75vw, 2.25rem);
@@ -122,8 +120,6 @@
   --text-heading--line-height: 1.25;
   --text-subheading: 1.25rem;
   --text-subheading--line-height: 1.35;
-  --text-lg: 1.125rem;
-  --text-lg--line-height: 1.6;
   --text-base: 1rem;
   --text-base--line-height: 1.6;
   --text-sm: 0.875rem;

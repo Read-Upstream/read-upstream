@@ -13,7 +13,7 @@ import { ReplyForm } from "./ReplyForm";
  */
 function Item({ label, children }: { label: string; children: React.ReactNode }) {
   return (
-    <div className="border-t border-line py-4">
+    <div className="py-4">
       <dt className="eyebrow">{label}</dt>
       <dd className="mt-1 whitespace-pre-line">{children}</dd>
     </div>
@@ -57,7 +57,7 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
           <div className="min-w-0">
             {/* The invite's own cover-and-title card, not a page title row; no eyebrow above it (Jordan, 11 Dec). */}
             <h1 className="text-heading text-on-band @xl:text-headline">{eventTitle(m.title)}{/* token-exempt: the invite card's title, beside its cover in the band */}</h1>
-            <p className="mt-2 text-on-band/90 @xl:text-lg">You&rsquo;re invited by {d.group}{d.audience ? <> · {d.audience}</> : null}</p>
+            <p className="mt-2 text-on-band/90">You&rsquo;re invited by {d.group}{d.audience ? <> · {d.audience}</> : null}</p>
           </div>
         </div>
         <div className="px-6 py-6">

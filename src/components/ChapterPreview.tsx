@@ -17,24 +17,21 @@ const TOP: Callout[] = [
   {
     icon: ListIcon,
     title: "Members propose the next book",
-    body: "Anyone in the club can suggest a book and everyone votes. After each meeting, new switch-up picks from your club's reading mix keep good options coming.",
   },
   {
     icon: CalendarIcon,
     title: "Every meeting on one page",
-    body: "The next book, date and place, with RSVPs and add to calendar in one tap. Nobody has to dig through a group chat.",
   },
   {
     icon: ShareIcon,
     title: "Invite anyone with one link",
-    body: "Members tap Share invite link and send it. A friend sees everything they need and joins in a minute.",
   },
 ];
 
 const OTHER = [
   "Club emails and ready-made templates",
   "Reminders two days before each meeting",
-  "Your shelf: every book, its stars and questions",
+  "Your shelf: every book, its ratings and questions",
   "Share your review on Amazon or Goodreads",
   "Bring your past books from before",
   "Download your club's record any time",

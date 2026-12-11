@@ -30,7 +30,7 @@ export async function ClubBookPage({ c }: { c: ClubBook }) {
         <div className="min-w-0">
           {/* A book page's own cover header, like HeaderModule's; the badges sit under the title, never above it (Jordan, 11 Dec). */}
           <h1 className="text-title">{c.t}{/* token-exempt: book page cover header, matches HeaderModule */}</h1>
-          {c.a && <p className="mt-1 text-lg text-fg-muted">{c.a}</p>}
+          {c.a && <p className="mt-1 text-base text-fg-muted">{c.a}</p>}
           <div className="mt-3 flex flex-wrap items-center gap-2">
             {c.genre && <GenreTag code={c.genre} />}
             <span className="badge">New to the catalog</span>

@@ -7,8 +7,8 @@ export function MarathonIntro({ m }: { m: Marathon }) {
   return (
     <div className="@container">
         <PageTitle crumbs={[{ label: "Read-a-thons", href: "/read-a-thons" }, { label: m.title }]} title={m.title} className="print:hidden">
-          {m.shelf !== "Scripture" && <p className="mt-1 text-lg text-fg-muted">{m.tradition}</p>}
-          <p className="mt-3 max-w-2xl text-lg">{m.about}</p>
+          {m.shelf !== "Scripture" && <p className="mt-1 text-base text-fg-muted">{m.tradition}</p>}
+          <p className="mt-3 max-w-2xl text-base">{m.about}</p>
         </PageTitle>
 
         <dl className="grid max-w-reading grid-cols-2 gap-3 @xl:grid-cols-4 print:hidden">

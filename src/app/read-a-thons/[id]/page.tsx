@@ -40,7 +40,7 @@ export default async function MarathonPage({ params }: PageProps<"/read-a-thons/
       <section className="mt-12 print:hidden" aria-labelledby="setup-h">
         <h2 id="setup-h" className="text-heading">Setup notes</h2>
         <p className="mt-1 max-w-2xl text-fg-muted">A minute from an adult before each of these. {hard.length} chunks are for strong readers.</p>
-        <ul className="mt-4 divide-y divide-line border-y border-line">
+        <ul className="mt-4">
           {notes.map((c) => (
             <li key={c.n} className="py-4">
               <p className="serif text-subheading">
@@ -53,7 +53,7 @@ export default async function MarathonPage({ params }: PageProps<"/read-a-thons/
         </ul>
       </section>
 
-      <footer className="mt-12 max-w-reading border-t border-line pt-4 text-sm text-fg-muted print:hidden">
+      <footer className="mt-12 max-w-reading pt-4 text-sm text-fg-muted print:hidden">
         <p>
           {m.edition} The chunks are open data (CC BY 4.0):{" "}
           <a href={`/read-a-thons/${m.id}.json`} className="link">download them</a> for your own tracker, or{" "}

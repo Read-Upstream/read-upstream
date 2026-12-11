@@ -49,7 +49,7 @@ export function PageTitle({
               {icon}
               <h1 className={`min-w-0 text-title ${titleClassName}`}>{title}</h1>
             </div>
-            {lead && <p className="mt-3 max-w-2xl text-lg">{lead}</p>}
+            {lead && <p className="mt-3 max-w-2xl text-base">{lead}</p>}
             {children}
           </div>
           {action && <div className="flex max-w-full flex-col items-start gap-3 sm:items-end">{action}</div>}

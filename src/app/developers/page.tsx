@@ -28,12 +28,12 @@ const MEMBER = [
   ["GET /me/meetings?when=upcoming", "Their meetings, RSVPs, attendance"],
   ["GET /me/reading", "Books they finished"],
   ["POST /me/meetings/{id}/rsvp", "RSVP for them"],
-  ["POST /me/meetings/{id}/review", "Mark the book finished, with stars"],
+  ["POST /me/meetings/{id}/review", "Mark the book finished, with a rating"],
 ];
 
 function Table({ rows }: { rows: string[][] }) {
   return (
-    <ul className="mt-3 divide-y divide-line">
+    <ul className="mt-3">
       {rows.map(([e, what]) => (
         <li key={e} className="flex flex-wrap items-baseline gap-x-4 py-2">
           <code className="text-sm">{e}</code>
@@ -94,7 +94,7 @@ export default function Developers() {
           </li>
         </ol>
         <h3 className="serif mt-6 text-subheading">Scopes</h3>
-        <ul className="mt-2 divide-y divide-line">
+        <ul className="mt-2">
           {Object.entries(SCOPES).map(([k, v]) => (
             <li key={k} className="flex flex-wrap items-baseline gap-x-4 py-2">
               <code className="text-sm">{k}</code>

@@ -135,7 +135,7 @@ export function RecordClient({
             <Stars value={r.avg_stars} /> <span className="text-sm text-fg-muted">average among those who finished</span>
           </p>
         ) : (
-          <p className="mt-1 text-sm text-fg-muted">The average shows once at least 3 people have finished. Add your stars under &ldquo;Your take on the book&rdquo;.</p>
+          <p className="mt-1 text-sm text-fg-muted">The average shows once at least 3 people have finished. Add your rating under &ldquo;Your take on the book&rdquo;.</p>
         )}
       </div>
 
@@ -210,7 +210,7 @@ export function RecordClient({
           <SaveNote s={saveStates.books_mentioned} />
         </div>
 
-        <fieldset className="space-y-3 border-t border-line pt-5">
+        <fieldset className="space-y-3 pt-5">
           <legend className="sr-only">Next meeting</legend>
           <h3 className="text-subheading">Next book and date</h3>
           <div>

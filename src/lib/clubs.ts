@@ -124,38 +124,38 @@ export const CRITERIA_SUGGESTIONS: Record<Audience, string[]> = {
 
 export const FORMAT_DEFAULTS: Record<Audience, string[]> = {
   adults: [
-    "Each person in turn rates the book, 1 to 5 whole stars, and makes their points while the others chime in",
+    "Each person in turn rates the book from 1 to 5 and makes their points while the others chime in",
     "Go round until everyone is done",
     "Together, pick the next book and date. No vote needed",
     "Fill in the record on our phones before we leave",
   ],
   parents: [
-    "Each of us in turn rates the book, 1 to 5 whole stars, and makes our points while the others chime in",
+    "Each of us in turn rates the book from 1 to 5 and makes our points while the others chime in",
     "Go round until everyone is done",
     "Together we pick the next book and date, no vote",
     "Fill in the record before we sign off",
   ],
   dads: [
-    "Each of us in turn rates the book, 1 to 5 whole stars, and makes his own points while the others chime in",
+    "Each of us in turn rates the book from 1 to 5 and makes his own points while the others chime in",
     "Go round until everyone is done",
     "Together we pick the next book and date, no vote",
     "Fill in the record before we leave",
   ],
   moms: [
-    "Each of us in turn rates the book, 1 to 5 whole stars, and makes her own points while the others chime in",
+    "Each of us in turn rates the book from 1 to 5 and makes her own points while the others chime in",
     "Go round until everyone is done",
     "Together we pick the next book and date, no vote",
     "Fill in the record before we leave",
   ],
   kids: [
     "Snack first, then sit in a circle",
-    "Each kid in turn gives the book 1 to 5 stars and says one favorite part",
+    "Each kid in turn rates the book from 1 to 5 and says one favorite part",
     "The parent host asks two or three questions about the story",
     "Together, pick the next book and date",
     "A parent fills in the record before everyone leaves",
   ],
   family: [
-    "Each person, kids first, gives the book 1 to 5 stars and says one thing they noticed",
+    "Each person, kids first, rates the book from 1 to 5 and says one thing they noticed",
     "Grown-ups ask one question each, kids answer first",
     "Together, pick the next book and date",
     "Fill in the record before everyone leaves",

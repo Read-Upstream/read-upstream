@@ -154,7 +154,7 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
         </button>
         {!existing && audience && (online || town.trim().length > 1) && (
           <p className="text-fg-muted">
-            We&rsquo;ll call it <span className="serif text-lg text-fg">{suggestName(audience, town, online)}</span>. You can
+            We&rsquo;ll call it <span className="serif text-subheading text-fg">{suggestName(audience, town, online)}</span>. You can
             rename it next.
           </p>
         )}

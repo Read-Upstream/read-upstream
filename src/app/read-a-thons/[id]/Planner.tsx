@@ -117,7 +117,7 @@ export function Planner({ m }: { m: Marathon }) {
           <p className="mb-2 text-sm text-fg-muted">Meals and activities. Snacks stay out all day.</p>
           <ul className="space-y-2">
             {plan.breaks.map((b, i) => (
-              <li key={i} className="grid grid-cols-[1fr_auto] gap-2 border-b border-line pb-2 @xl:grid-cols-[10rem_1fr_6rem_auto] @xl:border-0 @xl:pb-0">
+              <li key={i} className="grid grid-cols-[1fr_auto] gap-2 pb-2 @xl:grid-cols-[10rem_1fr_6rem_auto] @xl:pb-0">
                 <input aria-label="Break name" className="field col-span-2 @xl:col-span-1" value={b.label} onChange={(e) => setBreak(i, "label", e.target.value)} />
                 <select aria-label="After chunk" className="field col-span-2 @xl:col-span-1" value={b.after} onChange={(e) => setBreak(i, "after", e.target.value)}>
                   {m.chunks.map((c) => (

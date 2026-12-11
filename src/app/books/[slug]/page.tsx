@@ -105,7 +105,7 @@ export default async function BookPage({ params }: PageProps<"/books/[slug]">) {
               <span className="ml-2 font-normal text-fg-muted">{more.length} more {more.length === 1 ? "section" : "sections"}</span>
             </span>
           </summary>
-          <div className="border-t border-line">
+          <div>
             {hidden.map((s) => (
               <section key={s.id} className="mt-8" aria-label={s.title}>
                 <h2 className="eyebrow">{s.title}</h2>

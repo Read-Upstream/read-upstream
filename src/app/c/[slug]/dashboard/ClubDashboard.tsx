@@ -140,7 +140,7 @@ function MeetingHistory({ d, slug, idp, preview }: { d: Dashboard; slug: string;
               <th scope="col" className="py-2 pl-2 font-semibold">Questions</th>
             </tr>
           </thead>
-          <tbody className="divide-y divide-line">
+          <tbody>
             {d.history.map((m) => (
               <tr key={m.number}>
                 <td className="py-2 pr-3">
@@ -251,7 +251,7 @@ function Attendance({ d, idp }: { d: Dashboard; idp: string }) {
           <li className="flex items-center gap-1.5"><span aria-hidden="true" className="inline-block h-0.5 w-4 bg-fg" />6-meeting average</li>
         </ul>
       </div>
-      <div className="relative mt-4 h-44 border-b border-line-strong">
+      <div /* token-exempt: the chart's baseline, not a divider */ className="relative mt-4 h-44 border-b border-line-strong">
         <div className="absolute inset-0 flex items-end gap-0.5">
           {d.chart.map((x) => (
             <div key={x.number} className="group relative flex h-full flex-1 items-end" title={`${formatDate(x.date, { weekday: false })}: ${x.count} came${x.title ? ` · ${x.title}` : ""}`}>
@@ -348,7 +348,7 @@ function Landed({ d, slug, idp, preview }: { d: Dashboard; slug: string; idp: st
       {d.topRated.length ? (
         <>
           <p className="eyebrow mt-4">Highest rated</p>
-          <ul className="mt-1 divide-y divide-line">
+          <ul className="mt-1">
             {d.topRated.map((b) => (
               <li key={b.number} className="flex items-center justify-between gap-3 py-2">
                 <L preview={preview} href={`/c/${slug}/m/${b.number}`} className="min-w-0 truncate no-underline hover:underline">{b.title}</L>
@@ -366,7 +366,7 @@ function Landed({ d, slug, idp, preview }: { d: Dashboard; slug: string; idp: st
       {d.leastFinished.length > 0 && (
         <>
           <p className="eyebrow mt-5">Fewest finished</p>
-          <ul className="mt-1 divide-y divide-line">
+          <ul className="mt-1">
             {d.leastFinished.map((b) => (
               <li key={b.number} className="flex items-center justify-between gap-3 py-2">
                 <L preview={preview} href={`/c/${slug}/m/${b.number}`} className="min-w-0 truncate no-underline hover:underline">{b.title}</L>
@@ -400,7 +400,7 @@ function Members({ d, idp }: { d: Dashboard; idp: string }) {
                 {tracked && <th scope="col" className="py-2 pl-2 font-semibold">Last came</th>}
               </tr>
             </thead>
-            <tbody className="divide-y divide-line">
+            <tbody>
               {d.members.map((m) => (
                 <tr key={m.id}>
                   <td className="py-2 pr-3">
@@ -434,7 +434,7 @@ function Picking({ d, organize, idp, preview }: { d: Dashboard; organize: string
   return (
     <section aria-labelledby={`picking${idp}`} className="card p-5">
       <h2 id={`picking${idp}`} className="text-heading">Picking the next book</h2>
-      <dl className="mt-2 divide-y divide-line text-sm">
+      <dl className="mt-2 text-sm">
         <Row k="How you pick" v={PICKING[p.mode]} />
         <Row k="Open proposals" v={p.open ? `${p.open} from ${plural(p.proposers, "member")}` : "None"} />
         {p.mode === "vote" && <Row k="Members who've voted" v={`${p.voters} of ${d.growth.total}`} />}
@@ -452,7 +452,7 @@ function Growth({ d, idp }: { d: Dashboard; idp: string }) {
   return (
     <section aria-labelledby={`growth${idp}`} className="card p-5">
       <h2 id={`growth${idp}`} className="text-heading">Growth</h2>
-      <dl className="mt-2 divide-y divide-line text-sm">
+      <dl className="mt-2 text-sm">
         <Row k="Members" v={String(g.total)} />
         <Row k="Joined in the last year" v={String(g.newThisYear)} />
         {g.cameBack != null && <Row k="New members who came back" v={`${g.cameBack} of ${g.newcomers}`} />}

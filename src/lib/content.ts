@@ -20,14 +20,14 @@ export const STEPS = [
 ];
 
 export const FORMAT = [
-  { title: "Rate it and say your piece", body: "Each person in turn rates the book, 1 to 5 whole stars, and makes their points while the others chime in." },
+  { title: "Rate it and say your piece", body: "Each person in turn rates the book from 1 to 5 and makes their points while the others chime in." },
   { title: "Go round the circle", body: "Keep going round until everyone is done." },
   { title: "Pick the next book together", body: "Choose the next book and date as a group. No vote needed." },
-  { title: "Fill in the record", body: "Two minutes on your phones before you leave. No names, ever." },
+  { title: "Fill in the record", body: "Two minutes on your phones before you leave. No publicly shared full names, ever." },
 ];
 
 export const RECORD_FIELDS = [
-  "Finished it or not, and a 1 to 5 star rating (each phone, anonymously)",
+  "Finished it or not, and a rating from 1 to 5 (each phone, anonymously)",
   "The two to five questions the book raised",
   "One line on who should read it",
   "Any other books that came up",

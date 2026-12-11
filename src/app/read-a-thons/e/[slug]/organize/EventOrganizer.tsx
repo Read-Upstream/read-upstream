@@ -253,7 +253,7 @@ export function EventOrganizer({
       <section className="mt-10" aria-labelledby="replies-h">
         <h2 id="replies-h" className="text-heading">Replies</h2>
         {ev.responses.length === 0 && <p className="mt-2 text-fg-muted">No replies yet. Share the invite to get started.</p>}
-        <ul className="mt-3 divide-y divide-line border-y border-line">
+        <ul className="mt-3">
           {ev.responses.map((r) => (
             <li key={r.id} className="py-4">
               <div className="flex flex-wrap items-baseline justify-between gap-2">
@@ -299,7 +299,7 @@ export function EventOrganizer({
         </ul>
       </section>
 
-      <section className="mt-12 border-t border-line pt-6" aria-labelledby="delete-h">
+      <section className="mt-12 pt-6" aria-labelledby="delete-h">
         <h2 id="delete-h" className="text-subheading">Delete this read-a-thon</h2>
         {confirmDelete ? (
           <div className="mt-2" role="alert">

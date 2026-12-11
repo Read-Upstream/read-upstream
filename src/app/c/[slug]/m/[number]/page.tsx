@@ -228,7 +228,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
         </section>
       )}
 
-      <nav className="mt-10 flex justify-between gap-4 border-t border-line pt-4 text-sm" aria-label="Other meetings">
+      <nav className="mt-10 flex justify-between gap-4 pt-4 text-sm" aria-label="Other meetings">
         {prev ? (
           <Link href={`/c/${c.slug}/m/${prev.number}`} className="link">
             ‹ No. {prev.number}

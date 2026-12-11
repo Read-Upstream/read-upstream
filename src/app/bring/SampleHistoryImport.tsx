@@ -26,7 +26,7 @@ export function SampleHistoryImport() {
         </div>
         <div>
           <p className="eyebrow">2. Check your {rows.length} books</p>
-          <ol className="mt-1 divide-y divide-line">
+          <ol className="mt-1">
             {rows.map((r) => (
               <li key={r.title} className="flex items-center gap-3 py-2">
                 <input type="checkbox" checked readOnly tabIndex={-1} aria-label={`Add ${r.title}`} className="check pointer-events-none" />

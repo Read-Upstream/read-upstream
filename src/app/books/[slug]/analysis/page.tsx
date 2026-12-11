@@ -68,7 +68,7 @@ export default async function AnalysisPage({ params }: PageProps<"/books/[slug]/
         title="In-depth analysis"
         titleClassName="serif"
       >
-          <p className="mt-1 text-lg">
+          <p className="mt-1 text-base">
             <Link href={bookHref(b)} className="link">{b.t}</Link> · {b.a}
             {b.y !== null && <span className="text-fg-muted"> · {yearLabel(b.y)}</span>}
           </p>
@@ -209,7 +209,7 @@ function ChapterTable({ chapters }: { chapters: NonNullable<NonNullable<Awaited<
     <div className="overflow-x-auto">
       <table className="w-full min-w-[32rem] text-sm">
         <thead>
-          <tr className="border-b border-line text-left text-fg-muted">
+          <tr className="text-left text-fg-muted">
             <th className="py-2 pr-3 font-semibold">Chapter</th>
             <th className="py-2 pr-3 font-semibold">Length</th>
             <th className="py-2 pr-3 text-right font-semibold">Words</th>
@@ -218,7 +218,7 @@ function ChapterTable({ chapters }: { chapters: NonNullable<NonNullable<Awaited<
         </thead>
         <tbody>
           {chapters.map((c) => (
-            <tr key={c.n} className="border-b border-line">
+            <tr key={c.n}>
               <td className="py-1.5 pr-3">
                 <span className="tabular-nums text-fg-muted">{c.n}.</span> {c.title ?? c.label}
               </td>

@@ -12,7 +12,7 @@ export function ReadingSchedule({ days, tf, headingLevel = "p" }: { days: DayRes
     <div className={`grid gap-6 ${days.length > 1 ? "@4xl:grid-cols-2" : ""} print:block`}>
       {days.map((d, i) => (
         <div key={i} className="card overflow-hidden print:mb-6 print:break-inside-avoid print:border-fg">
-          <Head className="band px-4 py-2 font-sans text-base font-semibold print:text-lg">
+          <Head className="band px-4 py-2 font-sans text-base font-semibold print:text-subheading">
             {d.label} · {fmtTime(d.start, tf)} to {fmtTime(d.end, tf)}
           </Head>
           <table className="w-full text-left">
@@ -25,17 +25,17 @@ export function ReadingSchedule({ days, tf, headingLevel = "p" }: { days: DayRes
             <tbody>
               {d.rows.map((r, j) =>
                 r.kind === "chunk" ? (
-                  <tr key={j} className={`border-t border-line ${r.done ? "text-fg-muted line-through" : ""}`}>
-                    <td className="w-32 px-4 py-2 align-top font-semibold whitespace-nowrap tabular-nums print:text-lg">
+                  <tr key={j} className={r.done ? "text-fg-muted line-through" : undefined}>
+                    <td className="w-32 px-4 py-2 align-top font-semibold whitespace-nowrap tabular-nums print:text-subheading">
                       {r.done ? "Done" : fmtTime(r.end, tf)}
                     </td>
-                    <td className="py-2 pr-4 print:text-lg">
-                      <span className="serif text-lg print:text-subheading">{r.chunk.label}</span>
+                    <td className="py-2 pr-4 print:text-subheading">
+                      <span className="serif text-subheading">{r.chunk.label}</span>
                       {r.chunk.difficulty >= HARD && <span className="ml-2 badge">Strong readers</span>}
                     </td>
                   </tr>
                 ) : (
-                  <tr key={j} className="border-t border-line bg-page/70">
+                  <tr key={j} className="bg-page/70">
                     <td className="px-4 py-2 align-top text-sm whitespace-nowrap tabular-nums text-fg-muted">
                       {fmtRange(r.start, r.end, tf)}
                     </td>

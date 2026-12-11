@@ -75,12 +75,12 @@ export async function RecordDemo({ chapter, aside }: { chapter?: ChapterWithMeet
             <h2 className="text-subheading">What members thought</h2>
             <ul className="mt-4 space-y-4">
               {takes.map((t, i) => (
-                <li key={i} className={i ? "border-t border-line pt-4" : ""}>
+                <li key={i} className={i ? "pt-4" : ""}>
                   <p className="flex flex-wrap items-center gap-2 text-sm font-semibold">
                     {t.by}
                     <Stars value={t.stars} size={14} />
                   </p>
-                  <p className="serif mt-1 text-lg leading-snug">{t.text}</p>
+                  <p className="serif mt-1 text-subheading leading-snug">{t.text}</p>
                 </li>
               ))}
             </ul>

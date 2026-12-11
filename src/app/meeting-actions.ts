@@ -186,7 +186,7 @@ export async function saveReview(
   if (a.m.date > todayISO()) return fail("Reviews open on the day of the meeting.");
   const finished = Boolean(input.finished);
   const stars = finished && input.stars ? Math.max(1, Math.min(5, Math.round(Number(input.stars)))) : null;
-  if (finished && !stars) return fail("Choose 1 to 5 stars.");
+  if (finished && !stars) return fail("Choose a rating from 1 to 5.");
   const review = String(input.review ?? "").trim().slice(0, 600) || null;
   const shown: Shown = input.shown === "name" || input.shown === "anonymous" ? input.shown : "members";
   await setReview(a.m.id, a.me.id, { finished, stars, review, shown });

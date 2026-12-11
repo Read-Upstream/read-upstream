@@ -33,7 +33,7 @@ export default function CoverCreditsPage() {
       {rows.length === 0 ? (
         <p className="mt-8 text-fg-muted">None yet.</p>
       ) : (
-        <ul className="mt-8 divide-y divide-line border-y border-line">
+        <ul className="mt-8">
           {rows.map(({ key, c, title, href }) => (
             <li key={key} className="flex gap-4 py-4">
               <Cover src={c.u} title={title} credit={c.cr} className="w-14" />

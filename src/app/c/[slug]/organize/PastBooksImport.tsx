@@ -136,7 +136,7 @@ export function PastBooksImport({ auth, view, setView }: { auth: Auth; view: Org
               shouldn&rsquo;t be there.
             </p>
           </div>
-          <ol className="divide-y divide-line">
+          <ol>
             {rows.map((r, i) => {
               const bad = r.keep && (!r.month || !r.year || isFuture(r));
               return (

@@ -114,19 +114,16 @@ const REFLECT: Callout[] = [
   {
     icon: RecordIcon,
     title: "A record of every meeting",
-    body: "Your club's whole history in one place, including books you read before joining Read Upstream: stars, the questions each book raised, and who should read it. Filled in on your phones in two minutes. No names, ever.",
   },
   {
     icon: ShelfIcon,
     title: "A deep look at every listed book",
-    body: "Each book on our lists has its own page: which trusted lists recommend it, what clubs thought, reading time and level, and discussion questions where we have them.",
     href: "/books",
     cta: "Browse the books",
   },
   {
     icon: PinIcon,
     title: "Inspiration from other clubs",
-    body: "See what other clubs are reading and how they rated it, so your next pick comes from people like you.",
     href: "/clubs",
     cta: "See what clubs are reading",
   },
@@ -154,7 +151,7 @@ function Tool({
   children: ReactNode;
 }) {
   return (
-    <li className="border-t border-line py-10 first:border-t-0">
+    <li className="py-10">
       <div className="flex items-start gap-4">
         <div className="relative shrink-0">
           {icon}
@@ -182,7 +179,7 @@ function StepCards({ label, items, icons }: { label: string; items: { title: str
   return (
     <div>
       <h4 className="label text-base">{label}</h4>
-      <ol className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <ol className="mt-3 grid gap-4 sm:grid-cols-2">
         {items.map((it, i) => {
           const I = icons[i];
           return (
@@ -192,7 +189,7 @@ function StepCards({ label, items, icons }: { label: string; items: { title: str
                 <span className="serif text-headline leading-none text-accent-text" aria-hidden="true">{i + 1}</span>
               </div>
               <p className="serif mt-3 text-subheading leading-tight">{it.title}</p>
-              <p className="mt-1.5 text-[0.95rem]">{it.body}</p>
+              <p className="mt-1.5">{it.body}</p>
             </li>
           );
         })}
@@ -325,9 +322,7 @@ function BookRow({ label, by, books, center, note }: { label: string; by?: strin
   );
 }
 
-const countWord = (n: number) => ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"][n] ?? String(n);
 
-const listAnd = (xs: string[]) => (xs.length < 3 ? xs.join(" and ") : `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}`);
 
 /** "Fri, Jan 1 to Sat, Jan 2, 2027" or "Sun, Dec 20, 2026". */
 function marathonDates(start: string, days: number) {
@@ -357,10 +352,7 @@ function clubStats(clubs: HomeClub[]) {
   const books = clubs.reduce((n, c) => n + c.meetings.filter((m) => m.date < today && m.book_title).length, 0);
   const placeOf = (c: HomeClub) => (c.online ? "Virtual" : c.town ?? "");
   const all = [...started, ...upcoming];
-  const towns = [...new Set(all.filter((x) => !x.c.online).map((x) => x.c.town ?? "").filter(Boolean))];
-  const online = all.filter((x) => x.c.online).length;
-  const where = online ? (towns.length ? `${listAnd(towns)}, plus ${countWord(online)} virtual` : `${countWord(online)} virtual`) : listAnd(towns);
-  return { started, upcoming, all, books, where, first: started[0] ?? null, placeOf };
+  return { started, upcoming, all, books, first: started[0] ?? null, placeOf };
 }
 
 
@@ -401,7 +393,7 @@ export default async function Home() {
       <section className="relative">
         <HeroCurrent />
         <div className="page relative z-10 pb-44 pt-12 sm:pb-24 sm:pt-20">
-          <h1 className="max-w-2xl text-display">Screen addiction is a powerful current.{/* token-exempt: the homepage hero, not a page title row */}</h1>
+          <h1 className="max-w-2xl text-title">Screen addiction is a powerful current.{/* token-exempt: the homepage hero, not a page title row */}</h1>
           <p className="serif mt-4 max-w-xl text-heading leading-snug sm:text-headline lg:max-w-none lg:whitespace-nowrap">
             Start a book club that swims against it.
           </p>
@@ -414,18 +406,13 @@ export default async function Home() {
         </div>
       </section>
 
-      {stats.first && <section className="border-y border-line bg-surface/70" aria-label="Read Upstream clubs so far">
+      {stats.first && <section className="bg-surface/70" aria-label="Read Upstream clubs so far">
         <div className="page grid gap-6 py-8 sm:grid-cols-3">
           <div>
             <p className="serif text-headline leading-none">
               {stats.all.length} {stats.all.length === 1 ? "club" : "clubs"} so far
             </p>
             <p className="mt-2 text-sm text-fg-muted">
-              {stats.where.replace(/^./, (x) => x.toUpperCase())}.{" "}
-              {stats.upcoming.length > 0 &&
-                (stats.upcoming.length === 1
-                  ? `One starts in ${monthLabel(stats.upcoming[0].start!)}. `
-                  : `${countWord(stats.upcoming.length).replace(/^./, (x) => x.toUpperCase())} start soon. `)}
               <Link href="/clubs" className="underline underline-offset-2">See the book club network</Link>.
             </p>
           </div>
@@ -436,8 +423,7 @@ export default async function Home() {
           <div>
             <p className="serif text-headline leading-none">Since {stats.first.start!.slice(0, 4)}</p>
             <p className="mt-2 text-sm text-fg-muted">
-              The longest-standing book club on Read Upstream is {stats.first.c.name}
-              {stats.first.c.online ? ", virtual" : stats.first.c.town ? ` in ${stats.first.c.town}` : ""}.
+              when the first book club on Read Upstream was founded.
             </p>
           </div>
         </div>
@@ -546,7 +532,7 @@ export default async function Home() {
             ))}
           </ul>
           {/* From the About page, folded in here (Jordan, 11 Dec). */}
-          <p className="mt-10 max-w-2xl text-lg">
+          <p className="mt-10 max-w-2xl text-base">
             All it takes is a place, a date, and a few people who want to read. Each book club names itself for its own community
             and sets its own book criteria.
           </p>
@@ -557,7 +543,7 @@ export default async function Home() {
       <section className="page pb-4 pt-14">
         <p className="eyebrow">Our mission</p>
         <h2 id="tools" className="serif mt-2 max-w-reading text-title">Every tool a book club needs, free and open forever.</h2>
-        <p className="mt-4 max-w-2xl text-lg">
+        <p className="mt-4 max-w-2xl text-base">
           Good books, a simple format, and a record of what you read together, with no ads, no affiliate links and nothing to
           sell. Read Upstream is open source: anyone can read its code and use its book data, and{" "}
           <Link href="/developers" className="link">developers can build on it</Link>.{" "}
@@ -582,7 +568,7 @@ export default async function Home() {
               <div className="mt-8 grid gap-10 md:grid-cols-[2fr_1fr]">
                 <div>
                   <h3 className="serif text-subheading">Read Upstream book clubs</h3>
-                  <ul className="mt-2 divide-y divide-line border-y border-line">
+                  <ul className="mt-2">
                     {shownClubs.map(({ c, start }) => {
                       const upcoming = stats.upcoming.some((u) => u.c === c);
                       const focus = topGenres([...c.meetings].reverse().map((m) => m.book_title));
@@ -592,7 +578,7 @@ export default async function Home() {
                         <li key={c.slug} className={`flex items-center gap-3 py-3 ${ROW_H}`}>
                           <AudienceIcon audience={c.audience} size={32} />
                           <div className="min-w-0 flex-1">
-                            <Link href={`/c/${c.slug}`} className="serif text-lg leading-tight hover:underline">{c.name}</Link>
+                            <Link href={`/c/${c.slug}`} className="serif text-subheading leading-tight hover:underline">{c.name}</Link>
                             <p className="text-sm text-fg-muted">{AUDIENCE_LABEL[c.audience]} · {where} · {when}</p>
                             <GenreTags codes={focus} label="Mostly reads:" className="mt-1" />
                           </div>
@@ -622,13 +608,13 @@ export default async function Home() {
                 <div>
                   <h3 className="serif text-subheading">Upcoming read-a-thons</h3>
                   {shownMarathons.length > 0 ? (
-                    <ul className="mt-2 divide-y divide-line border-y border-line">
+                    <ul className="mt-2">
                       {shownMarathons.map((m, i) => (
                         <li key={m.slug ?? `${m.marathonId}-${i}`} className={`flex flex-col justify-center py-3 ${ROW_H}`}>
                           {m.slug ? (
-                            <Link href={`/read-a-thons/e/${m.slug}`} className="serif text-lg leading-tight hover:underline">{m.title}</Link>
+                            <Link href={`/read-a-thons/e/${m.slug}`} className="serif text-subheading leading-tight hover:underline">{m.title}</Link>
                           ) : (
-                            <span className="serif text-lg leading-tight">{m.title}</span>
+                            <span className="serif text-subheading leading-tight">{m.title}</span>
                           )}
                           <p className="text-sm text-fg-muted">{m.group} · {m.town}</p>
                           <p className="text-sm text-fg-muted">{m.datePending ? pendingLabel(m.dateOptions, m.days) : m.monthOnly ? dateLabel(m.startDate, 1, true) : marathonDates(m.startDate, m.days)}</p>
@@ -636,7 +622,7 @@ export default async function Home() {
                       ))}
                     </ul>
                   ) : (
-                    <p className={`mt-2 flex items-center border-y border-line py-3 text-sm text-fg-muted ${ROW_H}`}>None scheduled yet.</p>
+                    <p className={`mt-2 flex items-center py-3 text-sm text-fg-muted ${ROW_H}`}>None scheduled yet.</p>
                   )}
                   <Link href="/read-a-thons" className={`btn-secondary btn-sm whitespace-nowrap ${BTN_GAP}`}>
                     {marathons.length > shownMarathons.length ? `See all ${marathons.length} read-a-thons` : "Plan a read-a-thon"}
@@ -669,15 +655,15 @@ export default async function Home() {
             </div>
             <div className="mt-8 max-w-reading">
               <p className="label">Some of the {lists.length} lists so far</p>
-              <ul className="mt-2 divide-y divide-line border-y border-line">
+              <ul className="mt-2">
                 {noteworthy.map((l) => (
                   <li key={l.id} className="flex flex-col gap-0.5 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
                     {l.url ? (
-                      <a href={l.url} className="serif text-lg leading-snug underline decoration-line underline-offset-4 hover:decoration-fg">
+                      <a href={l.url} className="serif text-subheading leading-snug underline decoration-line underline-offset-4 hover:decoration-fg">
                         {l.name}
                       </a>
                     ) : (
-                      <span className="serif text-lg leading-snug">{l.name}</span>
+                      <span className="serif text-subheading leading-snug">{l.name}</span>
                     )}
                     <span className="shrink-0 text-sm text-fg-muted">{l.by}</span>
                   </li>
@@ -717,7 +703,7 @@ export default async function Home() {
             />
             <details className="disclosure mt-6 max-w-reading">
               <summary>Read the steps instead</summary>
-              <div className="space-y-8 border-t border-line pt-6">
+              <div className="space-y-8 pt-6">
                 <StepCards label="Starting a book club" items={STEPS} icons={STEP_ICONS} />
                 <StepCards label="How a meeting runs" items={FORMAT} icons={FORMAT_ICONS} />
               </div>
@@ -744,12 +730,12 @@ export default async function Home() {
 
       {/* The last band is white (surface), alternating with the cream tools above and the ink footer below (Jordan, 11 Dec).
           -mb-12 cancels the footer's top margin here, so the band meets the footer with no gap. */}
-      <section className="relative mt-6 -mb-12 overflow-hidden border-t border-line bg-surface py-16" aria-labelledby="marathons-h">
+      <section className="relative mt-6 -mb-12 overflow-hidden bg-surface py-16" aria-labelledby="marathons-h">
         <div className="page relative z-10">
           <p className="eyebrow">Also free</p>
           <h2 id="marathons-h" className="mt-2 max-w-2xl text-title">Read a whole book aloud, together</h2>
-          <p className="mt-4 max-w-xl text-lg">
-            A group reads one book aloud, one voice at a time, cover to cover in a day or a weekend. We handle the schedule and
+          <p className="mt-4 max-w-xl text-base">
+            A group reads one book aloud cover to cover in a day or a weekend. We handle the schedule and
             invites.
           </p>
           <Link href="/read-a-thons" className="btn-secondary mt-8">

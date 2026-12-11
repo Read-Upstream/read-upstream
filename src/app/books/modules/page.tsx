@@ -131,7 +131,7 @@ export default async function ModulesPage() {
                 {(rank as string[]).map((id, i) => (
                   <li key={id} className={i < FEATURED ? "" : "text-fg-muted"}>
                     <span className="inline-block w-6 tabular-nums">{i + 1}</span><a href={`#${id}`} className="link">{id}</a> {name(id)}
-                    {i === FEATURED - 1 && <span className="mt-2 block border-t border-dashed border-line-strong pt-1 text-xs text-fg-muted">Below this line: in the closed panel, if the twelve above all apply</span>}
+                    {i === FEATURED - 1 && <span className="mt-3 block text-xs text-fg-muted">Below here: in the closed panel, if the twelve above all apply</span>}
                   </li>
                 ))}
               </ol>
@@ -147,7 +147,7 @@ export default async function ModulesPage() {
         <div className="mt-5 overflow-x-auto">
           <table className="w-full text-sm">
             <thead>
-              <tr className="border-b border-line text-left text-fg-muted">
+              <tr className="text-left text-fg-muted">
                 <th className="py-2 pr-4 font-semibold">Kind</th>
                 <th className="py-2 pr-4 text-right font-semibold">Books</th>
                 <th className="py-2 pr-4 font-semibold">Live modules most of them get</th>
@@ -161,7 +161,7 @@ export default async function ModulesPage() {
                 // modules that most books of this kind get
                 const gets = live.filter((m) => m.applies && members.filter((b) => m.applies!(b)).length * 2 > members.length).map((m) => m.id);
                 return (
-                  <tr key={k.name} className="border-b border-line align-top">
+                  <tr key={k.name} className="align-top">
                     <td className="py-2 pr-4 font-semibold">{k.name}</td>
                     <td className="py-2 pr-4 text-right tabular-nums">{members.length.toLocaleString()}</td>
                     <td className="py-2 pr-4">{gets.length} of {live.length}: {gets.join(" ")}</td>
@@ -186,7 +186,7 @@ export default async function ModulesPage() {
                 const exSlug = m.example ?? EXAMPLE_FALLBACK[m.id];
                 const ctx = exSlug ? ctxs.get(exSlug) : undefined;
                 return (
-                  <article key={m.id} id={m.id} className="scroll-mt-20 border-t border-line pt-6">
+                  <article key={m.id} id={m.id} className="scroll-mt-20 pt-6">
                     <div className="grid gap-4 md:grid-cols-[1fr_2fr]">
                       <div>
                         <p className="flex items-center gap-2">
@@ -244,7 +244,7 @@ export default async function ModulesPage() {
       <section id="process" className="mt-16 scroll-mt-20" aria-labelledby="process-h">
         <h2 id="process-h" className="text-headline">Filling out every page</h2>
         <p className="mt-2 max-w-2xl text-fg-muted">A repeatable loop. Each step ships as its own pull request, so pages improve batch by batch.</p>
-        <ol className="mt-6 divide-y divide-line border-y border-line">
+        <ol className="mt-6">
           {PROCESS.map((p, i) => (
             <li key={p.title} className="grid gap-2 py-4 sm:grid-cols-[2.5rem_14rem_1fr]">
               <span className="serif text-heading text-accent-text">{i + 1}</span>

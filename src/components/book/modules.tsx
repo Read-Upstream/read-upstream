@@ -17,6 +17,7 @@ import { LAND_PATH } from "@/data/world-land";
 import { BOOKS, bookHref, readWithKids, coverFor, LIST_COUNT_HISTOGRAM, LIST_SHORT, LISTS, yearLabel } from "@/lib/books";
 import { difficultyRows, REVIEWS_ON_BOOK_PAGE, type BookContext, type CopyKind } from "@/lib/book-page";
 import { ReviewList } from "@/components/book/BookReviews";
+import { readLabel } from "@/lib/history";
 import { SITE } from "@/lib/site";
 import { foundationTopic, summaryFor } from "@/lib/book-summaries";
 import { ProposeButton } from "@/components/book/ProposeButton";
@@ -71,7 +72,7 @@ export function HeaderModule({ ctx, titleAs = "h1" }: ModuleProps & { titleAs?: 
         {/* The book page's cover header (not PageTitle: the cover and summary sit beside it). Badges go under the
             title, never above it like an eyebrow (Jordan, 11 Dec). */}
         <Title className="serif text-title">{b.t}</Title>
-        <p className="mt-1 text-lg">
+        <p className="mt-1 text-base">
           {b.a}
           {b.y !== null && <span className="text-fg-muted"> · {yearLabel(b.y)}</span>}
         </p>
@@ -84,7 +85,7 @@ export function HeaderModule({ ctx, titleAs = "h1" }: ModuleProps & { titleAs?: 
           </div>
         )}
         {summary ? (
-          <p className="mt-4 max-w-2xl text-lg">{summary}</p>
+          <p className="mt-4 max-w-2xl text-base">{summary}</p>
         ) : (
           <p className="mt-4 max-w-2xl text-fg-muted">We haven&rsquo;t written a summary of this book yet.</p>
         )}
@@ -156,7 +157,7 @@ export function WhyModule({ ctx }: ModuleProps) {
   if (!g) return null;
   return (
     <>
-      <p className="max-w-2xl text-lg">{g.whyNow}</p>
+      <p className="max-w-2xl text-base">{g.whyNow}</p>
       <ShelvesModule ctx={ctx} />
     </>
   );
@@ -323,7 +324,7 @@ export function FitModule({ ctx }: ModuleProps) {
   return (
     <div>
     <Heading>The facts</Heading>
-    <dl className="mt-3 divide-y divide-line border-y border-line">
+    <dl className="mt-3">
       {rows.filter(([, v]) => v).map(([k, v]) => (
         <div key={k} className="grid gap-1 py-3 sm:grid-cols-[9rem_1fr]">
           <dt className="font-semibold">{k}</dt>
@@ -373,7 +374,7 @@ export function FirstLineModule({ ctx }: ModuleProps) {
   return (
     <figure className="max-w-2xl">
       <Heading>How it opens</Heading>
-      <blockquote className="serif mt-3 border-l-2 border-accent pl-4 text-lg leading-relaxed">{line}</blockquote>
+      <blockquote className="serif mt-3 border-l-2 border-accent pl-4 text-subheading leading-relaxed">{line}</blockquote>
       <figcaption className="mt-2 text-sm text-fg-muted">The first sentence, from the public domain text.</figcaption>
     </figure>
   );
@@ -449,7 +450,7 @@ export function AwardsModule({ ctx }: ModuleProps) {
   return (
     <div>
       <Heading>Awards and honors</Heading>
-      <ul className="mt-3 divide-y divide-line border-y border-line">
+      <ul className="mt-3">
         {awards.map((a) => (
           <li key={a.q} className="flex items-baseline justify-between gap-3 py-2">
             <a href={wd(a.q)} className="link" rel="noopener">{a.name}</a>
@@ -471,7 +472,7 @@ export function AdaptationsModule({ ctx }: ModuleProps) {
       <Heading sub="For a watch-after night. Compare notes on what the adaptation kept and what it cut.">On screen and stage</Heading>
       <ul className="mt-3 grid gap-x-6 sm:grid-cols-2">
         {ads.slice(0, 12).map((a) => (
-          <li key={a.q} className="flex items-baseline justify-between gap-3 border-b border-line py-2">
+          <li key={a.q} className="flex items-baseline justify-between gap-3 py-2">
             <a href={wd(a.q)} className="link" rel="noopener">{a.title}</a>
             <span className="shrink-0 text-sm text-fg-muted">{a.kind}{a.year ? ` · ${a.year}` : ""}</span>
           </li>
@@ -531,7 +532,7 @@ export function ClubQuestionsModule({ ctx }: ModuleProps) {
         {withQs.slice(0, 4).map((c, i) => (
           <li key={i} className="card p-5">
             <p className="text-sm text-fg-muted">
-              {c.href ? <Link href={c.href} className="link">{c.club}</Link> : c.club}{c.place ? ` · ${c.place}` : ""} · {c.year}
+              {c.href ? <Link href={c.href} className="link">{c.club}</Link> : c.club}{c.place ? ` · ${c.place}` : ""} · Read {readLabel(c)}
             </p>
             <ul className="mt-2 list-fish space-y-1">{c.questions.slice(0, 6).map((q) => <li key={q}>{q}</li>)}</ul>
           </li>
@@ -581,7 +582,7 @@ export function CastModule({ ctx }: ModuleProps) {
         <table className="w-full self-start text-sm">
           <caption className="sr-only">Characters by how often they are named</caption>
           <thead>
-            <tr className="border-b border-line text-left text-fg-muted">
+            <tr className="text-left text-fg-muted">
               <th className="py-2 font-semibold">Character</th>
               <th className="py-2 text-right font-semibold">Named</th>
               <th className="py-2 text-right font-semibold">First in</th>
@@ -589,7 +590,7 @@ export function CastModule({ ctx }: ModuleProps) {
           </thead>
           <tbody>
             {cast.nodes.map((n) => (
-              <tr key={n.id} className="border-b border-line">
+              <tr key={n.id}>
                 <td className="py-1.5">{n.id}</td>
                 <td className="py-1.5 text-right tabular-nums">{n.mentions}</td>
                 <td className="py-1.5 text-right tabular-nums">{cast.slices ? `${ordinalTenth(n.first_chapter)} tenth` : `ch. ${n.first_chapter}`}</td>
@@ -699,7 +700,9 @@ export function ClubsModule({ ctx }: ModuleProps) {
       </div>
     );
   }
-  const names = Array.from(new Set(clubs.map((c) => c.club)));
+  // Each club once, with when it last read the book (clubs come newest first): "Dad Book Club in November 2026".
+  const readBy = clubs.filter((c, i) => clubs.findIndex((x) => x.club === c.club) === i).map((c) => `${c.club} in ${readLabel(c)}`);
+  const listAnd = (xs: string[]) => (xs.length < 3 ? xs.join(" and ") : `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}`);
   return (
     <>
       {avg !== null && (
@@ -719,7 +722,7 @@ export function ClubsModule({ ctx }: ModuleProps) {
         </div>
       ) : (
         <p className="mt-3 text-fg-muted">
-          Read by {names.join(", ")}. No member has shared a review or rating for everyone yet.
+          Read by {listAnd(readBy)}. No member has shared a review or rating for everyone yet.
         </p>
       )}
     </>
