@@ -21,7 +21,7 @@ export const CLUBS_TABS: SubTab[] = [
 /** My Account's tabs. Club pages sit under My Book Clubs, and read-a-thon invites under Events, for people signed in. */
 export function accountTabs(organizer: boolean): SubTab[] {
   return [
-    ...(organizer ? [{ href: "/me/dashboard", label: "Dashboard" }] : []),
+    ...(organizer ? [{ href: "/organizer", label: "Organizer" }] : []),
     { href: "/me/clubs", label: "My Book Clubs", also: ["/c"] },
     { href: "/me/events", label: "Events", also: ["/read-a-thons/e"] },
     { href: "/me/settings", label: "Settings" },

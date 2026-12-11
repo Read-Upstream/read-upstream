@@ -30,7 +30,7 @@ export default async function DashboardPage({ params, searchParams }: PageProps<
   if (!view) return <OrganizerGate slug={slug} tried={Boolean(key)} signedIn={Boolean(me)} />;
   // Signed-in organizers have every club's dashboard on My Account › Dashboard (Jordan, 11 Dec). This page
   // stays for organizer links that carry a key, which work without an account.
-  if (me && !key) redirect(`/me/dashboard?club=${encodeURIComponent(slug)}`);
+  if (me && !key) redirect(`/organizer?club=${encodeURIComponent(slug)}`);
 
   const [d, myClubs] = await Promise.all([dashboardFor(view), me ? clubsOf(me.id) : Promise.resolve([])]);
   const c = view.chapter;

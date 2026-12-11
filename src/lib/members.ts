@@ -1,5 +1,6 @@
 import "server-only";
 import { cookies } from "next/headers";
+import { cache } from "react";
 import { createHash, randomBytes, randomUUID, scryptSync, timingSafeEqual } from "crypto";
 import { freshAuthClient, loadLocal, mutate, serviceClient, type LocalDB } from "./db";
 import { trackMembership } from "./connections";
@@ -121,6 +122,7 @@ export async function endSession() {
   const token = jar.get(COOKIE)?.value;
   jar.delete(COOKIE);
   jar.delete("ru_in");
+  jar.delete("ru_who");
   if (!token) return;
   const db = serviceClient();
   if (db) await db.from("sessions").delete().eq("token_hash", sha(token));
@@ -130,25 +132,28 @@ export async function endSession() {
     });
 }
 
-/** The signed-in person, or null. */
-export async function currentPerson(): Promise<Person | null> {
+/**
+ * The signed-in person, or null. One query (the session with its person), and once per request however many
+ * layouts and pages ask (My Account felt slow: Jordan, 11 Dec).
+ */
+export const currentPerson = cache(async (): Promise<Person | null> => {
   const token = (await cookies()).get(COOKIE)?.value;
   if (!token || token.length > 100) return null;
   const now = new Date().toISOString();
   const db = serviceClient();
   if (db) {
     const s = must(
-      await db.from("sessions").select("person_id, expires_at").eq("token_hash", sha(token)).maybeSingle(),
-    ) as { person_id: string; expires_at: string } | null;
+      await db.from("sessions").select("expires_at, people(id, email, name)").eq("token_hash", sha(token)).maybeSingle(),
+    ) as unknown as { expires_at: string; people: Person | null } | null;
     if (!s || s.expires_at < now) return null;
-    return must(await db.from("people").select("id, email, name").eq("id", s.person_id).maybeSingle()) as Person | null;
+    return s.people;
   }
   const l = await loadLocal();
   const s = l.sessions?.find((x) => x.token_hash === sha(token));
   if (!s || s.expires_at < now) return null;
   const p = l.people?.find((x) => x.id === s.person_id);
   return p ? { id: p.id, email: p.email, name: p.name } : null;
-}
+});
 
 // ---------- Memberships ----------
 

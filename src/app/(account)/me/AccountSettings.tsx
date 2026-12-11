@@ -5,39 +5,54 @@ import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { deleteMyAccount, saveAccount, type AccountState } from "@/app/member-actions";
 import { Fact, SavedFacts } from "@/components/Saved";
+import { IconEdit } from "@/components/Icons";
+import { PageTop } from "./PageTop";
 
 const IDLE: AccountState = { status: "idle", message: "" };
 
-/** Your account on My Account › Settings: name, email and password (Saved, then edit), the email switches,
- *  and deleting the account. `first` drops the top margin when it opens the page. */
-export function AccountSettings({ name, email, emails, first = false }: { name: string; email: string; emails?: ReactNode; first?: boolean }) {
+/** The top of My Account › Settings and Your account: name, email and password (Saved, then edit), the email
+ *  switches, and deleting the account. Edit sits at the top right of the page, the main action, as on every My
+ *  Account page (PageTop; Jordan, 11 Dec). */
+export function AccountSettings({ name, email, emails }: { name: string; email: string; emails?: ReactNode }) {
   const [editing, setEditing] = useState(false);
   const router = useRouter();
   return (
-    <section className={first ? "" : "mt-10"} aria-labelledby="your-account">
-      <h2 id="your-account" className="text-heading">Your account</h2>
-      {editing ? (
-        <EditAccount
-          name={name}
-          email={email}
-          onDone={() => {
-            setEditing(false);
-            router.refresh();
-          }}
-        />
-      ) : (
-        // One row: Name, Email, Password, Edit (Jordan, 10 Dec).
-        <SavedFacts row className="card mt-3 p-5" onEdit={() => setEditing(true)}>
-          <Fact label="Name">{name}</Fact>
-          <Fact label="Email"><span className="break-words">{email}</span></Fact>
-          <Fact label="Password">
-            <button type="button" onClick={() => setEditing(true)} className="link">Change password</button>
-          </Fact>
-        </SavedFacts>
-      )}
-      {emails}
-      <DeleteAccount />
-    </section>
+    <>
+      <PageTop
+        title="Settings"
+        action={
+          !editing && (
+            <button type="button" onClick={() => setEditing(true)} className="btn-secondary btn-sm">
+              <IconEdit />Edit
+            </button>
+          )
+        }
+      />
+      <section className="mt-8" aria-labelledby="your-account">
+        <h2 id="your-account" className="text-heading">Your account</h2>
+        {editing ? (
+          <EditAccount
+            name={name}
+            email={email}
+            onDone={() => {
+              setEditing(false);
+              router.refresh();
+            }}
+          />
+        ) : (
+          // One row: Name, Email, Password (Jordan, 10 Dec); Edit is at the top of the page.
+          <SavedFacts row className="card mt-3 p-5">
+            <Fact label="Name">{name}</Fact>
+            <Fact label="Email"><span className="break-words">{email}</span></Fact>
+            <Fact label="Password">
+              <button type="button" onClick={() => setEditing(true)} className="link">Change password</button>
+            </Fact>
+          </SavedFacts>
+        )}
+        {emails}
+        <DeleteAccount />
+      </section>
+    </>
   );
 }
 

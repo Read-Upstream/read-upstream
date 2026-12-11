@@ -19,11 +19,9 @@ export default async function SettingsTab({ searchParams }: PageProps<"/me/setti
   const [reminders, clubEmails] = await Promise.all([remindersOn(me.id), clubEmailsOn(me.id)]);
   return (
     <div className="page py-8">
-      <h1 className="sr-only">Settings</h1>
       <AccountSettings
         name={me.name}
         email={me.email}
-        first
         emails={
           clubs.length > 0 ? (
             emailOn() ? (

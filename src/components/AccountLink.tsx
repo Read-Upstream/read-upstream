@@ -2,19 +2,19 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useSyncExternalStore, useTransition } from "react";
+import { useTransition } from "react";
 import { signOut } from "@/app/member-actions";
 import { SectionLink } from "./NavLink";
+import { useSignedIn, useWho } from "./Who";
 
-const subscribe = () => () => {};
+export { useSignedIn };
 
-/** Signed in, from a non-secret flag cookie, so static pages can show My Account instead of Sign in. */
-export function useSignedIn() {
-  return useSyncExternalStore(
-    subscribe,
-    () => document.cookie.split("; ").includes("ru_in=1"),
-    () => false,
-  );
+/**
+ * My Account's first tab: Organizer for organizers, My Book Clubs for everyone else. Straight there, not through
+ * /me's redirect, which cost a second trip to the server (Jordan, 11 Dec: "as little wait as possible").
+ */
+export function myAccountHref(who: { organizer: boolean } | null) {
+  return who ? (who.organizer ? "/organizer" : "/me/clubs") : "/me";
 }
 
 /** Signs out and goes home. */
@@ -33,6 +33,7 @@ export function useSignOut() {
 /** Signed out: Sign up and Sign in. Signed in: My Account and Sign out. On computers and tablets; phones use MobileMenu. */
 export function AccountLink() {
   const signedIn = useSignedIn();
+  const who = useWho();
   const [pending, out] = useSignOut();
   if (!signedIn)
     return (
@@ -43,7 +44,7 @@ export function AccountLink() {
     );
   return (
     <>
-      <SectionLink section="account" href="/me">My Account</SectionLink>
+      <SectionLink section="account" href={myAccountHref(who)} prefetch>My Account</SectionLink>
       <button type="button" disabled={pending} onClick={out} className="font-semibold text-fg hover:underline">
         {pending ? "Signing out…" : "Sign out"}
       </button>

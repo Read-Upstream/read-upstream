@@ -1,6 +1,6 @@
 import { ClubsNav } from "@/components/SubNav";
-import { AccountNav } from "@/app/me/AccountNav";
-import { myAccount } from "@/app/me/account";
+import { AccountNav } from "@/app/(account)/me/AccountNav";
+import { myAccount } from "@/app/(account)/me/account";
 
 /**
  * A club's pages sit where their breadcrumbs say (clubRoot): under My Account's My Book Clubs for someone in the

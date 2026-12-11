@@ -18,11 +18,11 @@ export function useIsCurrent(href: string, { also = [], exact = false }: { also?
  * A sub-menu link that is underlined in the accent colour while you're on its page or under it (Jordan, 11 Dec).
  * `current` overrides the path (the phone menu unlights the tabs of sections whose sub-menu isn't on the page).
  */
-export function NavLink({ href, also, exact, current: force, className = "", children }: { href: string; also?: string[]; exact?: boolean; current?: boolean; className?: string; children: ReactNode }) {
+export function NavLink({ href, also, exact, current: force, prefetch, className = "", children }: { href: string; also?: string[]; exact?: boolean; current?: boolean; prefetch?: boolean; className?: string; children: ReactNode }) {
   const onPage = useIsCurrent(href, { also, exact });
   const current = force ?? onPage;
   return (
-    <Link href={href} aria-current={current ? "page" : undefined} className={`nav-link ${className}`}>
+    <Link href={href} prefetch={prefetch} aria-current={current ? "page" : undefined} className={`nav-link ${className}`}>
       {children}
     </Link>
   );
@@ -33,9 +33,9 @@ export function NavLink({ href, also, exact, current: force, className = "", chi
  * page (globals.css, from SubNav's data-subnav), so the header always agrees with the sub-menu, including where the
  * path alone can't tell: a club you're in sits under My Account, one you're not in under Clubs.
  */
-export function SectionLink({ section, href, className = "", children }: { section: Section; href: string; className?: string; children: ReactNode }) {
+export function SectionLink({ section, href, prefetch, className = "", children }: { section: Section; href: string; prefetch?: boolean; className?: string; children: ReactNode }) {
   return (
-    <Link href={href} data-section={section} className={`nav-link ${className}`}>
+    <Link href={href} prefetch={prefetch} data-section={section} className={`nav-link ${className}`}>
       {children}
     </Link>
   );
