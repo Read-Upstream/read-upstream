@@ -41,7 +41,6 @@ import { monthLabel } from "@/lib/history";
 import { STEPS, FORMAT } from "@/lib/content";
 import { BOOK, SOURCES, LEAD_QUOTE, STATS, BOOK_QUOTE, COGNITION_QUOTE, type SourceKey } from "@/data/new-dark-ages";
 import { QuoteCarousel } from "@/components/QuoteCarousel";
-import { HomeScreenSteps } from "@/components/HomeScreenSteps";
 import booksData from "@/data/books.json";
 
 /** Built ahead and served from Vercel's cache, refreshed at most once a minute, so a click lands at once. Club edits call revalidatePath("/"). */
@@ -720,6 +719,7 @@ export default async function Home() {
               aside={
                 <div className="max-w-md">
                   <FeatureCallouts items={REFLECT} />
+                  <Link href="/start" className="btn-primary mt-8">{START_LABEL}</Link>
                 </div>
               }
             />
@@ -727,41 +727,22 @@ export default async function Home() {
         </ol>
       </section>
 
-      {/* The last two bands share one current, so it runs unbroken from the top of the first to the bottom of the second.
-          -mb-12 cancels the footer's top margin here, so the white band meets the footer with no gap. */}
-      <div className="relative mt-6 -mb-12 overflow-hidden">
-        <section className="band py-16" aria-labelledby="marathons-h">
-          <div className="page relative z-10">
-            <p className="eyebrow !text-on-band/70">Also free</p>
-            <h2 id="marathons-h" className="mt-2 max-w-2xl text-title text-on-band">Read a whole book aloud, together</h2>
-            <p className="mt-4 max-w-xl text-lg">
-              The lists help you choose what to read. A read-a-thon is how you read one thing all the way through: a group, one voice
-              at a time, cover to cover in a day or a weekend. Plans with done-by times, a pacing calculator and invites.
-            </p>
-            <Link href="/read-a-thons" className="btn-secondary mt-8">
-              See the read-a-thons
-            </Link>
-          </div>
-        </section>
-
-        <section className="border-t border-line bg-surface py-16" aria-labelledby="start-h">
-          <div className="page relative z-10 grid gap-10 md:grid-cols-[1fr_1fr] md:items-start">
-            <div>
-              <h2 id="start-h" className="max-w-2xl text-title">{START_LABEL}</h2>
-              <p className="mt-4 max-w-xl text-lg">
-                Three people and a book is enough. We&rsquo;ll set up your book club&rsquo;s page and meeting record. No cost. Completely
-                free.
-              </p>
-              <Link href="/start" className="btn-primary mt-8">Start a book club</Link>
-            </div>
-            {/* Until there's a Read Upstream app: how to put the site on a phone's home screen (was /home-screen). */}
-            <div id="home-screen" className="scroll-mt-20">
-              <HomeScreenSteps />
-            </div>
-          </div>
-        </section>
+      {/* The last band is white (surface), alternating with the cream tools above and the ink footer below (Jordan, 11 Dec).
+          -mb-12 cancels the footer's top margin here, so the band meets the footer with no gap. */}
+      <section className="relative mt-6 -mb-12 overflow-hidden border-t border-line bg-surface py-16" aria-labelledby="marathons-h">
+        <div className="page relative z-10">
+          <p className="eyebrow">Also free</p>
+          <h2 id="marathons-h" className="mt-2 max-w-2xl text-title">Read a whole book aloud, together</h2>
+          <p className="mt-4 max-w-xl text-lg">
+            A group reads one book aloud, one voice at a time, cover to cover in a day or a weekend. We handle the schedule and
+            invites.
+          </p>
+          <Link href="/read-a-thons" className="btn-secondary mt-8">
+            See the read-a-thons
+          </Link>
+        </div>
         <StreamEdge />
-      </div>
+      </section>
     </>
   );
 }
