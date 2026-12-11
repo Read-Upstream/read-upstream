@@ -1,0 +1,85 @@
+{
+ "slug": "the-owl-service",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Alan Garner's novel follows three teenagers, Alison, her stepbrother Roger and Gwyn, the housekeeper's son, in a Welsh valley. When they find a set of dinner plates with an owl pattern in the attic, they reawaken a Welsh legend from the Mabinogion about a love triangle that ends in tragedy, and they begin to live it out.",
+ "whyNow": "It is a haunting, powerful fantasy about class, myth and the past repeating itself.",
+ "setting": {
+  "place": "A valley in Wales",
+  "time": "The 1960s; published 1967"
+ },
+ "themes": [
+  "Myth",
+  "Class",
+  "Jealousy",
+  "The past"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Read the Mabinogion legend of Blodeuwedd first.",
+  "notes": [
+   "Tension, threats and class conflict."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of the owl pattern?",
+    "Who did you sympathize with?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the legend of Blodeuwedd?",
+    "How does class divide the three?",
+    "Why does the past repeat?",
+    "How does the ending break the cycle?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What family patterns repeat in your life?",
+    "How do you talk with teens about class?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw the owl pattern from the plates."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Owl Service (editions)",
+   "url": "https://openlibrary.org/works/OL1940362W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Owl Service (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7755756",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The owl service /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015000898420",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

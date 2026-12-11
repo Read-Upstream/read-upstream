@@ -1,0 +1,79 @@
+{
+ "slug": "owl-babies",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Martin Waddell's picture book, illustrated by Patrick Benson, follows three baby owls, Sarah, Percy and Bill, who wake up in the night to find their mother gone. They wait on a branch, trying to be brave and worrying, until she flies back.",
+ "whyNow": "It is a comforting book about separation and a parent's return.",
+ "setting": {
+  "place": "A forest at night",
+  "time": "Published 1992"
+ },
+ "themes": [
+  "Separation",
+  "Comfort",
+  "Siblings",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Read it before a first day of daycare or school.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Where did Mommy Owl go?",
+    "Which owl are you like?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does each owl feel?",
+    "What does Bill keep saying?",
+    "How do they stay brave?",
+    "How does Mommy come back?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids when you leave?",
+    "What helps your child feel safe?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make three owl puppets."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Owl Babies (editions)",
+   "url": "https://openlibrary.org/works/OL15022336W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Owl Babies (facts)",
+   "url": "https://www.wikidata.org/wiki/Q30598140",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

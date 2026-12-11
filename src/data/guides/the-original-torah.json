@@ -1,0 +1,74 @@
+{
+ "slug": "the-original-torah",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "S. David Sperling, a biblical scholar at Hebrew Union College, examines how the five books of Moses came to be. He argues that many of the stories, from the Patriarchs to the Exodus, were written as allegories of the political history of ancient Israel and its kings.",
+ "whyNow": "It is a scholarly look at the origins of the Torah. A club can talk about faith and history.",
+ "setting": {
+  "place": "Ancient Israel",
+  "time": "Published 1998"
+ },
+ "themes": [
+  "Scripture",
+  "History",
+  "Faith",
+  "Politics"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "It challenges traditional views of the Bible."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did his reading surprise you?",
+    "How does it fit with your faith?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why read the stories as political allegory?",
+    "What does archaeology say?",
+    "How does Sperling date the texts?",
+    "Does history change the meaning of scripture?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you read scripture?",
+    "How do you talk with kids about faith and history?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Genesis 12 and discuss."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Original Torah (editions)",
+   "url": "https://openlibrary.org/works/OL2740247W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

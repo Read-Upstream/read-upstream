@@ -1,0 +1,86 @@
+{
+ "slug": "operating-instructions",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Anne Lamott's memoir is the journal she kept during the first year of her son Sam's life, as a single mother in California in 1989. She writes, with humor and honesty, about exhaustion, fear, faith, friends, money worries and her best friend's cancer.",
+ "whyNow": "It is a funny, raw book about new motherhood. A parents' club can laugh and cry together.",
+ "setting": {
+  "place": "Marin County, California",
+  "time": "1989 to 1990; published 1993"
+ },
+ "themes": [
+  "Motherhood",
+  "Faith",
+  "Friendship",
+  "Fear",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For parents.",
+  "notes": [
+   "Language, sobriety and a friend's illness."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which entry made you laugh?",
+    "What did you recognize from your own early parenting?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Lamott cope alone?",
+    "What role does faith play?",
+    "How do her friends help?",
+    "What does she learn about love?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What was your first year of parenting like?",
+    "Who helped you most?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a letter to your child about their first year."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Operating Instructions (editions)",
+   "url": "https://openlibrary.org/works/OL489423W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Operating Instructions (facts)",
+   "url": "https://www.wikidata.org/wiki/Q141662934",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Operating instructions : a journal of my son's first year /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2rv0d78j",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

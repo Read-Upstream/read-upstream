@@ -1,0 +1,81 @@
+{
+ "slug": "out-of-africa",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Karen Blixen, writing as Isak Dinesen, remembers her years running a coffee farm in the hills near Nairobi, Kenya, from 1914 to 1931. She writes about the land, the animals, the Kikuyu and Somali people who worked with her, her friend Denys Finch Hatton, and the loss of her farm.",
+ "whyNow": "It is a lyrical memoir about love for a place. A club can also talk about its colonial view.",
+ "setting": {
+  "place": "The Ngong Hills near Nairobi, Kenya",
+  "time": "1914 to 1931; published 1937"
+ },
+ "themes": [
+  "Place",
+  "Loss",
+  "Nature",
+  "Friendship",
+  "Colonialism"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with your teen and talk about colonialism.",
+  "notes": [
+   "Colonial attitudes and a shooting accident."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which passage was most beautiful to you?",
+    "How does she see the African people?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the farm mean to her?",
+    "How does she describe Kamante?",
+    "What does Denys Finch Hatton mean to her?",
+    "How does colonialism shape the book?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What place have you loved and lost?",
+    "How do you read old books with colonial views?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write about a place you love."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Out of Africa (editions)",
+   "url": "https://openlibrary.org/works/OL1325749W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Out of Africa /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046369909",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

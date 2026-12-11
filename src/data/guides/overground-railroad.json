@@ -1,0 +1,74 @@
+{
+ "slug": "overground-railroad",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Lesa Cline-Ransome's picture book, illustrated by James Ransome, follows Ruth Ellen and her family as they leave North Carolina by train for New York during the Great Migration. As they ride, she reads Frederick Douglass's narrative and dreams of freedom up north.",
+ "whyNow": "It is a moving story about the Great Migration and hope.",
+ "setting": {
+  "place": "North Carolina to New York, by train",
+  "time": "The 1930s or 1940s; published 2020"
+ },
+ "themes": [
+  "Freedom",
+  "Migration",
+  "Family",
+  "Hope"
+ ],
+ "kids": {
+  "ages": "Aloud from 5",
+  "short": "5 and up",
+  "mode": "Look at a map of the Great Migration together.",
+  "notes": [
+   "Racism and segregation."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Ruth Ellen see from the train?",
+    "What do you think New York was like?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the family leave?",
+    "What is the Overground Railroad?",
+    "Why does Ruth Ellen read Frederick Douglass?",
+    "What do they hope for?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Did your family move to find a better life?",
+    "How do you talk with kids about migration?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw what you'd see from a train window."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Overground Railroad (editions)",
+   "url": "https://openlibrary.org/works/OL20639668W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

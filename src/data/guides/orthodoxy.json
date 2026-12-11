@@ -1,0 +1,86 @@
+{
+ "slug": "orthodoxy",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "G.K. Chesterton's book tells how he came to Christian faith, not by reading theology but by finding that the creed answered the puzzles of life better than the modern ideas he grew up with. With wit and paradox, he argues for wonder, tradition and the romance of orthodoxy.",
+ "whyNow": "It is a funny, brilliant classic of Christian thought. A club can read a chapter at a time.",
+ "setting": {
+  "place": "England",
+  "time": "Published 1908"
+ },
+ "themes": [
+  "Faith",
+  "Wonder",
+  "Tradition",
+  "Reason",
+  "Paradox"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read 'The Ethics of Elfland' together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which paradox stuck with you?",
+    "Did Chesterton persuade you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the 'Ethics of Elfland'?",
+    "Why does he say the madman has lost everything except his reason?",
+    "What does tradition mean as 'the democracy of the dead'?",
+    "Why does orthodoxy seem adventurous to him?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How did you come to your beliefs?",
+    "How do you keep wonder alive?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write down one thing that fills you with wonder."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Orthodoxy (editions)",
+   "url": "https://openlibrary.org/works/OL76350W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Orthodoxy (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3486423",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Orthodoxy, ebook #16769",
+   "url": "https://www.gutenberg.org/ebooks/16769",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

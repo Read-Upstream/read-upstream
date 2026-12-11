@@ -1,0 +1,74 @@
+{
+ "slug": "on-the-revolutions-of-heavenly-spheres",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Nicolaus Copernicus, a Polish astronomer and church canon, argues in this book that the Sun, not the Earth, is at the center of the universe, and that the Earth spins daily and travels around the Sun each year. Published as he was dying, it started the Scientific Revolution.",
+ "whyNow": "It changed how humans see their place in the universe. A family can talk about how big ideas change.",
+ "setting": {
+  "place": "Frombork, Poland",
+  "time": "Published 1543"
+ },
+ "themes": [
+  "Science",
+  "Astronomy",
+  "Revolution",
+  "Discovery"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read about it with a modern guide and watch a sunrise.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How do you know the Earth moves?",
+    "Why was the idea so shocking?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did people believe before Copernicus?",
+    "Why did he put the Sun at the center?",
+    "Why did he wait to publish?",
+    "How did Galileo and Kepler build on him?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What idea changed how you see the world?",
+    "How do you teach kids to question?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make a model of the solar system."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "On the Revolutions of Heavenly Spheres (editions)",
+   "url": "https://openlibrary.org/works/OL1429593W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
