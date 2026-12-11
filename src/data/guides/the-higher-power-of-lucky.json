@@ -1,0 +1,88 @@
+{
+ "slug": "the-higher-power-of-lucky",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Susan Patron's novel follows ten-year-old Lucky Trimble, who lives in tiny Hard Pan, California, in the desert. Her mother has died, and Lucky fears her guardian, her father's French ex-wife Brigitte, will leave. She listens in on twelve-step meetings hoping to find her 'higher power.'",
+ "whyNow": "It is a Newbery winner about grief, belonging and family.",
+ "setting": {
+  "place": "Hard Pan, California",
+  "time": "Published 2006"
+ },
+ "themes": [
+  "Grief",
+  "Belonging",
+  "Family",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Read it with your child.",
+  "notes": [
+   "A mother's death and mention of addiction recovery."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is Lucky's higher power?",
+    "Will Brigitte stay?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Lucky run away?",
+    "What does Lucky collect?",
+    "Who are her friends?",
+    "How does Brigitte show love?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who made you feel you belonged?",
+    "How do kids cope with loss?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Start a nature collection."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Higher Power of Lucky (editions)",
+   "url": "https://openlibrary.org/works/OL3906052W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Higher Power of Lucky (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7739637",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The higher power of Lucky /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000065793503",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 2007"
+ ]
+}

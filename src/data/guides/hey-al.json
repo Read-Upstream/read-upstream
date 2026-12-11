@@ -1,0 +1,82 @@
+{
+ "slug": "hey-al",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Arthur Yorinks's picture book, illustrated by Richard Egielski, follows Al, a janitor, and his dog Eddie, who live in one cramped room in New York. A large bird carries them off to an island paradise in the sky, but they discover that paradise has a price.",
+ "whyNow": "It is a Caldecott winner about contentment and home.",
+ "setting": {
+  "place": "New York and an island in the sky",
+  "time": "Published 1986"
+ },
+ "themes": [
+  "Contentment",
+  "Home",
+  "Friendship",
+  "Temptation"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read it aloud.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Would you go to the island?",
+    "Why did Al come home?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Al unhappy?",
+    "What happens on the island?",
+    "How do they escape?",
+    "What does 'paradise lost, paradise found' mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What makes home good enough?",
+    "When have you wanted to escape?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Paint your room the way you like it."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Hey, Al (editions)",
+   "url": "https://openlibrary.org/works/OL483242W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Hey, Al (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5749130",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1987"
+ ]
+}

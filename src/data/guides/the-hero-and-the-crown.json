@@ -1,0 +1,82 @@
+{
+ "slug": "the-hero-and-the-crown",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Robin McKinley's fantasy follows Aerin, the awkward daughter of the king of Damar, whose dead mother was rumored to be a witch. Shunned at court, she teaches herself to fight dragons, battles the great dragon Maur and sets out to find the Hero's Crown and save her land.",
+ "whyNow": "It is a Newbery winner about a girl who becomes a hero.",
+ "setting": {
+  "place": "The kingdom of Damar",
+  "time": "Published 1984"
+ },
+ "themes": [
+  "Courage",
+  "Identity",
+  "Belonging",
+  "Destiny"
+ ],
+ "kids": {
+  "ages": "Alone from 11",
+  "short": "11 and up",
+  "mode": "Read it with The Blue Sword.",
+  "notes": [
+   "Battles and burns."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Aerin find her courage?",
+    "Whom should she love?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Aerin an outsider?",
+    "How does she fight dragons?",
+    "Who is Luthe?",
+    "What is the crown?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When did you feel like an outsider?",
+    "How do you encourage girls to be brave?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read The Blue Sword next."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Hero and the Crown (editions)",
+   "url": "https://openlibrary.org/works/OL109414W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Hero and the Crown (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7739491",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1985"
+ ]
+}

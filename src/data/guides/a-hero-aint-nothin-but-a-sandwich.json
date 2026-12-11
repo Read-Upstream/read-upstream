@@ -1,0 +1,85 @@
+{
+ "slug": "a-hero-aint-nothin-but-a-sandwich",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Alice Childress's novel follows Benjie Johnson, a thirteen-year-old in Harlem in the 1970s who is getting hooked on heroin. Told by Benjie, his family, teachers, friends and his mother's boyfriend Butler, the book asks who can help him and whether he wants to be saved.",
+ "whyNow": "It is a short, powerful book about addiction and family.",
+ "setting": {
+  "place": "Harlem, New York",
+  "time": "The 1970s; published 1973"
+ },
+ "themes": [
+  "Addiction",
+  "Family",
+  "Fathers",
+  "Community"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read it with your teen.",
+  "notes": [
+   "Drug use, addiction and strong language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Will Benjie go to the meeting?",
+    "Who is a hero?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Benjie use?",
+    "How do adults fail him?",
+    "What does Butler do?",
+    "What does the title mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with teens about drugs?",
+    "Who are the real heroes in kids' lives?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Discuss the ending together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Hero Ain’t Nothin’ but a Sandwich (editions)",
+   "url": "https://openlibrary.org/works/OL4622231W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Hero Ain’t Nothin’ but a Sandwich (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4657293",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A hero ain't nothin' but a sandwich /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015034652878",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

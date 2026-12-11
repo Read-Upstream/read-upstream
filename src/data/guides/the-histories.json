@@ -1,0 +1,80 @@
+{
+ "slug": "the-histories",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Herodotus, often called the father of history, wrote this account in the 400s BC to explain the Persian Wars between the Greeks and the Persian Empire. Along the way he tells stories of Egypt, Scythia and Lydia, of Croesus and Xerxes, and of the battles of Marathon, Thermopylae and Salamis.",
+ "whyNow": "It is the first great work of history, full of marvelous stories.",
+ "setting": {
+  "place": "Greece, Persia, Egypt and beyond",
+  "time": "The 500s and 400s BC; written around 430 BC"
+ },
+ "themes": [
+  "War",
+  "Fate",
+  "Culture",
+  "Freedom"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read favorite stories aloud.",
+  "notes": [
+   "Battle violence and some cruelty."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which story was your favorite?",
+    "Can you trust Herodotus?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Croesus fall?",
+    "Why does Xerxes invade?",
+    "What happens at Thermopylae?",
+    "How does Herodotus treat other cultures?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What stories does your family tell about its history?",
+    "How do you know what's true?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the story of Thermopylae."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Histories (editions)",
+   "url": "https://openlibrary.org/works/OL15678067W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The histories /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106010313002",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

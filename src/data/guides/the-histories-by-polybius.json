@@ -1,0 +1,68 @@
+{
+ "slug": "the-histories-by-polybius",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Polybius, a Greek statesman taken to Rome as a hostage, wrote this history to explain how Rome conquered most of the Mediterranean world in about fifty-three years, from the Punic Wars against Carthage to the destruction of Carthage and Corinth in 146 BC. He also analyzes Rome's mixed constitution.",
+ "whyNow": "It is a primary source on Rome's rise and on balanced government.",
+ "setting": {
+  "place": "The Mediterranean world",
+  "time": "220 to 146 BC; written in the 100s BC"
+ },
+ "themes": [
+  "Power",
+  "Government",
+  "War",
+  "History"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read selections with a teen.",
+  "notes": [
+   "Battle violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did Rome win?",
+    "What is a mixed constitution?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Polybius explain Rome's rise?",
+    "What does he say about Hannibal?",
+    "What is the cycle of governments?",
+    "How did he influence the American founders?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What makes a government last?",
+    "How do you teach kids about history?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Book 6 on the Roman constitution."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

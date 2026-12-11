@@ -1,0 +1,68 @@
+{
+ "slug": "hilda-and-the-troll",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Luke Pearson's graphic novel follows Hilda, a blue-haired girl who lives with her mother in a cabin among mountains full of magical creatures. While sketching a troll-shaped rock, she falls asleep, and the troll wakes up.",
+ "whyNow": "It is a gorgeous, adventurous graphic novel for young readers.",
+ "setting": {
+  "place": "A magical northern valley",
+  "time": "Published 2010"
+ },
+ "themes": [
+  "Adventure",
+  "Curiosity",
+  "Courage",
+  "Nature"
+ ],
+ "kids": {
+  "ages": "Alone from 6; aloud from 5",
+  "short": "5 and up",
+  "mode": "Read it together and enjoy the art.",
+  "notes": [
+   "Mild peril."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which creature did you like?",
+    "Was the troll scary?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Hilda go exploring?",
+    "What happens to the bell?",
+    "How does she get home?",
+    "What does she learn about the troll?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What adventure did you have as a kid?",
+    "How do you encourage curiosity safely?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw your own magical creature."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

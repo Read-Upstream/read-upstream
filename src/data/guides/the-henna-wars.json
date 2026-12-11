@@ -1,0 +1,79 @@
+{
+ "slug": "the-henna-wars",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Adiba Jaigirdar's novel follows Nishat, a Bangladeshi Irish teen in Dublin who comes out to her parents and gets a cold reception. When her school holds a business competition, she starts a henna business, only to find that Flávia, the girl she likes, is selling henna too.",
+ "whyNow": "It is a sweet, thoughtful romance about identity and culture.",
+ "setting": {
+  "place": "Dublin, Ireland",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Coming out",
+  "Culture",
+  "Love",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Fine for teens.",
+  "notes": [
+   "Homophobia and racism."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Flávia appropriating henna?",
+    "How did Nishat's family change?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Nishat come out?",
+    "What is cultural appropriation?",
+    "How do the sisters support each other?",
+    "What does the competition show?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you support a child coming out?",
+    "What cultural traditions matter to you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about henna's history."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Henna Wars (editions)",
+   "url": "https://openlibrary.org/works/OL20734491W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Henna Wars (facts)",
+   "url": "https://www.wikidata.org/wiki/Q110904196",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

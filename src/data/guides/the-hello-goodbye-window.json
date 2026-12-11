@@ -1,0 +1,82 @@
+{
+ "slug": "the-hello-goodbye-window",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Norton Juster's picture book, illustrated by Chris Raschka, is narrated by a little girl who loves visiting her grandparents, Nanna and Poppy. Their kitchen window is where they say hello and goodbye, and where anything can happen.",
+ "whyNow": "It is a Caldecott winner about grandparents' love.",
+ "setting": {
+  "place": "Grandparents' house",
+  "time": "Published 2005"
+ },
+ "themes": [
+  "Family",
+  "Love",
+  "Grandparents",
+  "Imagination"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read it with a grandparent.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What happens at the window?",
+    "What do you do at your grandparents'?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is the window special?",
+    "What does Poppy play?",
+    "How does the girl feel when she leaves?",
+    "What do you see from your window?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you remember about your grandparents?",
+    "How do families stay close?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Wave from a window to someone you love."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Hello, Goodbye Window (editions)",
+   "url": "https://openlibrary.org/works/OL16055747W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Hello, Goodbye Window (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7739346",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 2006"
+ ]
+}

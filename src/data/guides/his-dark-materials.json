@@ -1,0 +1,86 @@
+{
+ "slug": "his-dark-materials",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Philip Pullman's trilogy, The Golden Compass, The Subtle Knife and The Amber Spyglass, follows Lyra Belacqua, a girl from a world where each person has an animal companion called a dæmon, and Will Parry, a boy from our world. Together they travel between worlds, battle the Church-like Magisterium and face the truth about Dust.",
+ "whyNow": "It is a great, ambitious fantasy about growing up, freedom and faith.",
+ "setting": {
+  "place": "Lyra's Oxford, the Arctic and many worlds",
+  "time": "Published 1995 to 2000"
+ },
+ "themes": [
+  "Growing up",
+  "Freedom",
+  "Faith",
+  "Love",
+  "Death"
+ ],
+ "kids": {
+  "ages": "Alone from 11",
+  "short": "11 and up",
+  "mode": "Read it together and talk about its challenge to religion.",
+  "notes": [
+   "Violence, child cruelty, deaths and a critique of organized religion."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would your dæmon be?",
+    "How did the ending feel?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is Dust?",
+    "Why does the Magisterium fear it?",
+    "What does Will's knife do?",
+    "Why must Lyra and Will part?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your family talk about faith?",
+    "What does growing up cost?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw your dæmon."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "His Dark Materials (editions)",
+   "url": "https://openlibrary.org/works/OL28986W",
+   "by": "Open Library"
+  },
+  {
+   "label": "His Dark Materials (facts)",
+   "url": "https://www.wikidata.org/wiki/Q129240",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "His dark materials.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x004013161",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

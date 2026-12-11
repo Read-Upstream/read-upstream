@@ -1,0 +1,79 @@
+{
+ "slug": "here-we-are-notes-for-living-on-planet-earth",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Oliver Jeffers wrote this picture book for his newborn son, introducing him to the Earth: land and sea, the sky and space, the human body, people of every kind, and the advice to be kind and make the most of your time here.",
+ "whyNow": "It is a warm, wise welcome to the world.",
+ "setting": {
+  "place": "Planet Earth",
+  "time": "Published 2017"
+ },
+ "themes": [
+  "Wonder",
+  "Kindness",
+  "Nature",
+  "Diversity"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Read it aloud and look at the pages slowly.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which page did you love?",
+    "What would you add?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the father explain?",
+    "Why be kind?",
+    "What is space like?",
+    "What does 'you're never alone' mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you tell a newborn about the world?",
+    "How do you teach kids kindness?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make your own 'notes for living' page."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Here We Are: Notes for Living on Planet Earth (editions)",
+   "url": "https://openlibrary.org/works/OL19663638W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Here We Are: Notes for Living on Planet Earth (facts)",
+   "url": "https://www.wikidata.org/wiki/Q136191833",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
