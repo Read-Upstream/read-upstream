@@ -1,0 +1,85 @@
+{
+ "slug": "the-curious-incident-of-the-dog-in-the-night-time",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mark Haddon's novel is narrated by Christopher Boone, a fifteen-year-old in Swindon who is brilliant at math and struggles with people and change. When he finds his neighbor's dog killed with a garden fork, he decides to investigate like Sherlock Holmes, and uncovers secrets about his own family.",
+ "whyNow": "It is a moving, original novel told by a remarkable narrator.",
+ "setting": {
+  "place": "Swindon and London",
+  "time": "Published 2003"
+ },
+ "themes": [
+  "Difference",
+  "Family",
+  "Truth",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Fine for teens.",
+  "notes": [
+   "Strong language, a dog's death and family deception."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Christopher find out?",
+    "How did he face London?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Christopher investigate?",
+    "What does his father hide?",
+    "Why does he go to London?",
+    "What does the math exam mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you support kids who see the world differently?",
+    "When have parents hidden things?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Solve the Monty Hall problem together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Curious Incident of the Dog in the Night-Time (editions)",
+   "url": "https://openlibrary.org/works/OL2965102W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Curious Incident of the Dog in the Night-Time (facts)",
+   "url": "https://www.wikidata.org/wiki/Q876848",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The curious incident of the dog in the night-time /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015062063501",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

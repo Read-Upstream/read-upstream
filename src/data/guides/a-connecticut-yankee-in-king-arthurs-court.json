@@ -1,0 +1,85 @@
+{
+ "slug": "a-connecticut-yankee-in-king-arthurs-court",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mark Twain's satirical novel follows Hank Morgan, a practical Connecticut factory boss knocked out and transported to King Arthur's England. Using modern know-how to seem a magician, he becomes 'The Boss' and tries to bring democracy and technology, with disastrous results.",
+ "whyNow": "It is a funny, dark satire about progress and power.",
+ "setting": {
+  "place": "King Arthur's England",
+  "time": "The 500s; published 1889"
+ },
+ "themes": [
+  "Progress",
+  "Power",
+  "Superstition",
+  "Satire"
+ ],
+ "kids": {
+  "ages": "Alone from 12",
+  "short": "12 and up",
+  "mode": "Read it with your teen.",
+  "notes": [
+   "Violence and a massacre at the end."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Hank a hero?",
+    "What did Twain think of progress?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Hank become the Boss?",
+    "What does he do with the eclipse?",
+    "What does he think of the Church?",
+    "Why does it end in disaster?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Does technology always improve life?",
+    "What would you bring back in time?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Figure out what you'd take to the past."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Connecticut Yankee in King Arthur’s Court (editions)",
+   "url": "https://openlibrary.org/works/OL54031W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Connecticut Yankee in King Arthur’s Court (facts)",
+   "url": "https://www.wikidata.org/wiki/Q848612",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A Connecticut Yankee in King Arthur's Court, ebook #86",
+   "url": "https://www.gutenberg.org/ebooks/86",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

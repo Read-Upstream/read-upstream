@@ -1,0 +1,82 @@
+{
+ "slug": "criss-cross",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Lynne Rae Perkins's novel follows Debbie, Hector and their friends in a small town in the late 1960s, during a summer when they are fourteen. Told in prose, poems and drawings, it captures crushes that never quite meet, songs on the radio and the feeling of becoming someone.",
+ "whyNow": "It is a gentle Newbery winner about growing up.",
+ "setting": {
+  "place": "A small American town",
+  "time": "The late 1960s; published 2005"
+ },
+ "themes": [
+  "Growing up",
+  "Friendship",
+  "Crushes",
+  "Time"
+ ],
+ "kids": {
+  "ages": "Alone from 11",
+  "short": "11 and up",
+  "mode": "Fine for preteens.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which character did you like?",
+    "What does 'criss cross' mean?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Debbie want?",
+    "What does Hector learn from guitar?",
+    "Why do their paths almost cross?",
+    "What does the necklace mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you remember about being fourteen?",
+    "What songs shaped you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make a playlist of 1960s songs."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Criss Cross (editions)",
+   "url": "https://openlibrary.org/works/OL1998843W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Criss Cross (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5186085",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 2006"
+ ]
+}

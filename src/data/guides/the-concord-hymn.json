@@ -1,0 +1,74 @@
+{
+ "slug": "the-concord-hymn",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ralph Waldo Emerson wrote this short poem for the dedication of the Battle Monument in Concord, Massachusetts, in 1837, honoring the farmers who fought the British there in 1775 and 'fired the shot heard round the world.'",
+ "whyNow": "It is a short, stirring poem about the start of the Revolution.",
+ "setting": {
+  "place": "Concord, Massachusetts",
+  "time": "Written 1837"
+ },
+ "themes": [
+  "Memory",
+  "Freedom",
+  "Sacrifice",
+  "History"
+ ],
+ "kids": {
+  "ages": "Aloud from 8",
+  "short": "8 and up",
+  "mode": "Memorize it together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is the shot heard round the world?",
+    "Why build a monument?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who were the embattled farmers?",
+    "What does the bridge mean?",
+    "Why ask 'Spirit' to spare the shaft?",
+    "How does the poem honor the dead?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which places help your family remember?",
+    "Who fought for freedom in your family?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit or look up the Old North Bridge."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Concord Hymn (editions)",
+   "url": "https://openlibrary.org/works/OL415466W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

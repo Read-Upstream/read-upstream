@@ -1,0 +1,80 @@
+{
+ "slug": "the-contours-of-american-history",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "William Appleman Williams, a historian, reinterprets American history as a story of expansion and the growing power of business and the state, from mercantilism through laissez-faire to corporate capitalism, arguing that Americans have long sought an empire.",
+ "whyNow": "It is a classic of revisionist American history.",
+ "setting": {
+  "place": "The United States",
+  "time": "1600s to 1950s; published 1961"
+ },
+ "themes": [
+  "Empire",
+  "Capitalism",
+  "History",
+  "Politics"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did Williams persuade you?",
+    "What is the 'Open Door'?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Williams mean by mercantilism?",
+    "How does he see the frontier?",
+    "Why does he critique empire?",
+    "Which historians disagreed?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you read history with a point of view?",
+    "What drives American foreign policy?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare with a traditional textbook account."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Contours of American History (editions)",
+   "url": "https://openlibrary.org/works/OL4289704W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The contours of American history.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002134560",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

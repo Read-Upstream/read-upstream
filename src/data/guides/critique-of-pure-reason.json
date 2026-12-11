@@ -1,0 +1,85 @@
+{
+ "slug": "critique-of-pure-reason",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Immanuel Kant's great work asks what we can know. He argues that the mind is not a blank slate: space, time and categories like cause and effect are forms that our minds impose on experience. We can know the world only as it appears, not as it is in itself.",
+ "whyNow": "It is one of the most important works of philosophy ever written.",
+ "setting": {
+  "place": "Königsberg, Prussia",
+  "time": "Published 1781"
+ },
+ "themes": [
+  "Knowledge",
+  "Reason",
+  "Experience",
+  "Limits"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Read a guide alongside it.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What can we know?",
+    "What is Kant's Copernican revolution?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are synthetic a priori judgments?",
+    "Why are space and time forms of intuition?",
+    "What are the antinomies?",
+    "Why can't reason prove God?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you know what's true?",
+    "Where are the limits of what we can know?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the preface to the second edition."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Critique of Pure Reason (editions)",
+   "url": "https://openlibrary.org/works/OL99844W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Critique of Pure Reason (facts)",
+   "url": "https://www.wikidata.org/wiki/Q220002",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Critique of Pure Reason, ebook #4280",
+   "url": "https://www.gutenberg.org/ebooks/4280",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

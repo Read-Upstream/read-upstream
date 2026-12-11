@@ -1,0 +1,85 @@
+{
+ "slug": "the-consolation-of-philosophy",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Boethius, a Roman statesman imprisoned and awaiting execution around 524 AD, imagines Lady Philosophy visiting his cell. In prose and verse, she teaches him that true happiness lies not in fortune, wealth or fame but in goodness and God.",
+ "whyNow": "It was one of the most read books of the Middle Ages.",
+ "setting": {
+  "place": "A prison near Pavia, Italy",
+  "time": "Around 524 AD"
+ },
+ "themes": [
+  "Fortune",
+  "Happiness",
+  "Providence",
+  "Suffering"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it slowly with a teen.",
+  "notes": [
+   "The author awaits execution."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is the wheel of Fortune?",
+    "Did Philosophy console him?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Boethius in prison?",
+    "What does Lady Philosophy teach?",
+    "What is true happiness?",
+    "How does she answer free will?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where do you find comfort in hard times?",
+    "What makes you truly happy?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw Fortune's wheel."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Consolation of Philosophy (editions)",
+   "url": "https://openlibrary.org/works/OL1393130W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Consolation of Philosophy (facts)",
+   "url": "https://www.wikidata.org/wiki/Q861927",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Consolation of Philosophy, ebook #14328",
+   "url": "https://www.gutenberg.org/ebooks/14328",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "the-confessions-of-nat-turner",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "William Styron's novel imagines the inner life of Nat Turner, the enslaved preacher who led a bloody rebellion in Virginia in 1831, narrated by Turner from jail as he awaits execution. It won the Pulitzer and was fiercely criticized by Black writers for its portrayal.",
+ "whyNow": "It is a Pulitzer winner and a landmark of controversy about who tells history.",
+ "setting": {
+  "place": "Southampton County, Virginia",
+  "time": "1831; published 1967"
+ },
+ "themes": [
+  "Slavery",
+  "Rebellion",
+  "Faith",
+  "Voice"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Graphic violence, sexual content and racist language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who has the right to tell this story?",
+    "How did Styron portray Nat?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Nat rebel?",
+    "How does faith shape him?",
+    "What did critics object to?",
+    "How did Turner's real confession differ?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you read history told by outsiders?",
+    "How do you talk with teens about slavery?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read 'William Styron's Nat Turner: Ten Black Writers Respond.'"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Confessions of Nat Turner (editions)",
+   "url": "https://openlibrary.org/works/OL86542W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Confessions of Nat Turner (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7727343",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The confessions of Nat Turner.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015024078944",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for Fiction, 1968"
+ ]
+}
