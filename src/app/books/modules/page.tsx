@@ -10,6 +10,7 @@ import {
   WhyModule, WordsModule,
 } from "@/components/book/modules";
 import { FEATURED, RANK_DEFAULT, RANK_KIDS } from "@/components/book/layout";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 
 // The same for every visitor: cached, and refreshed at most once a minute.
 export const revalidate = 60;
@@ -94,7 +95,7 @@ export default async function ModulesPage() {
 
   return (
     <div className="page py-10">
-      <p className="eyebrow"><Link href="/books" className="hover:underline">Books</Link> · For reviewers</p>
+      <Breadcrumbs items={[{ label: "Books", href: "/books" }, { label: "Book page modules" }]} />
       <h1 className="mt-2 text-title">Book page modules</h1>
       <p className="mt-3 max-w-2xl text-lg">
         Every book page is built from these modules. Each one has a rule for when it appears, so feedback on a module changes every page that uses it.

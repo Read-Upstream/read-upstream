@@ -29,10 +29,10 @@ export default async function EventPage({ params, searchParams }: PageProps<"/re
   const m = ev && eventMarathon(ev.details);
   if (!ev || !m) notFound();
   const [cover, me] = await Promise.all([marathonCover(m).catch(() => null), currentPerson()]);
-  // Signed in: a way back to My Account's Events tab (Jordan, 11 Dec). Families without an account don't have one.
+  // Signed in: a way back to My Account's Events tab (Jordan, 11 Dec). Families without an account: back to Read-a-thons.
   const top = (
     <>
-      {me && <Breadcrumbs items={[eventsRoot, { label: eventTitle(m.title) }]} className="mb-6" />}
+      <Breadcrumbs items={[me ? eventsRoot : { label: "Read-a-thons", href: "/read-a-thons" }, { label: eventTitle(m.title) }]} className="mb-6" />
       <OrganizerBar slug={ev.slug} saved={saved} />
     </>
   );

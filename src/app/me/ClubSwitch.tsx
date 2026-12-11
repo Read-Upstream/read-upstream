@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 /**
- * A left-aligned toggle between the person's clubs, for the Dashboard and Book Club tabs (Jordan, 11 Dec).
+ * A left-aligned toggle between the person's clubs, for the Dashboard and My Book Clubs tabs (Jordan, 11 Dec).
  * Each club is a link to `?club=<slug>`, so the choice survives a reload and can be linked to.
  */
 export function ClubSwitch({ clubs, current, path }: { clubs: { slug: string; name: string }[]; current: string; path: string }) {

@@ -9,6 +9,7 @@ import { AudienceIcon } from "@/components/ClubIcons";
 import { AuthForm } from "@/components/AuthForm";
 import { MeetingHeader } from "@/components/MeetingCard";
 import { JoinButton } from "./JoinButton";
+import { Breadcrumbs, clubRoot } from "@/components/Breadcrumbs";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Join a book club", robots: { index: false }, referrer: "no-referrer" };
@@ -29,6 +30,7 @@ export default async function Join({ params, searchParams }: PageProps<"/c/[slug
 
   return (
     <div className="page page-form py-10">
+      <Breadcrumbs items={[clubRoot(false), { label: c.name, href: `/c/${slug}` }, { label: "Join" }]} className="mb-6" />
       <p className="eyebrow">You&rsquo;re invited</p>
       <div className="mt-2 flex items-center gap-3">
         <AudienceIcon audience={c.audience} size={48} />

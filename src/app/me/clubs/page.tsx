@@ -35,7 +35,7 @@ export default async function BookClubTab({ searchParams }: PageProps<"/me/clubs
     return (
       <div className="page py-8">
         <div className="flex flex-wrap items-end justify-between gap-4">
-          <h1 className="text-title">Book Club</h1>
+          <h1 className="text-title">My Book Clubs</h1>
           {startLink}
         </div>
         <div className="card mt-6 p-5">

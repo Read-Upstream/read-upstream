@@ -4,7 +4,6 @@ import { shareMeta } from "@/lib/share";
 import { allGuides } from "@/data/book-guides";
 import { BOOKS, LISTS } from "@/lib/books";
 import { BookFinder } from "./BookFinder";
-import { BooksNav } from "@/components/SubNav";
 import { catalogProps } from "./catalog";
 
 /** Served from cache, refreshed at most once a minute. */
@@ -21,7 +20,6 @@ export default async function BooksPage() {
   const guided = allGuides().map((g) => g.slug);
   return (
     <>
-      <BooksNav />
       <div className="page py-10">
         <h1 className="text-title">Books for book clubs</h1>
         <p className="mt-3 max-w-2xl text-lg">

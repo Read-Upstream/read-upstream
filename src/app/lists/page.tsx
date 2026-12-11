@@ -2,7 +2,6 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { shareMeta } from "@/lib/share";
 import { ListsClient } from "./ListsClient";
-import { BooksNav } from "@/components/SubNav";
 import { catalogProps } from "../books/catalog";
 
 export const metadata: Metadata = shareMeta({
@@ -18,7 +17,6 @@ export default async function ListsPage() {
   const catalog = await catalogProps();
   return (
     <>
-      <BooksNav />
       <div className="page py-10">
         <h1 className="text-title">Book lists</h1>
         <p className="mt-3 max-w-2xl text-lg">

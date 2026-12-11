@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { allShelves } from "@/lib/themes";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 
 export const metadata: Metadata = {
   title: "Books by theme and genre",
@@ -11,7 +12,7 @@ export default function ThemesPage() {
   const shelves = allShelves();
   return (
     <div className="page py-10">
-      <p className="eyebrow"><Link href="/books" className="hover:underline">Books</Link> · Themes</p>
+      <Breadcrumbs items={[{ label: "Books", href: "/books" }, { label: "Themes" }]} />
       <h1 className="mt-2 serif text-title">Books by theme and genre</h1>
       <p className="mt-3 max-w-2xl text-lg">Themes from our club guides, and genres from Wikidata. A shelf appears once three books share it.</p>
       <ul className="mt-8 flex flex-wrap gap-2">

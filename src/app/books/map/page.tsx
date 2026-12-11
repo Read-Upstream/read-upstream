@@ -1,8 +1,8 @@
-import Link from "next/link";
 import type { Metadata } from "next";
 import { BookMapSvg } from "@/components/book/BookMap";
 import { bookMap } from "@/lib/book-map";
 import { LISTS } from "@/lib/books";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 
 export const metadata: Metadata = {
   title: "The map of books",
@@ -13,7 +13,7 @@ export default function BookMapPage() {
   const g = bookMap();
   return (
     <div className="page py-10">
-      <p className="eyebrow"><Link href="/books" className="hover:underline">Books</Link> · Map</p>
+      <Breadcrumbs items={[{ label: "Books", href: "/books" }, { label: "Map" }]} />
       <h1 className="mt-2 serif text-title">The map of books</h1>
       <p className="mt-3 max-w-2xl text-lg">
         {g.nodes.length} books that appear on two or more of our {LISTS.length} lists. Each is joined to the books it is most often listed with,
