@@ -1,0 +1,69 @@
+{
+ "slug": "killing-the-mob",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Bill O'Reilly and Martin Dugard tell the story of organized crime in twentieth-century America, from the gangsters of Prohibition through the Mafia families and the lawmen who fought them, and the mob's reach into business, unions and politics.",
+ "whyNow": "It is a brisk, colorful history with real villains. A club can talk about crime, power and why the mob fascinates us.",
+ "setting": {
+  "place": "New York, Chicago, Las Vegas and beyond",
+  "time": "The 1930s to the 1980s; published 2021"
+ },
+ "themes": [
+  "Crime and power",
+  "Law enforcement",
+  "Corruption",
+  "Loyalty",
+  "Violence"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "For older teens, best read with a parent.",
+  "notes": [
+   "Frequent murders and mob violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which gangster or lawman fascinated you?",
+    "What surprised you about the mob's reach?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did the mob grow so powerful?",
+    "What finally broke it?",
+    "Why do films and books make gangsters glamorous?",
+    "Does organized crime still shape America?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Have you seen corruption up close in a town or business?",
+    "How do you talk with kids about crime in movies?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is the mob gone, or just changed?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

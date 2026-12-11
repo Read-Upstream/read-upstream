@@ -1,0 +1,70 @@
+{
+ "slug": "one-bullet-away",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Nathaniel Fick, a Dartmouth classics student who joined the Marines, tells of his training as an officer, his service in Afghanistan after 9/11, and his leadership of a reconnaissance platoon in the 2003 invasion of Iraq, the platoon also described in Generation Kill. He writes about leadership, the burdens of command and his doubts about how the war was run.",
+ "whyNow": "It is one of the best books on what it's like to lead young men in war. A club can talk about leadership, duty and conscience.",
+ "setting": {
+  "place": "Quantico, Afghanistan and Iraq",
+  "time": "1998 to 2003; published 2005"
+ },
+ "themes": [
+  "Leadership",
+  "Duty",
+  "Conscience",
+  "Brotherhood",
+  "War"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "A strong read for a teen considering military service.",
+  "notes": [
+   "Combat violence, including civilian deaths.",
+   "Strong language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about Marine officer training?",
+    "Which moment in Iraq stayed with you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What makes Fick a good leader?",
+    "How did he handle orders he thought were wrong?",
+    "What does the book say about the burden of command?",
+    "How did the war change him?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you led others through something hard?",
+    "What do you want your kids to know about service?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What does it mean to be 'one bullet away'?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

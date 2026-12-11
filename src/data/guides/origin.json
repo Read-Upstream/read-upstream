@@ -1,0 +1,70 @@
+{
+ "slug": "origin",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Dan Brown's Robert Langdon thriller opens at the Guggenheim Museum in Bilbao, where Edmond Kirsch, a billionaire futurist and Langdon's former student, plans to unveil a discovery that he says will answer where we come from and where we are going, and upend religion. When the event is attacked, Langdon flees across Spain with the museum's director to find Kirsch's secret.",
+ "whyNow": "It is a fast, puzzle-filled thriller with big questions about God, science and the future. A club can enjoy the ride and argue about its ideas.",
+ "setting": {
+  "place": "Bilbao, Barcelona and Madrid, Spain",
+  "time": "The present; published 2017"
+ },
+ "themes": [
+  "Science and religion",
+  "Artificial intelligence",
+  "Origins",
+  "The future",
+  "Faith"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A teen who likes thrillers could read it; good for a dinner-table debate.",
+  "notes": [
+   "Violent murders.",
+   "Challenges to religious belief."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did the twists surprise you?",
+    "Which setting in Spain would you most want to see?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Do you find Kirsch's discovery convincing?",
+    "Does science threaten religion, as Kirsch believes?",
+    "What did you make of Winston, the AI?",
+    "How fair is the book to people of faith?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do science and faith fit together in your family?",
+    "How do you talk with kids about AI?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Where do we come from, and where are we going?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

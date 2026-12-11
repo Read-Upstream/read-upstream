@@ -1,0 +1,69 @@
+{
+ "slug": "river-of-the-gods",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Candice Millard tells the story of the 1850s race to find the source of the Nile, through the rivalry between two British explorers, the brilliant, prickly Richard Burton and the younger John Hanning Speke, and the African guide Sidi Mubarak Bombay, without whom neither would have survived.",
+ "whyNow": "It is an adventure, a rivalry and a fresh look at who gets credit for discovery. A club can talk about ambition, friendship turned to enmity, and empire.",
+ "setting": {
+  "place": "East Africa and Britain",
+  "time": "1850s and 1860s; published 2022"
+ },
+ "themes": [
+  "Exploration",
+  "Rivalry",
+  "Empire",
+  "Credit and fame",
+  "Endurance"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A good read for a teen who loves adventure.",
+  "notes": [
+   "Disease and violence on the expeditions."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Burton or Speke: whose side were you on?",
+    "What did you learn about Sidi Mubarak Bombay?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What drove these men to risk so much?",
+    "Why did their partnership fall apart?",
+    "How does Millard give credit to the Africans who made the journey possible?",
+    "What did the 'discovery' mean for Africa?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has a rivalry pushed you to do more, or worse?",
+    "How do you teach kids about sharing credit?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Who really found the source of the Nile?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

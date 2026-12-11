@@ -1,0 +1,73 @@
+{
+ "slug": "starship-troopers",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Robert A. Heinlein's novel follows Juan 'Johnny' Rico, who joins the Mobile Infantry of a future Earth federation where only those who have served can vote, and fights in an interstellar war against an insect-like alien species. Between battles, his training and his teachers argue about duty, citizenship and the morality of force.",
+ "whyNow": "It is a classic of military science fiction and one of the most argued-over books in the genre. A club can debate its ideas about citizenship, service and violence.",
+ "setting": {
+  "place": "Earth, training camps and alien worlds",
+  "time": "The future; published 1959"
+ },
+ "themes": [
+  "Citizenship and service",
+  "Duty",
+  "War",
+  "Leadership",
+  "Coming of age"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "A great book for a parent and teen to argue about.",
+  "notes": [
+   "Battle violence.",
+   "A flogging and an execution."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Had you seen the film? How different is the book?",
+    "What did you make of Johnny Rico?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Should voting be earned through service?",
+    "What does the book say about violence and authority?",
+    "Some call the book militarist, others a defense of responsibility. Which is it?",
+    "How do Johnny's teachers shape him?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does citizenship ask of you?",
+    "How do you teach your kids about service?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Would you want to live in Heinlein's Federation?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Hugo Award for Best Novel, 1960"
+ ]
+}
