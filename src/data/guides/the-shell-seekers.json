@@ -1,0 +1,80 @@
+{
+ "slug": "the-shell-seekers",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Rosamunde Pilcher's novel follows Penelope Keeling, a woman in her sixties in the English countryside who owns a painting called The Shell Seekers, by her father, a Victorian artist. As her three grown children eye its value, she remembers her bohemian childhood in Cornwall and a wartime love.",
+ "whyNow": "It is a warm, absorbing family saga about memory, love and what matters most.",
+ "setting": {
+  "place": "Gloucestershire, London and Cornwall",
+  "time": "The 1980s and the war years; published 1987"
+ },
+ "themes": [
+  "Family",
+  "Memory",
+  "Love",
+  "Inheritance",
+  "Art"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Good for a teen who likes family sagas.",
+  "notes": [
+   "An affair and wartime death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Penelope's children?",
+    "Who should get the painting?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the painting matter so much?",
+    "How did the war shape Penelope?",
+    "What does Richard mean to her?",
+    "What does she choose in the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What family treasure matters to you?",
+    "How do you want to divide what you leave?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Ask about the story behind a family heirloom."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Shell Seekers (editions)",
+   "url": "https://openlibrary.org/works/OL134642W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Shell Seekers (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7763755",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

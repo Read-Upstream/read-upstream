@@ -1,0 +1,88 @@
+{
+ "slug": "shiloh",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Phyllis Reynolds Naylor's novel follows Marty Preston, an eleven-year-old boy in the hills of West Virginia who finds a beagle that has been abused by its owner, Judd Travers. Marty hides the dog, names him Shiloh, and lies to protect him, until he must bargain with Judd.",
+ "whyNow": "It is a moving story about doing right, honesty and the love of a dog.",
+ "setting": {
+  "place": "Friendly, West Virginia",
+  "time": "The present; published 1991"
+ },
+ "themes": [
+  "Honesty",
+  "Justice",
+  "Animals",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Alone from 8; aloud from 8",
+  "short": "8 and up",
+  "mode": "Read it aloud and talk about Marty's lies.",
+  "notes": [
+   "Animal abuse and a dog attack."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Marty right to hide Shiloh?",
+    "What did you think of Judd?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Marty lie?",
+    "When is lying wrong?",
+    "How does Marty deal with Judd?",
+    "Does Judd change?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When is it right to break a rule?",
+    "How do you teach kids to stand up for animals?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Help out at an animal shelter."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Shiloh (editions)",
+   "url": "https://openlibrary.org/works/OL13489W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Shiloh (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7496714",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Shiloh /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015024974142",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1992"
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "shadow",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Marcia Brown's picture book adapts a poem by Blaise Cendrars, inspired by African storytellers, about Shadow, a mysterious figure who follows people everywhere, dances with the fire and lurks in the dark. Her collages and cut-paper images create the eerie, magical mood.",
+ "whyNow": "It is a striking picture book about the wonder and mystery of shadows.",
+ "setting": {
+  "place": "An African village",
+  "time": "Published 1982"
+ },
+ "themes": [
+  "Mystery",
+  "Night",
+  "Imagination",
+  "Storytelling"
+ ],
+ "kids": {
+  "ages": "Aloud from 5",
+  "short": "5 and up",
+  "mode": "Make shadow shapes with a flashlight after reading.",
+  "notes": [
+   "The mood is eerie; some kids may find it spooky."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is Shadow?",
+    "Were you scared or curious?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does the art create mood?",
+    "Why is Shadow both good and scary?",
+    "Where do storytellers find Shadow?",
+    "What do shadows do at night?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What scared you as a child at night?",
+    "How do you help kids with fears?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make a shadow puppet show."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Shadow (editions)",
+   "url": "https://openlibrary.org/works/OL1672318W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Shadow (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7460438",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1983"
+ ]
+}

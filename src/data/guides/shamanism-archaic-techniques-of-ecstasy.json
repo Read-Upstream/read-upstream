@@ -1,0 +1,85 @@
+{
+ "slug": "shamanism-archaic-techniques-of-ecstasy",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mircea Eliade, a Romanian-born historian of religion, surveys shamanism from Siberia and Central Asia to the Americas and beyond. He describes the shaman's initiation, the trance journey to the sky or underworld, and the healing of the sick, and argues shamanism is among the oldest forms of religion.",
+ "whyNow": "It is the classic scholarly study of shamanism. A club can talk about religion's ancient roots.",
+ "setting": {
+  "place": "Siberia, Central Asia and the world",
+  "time": "Published 1951"
+ },
+ "themes": [
+  "Religion",
+  "Ecstasy",
+  "Healing",
+  "Myth"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults; it is scholarly.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about shamans?",
+    "Did Eliade's theory convince you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is a shaman's initiation?",
+    "What is the trance journey?",
+    "How do shamans heal?",
+    "Why does Eliade see it as so ancient?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What religious traditions shaped your family?",
+    "How do you talk with kids about other faiths?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read a creation myth from Siberia."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Shamanism: Archaic Techniques of Ecstasy (editions)",
+   "url": "https://openlibrary.org/works/OL748591W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Shamanism: Archaic Techniques of Ecstasy (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7487414",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Shamanism: archaic techniques of ecstasy.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106014682972",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "shogun",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "James Clavell's huge novel follows John Blackthorne, an English ship's pilot wrecked on the coast of Japan in 1600. He is caught up in a war among the great lords, becomes a samurai under the warlord Toranaga, and falls in love with Mariko, his translator, while learning a culture very different from his own.",
+ "whyNow": "It is a gripping epic that introduced millions to feudal Japan. A club can talk about culture shock and loyalty.",
+ "setting": {
+  "place": "Japan",
+  "time": "1600; published 1975"
+ },
+ "themes": [
+  "Culture",
+  "Loyalty",
+  "Power",
+  "Love",
+  "Honor"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for older readers; it is long.",
+  "notes": [
+   "Violence, executions, ritual suicide and sex."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Blackthorne learn about Japan?",
+    "What did you think of Toranaga?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Blackthorne change?",
+    "What does honor mean to Mariko?",
+    "How does Toranaga plan?",
+    "What does the book get right or wrong about Japan?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you been an outsider?",
+    "How do you learn a new culture?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn ten words of Japanese."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Shōgun (editions)",
+   "url": "https://openlibrary.org/works/OL2918756W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Shōgun (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1336124",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Shōgun : a novel of Japan /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000661705",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "slug": "short-stories",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Franz Kafka's short stories include 'The Metamorphosis', in which Gregor Samsa wakes up as a giant insect, 'The Judgment', 'In the Penal Colony', 'A Hunger Artist' and many short parables. They show people trapped by guilt, families and strange powers.",
+ "whyNow": "They are some of the most influential stories ever written. A club can read one per meeting.",
+ "setting": {
+  "place": "Prague and unnamed places",
+  "time": "The early 1900s"
+ },
+ "themes": [
+  "Guilt",
+  "Alienation",
+  "Family",
+  "Power",
+  "Absurdity"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Start with 'The Metamorphosis' together.",
+  "notes": [
+   "Disturbing images, a suicide and an execution machine."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which story stayed with you?",
+    "What did you make of Gregor's family?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Gregor become an insect?",
+    "What is the penal colony's machine?",
+    "Why does the hunger artist starve?",
+    "What does 'Kafkaesque' mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you felt like a stranger in your family?",
+    "How do families treat someone who can't work?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a one-paragraph parable."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Short Stories (editions)",
+   "url": "https://openlibrary.org/works/OL498623W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

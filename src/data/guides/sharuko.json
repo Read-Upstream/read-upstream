@@ -1,0 +1,74 @@
+{
+ "slug": "sharuko",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Monica Brown's bilingual picture book, illustrated by Elisa Chavarri, tells the life of Julio C. Tello, an Indigenous Peruvian boy nicknamed Sharuko, 'brave', who grew up to be a great archaeologist. He proved that Peru's ancient cultures were Indigenous and worked to protect their treasures.",
+ "whyNow": "It is an inspiring true story about curiosity and pride in your heritage.",
+ "setting": {
+  "place": "Peru",
+  "time": "1880 to 1947; published 2020"
+ },
+ "themes": [
+  "Heritage",
+  "Curiosity",
+  "Courage",
+  "History"
+ ],
+ "kids": {
+  "ages": "Aloud from 5",
+  "short": "5 and up",
+  "mode": "Read it in English and Spanish.",
+  "notes": [
+   "Skulls and burial sites appear."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Sharuko discover?",
+    "Why was his nickname 'brave'?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Tello study the past?",
+    "What did he prove about Peru?",
+    "How did he protect the treasures?",
+    "Why does heritage matter?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you know about your ancestors?",
+    "How do you teach kids pride in heritage?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit a museum or look up an ancient site in Peru."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Sharuko (editions)",
+   "url": "https://openlibrary.org/works/OL22055646W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

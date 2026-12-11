@@ -1,0 +1,74 @@
+{
+ "slug": "shirley-chisholm-is-a-verb",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Veronica Chambers's picture book, illustrated by Rachelle Baker, tells the life of Shirley Chisholm, the first Black woman elected to Congress, in 1968, and the first Black woman to run for a major party's presidential nomination, in 1972. It invites kids to 'Shirley Chisholm' it themselves by speaking up and taking action.",
+ "whyNow": "It is a lively introduction to a trailblazing leader.",
+ "setting": {
+  "place": "Brooklyn, Barbados and Washington",
+  "time": "1924 to 2005; published 2020"
+ },
+ "themes": [
+  "Leadership",
+  "Courage",
+  "Politics",
+  "Speaking up"
+ ],
+ "kids": {
+  "ages": "Aloud from 5",
+  "short": "5 and up",
+  "mode": "Talk about something your child wants to change.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Shirley Chisholm do first?",
+    "How would you be a verb?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did she learn in Barbados?",
+    "Why did she run for president?",
+    "What obstacles did she face?",
+    "What does it mean to be a verb?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What change do you want to see?",
+    "How do you teach kids to speak up?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a campaign poster for a cause you care about."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Shirley Chisholm is a Verb (editions)",
+   "url": "https://openlibrary.org/works/OL22571747W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

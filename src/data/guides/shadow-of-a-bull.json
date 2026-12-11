@@ -1,0 +1,88 @@
+{
+ "slug": "shadow-of-a-bull",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Maia Wojciechowska's novel follows Manolo Olivar, the son of a famous bullfighter killed in the ring, in a small town in Andalusia. Everyone expects him to follow his father, but Manolo is afraid and wonders whether he has the courage, and whether he wants to fight at all.",
+ "whyNow": "It is a thoughtful story about courage and choosing your own path.",
+ "setting": {
+  "place": "Arcangel, Andalusia, Spain",
+  "time": "The 1960s; published 1964"
+ },
+ "themes": [
+  "Courage",
+  "Fathers and sons",
+  "Expectations",
+  "Choice"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it alongside your child.",
+  "notes": [
+   "Bullfighting injuries and a father's death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Would you have faced the bull?",
+    "What did you think of Manolo's choice?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the town expect so much?",
+    "What is true courage?",
+    "What does Manolo want to be?",
+    "What does the ending mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What expectations did you feel as a kid?",
+    "How do you help kids choose their own path?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write about something you'd love to do."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Shadow of a Bull (editions)",
+   "url": "https://openlibrary.org/works/OL3973429W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Shadow of a Bull (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7460662",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Shadow of a bull. /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015012213990",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1965"
+ ]
+}
