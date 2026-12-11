@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Breadcrumbs, clubRoot, meetingCrumb } from "@/components/Breadcrumbs";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { chapterPrivate, getChapter } from "@/lib/db";
@@ -89,9 +90,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
 
   return (
     <div className="page py-10">
-      <Link href={`/c/${c.slug}`} className="text-sm font-semibold text-fg underline">
-        ‹ {c.name}
-      </Link>
+      <Breadcrumbs items={[clubRoot(Boolean(role)), { label: c.name, href: `/c/${c.slug}` }, meetingCrumb(c.slug, m, false)]} />
       <header className="mt-6 flex gap-5 sm:gap-8">
         <Cover
           src={m.book_cover_url}
