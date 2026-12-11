@@ -1,0 +1,79 @@
+{
+ "slug": "knuffle-bunny",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mo Willems's picture book, with drawings over black-and-white photos of Brooklyn, tells of Trixie, a toddler who can't talk yet, who goes to the laundromat with her dad and leaves her beloved stuffed bunny behind. She tries everything to tell him, and he finally understands.",
+ "whyNow": "It is a very funny, true-to-life story every parent of a toddler recognizes.",
+ "setting": {
+  "place": "Brooklyn, a laundromat and home",
+  "time": "One afternoon; published 2004"
+ },
+ "themes": [
+  "Communication",
+  "Family",
+  "Love of a toy",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "A favorite read-aloud for toddlers and preschoolers.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is your Knuffle Bunny?",
+    "What was Trixie trying to say?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why doesn't Daddy understand?",
+    "How does Trixie show her feelings?",
+    "Who figures it out first?",
+    "What is Trixie's first word?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did your toddler lose that caused a meltdown?",
+    "How do you help kids who can't find the words?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Aggle flaggle klabble!"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Knuffle Bunny (editions)",
+   "url": "https://openlibrary.org/works/OL5760001W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Knuffle Bunny (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6423830",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

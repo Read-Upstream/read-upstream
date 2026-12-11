@@ -1,0 +1,87 @@
+{
+ "slug": "little-house-on-the-prairie",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Laura Ingalls Wilder's novel, based on her childhood, tells how the Ingalls family leaves Wisconsin in a covered wagon and settles on the prairie in Kansas around 1870. Pa builds a log cabin, the family faces wolves, fever, a prairie fire and tense meetings with the Osage people, and finally must leave the land.",
+ "whyNow": "It is a classic of American pioneer life for family reading. Parents today will want to talk about how it portrays Native Americans.",
+ "setting": {
+  "place": "Indian Territory in Kansas",
+  "time": "About 1869 to 1871; published 1935"
+ },
+ "themes": [
+  "Family",
+  "Pioneer life",
+  "Self-reliance",
+  "Hardship",
+  "Native Americans and settlers"
+ ],
+ "kids": {
+  "ages": "Alone from 8; aloud from 6",
+  "short": "6 and up",
+  "mode": "A wonderful family read-aloud; talk together about Ma's views of the Osage.",
+  "notes": [
+   "Racist attitudes toward Native Americans from some characters.",
+   "Illness and danger."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What part of pioneer life would you love?",
+    "What part would be hardest?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Pa build a home from nothing?",
+    "How does the family treat the Osage, and how do the Osage treat them?",
+    "Why do they have to leave?",
+    "How do Laura and Mary differ?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What stories of your family's past do you tell?",
+    "How do you read older books with your kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Whose land was it?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Little House on the Prairie (editions)",
+   "url": "https://openlibrary.org/works/OL1719792W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Little House on the Prairie (facts)",
+   "url": "https://www.wikidata.org/wiki/Q687432",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Little house on the prairie /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076002893969",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

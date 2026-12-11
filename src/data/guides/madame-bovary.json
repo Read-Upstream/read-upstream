@@ -1,0 +1,87 @@
+{
+ "slug": "madame-bovary",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Gustave Flaubert's novel follows Emma Bovary, a doctor's wife in provincial France who has filled her head with romantic novels and finds her marriage to the kind, dull Charles unbearable. She seeks the passion she has read about in affairs and luxury, and falls into debt and despair.",
+ "whyNow": "It is one of the founding works of the modern novel, famous for its style. A club can talk about desire, illusion and marriage.",
+ "setting": {
+  "place": "Tostes, Yonville and Rouen, Normandy",
+  "time": "The 1830s and 1840s; published 1857"
+ },
+ "themes": [
+  "Desire",
+  "Illusion",
+  "Marriage",
+  "Debt",
+  "Romance and reality"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "Adultery.",
+   "A suicide by poison, described in detail."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you pity Emma, judge her, or both?",
+    "What did you think of Charles?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who or what is to blame for Emma's fate?",
+    "How do romantic novels shape her?",
+    "What does Flaubert think of provincial life?",
+    "Why was the book put on trial?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What stories shaped your expectations of love?",
+    "How do you help kids tell fantasy from real life?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is Emma a tragic heroine?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Madame Bovary (editions)",
+   "url": "https://openlibrary.org/works/OL893707W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Madame Bovary (facts)",
+   "url": "https://www.wikidata.org/wiki/Q193417",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Madame Bovary, ebook #14155",
+   "url": "https://www.gutenberg.org/ebooks/14155",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

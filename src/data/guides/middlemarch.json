@@ -1,0 +1,86 @@
+{
+ "slug": "middlemarch",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "George Eliot's novel follows the people of a provincial English town around 1830, especially Dorothea Brooke, an idealistic young woman who marries a dry old scholar hoping to serve a great work, and Tertius Lydgate, an ambitious young doctor whose marriage and debts hold him back, along with many neighbors whose lives touch theirs.",
+ "whyNow": "It is often called the greatest English novel, wise about marriage, ambition and ordinary goodness. A club ready for a long read will find endless things to discuss.",
+ "setting": {
+  "place": "Middlemarch, a town in the English Midlands",
+  "time": "1829 to 1832; published 1871 to 1872"
+ },
+ "themes": [
+  "Marriage",
+  "Ambition",
+  "Idealism",
+  "Community",
+  "Ordinary goodness"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "A long classic for adults or a devoted older teen.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which character did you love, and which annoy you?",
+    "Did the length put you off, or pull you in?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Dorothea marry Casaubon?",
+    "What goes wrong for Lydgate?",
+    "What does the book say about small, unseen good deeds?",
+    "How does Eliot treat gossip and community?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Whose quiet goodness has shaped your life?",
+    "What do you want your kids to know about marriage?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Which marriage in Middlemarch is happiest?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Middlemarch (editions)",
+   "url": "https://openlibrary.org/works/OL20867W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Middlemarch (facts)",
+   "url": "https://www.wikidata.org/wiki/Q313129",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Middlemarch, ebook #145",
+   "url": "https://www.gutenberg.org/ebooks/145",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
