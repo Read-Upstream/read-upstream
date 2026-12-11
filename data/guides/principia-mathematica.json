@@ -1,0 +1,39 @@
+{
+ "summary": "Alfred North Whitehead and Bertrand Russell's three-volume work tries to show that all of mathematics can be built from logic alone. With precise symbols, they derive arithmetic from basic logical rules; famously, the proof that 1 + 1 = 2 takes hundreds of pages.",
+ "whyNow": "It is a landmark of logic and philosophy. A club can talk about what we can prove.",
+ "setting": [
+  "Cambridge, England",
+  "Published 1910 to 1913"
+ ],
+ "themes": [
+  "Logic",
+  "Mathematics",
+  "Proof",
+  "Philosophy"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults who love logic.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "open": [
+  "Did you try to read the symbols?",
+  "Why would anyone prove 1 + 1 = 2?"
+ ],
+ "big": [
+  "What is logicism?",
+  "What is Russell's paradox?",
+  "How did Gödel challenge the project?",
+  "What can logic prove?"
+ ],
+ "home": [
+  "What do you believe without proof?",
+  "How do you teach kids to reason?"
+ ],
+ "last": [
+  "Try a simple logic puzzle together."
+ ]
+}

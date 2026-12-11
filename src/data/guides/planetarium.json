@@ -1,0 +1,74 @@
+{
+ "slug": "planetarium",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Raman Prinja, an astrophysicist, wrote this large, beautiful book of the solar system, stars, galaxies and the universe, illustrated by Chris Wormell. Like walking through a museum, each 'gallery' explains a part of space with detailed pictures.",
+ "whyNow": "It is a gorgeous introduction to astronomy for curious kids.",
+ "setting": {
+  "place": "The universe",
+  "time": "Published 2018"
+ },
+ "themes": [
+  "Space",
+  "Science",
+  "Wonder",
+  "Astronomy"
+ ],
+ "kids": {
+  "ages": "Alone from 8; aloud from 6",
+  "short": "6 and up",
+  "mode": "Look at one gallery a night, then go stargazing.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which planet would you visit?",
+    "What surprised you about stars?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How big is the universe?",
+    "How are stars born?",
+    "What is a galaxy?",
+    "What are astronomers still trying to learn?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did you wonder about the stars as a kid?",
+    "How do you encourage curiosity?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Go outside and find a constellation."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Planetarium (editions)",
+   "url": "https://openlibrary.org/works/OL20516168W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

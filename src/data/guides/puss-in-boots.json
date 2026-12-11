@@ -1,0 +1,85 @@
+{
+ "slug": "puss-in-boots",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Charles Perrault's fairy tale tells of a poor miller's son who inherits only a cat. The clever cat asks for a pair of boots and a bag, then tricks a king and an ogre to win his master a castle, a fortune and the hand of a princess.",
+ "whyNow": "It is a classic trickster tale. A family can talk about whether the cat's tricks are fair.",
+ "setting": {
+  "place": "The French countryside",
+  "time": "A folktale; published 1697"
+ },
+ "themes": [
+  "Cleverness",
+  "Tricks",
+  "Loyalty",
+  "Fairy tales"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read it aloud and talk about the cat's tricks.",
+  "notes": [
+   "The cat eats the ogre."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was the cat's best trick?",
+    "Was it fair?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the cat help his master?",
+    "How does he fool the ogre?",
+    "Who is the Marquis of Carabas?",
+    "Is lying OK if it helps?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When is cleverness good?",
+    "How do you teach kids about honesty?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw Puss in his boots."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Puss in Boots (editions)",
+   "url": "https://openlibrary.org/works/OL31799099W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Puss in Boots (facts)",
+   "url": "https://www.wikidata.org/wiki/Q120669834",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Puss in boots;",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044089138655",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

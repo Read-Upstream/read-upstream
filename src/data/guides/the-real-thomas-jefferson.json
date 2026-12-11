@@ -1,0 +1,74 @@
+{
+ "slug": "the-real-thomas-jefferson",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "This book from the National Center for Constitutional Studies tells the life of Thomas Jefferson, author of the Declaration of Independence and third president, and then presents a selection of his own writings and letters on liberty, education, religion and government.",
+ "whyNow": "It lets families read Jefferson in his own words. A club can talk about his ideals and his contradictions.",
+ "setting": {
+  "place": "Virginia, Philadelphia, Paris and Washington",
+  "time": "1743 to 1826; published 1983"
+ },
+ "themes": [
+  "Liberty",
+  "Founding",
+  "Education",
+  "Government"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Read his letters together.",
+  "notes": [
+   "Slavery and Jefferson's ownership of enslaved people."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which of his writings stayed with you?",
+    "How do you weigh his ideals against his slaveholding?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did Jefferson believe about liberty?",
+    "Why did he found the University of Virginia?",
+    "What did he think about religion?",
+    "How do we judge founders today?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about heroes' flaws?",
+    "What founding ideals do you live by?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the Declaration of Independence aloud."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Real Thomas Jefferson (editions)",
+   "url": "https://openlibrary.org/works/OL16811168W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

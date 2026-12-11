@@ -1,0 +1,68 @@
+{
+ "slug": "the-real-benjamin-franklin",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Andrew M. Allison and others from the National Center for Constitutional Studies tell the life of Benjamin Franklin, the printer, inventor, scientist, writer and diplomat, and then present selections from his writings, including his autobiography and Poor Richard's sayings.",
+ "whyNow": "It lets families meet Franklin in his own words. A club can talk about self-improvement and public service.",
+ "setting": {
+  "place": "Boston, Philadelphia, London and Paris",
+  "time": "1706 to 1790; published 1982"
+ },
+ "themes": [
+  "Self-improvement",
+  "Invention",
+  "Public service",
+  "Founding"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Try his list of thirteen virtues together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which of Franklin's inventions do you like?",
+    "Which saying stayed with you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Franklin improve himself?",
+    "What did he do for Philadelphia?",
+    "How did he help win the Revolution?",
+    "What were his thirteen virtues?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which virtue do you want to work on?",
+    "How do you teach kids to be useful?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Pick one of Franklin's virtues to practice for a week."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

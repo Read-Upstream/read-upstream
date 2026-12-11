@@ -1,0 +1,85 @@
+{
+ "slug": "the-pied-piper-of-hamelin",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Robert Browning's poem retells the legend of the town of Hamelin, overrun by rats. A strange piper in a red and yellow coat offers to rid the town of them for a thousand guilders. He pipes the rats into the river, but when the mayor refuses to pay, he pipes away all the town's children.",
+ "whyNow": "It is a vivid, rhythmic poem about keeping promises.",
+ "setting": {
+  "place": "Hamelin, Germany",
+  "time": "A legend from 1284; poem published 1842"
+ },
+ "themes": [
+  "Promises",
+  "Greed",
+  "Consequences",
+  "Legend"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 6",
+  "short": "6 and up",
+  "mode": "Read it aloud; the rhythm is great.",
+  "notes": [
+   "Children are led away forever."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why didn't the mayor pay?",
+    "Where did the children go?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the town break its promise?",
+    "How does the piper punish them?",
+    "What happens to the lame boy?",
+    "What does the poem teach?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you broken a promise?",
+    "How do you teach kids to keep their word?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw the piper's coat."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Pied Piper of Hamelin (editions)",
+   "url": "https://openlibrary.org/works/OL284393W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Pied Piper of Hamelin (facts)",
+   "url": "https://www.wikidata.org/wiki/Q56653692",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Pied Piper of Hamelin, ebook #18343",
+   "url": "https://www.gutenberg.org/ebooks/18343",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

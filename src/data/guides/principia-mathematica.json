@@ -1,0 +1,85 @@
+{
+ "slug": "principia-mathematica",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Alfred North Whitehead and Bertrand Russell's three-volume work tries to show that all of mathematics can be built from logic alone. With precise symbols, they derive arithmetic from basic logical rules; famously, the proof that 1 + 1 = 2 takes hundreds of pages.",
+ "whyNow": "It is a landmark of logic and philosophy. A club can talk about what we can prove.",
+ "setting": {
+  "place": "Cambridge, England",
+  "time": "Published 1910 to 1913"
+ },
+ "themes": [
+  "Logic",
+  "Mathematics",
+  "Proof",
+  "Philosophy"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults who love logic.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you try to read the symbols?",
+    "Why would anyone prove 1 + 1 = 2?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is logicism?",
+    "What is Russell's paradox?",
+    "How did Gödel challenge the project?",
+    "What can logic prove?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you believe without proof?",
+    "How do you teach kids to reason?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Try a simple logic puzzle together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Principia Mathematica (editions)",
+   "url": "https://openlibrary.org/works/OL1133702W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Principia Mathematica (facts)",
+   "url": "https://www.wikidata.org/wiki/Q163335",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Principia mathematica, vol. 1 (of 3), ebook #78050",
+   "url": "https://www.gutenberg.org/ebooks/78050",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

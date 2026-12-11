@@ -1,0 +1,75 @@
+{
+ "slug": "resilience",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Eric Greitens, a former Navy SEAL, wrote these letters to a fellow SEAL, Zach Walker, who was struggling after coming home from war. Drawing on ancient philosophers and his own experience, he writes about pain, purpose, friendship and how to build resilience. In 2018 Greitens resigned as governor of Missouri amid scandal.",
+ "whyNow": "It is a practical book about facing hardship. A club can test its advice against their own struggles.",
+ "setting": {
+  "place": "America",
+  "time": "Published 2015"
+ },
+ "themes": [
+  "Resilience",
+  "Pain",
+  "Purpose",
+  "Friendship",
+  "Character"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read one letter at a time.",
+  "notes": [
+   "Discussion of war trauma and suicide."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which letter helped you most?",
+    "How do you build resilience?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is resilience?",
+    "How do the ancient philosophers help?",
+    "Why are friends important?",
+    "How do we use pain?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids face hard things?",
+    "What hardship made you stronger?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a letter to a friend who is struggling."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Resilience (editions)",
+   "url": "https://openlibrary.org/works/OL17364753W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

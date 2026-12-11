@@ -1,0 +1,88 @@
+{
+ "slug": "rapunzel-zelinsky",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Paul O. Zelinsky's picture book retells the fairy tale with paintings inspired by the Italian Renaissance. A witch takes a baby girl named Rapunzel and locks her in a tower. A prince climbs her long golden hair, and after the witch discovers them, they must find each other again.",
+ "whyNow": "It is a gorgeous, painterly retelling of a classic tale.",
+ "setting": {
+  "place": "A tower in an Italian landscape",
+  "time": "A folktale; published 1997"
+ },
+ "themes": [
+  "Love",
+  "Freedom",
+  "Fairy tales",
+  "Loss"
+ ],
+ "kids": {
+  "ages": "Aloud from 5",
+  "short": "5 and up",
+  "mode": "Look closely at the Renaissance-style paintings.",
+  "notes": [
+   "The prince is blinded by thorns."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did the witch lock Rapunzel away?",
+    "How did the prince find her?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the witch want Rapunzel?",
+    "How does the prince climb the tower?",
+    "What happens when they are found?",
+    "How do the paintings feel?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you protect kids without locking them in?",
+    "Which fairy tale did you love?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw Rapunzel's tower."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Rapunzel (editions)",
+   "url": "https://openlibrary.org/works/OL3354586W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Rapunzel (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7294401",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Rapunzel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015040339163",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1998"
+ ]
+}
