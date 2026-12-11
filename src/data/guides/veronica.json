@@ -1,0 +1,86 @@
+{
+ "slug": "veronica",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mary Gaitskill's novel follows Alison, a former model now aging, ill and cleaning offices in California. She remembers her glamorous life in 1980s New York and Paris, and her friendship with Veronica, an older, awkward office worker who died of AIDS.",
+ "whyNow": "It is a dark, intense novel about beauty, illness and friendship. A club can talk about what we owe each other.",
+ "setting": {
+  "place": "San Francisco, New York and Paris",
+  "time": "The 1970s to the 2000s; published 2005"
+ },
+ "themes": [
+  "Beauty",
+  "Friendship",
+  "Illness",
+  "Memory",
+  "Shame"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "18 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Explicit sex, drug use, AIDS and illness."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Veronica?",
+    "Did you like Alison?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Alison drawn to Veronica?",
+    "How does beauty shape Alison's life?",
+    "How does the book treat AIDS?",
+    "What does Alison owe Veronica?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What friends from your past do you think of?",
+    "How do you age with grace?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write about a friend you lost touch with."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Veronica (editions)",
+   "url": "https://openlibrary.org/works/OL2717744W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Veronica (facts)",
+   "url": "https://www.wikidata.org/wiki/Q127602689",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Veronica /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015062594638",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "a-vindication-of-the-rights-of-woman",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mary Wollstonecraft's essay argues that women are not naturally inferior to men but only seem so because they are denied education. She calls for girls to be educated alongside boys, so women can be rational companions, good mothers and full citizens.",
+ "whyNow": "It is a founding work of feminism and still a strong argument about education and character. A club can test it against today.",
+ "setting": {
+  "place": "England and France",
+  "time": "Published 1792"
+ },
+ "themes": [
+  "Women",
+  "Education",
+  "Reason",
+  "Virtue",
+  "Equality"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read a chapter together; the style is old but the ideas are clear.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What argument persuaded you most?",
+    "What surprised you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Wollstonecraft blame education?",
+    "What does she say about manners and beauty?",
+    "How should women be educated?",
+    "How does her view of virtue differ from ours?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you educate your daughters and sons?",
+    "What would Wollstonecraft think of today?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a letter to Wollstonecraft."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Vindication of the Rights of Woman (editions)",
+   "url": "https://openlibrary.org/works/OL34685917W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Vindication of the Rights of Woman (facts)",
+   "url": "https://www.wikidata.org/wiki/Q300646",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A Vindication of the Rights of Woman, ebook #3420",
+   "url": "https://www.gutenberg.org/ebooks/3420",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

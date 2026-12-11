@@ -1,0 +1,74 @@
+{
+ "slug": "uncle-bobbys-wedding",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Sarah S. Brannen's picture book follows Chloe, a guinea pig who loves her Uncle Bobby. When he announces he is marrying his partner Jamie, Chloe worries she will lose her special time with him, until Bobby and Jamie show her she is gaining another uncle.",
+ "whyNow": "It is a gentle story about a child's fear of change in a family.",
+ "setting": {
+  "place": "Chloe's family home",
+  "time": "Published 2008"
+ },
+ "themes": [
+  "Family",
+  "Change",
+  "Love",
+  "Weddings"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "A good book for a child about to see a family member marry.",
+  "notes": [
+   "It shows a same-sex wedding; families may wish to read it first."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why was Chloe worried?",
+    "What did she learn?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Chloe feel about the wedding?",
+    "How do Bobby and Jamie help her?",
+    "What does she gain?",
+    "What does a wedding change?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids with family changes?",
+    "Who was your favorite uncle or aunt?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw your family."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Uncle Bobby's Wedding (editions)",
+   "url": "https://openlibrary.org/works/OL9342206W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "slug": "utopia",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Thomas More's work, written in Latin, describes the imaginary island of Utopia, as reported by the traveler Raphael Hythloday. Utopians share all property, work six hours a day, choose their leaders and tolerate many religions, a sharp contrast to the injustices of More's England.",
+ "whyNow": "It gave us the word utopia and is still a great starting point for talking about the ideal society.",
+ "setting": {
+  "place": "The island of Utopia and England",
+  "time": "Published 1516"
+ },
+ "themes": [
+  "The ideal society",
+  "Justice",
+  "Property",
+  "Religion",
+  "Politics"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read Book Two together and debate it.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Would you want to live in Utopia?",
+    "What surprised you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do Utopians share property?",
+    "What is wrong with More's England?",
+    "Does More believe in Utopia?",
+    "What does 'utopia' mean in Greek?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would your ideal society look like?",
+    "What would you give up for it?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Design your own island."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Utopia (editions)",
+   "url": "https://openlibrary.org/works/OL15366912W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Utopia, ebook #2130",
+   "url": "https://www.gutenberg.org/ebooks/2130",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "u-s-a",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Dos Passos's trilogy, The 42nd Parallel, 1919 and The Big Money, follows a dozen Americans from 1900 to the 1920s. It mixes their stories with newsreels of headlines and songs, short portraits of famous Americans, and the 'Camera Eye', a stream of the author's memories.",
+ "whyNow": "It is a bold, panoramic portrait of America in the early 1900s. A club can talk about its form and politics.",
+ "setting": {
+  "place": "Across America and Europe",
+  "time": "1900 to 1930; published 1930 to 1936"
+ },
+ "themes": [
+  "America",
+  "Capitalism",
+  "War",
+  "Labor",
+  "Change"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Read one volume to start.",
+  "notes": [
+   "Sex, violence and language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which character's story stayed with you?",
+    "What did you think of the Newsreels?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why mix fiction and fact?",
+    "What does Dos Passos say about capitalism?",
+    "How does the First World War change the characters?",
+    "What does the trilogy say about America?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How has America changed in your lifetime?",
+    "What headlines define your era?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make a newsreel of this year."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "U.S.A. (editions)",
+   "url": "https://openlibrary.org/works/OL1217995W",
+   "by": "Open Library"
+  },
+  {
+   "label": "U.S.A. (facts)",
+   "url": "https://www.wikidata.org/wiki/Q971694",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "U. S. A. I. The 42nd parallel. II.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000265261",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
