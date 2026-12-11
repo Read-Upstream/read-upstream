@@ -387,7 +387,8 @@ export default async function Home() {
   const cpfBooks = books.filter((b) => b.l.includes("21cpf") && !HOME_SKIP.has(b.t));
   // Lead with screens, then one topic after another, in the order the list gives them
   const trends = mixTopics(cpfBooks, "10 to 25");
-  const noteworthy = ["oedb-50", "bestsellers", "britannica-12", "aom-100"]
+  // The fourth list was "100 Books Every Man Should Read"; swapped for one that welcomes women's and mixed groups (Jordan, 11 Dec).
+  const noteworthy = ["oedb-50", "bestsellers", "britannica-12", "bokklubben"]
     .map((id) => lists.find((l) => l.id === id))
     .filter((l): l is L => !!l);
   const adults = centreOut(top("adult", (b) => b.k !== true && !!b.a).map((b) => [b]));
