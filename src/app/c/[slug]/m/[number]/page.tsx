@@ -4,12 +4,13 @@ import type { Metadata } from "next";
 import { chapterPrivate, getChapter } from "@/lib/db";
 import { videoLabel } from "@/lib/where";
 import { currentPerson, membersOf, roleIn } from "@/lib/members";
-import { attendanceFor, detailsFor, guestsFor, headCount, mapsUrl, meetingAddress, myRsvps, publicReviewsFor, questionsFor, reviewsFor, rsvpsFor } from "@/lib/meetings";
+import { attendanceFor, detailsFor, guestsFor, headCount, meetingAddress, myRsvps, publicReviewsFor, questionsFor, reviewsFor, rsvpsFor } from "@/lib/meetings";
 import { isKidsClub, publicClub } from "@/lib/clubs";
 import { isUndated, todayISO } from "@/lib/dates";
 import { MeetingRecord, MeetingWhen } from "@/components/MeetingCard";
 import { Cover } from "@/components/Cover";
-import { PinIcon, VideoIcon } from "@/components/ClubIcons";
+import { VideoIcon } from "@/components/ClubIcons";
+import { PlaceLines } from "@/components/PlaceLines";
 import { CalendarButtons } from "@/components/CalendarButtons";
 import { ReviewQuote } from "@/components/ReviewQuote";
 import { RecordOpener } from "../../RecordOpener";
@@ -103,16 +104,9 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
           <h1 className="mt-1 text-title">{m.book_title ?? "Book to be chosen"}</h1>
           {m.book_author && <p className="serif mt-1 text-subheading text-fg-muted">{m.book_author}</p>}
           {(place || host || address || c.virtual) && <ul className="mt-4 space-y-1.5">
-            {place && (
-              <li className="flex items-center gap-2">
-                <PinIcon size={22} />
-                <span>{place}</span>
-              </li>
-            )}
-            {address && (
-              <li className="flex items-center gap-2">
-                <PinIcon size={22} />
-                <a href={mapsUrl(address)} target="_blank" rel="noopener" className="link">{address}</a>
+            {(place || address) && (
+              <li>
+                <PlaceLines place={place} address={address} town={c.town} />
               </li>
             )}
             {c.virtual && (

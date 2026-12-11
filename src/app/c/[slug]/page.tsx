@@ -7,7 +7,7 @@ import { isKidsClub, publicWhere, AUDIENCE_LABEL } from "@/lib/clubs";
 import { MemberArea } from "./MemberArea";
 import { ClubPageView } from "./ClubPageView";
 import { todayISO } from "@/lib/dates";
-import { weeklyPicks } from "@/lib/switchups";
+import { switchUpPicks } from "@/lib/switchups";
 import { detailsFor, headCount, meetingAddress, myRsvps, rsvpsFor, takesFor } from "@/lib/meetings";
 
 export const dynamic = "force-dynamic";
@@ -35,11 +35,11 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
       ? await (async () => {
           const [priv, proposals, members] = await Promise.all([chapterPrivate(slug), openProposals(c.id), membersOf(c.id)]);
           const canInvite = role === "organizer" || priv?.whoCanInvite === "members";
-          const picks = priv?.mix && priv.listed ? weeklyPicks(c, priv.mix, [], undefined, 20) : [];
+          const picks = priv?.mix && priv.listed ? switchUpPicks(c, priv.mix, [], undefined, 20) : [];
           return {
             proposals,
             count: members.length,
-            // The "Invite someone" card, unless the organizer switched off encouraging invites.
+            // The Copy invite link button at the top, unless the organizer switched off encouraging invites.
             inviteCode: canInvite && priv?.invitePrompt !== false ? priv?.inviteCode ?? null : null,
             voting: priv?.bookPicking === "vote",
             together: priv?.bookPicking === "group",
@@ -73,6 +73,7 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
       nextDetails={nextDetails}
       nextAddress={nextAddress}
       nextRsvp={nextRsvp}
+      homeScreen={Boolean(member) && joined === "1"}
       memberArea={
         me &&
         member && (
@@ -82,7 +83,6 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
             proposals={member.proposals}
             myId={me.id}
             isOrganizer={role === "organizer"}
-            inviteCode={member.inviteCode}
             forKids={isKidsClub(c.audience)}
             memberCount={member.count}
             joined={joined === "1"}

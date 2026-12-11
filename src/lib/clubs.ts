@@ -28,6 +28,18 @@ export function cityOf(town: string) {
 }
 
 /**
+ * Just the place's name, for a line that has the address under it: "Startup Building, Provo, Utah" ->
+ * "Startup Building". The city and state belong on the address line (Jordan, 10 Dec). Drops trailing
+ * parts that repeat the club's town ("Provo", "Utah") or are a two-letter state ("UT").
+ */
+export function placeName(place: string, town: string | null) {
+  const townParts = new Set((town ?? "").split(",").map((x) => x.trim().toLowerCase()).filter(Boolean));
+  const parts = place.split(",").map((x) => x.trim());
+  while (parts.length > 1 && (townParts.has(parts[parts.length - 1].toLowerCase()) || /^[A-Z]{2}$/.test(parts[parts.length - 1]))) parts.pop();
+  return parts.join(", ");
+}
+
+/**
  * The name we suggest. The town shows under the name on the club page, so it isn't repeated in it
  * (Jordan, 10 Dec: "Dad Book Club", not "Dad Book Club, Provo"). Online clubs with no town are named
  * for being online: "Online Dad Book Club". A general club has nothing else to go by, so it takes its town.

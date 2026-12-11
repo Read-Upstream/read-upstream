@@ -14,6 +14,8 @@ export function CopyShare({
   className = "",
   secondary = false,
   copyOnly = false,
+  shareFirst = false,
+  asPhone = false,
 }: {
   url: string;
   text?: string;
@@ -27,9 +29,13 @@ export function CopyShare({
   secondary?: boolean;
   /** Only the copy button, no share sheet (book pages, where Propose this does the sharing). */
   copyOnly?: boolean;
+  /** Share where the device can share, else Copy: never both side by side (Jordan, 10 Dec, for invite links). */
+  shareFirst?: boolean;
+  /** Show the buttons a phone would get, whatever this device can do (the homepage demo phone). */
+  asPhone?: boolean;
 }) {
   const [copied, setCopied] = useState(false);
-  const canShare = typeof navigator !== "undefined" && typeof navigator.share === "function";
+  const canShare = asPhone || (typeof navigator !== "undefined" && typeof navigator.share === "function");
 
   async function copy() {
     try {
@@ -53,9 +59,11 @@ export function CopyShare({
           {shareLabel}
         </button>
       )}
-      <button type="button" className={(canShare && !copyOnly) || secondary ? "btn-secondary" : "btn-primary"} onClick={copy}>
-        <span aria-live="polite">{copied ? "Copied" : copyLabel}</span>
-      </button>
+      {!(shareFirst && canShare && !copyOnly) && (
+        <button type="button" className={(canShare && !copyOnly) || secondary ? "btn-secondary" : "btn-primary"} onClick={copy}>
+          <span aria-live="polite">{copied ? "Copied" : copyLabel}</span>
+        </button>
+      )}
     </div>
   );
 }

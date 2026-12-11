@@ -23,9 +23,7 @@ export default function About() {
       <h2 className="mt-10 text-heading">Who runs it</h2>
       <p className="mt-2">
         Read Upstream is a free program of the {SITE.foundation}, supported by{" "}
-        <a href="#supporters" className="link">{SITE.supporters[0].name}</a>. It started with a dads&rsquo; book club
-        in Provo, Utah, in November 2026. It is for anyone: dads, moms, families, and kids&rsquo; clubs, always with a parent
-        running the club. It is free forever, with no ads, no affiliate links, and nothing to sell.
+        <a href="#supporters" className="link">{SITE.supporters[0].name}</a>.
       </p>
 
       <h2 id="supporters" className="mt-10 scroll-mt-6 text-heading">Supporters</h2>
@@ -46,7 +44,7 @@ export default function About() {
       <h2 className="mt-10 text-heading">Open source</h2>
       <p className="mt-2">
         The whole site is open source: code under Apache-2.0, content under CC BY 4.0. Read it, copy it, or help improve it on{" "}
-        <a href={SITE.repo} className="link">GitHub</a>.
+        <a href={SITE.repo} className="link">GitHub</a>. It is free forever, with no ads, no affiliate links, and nothing to sell.
       </p>
 
       <h2 className="mt-10 text-heading">Start a book club</h2>

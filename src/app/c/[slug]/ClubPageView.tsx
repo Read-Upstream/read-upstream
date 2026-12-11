@@ -9,14 +9,16 @@ import { CalendarButtons } from "@/components/CalendarButtons";
 import { Cover } from "@/components/Cover";
 import { Stars } from "@/components/Stars";
 import { CopyShare } from "@/components/CopyShare";
+import { HomeScreenSteps } from "@/components/HomeScreenSteps";
 import { AudienceIcon, CalendarIcon, PinIcon, ShelfIcon, VideoIcon } from "@/components/ClubIcons";
 import { videoLabel, zoneShort } from "@/lib/where";
-import { AUDIENCE_LABEL, cityOf, publicClub, publicWhere } from "@/lib/clubs";
+import { AUDIENCE_LABEL, cityOf, placeName, publicClub, publicWhere } from "@/lib/clubs";
+import { PlaceLines } from "@/components/PlaceLines";
 import { SITE } from "@/lib/site";
 import { meetingDateLabel, monthLabel, publicDateLabel } from "@/lib/history";
 import { BookCarousel } from "@/components/BookCarousel";
 import { ClubCharts } from "./ClubCharts";
-import { mapsUrl, type MeetingDetails } from "@/lib/meetings";
+import type { MeetingDetails } from "@/lib/meetings";
 import type { ChapterWithMeetings } from "@/lib/types";
 
 /**
@@ -31,7 +33,7 @@ export type ClubPageViewProps = {
   /** Their role in this club, if any. */
   role: string | null;
   /** Members-only details. Null for visitors. */
-  member: { videoUrl: string | null; address: string | null } | null;
+  member: { videoUrl: string | null; address: string | null; inviteCode?: string | null } | null;
   /** Time and place details for the next meeting. */
   nextDetails: MeetingDetails | null;
   /** Members only: where exactly the next meeting is. */
@@ -41,9 +43,14 @@ export type ClubPageViewProps = {
   takes?: Record<string, Take[]>;
   /** The members' area (proposals, invites). Rendered by the route, which has the person. */
   memberArea?: ReactNode;
+  /** Just joined: show how to put Read Upstream on the home screen, at the very bottom. */
+  homeScreen?: boolean;
+  /** The homepage demo: no add to calendar (it shows only the month, so the buttons would sit there greyed out),
+   *  and the invite button a phone gets (Share invite link) even on a computer. */
+  demo?: boolean;
 };
 
-export function ClubPageView({ c: club, signedIn, role, member, nextDetails: details, nextAddress, nextRsvp, memberArea, takes }: ClubPageViewProps) {
+export function ClubPageView({ c: club, signedIn, role, member, nextDetails: details, nextAddress, nextRsvp, memberArea, homeScreen = false, demo = false, takes }: ClubPageViewProps) {
   // Visitors see the city and the month; the venue, schedule and times are for members.
   const c = member ? club : publicClub(club);
   const nextDetails = member ? details : null;
@@ -60,6 +67,7 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
   const recordable = today_ ?? (past[0] && !past[0].imported ? past[0] : null);
   const city = c.town ? cityOf(c.town) : null;
   const where = c.virtual || !c.place ? publicWhere(c) : [c.place, city && c.place.includes(city) ? null : c.town].filter(Boolean).join(", ");
+  const placeLine = !c.virtual && c.place ? { name: placeName(c.place, c.town), town: c.town } : null;
   // Online clubs: this meeting's link, or the club's usual one. Members only.
   const nextVideo = c.virtual && member ? nextDetails?.video_url ?? member.videoUrl : null;
 
@@ -88,9 +96,18 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
       {c.about && <p className="serif mt-2 text-subheading leading-snug">{c.about}</p>}
       <ul className="mt-4 space-y-1.5">
         {where && (
-          <li className="flex items-center gap-2 text-lg">
+          <li className="flex items-center gap-2">
             {c.virtual ? <VideoIcon size={22} /> : <PinIcon size={22} />}
-            <span>{where}</span>
+            {/* The place's name in the serif, apart from the schedule lines under it; the town after it,
+                quieter, since visitors see no address and the club's name leaves the town out. */}
+            {placeLine ? (
+              <span>
+                <span className="serif text-subheading">{placeLine.name}</span>
+                {placeLine.town && <span className="text-fg-muted"> · {placeLine.town}</span>}
+              </span>
+            ) : (
+              <span className="text-lg">{where}</span>
+            )}
           </li>
         )}
         {c.schedule && (
@@ -109,6 +126,20 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
           </li>
         )}
       </ul>
+      {/* Members who may invite get one button up here, by what the club is (Jordan, 10 Dec). */}
+      {member?.inviteCode && (
+        <CopyShare
+          url={`${SITE.url}/c/${c.slug}/join?i=${encodeURIComponent(member.inviteCode)}`}
+          title={c.name}
+          text={`Join me at ${c.name} on Read Upstream:`}
+          shareLabel="Share invite link"
+          copyLabel="Copy invite link"
+          shareFirst
+          asPhone={demo}
+          secondary
+          className="mt-4"
+        />
+      )}
 
       {c.open_signup && !member && (
         <ClubSignup
@@ -120,25 +151,20 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
 
       {next && (
         <section className="card mt-8 p-5" aria-labelledby="next">
-          <h2 id="next" className="mb-4 text-sm font-semibold">
+          <h2 id="next" className="mb-4 text-subheading">
             {tonight ? "Today" : "Next meeting"}
           </h2>
           <MeetingHeader m={next} time={nextDetails?.start_time ?? c.meeting_time} tz={c.virtual ? c.time_zone : null} big />
-          {!c.virtual && nextDetails?.place && nextDetails.place !== c.place && (
-            <p className="mt-3 flex items-center gap-2">
-              <PinIcon size={20} />
-              <span>{nextDetails.place}</span>
-            </p>
-          )}
-          {nextAddress && (
-            <p className="mt-3 flex items-center gap-2">
-              <PinIcon size={20} />
-              <a href={mapsUrl(nextAddress)} target="_blank" rel="noopener" className="link">{nextAddress}</a>
-            </p>
-          )}
+          <PlaceLines
+            place={!c.virtual && nextDetails?.place && nextDetails.place !== c.place ? nextDetails.place : null}
+            address={nextAddress}
+            town={c.town}
+            size={20}
+            className="mt-3"
+          />
           {nextRsvp && (
             <p className="mt-3 text-sm">
-              {nextRsvp.mine === "yes" ? "You're coming." : nextRsvp.mine === "maybe" ? "You said maybe." : nextRsvp.mine === "no" ? "You can't make it." : "You haven't answered yet."}
+              {nextRsvp.mine === "yes" ? "You're coming." : nextRsvp.mine === "maybe" ? "You said maybe." : nextRsvp.mine === "no" ? "You can't make it." : "You haven't given your RSVP yet."}
               {nextRsvp.count.yes > 0 && <span className="text-fg-muted"> · {nextRsvp.count.yes} coming</span>}
             </p>
           )}
@@ -150,19 +176,11 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
               </a>
             )}
             <Link href={`/c/${c.slug}/m/${next.number}`} className={member && !(tonight && nextVideo) ? "btn-primary" : "btn-secondary"}>
-              {member ? "RSVP and questions" : "Meeting details"}
+              {member ? "RSVP" : "Meeting details"}
             </Link>
-            {member && !isUndated(next.date) && (
+            {member && !demo && !isUndated(next.date) && (
               <CalendarButtons slug={c.slug} number={next.number} signedIn={signedIn} dated={next.date_precision === "day"} className="order-last mt-2" />
             )}
-            <CopyShare
-              url={`${SITE.url}/c/${c.slug}`}
-              title={c.name}
-              text={`Join us at ${c.name}${next.book_title ? `. We're reading ${next.book_title}` : ""}.`}
-              shareLabel="Share this page"
-              copyLabel="Copy page link"
-              className="contents"
-            />
           </div>
           {tonight && (tonight.results.members_rated > 0 || tonight.notes) ? (
             <div className="mt-5 border-t border-line pt-4">
@@ -270,6 +288,12 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
           <a href={`/c/${c.slug}/download`} className="link">Download our record</a> (a spreadsheet file
           of every meeting) · <a href="/clubs" className="link">What other clubs are reading</a>
         </p>
+      )}
+      {/* At the very bottom, below What we've read (Jordan, 10 Dec). */}
+      {homeScreen && (
+        <div className="mt-12">
+          <HomeScreenSteps compact />
+        </div>
       )}
       {!member && (
         <p className="mt-12 border-t border-line pt-4 text-sm text-fg-muted">
