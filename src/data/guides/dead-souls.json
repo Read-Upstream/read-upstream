@@ -1,0 +1,85 @@
+{
+ "slug": "dead-souls",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Nikolai Gogol's comic novel follows Pavel Chichikov, a smooth con man who travels through the Russian provinces buying up 'dead souls,' serfs who have died but still appear on tax rolls, to use as collateral for a loan. Each landowner he visits is a grotesque comic portrait.",
+ "whyNow": "It is a great comic masterpiece of Russian literature.",
+ "setting": {
+  "place": "The Russian provinces",
+  "time": "The 1820s; published 1842"
+ },
+ "themes": [
+  "Greed",
+  "Corruption",
+  "Humor",
+  "Society"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with older teens.",
+  "notes": [
+   "Satire of serfdom."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which landowner was funniest?",
+    "What is Chichikov's scheme?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why buy dead souls?",
+    "Who is Plyushkin?",
+    "What does the troika mean?",
+    "Why didn't Gogol finish it?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which schemes have fooled people you know?",
+    "How do you teach kids honesty?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the troika passage aloud."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Dead Souls (editions)",
+   "url": "https://openlibrary.org/works/OL39557306W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Dead Souls (facts)",
+   "url": "https://www.wikidata.org/wiki/Q647379",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Dead Souls, ebook #1081",
+   "url": "https://www.gutenberg.org/ebooks/1081",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

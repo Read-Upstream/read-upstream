@@ -1,0 +1,68 @@
+{
+ "slug": "davy-crockett-legends",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "James Atkins Shackford's biography, David Crockett: The Man and the Legend, separates the real Davy Crockett, a Tennessee frontiersman, militia scout and congressman who died at the Alamo in 1836, from the tall tales and almanac legends that made him a folk hero.",
+ "whyNow": "It is a careful look at an American legend.",
+ "setting": {
+  "place": "Tennessee, Washington and Texas",
+  "time": "1786 to 1836; published 1956"
+ },
+ "themes": [
+  "Legend",
+  "Frontier",
+  "Politics",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Alone from 12",
+  "short": "12 and up",
+  "mode": "Read it alongside some Crockett tall tales.",
+  "notes": [
+   "War violence and Indian removal."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What's real and what's legend?",
+    "Why did Crockett go to Texas?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Crockett become famous?",
+    "Why did he oppose Indian removal?",
+    "What happened at the Alamo?",
+    "How did the almanacs inflate him?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which family stories have grown with telling?",
+    "Who are your heroes?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read a Davy Crockett tall tale."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

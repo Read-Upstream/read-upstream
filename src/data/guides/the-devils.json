@@ -1,0 +1,74 @@
+{
+ "slug": "the-devils",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Fyodor Dostoevsky's novel, also translated as Demons or The Possessed, is set in a provincial Russian town in the 1860s. A circle of young radicals, led by the manipulative Pyotr Verkhovensky and the magnetic, empty Nikolai Stavrogin, plots revolution and murder, and the town falls into chaos.",
+ "whyNow": "It is a dark, prophetic novel about ideology and nihilism.",
+ "setting": {
+  "place": "A Russian provincial town",
+  "time": "The 1860s; published 1871 to 1872"
+ },
+ "themes": [
+  "Ideology",
+  "Nihilism",
+  "Faith",
+  "Violence"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Murder, suicide and the abuse of a child in one chapter."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who is Stavrogin?",
+    "Why do ideas turn deadly?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Pyotr want?",
+    "Why is Shatov killed?",
+    "What is Kirillov's idea?",
+    "What does Stepan Trofimovich realize at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do ideas become dangerous?",
+    "How do you talk with teens about extremism?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about the real Nechayev affair."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [
+  {
+   "label": "The devils",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000533216",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

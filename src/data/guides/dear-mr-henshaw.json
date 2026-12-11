@@ -1,0 +1,88 @@
+{
+ "slug": "dear-mr-henshaw",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Beverly Cleary's novel is told through letters and diary entries by Leigh Botts, a lonely boy whose parents have divorced and who has moved to a new town with his mother. He writes to his favorite author, Mr. Henshaw, and his letters help him deal with his absent father, a lunchbox thief and his own feelings.",
+ "whyNow": "It is a Newbery winner about divorce, loneliness and writing.",
+ "setting": {
+  "place": "Pacific Grove, California",
+  "time": "Published 1983"
+ },
+ "themes": [
+  "Divorce",
+  "Writing",
+  "Loneliness",
+  "Growing up"
+ ],
+ "kids": {
+  "ages": "Alone from 8",
+  "short": "8 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Parents' divorce."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did writing help Leigh?",
+    "Who was stealing his lunch?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Leigh write to Mr. Henshaw?",
+    "What happens with his dad?",
+    "How does he catch the thief?",
+    "What does he write for the contest?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids through divorce?",
+    "Who would you write to?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a letter to a favorite author."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Dear Mr. Henshaw (editions)",
+   "url": "https://openlibrary.org/works/OL151997W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Dear Mr. Henshaw (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5246906",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Dear Mr. Henshaw /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005759595",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1984"
+ ]
+}

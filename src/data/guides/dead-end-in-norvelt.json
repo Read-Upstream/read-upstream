@@ -1,0 +1,82 @@
+{
+ "slug": "dead-end-in-norvelt",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jack Gantos's semi-autobiographical novel follows a boy named Jack Gantos in Norvelt, Pennsylvania, in the summer of 1962. Grounded for the summer, he is loaned out to help an elderly neighbor, Miss Volker, type obituaries of the town's original residents, and is drawn into a mystery when the old ladies start dying.",
+ "whyNow": "It is a funny, quirky Newbery winner about history and a small town.",
+ "setting": {
+  "place": "Norvelt, Pennsylvania",
+  "time": "1962; published 2011"
+ },
+ "themes": [
+  "History",
+  "Community",
+  "Humor",
+  "Mystery"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it aloud for the laughs.",
+  "notes": [
+   "Nosebleeds, a killing of the elderly and a gun."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who was killing the old ladies?",
+    "What did Miss Volker teach Jack?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Jack grounded?",
+    "What are the obituaries like?",
+    "What was Norvelt built for?",
+    "What is the mystery?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What's the history of your town?",
+    "What did you learn from elders?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write an obituary for a historical figure."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Dead End in Norvelt (editions)",
+   "url": "https://openlibrary.org/works/OL15897260W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Dead End in Norvelt (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5245173",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 2012"
+ ]
+}

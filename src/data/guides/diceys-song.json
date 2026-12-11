@@ -1,0 +1,88 @@
+{
+ "slug": "diceys-song",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Cynthia Voigt's sequel to Homecoming follows Dicey Tillerman, now settled with her three younger siblings at their grandmother's farm on the Maryland shore. Dicey must learn to let go of being in charge, to reach out to others and to face news about their mother.",
+ "whyNow": "It is a Newbery winner about family, trust and letting go.",
+ "setting": {
+  "place": "Crisfield, Maryland",
+  "time": "Published 1982"
+ },
+ "themes": [
+  "Family",
+  "Trust",
+  "Growing up",
+  "Grief"
+ ],
+ "kids": {
+  "ages": "Alone from 11",
+  "short": "11 and up",
+  "mode": "Read Homecoming first.",
+  "notes": [
+   "A mother's mental illness and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Dicey have to let go of?",
+    "How did Gram change?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do the siblings settle in?",
+    "What does Dicey's boat mean?",
+    "Who are her new friends?",
+    "What happens in Boston?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do kids learn to trust adults?",
+    "How do families grieve?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Sand and paint something old together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Dicey’s Song (editions)",
+   "url": "https://openlibrary.org/works/OL76796W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Dicey’s Song (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5272399",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Dicey's song /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000026566450",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1983"
+ ]
+}

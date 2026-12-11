@@ -1,0 +1,85 @@
+{
+ "slug": "the-diary-of-a-young-girl",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Anne Frank, a Jewish girl in Amsterdam, kept this diary from 1942 to 1944 while hiding with her family and four others in a secret annex above her father's business during the Nazi occupation. She wrote about fear, family quarrels, first love and her hopes to be a writer, before the family was discovered and deported.",
+ "whyNow": "It is one of the most important books of the twentieth century.",
+ "setting": {
+  "place": "The Secret Annex, Amsterdam",
+  "time": "1942 to 1944; published 1947"
+ },
+ "themes": [
+  "Hope",
+  "Persecution",
+  "Growing up",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Alone from 11",
+  "short": "11 and up",
+  "mode": "Read it with your child.",
+  "notes": [
+   "The Holocaust and Anne's death after the diary ends."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about Anne?",
+    "How did she keep hope?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did the family hide?",
+    "What were the tensions in the annex?",
+    "What did Anne write about Peter?",
+    "What happened after the last entry?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about the Holocaust?",
+    "Did you keep a diary?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit or look up the Anne Frank House online."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Diary of a Young Girl (editions)",
+   "url": "https://openlibrary.org/works/OL266178W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Diary of a Young Girl (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6911",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The diary of a young girl /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2599z849",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
