@@ -1,0 +1,39 @@
+{
+ "summary": "Euclid's Elements, written in Alexandria around 300 BC, builds geometry and number theory from a few definitions and axioms, proving hundreds of theorems step by step, including the Pythagorean theorem and the infinitude of primes.",
+ "whyNow": "It is the most influential math textbook ever written.",
+ "setting": [
+  "Alexandria",
+  "Around 300 BC"
+ ],
+ "themes": [
+  "Mathematics",
+  "Logic",
+  "Proof",
+  "Truth"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Work through the first propositions with compass and straightedge.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "open": [
+  "What is a proof?",
+  "Which proposition was beautiful?"
+ ],
+ "big": [
+  "What are the five postulates?",
+  "How does Proposition 1 work?",
+  "Why is the fifth postulate special?",
+  "How did Lincoln use Euclid?"
+ ],
+ "home": [
+  "How does logic help in life?",
+  "How do you make math beautiful for kids?"
+ ],
+ "last": [
+  "Construct an equilateral triangle with a compass."
+ ]
+}

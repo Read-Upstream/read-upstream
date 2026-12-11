@@ -1,0 +1,85 @@
+{
+ "slug": "elements-of-chemistry",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Antoine Lavoisier's Elementary Treatise on Chemistry, published in 1789, set out a new chemistry: the conservation of mass, a list of elements, the role of oxygen in burning and a system of naming compounds still used today.",
+ "whyNow": "It is the founding book of modern chemistry.",
+ "setting": {
+  "place": "Paris",
+  "time": "Published 1789"
+ },
+ "themes": [
+  "Science",
+  "Measurement",
+  "Discovery",
+  "Reason"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read selections with a teen.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Lavoisier overturn?",
+    "Why measure everything?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What was phlogiston?",
+    "How did he prove conservation of mass?",
+    "What is an element?",
+    "Why did he die?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do new ideas replace old ones?",
+    "How do you encourage careful measurement?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Do a simple burning experiment safely."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Elements of Chemistry (editions)",
+   "url": "https://openlibrary.org/works/OL20985819W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Elements of Chemistry (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2163561",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Elements of chemistry, in a new systematic order, containing all the modern discoveries.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.31210003833017",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

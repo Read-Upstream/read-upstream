@@ -1,0 +1,85 @@
+{
+ "slug": "eminent-victorians",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Lytton Strachey's short, witty biographies of four Victorian heroes, Cardinal Manning, Florence Nightingale, Dr. Thomas Arnold of Rugby School and General Charles Gordon, punctured their saintly reputations and changed how biography was written.",
+ "whyNow": "It is an irreverent classic that reinvented biography.",
+ "setting": {
+  "place": "Victorian Britain and its empire",
+  "time": "Published 1918"
+ },
+ "themes": [
+  "Biography",
+  "Reputation",
+  "Faith",
+  "Ambition"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Strachey fair?",
+    "Which portrait was sharpest?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Strachey see Manning?",
+    "What drives Nightingale?",
+    "What did Arnold do to Rugby?",
+    "How does Gordon die?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Do heroes deserve debunking?",
+    "How do you tell a life truthfully?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare his Nightingale with another biography."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Eminent Victorians (editions)",
+   "url": "https://openlibrary.org/works/OL1652379W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Eminent Victorians (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5372505",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Eminent Victorians, ebook #2447",
+   "url": "https://www.gutenberg.org/ebooks/2447",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

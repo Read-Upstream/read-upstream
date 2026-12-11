@@ -1,0 +1,79 @@
+{
+ "slug": "the-eagle-has-landed",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jack Higgins's thriller imagines a 1943 Nazi plot to kidnap Winston Churchill from a quiet Norfolk village. Colonel Kurt Steiner, a decorated German paratrooper, and Liam Devlin, an Irish Republican gunman, lead the raid, until a chance accident gives them away.",
+ "whyNow": "It is a classic World War II thriller.",
+ "setting": {
+  "place": "Studley Constable, Norfolk",
+  "time": "1943; published 1975"
+ },
+ "themes": [
+  "War",
+  "Honor",
+  "Loyalty",
+  "Duty"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "War violence and deaths."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Steiner a villain?",
+    "Did the twist surprise you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why plan the raid?",
+    "Who is Devlin?",
+    "What gives them away?",
+    "What happens to Churchill?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Can an enemy be honorable?",
+    "Why do war thrillers last?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about real WWII commando raids."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Eagle Has Landed (editions)",
+   "url": "https://openlibrary.org/works/OL157363W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Eagle Has Landed (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1192103",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

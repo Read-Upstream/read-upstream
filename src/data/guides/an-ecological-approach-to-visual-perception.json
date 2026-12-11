@@ -1,0 +1,74 @@
+{
+ "slug": "an-ecological-approach-to-visual-perception",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "James J. Gibson, a psychologist, argues that we perceive the world directly through the patterns of light around us, and that we see 'affordances,' what objects offer us, such as a chair to sit on or a path to walk.",
+ "whyNow": "It is a landmark book in the psychology of perception.",
+ "setting": {
+  "place": "Perception research",
+  "time": "Published 1979"
+ },
+ "themes": [
+  "Perception",
+  "Psychology",
+  "Environment",
+  "Action"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is an affordance?",
+    "Do we see the world directly?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is optic flow?",
+    "How does Gibson differ from older theories?",
+    "How does movement help us see?",
+    "How did his ideas shape design?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What affordances does your home offer kids?",
+    "How do you notice the world?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Walk around and list affordances."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [
+  {
+   "label": "The ecological approach to visual perception /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046815927",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

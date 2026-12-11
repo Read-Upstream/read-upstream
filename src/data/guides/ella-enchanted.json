@@ -1,0 +1,85 @@
+{
+ "slug": "ella-enchanted",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Gail Carson Levine's novel follows Ella of Frell, who was given the 'gift' of obedience by a foolish fairy at birth and must do anything she's told. After her mother dies and her father remarries, Ella sets out to break the curse, meets ogres and giants and falls for Prince Char.",
+ "whyNow": "It is a clever, funny retelling of Cinderella about willpower.",
+ "setting": {
+  "place": "The kingdom of Kyrria",
+  "time": "Published 1997"
+ },
+ "themes": [
+  "Willpower",
+  "Freedom",
+  "Love",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "A mother's death and cruel stepsisters."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Ella break the curse?",
+    "Was obedience a gift?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who is Lucinda?",
+    "How do the stepsisters use Ella?",
+    "What does Char love about her?",
+    "Why can't Ella marry Char at first?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When is obedience wrong?",
+    "How do you raise kids to think for themselves?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare it with Cinderella."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Ella Enchanted (editions)",
+   "url": "https://openlibrary.org/works/OL14372W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Ella Enchanted (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2911967",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Ella enchanted /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015040032487",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

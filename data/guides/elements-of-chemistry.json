@@ -1,0 +1,39 @@
+{
+ "summary": "Antoine Lavoisier's Elementary Treatise on Chemistry, published in 1789, set out a new chemistry: the conservation of mass, a list of elements, the role of oxygen in burning and a system of naming compounds still used today.",
+ "whyNow": "It is the founding book of modern chemistry.",
+ "setting": [
+  "Paris",
+  "Published 1789"
+ ],
+ "themes": [
+  "Science",
+  "Measurement",
+  "Discovery",
+  "Reason"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read selections with a teen.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "open": [
+  "What did Lavoisier overturn?",
+  "Why measure everything?"
+ ],
+ "big": [
+  "What was phlogiston?",
+  "How did he prove conservation of mass?",
+  "What is an element?",
+  "Why did he die?"
+ ],
+ "home": [
+  "How do new ideas replace old ones?",
+  "How do you encourage careful measurement?"
+ ],
+ "last": [
+  "Do a simple burning experiment safely."
+ ]
+}
