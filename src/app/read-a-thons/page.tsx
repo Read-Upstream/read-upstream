@@ -12,6 +12,7 @@ import { BookGrid, BookTile } from "@/components/BookTile";
 import { Cover } from "@/components/Cover";
 import { EventRow } from "@/components/EventRow";
 import { FishBullet } from "@/components/ClubIcons";
+import { IconFriends, IconInvite, IconOpenBook, IconPhone } from "@/components/Icons";
 import { daysUntil } from "@/lib/seasons";
 import { bookMarathon } from "@/lib/book-marathon";
 
@@ -40,12 +41,12 @@ function shelfOf(shelf: Marathon["shelf"], now: Date) {
   return shelf === "Seasonal" ? ms.sort((a, b) => daysUntil(a.season, now) - daysUntil(b.season, now)) : ms;
 }
 
-// Four plain steps, no demo phones (Jordan, 11 Dec).
+// Four plain steps with the site's engraved icons, no demo phones (Jordan, 11 Dec).
 const STEPS = [
-  { title: "Pick a book, get the plan", body: "Search for any book or choose a popular one. The reading is split into chunks, each with a done-by time." },
-  { title: "Make the invite", body: "Pick the format and times, offer a few dates, and add the place, food and chaperones. No account needed." },
-  { title: "Share one link", body: "Families open the invite, see the reading schedule, and say which dates work and how they can help." },
-  { title: "Get the headcount, set the date", body: "See every reply in one place, pick the date that works best, and the invite updates itself." },
+  { Icon: IconOpenBook, title: "Pick a book, get the plan", body: "Search for any book or choose a popular one. The reading is split into chunks, each with a done-by time." },
+  { Icon: IconInvite, title: "Make the invite", body: "Pick the format and times, offer a few dates, and add the place, food and chaperones. No account needed." },
+  { Icon: IconPhone, title: "Share one link", body: "Families open the invite, see the reading schedule, and say which dates work and how they can help." },
+  { Icon: IconFriends, title: "Get the headcount, set the date", body: "See every reply in one place, pick the date that works best, and the invite updates itself." },
 ];
 
 const OTHER = [
@@ -103,8 +104,11 @@ export default async function MarathonsPage() {
         <h2 id="how-h" className="text-headline">How it works</h2>
         <ol className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {STEPS.map((x, i) => (
-            <li key={x.title} className="card p-5">
-              <span className="serif text-headline leading-none text-accent-text" aria-hidden="true">{i + 1}</span>
+            <li key={x.title} className="card flex flex-col p-5">
+              <div className="flex items-center justify-between">
+                <x.Icon className="size-16" />
+                <span className="serif text-headline leading-none text-accent-text" aria-hidden="true">{i + 1}</span>
+              </div>
               <p className="serif mt-3 text-subheading leading-tight">{x.title}</p>
               <p className="mt-1.5 text-[0.95rem]">{x.body}</p>
             </li>
