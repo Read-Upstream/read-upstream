@@ -1,0 +1,79 @@
+{
+ "slug": "one-thousand-and-one-nights",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "This collection of Middle Eastern and South Asian folk tales is framed by the story of Scheherazade, who marries a king who kills each new wife the morning after the wedding. She tells him a gripping story each night, stopping at dawn, and keeps herself alive for a thousand and one nights. The tales include Sinbad, Aladdin and Ali Baba.",
+ "whyNow": "It is one of the world's great story collections. A family can read the tales aloud.",
+ "setting": {
+  "place": "Baghdad, Cairo, Persia and beyond",
+  "time": "Tales collected over centuries"
+ },
+ "themes": [
+  "Storytelling",
+  "Cleverness",
+  "Adventure",
+  "Magic"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 7",
+  "short": "7 and up",
+  "mode": "Choose a children's edition; the full tales are for adults.",
+  "notes": [
+   "The frame story involves killing; adult editions contain sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which tale was your favorite?",
+    "How did Scheherazade save herself?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Scheherazade tell stories?",
+    "What makes a cliffhanger?",
+    "What do Sinbad's voyages teach?",
+    "How do stories change the king?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What stories saved you?",
+    "How do you tell stories to your kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Tell a story that stops at a cliffhanger."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "One Thousand and One Nights (editions)",
+   "url": "https://openlibrary.org/works/OL18967432W",
+   "by": "Open Library"
+  },
+  {
+   "label": "One Thousand and One Nights (facts)",
+   "url": "https://www.wikidata.org/wiki/Q8258",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

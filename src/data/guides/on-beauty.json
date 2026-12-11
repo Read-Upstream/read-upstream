@@ -1,0 +1,83 @@
+{
+ "slug": "on-beauty",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Zadie Smith's novel follows the Belseys, a mixed-race family in a New England college town. Howard, a white English art historian, is at war with his conservative rival, Monty Kipps, and both families become tangled through love affairs, politics and arguments about art and beauty.",
+ "whyNow": "It is a funny, warm novel about family, race and what we find beautiful, inspired by Forster's Howards End.",
+ "setting": {
+  "place": "Wellington, a Massachusetts college town, and London",
+  "time": "The early 2000s; published 2005"
+ },
+ "themes": [
+  "Family",
+  "Beauty",
+  "Race",
+  "Marriage",
+  "Politics"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "An affair, sexual content and language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which Belsey did you like best?",
+    "What did you think of Howard?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do Howard and Monty clash?",
+    "What does Kiki want?",
+    "How does the book echo Howards End?",
+    "What does beauty mean here?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does your family argue about?",
+    "What do you find beautiful?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look at a Rembrandt painting together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "On Beauty (editions)",
+   "url": "https://openlibrary.org/works/OL481148W",
+   "by": "Open Library"
+  },
+  {
+   "label": "On Beauty (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1994900",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Orange Prize for Fiction, 2006"
+ ]
+}

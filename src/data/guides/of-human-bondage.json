@@ -1,0 +1,86 @@
+{
+ "slug": "of-human-bondage",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "W. Somerset Maugham's semi-autobiographical novel follows Philip Carey, an orphan with a clubfoot raised by his strict clergyman uncle in England. He studies art in Paris and medicine in London, and falls into an obsessive, humiliating love for Mildred, a cruel waitress, before finding freedom and a gentler love.",
+ "whyNow": "It is a long, absorbing novel about growing up and breaking free of bondage.",
+ "setting": {
+  "place": "Whitstable, Heidelberg, Paris and London",
+  "time": "The 1880s to 1900s; published 1915"
+ },
+ "themes": [
+  "Freedom",
+  "Obsession",
+  "Growing up",
+  "Faith",
+  "Meaning"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Obsessive love, poverty, a suicide and illness."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why couldn't Philip leave Mildred?",
+    "What did the Persian rug mean?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Philip's clubfoot shape him?",
+    "Why does he lose his faith?",
+    "What is his human bondage?",
+    "How does he find meaning?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What has held you in bondage?",
+    "How do you help kids through hard love?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write about a pattern you want your life to make."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Of Human Bondage (editions)",
+   "url": "https://openlibrary.org/works/OL505947W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Of Human Bondage (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1195793",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Of Human Bondage, ebook #351",
+   "url": "https://www.gutenberg.org/ebooks/351",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

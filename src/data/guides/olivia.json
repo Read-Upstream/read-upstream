@@ -1,0 +1,79 @@
+{
+ "slug": "olivia",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ian Falconer's picture book follows Olivia, a little pig who is very good at lots of things and wears people out. She tries on every outfit, sings forty very loud songs, builds sandcastles, visits a museum and paints on the wall, and at bedtime she negotiates for just one more story.",
+ "whyNow": "It is a funny, beloved book about a spirited child.",
+ "setting": {
+  "place": "Olivia's home",
+  "time": "Published 2000"
+ },
+ "themes": [
+  "Energy",
+  "Imagination",
+  "Family",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read it with your own spirited child.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What does Olivia do that you do too?",
+    "What would you paint?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Olivia wear people out?",
+    "How does her mother handle her?",
+    "What does she see at the museum?",
+    "Why does her mother still love her?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you handle a high-energy kid?",
+    "What did you do that wore your parents out?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Try on five outfits and pick one."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Olivia (editions)",
+   "url": "https://openlibrary.org/works/OL82700W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Olivia (facts)",
+   "url": "https://www.wikidata.org/wiki/Q117833369",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

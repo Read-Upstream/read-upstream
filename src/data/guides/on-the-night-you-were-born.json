@@ -1,0 +1,74 @@
+{
+ "slug": "on-the-night-you-were-born",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Nancy Tillman's picture book tells a child that on the night they were born, the whole world celebrated: the moon stayed up, polar bears danced, and geese flew home. It reminds every child that there has never been anyone like them.",
+ "whyNow": "It is a tender bedtime book that tells a child they are loved and special.",
+ "setting": {
+  "place": "The whole world",
+  "time": "Published 2005"
+ },
+ "themes": [
+  "Love",
+  "Wonder",
+  "Identity",
+  "Birth"
+ ],
+ "kids": {
+  "ages": "Aloud from 0",
+  "short": "0 and up",
+  "mode": "Read it on birthdays.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What happened on the night you were born?",
+    "Which animal celebrated best?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the world celebrate?",
+    "What makes each person special?",
+    "What do the animals do?",
+    "How does the book make you feel?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you remember of your child's birth?",
+    "How do you tell your kids they are loved?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Tell your child the story of the day they were born."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "On the Night You Were Born (editions)",
+   "url": "https://openlibrary.org/works/OL20634444W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

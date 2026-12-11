@@ -1,0 +1,74 @@
+{
+ "slug": "on-the-horizon",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Lois Lowry's book of poems, illustrated by Kenard Pak, remembers two moments of the Second World War: the attack on Pearl Harbor, near where she lived as a little girl in Hawaii, and the atomic bombing of Hiroshima. She tells of the people lost on both sides, and of her own memories.",
+ "whyNow": "It is a gentle, powerful way to talk with kids about war and peace.",
+ "setting": {
+  "place": "Hawaii and Hiroshima, Japan",
+  "time": "1941 to 1945; published 2020"
+ },
+ "themes": [
+  "War",
+  "Memory",
+  "Peace",
+  "Loss"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Read a few poems together and look at the pictures.",
+  "notes": [
+   "War deaths and the atomic bomb."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which poem stayed with you?",
+    "What did you learn about Pearl Harbor and Hiroshima?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Lowry tell both stories?",
+    "Who are the people in the poems?",
+    "How do the pictures show memory?",
+    "What is on the horizon?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you remember from childhood about world events?",
+    "How do you talk with kids about war?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a poem about peace."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "On the Horizon (editions)",
+   "url": "https://openlibrary.org/works/OL20696281W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

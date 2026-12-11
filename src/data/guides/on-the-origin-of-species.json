@@ -1,0 +1,85 @@
+{
+ "slug": "on-the-origin-of-species",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Charles Darwin argues that species are not fixed but change over many generations through natural selection: individuals with traits that help them survive and reproduce pass those traits on. He supports this with evidence from breeding, fossils, geography and his voyage on HMS Beagle.",
+ "whyNow": "It is one of the most important books in the history of science. A club can talk about evidence, faith and change.",
+ "setting": {
+  "place": "England and the world",
+  "time": "Published 1859"
+ },
+ "themes": [
+  "Science",
+  "Evolution",
+  "Evidence",
+  "Nature"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read the first chapters with a teen.",
+  "notes": [
+   "Some families may want to talk about faith and evolution."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What evidence did you find most convincing?",
+    "How did the book change the world?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is natural selection?",
+    "How does Darwin use pigeons?",
+    "What does he say about the fossil record?",
+    "How do people of faith respond to Darwin?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your family think about science and faith?",
+    "How do you teach kids to weigh evidence?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look for variation among leaves on one tree."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "On the Origin of Species (editions)",
+   "url": "https://openlibrary.org/works/OL515051W",
+   "by": "Open Library"
+  },
+  {
+   "label": "On the Origin of Species (facts)",
+   "url": "https://www.wikidata.org/wiki/Q20124",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "On the origin of species.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=ia.ark:/13960/t9765sv42",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

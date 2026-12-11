@@ -1,0 +1,82 @@
+{
+ "slug": "once-a-mouse",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Marcia Brown's picture book retells a fable from India. A hermit saves a mouse from a crow and, with his magic, turns it into a cat, a dog, and then a proud tiger. But when the tiger forgets where he came from and threatens the hermit, he is turned back into a mouse.",
+ "whyNow": "It is a striking fable about pride and gratitude, with bold woodcuts.",
+ "setting": {
+  "place": "A forest in India",
+  "time": "A fable; published 1961"
+ },
+ "themes": [
+  "Pride",
+  "Gratitude",
+  "Humility",
+  "Fables"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Talk about remembering where you came from.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did the hermit turn the tiger back?",
+    "What animal would you want to be?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the hermit save the mouse?",
+    "How does the tiger change?",
+    "Why is pride dangerous?",
+    "What does the hermit teach?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach kids gratitude?",
+    "When has success made someone proud?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make a woodcut-style print with a potato stamp."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Once a Mouse (editions)",
+   "url": "https://openlibrary.org/works/OL1672343W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Once a Mouse (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7091904",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1962"
+ ]
+}
