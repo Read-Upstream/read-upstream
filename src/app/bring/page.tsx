@@ -2,7 +2,10 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { shareMeta } from "@/lib/share";
 import { CalendarIcon, KeyIcon, ListIcon, RecordIcon, ShareIcon, ShelfIcon } from "@/components/ClubIcons";
-import { CLUBS } from "@/data/club-reads";
+import { monthLabel } from "@/lib/history";
+import { ClubDashboard } from "@/app/c/[slug]/dashboard/ClubDashboard";
+import { SAMPLE_CLUB, sampleDashboard } from "@/lib/sample-club";
+import { SampleHistoryImport } from "./SampleHistoryImport";
 import { MembersGet } from "@/components/ClubBenefits";
 import { PageTitle } from "@/components/PageTitle";
 
@@ -12,21 +15,6 @@ export const metadata: Metadata = shareMeta({
   description:
     "Your club isn't the only one reading upstream. Join a network of book clubs led by parents, with free tools to run your club. Free forever, no ads.",
 });
-
-const REASONS = [
-  {
-    title: "Allies, not an audience",
-    body: "Your club joins other parents who want their families on the other side of the feed. No feed, no likes, no social scene. Just clubs doing the same hard thing.",
-  },
-  {
-    title: "Your next book, from clubs like yours",
-    body: "Every club’s shelf, ratings and questions are open to the others, so picking a book is never a guess.",
-  },
-  {
-    title: "Everything your club needs, free forever",
-    body: "Run your meetings and your members in one place. No ads, no affiliate links, open source. Nothing to sell you.",
-  },
-];
 
 const CLUB_TOOLS = [
   { icon: ShareIcon, title: "A page for your club", body: "One link with where and when you meet, the next book, and every book you’ve read together." },
@@ -55,33 +43,30 @@ const FAQ = [
 ];
 
 export default function BringPage() {
-  const flagship = CLUBS.find((c) => c.key === "bentonville");
+  const d = sampleDashboard();
   return (
     <div className="page py-10 sm:py-14">
-      <PageTitle title={<>Your club isn&rsquo;t the only one reading upstream.</>} titleClassName="max-w-reading leading-tight sm:text-display">
-        <p className="serif mt-4 max-w-2xl text-subheading leading-snug sm:text-heading">
-          Join a network of book clubs, led by parents, keeping their families reading in a post-literate age. See what other clubs
-          read, how they rated it, and the questions it raised. Bring your club&rsquo;s history with you. Free forever, no ads.
-        </p>
-      </PageTitle>
+      <PageTitle title={<>Your club isn&rsquo;t the only one reading upstream.</>} titleClassName="max-w-reading leading-tight sm:text-display" />
       <div className="flex flex-wrap items-center gap-3">
         <Link href="/start?existing=1" className="btn-primary">Bring your club</Link>
         <Link href="/clubs" className="btn-secondary">See what clubs are reading</Link>
       </div>
-      {flagship && (
-        <p className="mt-4 text-fg-muted">
-          {flagship.name} has met in {flagship.place.split(",")[0]} since {flagship.founded}. About five minutes to set up.
-        </p>
-      )}
 
-      <section className="mt-14 grid gap-6 md:grid-cols-3" aria-label="Why clubs join">
-        {REASONS.map((r, i) => (
-          <div key={r.title} className="border-t-4 border-accent pt-4">
-            <p className="eyebrow">{i + 1}</p>
-            <h2 className="mt-1 text-heading leading-tight">{r.title}</h2>
-            <p className="mt-2">{r.body}</p>
-          </div>
-        ))}
+      <section className="mt-14" aria-labelledby="organizer-view">
+        <h2 id="organizer-view" className="text-headline">What you see as the organizer</h2>
+        <p className="mt-2 max-w-2xl text-fg-muted">
+          A club that has met for years, as its organizer sees it. Every number comes from what your club already does:
+          who came, who finished, how they rated it. This one is a made-up club with invented members.
+        </p>
+        <div className="mt-6 border-t-2 border-dashed border-line-strong pt-4 sm:rounded-lg sm:border-2 sm:p-6">
+          <p className="eyebrow">Sample club · invented data</p>
+          <h3 className="mt-1 text-headline">{SAMPLE_CLUB.name}</h3>
+          <p className="mt-1 text-fg-muted">
+            Meeting since {monthLabel(d.since!)} · {SAMPLE_CLUB.schedule} · {d.growth.total} members
+          </p>
+          <ClubDashboard d={d} slug={SAMPLE_CLUB.slug} organize="/start?existing=1" clubName={SAMPLE_CLUB.name} inviteCode="" idp="-sample" preview />
+          <SampleHistoryImport />
+        </div>
       </section>
 
       <section className="mt-16" aria-labelledby="tools">
