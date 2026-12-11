@@ -178,8 +178,14 @@ export default async function Me({ searchParams }: { searchParams: Promise<Recor
 
   return (
     <div className="page py-10">
-      <p className="eyebrow">Signed in as {me.name}</p>
-      <h1 className="mt-1 text-title">My Events</h1>
+      {/* Planning a read-a-thon sits up top as a ghost button (Jordan, 11 Dec). */}
+      <div className="flex flex-wrap items-end justify-between gap-4">
+        <div className="min-w-0">
+          <p className="eyebrow">Signed in as {me.name}</p>
+          <h1 className="mt-1 text-title">My Events</h1>
+        </div>
+        <Link href="/read-a-thons" className="btn-secondary btn-sm">Plan a read-a-thon</Link>
+      </div>
 
       {coming.length > 0 && (
         <section className="mt-6" aria-labelledby="coming-up">
@@ -192,9 +198,12 @@ export default async function Me({ searchParams }: { searchParams: Promise<Recor
         </section>
       )}
 
-      {clubs.length > 0 && <h2 className="mt-10 text-heading">Book clubs</h2>}
+      <div className="mt-10 flex flex-wrap items-center justify-between gap-3">
+        <h2 className="text-heading">Book clubs</h2>
+        <Link href="/start" className="btn-quiet btn-sm">Start a book club</Link>
+      </div>
       {clubs.length === 0 ? (
-        <div className="card mt-6 p-5">
+        <div className="card mt-3 p-5">
           <p className="serif text-subheading">You&rsquo;re not in a book club yet.</p>
           <p className="mt-1 text-fg-muted">Open an invite link from a friend, or start one yourself.</p>
         </div>
@@ -224,11 +233,6 @@ export default async function Me({ searchParams }: { searchParams: Promise<Recor
           </ul>
         </section>
       )}
-
-      <div className="mt-6 flex flex-wrap gap-3">
-        <Link href="/start" className="btn-secondary">Start a book club with your community</Link>
-        <Link href="/read-a-thons/invite" className="btn-quiet">Plan a read-a-thon</Link>
-      </div>
 
       {dashboards.map(({ club, view, d }) => (
         <section key={club.slug} id={`dash-${club.slug}`} className="mt-12 scroll-mt-6" aria-labelledby={`dash-h-${club.slug}`}>
