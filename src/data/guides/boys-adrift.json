@@ -1,0 +1,69 @@
+{
+ "slug": "boys-adrift",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Leonard Sax, a family physician and psychologist, describes a growing number of boys and young men who are unmotivated and underachieving, and blames five factors: video games, changes in schooling that push early academics, overuse of drugs for ADHD, chemicals that disrupt hormones, and the loss of healthy models of manhood. He offers parents ways to help.",
+ "whyNow": "It is a much-discussed book for parents of sons. A club can weigh Sax's five factors and talk about what boys need.",
+ "setting": {
+  "place": "American homes and schools",
+  "time": "The present; published 2007, updated 2016"
+ },
+ "themes": [
+  "Boys' motivation",
+  "Video games",
+  "School",
+  "Masculinity",
+  "Parenting"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "A parents' book.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which of the five factors did you recognize?",
+    "What surprised you most?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Sax say video games do to boys' drive?",
+    "How has early schooling changed for boys?",
+    "Is his concern about ADHD medication fair?",
+    "What does a healthy model of manhood look like?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What motivated you as a boy, or your sons?",
+    "What will you change at home?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What do boys need most?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

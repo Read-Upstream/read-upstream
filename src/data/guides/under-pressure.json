@@ -1,0 +1,69 @@
+{
+ "slug": "under-pressure",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Lisa Damour, a clinical psychologist, explains why girls today report more stress and anxiety than ever, and how parents can help. She argues that some stress and anxiety are healthy and protective, and gives practical advice on school, social media, friendships, boys and the pressure to be perfect.",
+ "whyNow": "It is a calming, practical book for parents of girls. A club can share what helps.",
+ "setting": {
+  "place": "American homes and schools",
+  "time": "The present; published 2019"
+ },
+ "themes": [
+  "Anxiety",
+  "Stress",
+  "Girls",
+  "Parenting",
+  "Resilience"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "A parents' book, though older teen girls may find it helpful.",
+  "notes": [
+   "Discussion of anxiety, depression and sexual pressure."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which piece of advice will you use first?",
+    "What did you learn about healthy stress?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "When is anxiety helpful, according to Damour?",
+    "How does social media add pressure?",
+    "Why do girls feel more pressure than boys at school?",
+    "How should parents respond to a daughter's distress?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What stresses your daughter, or the girls you know, most?",
+    "How do you stay calm when your kids are upset?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "How do we raise strong, not stressed, girls?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

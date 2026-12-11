@@ -1,0 +1,80 @@
+{
+ "slug": "your-erroneous-zones",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Wayne Dyer, a counselor, wrote this self-help bestseller about the 'erroneous zones' that keep people unhappy, such as guilt, worry, approval-seeking, procrastination and blaming others. He argues that we choose our feelings and can take control of our lives.",
+ "whyNow": "It is one of the best-selling self-help books ever. A club can test its advice and talk about where self-help helps and where it falls short.",
+ "setting": {
+  "place": "The United States",
+  "time": "Published 1976"
+ },
+ "themes": [
+  "Self-help",
+  "Responsibility",
+  "Guilt and worry",
+  "Freedom",
+  "Happiness"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "An adult self-help book.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which erroneous zone do you struggle with?",
+    "Did any advice help?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Do we choose our feelings, as Dyer says?",
+    "Is guilt always useless?",
+    "Where does approval-seeking come from?",
+    "What are the limits of this kind of self-help?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which zone do you want to help your kids avoid?",
+    "How do you teach kids to own their feelings?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would you do differently tomorrow?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Your Erroneous Zones (editions)",
+   "url": "https://openlibrary.org/works/OL1901467W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Your Erroneous Zones (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1751107",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
