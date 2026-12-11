@@ -1,0 +1,85 @@
+{
+ "slug": "millions-of-cats",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Wanda Gág's picture book tells of a very old man who sets out to find a cat for his lonely wife. He finds a hill covered with 'hundreds of cats, thousands of cats, millions and billions and trillions of cats', and can't choose, so he brings them all home, with surprising results.",
+ "whyNow": "It is the oldest American picture book still in print, with a famous chant to read aloud.",
+ "setting": {
+  "place": "The countryside",
+  "time": "Published 1928"
+ },
+ "themes": [
+  "Choice",
+  "Humility",
+  "Love",
+  "Folktale"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Chant the cat refrain together.",
+  "notes": [
+   "The cats fight and devour each other, offstage."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which cat would you choose?",
+    "Why did the last kitten survive?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why can't the old man choose?",
+    "What happens when the cats argue?",
+    "Why is the plain kitten safe?",
+    "What makes it beautiful in the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What makes someone beautiful?",
+    "How do you help kids with too many choices?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw a hill full of cats."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Millions of Cats (editions)",
+   "url": "https://openlibrary.org/works/OL10343900W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Millions of Cats (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6859849",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Millions of cats, ebook #74181",
+   "url": "https://www.gutenberg.org/ebooks/74181",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

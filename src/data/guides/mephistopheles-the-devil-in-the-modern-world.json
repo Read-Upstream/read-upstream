@@ -1,0 +1,74 @@
+{
+ "slug": "mephistopheles-the-devil-in-the-modern-world",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jeffrey Burton Russell, a historian, traces how people have thought about the Devil from the Reformation to the twentieth century: in the witch trials, in literature from Milton to Goethe to Dostoevsky, in the Romantic sympathy for Satan, and in modern disbelief.",
+ "whyNow": "It is a fascinating history of ideas about evil. A club can talk about whether evil is real.",
+ "setting": {
+  "place": "Europe and America",
+  "time": "1500s to the 1900s; published 1986"
+ },
+ "themes": [
+  "Evil",
+  "Faith",
+  "Literature",
+  "History"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Discussion of witch trials and evil."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Do you believe the Devil is real?",
+    "Which writer's Devil interested you most?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did the Reformation change ideas of the Devil?",
+    "Why did Romantics sympathize with Satan?",
+    "What does Dostoevsky's Devil say?",
+    "Why have modern people stopped believing?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you explain evil to kids?",
+    "Where do you see evil in the world?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the Grand Inquisitor chapter of The Brothers Karamazov."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [
+  {
+   "label": "Mephistopheles : the Devil in the modern world /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015011674853",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

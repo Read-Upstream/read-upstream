@@ -1,0 +1,82 @@
+{
+ "slug": "mei-li",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Thomas Handforth's picture book follows Mei Li, a little girl in northern China in the 1930s who wants to go to the New Year fair in the city with her brother. She goes, has adventures at the fair, and returns home to greet the Kitchen God at midnight.",
+ "whyNow": "It is a lively picture book about the Chinese New Year. A family can also talk about how an outsider portrayed China.",
+ "setting": {
+  "place": "A town near Beijing, China",
+  "time": "The 1930s; published 1938"
+ },
+ "themes": [
+  "Celebration",
+  "Independence",
+  "Family",
+  "New Year"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read it around Lunar New Year and learn about the holiday.",
+  "notes": [
+   "An outsider's view of Chinese life; some depictions are dated."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would you do at the fair?",
+    "Who is the Kitchen God?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Mei Li want to go?",
+    "What does she see at the fair?",
+    "What happens at midnight?",
+    "How does the book show China?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What holiday traditions does your family keep?",
+    "How do you choose books about other cultures?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about Lunar New Year customs."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Mei Li (editions)",
+   "url": "https://openlibrary.org/works/OL4771616W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Mei Li (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6809930",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1939"
+ ]
+}

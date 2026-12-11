@@ -1,0 +1,83 @@
+{
+ "slug": "m-c-higgins-the-great",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Virginia Hamilton's novel follows M.C. Higgins, a thirteen-year-old boy who sits on a forty-foot pole on Sarah's Mountain in Ohio, where his family has lived since an enslaved ancestor escaped. A strip-mining spoil heap threatens to slide down on their home, and M.C. dreams of saving his family.",
+ "whyNow": "It is a rich, thoughtful novel about home, family and choices.",
+ "setting": {
+  "place": "Sarah's Mountain in the Ohio hills",
+  "time": "The 1970s; published 1974"
+ },
+ "themes": [
+  "Home",
+  "Family",
+  "The land",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Alone from 11",
+  "short": "11 and up",
+  "mode": "Read it alongside your child.",
+  "notes": [
+   "Danger from the spoil heap and prejudice."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why does M.C. sit on the pole?",
+    "What should his family do?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why won't M.C.'s father leave?",
+    "What does the spoil heap threaten?",
+    "Who are the Killburns?",
+    "What does M.C. decide?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does home mean to your family?",
+    "How do you protect land?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about strip mining."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "M.C. Higgins, the Great (editions)",
+   "url": "https://openlibrary.org/works/OL112097W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "M. C. Higgins, the great.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.b4089055",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1975"
+ ]
+}

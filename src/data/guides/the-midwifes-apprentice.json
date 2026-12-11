@@ -1,0 +1,82 @@
+{
+ "slug": "the-midwifes-apprentice",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Karen Cushman's novel follows a homeless girl called Brat in medieval England, who sleeps in a dung heap until Jane, a sharp-tongued midwife, takes her on as an apprentice. Renaming herself Alyce, she learns the trade, fails, and finds the courage to try again.",
+ "whyNow": "It is a short, vivid story about finding your name and your place.",
+ "setting": {
+  "place": "A village in medieval England",
+  "time": "The 1300s; published 1995"
+ },
+ "themes": [
+  "Identity",
+  "Courage",
+  "Work",
+  "Belonging"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it alongside your child.",
+  "notes": [
+   "Childbirth, cruelty and a difficult delivery."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did Alyce choose her name?",
+    "What did you think of Jane?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Alyce change?",
+    "Why does she run away?",
+    "What does she learn from failure?",
+    "What does she want most?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When did you find your place?",
+    "How do you help kids try again after failure?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about medieval village life."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Midwife’s Apprentice (editions)",
+   "url": "https://openlibrary.org/works/OL2973563W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Midwife’s Apprentice (facts)",
+   "url": "https://www.wikidata.org/wiki/Q17113802",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1996"
+ ]
+}

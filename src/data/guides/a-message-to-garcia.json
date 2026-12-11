@@ -1,0 +1,85 @@
+{
+ "slug": "a-message-to-garcia",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Elbert Hubbard's short essay, written in 1899, tells how, during the Spanish-American War, a soldier named Rowan carried a message from President McKinley to the Cuban rebel leader General Garcia, without asking questions. Hubbard praises people who simply get the job done.",
+ "whyNow": "It was one of the most widely printed essays ever. A club can talk about initiative and obedience.",
+ "setting": {
+  "place": "Cuba",
+  "time": "1898; published 1899"
+ },
+ "themes": [
+  "Initiative",
+  "Work",
+  "Responsibility",
+  "Obedience"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "It's very short; read it together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who in your life carries the message?",
+    "Is Hubbard too hard on workers?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did Rowan do?",
+    "Why does Hubbard praise him?",
+    "What does he criticize?",
+    "When should you ask questions?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach kids initiative?",
+    "When is blind obedience wrong?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Do a task this week without being asked."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Message to Garcia (editions)",
+   "url": "https://openlibrary.org/works/OL1113702W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Message to Garcia (facts)",
+   "url": "https://www.wikidata.org/wiki/Q614917",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A Message to Garcia, ebook #17195",
+   "url": "https://www.gutenberg.org/ebooks/17195",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

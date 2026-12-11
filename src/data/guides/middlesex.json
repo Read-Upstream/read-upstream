@@ -1,0 +1,88 @@
+{
+ "slug": "middlesex",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jeffrey Eugenides's novel is narrated by Cal Stephanides, who was raised as a girl, Calliope, and learns at fourteen of being intersex, the result of a genetic mutation passed down through a Greek American family. The novel begins with Cal's grandparents fleeing Turkey in 1922 and follows three generations to Detroit.",
+ "whyNow": "It is a big, funny, moving family saga about identity. A club should be ready for mature themes.",
+ "setting": {
+  "place": "Asia Minor, Detroit and Berlin",
+  "time": "1922 to the 2000s; published 2002"
+ },
+ "themes": [
+  "Identity",
+  "Family",
+  "Immigration",
+  "Secrets"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Incest between grandparents, sexual content and the Detroit riots."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Cal?",
+    "Which generation's story moved you most?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do family secrets shape Cal?",
+    "What does Detroit mean in the book?",
+    "How does Cal decide who he is?",
+    "What does the title mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What family stories shaped you?",
+    "How do you talk with kids about identity?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about the 1922 burning of Smyrna."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Middlesex (editions)",
+   "url": "https://openlibrary.org/works/OL3951520W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Middlesex (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1609780",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Middlesex /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2tb0xx47",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for Fiction, 2003"
+ ]
+}

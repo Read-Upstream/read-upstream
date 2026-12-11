@@ -1,0 +1,74 @@
+{
+ "slug": "me-and-my-cat",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Satoshi Kitamura's picture book follows Nicholas, who wakes up one morning to find that he and his cat, Leonardo, have swapped bodies because of a witch's spell. Nicholas spends a day as a cat, while Leonardo goes to school as a boy.",
+ "whyNow": "It is a funny picture book about seeing life from another view.",
+ "setting": {
+  "place": "Nicholas's home and neighborhood",
+  "time": "Published 1999"
+ },
+ "themes": [
+  "Empathy",
+  "Humor",
+  "Pets",
+  "Imagination"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Talk about what your pet's day is like.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would you do as a cat?",
+    "What did Leonardo do as a boy?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did they swap?",
+    "What is hard about being a cat?",
+    "What did Leonardo get wrong?",
+    "How do they swap back?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you think your pet thinks of you?",
+    "How do you teach kids empathy?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Spend an hour pretending to be your pet."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Me and My Cat? (editions)",
+   "url": "https://openlibrary.org/works/OL48176W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

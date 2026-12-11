@@ -1,0 +1,80 @@
+{
+ "slug": "melbourne",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Lord David Cecil's biography tells the life of William Lamb, Lord Melbourne, from his elegant youth in the Whig aristocracy and his marriage to the wild Lady Caroline Lamb to his years as prime minister and trusted adviser to the young Queen Victoria.",
+ "whyNow": "It is an elegant, witty biography of a fascinating statesman.",
+ "setting": {
+  "place": "England",
+  "time": "1779 to 1848; published 1939 and 1954, combined 1965"
+ },
+ "themes": [
+  "Politics",
+  "Marriage",
+  "Mentors",
+  "Aristocracy"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults who love history.",
+  "notes": [
+   "Adultery and scandal."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Melbourne?",
+    "How did he shape Victoria?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Lady Caroline Lamb affect him?",
+    "What kind of prime minister was he?",
+    "Why did Victoria trust him?",
+    "What does Cecil admire about him?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who mentored you?",
+    "How do you guide young people?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Watch a film about young Victoria."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Melbourne (editions)",
+   "url": "https://openlibrary.org/works/OL113137W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Melbourne.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=inu.30000053293415",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "memoirs-of-hadrian",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Marguerite Yourcenar's novel is written as a long letter from the aging Roman emperor Hadrian to his young adopted grandson, the future emperor Marcus Aurelius. Hadrian reflects on his life, his travels, his rule, his love for the young Antinous, and his approaching death.",
+ "whyNow": "It is a profound, beautifully written novel about power, love and mortality.",
+ "setting": {
+  "place": "The Roman Empire",
+  "time": "The AD 100s; published 1951"
+ },
+ "themes": [
+  "Power",
+  "Mortality",
+  "Love",
+  "Wisdom"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "A same-sex love affair and a suicide."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Hadrian?",
+    "What did he want Marcus to learn?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Hadrian see power?",
+    "What did Antinous mean to him?",
+    "Why does he write to Marcus?",
+    "How does he face death?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you write to a grandchild?",
+    "What have you learned about power?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a letter of wisdom to someone young."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Memoirs of Hadrian (editions)",
+   "url": "https://openlibrary.org/works/OL106837W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Memoirs of Hadrian (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1233795",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Memoirs of Hadrian.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x006113839",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
