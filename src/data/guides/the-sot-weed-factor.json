@@ -1,0 +1,85 @@
+{
+ "slug": "the-sot-weed-factor",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Barth's huge comic novel follows Ebenezer Cooke, a naive young poet and virgin who sails from England to colonial Maryland in the 1690s to manage his father's tobacco estate and become the colony's poet laureate. He meets pirates, imposters and endless schemes in a parody of old picaresque novels.",
+ "whyNow": "It is a wild, bawdy, brilliant comic epic. A club can talk about innocence and the American story.",
+ "setting": {
+  "place": "England and colonial Maryland",
+  "time": "The 1690s; published 1960"
+ },
+ "themes": [
+  "Innocence",
+  "Comedy",
+  "Identity",
+  "America"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "18 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Explicit sexual content, sexual violence and crude humor."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you finish it?",
+    "What was the funniest scene?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Ebenezer so naive?",
+    "What is Burlingame up to?",
+    "How does Barth parody history?",
+    "What does innocence cost?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did you believe naively when young?",
+    "How do you prepare kids for the world?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a mock-heroic poem about your town."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Sot-Weed Factor (editions)",
+   "url": "https://openlibrary.org/works/OL2974557W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Sot-Weed Factor (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7765340",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Sot-weed factor /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106006624362",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

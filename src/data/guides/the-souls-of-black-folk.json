@@ -1,0 +1,86 @@
+{
+ "slug": "the-souls-of-black-folk",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "W.E.B. Du Bois's essays describe the lives of Black Americans after slavery. He introduces 'double consciousness', the sense of seeing oneself through others' eyes, and 'the veil'. He criticizes Booker T. Washington's approach and celebrates the sorrow songs, the spirituals. 'The problem of the Twentieth Century is the problem of the color-line.'",
+ "whyNow": "It is one of the most important American books. A club can read it alongside Up from Slavery.",
+ "setting": {
+  "place": "The American South",
+  "time": "After the Civil War; published 1903"
+ },
+ "themes": [
+  "Race",
+  "Identity",
+  "Education",
+  "Faith",
+  "Music"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read a chapter together with Washington's book.",
+  "notes": [
+   "Racism and grief, including the death of Du Bois's son."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is double consciousness?",
+    "Did you side with Du Bois or Washington?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the veil?",
+    "Why does Du Bois criticize Washington?",
+    "What are the sorrow songs?",
+    "What does the color line mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you see yourself through others' eyes?",
+    "How do you teach kids about race?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Listen to a spiritual together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Souls of Black Folk (editions)",
+   "url": "https://openlibrary.org/works/OL28577W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Souls of Black Folk (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1253660",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Souls of Black Folk, ebook #408",
+   "url": "https://www.gutenberg.org/ebooks/408",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

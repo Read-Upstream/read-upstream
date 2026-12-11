@@ -1,0 +1,80 @@
+{
+ "slug": "stalin-the-first-in-depth-biography-based-on-explosive-new-documents-from-russia",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Edvard Radzinsky, a Russian playwright and historian, uses archives opened after the Soviet Union fell to tell Stalin's life, from his Georgian childhood and revolutionary youth to his rise, his purges and terror, the Second World War, and the mysterious circumstances of his death in 1953.",
+ "whyNow": "It is a gripping, dark portrait of one of history's great tyrants. A club can talk about how evil gains power.",
+ "setting": {
+  "place": "Georgia and the Soviet Union",
+  "time": "1878 to 1953; published 1996"
+ },
+ "themes": [
+  "Tyranny",
+  "Power",
+  "Terror",
+  "History"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Descriptions of mass murder, torture and famine."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about Stalin?",
+    "How did he keep power?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Stalin rise?",
+    "Why did people go along with the terror?",
+    "What do the archives reveal?",
+    "How did Stalin die?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does tyranny begin?",
+    "How do you teach kids about evil in history?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up one victim of the purges."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Stalin: The First In-depth Biography Based on Explosive New Documents from Russia’s Secret Archives (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7597247",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Stalin : the first in-depth biography based on explosive new documents from Russia's secret archives /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015037322271",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

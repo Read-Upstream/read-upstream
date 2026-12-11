@@ -1,0 +1,86 @@
+{
+ "slug": "the-spy-who-came-in-from-the-cold",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John le Carré's thriller follows Alec Leamas, a weary British spy in Berlin during the Cold War. After his agents are killed, he is offered one last job: pretending to be a disgraced defector in order to destroy a powerful East German intelligence chief.",
+ "whyNow": "It is one of the greatest spy novels, about the moral cost of the Cold War.",
+ "setting": {
+  "place": "London, the Netherlands and East Germany",
+  "time": "The early 1960s; published 1963"
+ },
+ "themes": [
+  "Betrayal",
+  "Loyalty",
+  "Morality",
+  "Love",
+  "The Cold War"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it alongside your teen.",
+  "notes": [
+   "Violence, killings and some drinking."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did the twist surprise you?",
+    "What did you think of Leamas?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who is using whom?",
+    "Are the two sides any different?",
+    "Why does Leamas fall for Liz?",
+    "What does the ending say?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When does the end justify the means?",
+    "How do you teach kids about loyalty?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw a map of who betrayed whom."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Spy Who Came in from the Cold (editions)",
+   "url": "https://openlibrary.org/works/OL15723140W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Spy Who Came in from the Cold (facts)",
+   "url": "https://www.wikidata.org/wiki/Q468071",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The spy who came in from the cold, by John Le Carre, pseud.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106011199525",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

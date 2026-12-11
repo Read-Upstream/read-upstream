@@ -1,0 +1,86 @@
+{
+ "slug": "speak-memory",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Vladimir Nabokov's memoir recalls his happy childhood in an aristocratic family in St. Petersburg, his love of butterflies, his first love, his father's murder, and his life in exile in Cambridge and Berlin before he left for America in 1940.",
+ "whyNow": "It is a dazzling, beautifully written memoir about memory and loss.",
+ "setting": {
+  "place": "St. Petersburg, Cambridge and Berlin",
+  "time": "1899 to 1940; published 1951 and revised 1966"
+ },
+ "themes": [
+  "Memory",
+  "Childhood",
+  "Exile",
+  "Love",
+  "Nature"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which memory was most vivid?",
+    "What did you think of his style?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Nabokov bring the past alive?",
+    "What do butterflies mean to him?",
+    "How did exile shape him?",
+    "What is the role of memory?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What childhood memory is most vivid?",
+    "How do you record your family's memories?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write down one childhood memory in detail."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Speak, Memory (editions)",
+   "url": "https://openlibrary.org/works/OL627083W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Speak, Memory (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1952312",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Speak, memory; a memoir.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=inu.32000001874777",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

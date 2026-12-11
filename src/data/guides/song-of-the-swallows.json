@@ -1,0 +1,88 @@
+{
+ "slug": "song-of-the-swallows",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Leo Politi's picture book follows Juan, a boy who lives near the Mission San Juan Capistrano in California. His friend Julian, the old gardener and bell ringer, tells him about the swallows that return to the mission every spring on St. Joseph's Day, and Juan plants a garden to welcome them.",
+ "whyNow": "It is a gentle, warm story about nature, tradition and friendship between young and old.",
+ "setting": {
+  "place": "San Juan Capistrano, California",
+  "time": "Published 1949"
+ },
+ "themes": [
+  "Nature",
+  "Seasons",
+  "Tradition",
+  "Friendship"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Look up the swallows' return in March.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why do the swallows come back?",
+    "What would you plant?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Julian teach Juan?",
+    "Why do the swallows return?",
+    "How does the mission celebrate?",
+    "What is the song of the swallows?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which older person taught you about nature?",
+    "What seasonal traditions does your family keep?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Plant something to welcome birds."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Song of the Swallows (editions)",
+   "url": "https://openlibrary.org/works/OL3925236W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Song of the Swallows (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7561184",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Song of the swallows.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.b4098972",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1950"
+ ]
+}

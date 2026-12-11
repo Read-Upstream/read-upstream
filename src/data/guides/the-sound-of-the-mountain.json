@@ -1,0 +1,86 @@
+{
+ "slug": "the-sound-of-the-mountain",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Yasunari Kawabata's novel follows Shingo Ogata, an aging businessman in postwar Kamakura, Japan. Haunted by a rumbling from the mountain that he takes as a sign of death, he worries about his son's unhappy marriage and feels a tender love for his gentle daughter-in-law, Kikuko.",
+ "whyNow": "It is a quiet, beautiful novel about aging, family and longing from a Nobel laureate.",
+ "setting": {
+  "place": "Kamakura, Japan",
+  "time": "After the Second World War; published 1949 to 1954"
+ },
+ "themes": [
+  "Aging",
+  "Family",
+  "Longing",
+  "Death",
+  "Nature"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "An affair and an abortion."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Shingo?",
+    "What does the mountain's sound mean?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Shingo see Kikuko?",
+    "Why is his son's marriage unhappy?",
+    "How does the war linger?",
+    "How does nature mirror feelings?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you face growing old?",
+    "What do you wish for your children's marriages?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Sit outside and listen for ten minutes."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Sound of the Mountain (editions)",
+   "url": "https://openlibrary.org/works/OL2045109W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Sound of the Mountain (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3109211",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The sound of the mountain /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015007061784",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
