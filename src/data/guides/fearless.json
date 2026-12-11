@@ -1,0 +1,70 @@
+{
+ "slug": "fearless",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Eric Blehm tells the story of Adam Brown, a young man from Arkansas who fell into drug addiction and crime, turned his life around through faith and his wife's love, and became a member of the Navy's elite SEAL Team Six despite losing an eye and damaging his hand. He was killed in Afghanistan in 2010.",
+ "whyNow": "It is a story of redemption, faith and courage. A club can talk about second chances and the people who stand by us.",
+ "setting": {
+  "place": "Arkansas, Virginia and Afghanistan",
+  "time": "The 1970s to 2010; published 2012"
+ },
+ "themes": [
+  "Redemption",
+  "Faith",
+  "Courage",
+  "Family",
+  "Sacrifice"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A powerful book for a parent and teen to read and talk about.",
+  "notes": [
+   "Drug addiction.",
+   "Combat violence and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about Adam's story?",
+    "Which moment moved you most?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What turned Adam's life around?",
+    "What role did his wife, Kelley, play?",
+    "How did his faith shape his courage?",
+    "What does his story say about second chances?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who gave you a second chance?",
+    "How do you help a kid who is going the wrong way?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What does 'fearless' really mean?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

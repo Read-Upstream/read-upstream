@@ -1,0 +1,69 @@
+{
+ "slug": "empire-of-pain",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Patrick Radden Keefe tells the story of the Sackler family across three generations, from the brothers who built a fortune in medical advertising to the owners of Purdue Pharma, whose aggressive marketing of the painkiller OxyContin helped start the opioid crisis, and the long fight to hold them to account while their name adorned museums and universities.",
+ "whyNow": "It is a gripping family saga and a damning account of one of America's worst public health disasters. A club can talk about wealth, responsibility, philanthropy and justice.",
+ "setting": {
+  "place": "New York, Connecticut and around the world",
+  "time": "The 1940s to 2020; published 2021"
+ },
+ "themes": [
+  "Greed",
+  "Responsibility",
+  "The opioid crisis",
+  "Philanthropy",
+  "Justice"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "An adult book; an older teen could read it with a parent.",
+  "notes": [
+   "Addiction and overdose deaths."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How has the opioid crisis touched your community?",
+    "Which Sackler did you find most interesting?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who is most responsible for the opioid crisis?",
+    "Should museums have taken the Sacklers' money? Should they give it back?",
+    "Were the Sacklers punished enough?",
+    "How does Keefe make the story readable without excusing anyone?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with your kids about prescription drugs?",
+    "What does good wealth look like?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What should justice look like in this case?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

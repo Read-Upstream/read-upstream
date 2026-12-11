@@ -1,0 +1,70 @@
+{
+ "slug": "extreme-ownership",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jocko Willink and Leif Babin, former Navy SEAL officers who led a task unit in the battle of Ramadi in Iraq in 2006, set out the leadership lessons they learned in combat and later taught to businesses. Each chapter pairs a war story with a principle, such as taking total responsibility for results, keeping plans simple and leading up the chain of command.",
+ "whyNow": "It is one of the most popular leadership books of the last decade. A club can talk about responsibility at work, at home and in a family.",
+ "setting": {
+  "place": "Ramadi, Iraq, and American companies",
+  "time": "2006 and after; published 2015"
+ },
+ "themes": [
+  "Responsibility",
+  "Leadership",
+  "Teamwork",
+  "Discipline",
+  "Humility"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A good book for a parent and teen, especially one who plays sports or leads others.",
+  "notes": [
+   "Combat violence.",
+   "Strong language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which lesson hit you hardest?",
+    "Did the war stories make the principles stick?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does 'extreme ownership' mean in practice?",
+    "Can you take ownership for things you didn't cause?",
+    "Do SEAL lessons apply to an office or a home?",
+    "Which principle is hardest to live by?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where in your life do you need to take more ownership?",
+    "How do you teach kids to own their mistakes?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What will you do differently this week?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

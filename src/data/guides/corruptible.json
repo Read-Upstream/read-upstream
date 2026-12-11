@@ -1,0 +1,69 @@
+{
+ "slug": "corruptible",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Brian Klaas, a political scientist, asks whether power corrupts or whether corruptible people seek power. Drawing on studies, history and interviews with dictators, rebels, CEOs and ordinary people, he explains who is drawn to power, why we pick bad leaders, and how institutions can be designed to attract better people and keep them honest.",
+ "whyNow": "It is a lively, readable book on a question every club has views on. It invites talk about leaders, workplaces, schools and churches, not just politics.",
+ "setting": {
+  "place": "Around the world",
+  "time": "The present, with history; published 2021"
+ },
+ "themes": [
+  "Power",
+  "Leadership",
+  "Corruption",
+  "Institutions",
+  "Human nature"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A good book for a parent and teen to argue about.",
+  "notes": [
+   "Some accounts of violence by dictators."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which story in the book stayed with you?",
+    "Do you think power corrupts?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Klaas says the wrong people are drawn to power. How have you seen that?",
+    "Why do we pick tall, confident leaders?",
+    "What reforms does he propose? Would they work?",
+    "Does the book give hope or not?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Have you held power over others? How did it change you?",
+    "How do you teach your kids to use authority well?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Whom would you trust with power, and why?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

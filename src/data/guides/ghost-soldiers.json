@@ -1,0 +1,69 @@
+{
+ "slug": "ghost-soldiers",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Hampton Sides tells the story of the January 1945 raid in which a small force of U.S. Army Rangers slipped thirty miles behind Japanese lines in the Philippines to free more than 500 American and Allied prisoners from the Cabanatuan camp. He weaves the raid with the prisoners' years of suffering after the fall of Bataan and the Bataan Death March.",
+ "whyNow": "It is a gripping rescue story and a tribute to endurance. A club can talk about courage, survival and what we owe to those who suffer for their country.",
+ "setting": {
+  "place": "Luzon, the Philippines",
+  "time": "1942 to 1945; published 2001"
+ },
+ "themes": [
+  "Courage",
+  "Survival",
+  "Rescue",
+  "Brotherhood",
+  "Suffering"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "A strong read for an older teen interested in WWII.",
+  "notes": [
+   "Graphic accounts of torture, disease and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which prisoner's story moved you?",
+    "What was the most suspenseful part of the raid?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did the prisoners survive three years?",
+    "What made the raid succeed?",
+    "How does Sides tell the Japanese side?",
+    "What does the story say about not leaving people behind?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What hard thing have you endured by holding on to hope?",
+    "How do you pass on stories like this to your kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Who are the heroes of this book?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "slug": "1776",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "David McCullough tells the story of the year 1776 from both sides of the war: George Washington's untested army, the British under General William Howe, the siege of Boston, the disastrous defeats around New York, and the desperate winter crossing of the Delaware that saved the cause at Trenton.",
+ "whyNow": "It is the best short book on the year America was born, by a master storyteller. A club can talk about leadership in defeat, luck and perseverance, and what the founders risked.",
+ "setting": {
+  "place": "Boston, New York, New Jersey and London",
+  "time": "1775 to early 1777; published 2005"
+ },
+ "themes": [
+  "Perseverance",
+  "Leadership",
+  "Courage",
+  "Luck",
+  "Liberty"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "A great shared read for a parent and teen around the Fourth of July.",
+  "notes": [
+   "Battle violence, not graphic."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about 1776?",
+    "Which person came most alive for you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Washington made many mistakes that year. Why did his men keep following him?",
+    "How close did the Revolution come to failing?",
+    "What does McCullough show of the British side?",
+    "Was the cause saved by skill or by luck?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you kept going after losing again and again?",
+    "How do you help your kids love American history?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would you have risked in 1776?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
