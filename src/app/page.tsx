@@ -1,6 +1,6 @@
 import { shareMeta } from "@/lib/share";
 import Link from "next/link";
-import { Suspense, type CSSProperties, type ReactNode } from "react";
+import { Fragment, Suspense, type CSSProperties, type ReactNode } from "react";
 import { HeroCurrent } from "@/components/Mark";
 import {
   IconChapter,
@@ -141,14 +141,12 @@ function Tool({
   n,
   icon,
   title,
-  lead,
   aside,
   children,
 }: {
   n: number;
   icon: ReactNode;
   title: string;
-  lead: string;
   /** A note on the right of the title row, such as a legend for what follows. */
   aside?: ReactNode;
   children: ReactNode;
@@ -166,10 +164,7 @@ function Tool({
           </span>
         </div>
         <div className="min-w-0 flex-1 lg:flex lg:items-start lg:justify-between lg:gap-8">
-          <div>
-            <h3 className="text-headline">{title}</h3>
-            <p className="mt-1 max-w-2xl text-lg">{lead}</p>
-          </div>
+          <h3 className="text-headline">{title}</h3>
           {aside && <div className="mt-3 lg:mt-2 lg:max-w-72 lg:shrink-0">{aside}</div>}
         </div>
       </div>
@@ -412,14 +407,14 @@ export default async function Home() {
         <HeroCurrent />
         <div className="page relative z-10 pb-44 pt-12 sm:pb-24 sm:pt-20">
           <h1 className="max-w-2xl text-display">Screen addiction is a powerful current.</h1>
-          <p className="serif mt-4 max-w-xl text-heading leading-snug sm:text-headline">
-            Start a book club that swims against it, with a few people who want the same. No cost. Completely free.
+          <p className="serif mt-4 max-w-xl text-heading leading-snug sm:text-headline lg:max-w-none lg:whitespace-nowrap">
+            Start a book club that swims against it.
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <Link href="/start" className="btn-primary">{START_LABEL}</Link>
-            <Link href="/bring" className="btn-secondary">Bring your club</Link>
+            <Link href="/bring" className="btn-secondary">Bring your existing club</Link>
           </div>
-          <p className="mt-3 text-fg-muted">Already in a book club? Bring it here.</p>
+          <p className="mt-3 text-fg-muted">No cost. Completely free.</p>
         </div>
       </section>
 
@@ -459,28 +454,38 @@ export default async function Home() {
         </h2>
         <p className="serif mt-4 max-w-2xl text-heading leading-snug">The decline of reading is the biggest cultural shift of our time.</p>
 
-        <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {STATS.map((s) => {
-            const Icon = STAT_ICON[s.icon];
-            return (
-              <li
-                key={s.figure}
-                className={`flex flex-col rounded-lg border p-5 ${s.highlight ? "band border-band" : "border-line bg-surface"}`}
-              >
-                <div className={`self-start ${s.highlight ? "rounded-md bg-page p-1" : ""}`}>
-                  <Icon className="size-10" />
-                </div>
-                <p className={`serif mt-4 text-headline leading-none whitespace-nowrap ${s.highlight ? "text-accent" : "text-fg"}`}>
-                  {s.figure}
-                </p>
-                <p className="mt-3">
-                  {s.body}
-                  <Ref k={s.source} onInk={s.highlight} />
-                </p>
-              </li>
-            );
-          })}
-        </ul>
+        {/* 2x2: screen time and reading time across, adults and young people down. On phones each row's name sits above its pair. */}
+        <div className="mt-10 grid max-w-5xl grid-cols-2 gap-3 sm:grid-cols-[auto_1fr_1fr] sm:gap-4">
+          <span className="hidden sm:block" />
+          <p className="eyebrow">Screen time</p>
+          <p className="eyebrow">Reading time</p>
+          {(["adults", "kids"] as const).map((row) => (
+            <Fragment key={row}>
+              <p className="eyebrow col-span-2 mt-3 sm:col-span-1 sm:mt-0 sm:self-center sm:pr-2">{row === "adults" ? "Adults" : "Young people"}</p>
+              {(["screen", "reading"] as const).map((col) => {
+                const s = STATS.find((x) => x.row === row && x.col === col)!;
+                const Icon = STAT_ICON[s.icon];
+                return (
+                  <div
+                    key={col}
+                    className={`flex flex-col rounded-lg border p-4 sm:p-5 ${s.highlight ? "band border-band" : "border-line bg-surface"}`}
+                  >
+                    <div className={`self-start ${s.highlight ? "rounded-md bg-page p-1" : ""}`}>
+                      <Icon className="size-8 sm:size-10" />
+                    </div>
+                    <p className={`serif mt-3 text-subheading leading-none whitespace-nowrap sm:mt-4 sm:text-headline ${s.highlight ? "text-accent" : "text-fg"}`}>
+                      {s.figure}
+                    </p>
+                    <p className="mt-2 text-sm sm:mt-3 sm:text-base">
+                      {s.body}
+                      <Ref k={s.source} onInk={s.highlight} />
+                    </p>
+                  </div>
+                );
+              })}
+            </Fragment>
+          ))}
+        </div>
 
         <div className="mt-14">
           <QuoteCarousel
@@ -558,7 +563,6 @@ export default async function Home() {
             n={1}
             icon={<IconFriends className="size-14" />}
             title="Tried and true solutions and tools"
-            lead="Book clubs and read-a-thons already running on Read Upstream, using the same free tools you get."
           >
             <div id="clubs-map" className="scroll-mt-20">
               <UsMap
@@ -656,7 +660,6 @@ export default async function Home() {
             icon={<IconLists className="size-14" />}
             title="Book lists you can trust"
             aside={<ReadCountLegend />}
-            lead="Turn trusted best-book lists on and off. Books rise by how many of your chosen lists agree, so the next pick is never a guess."
           >
             <div className="space-y-6">
               <BookRow label="On the most lists for grown-ups" books={adults.items} center={adults.center} note={(b) => `On ${b.l.length} lists`} />
@@ -702,7 +705,6 @@ export default async function Home() {
             n={3}
             icon={<IconChapter className="size-14" />}
             title="A page for your book club"
-            lead="One link for everything your club needs to know, so nobody has to dig through a group chat."
           >
             <ChapterPreview chapter={provo} />
           </Tool>
@@ -711,7 +713,6 @@ export default async function Home() {
             n={4}
             icon={<IconGoRound className="size-14" />}
             title="A format that works"
-            lead="Four steps to get going, and one simple way to run every meeting after that."
           >
             <video
               className="aspect-video w-full max-w-reading rounded-lg border border-line bg-page"
@@ -735,16 +736,12 @@ export default async function Home() {
             n={5}
             icon={<IconRecord className="size-14" />}
             title="Reflection and inspiration"
-            lead="A lasting record of everything your club has read, and plenty of ideas for what to read next."
           >
             <RecordDemo
               chapter={virtualClub}
               aside={
                 <div className="max-w-md">
                   <FeatureCallouts items={REFLECT} />
-                  <p className="mt-6 text-sm text-fg-muted">
-                    The phone shows the real meeting record form that members fill in after each meeting. Scroll it to see the whole record.
-                  </p>
                 </div>
               }
             />

@@ -13,7 +13,9 @@ export function Header() {
           <span className="serif text-subheading whitespace-nowrap text-fg">Read Upstream</span>
         </Link>
         <nav className="flex items-center gap-4 text-sm font-semibold whitespace-nowrap">
-          <Link href="/lists" className="text-fg hover:underline">Book lists</Link>
+          {/* Phones: Book lists and Read-a-thons live in the footer. With them in, the header is wider than
+              the screen (up to 415px signed in) and the whole page scrolls sideways. */}
+          <Link href="/lists" className="hidden text-fg hover:underline sm:inline">Book lists</Link>
           <Link href="/read-a-thons" className="hidden text-fg hover:underline sm:inline">Read-a-thons</Link>
           <AccountLink />
           <ThemeToggle />

@@ -44,12 +44,15 @@ export const LEAD_QUOTE = {
   source: "essay" as SourceKey,
 };
 
-export const STATS: { figure: string; body: string; source: SourceKey; highlight?: boolean; icon: "phone" | "clock" | "book" | "kid" }[] = [
+/** The homepage lays these out as a 2x2 grid: columns are screen time and reading time, rows adults and young people. */
+export const STATS: { figure: string; body: string; source: SourceKey; highlight?: boolean; icon: "phone" | "clock" | "book" | "kid"; col: "screen" | "reading"; row: "adults" | "kids" }[] = [
   {
     figure: "7 hours",
     body: "A day on screens, for the average person.",
     source: "essay",
     icon: "phone",
+    col: "screen",
+    row: "adults",
   },
   {
     figure: "9 hours",
@@ -57,18 +60,24 @@ export const STATS: { figure: string; body: string; source: SourceKey; highlight
     source: "essay",
     highlight: true,
     icon: "clock",
+    col: "screen",
+    row: "kids",
   },
   {
     figure: "28% \u2192 16%",
     body: "Americans who read for pleasure on an average day, 2004 to 2023.",
     source: "atus",
     icon: "book",
+    col: "reading",
+    row: "adults",
   },
   {
     figure: "35% \u2192 17%",
     body: "13-year-olds who read for fun almost every day, 1984 to 2020.",
     source: "naep",
     icon: "kid",
+    col: "reading",
+    row: "kids",
   },
 ];
 
