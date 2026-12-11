@@ -1,0 +1,85 @@
+{
+ "slug": "the-stinky-cheese-man-and-other-fairly-stupid-tales",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jon Scieszka and the illustrator Lane Smith turn classic fairy tales inside out in a book of parodies, including the Really Ugly Duckling, Cinderumpelstiltskin and the Stinky Cheese Man, while Jack the narrator and the Little Red Hen argue about the book itself, with pages that even break the rules of how books work.",
+ "whyNow": "It is one of the funniest picture books ever made, and it teaches kids how stories work by breaking them. Older siblings love it too.",
+ "setting": {
+  "place": "The pages of the book",
+  "time": "Once upon a time; published 1992"
+ },
+ "themes": [
+  "Humor",
+  "Fairy tales",
+  "How books work",
+  "Silliness"
+ ],
+ "kids": {
+  "ages": "Aloud from 5",
+  "short": "5 and up",
+  "mode": "Best read aloud with a child who already knows the classic fairy tales.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which story made you laugh most?",
+    "Which fairy tale do you know best?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is the Little Red Hen so angry?",
+    "What jokes does the book play with its own pages?",
+    "Which original fairy tale does each story mock?",
+    "Why is it funny when stories go wrong?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which fairy tales did you grow up with?",
+    "How do you get kids to laugh with books?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write your own fairly stupid tale."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Stinky Cheese Man and Other Fairly Stupid Tales (editions)",
+   "url": "https://openlibrary.org/works/OL39518W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Stinky Cheese Man and Other Fairly Stupid Tales (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3235114",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Stinky Cheese Man and other fairly stupid tales /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015001383174",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

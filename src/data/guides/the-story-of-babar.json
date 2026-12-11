@@ -1,0 +1,81 @@
+{
+ "slug": "the-story-of-babar",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jean de Brunhoff's picture book tells of Babar, a young elephant whose mother is killed by a hunter. He flees to the city, where a kind old lady buys him clothes and teaches him, then returns to the forest, where he is crowned king of the elephants and marries his cousin Celeste.",
+ "whyNow": "It is a classic picture book loved by generations. Parents today may want to talk about its picture of the city, the colonial world and the mother's death.",
+ "setting": {
+  "place": "The forest and a French city",
+  "time": "An unspecified past; published 1931"
+ },
+ "themes": [
+  "Loss",
+  "Growing up",
+  "Civilization",
+  "Leadership",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "A read-aloud picture book; be ready to talk about Babar's mother's death.",
+  "notes": [
+   "The hunter shoots Babar's mother.",
+   "Colonial attitudes of its time."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was your favorite picture?",
+    "What did you think when Babar went to the city?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Babar feel after his mother dies?",
+    "Why does Babar want fine clothes?",
+    "What makes him a good king?",
+    "What do you think the city means to Babar?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you comfort a child who has lost someone?",
+    "How do you read older books with your kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would you do as king of the elephants?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Story of Babar (editions)",
+   "url": "https://openlibrary.org/works/OL8068175W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Story of Babar (facts)",
+   "url": "https://www.wikidata.org/wiki/Q21743249",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

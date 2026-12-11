@@ -1,0 +1,87 @@
+{
+ "slug": "ragtime",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "E. L. Doctorow's novel weaves together the lives of three fictional families in America around 1906 to 1914, a well-off white family in New Rochelle, a Jewish immigrant artist and his daughter, and Coalhouse Walker Jr., a Black ragtime pianist whose demand for justice turns violent, with real figures such as Harry Houdini, J. P. Morgan, Henry Ford and Emma Goldman.",
+ "whyNow": "It is a dazzling portrait of America on the brink of modern times. A club can talk about race, class, immigration and the American dream.",
+ "setting": {
+  "place": "New Rochelle and New York City",
+  "time": "About 1902 to 1917; published 1975"
+ },
+ "themes": [
+  "Race and justice",
+  "Immigration",
+  "Class",
+  "The American dream",
+  "History and fiction"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "Racial violence and killings.",
+   "Sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which storyline did you enjoy most?",
+    "What did you think of mixing real and invented people?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Coalhouse Walker want, and is his response justified?",
+    "How does Tateh remake himself?",
+    "What is the book saying about America?",
+    "Why are many characters unnamed?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What story of your family's arrival in America do you know?",
+    "How do you teach kids about justice and anger?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would ragtime sound like today?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Ragtime (editions)",
+   "url": "https://openlibrary.org/works/OL55239W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Ragtime (facts)",
+   "url": "https://www.wikidata.org/wiki/Q737910",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Ragtime /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015062115814",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

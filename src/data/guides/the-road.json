@@ -1,0 +1,87 @@
+{
+ "slug": "the-road",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Cormac McCarthy's novel follows a father and his young son walking south through a burned, ash-covered America after an unnamed catastrophe, pushing a shopping cart, starving and hunted by cannibals. The father keeps his son alive and tells him they are 'carrying the fire'.",
+ "whyNow": "It is one of the most powerful novels about a parent's love ever written, and very bleak. A club of parents will find it devastating and unforgettable.",
+ "setting": {
+  "place": "A ruined American landscape",
+  "time": "After an unnamed catastrophe; published 2006"
+ },
+ "themes": [
+  "A parent's love",
+  "Survival",
+  "Goodness",
+  "Hope",
+  "Despair"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "Cannibalism and extreme violence.",
+   "A suicide, described."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did reading this as a parent feel?",
+    "What scene stayed with you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does 'carrying the fire' mean?",
+    "Is the father a good man?",
+    "Why does the boy keep wanting to help others?",
+    "Is there hope at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What fire do you want your kids to carry?",
+    "How far would you go to protect your child?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Why does McCarthy never say what happened?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Road (editions)",
+   "url": "https://openlibrary.org/works/OL40873W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Road (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1140295",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The road /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015003688786",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

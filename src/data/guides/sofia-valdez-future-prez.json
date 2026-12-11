@@ -1,0 +1,74 @@
+{
+ "slug": "sofia-valdez-future-prez",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Andrea Beaty's picture book, illustrated by David Roberts, follows Sofia Valdez, a girl whose grandfather gets hurt by a dangerous trash heap near her school. Sofia wants to turn it into a park and has to learn how city government works, gathering courage and neighbors to make it happen.",
+ "whyNow": "It is a fun picture book about civic courage that shows kids they can make a difference. Great for talking about community.",
+ "setting": {
+  "place": "Blue River Creek, a small town",
+  "time": "The present; published 2019"
+ },
+ "themes": [
+  "Civic courage",
+  "Community",
+  "Persistence",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "A rhyming read-aloud picture book.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you like about Sofia?",
+    "What would you build in your town?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Sofia feel at City Hall?",
+    "Why did she need her neighbors?",
+    "What does it take to change something in a town?",
+    "What did Sofia learn?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you fix in your neighborhood?",
+    "How do you teach kids to speak up?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Would you vote for Sofia?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Sofia Valdez, Future Prez (editions)",
+   "url": "https://openlibrary.org/works/OL20531672W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

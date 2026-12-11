@@ -1,0 +1,87 @@
+{
+ "slug": "revolutionary-road",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Richard Yates's novel follows Frank and April Wheeler, a young couple in 1950s suburban Connecticut who see themselves as special and above their dull neighbors. April's plan to move to Paris and start again promises escape, until an unwanted pregnancy and Frank's promotion bring their marriage to crisis.",
+ "whyNow": "It is a devastating portrait of a marriage and of the American dream. A club can talk about ambition, conformity and honesty in marriage.",
+ "setting": {
+  "place": "Revolutionary Hill Estates, Connecticut, and New York",
+  "time": "1955; published 1961"
+ },
+ "themes": [
+  "Marriage",
+  "Conformity",
+  "Ambition",
+  "Self-deception",
+  "The suburbs"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "An affair and sexual content.",
+   "A self-induced abortion and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you sympathize with Frank or April?",
+    "What did you think of John Givings?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the Paris plan matter so much?",
+    "Is Frank to blame?",
+    "What does the book say about the suburbs?",
+    "Why does Yates tell it so coldly?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you settled for less than you wanted?",
+    "How do couples keep honest with each other?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Could the Wheelers have been saved?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Revolutionary Road (editions)",
+   "url": "https://openlibrary.org/works/OL501911W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Revolutionary Road (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1393977",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Revolutionary road /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046834050",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

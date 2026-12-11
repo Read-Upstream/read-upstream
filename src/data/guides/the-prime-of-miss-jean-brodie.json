@@ -1,0 +1,86 @@
+{
+ "slug": "the-prime-of-miss-jean-brodie",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Muriel Spark's short novel follows Miss Jean Brodie, a charismatic, unconventional teacher at a girls' school in 1930s Edinburgh, who picks out a set of girls, 'the Brodie set', to shape with her views on art, love and politics, including admiration for Mussolini. One of the girls eventually betrays her.",
+ "whyNow": "It is a sharp, witty novel about teaching, influence and control. A club can talk about mentors, loyalty and power over the young.",
+ "setting": {
+  "place": "Marcia Blaine School for Girls, Edinburgh",
+  "time": "The 1930s; published 1961"
+ },
+ "themes": [
+  "Influence",
+  "Teaching",
+  "Betrayal",
+  "Power",
+  "Coming of age"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "A short read for an older teen and parent.",
+  "notes": [
+   "An affair and sexual themes."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Miss Brodie?",
+    "Did you see the betrayal coming?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Is Miss Brodie a good teacher?",
+    "Why does Sandy betray her?",
+    "How does Spark use flash-forwards?",
+    "What does the book say about fascism?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which teacher shaped you, for good or ill?",
+    "How do you guard your kids from too much influence?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Who is the real heroine?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Prime of Miss Jean Brodie (editions)",
+   "url": "https://openlibrary.org/works/OL26437W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Prime of Miss Jean Brodie (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2074335",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The prime of Miss Jean Brodie.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015004662337",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

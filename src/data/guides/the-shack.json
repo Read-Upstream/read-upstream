@@ -1,0 +1,80 @@
+{
+ "slug": "the-shack",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "William Paul Young's novel follows Mack Phillips, a grieving father whose young daughter was abducted and murdered. Years later he receives a note, apparently from God, inviting him back to the shack where her body was found. There he spends a weekend with God, shown as three surprising persons, wrestling with suffering, forgiveness and faith.",
+ "whyNow": "It was a huge bestseller and stirred debate among Christians about how it pictures God. A club can talk about grief, forgiveness and faith.",
+ "setting": {
+  "place": "Oregon and the shack in the wilderness",
+  "time": "The present; published 2007"
+ },
+ "themes": [
+  "Grief",
+  "Forgiveness",
+  "Faith",
+  "Suffering",
+  "God's love"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "A teen and parent could read it together; talk about the theology.",
+  "notes": [
+   "A child's abduction and murder."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did you react to the book's picture of God?",
+    "What part of Mack's weekend moved you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does the book answer why God allows suffering?",
+    "Is forgiving the killer possible? Required?",
+    "Why are some Christians critical of the book?",
+    "How does Mack change?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What helped you through grief?",
+    "How do you talk with kids about suffering?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would you ask God at the shack?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Shack (editions)",
+   "url": "https://openlibrary.org/works/OL4417939W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Shack (facts)",
+   "url": "https://www.wikidata.org/wiki/Q430004",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "slug": "stamped-racism-antiracism-and-you",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jason Reynolds retells Ibram X. Kendi's history of racist ideas in America, Stamped from the Beginning, for teenagers. In a conversational voice, he moves from the 1400s to the present, sorting thinkers and leaders into segregationists, assimilationists and antiracists, and argues that racist ideas were created to justify inequality.",
+ "whyNow": "It is a widely read and widely debated book. Families can read it together and talk about history, race and how to weigh an argument.",
+ "setting": {
+  "place": "America and Europe",
+  "time": "The 1400s to the present; published 2020"
+ },
+ "themes": [
+  "Race",
+  "History",
+  "Ideas and power",
+  "Activism",
+  "Argument"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Best read alongside a parent who can offer other views and sources.",
+  "notes": [
+   "Discussion of slavery, lynching and racist violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you in this history?",
+    "What did you think of the book's voice?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are Kendi's three categories? Are they fair?",
+    "How does the book treat figures like Lincoln or Booker T. Washington?",
+    "What does it leave out, if anything?",
+    "How should we read a history that is also an argument?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk about race at home?",
+    "How do you help kids weigh books with strong views?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would you want a friend to know from this book?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

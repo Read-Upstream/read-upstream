@@ -1,0 +1,87 @@
+{
+ "slug": "the-sheltering-sky",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Paul Bowles's novel follows Port and Kit Moresby, a sophisticated American couple drifting apart, and their friend Tunner as they travel deeper and deeper into the North African desert after World War II, seeking something they can't name. The desert strips away their certainties with tragic results.",
+ "whyNow": "It is a haunting, beautiful novel about alienation and the limits of travel. A club can talk about marriage, meaning and what we seek far from home.",
+ "setting": {
+  "place": "Algeria and the Sahara",
+  "time": "The late 1940s; published 1949"
+ },
+ "themes": [
+  "Alienation",
+  "Marriage",
+  "Travel",
+  "Meaning",
+  "Death"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "Illness and death.",
+   "Sexual content, including coercion."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you make of Port and Kit?",
+    "How did the desert make you feel?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are Port and Kit looking for?",
+    "Why do they keep going deeper?",
+    "What happens to Kit at the end?",
+    "What does the title mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What have you traveled to find?",
+    "How do couples drift apart?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is the sky sheltering, or not?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Sheltering Sky (editions)",
+   "url": "https://openlibrary.org/works/OL2066162W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Sheltering Sky (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1988792",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The sheltering sky.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106007983064",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

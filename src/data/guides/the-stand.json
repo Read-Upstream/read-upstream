@@ -1,0 +1,88 @@
+{
+ "slug": "the-stand",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Stephen King's epic novel begins when a weaponized flu escapes a U.S. military lab and kills almost everyone on earth. The scattered survivors are drawn by dreams to two camps: one in Boulder, Colorado, around Mother Abagail, a 108-year-old woman of faith, and one in Las Vegas around Randall Flagg, a dark, charismatic figure. A final stand between good and evil follows.",
+ "whyNow": "It is King's biggest book, an apocalyptic battle of good and evil. A club can talk about faith, community and how civilization rebuilds.",
+ "setting": {
+  "place": "Across the United States, Boulder and Las Vegas",
+  "time": "1990, as imagined in 1978; published 1978"
+ },
+ "themes": [
+  "Good and evil",
+  "Faith",
+  "Community",
+  "Survival",
+  "Power"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel; very long.",
+  "notes": [
+   "Graphic violence and death on a huge scale.",
+   "Sexual content, including assault.",
+   "Strong language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which survivor's journey did you love most?",
+    "Did the book's length bother you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why are the survivors drawn to Mother Abagail or Flagg?",
+    "What does the book say about rebuilding society?",
+    "Is the ending satisfying?",
+    "How does King use faith?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you do first in a world without people?",
+    "How does your family talk about good and evil?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Whose side would you have joined, and why?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Stand (editions)",
+   "url": "https://openlibrary.org/works/OL81618W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Stand (facts)",
+   "url": "https://www.wikidata.org/wiki/Q149552",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The stand /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005028678",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

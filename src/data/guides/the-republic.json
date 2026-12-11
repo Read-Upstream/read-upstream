@@ -1,0 +1,86 @@
+{
+ "slug": "the-republic",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Plato's dialogue, written around 375 BC, shows his teacher Socrates asking 'What is justice?' To answer, Socrates imagines an ideal city ruled by philosopher-kings, with guardians trained from birth, and compares it to the just soul. The book includes the famous allegory of the cave and a critique of democracy.",
+ "whyNow": "It is the founding book of Western philosophy and politics. A club can argue about justice, education and what a good society is.",
+ "setting": {
+  "place": "The house of Cephalus in the Piraeus, near Athens",
+  "time": "About 375 BC"
+ },
+ "themes": [
+  "Justice",
+  "The ideal state",
+  "Education",
+  "Truth",
+  "Democracy"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "A good book for a parent and older teen to read in parts.",
+  "notes": [
+   "Ideas about censorship and controlling families that may trouble modern readers."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of the allegory of the cave?",
+    "Which argument did you want to push back on?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is justice, according to Socrates?",
+    "Would you want to live in Plato's ideal city?",
+    "Why does Plato distrust democracy?",
+    "What does the cave say about education?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What 'cave' have you climbed out of?",
+    "What should education give our kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Who should rule?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Republic (editions)",
+   "url": "https://openlibrary.org/works/OL51831W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Republic (facts)",
+   "url": "https://www.wikidata.org/wiki/Q123397",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Republic /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000357510",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
