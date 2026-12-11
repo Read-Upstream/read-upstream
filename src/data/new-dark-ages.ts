@@ -44,7 +44,7 @@ export const LEAD_QUOTE = {
   source: "essay" as SourceKey,
 };
 
-/** The homepage lays these out as a 2x2 grid: columns are screen time and reading time, rows adults and kids. */
+/** The homepage lays these out as a 2x2 grid: columns are screen time and reading time, rows adults and young people. */
 export const STATS: { figure: string; body: string; source: SourceKey; highlight?: boolean; icon: "phone" | "clock" | "book" | "kid"; col: "screen" | "reading"; row: "adults" | "kids" }[] = [
   {
     figure: "7 hours",
