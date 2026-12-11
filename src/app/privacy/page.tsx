@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { SITE } from "@/lib/site";
 import { FishBullet } from "@/components/ClubIcons";
+import { PageTitle } from "@/components/PageTitle";
 
 export const metadata: Metadata = {
   title: "Privacy",
@@ -28,13 +29,13 @@ export default function Privacy() {
   const mail = `mailto:${SITE.privacyEmail}`;
   return (
     <div className="page page-reading py-12">
-      <p className="eyebrow">Privacy</p>
-      <h1 className="mt-2 text-title">What we collect, and why</h1>
-      <p className="serif mt-4 text-heading leading-snug">
-        We collect only what it takes to run your book club. We never sell it, there are no ads, and we don&rsquo;t track you
-        around the web.
-      </p>
-      <p className="mt-3 text-sm text-fg-muted">Last updated {UPDATED}.</p>
+      <PageTitle title="What we collect, and why">
+        <p className="serif mt-4 text-heading leading-snug">
+          We collect only what it takes to run your book club. We never sell it, there are no ads, and we don&rsquo;t track you
+          around the web.
+        </p>
+        <p className="mt-3 text-sm text-fg-muted">Last updated {UPDATED}.</p>
+      </PageTitle>
 
       <h2 className="mt-10 text-heading">If you start or bring a club</h2>
       <Bullets

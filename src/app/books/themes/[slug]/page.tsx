@@ -1,4 +1,3 @@
-import { Breadcrumbs } from "@/components/Breadcrumbs";
 import type { Metadata } from "next";
 import { shareMeta } from "@/lib/share";
 import { notFound } from "next/navigation";
@@ -6,6 +5,7 @@ import { BookGrid, BookTile } from "@/components/BookTile";
 import { Cover } from "@/components/Cover";
 import { bookHref, coverFor, yearLabel } from "@/lib/books";
 import { shelfBySlug } from "@/lib/themes";
+import { PageTitle } from "@/components/PageTitle";
 
 export async function generateMetadata({ params }: PageProps<"/books/themes/[slug]">): Promise<Metadata> {
   const { slug } = await params;
@@ -21,10 +21,13 @@ export default async function ShelfPage({ params }: PageProps<"/books/themes/[sl
   if (!s) notFound();
   return (
     <div className="page py-10">
-      <Breadcrumbs items={[{ label: "Books", href: "/books" }, { label: "Themes", href: "/books/themes" }, { label: s.name }]} />
-      <h1 className="mt-2 serif text-title">{s.name}</h1>
-      <p className="mt-3 text-lg">{s.books.length} books on our lists, most-listed first.{s.kind === "genre" ? " Genre from Wikidata." : ""}</p>
-      <BookGrid className="mt-8">
+      <PageTitle
+        crumbs={[{ label: "Books", href: "/books" }, { label: "Themes", href: "/books/themes" }, { label: s.name }]}
+        title={s.name}
+        titleClassName="serif"
+        lead={<>{s.books.length} books on our lists, most-listed first.{s.kind === "genre" ? " Genre from Wikidata." : ""}</>}
+      />
+      <BookGrid>
         {s.books.slice(0, 120).map((b) => (
           <BookTile
             key={b.id}

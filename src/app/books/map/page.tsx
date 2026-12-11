@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { BookMapSvg } from "@/components/book/BookMap";
 import { bookMap } from "@/lib/book-map";
 import { LISTS } from "@/lib/books";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageTitle } from "@/components/PageTitle";
 
 export const metadata: Metadata = {
   title: "The map of books",
@@ -13,13 +13,17 @@ export default function BookMapPage() {
   const g = bookMap();
   return (
     <div className="page py-10">
-      <Breadcrumbs items={[{ label: "Books", href: "/books" }, { label: "Map" }]} />
-      <h1 className="mt-2 serif text-title">The map of books</h1>
-      <p className="mt-3 max-w-2xl text-lg">
-        {g.nodes.length} books that appear on two or more of our {LISTS.length} lists. Each is joined to the books it is most often listed with,
-        so neighborhoods form: the kids&rsquo; classics, the Great Books, the modern prize-winners. Bigger dots are on more lists.
-      </p>
-      <p className="mt-1 text-fg-muted">Hover a dot for its title; click to open its page.</p>
+      <PageTitle
+        crumbs={[{ label: "Books", href: "/books" }, { label: "Map" }]}
+        title="The map of books"
+        titleClassName="serif"
+        lead={<>
+          {g.nodes.length} books that appear on two or more of our {LISTS.length} lists. Each is joined to the books it is most often listed with,
+          so neighborhoods form: the kids&rsquo; classics, the Great Books, the modern prize-winners. Bigger dots are on more lists.
+        </>}
+      >
+        <p className="mt-1 text-fg-muted">Hover a dot for its title; click to open its page.</p>
+      </PageTitle>
       <div className="mt-6"><BookMapSvg g={g} labelMin={7} /></div>
     </div>
   );

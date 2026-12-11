@@ -71,7 +71,9 @@ export function BookFinder({ guided, children, ...catalog }: CatalogProps & { gu
 
   return (
     <div className="mt-8">
-      <div className="sticky top-0 z-10 -mx-4 bg-page/95 px-4 py-3 backdrop-blur">
+      {/* -mt-3: the bar's own padding (there so it has room when it sticks) sits inside the title gap, so the controls
+          start space.title under the page title, as they do on /lists. */}
+      <div className="sticky top-0 z-10 -mx-4 -mt-3 bg-page/95 px-4 py-3 backdrop-blur">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
           <div className="segmented grid grid-cols-3 sm:w-80" role="group" aria-label="Who the books are for">
             {(["all", "adults", "kids"] as const).map((w) => (

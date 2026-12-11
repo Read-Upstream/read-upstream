@@ -14,7 +14,7 @@ import { dateLabel, eventTitle } from "@/lib/marathon-event-types";
 import { requireAccount } from "../account";
 import { MeetingRow } from "../rows";
 import { PastList, UpcomingList, type PastItem } from "../EventLists";
-import { PageTop } from "../PageTop";
+import { PageTitle } from "@/components/PageTitle";
 import type { Answer } from "@/lib/meetings";
 
 export const dynamic = "force-dynamic";
@@ -190,8 +190,8 @@ export default async function EventsTab() {
 
   return (
     <div className="page py-8">
-      {/* Planning a read-a-thon sits up top as a ghost button (Jordan, 11 Dec): the pattern every My Account page follows (PageTop). */}
-      <PageTop title="Events" action={<Link href="/read-a-thons" className="btn-secondary btn-sm">Plan a read-a-thon</Link>} />
+      {/* Planning a read-a-thon sits up top as a ghost button (Jordan, 11 Dec): the pattern every My Account page follows (PageTitle). */}
+      <PageTitle title="Events" action={<Link href="/read-a-thons" className="btn-secondary btn-sm">Plan a read-a-thon</Link>} />
 
       <section className="mt-8" aria-labelledby="coming-up">
         <h2 id="coming-up" className="text-heading">Coming up</h2>

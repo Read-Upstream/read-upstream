@@ -4,6 +4,7 @@ import { useEffect, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { recallKey } from "@/lib/organizer-key";
+import { PageTitle } from "@/components/PageTitle";
 
 /**
  * No (or a wrong) key in the link, and not signed in as the read-a-thon's organizer: use the key saved on this
@@ -29,7 +30,7 @@ export function EventGate({ slug, tried, signedInAs }: { slug: string; tried: bo
 
   return (
     <div className="page py-12">
-      <h1 className="text-title">Read-a-thon organizer</h1>
+      <PageTitle title="Read-a-thon organizer">
       {signedInAs ? (
         <p className="mt-3">
           This read-a-thon isn&rsquo;t linked to your account ({signedInAs}) yet, usually because it was made while signed out.
@@ -43,8 +44,9 @@ export function EventGate({ slug, tried, signedInAs }: { slug: string; tried: bo
           opens by itself.
         </p>
       )}
+      </PageTitle>
       <form
-        className="mt-6 space-y-3"
+        className="space-y-3"
         onSubmit={(e) => {
           e.preventDefault();
           const m = /[?&]k=([^&#\s]+)/.exec(link.trim());

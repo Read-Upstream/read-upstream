@@ -55,9 +55,9 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
         <div className="flex items-start gap-5 band px-6 py-8">
           <Cover src={cover} title={m.title} author={m.shelf === "Scripture" ? null : m.tradition} className="w-20 shrink-0 shadow-md ring-1 ring-on-band/30 @xl:w-28" />
           <div className="min-w-0">
-            <p className="eyebrow text-on-band/80!">You&rsquo;re invited · {d.group}</p>
-            <h1 className="mt-2 text-heading text-on-band @xl:text-headline">{eventTitle(m.title)}</h1>
-            {d.audience && <p className="mt-2 text-on-band/90 @xl:text-lg">{d.audience}</p>}
+            {/* The invite's own cover-and-title card, not a page title row; no eyebrow above it (Jordan, 11 Dec). */}
+            <h1 className="text-heading text-on-band @xl:text-headline">{eventTitle(m.title)}{/* token-exempt: the invite card's title, beside its cover in the band */}</h1>
+            <p className="mt-2 text-on-band/90 @xl:text-lg">You&rsquo;re invited by {d.group}{d.audience ? <> · {d.audience}</> : null}</p>
           </div>
         </div>
         <div className="px-6 py-6">

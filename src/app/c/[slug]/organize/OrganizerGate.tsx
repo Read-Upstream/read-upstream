@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { recallKey } from "@/lib/organizer-key";
 import { KeyIcon } from "@/components/ClubIcons";
+import { PageTitle } from "@/components/PageTitle";
 
 /** No (or a wrong) key in the link: use the one saved on this phone, or ask for the organizer link. */
 export function OrganizerGate({ slug, tried, signedIn }: { slug: string; tried: boolean; signedIn: boolean }) {
@@ -27,14 +28,14 @@ export function OrganizerGate({ slug, tried, signedIn }: { slug: string; tried: 
 
   return (
     <div className="page py-12">
-      <KeyIcon size={48} />
-      <h1 className="mt-3 text-title">Edit club</h1>
-      <p className="mt-3">
-        Paste the private organizer link you saved when you started the club. On the phone you started it from, this page
-        opens by itself.
-      </p>
+      <PageTitle icon={<KeyIcon size={48} />} title="Edit club">
+        <p className="mt-3">
+          Paste the private organizer link you saved when you started the club. On the phone you started it from, this page
+          opens by itself.
+        </p>
+      </PageTitle>
       <form
-        className="mt-6 space-y-3"
+        className="space-y-3"
         onSubmit={(e) => {
           e.preventDefault();
           const m = /[?&]k=([^&#\s]+)/.exec(link.trim());

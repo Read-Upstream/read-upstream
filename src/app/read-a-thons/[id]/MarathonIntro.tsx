@@ -1,18 +1,17 @@
 import Link from "next/link";
 import { STEADY_WPM, fmtHours, readingHours, type Marathon } from "@/lib/marathons";
+import { PageTitle } from "@/components/PageTitle";
 
 /** The top of a read-a-thon's book page: title, what it is, the numbers and the two actions. Also step 1 of the demo on /read-a-thons. */
 export function MarathonIntro({ m }: { m: Marathon }) {
   return (
     <div className="@container">
-        <p className="eyebrow print:hidden">
-          <Link href="/read-a-thons" className="hover:underline">Read-a-thons</Link>
-          {m.shelf !== "Scripture" && <> · {m.tradition}</>}
-        </p>
-        <h1 className="mt-2 text-title print:hidden">{m.title}</h1>
-        <p className="mt-3 max-w-2xl text-lg print:hidden">{m.about}</p>
+        <PageTitle crumbs={[{ label: "Read-a-thons", href: "/read-a-thons" }, { label: m.title }]} title={m.title} className="print:hidden">
+          {m.shelf !== "Scripture" && <p className="mt-1 text-lg text-fg-muted">{m.tradition}</p>}
+          <p className="mt-3 max-w-2xl text-lg">{m.about}</p>
+        </PageTitle>
 
-        <dl className="mt-6 grid max-w-reading grid-cols-2 gap-3 @xl:grid-cols-4 print:hidden">
+        <dl className="grid max-w-reading grid-cols-2 gap-3 @xl:grid-cols-4 print:hidden">
           {[
             [m.words.toLocaleString(), "words"],
             [String(m.chapters), "chapters"],

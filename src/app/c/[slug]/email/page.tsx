@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Breadcrumbs, clubRoot } from "@/components/Breadcrumbs";
+import { clubRoot } from "@/components/Breadcrumbs";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getChapter } from "@/lib/db";
@@ -11,6 +11,7 @@ import { emailOn } from "@/lib/email";
 import { formatDate } from "@/lib/dates";
 import { EmailForm } from "./EmailForm";
 import { AutoEmails } from "./AutoEmails";
+import { PageTitle } from "@/components/PageTitle";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Email the club", robots: { index: false } };
@@ -20,27 +21,27 @@ export default async function EmailClubPage({ params }: PageProps<"/c/[slug]/ema
   const [c, me] = await Promise.all([getChapter(slug), currentPerson()]);
   if (!c) notFound();
 
-  const back = <Breadcrumbs items={[clubRoot(Boolean(me), c.slug), { label: c.name, href: `/c/${c.slug}` }, { label: "Email the club" }]} />;
+  const crumbs = [clubRoot(Boolean(me), c.slug), { label: c.name, href: `/c/${c.slug}` }, { label: "Email the club" }];
   if (!me) {
     return (
       <div className="page py-10">
-        {back}
-        <h1 className="text-heading mt-4">Email the club</h1>
-        <p className="mt-3">
-          Sign in with your own account so members&rsquo; replies come to your inbox.{" "}
-          <Link href={`/signin?next=/c/${c.slug}/email`} className="link">
-            Sign in
-          </Link>
-        </p>
+        <PageTitle crumbs={crumbs} title="Email the club">
+          <p className="mt-3">
+            Sign in with your own account so members&rsquo; replies come to your inbox.{" "}
+            <Link href={`/signin?next=/c/${c.slug}/email`} className="link">
+              Sign in
+            </Link>
+          </p>
+        </PageTitle>
       </div>
     );
   }
   if (!(await canEmailClub(c, me))) {
     return (
       <div className="page py-10">
-        {back}
-        <h1 className="text-heading mt-4">Email the club</h1>
-        <p className="mt-3">Organizers, and the host of the next meeting, can email the club from here.</p>
+        <PageTitle crumbs={crumbs} title="Email the club">
+          <p className="mt-3">Organizers, and the host of the next meeting, can email the club from here.</p>
+        </PageTitle>
       </div>
     );
   }
@@ -63,14 +64,14 @@ export default async function EmailClubPage({ params }: PageProps<"/c/[slug]/ema
   };
   return (
     <div className="page py-10">
-      {back}
-      <h1 className="text-heading mt-4">Email the club</h1>
-      <p className="mt-2 text-fg-muted">
-        Each member gets their own copy from &ldquo;{me.name} via {c.name}&rdquo;. When they reply, it goes straight to your inbox at{" "}
-        <span className="font-semibold text-fg">{me.email}</span>, not to everyone.
-      </p>
+      <PageTitle crumbs={crumbs} title="Email the club">
+        <p className="mt-2 text-fg-muted">
+          Each member gets their own copy from &ldquo;{me.name} via {c.name}&rdquo;. When they reply, it goes straight to your inbox at{" "}
+          <span className="font-semibold text-fg">{me.email}</span>, not to everyone.
+        </p>
+      </PageTitle>
       {!emailOn() ? (
-        <p className="card mt-6 p-5">Club emails aren&rsquo;t switched on for Read Upstream yet. They will be soon.</p>
+        <p className="card p-5">Club emails aren&rsquo;t switched on for Read Upstream yet. They will be soon.</p>
       ) : (
         <EmailForm
           slug={c.slug}

@@ -29,12 +29,13 @@ export async function ClubBookPage({ c }: { c: ClubBook }) {
       <div className="mt-4 flex flex-col gap-6 sm:flex-row sm:items-start">
         <Cover src={c.cover?.replace("-M.jpg", "-L.jpg")} title={c.t} author={c.a} className="w-36 shrink-0 sm:w-44" />
         <div className="min-w-0">
-          <div className="flex flex-wrap gap-2">
+          {/* A book page's own cover header, like HeaderModule's; the badges sit under the title, never above it (Jordan, 11 Dec). */}
+          <h1 className="text-title">{c.t}{/* token-exempt: book page cover header, matches HeaderModule */}</h1>
+          {c.a && <p className="mt-1 text-lg text-fg-muted">{c.a}</p>}
+          <div className="mt-3 flex flex-wrap gap-2">
             <span className="badge">New to the catalog</span>
             {publicDomain && <span className="badge">Public domain</span>}
           </div>
-          <h1 className="mt-3 text-title">{c.t}</h1>
-          {c.a && <p className="mt-1 text-lg text-fg-muted">{c.a}</p>}
           {facts.length > 0 && <p className="mt-3">{facts.join(" · ")}</p>}
           <p className="mt-3 max-w-2xl text-fg-muted">
             {c.clubs === 1 ? "A club" : `${c.clubs} clubs`} on Read Upstream added this book, so it joined the catalog. It isn&rsquo;t on any of

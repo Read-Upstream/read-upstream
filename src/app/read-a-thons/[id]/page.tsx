@@ -1,4 +1,3 @@
-import { Breadcrumbs } from "@/components/Breadcrumbs";
 import type { Metadata } from "next";
 import { shareMeta } from "@/lib/share";
 import { notFound } from "next/navigation";
@@ -32,7 +31,6 @@ export default async function MarathonPage({ params }: PageProps<"/read-a-thons/
 
   return (
     <div className="page py-10">
-      <Breadcrumbs items={[{ label: "Read-a-thons", href: "/read-a-thons" }, { label: m.title }]} className="mb-6" />
       <MarathonIntro m={m} />
 
       <div className="mt-10">

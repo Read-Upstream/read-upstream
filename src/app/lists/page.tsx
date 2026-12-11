@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { shareMeta } from "@/lib/share";
 import { ListsClient } from "./ListsClient";
 import { catalogProps } from "../books/catalog";
+import { PageTitle } from "@/components/PageTitle";
 
 export const metadata: Metadata = shareMeta({
   path: "/lists",
@@ -17,7 +18,7 @@ export default async function ListsPage() {
   return (
     <>
       <div className="page py-10">
-        <h1 className="text-title">Book lists</h1>
+        <PageTitle title="Book lists" />
         <ListsClient {...catalog} />
       </div>
     </>

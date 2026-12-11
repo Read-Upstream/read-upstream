@@ -6,19 +6,19 @@ import Link from "next/link";
 import { deleteMyAccount, saveAccount, type AccountState } from "@/app/member-actions";
 import { Fact, SavedFacts } from "@/components/Saved";
 import { IconEdit } from "@/components/Icons";
-import { PageTop } from "./PageTop";
+import { PageTitle } from "@/components/PageTitle";
 
 const IDLE: AccountState = { status: "idle", message: "" };
 
 /** The top of My Account › Settings and Your account: name, email and password (Saved, then edit), the email
  *  switches, and deleting the account. Edit sits at the top right of the page, the main action, as on every My
- *  Account page (PageTop; Jordan, 11 Dec). */
+ *  Account page (PageTitle; Jordan, 11 Dec). */
 export function AccountSettings({ name, email, emails }: { name: string; email: string; emails?: ReactNode }) {
   const [editing, setEditing] = useState(false);
   const router = useRouter();
   return (
     <>
-      <PageTop
+      <PageTitle
         title="Settings"
         action={
           !editing && (

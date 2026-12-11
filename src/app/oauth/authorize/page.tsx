@@ -4,6 +4,7 @@ import { appByClientId, parseScopes } from "@/lib/api";
 import { currentPerson } from "@/lib/members";
 import { SCOPES } from "@/lib/connections";
 import { approveApp, denyApp } from "@/app/oauth-actions";
+import { PageTitle } from "@/components/PageTitle";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Connect an app", robots: { index: false } };
@@ -13,9 +14,7 @@ type Q = Record<string, string | undefined>;
 function Problem({ text }: { text: string }) {
   return (
     <div className="page page-form py-10">
-      <p className="eyebrow">Connect an app</p>
-      <h1 className="mt-1 text-title">This link doesn&rsquo;t work</h1>
-      <p className="mt-4 text-lg">{text}</p>
+      <PageTitle title={<>This link doesn&rsquo;t work</>} lead={text} />
     </div>
   );
 }
@@ -49,19 +48,19 @@ export default async function Authorize({ searchParams }: { searchParams: Promis
 
   return (
     <div className="page page-form py-10">
-      <p className="eyebrow">Signed in as {me.name}</p>
-      <h1 className="mt-1 text-title">Connect {app.name}?</h1>
-      {app.description && <p className="mt-3 text-lg">{app.description}</p>}
-      {app.homepage && (
-        <p className="mt-2 text-sm text-fg-muted">
-          Made by the people at{" "}
-          <a href={app.homepage} className="link" rel="noopener noreferrer" target="_blank">
-            {new URL(app.homepage).host}
-          </a>
-          , not by Read Upstream.
-        </p>
-      )}
-      <section className="card mt-6 p-5">
+      <PageTitle title={<>Connect {app.name}?</>} lead={app.description}>
+        {app.homepage && (
+          <p className="mt-2 text-sm text-fg-muted">
+            Made by the people at{" "}
+            <a href={app.homepage} className="link" rel="noopener noreferrer" target="_blank">
+              {new URL(app.homepage).host}
+            </a>
+            , not by Read Upstream.
+          </p>
+        )}
+        <p className="mt-2 text-sm text-fg-muted">Signed in as {me.name}</p>
+      </PageTitle>
+      <section className="card p-5">
         <h2 className="serif text-subheading">{app.name} will be able to</h2>
         <ul className="mt-2 list-fish space-y-1">
           <li>See your name</li>

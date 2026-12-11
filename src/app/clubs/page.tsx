@@ -13,6 +13,7 @@ import { BookCarousel, type CarouselBook } from "@/components/BookCarousel";
 import { CardRow } from "@/components/CardRow";
 import { ClubsMap } from "@/components/ClubsMap";
 import type { ChapterWithMeetings, Meeting } from "@/lib/types";
+import { PageTitle } from "@/components/PageTitle";
 
 /** Served from cache, refreshed at most once a minute (Jordan, 10 Dec: clicks were slow on fully dynamic pages). */
 export const revalidate = 60;
@@ -100,23 +101,22 @@ export default async function ClubsPage() {
 
   return (
     <div className="page py-10 sm:py-14">
-      <div className="flex flex-wrap items-start justify-between gap-x-6 gap-y-4">
-        <div>
-          <p className="eyebrow">The network</p>
-          <h1 className="mt-2 max-w-reading text-title">Read Upstream Book Clubs</h1>
-        </div>
-        <Link href="/start" className="btn-primary shrink-0">Start a Book Club</Link>
-      </div>
-      <p className="mt-3 max-w-2xl text-lg">
-        Book clubs led by parents, keeping their families reading. Every club&rsquo;s shelf, ratings and the questions its books
-        raised are open to the others, so your next pick is never a guess.
-      </p>
-      <p className="mt-2 text-fg-muted">
-        {clubs.length} {clubs.length === 1 ? "club" : "clubs"} · {reads.length} {reads.length === 1 ? "book" : "books"} read together
-        {planned.length > 0 && ` · ${planned.length} planned`}
-      </p>
+      <PageTitle
+        title="Read Upstream Book Clubs"
+        titleClassName="max-w-reading"
+        action={<Link href="/start" className="btn-primary shrink-0">Start a Book Club</Link>}
+        lead={<>
+          Book clubs led by parents, keeping their families reading. Every club&rsquo;s shelf, ratings and the questions its books
+          raised are open to the others, so your next pick is never a guess.
+        </>}
+      >
+        <p className="mt-2 text-fg-muted">
+          {clubs.length} {clubs.length === 1 ? "club" : "clubs"} · {reads.length} {reads.length === 1 ? "book" : "books"} read together
+          {planned.length > 0 && ` · ${planned.length} planned`}
+        </p>
+      </PageTitle>
 
-      <section className="mt-10" aria-labelledby="clubs">
+      <section aria-labelledby="clubs">
         <CardRow
           label="The clubs"
           heading={<h2 id="clubs" className="text-headline">The clubs</h2>}

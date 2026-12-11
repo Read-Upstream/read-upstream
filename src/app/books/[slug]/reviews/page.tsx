@@ -5,7 +5,7 @@ import { bookBySlug, bookHref, type Book } from "@/lib/books";
 import { bookReviewsFor, clubRecordsFor, REVIEWS_ON_BOOK_PAGE } from "@/lib/book-page";
 import { clubBookBySlug, clubBookRow } from "@/lib/club-books";
 import { ReviewList } from "@/components/book/BookReviews";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageTitle } from "@/components/PageTitle";
 
 // The same for every visitor, like the book page: cached, and refreshed at most once a minute.
 export const revalidate = 60;
@@ -36,12 +36,12 @@ export default async function BookReviewsPage({ params }: PageProps<"/books/[slu
   if (reviews.length <= REVIEWS_ON_BOOK_PAGE) notFound();
   return (
     <div className="page py-10">
-      <Breadcrumbs items={[{ label: "Books", href: "/books" }, { label: b.t, href: bookHref(b) }, { label: "Reviews and ratings" }]} />
-      <h1 className="mt-3 text-title">Reviews and ratings</h1>
-      <p className="mt-2 text-lg text-fg-muted">
-        {b.t}{b.a ? ` · ${b.a}` : ""} · {reviews.length} from book club members, newest first
-      </p>
-      <div className="mt-8">
+      <PageTitle crumbs={[{ label: "Books", href: "/books" }, { label: b.t, href: bookHref(b) }, { label: "Reviews and ratings" }]} title="Reviews and ratings">
+        <p className="mt-2 text-lg text-fg-muted">
+          {b.t}{b.a ? ` · ${b.a}` : ""} · {reviews.length} from book club members, newest first
+        </p>
+      </PageTitle>
+      <div>
         <ReviewList reviews={reviews} />
       </div>
       <Link href={bookHref(b)} className="btn-secondary mt-8">Back to the book</Link>

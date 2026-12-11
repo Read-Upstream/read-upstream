@@ -1,4 +1,3 @@
-import { Breadcrumbs } from "@/components/Breadcrumbs";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -12,6 +11,7 @@ import {
   CastModule, DifficultyModule, FirstLineModule, Heading, hours, PresenceModule, SentenceModule, VocabSheetLink,
 } from "@/components/book/modules";
 import { SITE } from "@/lib/site";
+import { PageTitle } from "@/components/PageTitle";
 
 /** In-depth analysis: every measurement we have for one book, on one page (all books; P18 for in-copyright ones). */
 // The same for every visitor: cached, and refreshed at most once a minute.
@@ -61,12 +61,13 @@ export default async function AnalysisPage({ params }: PageProps<"/books/[slug]/
 
   return (
     <div className="page py-10">
-      <Breadcrumbs items={[{ label: "Books", href: "/books" }, { label: b.t, href: bookHref(b) }, { label: "In-depth analysis" }]} />
-
-      <div className="mt-4 flex flex-col gap-6 sm:flex-row sm:items-start">
-        <Cover src={coverFor(b, "M")} title={b.t} author={b.a} className="w-28 shrink-0" />
-        <div className="min-w-0">
-          <h1 className="serif text-title">In-depth analysis</h1>
+      <PageTitle
+        crumbs={[{ label: "Books", href: "/books" }, { label: b.t, href: bookHref(b) }, { label: "In-depth analysis" }]}
+        media={<Cover src={coverFor(b, "M")} title={b.t} author={b.a} className="w-28 shrink-0" />}
+        stack
+        title="In-depth analysis"
+        titleClassName="serif"
+      >
           <p className="mt-1 text-lg">
             <Link href={bookHref(b)} className="link">{b.t}</Link> · {b.a}
             {b.y !== null && <span className="text-fg-muted"> · {yearLabel(b.y)}</span>}
@@ -83,8 +84,7 @@ export default async function AnalysisPage({ params }: PageProps<"/books/[slug]/
               </>
             )}
           </p>
-        </div>
-      </div>
+      </PageTitle>
 
       {an ? (
         <>

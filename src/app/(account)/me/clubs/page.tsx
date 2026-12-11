@@ -11,7 +11,7 @@ import { meetingDateLabel } from "@/lib/history";
 import { todayISO } from "@/lib/dates";
 import { byRole, requireAccount } from "../account";
 import { MeetingRow } from "../rows";
-import { PageTop } from "../PageTop";
+import { PageTitle } from "@/components/PageTitle";
 import { RoleSwitch } from "./RoleSwitch";
 
 export const dynamic = "force-dynamic";
@@ -34,7 +34,7 @@ export default async function MyBookClubsTab({ searchParams }: PageProps<"/me/cl
 
   const startLink = <Link href="/start" className="btn-secondary btn-sm">Start a book club</Link>;
   const top = (
-    <PageTop
+    <PageTitle
       title="My Book Clubs"
       action={
         <>

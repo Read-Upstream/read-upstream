@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Breadcrumbs, clubRoot, meetingCrumb } from "@/components/Breadcrumbs";
+import { clubRoot, meetingCrumb } from "@/components/Breadcrumbs";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { chapterPrivate, getChapter } from "@/lib/db";
@@ -21,6 +21,7 @@ import { OpenRsvp } from "./OpenRsvp";
 import { OPEN_CLUBS } from "@/lib/site";
 
 import booksData from "@/data/books.json";
+import { PageTitle } from "@/components/PageTitle";
 
 /** Suggestions for the record's "next book" field. Kept on the server; only the titles go to the form. */
 const TITLES = Array.from(new Set((booksData.books as { t: string }[]).map((b) => b.t))).sort();
@@ -96,18 +97,21 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
 
   return (
     <div className="page py-10">
-      <Breadcrumbs items={[clubRoot(Boolean(role), c.slug), { label: c.name, href: `/c/${c.slug}` }, meetingCrumb(c.slug, m, false)]} />
-      <header className="mt-6 flex gap-5 sm:gap-8">
-        <Cover
-          src={m.book_cover_url}
-          title={m.book_title ?? "Book to be chosen"}
-          author={m.book_author}
-          className="w-24 shrink-0 self-start sm:w-36"
-        />
-        <div className="min-w-0">
-          <MeetingWhen m={m} time={time} tz={c.virtual ? c.time_zone : null} prefix={isToday ? "Today" : undefined} />
-          <h1 className="mt-1 text-title">{m.book_title ?? "Book to be chosen"}</h1>
+      {/* When it is sits under the title, not in an eyebrow above it (Jordan, 11 Dec). */}
+      <PageTitle
+        crumbs={[clubRoot(Boolean(role), c.slug), { label: c.name, href: `/c/${c.slug}` }, meetingCrumb(c.slug, m, false)]}
+        media={
+          <Cover
+            src={m.book_cover_url}
+            title={m.book_title ?? "Book to be chosen"}
+            author={m.book_author}
+            className="w-24 shrink-0 self-start sm:w-36"
+          />
+        }
+        title={m.book_title ?? "Book to be chosen"}
+      >
           {m.book_author && <p className="serif mt-1 text-subheading text-fg-muted">{m.book_author}</p>}
+          <MeetingWhen m={m} time={time} tz={c.virtual ? c.time_zone : null} prefix={isToday ? "Today" : undefined} className="mt-3 font-semibold" />
           {(place || host || address || c.virtual) && <ul className="mt-4 space-y-1.5">
             {(place || address) && (
               <li>
@@ -142,11 +146,10 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
               Email the club
             </Link>
           )}
-        </div>
-      </header>
+      </PageTitle>
 
       {m.imported ? (
-        <p className="card mt-6 p-5 text-fg-muted">From the club&rsquo;s reading list before it moved to Read Upstream.</p>
+        <p className="card p-5 text-fg-muted">From the club&rsquo;s reading list before it moved to Read Upstream.</p>
       ) : member && me ? (
         <MeetingClient
           slug={c.slug}
