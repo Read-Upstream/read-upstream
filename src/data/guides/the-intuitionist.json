@@ -1,0 +1,85 @@
+{
+ "slug": "the-intuitionist",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Colson Whitehead's first novel follows Lila Mae Watson, the first Black woman elevator inspector in an unnamed city. Elevator inspectors are split between Empiricists and Intuitionists, who sense problems. When an elevator she inspected falls, Lila Mae hunts for the truth and a legendary 'black box' design.",
+ "whyNow": "It is a clever, strange novel about race, truth and progress.",
+ "setting": {
+  "place": "An unnamed American city",
+  "time": "Published 1999"
+ },
+ "themes": [
+  "Race",
+  "Truth",
+  "Progress",
+  "Identity"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Racism and violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is the elevator a metaphor for?",
+    "Who was Fulton?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Lila Mae an Intuitionist?",
+    "Who sabotaged the elevator?",
+    "What is the black box?",
+    "What does 'uplift' mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you trust your intuition?",
+    "How does race shape careers?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look at elevators differently on your next ride."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Intuitionist (editions)",
+   "url": "https://openlibrary.org/works/OL1822528W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Intuitionist (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7742392",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The intuitionist /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046886894",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

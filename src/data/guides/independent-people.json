@@ -1,0 +1,85 @@
+{
+ "slug": "independent-people",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Halldór Laxness's novel follows Bjartur of Summerhouses, a stubborn sheep farmer in early 20th-century Iceland who wants above all to be independent. His pride costs his wives and children dearly, especially his beloved daughter Ásta Sóllilja.",
+ "whyNow": "It is a great, harsh and moving novel about freedom and pride.",
+ "setting": {
+  "place": "Rural Iceland",
+  "time": "The early 1900s; published 1934 to 1935"
+ },
+ "themes": [
+  "Independence",
+  "Pride",
+  "Poverty",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Deaths, sexual abuse and hardship."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Bjartur a hero or a fool?",
+    "What did Ásta need?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Bjartur want independence?",
+    "What does it cost his family?",
+    "What happens with Ásta?",
+    "What does the ending mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has pride cost you?",
+    "How do you balance independence and family?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look at photos of Iceland's highlands."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Independent People (editions)",
+   "url": "https://openlibrary.org/works/OL758038W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Independent People (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3449499",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Independent people, an epic",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106002251830",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

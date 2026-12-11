@@ -1,0 +1,85 @@
+{
+ "slug": "ivanhoe",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Walter Scott's novel is set in England in the 1190s, after the Norman Conquest. Wilfred of Ivanhoe, a Saxon knight returning from the Crusades, fights for King Richard against Prince John, and meets Rebecca, a brave Jewish woman, the villainous Templar Bois-Guilbert and the outlaw Locksley, known as Robin Hood.",
+ "whyNow": "It is a classic adventure of knights, tournaments and sieges.",
+ "setting": {
+  "place": "England",
+  "time": "1194; published 1820"
+ },
+ "themes": [
+  "Chivalry",
+  "Prejudice",
+  "Loyalty",
+  "Honor"
+ ],
+ "kids": {
+  "ages": "Alone from 12",
+  "short": "12 and up",
+  "mode": "Read it aloud or try an abridged edition.",
+  "notes": [
+   "Battles, violence and antisemitic characters."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who was the real hero?",
+    "Should Ivanhoe have married Rebecca?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why are Saxons and Normans at odds?",
+    "How is Rebecca treated?",
+    "What happens at the siege of Torquilstone?",
+    "Who is the Black Knight?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk about prejudice in old books?",
+    "What makes someone honorable?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about King Richard and Prince John."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Ivanhoe (editions)",
+   "url": "https://openlibrary.org/works/OL863808W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Ivanhoe (facts)",
+   "url": "https://www.wikidata.org/wiki/Q840974",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Ivanhoe: A Romance, ebook #82",
+   "url": "https://www.gutenberg.org/ebooks/82",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "ivy-bean-book-1",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Annie Barrows's early chapter book introduces Bean, a loud, messy seven-year-old, and Ivy, the quiet new girl across the street who reads books and wants to be a witch. Bean thinks Ivy is boring, until Ivy helps her play a prank on her bossy older sister, Nancy.",
+ "whyNow": "It is a funny, lively first chapter book about unlikely friends.",
+ "setting": {
+  "place": "Pancake Court",
+  "time": "Published 2006"
+ },
+ "themes": [
+  "Friendship",
+  "Siblings",
+  "Mischief",
+  "Difference"
+ ],
+ "kids": {
+  "ages": "Alone from 6; aloud from 5",
+  "short": "5 and up",
+  "mode": "A great first chapter book.",
+  "notes": [
+   "A prank and some mischief."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Are you more like Ivy or Bean?",
+    "Was the prank fair?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why doesn't Bean like Ivy at first?",
+    "What is Ivy's spell?",
+    "How do they become friends?",
+    "What does Nancy do?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who was your unlikely friend?",
+    "How do you handle sibling teasing?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make a pretend potion."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Ivy + Bean, Book 1 (editions)",
+   "url": "https://openlibrary.org/works/OL26468598W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

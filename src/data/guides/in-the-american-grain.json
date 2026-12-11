@@ -1,0 +1,80 @@
+{
+ "slug": "in-the-american-grain",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "William Carlos Williams's essays reimagine American history through figures such as Eric the Red, Columbus, Cortez, the Puritans, Daniel Boone, Benjamin Franklin, Aaron Burr and Edgar Allan Poe, asking what the 'American grain' really is.",
+ "whyNow": "It is a poet's searching, unusual look at American history.",
+ "setting": {
+  "place": "The Americas",
+  "time": "Published 1925"
+ },
+ "themes": [
+  "History",
+  "Identity",
+  "America",
+  "Place"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which figure did Williams make come alive?",
+    "What is the American grain?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does he view the Puritans?",
+    "Why does he admire Boone?",
+    "What does Poe represent?",
+    "How is this history different?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does America mean to you?",
+    "Which historical figure do you admire?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Williams's poem 'The Red Wheelbarrow.'"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "In the American Grain (editions)",
+   "url": "https://openlibrary.org/works/OL1836050W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "In the American grain,",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.$b60208",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

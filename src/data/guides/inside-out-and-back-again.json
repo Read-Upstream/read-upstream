@@ -1,0 +1,78 @@
+{
+ "slug": "inside-out-and-back-again",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Thanhha Lai's novel in verse, based on her own childhood, follows ten-year-old Hà, who flees Saigon with her family in 1975 as it falls. They end up in Alabama, where Hà struggles with English, bullying and missing her father, who went missing in the war.",
+ "whyNow": "It is a moving, prize-winning book about refugees.",
+ "setting": {
+  "place": "Saigon and Alabama",
+  "time": "1975; published 2011"
+ },
+ "themes": [
+  "Refugees",
+  "Family",
+  "Belonging",
+  "Loss"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Read it with your child.",
+  "notes": [
+   "War, a missing father and bullying."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Hà miss most?",
+    "How did she find friends?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the family flee?",
+    "What is hard about English?",
+    "Who helps Hà?",
+    "What does the papaya tree mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you welcome newcomers?",
+    "What is your family's migration story?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about the fall of Saigon."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Inside Out and Back Again (editions)",
+   "url": "https://openlibrary.org/works/OL36036179W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "National Book Award for Young People's Literature, 2011",
+  "Newbery Honor, 2012"
+ ]
+}
