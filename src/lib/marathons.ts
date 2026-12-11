@@ -141,7 +141,8 @@ export type DayResult = {
 export function planFromPreset(p: Preset): Plan {
   return {
     days: p.days.map((d) => ({ ...d })),
-    nightAfter: p.days.length > 1 ? (p.nightAfter ?? null) : null,
+    // The stop for the night follows the times (one pace throughout); a preset no longer pins it.
+    nightAfter: null,
     breaks: p.breaks.map((b) => ({ ...b })),
     mode: "fit",
     wpm: STEADY_WPM,
@@ -156,9 +157,49 @@ function span(d: DaySpec) {
   return { s, e };
 }
 
-function dayChunks(m: Marathon, plan: Plan, night: number, i: number) {
-  if (plan.days.length === 1) return m.chunks;
-  return i === 0 ? m.chunks.slice(0, night) : m.chunks.slice(night);
+/**
+ * One pace for the whole read-a-thon: in "fit" mode, the book's words over all the reading time left after
+ * breaks; in "pace" mode, the set pace.
+ */
+function onePace(m: Marathon, plan: Plan) {
+  if (plan.mode === "pace") return plan.wpm;
+  const total = plan.days.reduce((a, d) => a + span(d).e - span(d).s, 0);
+  const brk = plan.breaks.reduce((a, b) => a + b.minutes, 0);
+  return m.chunks.reduce((a, c) => a + c.words, 0) / Math.max(1, total - brk);
+}
+
+/**
+ * The last chunk of each day but the last, reading at one pace: a day ends where its time runs out, at the
+ * chunk boundary nearest its end time. Before 11 Dec a preset could fix the overnight stop (the Book of Mormon
+ * weekend stopped after Mosiah 1–10 whatever the hours) and each day stretched its own chunks to fill its time,
+ * so giving Friday more hours made Friday's chunks slower instead of moving the stop (Jordan, 11 Dec).
+ */
+function walkCuts(m: Marathon, plan: Plan) {
+  const n = plan.days.length;
+  const wpm = onePace(m, plan);
+  const cuts: number[] = [];
+  let k = 0;
+  for (let i = 0; i < n - 1; i++) {
+    const { s, e } = span(plan.days[i]);
+    let t = s;
+    // Leave at least one chunk for each day still to come.
+    while (k < m.chunks.length - (n - 1 - i)) {
+      const dur = m.chunks[k].words / wpm;
+      // Take the chunk if it ends nearer the day's end than stopping before it would.
+      if (k > (cuts[cuts.length - 1] ?? 0) && t + dur - e > e - t) break;
+      t += dur;
+      k++;
+      for (const b of plan.breaks) if (b.after === m.chunks[k - 1].n) t += b.minutes;
+    }
+    cuts.push(k);
+  }
+  return cuts;
+}
+
+function dayChunks(m: Marathon, cuts: number[], i: number) {
+  const from = i === 0 ? 0 : cuts[i - 1];
+  const to = i < cuts.length ? cuts[i] : m.chunks.length;
+  return m.chunks.slice(from, to);
 }
 
 function breakMinutes(plan: Plan, chunks: Chunk[]) {
@@ -166,33 +207,21 @@ function breakMinutes(plan: Plan, chunks: Chunk[]) {
   return plan.breaks.filter((b) => ns.has(b.after)).reduce((a, b) => a + b.minutes, 0);
 }
 
-/** Split point that gives both days the closest pace. */
+/** Where a two-day plan stops for the night, reading at one pace: where day 1's time runs out. */
 export function autoNight(m: Marathon, plan: Plan) {
-  let best = Math.round(m.chunks.length / 2);
-  let bestGap = Infinity;
-  for (let k = 1; k < m.chunks.length; k++) {
-    const paces = [0, 1].map((i) => {
-      const cs = dayChunks(m, plan, k, i);
-      const { s, e } = span(plan.days[i]);
-      const avail = e - s - breakMinutes(plan, cs);
-      return avail > 0 ? cs.reduce((a, c) => a + c.words, 0) / avail : Infinity;
-    });
-    const gap = Math.abs(paces[0] - paces[1]);
-    if (gap < bestGap) {
-      bestGap = gap;
-      best = k;
-    }
-  }
-  return best;
+  return walkCuts({ ...m }, { ...plan, days: plan.days.slice(0, 2) })[0] ?? m.chunks.length;
 }
 
 export function schedule(m: Marathon, plan: Plan) {
-  const two = plan.days.length > 1;
-  const night = two ? (plan.nightAfter ?? autoNight(m, plan)) : m.chunks.length;
-  const replanDay = plan.replan ? (two && plan.replan.chunk > night ? 1 : 0) : -1;
+  const fixedNight = plan.days.length === 2 && plan.nightAfter != null;
+  const cuts = fixedNight ? [plan.nightAfter!] : walkCuts(m, plan);
+  const night = cuts[0] ?? m.chunks.length;
+  // One pace for every day, unless the organizer pinned the overnight stop or re-planned mid-way.
+  const shared = !fixedNight ? onePace(m, plan) : null;
+  const replanDay = plan.replan ? cuts.filter((c) => plan.replan!.chunk > c).length : -1;
 
   const days: DayResult[] = plan.days.map((d, i) => {
-    const cs = dayChunks(m, plan, night, i);
+    const cs = dayChunks(m, cuts, i);
     const { s, e } = span(d);
     let start = s;
     let done = (c: Chunk) => replanDay > i || (replanDay === i && c.n < plan.replan!.chunk);
@@ -205,8 +234,9 @@ export function schedule(m: Marathon, plan: Plan) {
     const todo = cs.filter((c) => !done(c));
     const words = todo.reduce((a, c) => a + c.words, 0);
     const brk = breakMinutes(plan, todo);
-    const readingMinutes = Math.max(1, e - start - brk);
-    const wpm = plan.mode === "fit" ? words / readingMinutes : plan.wpm;
+    const fitMinutes = Math.max(1, e - start - brk);
+    const wpm = plan.mode === "pace" ? plan.wpm : shared !== null && replanDay !== i ? shared : words / fitMinutes;
+    const readingMinutes = plan.mode === "pace" ? fitMinutes : Math.max(1, words / wpm);
 
     const rows: Row[] = [];
     let t = start;
@@ -226,11 +256,144 @@ export function schedule(m: Marathon, plan: Plan) {
     return { label: d.label, start, end: e, rows, words, readingMinutes, wpm, finishAt: t, overrun: t - e };
   });
 
-  return { days, night };
+  // The overall pace: every word over every minute of reading, across all the days.
+  const words = days.reduce((a, d) => a + d.words, 0);
+  const reading = days.reduce((a, d) => a + d.readingMinutes, 0);
+  return { days, night, cuts, wpm: words / Math.max(1, reading) };
 }
 
 export function paceVerdict(wpm: number) {
   if (wpm > 200) return "fast" as const;
   if (wpm < 125) return "slow" as const;
   return "ok" as const;
+}
+
+/**
+ * Jordan's test (11 Dec): reading 1 Nephi 1–11 (9,778 words) aloud as fast as he could took 50 minutes, about 196
+ * words a minute. A schedule at 80% of that or faster gets a warning: few groups can keep it up for hours.
+ */
+export const FASTEST_TESTED_WPM = 9778 / 50;
+export const PACE_WARNING_SHARE = 0.8;
+export const PACE_WARNING_WPM = FASTEST_TESTED_WPM * PACE_WARNING_SHARE;
+export const paceWarning = (wpm: number) => wpm >= PACE_WARNING_WPM;
+
+/** A break at a time of day, on one day of the read-a-thon. */
+export type ClockBreak = { day: number; at: number; label: string; minutes: number };
+
+/** At least 5 minutes of break for every hour (Jordan, 11 Dec): a short break about every hour between the meals. */
+export const SHORT_BREAK = { label: "Short break", minutes: 5, every: 60 } as const;
+
+/**
+ * Breaks at their times of day: lunch at 12:30 and dinner at 6:00 (45 minutes each) when the day runs through them,
+ * and a 5-minute short break about every hour in between, so no hour goes without one.
+ */
+export function clockBreaks(days: DaySpec[]): ClockBreak[] {
+  const out: ClockBreak[] = [];
+  days.forEach((d, i) => {
+    const { s, e } = span(d);
+    const meals: ClockBreak[] = [];
+    for (const [label, at, minutes] of [["Lunch", 12 * 60 + 30, 45], ["Dinner", 18 * 60, 45]] as const) {
+      for (const t of [at, at + 1440]) if (s + 60 <= t && t + minutes + 60 <= e) meals.push({ day: i, at: t, label, minutes });
+    }
+    const marks = [{ at: s, minutes: 0 }, ...meals, { at: e, minutes: 0 }];
+    for (let k = 0; k < marks.length - 1; k++) {
+      const from = marks[k].at + marks[k].minutes;
+      const gap = marks[k + 1].at - from;
+      const n = Math.ceil(gap / (SHORT_BREAK.every + SHORT_BREAK.minutes)) - 1;
+      for (let j = 1; j <= n; j++) out.push({ day: i, at: Math.round(from + (gap * j) / (n + 1)), label: SHORT_BREAK.label, minutes: SHORT_BREAK.minutes });
+    }
+    out.push(...meals);
+  });
+  return out.sort((a, b) => a.day - b.day || a.at - b.at);
+}
+
+/**
+ * The reading schedule for any book and any hours (Jordan, 11 Dec): breaks at their times of day (clockBreaks), and
+ * every chunk read at one pace. The overnight stops are put where they keep that pace lowest, so no day has to read
+ * faster than another, and the pace is the one the busiest day needs once its breaks are taken out. No day runs past
+ * its end time; a day with a little room left finishes a few minutes early.
+ */
+export function readingPlan(m: Marathon, daySpecs: DaySpec[]) {
+  const n = daySpecs.length;
+  const C = m.chunks.length;
+  const breaks = clockBreaks(daySpecs);
+  const spans = daySpecs.map(span);
+  const prefix = [0];
+  for (const c of m.chunks) prefix.push(prefix[prefix.length - 1] + c.words);
+  const wordsIn = (a: number, b: number) => prefix[b] - prefix[a];
+
+  // Lay out one day's chunks [a, b) at a pace, putting each break before the chunk its time falls in the first half of.
+  const layDay = (i: number, a: number, b: number, wpm: number) => {
+    const { s, e } = spans[i];
+    const pending = breaks.filter((x) => x.day === i);
+    const rows: Row[] = [];
+    let t = s;
+    for (let k = a; k < b; k++) {
+      const dur = m.chunks[k].words / wpm;
+      while (k > a && pending.length && pending[0].at <= t + dur / 2) {
+        const x = pending.shift()!;
+        const prev = rows[rows.length - 1];
+        if (prev.kind === "break") {
+          // Two breaks fall between the same chunks: a short one joins the other, a meal takes over a short one.
+          if (x.label === SHORT_BREAK.label) {
+            if (prev.label === SHORT_BREAK.label) { prev.end += x.minutes; t += x.minutes; }
+            continue;
+          }
+          if (prev.label === SHORT_BREAK.label) { t -= prev.end - prev.start; rows.pop(); }
+        }
+        rows.push({ kind: "break", label: x.label, start: t, end: t + x.minutes });
+        t += x.minutes;
+      }
+      rows.push({ kind: "chunk", chunk: m.chunks[k], start: t, end: t + dur, done: false });
+      t += dur;
+    }
+    const breakMinutes = rows.reduce((acc, r) => acc + (r.kind === "break" ? r.end - r.start : 0), 0);
+    const w = wordsIn(a, b);
+    return { label: daySpecs[i].label, start: s, end: e, rows, words: w, readingMinutes: Math.max(1, w / wpm), wpm, finishAt: t, overrun: t - e, breakMinutes };
+  };
+
+  // The pace a day needs to read chunks [a, b) in its hours, after its breaks.
+  const need = (i: number, a: number, b: number, guess: number) => {
+    if (b <= a) return 0;
+    let wpm = guess;
+    for (let r = 0; r < 6; r++) {
+      const d = layDay(i, a, b, wpm);
+      const next = d.words / Math.max(1, spans[i].e - spans[i].s - d.breakMinutes);
+      if (Math.abs(next - wpm) < 0.05) return Math.max(next, wpm);
+      wpm = next;
+    }
+    return wpm;
+  };
+
+  const totalAvail = spans.reduce((acc, x) => acc + x.e - x.s, 0) - breaks.reduce((acc, x) => acc + x.minutes, 0);
+  const guess = wordsIn(0, C) / Math.max(1, totalAvail);
+
+  // Where the overnight stops go: every day gets at least one chunk, and the busiest day is as light as it can be.
+  const best: number[][] = Array.from({ length: n + 1 }, () => Array(C + 1).fill(Infinity));
+  const from: number[][] = Array.from({ length: n + 1 }, () => Array(C + 1).fill(0));
+  best[0][0] = 0;
+  for (let i = 1; i <= n; i++) {
+    for (let b = i; b <= C - (n - i); b++) {
+      for (let a = i - 1; a < b; a++) {
+        if (best[i - 1][a] === Infinity) continue;
+        const v = Math.max(best[i - 1][a], need(i - 1, a, b, guess));
+        if (v < best[i][b] - 1e-9) { best[i][b] = v; from[i][b] = a; }
+      }
+    }
+  }
+  const bounds = [C];
+  for (let i = n; i > 0; i--) bounds.unshift(from[i][bounds[0]]);
+  let wpm = best[n][C];
+  // Make sure no day runs over at that pace.
+  for (let r = 0; r < 4; r++) {
+    const over = daySpecs.some((_, i) => layDay(i, bounds[i], bounds[i + 1], wpm).overrun > 0.5);
+    if (!over) break;
+    wpm *= 1.005;
+  }
+  const days: DayResult[] = daySpecs.map((_, i) => {
+    const { breakMinutes: _b, ...d } = layDay(i, bounds[i], bounds[i + 1], wpm);
+    return d;
+  });
+  const cuts = bounds.slice(1, -1);
+  return { days, cuts, night: cuts[0] ?? C, wpm };
 }

@@ -19,7 +19,7 @@ export const MIN_PAGES = 10;
 export const MAX_PAGES = 3000;
 const CHUNK_WORDS = 4800;
 const WPM_LOW = 130;
-const WPM_HIGH = 215;
+const WPM_HIGH = 215; // in step with scripts/build_marathons.py
 
 /** A book picked by search for a read-a-thon: stored on the invite in place of a curated book. */
 export type OwnBook = { title: string; author: string; pages: number };

@@ -55,7 +55,7 @@ export type EventFormState = { status: "idle" | "error"; message: string; field?
  * invite made before them must still save when edited, or its organizer is stuck on a form that won't take
  * their changes (Jordan, 10 Dec: "The changes I'm making ... are not saving").
  */
-function parseEvent(form: FormData, isNew: boolean): { details: EventDetails; priv: EventPrivate } | { field: string; message: string } {
+function parseEvent(form: FormData, isNew: boolean): { details: EventDetails; priv: EventPrivate; setDate: string | null } | { field: string; message: string } {
   const id = String(form.get("marathonId") ?? "");
   let book: OwnBook | undefined;
   if (id === OWN_BOOK_ID) {
@@ -91,7 +91,12 @@ function parseEvent(form: FormData, isNew: boolean): { details: EventDetails; pr
   if (group.length < 2) return { field: "group", message: "Add your group's name, like “Maple Grove Youth Group”." };
   if (host.length < 1) return { field: "host", message: "Add the organizer's first name, so families know who to reply to." };
   if (isNew && !audienceKind) return { field: "audience", message: "Choose who it's for." };
-  if (dates.length === 0) return { field: "dates", message: "Add at least one date option." };
+  const dateMode = form.get("dateMode");
+  if (dateMode !== "set" && dateMode !== "propose") return { field: "dates", message: "Choose whether to set the date or propose options." };
+  if (dateMode === "set" && dates.length !== 1) return { field: "dates", message: "Add the date." };
+  if (dateMode === "propose" && dates.length === 0) return { field: "dates", message: "Add two or three date options." };
+  if (dateMode === "propose" && isNew && dates.length < 2)
+    return { field: "dates", message: "Add at least two date options, or choose “Set the date and time” if you know the day." };
   if (clean(form.get("town"), 80).length < 2) return { field: "town", message: "Add the city and state." };
   if (formsUrl && !/^https:\/\/\S+$/.test(formsUrl)) return { field: "formsUrl", message: "The forms link should start with https://" };
   if (isNew && overnight && chaperones.length === 0)
@@ -125,9 +130,10 @@ function parseEvent(form: FormData, isNew: boolean): { details: EventDetails; pr
       replyBy: isValidISODate(replyBy) ? replyBy : "",
       note: cleanBlock(form.get("note"), 800),
       timeFormat: form.get("timeFormat") === "24h" ? "24h" : "12h",
-      monthOnly: form.get("monthOnly") === "yes",
     },
     priv: { address: clean(form.get("address"), 200), email },
+    // Set outright: the date is final from the start, so the invite says "It's on" and families only RSVP.
+    setDate: dateMode === "set" ? dates[0] : null,
   };
 }
 
@@ -145,7 +151,7 @@ export async function createMarathonEvent(_prev: EventFormState, form: FormData)
   if ("field" in p) return { status: "error", ...p };
   const bookPart = p.details.book ? slugify(p.details.book.title).slice(0, 30) : p.details.marathonId;
   const base = `${slugify(p.details.group).slice(0, 40) || "group"}-${bookPart}`.replace(/-+$/g, "");
-  const r = await createEvent({ baseSlug: base, details: p.details, priv: p.priv, ipHash: await ipHash(), where: await whereOf(form, p.details.town) });
+  const r = await createEvent({ baseSlug: base, details: p.details, priv: p.priv, finalDate: p.setDate, ipHash: await ipHash(), where: await whereOf(form, p.details.town) });
   if (r === "rate_limited") return { status: "error", message: "That's a lot of new read-a-thons from here today. Please try again tomorrow." };
   refreshListings();
   return { status: "ok", slug: r.slug, key: r.key };
@@ -154,7 +160,11 @@ export async function createMarathonEvent(_prev: EventFormState, form: FormData)
 export async function saveMarathonEvent(slug: string, key: string, form: FormData): Promise<EventFormState> {
   const p = parseEvent(form, false);
   if ("field" in p) return { status: "error", ...p };
-  const ok = await updateEvent(slug, key, { details: p.details, priv: p.priv, where: await whereOf(form, p.details.town) });
+  const before = await organizerEvent(slug, key);
+  if (!before) return { status: "error", message: "That organizer link didn't work." };
+  // Proposing keeps a date already picked from the options, if it's still one of them.
+  const finalDate = p.setDate ?? (before.finalDate && p.details.dates.includes(before.finalDate) ? before.finalDate : null);
+  const ok = await updateEvent(slug, key, { details: p.details, priv: p.priv, finalDate, where: await whereOf(form, p.details.town) });
   if (ok) refreshListings();
   return ok ? { status: "ok", slug, key } : { status: "error", message: "That organizer link didn't work." };
 }

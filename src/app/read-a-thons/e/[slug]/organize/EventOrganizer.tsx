@@ -107,7 +107,7 @@ export function EventOrganizer({
         <h1 className="mt-3 text-title">Edit the invite</h1>
         <div className="mt-6">
           <EventForm
-            edit={{ slug, orgKey, details: d, priv: ev.priv, visibility: ev.visibility }}
+            edit={{ slug, orgKey, details: d, priv: ev.priv, visibility: ev.visibility, finalDate: ev.finalDate }}
             covers={covers}
             onSaved={() => {
               // Saved, then show it: the invite page, with the saved details read-only (Jordan, 10 Dec).

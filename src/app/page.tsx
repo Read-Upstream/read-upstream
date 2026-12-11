@@ -614,7 +614,7 @@ export default async function Home() {
                             <span className="serif text-lg leading-tight">{m.title}</span>
                           )}
                           <p className="text-sm text-fg-muted">{m.group} · {m.town}</p>
-                          <p className="text-sm text-fg-muted">{m.monthOnly ? dateLabel(m.startDate, 1, true) : marathonDates(m.startDate, m.days)}</p>
+                          <p className="text-sm text-fg-muted">{m.datePending ? pendingLabel(m.dateOptions, m.days) : m.monthOnly ? dateLabel(m.startDate, 1, true) : marathonDates(m.startDate, m.days)}</p>
                         </li>
                       ))}
                     </ul>
