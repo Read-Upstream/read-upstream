@@ -1,0 +1,79 @@
+{
+ "slug": "homecoming",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Cynthia Voigt's novel follows thirteen-year-old Dicey Tillerman, whose mother abandons the family in a mall parking lot. Dicey leads her three younger siblings on foot down the Connecticut coast, sleeping outside and scraping for food, to find a home with a grandmother they've never met.",
+ "whyNow": "It is a gripping story about responsibility and family.",
+ "setting": {
+  "place": "Connecticut to Maryland",
+  "time": "Published 1981"
+ },
+ "themes": [
+  "Family",
+  "Responsibility",
+  "Home",
+  "Resilience"
+ ],
+ "kids": {
+  "ages": "Alone from 11",
+  "short": "11 and up",
+  "mode": "Read it with your child.",
+  "notes": [
+   "Abandonment, a mother's mental illness and danger."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Dicey keep them together?",
+    "Will Gram take them in?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Momma leave?",
+    "What dangers do they face?",
+    "What does Gram want?",
+    "What makes a home?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do older siblings care for younger?",
+    "What would your kids do in Dicey's place?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Map the Tillermans' journey."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Homecoming (editions)",
+   "url": "https://openlibrary.org/works/OL76797W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Homecoming (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5889381",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

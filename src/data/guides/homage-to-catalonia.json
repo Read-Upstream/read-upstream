@@ -1,0 +1,85 @@
+{
+ "slug": "homage-to-catalonia",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "George Orwell's memoir tells of his time fighting for the Republic in the Spanish Civil War in 1936 and 1937, in the trenches of Aragon with a small Marxist militia, until he was shot through the throat and his party was suppressed by its Soviet-backed allies.",
+ "whyNow": "It is a clear, honest account of war and political betrayal.",
+ "setting": {
+  "place": "Barcelona and the Aragon front, Spain",
+  "time": "1936 to 1937; published 1938"
+ },
+ "themes": [
+  "War",
+  "Truth",
+  "Politics",
+  "Betrayal"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with older teens.",
+  "notes": [
+   "War violence and a wound."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Orwell learn in Spain?",
+    "How did it shape 1984?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did Barcelona feel like at first?",
+    "What is trench life like?",
+    "What happened in May 1937?",
+    "Why does he distrust propaganda?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you tell truth from propaganda?",
+    "What would you fight for?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Orwell's essay 'Looking Back on the Spanish War.'"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Homage to Catalonia (editions)",
+   "url": "https://openlibrary.org/works/OL1168169W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Homage to Catalonia (facts)",
+   "url": "https://www.wikidata.org/wiki/Q514694",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Homage to Catalonia.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015054439453",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

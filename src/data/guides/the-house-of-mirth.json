@@ -1,0 +1,85 @@
+{
+ "slug": "the-house-of-mirth",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Edith Wharton's novel follows Lily Bart, a beautiful, well-born but penniless woman in New York high society around 1900. At twenty-nine she must marry money to survive, but she can't bring herself to make the bargain, and one misstep after another pushes her down the social ladder.",
+ "whyNow": "It is a sharp, tragic novel about money, marriage and society.",
+ "setting": {
+  "place": "New York",
+  "time": "Around 1900; published 1905"
+ },
+ "themes": [
+  "Money",
+  "Marriage",
+  "Society",
+  "Pride"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "A death by overdose."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why couldn't Lily marry for money?",
+    "Was Selden a coward?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Lily want?",
+    "How does Bertha Dorset ruin her?",
+    "What do the letters mean?",
+    "Who is to blame for her end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How much does money matter in marriage?",
+    "How does society judge women today?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the final chapter aloud."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The House of Mirth (editions)",
+   "url": "https://openlibrary.org/works/OL98587W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The House of Mirth (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6474536",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The House of Mirth, ebook #284",
+   "url": "https://www.gutenberg.org/ebooks/284",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

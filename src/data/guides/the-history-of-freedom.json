@@ -1,0 +1,85 @@
+{
+ "slug": "the-history-of-freedom",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "This collection gathers essays and lectures by Lord Acton, the English Catholic historian famous for saying that power tends to corrupt. He traces the idea of liberty from antiquity through Christianity, the Middle Ages and modern revolutions.",
+ "whyNow": "It is a classic on the history of liberty.",
+ "setting": {
+  "place": "Europe",
+  "time": "Published 1907"
+ },
+ "themes": [
+  "Freedom",
+  "Power",
+  "Religion",
+  "History"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What does Acton mean by freedom?",
+    "Was he right about power?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Christianity shape liberty?",
+    "What does he say about Athens?",
+    "How does conscience matter?",
+    "What's his view of revolutions?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach kids about power?",
+    "What freedoms matter most to you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Discuss 'power tends to corrupt.'"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The History of Freedom (editions)",
+   "url": "https://openlibrary.org/works/OL9419183W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The History of Freedom (facts)",
+   "url": "https://www.wikidata.org/wiki/Q19089708",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The History of Freedom, and Other Essays, ebook #31278",
+   "url": "https://www.gutenberg.org/ebooks/31278",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

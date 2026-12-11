@@ -1,0 +1,88 @@
+{
+ "slug": "hitty-her-first-hundred-years",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Rachel Field's novel is the memoir of Hitty, a small wooden doll carved in Maine in the early 1800s. Over a hundred years she goes to sea on a whaling ship, is lost in India, lives with a snake charmer and passes through many owners, from New Orleans to New York.",
+ "whyNow": "It is a Newbery classic about adventure and history.",
+ "setting": {
+  "place": "Maine, the South Seas, India and New York",
+  "time": "The 1820s to 1920s; published 1929"
+ },
+ "themes": [
+  "Adventure",
+  "History",
+  "Change",
+  "Endurance"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Read it aloud together.",
+  "notes": [
+   "Some dated portrayals of other cultures."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which owner did you like best?",
+    "Where would you send Hitty?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who carved Hitty?",
+    "What happens at sea?",
+    "How does she change over time?",
+    "What does she remember?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What heirloom does your family keep?",
+    "How have things changed in 100 years?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a story from a toy's point of view."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Hitty, Her First Hundred Years (editions)",
+   "url": "https://openlibrary.org/works/OL997661W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Hitty, Her First Hundred Years (facts)",
+   "url": "https://www.wikidata.org/wiki/Q17109411",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Hitty, her first hundred years /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015031941597",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1930"
+ ]
+}

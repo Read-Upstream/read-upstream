@@ -1,0 +1,85 @@
+{
+ "slug": "a-history-of-warfare",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Keegan, a British military historian, argues that war is not simply politics by other means but a cultural activity. He surveys fighting from the Stone Age through the horse peoples, the age of iron, gunpowder and nuclear weapons.",
+ "whyNow": "It is a sweeping, provocative history of war.",
+ "setting": {
+  "place": "The world",
+  "time": "Prehistory to the present; published 1993"
+ },
+ "themes": [
+  "War",
+  "Culture",
+  "History",
+  "Human nature"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with older teens.",
+  "notes": [
+   "Descriptions of violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Is war cultural?",
+    "Which era surprised you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What's Keegan's argument against Clausewitz?",
+    "How did horses change war?",
+    "How did gunpowder?",
+    "Can war end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about war?",
+    "Who in your family served?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit a military history museum."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A History of Warfare (editions)",
+   "url": "https://openlibrary.org/works/OL816416W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A History of Warfare (facts)",
+   "url": "https://www.wikidata.org/wiki/Q11496123",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A history of warfare /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015054082246",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

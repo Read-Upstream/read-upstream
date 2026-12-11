@@ -1,0 +1,85 @@
+{
+ "slug": "howards-end",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "E.M. Forster's novel follows the Schlegel sisters, Margaret and Helen, cultured and idealistic, as their lives become tangled with the practical, wealthy Wilcox family and with Leonard Bast, a poor clerk. At the center is Howards End, a country house that Mrs. Wilcox wishes to leave to Margaret.",
+ "whyNow": "It is a great novel about class, connection and who will inherit England.",
+ "setting": {
+  "place": "London and the English countryside",
+  "time": "Around 1910; published 1910"
+ },
+ "themes": [
+  "Class",
+  "Connection",
+  "Property",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "A pregnancy outside marriage and a death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What does 'Only connect' mean?",
+    "Who should inherit Howards End?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Mrs. Wilcox choose Margaret?",
+    "How do the Schlegels fail Leonard?",
+    "Why does Margaret marry Henry?",
+    "What does the ending promise?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does class divide people today?",
+    "What place feels like home to your family?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Watch the film and compare."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Howards End (editions)",
+   "url": "https://openlibrary.org/works/OL88881W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Howards End (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1146642",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Howards End, ebook #2891",
+   "url": "https://www.gutenberg.org/ebooks/2891",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

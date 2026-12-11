@@ -1,0 +1,88 @@
+{
+ "slug": "how-i-live-now",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Meg Rosoff's novel follows Daisy, a fifteen-year-old from New York sent to stay with her English cousins on a farm. Soon after she arrives, war breaks out and enemy forces occupy Britain. Separated from her cousin Edmond, with whom she has fallen in love, Daisy must survive and protect her younger cousin Piper.",
+ "whyNow": "It is a Printz winner, an intense story of love and survival.",
+ "setting": {
+  "place": "The English countryside",
+  "time": "An imagined near future; published 2004"
+ },
+ "themes": [
+  "War",
+  "Love",
+  "Survival",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read it with your teen.",
+  "notes": [
+   "War violence, deaths, an eating disorder and a romance between cousins."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of the cousins' romance?",
+    "How did the war change Daisy?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Daisy sent to England?",
+    "What gift do the cousins have?",
+    "How does she survive the war?",
+    "What happens when she returns?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you do to protect family?",
+    "How do you talk with kids about war?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a letter in Daisy's voice."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "How I Live Now (editions)",
+   "url": "https://openlibrary.org/works/OL5707249W",
+   "by": "Open Library"
+  },
+  {
+   "label": "How I Live Now (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5917807",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "How I live now /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015059249733",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Michael L. Printz Award, 2005"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "how-countries-go-broke",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ray Dalio, the founder of Bridgewater Associates, explains what he calls the big debt cycle: how governments build up debt over decades, why it eventually becomes unsustainable and how past countries have dealt with the crisis, with warnings about the United States today.",
+ "whyNow": "It is a timely look at national debt from a famous investor.",
+ "setting": {
+  "place": "Economic history and today",
+  "time": "Published 2025"
+ },
+ "themes": [
+  "Debt",
+  "Economics",
+  "History",
+  "Government"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did his warnings convince you?",
+    "What surprised you about past crises?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the big debt cycle?",
+    "How do governments respond to debt crises?",
+    "Where does Dalio place the U.S.?",
+    "What does he recommend?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach kids about debt?",
+    "How does your family think about borrowing?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up how big the national debt is today."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "How Countries Go Broke (editions)",
+   "url": "https://openlibrary.org/works/OL42549238W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

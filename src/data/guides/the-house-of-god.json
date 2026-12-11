@@ -1,0 +1,85 @@
+{
+ "slug": "the-house-of-god",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Samuel Shem's satirical novel follows Roy Basch, a medical intern at a Boston hospital called the House of God during a brutal first year. Guided by the cynical Fat Man and his 'Laws,' Roy and his fellow interns try to survive overwork, dying patients and a system that seems to care for no one.",
+ "whyNow": "It is a darkly funny, influential novel about medical training.",
+ "setting": {
+  "place": "A Boston hospital",
+  "time": "The 1970s; published 1978"
+ },
+ "themes": [
+  "Medicine",
+  "Burnout",
+  "Humor",
+  "Compassion"
+ ],
+ "kids": {
+  "ages": "Not for kids",
+  "short": "Adults",
+  "mode": "Adults only.",
+  "notes": [
+   "Sexual content, crude humor, a suicide and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which Law of the House was truest?",
+    "Did Roy keep his humanity?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are the Laws?",
+    "Who is the Fat Man?",
+    "What does the suicide show?",
+    "Has medicine changed?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How has your work worn you down?",
+    "What do you want from your doctors?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Ask a doctor about their training."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The House of God (editions)",
+   "url": "https://openlibrary.org/works/OL1884679W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The House of God (facts)",
+   "url": "https://www.wikidata.org/wiki/Q283247",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The house of God : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015013958148",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

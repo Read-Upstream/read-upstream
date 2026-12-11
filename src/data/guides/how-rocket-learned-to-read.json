@@ -1,0 +1,74 @@
+{
+ "slug": "how-rocket-learned-to-read",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Tad Hills's picture book follows Rocket, a dog who would rather nap than learn, until a little yellow bird sets up a school under his tree. Soon Rocket is hooked on stories and learning his letters through the seasons.",
+ "whyNow": "It is a sweet book about the joy of learning to read.",
+ "setting": {
+  "place": "Under a tree, through the seasons",
+  "time": "Published 2010"
+ },
+ "themes": [
+  "Reading",
+  "Learning",
+  "Patience",
+  "Friendship"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read it aloud with an early reader.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did the bird teach Rocket?",
+    "What word would you spell first?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why doesn't Rocket want to learn at first?",
+    "What hooks him?",
+    "What does he do in winter?",
+    "How does he feel at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How did you learn to read?",
+    "How do you make reading fun?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Spell words with sticks outside."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "How Rocket Learned to Read (editions)",
+   "url": "https://openlibrary.org/works/OL15881229W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

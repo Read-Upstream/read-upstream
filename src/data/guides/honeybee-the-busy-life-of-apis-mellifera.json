@@ -1,0 +1,68 @@
+{
+ "slug": "honeybee-the-busy-life-of-apis-mellifera",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Candace Fleming's picture book, illustrated by Eric Rohmann, follows one worker honeybee, Apis, through her short life, from emerging from her cell to cleaning, nursing, building, guarding and finally flying out to gather nectar.",
+ "whyNow": "It is a beautiful, informative nature book.",
+ "setting": {
+  "place": "A beehive and meadow",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Nature",
+  "Work",
+  "Life cycles",
+  "Community"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read it and unfold the big flight page.",
+  "notes": [
+   "A bee's natural death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What job would you want in the hive?",
+    "When does Apis finally fly?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What jobs does Apis do?",
+    "How long does she live?",
+    "How do bees work together?",
+    "Why are bees important?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your family share work?",
+    "How do you talk with kids about life cycles?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Plant flowers bees love."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
