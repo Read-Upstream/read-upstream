@@ -1,0 +1,77 @@
+{
+ "slug": "artichoke-hearts",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Sita Brahmachari's novel follows Mira Levenson, a twelve-year-old girl in London from a mixed heritage family, as her beloved grandmother Nana Josie is dying. Over a year of grief and growing up, Mira finds her voice and a new friendship.",
+ "whyNow": "It is a warm, wise story about grief, family and growing up.",
+ "setting": {
+  "place": "London",
+  "time": "Published 2011"
+ },
+ "themes": [
+  "Grief",
+  "Family",
+  "Growing up",
+  "Friendship"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read with a parent.",
+  "notes": [
+   "A grandmother's death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Nana Josie give Mira?",
+    "What does the title mean?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Mira's family prepare?",
+    "How does Mira change?",
+    "Who becomes her friend?",
+    "How does she use her journal?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about death?",
+    "What did a grandparent teach you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Keep a journal for a week."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Artichoke Hearts (editions)",
+   "url": "https://openlibrary.org/works/OL21148429W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Waterstones Children's Book Prize, 2011"
+ ]
+}

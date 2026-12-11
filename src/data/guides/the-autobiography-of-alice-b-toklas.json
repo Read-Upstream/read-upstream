@@ -1,0 +1,85 @@
+{
+ "slug": "the-autobiography-of-alice-b-toklas",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Gertrude Stein wrote her own memoir in the voice of her partner, Alice B. Toklas. It describes their life in Paris at 27 rue de Fleurus, where painters and writers such as Picasso, Matisse and Hemingway gathered, and their experiences in the First World War.",
+ "whyNow": "It is a witty, gossipy portrait of the birth of modern art.",
+ "setting": {
+  "place": "Paris, France",
+  "time": "1907 to 1932; published 1933"
+ },
+ "themes": [
+  "Art",
+  "Friendship",
+  "Love",
+  "Modernism"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why write as Alice?",
+    "Who was most interesting?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What happened at the salon?",
+    "How does Stein see Picasso?",
+    "What did they do in the war?",
+    "What is the twist at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who are the creative people in your circle?",
+    "How would someone close to you tell your story?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look at Picasso's portrait of Gertrude Stein."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Autobiography of Alice B. Toklas (editions)",
+   "url": "https://openlibrary.org/works/OL37277W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Autobiography of Alice B. Toklas (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6618986",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The autobiography of Alice B. Toklas ...",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002310251",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

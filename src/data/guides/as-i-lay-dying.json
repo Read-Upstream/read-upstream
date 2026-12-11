@@ -1,0 +1,85 @@
+{
+ "slug": "as-i-lay-dying",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "William Faulkner's novel follows the poor Bundren family of Mississippi as they carry the coffin of their mother, Addie, to her hometown for burial. Told by fifteen narrators, the journey through flood and fire reveals each person's secrets and selfish reasons.",
+ "whyNow": "It is a darkly funny, tragic modernist masterpiece.",
+ "setting": {
+  "place": "Yoknapatawpha County, Mississippi",
+  "time": "The 1920s; published 1930"
+ },
+ "themes": [
+  "Family",
+  "Death",
+  "Duty",
+  "Selfishness"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Death, injury and a sexual exploitation."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which narrator did you trust?",
+    "Why do they really go?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does 'My mother is a fish' mean?",
+    "What does each child want?",
+    "What happens to Darl?",
+    "What does Anse do at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do we owe the dead?",
+    "How does your family grieve?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read one narrator's chapter aloud."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "As I Lay Dying (editions)",
+   "url": "https://openlibrary.org/works/OL82929W",
+   "by": "Open Library"
+  },
+  {
+   "label": "As I Lay Dying (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1544119",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "As I lay dying",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x030185256",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

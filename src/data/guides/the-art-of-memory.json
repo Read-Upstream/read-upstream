@@ -1,0 +1,85 @@
+{
+ "slug": "the-art-of-memory",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Frances Yates's study traces the 'art of memory,' the technique of remembering by placing images in imagined buildings, from ancient Greek orators through medieval monks to Renaissance thinkers like Giordano Bruno and Robert Fludd.",
+ "whyNow": "It is a fascinating, learned history of how people trained their minds.",
+ "setting": {
+  "place": "Ancient Greece to Renaissance Europe",
+  "time": "Published 1966"
+ },
+ "themes": [
+  "Memory",
+  "History",
+  "Ideas",
+  "Imagination"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Could you build a memory palace?",
+    "Why did this art fade?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who was Simonides?",
+    "How did medieval monks use memory?",
+    "What did Bruno add?",
+    "How did printing change memory?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you want your kids to memorize?",
+    "How do you remember things?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Build a memory palace for a shopping list."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Art of Memory (editions)",
+   "url": "https://openlibrary.org/works/OL8974355W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Art of Memory (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3202381",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The art of memory /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015002606714",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

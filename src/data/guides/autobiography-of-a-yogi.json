@@ -1,0 +1,85 @@
+{
+ "slug": "autobiography-of-a-yogi",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Paramahansa Yogananda's memoir tells of his boyhood in India, his search for a spiritual teacher, his years with his guru Sri Yukteswar and his journey to America in 1920, where he taught meditation and Kriya Yoga to thousands.",
+ "whyNow": "It is a classic spiritual memoir that introduced many Westerners to yoga and meditation.",
+ "setting": {
+  "place": "India and the United States",
+  "time": "1890s to 1940s; published 1946"
+ },
+ "themes": [
+  "Spirituality",
+  "Meditation",
+  "Teachers",
+  "Searching"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Fine for teens.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which story amazed you?",
+    "Do you believe the miracles?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who was Sri Yukteswar?",
+    "Why did Yogananda come to America?",
+    "What is Kriya Yoga?",
+    "What does he say about all religions?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your family practice stillness?",
+    "Who was a spiritual teacher for you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Try five minutes of quiet meditation together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Autobiography of a Yogi (editions)",
+   "url": "https://openlibrary.org/works/OL528094W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Autobiography of a Yogi (facts)",
+   "url": "https://www.wikidata.org/wiki/Q784092",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Autobiography of a yogi.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106000156668",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

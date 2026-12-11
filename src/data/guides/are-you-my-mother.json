@@ -1,0 +1,85 @@
+{
+ "slug": "are-you-my-mother",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "P. D. Eastman's easy reader follows a baby bird who hatches while his mother is away looking for food. He sets off to find her, asking a kitten, a hen, a dog, a cow and even a steam shovel, 'Are you my mother?'",
+ "whyNow": "It is a funny, reassuring beginner reader.",
+ "setting": {
+  "place": "The countryside",
+  "time": "Published 1960"
+ },
+ "themes": [
+  "Family",
+  "Searching",
+  "Belonging",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Alone from 4",
+  "short": "4 and up",
+  "mode": "Perfect for beginners.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who did the bird ask?",
+    "What is a Snort?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did the mother leave?",
+    "Why is the bird confused?",
+    "How does he get home?",
+    "How does the mother know him?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you reassure kids you'll come back?",
+    "What books helped you learn to read?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Act out the story with toys."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Are You My Mother? (editions)",
+   "url": "https://openlibrary.org/works/OL517221W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Are You My Mother? (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4788429",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Are you my mother? /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000049740660",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

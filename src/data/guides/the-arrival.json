@@ -1,0 +1,79 @@
+{
+ "slug": "the-arrival",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Shaun Tan's wordless graphic novel follows a man who leaves his wife and daughter to seek a new life in a strange land. In a city of unknown writing, odd creatures and machines, he struggles to find food, work and friends, and hears other immigrants' stories.",
+ "whyNow": "It is a stunning, wordless story of the immigrant experience.",
+ "setting": {
+  "place": "A strange, imagined city",
+  "time": "Published 2006"
+ },
+ "themes": [
+  "Immigration",
+  "Hope",
+  "Family",
+  "Belonging"
+ ],
+ "kids": {
+  "ages": "Alone from 8",
+  "short": "8 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Shadowy images of the danger left behind."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was the man escaping?",
+    "Which creature did you love?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is the city so strange?",
+    "What stories do other immigrants tell?",
+    "How does he find work?",
+    "How does it end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What is your family's arrival story?",
+    "How do you welcome newcomers?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Tell the story aloud together in your own words."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Arrival (editions)",
+   "url": "https://openlibrary.org/works/OL5934430W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Arrival (facts)",
+   "url": "https://www.wikidata.org/wiki/Q13395985",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
