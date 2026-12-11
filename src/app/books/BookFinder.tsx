@@ -1,8 +1,11 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useState, type ReactNode } from "react";
+import { BookGrid, BookTile } from "@/components/BookTile";
+import { Cover } from "@/components/Cover";
+import { catalogCover } from "@/lib/covers";
 import {
-  BookRow, FILTERS, FilterBar, NONE, PAGE, ShowMore, bookPath, filterCounts, isKids, listName, matches, useCatalog,
+  FILTERS, FilterBar, NONE, PAGE, ShowMore, bookPath, filterCounts, isKids, matches, useCatalog,
   type CatalogProps, type FilterId, type Picked,
 } from "@/components/book/Catalog";
 
@@ -10,9 +13,10 @@ const norm = (s: string) => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerC
 
 /**
  * /books is where you look for a book (Jordan, 11 Dec): search by title or author, who it's for, and the genre,
- * era, country, length, free-to-read and club-guide filters. Ranked by how many best-book lists name it.
+ * era, country, length, free-to-read and club-guide filters. Until you search or filter, the page shows its
+ * cover grids (`children`); then the matches, as the same cover tiles, most-listed first (Jordan, 11 Dec).
  */
-export function BookFinder({ guided, ...catalog }: CatalogProps & { guided: string[] }) {
+export function BookFinder({ guided, children, ...catalog }: CatalogProps & { guided: string[]; children: ReactNode }) {
   const { books, facts } = useCatalog(catalog);
   const hasGuide = useMemo(() => new Set(guided.map((s) => `/books/${s}`)), [guided]);
   const [picked, setPicked] = useState<Picked>(NONE);
@@ -57,6 +61,7 @@ export function BookFinder({ guided, ...catalog }: CatalogProps & { guided: stri
     setPicked((p) => ({ ...p, [f]: new Set() }));
   };
   const filtering = free || guide || FILTERS.some(({ id }) => picked[id].size > 0);
+  const searching = filtering || who !== "all" || q.trim() !== "";
   const clearAll = () => {
     reset();
     setPicked(NONE());
@@ -66,7 +71,7 @@ export function BookFinder({ guided, ...catalog }: CatalogProps & { guided: stri
 
   return (
     <div className="mt-8">
-      <div className="sticky top-0 z-10 -mx-4 border-y border-line bg-page/95 px-4 py-3 backdrop-blur">
+      <div className="sticky top-0 z-10 -mx-4 bg-page/95 px-4 py-3 backdrop-blur">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
           <div className="segmented grid grid-cols-3 sm:w-80" role="group" aria-label="Who the books are for">
             {(["all", "adults", "kids"] as const).map((w) => (
@@ -103,32 +108,30 @@ export function BookFinder({ guided, ...catalog }: CatalogProps & { guided: stri
         />
       </div>
 
-      {ranked.length === 0 ? (
+      {!searching ? (
+        children
+      ) : ranked.length === 0 ? (
         <p className="mt-8">
           {filtering ? "No books match all of those filters." : "No book in the catalog matches that."}{" "}
           {filtering && <button type="button" className="link" onClick={clearAll}>Clear filters</button>}
         </p>
       ) : (
-        <ol className="mt-4 divide-y divide-line">
-          {ranked.slice(0, shown).map((b, i) => {
-            const lists = b.l.filter((id) => id !== "clubs");
+        <BookGrid label="Matching books" className="mt-6">
+          {ranked.slice(0, shown).map((b) => {
+            const n = b.l.filter((id) => id !== "clubs").length;
             return (
-              <BookRow
+              <BookTile
                 key={b.id}
-                b={b}
-                rank={i + 1}
-                lists={
-                  lists.length ? (
-                    <><strong>On {lists.length} {lists.length === 1 ? "list" : "lists"}:</strong>{" "}<span className="text-fg-muted">{lists.map(listName).join(" · ")}</span></>
-                  ) : null
-                }
-                extra={hasGuide.has(bookPath(b)) ? <p className="mt-1 text-sm font-semibold">Club guide: summary, kids notes and discussion questions</p> : null}
+                href={bookPath(b)}
+                cover={<Cover src={b.slug ? b.cover : catalogCover(b)} title={b.t} author={b.a} className="w-full" />}
+                title={b.t}
+                lines={[b.a, n ? `${n} ${n === 1 ? "list" : "lists"}` : "Added by a club"]}
               />
             );
           })}
-        </ol>
+        </BookGrid>
       )}
-      <ShowMore shown={shown} total={ranked.length} more={() => setShown((s) => s + PAGE * 2)} />
+      {searching && <ShowMore shown={shown} total={ranked.length} more={() => setShown((s) => s + PAGE * 2)} />}
     </div>
   );
 }

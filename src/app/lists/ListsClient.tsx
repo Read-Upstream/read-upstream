@@ -49,19 +49,19 @@ export function ListsClient(props: CatalogProps) {
 
   return (
     <div className="mt-8">
-      <section aria-labelledby="choose">
+      {/* The count sits at the right of the list dropdowns, as "1,789 books" does on /books (Jordan, 11 Dec). */}
+      <section aria-labelledby="choose" className="flex flex-col gap-3 sm:flex-row sm:items-center">
         <h2 id="choose" className="sr-only">Choose lists</h2>
         <ListPicker on={on} open={open} setOpen={setOpen} toggle={toggle} setGroup={setGroup} />
+        <p className="text-sm text-fg-muted sm:ml-auto" aria-live="polite">
+          {ranked.length.toLocaleString()} {ranked.length === 1 ? "book" : "books"} on {on.size} of {LISTS.length} lists
+        </p>
       </section>
-
-      <p className="mt-6 border-y border-line py-3 text-sm text-fg-muted" aria-live="polite">
-        {ranked.length.toLocaleString()} {ranked.length === 1 ? "book" : "books"} on {on.size} of {LISTS.length} lists
-      </p>
 
       {on.size === 0 ? (
         <p className="mt-8">Turn on at least one list to see books.</p>
       ) : (
-        <ol className="mt-4 divide-y divide-line">
+        <ol className="mt-4">
           {ranked.slice(0, shown).map(({ b, hits }, i) => (
             <BookRow
               key={b.id}
