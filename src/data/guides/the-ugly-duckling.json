@@ -1,0 +1,86 @@
+{
+ "slug": "the-ugly-duckling",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Hans Christian Andersen's fairy tale tells of a strange, gray duckling mocked and chased by the other farm animals for being ugly. He wanders alone through a hard winter, and in spring discovers that he has grown into a beautiful swan.",
+ "whyNow": "It is one of the best-known stories in the world about being different and finding where you belong. It's ideal for reading aloud and talking about with young children.",
+ "setting": {
+  "place": "A farm and the countryside, Denmark",
+  "time": "An unspecified past; published 1843"
+ },
+ "themes": [
+  "Being different",
+  "Belonging",
+  "Patience",
+  "Kindness",
+  "Growing up"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "A short tale to read aloud to young children.",
+  "notes": [
+   "The duckling is bullied and lonely, which may upset sensitive children."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did you feel when the duckling was alone?",
+    "What was your favorite part?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why were the others unkind?",
+    "What helped the duckling get through winter?",
+    "Is the story about looks, or something else?",
+    "What would you say to the duckling?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you felt left out?",
+    "How do you help your kids include others?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What does it mean to find your flock?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Ugly Duckling (editions)",
+   "url": "https://openlibrary.org/works/OL8210406W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Ugly Duckling (facts)",
+   "url": "https://www.wikidata.org/wiki/Q11868",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The ugly duckling /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.hn6y4s",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

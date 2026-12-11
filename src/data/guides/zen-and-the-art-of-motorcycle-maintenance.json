@@ -1,0 +1,86 @@
+{
+ "slug": "zen-and-the-art-of-motorcycle-maintenance",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "A father and his eleven-year-old son ride a motorcycle across the American West with friends. Along the way the narrator reflects on philosophy, technology and the idea of Quality, and slowly reveals his past as Phaedrus, a brilliant thinker whose search for Quality ended in a breakdown. Robert Pirsig based it on his own life.",
+ "whyNow": "It is a philosophy book disguised as a road trip, and a moving story of a father and son. A club can talk about caring about your work, technology and sanity.",
+ "setting": {
+  "place": "From Minnesota across the West to California",
+  "time": "1968; published 1974"
+ },
+ "themes": [
+  "Quality",
+  "Technology",
+  "Fathers and sons",
+  "Sanity",
+  "Philosophy"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "For older teens who like ideas, ideally with a parent.",
+  "notes": [
+   "Mental illness and electroshock treatment."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you enjoy the philosophy or the road trip more?",
+    "What did you make of the relationship with Chris?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Pirsig mean by Quality?",
+    "Why do some people hate technology and others love it?",
+    "What happened to Phaedrus?",
+    "How does the ending change the book?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where do you find quality in your own work?",
+    "How do you connect with your kids on a long trip?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would you fix if you cared like a good mechanic?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Zen and the Art of Motorcycle Maintenance (editions)",
+   "url": "https://openlibrary.org/works/OL827365W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Zen and the Art of Motorcycle Maintenance (facts)",
+   "url": "https://www.wikidata.org/wiki/Q189446",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Zen and the art of motorcycle maintenance: an inquiry into values /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015006767191",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "slug": "a-tree-grows-in-brooklyn",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Betty Smith's novel follows Francie Nolan, growing up poor in the Williamsburg neighborhood of Brooklyn in the early 1900s, with a loving, charming father who drinks and a tough, practical mother determined her children will get an education. Like the tree that grows through the cement, Francie survives and thrives.",
+ "whyNow": "It is one of the most loved American novels about family, poverty and hope. A club can talk about parents, education and resilience.",
+ "setting": {
+  "place": "Williamsburg, Brooklyn",
+  "time": "1902 to 1919; published 1943"
+ },
+ "themes": [
+  "Resilience",
+  "Family",
+  "Poverty",
+  "Education",
+  "Coming of age"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "A great book for a mother and daughter, or any parent and teen.",
+  "notes": [
+   "A father's drinking and death.",
+   "An attempted assault on a child."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which Nolan did you love most?",
+    "What scene stayed with you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the tree stand for?",
+    "How do Katie and Johnny love their children differently?",
+    "Why does education matter so much to the family?",
+    "How does Francie change?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What helped you grow through hard ground?",
+    "What do you want to pass on to your kids about hope?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would Francie be doing today?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Tree Grows in Brooklyn (editions)",
+   "url": "https://openlibrary.org/works/OL78359W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Tree Grows in Brooklyn (facts)",
+   "url": "https://www.wikidata.org/wiki/Q13931921",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A tree grows in Brooklyn : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000613409",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

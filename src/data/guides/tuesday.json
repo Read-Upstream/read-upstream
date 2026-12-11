@@ -1,0 +1,79 @@
+{
+ "slug": "tuesday",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "David Wiesner's nearly wordless picture book shows what happens one Tuesday evening when frogs rise up on their lily pads and float through a town, startling a man eating a snack, gliding through laundry and watching TV in a sleeping house, until dawn sends them back to the pond.",
+ "whyNow": "It is a funny, beautiful book that invites children to tell the story themselves. Parents and kids can 'read' it together again and again.",
+ "setting": {
+  "place": "A suburban town at night",
+  "time": "One Tuesday night; published 1991"
+ },
+ "themes": [
+  "Imagination",
+  "Humor",
+  "Mystery",
+  "Wordless storytelling"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Look at it together and let your child tell the story.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which picture made you laugh?",
+    "What do you think the frogs liked best?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the book have so few words?",
+    "What do the police think happened?",
+    "What might happen next Tuesday?",
+    "How do the pictures tell time passing?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you do if you could fly for a night?",
+    "How do you share wordless books with your kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Tell the story in your own words."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Tuesday (editions)",
+   "url": "https://openlibrary.org/works/OL2971052W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Tuesday (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7851422",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

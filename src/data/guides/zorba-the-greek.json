@@ -1,0 +1,87 @@
+{
+ "slug": "zorba-the-greek",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "A bookish young Englishman of Greek background, the narrator, goes to Crete to reopen a lignite mine and hires Alexis Zorba, a big-hearted, reckless older man who lives entirely in the moment. As their schemes fail and village life turns tragic, the narrator learns from Zorba a way of meeting life with joy, appetite and courage.",
+ "whyNow": "It is a celebration of living fully, and a debate between the head and the heart. A club can talk about freedom, joy and what a good life is.",
+ "setting": {
+  "place": "Crete, Greece",
+  "time": "The 1910s; published 1946"
+ },
+ "themes": [
+  "Living fully",
+  "Freedom",
+  "Friendship",
+  "Head and heart",
+  "Tragedy"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "A brutal killing in the village.",
+   "Sexual content and frank talk about women."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you make of Zorba?",
+    "Which scene of Zorba dancing or talking stayed with you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the narrator learn from Zorba?",
+    "How does the book treat women, and what do you make of it?",
+    "What does the widow's fate say about the village?",
+    "Is Zorba's way of life wise or selfish?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who is the Zorba in your life?",
+    "What would you tell your kids about joy?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Are you more the narrator or Zorba?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Zorba the Greek (editions)",
+   "url": "https://openlibrary.org/works/OL11376451W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Zorba the Greek (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1059553",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Zorba the Greek /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002131566",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

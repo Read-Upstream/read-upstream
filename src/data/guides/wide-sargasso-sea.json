@@ -1,0 +1,87 @@
+{
+ "slug": "wide-sargasso-sea",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jean Rhys's novel imagines the early life of Bertha Mason, the 'madwoman in the attic' from Jane Eyre. Antoinette Cosway grows up in Jamaica after the end of slavery in a declining Creole family, marries an unnamed Englishman who is Mr. Rochester, and is renamed, mistrusted and taken to a cold attic in England.",
+ "whyNow": "It answers a classic and changes how you read it. A club can talk about colonialism, marriage, madness and who gets to tell a story.",
+ "setting": {
+  "place": "Jamaica, Dominica and England",
+  "time": "The 1830s and 1840s; published 1966"
+ },
+ "themes": [
+  "Colonialism",
+  "Marriage",
+  "Madness",
+  "Identity",
+  "Voice"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "For adults, or a strong older teen who has read Jane Eyre.",
+  "notes": [
+   "Sexual content.",
+   "Violence and suicide."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Had you read Jane Eyre? How did this change it?",
+    "What did you think of Antoinette?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Rochester turn against Antoinette?",
+    "What role do race and the end of slavery play?",
+    "Is Antoinette mad, or made mad?",
+    "Why is Rochester never named?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Whose side of a family story have you never heard?",
+    "How do you teach your kids to see stories from other sides?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Who is the villain of this book?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Wide Sargasso Sea (editions)",
+   "url": "https://openlibrary.org/works/OL10580623W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Wide Sargasso Sea (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2268151",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wide Sargasso Sea;",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=txu.059173018684396",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

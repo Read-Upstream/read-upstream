@@ -1,0 +1,87 @@
+{
+ "slug": "watership-down",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "When young Fiver, a rabbit with second sight, foresees the destruction of his warren, his brother Hazel leads a small band of rabbits on a dangerous journey across the English downs to find a new home. They face predators, a warren ruled by fear, and a tyrant rabbit, General Woundwort.",
+ "whyNow": "It is an epic adventure about leadership, freedom and community, told through rabbits. Families and adult clubs both love it.",
+ "setting": {
+  "place": "The downs of Hampshire, England",
+  "time": "An unspecified past; published 1972"
+ },
+ "themes": [
+  "Leadership",
+  "Freedom",
+  "Community",
+  "Courage",
+  "Tyranny"
+ ],
+ "kids": {
+  "ages": "Alone from 11; aloud from 9",
+  "short": "9 and up",
+  "mode": "A great family read-aloud for older kids; some scenes are intense.",
+  "notes": [
+   "Violent fights between rabbits and some deaths.",
+   "A frightening vision of the warren's gassing."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which rabbit was your favorite?",
+    "Did you enjoy the rabbit legends of El-ahrairah?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What makes Hazel a good leader?",
+    "What is wrong with Cowslip's warren?",
+    "What does Efrafa say about tyranny?",
+    "Why does the book need its legends?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you had to leave home to find a better place?",
+    "How do you teach kids about leadership?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Would you rather live in Efrafa or Watership Down?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Watership Down (editions)",
+   "url": "https://openlibrary.org/works/OL2096536W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Watership Down (facts)",
+   "url": "https://www.wikidata.org/wiki/Q936801",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Watership Down /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015020735745",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

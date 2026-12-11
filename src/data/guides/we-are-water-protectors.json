@@ -1,0 +1,80 @@
+{
+ "slug": "we-are-water-protectors",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Carole Lindstrom's picture book, illustrated by Michaela Goade, tells of an Ojibwe girl who rises to protect the water from a 'black snake', an oil pipeline threatening her people's land, drawing on her grandmother's teaching that water is sacred.",
+ "whyNow": "It is a short, striking book about caring for the earth and standing up for what you love. It opens a family talk about nature and courage.",
+ "setting": {
+  "place": "Native American land by a river",
+  "time": "The present; published 2020"
+ },
+ "themes": [
+  "Caring for the earth",
+  "Water",
+  "Courage",
+  "Native traditions",
+  "Community"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "A picture book to read aloud and look at closely together.",
+  "notes": [
+   "The pipeline is a political issue; parents may want to add their own views."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What picture did you love most?",
+    "What does the girl mean by 'water is sacred'?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the 'black snake'?",
+    "How do the people protect the water?",
+    "What did the girl learn from her grandmother?",
+    "How can kids help take care of water?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where does your water come from?",
+    "How do you teach your kids to care for nature?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would you protect?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "We Are Water Protectors (editions)",
+   "url": "https://openlibrary.org/works/OL20660371W",
+   "by": "Open Library"
+  },
+  {
+   "label": "We Are Water Protectors (facts)",
+   "url": "https://www.wikidata.org/wiki/Q105075352",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

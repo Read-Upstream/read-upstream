@@ -1,0 +1,86 @@
+{
+ "slug": "the-twenty-one-balloons",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Professor William Waterman Sherman sets off in 1883 to cross the Pacific in a hot-air balloon, but crash-lands on the volcanic island of Krakatoa, where twenty families live in secret luxury from a diamond mine, with ingenious inventions. When the volcano erupts, they must escape together.",
+ "whyNow": "It is a delightful, inventive adventure that kids and parents both enjoy. Families can talk about invention, community and adventure.",
+ "setting": {
+  "place": "San Francisco, the Pacific and Krakatoa",
+  "time": "1883; published 1947"
+ },
+ "themes": [
+  "Invention",
+  "Adventure",
+  "Community",
+  "Ingenuity",
+  "Nature's power"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 8",
+  "short": "8 and up",
+  "mode": "A fun family read-aloud.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which invention would you most like?",
+    "What did you think of the Krakatoans' way of life?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do the families live in secret?",
+    "What makes their 'Gourmet Government' work?",
+    "How do they plan their escape?",
+    "Is the professor a hero?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you invent for your family?",
+    "How do you encourage kids to invent?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Would you live on Krakatoa?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Twenty-One Balloons (editions)",
+   "url": "https://openlibrary.org/works/OL5279534W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Twenty-One Balloons (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7770827",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The twenty-one balloons,",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000875143",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
