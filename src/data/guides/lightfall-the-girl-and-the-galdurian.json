@@ -1,0 +1,85 @@
+{
+ "slug": "lightfall-the-girl-and-the-galdurian",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Tim Probert's graphic novel is set in Irpa, a world where the sun went out long ago. Bea, an anxious but fiercely loyal girl, lives in the forest with her adoptive grandfather, the forgetful Pig Wizard. When he goes missing, she sets out to find him with Cad, a gentle, lizard-like Galdurian, one of a people everyone thought were extinct, as an ancient darkness stirs.",
+ "whyNow": "It is a beautifully drawn fantasy that takes anxiety seriously and makes friendship the real magic.",
+ "setting": {
+  "place": "Irpa, a world without a sun",
+  "time": "An invented world; published 2020"
+ },
+ "themes": [
+  "Friendship",
+  "Anxiety",
+  "Courage",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Kids from 8",
+  "short": "8 and up",
+  "mode": "Read together or alone.",
+  "notes": [
+   "Some scary creatures and peril; ends on a cliffhanger."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who is Cad?",
+    "Why does Bea leave home?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Bea handle her worries?",
+    "What happened to the Galdurians?",
+    "What is the Pig Wizard like?",
+    "How do Bea and Cad help each other?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help an anxious child?",
+    "Who was your first real friend?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw a map of Irpa as you imagine it."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Lightfall: The Girl and the Galdurian (facts)",
+   "url": "https://www.wikidata.org/wiki/Q109655147",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Kirkus review",
+   "url": "https://www.kirkusreviews.com/book-reviews/tim-probert/lightfall/print/",
+   "by": "Kirkus Reviews"
+  },
+  {
+   "label": "Publishers Weekly",
+   "url": "https://publishersweekly.com/9780062990464",
+   "by": "Publishers Weekly"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

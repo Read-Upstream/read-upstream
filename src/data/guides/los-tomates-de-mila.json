@@ -1,0 +1,80 @@
+{
+ "slug": "los-tomates-de-mila",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Sanne Dufft's Spanish picture book (first published in German as Tinkas Tomaten) is about Mila, whose grandfather gives her tomato plants and shows her how to plant and look after them. As she waters and waits and watches them change, she learns about patience, hard work and working together.",
+ "whyNow": "It is a gentle book about grandparents, gardens and waiting for good things to grow.",
+ "setting": {
+  "place": "A garden",
+  "time": "Spring and summer; Spanish edition"
+ },
+ "themes": [
+  "Patience",
+  "Gardening",
+  "Grandparents",
+  "Growth"
+ ],
+ "kids": {
+  "ages": "Read aloud from 3",
+  "short": "3 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What does Grandpa give Mila?",
+    "What do tomatoes need?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is waiting hard?",
+    "What does Mila learn from her grandfather?",
+    "What changes in the plants?",
+    "What happens at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What have you learned from a grandparent?",
+    "How do you teach kids patience?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Plant tomato seeds together and keep a growing diary."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Los tomates de Mila (editions)",
+   "url": "https://openlibrary.org/works/OL28176367W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Ingedicions",
+   "url": "https://cdn.shopify.com/s/files/1/2488/0746/files/los_tomates_de_mila_ficha_2017049c-e601-482b-9e3a-4c8c295c9bac.pdf",
+   "by": "Ingedicions"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

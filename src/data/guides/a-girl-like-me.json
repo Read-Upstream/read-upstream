@@ -1,0 +1,85 @@
+{
+ "slug": "a-girl-like-me",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Angela Johnson's picture book, illustrated with photo collages by Nina Crews, follows girls who dream big: of flying, of leading, of being stars. Every time, someone in the background tells them it can't be done. The girls find each other on the playground, encourage one another, and decide to make their lives even better than their dreams.",
+ "whyNow": "It is an encouraging book for girls who are told to dream small.",
+ "setting": {
+  "place": "A city neighborhood and imagined worlds",
+  "time": "The present day; published 2020"
+ },
+ "themes": [
+  "Dreams",
+  "Confidence",
+  "Friendship",
+  "Imagination"
+ ],
+ "kids": {
+  "ages": "Read aloud from 4",
+  "short": "4 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What do the girls dream of?",
+    "Who tells them no?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do people doubt them?",
+    "How do the girls help each other?",
+    "What do the collages show?",
+    "What would you dream?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who told you your dreams were too big?",
+    "How do you answer doubters for your kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make a photo collage of a dream together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Girl Like Me (editions)",
+   "url": "https://openlibrary.org/works/OL29238063W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Kirkus review",
+   "url": "https://www.kirkusreviews.com/book-reviews/angela-johnson/a-girl-like-me-johnson",
+   "by": "Kirkus Reviews"
+  },
+  {
+   "label": "Lerner Books",
+   "url": "https://lernerbooks.com/shop/show/19501",
+   "by": "Lerner Publishing"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "slug": "chooch-helped",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Andrea L. Rogers's picture book, illustrated by Rebecca Lee Kunz, is about a Cherokee girl and her little brother Chooch, who wants to help with everything: making grape dumplings, planting the garden, gigging for crawdads. His help keeps making a mess, and his big sister is fed up that he gets away with it, until the two of them find their way back to each other.",
+ "whyNow": "It won the 2025 Caldecott Medal and brings everyday Cherokee family life into a story every older sibling will recognize.",
+ "setting": {
+  "place": "A Cherokee family's home and creek",
+  "time": "The present day; published 2024"
+ },
+ "themes": [
+  "Siblings",
+  "Family",
+  "Cherokee culture",
+  "Forgiveness"
+ ],
+ "kids": {
+  "ages": "Read aloud from 3",
+  "short": "3 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Has a little brother or sister ever 'helped' you?",
+    "What did Chooch try to do?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is his sister so frustrated?",
+    "How do the grown-ups treat Chooch?",
+    "What Cherokee words and foods do you notice?",
+    "How do the siblings make up?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you handle sibling fights in your home?",
+    "What traditions does your family pass down?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Let a younger child help you cook something, mess and all."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Chooch Helped (editions)",
+   "url": "https://openlibrary.org/works/OL37935406W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Chooch Helped (facts)",
+   "url": "https://www.wikidata.org/wiki/Q133890233",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "NPR interview with the author and illustrator",
+   "url": "https://www.npr.org/2025/04/26/nx-s1-5287786/chooch-helped-andrea-rogers-rebecca-kunz",
+   "by": "NPR"
+  },
+  {
+   "label": "Chronicle Books",
+   "url": "https://www.chroniclebooks.com/products/chooch-helped",
+   "by": "Chronicle Books"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 2025"
+ ]
+}

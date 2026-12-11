@@ -1,0 +1,90 @@
+{
+ "slug": "soldiers-statesmen-heroes",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jay A. Parry's book, published in 1987 by the National Center for Constitutional Studies, is a collection of short life stories of soldiers, statesmen and other figures from the founding era of the United States.",
+ "whyNow": "It is one of the history books the Thomas Jefferson Education classics list recommends for young readers.",
+ "setting": {
+  "place": "The United States",
+  "time": "The founding era; published 1987"
+ },
+ "themes": [
+  "History",
+  "Leadership",
+  "Character",
+  "Founding"
+ ],
+ "kids": {
+  "ages": "Kids from 10",
+  "short": "10 and up",
+  "mode": "Read together.",
+  "notes": [
+   "Some descriptions of war."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which life story stood out to you?",
+    "What made these people heroes?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did the soldiers risk?",
+    "What did the statesmen build?",
+    "Which character traits keep coming up?",
+    "Whose story is missing?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which founding figures do you want your kids to know?",
+    "What makes a hero?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Pick one figure and read more about them together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Soldiers, Statesmen & Heroes (editions)",
+   "url": "https://openlibrary.org/works/OL1929837W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Library record",
+   "url": "https://www.librarycat.org/lib/AnomalyArchive/item/159338713",
+   "by": "LibraryThing"
+  },
+  {
+   "label": "TJEd classics list",
+   "url": "https://tjed.org/wp-content/uploads/2010/05/ClassicsLists.pdf",
+   "by": "TJEd"
+  },
+  {
+   "label": "Soldiers, statesmen & heroes /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=wu.89058319930",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -152,7 +152,33 @@ def main(xlsx, covers_path=None):
     sys.path.insert(0, HERE)
     from add_lists import merge
     merge()
+    apply_fixes()
+
+
+def apply_fixes():
+    """Hand corrections from data/catalog/fixes.json (wrong author, year or edition in the source sheet)."""
+    path = os.path.join(HERE, "..", "data", "catalog", "fixes.json")
+    if not os.path.exists(path):
+        return
+    with open(path) as f:
+        fixes = {k: v for k, v in json.load(f).items() if not k.startswith("_")}
+    out = os.path.join(DATA, "books.json")
+    with open(out) as f:
+        data = json.load(f)
+    for b in data["books"]:
+        for k, v in fixes.get(b["t"], {}).items():
+            if k.startswith("_"):
+                continue
+            if v is None:
+                b.pop(k, None)
+            else:
+                b[k] = v
+    with open(out, "w") as f:
+        json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
 
 
 if __name__ == "__main__":
+    if sys.argv[1:] == ["--fixes"]:
+        apply_fixes()
+        sys.exit()
     main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)

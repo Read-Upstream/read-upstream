@@ -1,0 +1,85 @@
+{
+ "slug": "crabapple-trouble",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Kaeti Vandorn's graphic novel for young readers stars Calla, a girl whose head is a crabapple, who is so anxious about her contribution to the summer fair that her head literally rolls off. A fairy named Thistle helps her calm down, and by helping her neighbors and slowing down she learns that her worth doesn't depend on how much she gets done. At the fair she finds that the farmer she admires feels just the same.",
+ "whyNow": "It gently shows young children that worry is normal and that they are enough as they are.",
+ "setting": {
+  "place": "A fairy forest and its summer fair",
+  "time": "Summer; published 2020"
+ },
+ "themes": [
+  "Anxiety",
+  "Friendship",
+  "Self-worth",
+  "Community"
+ ],
+ "kids": {
+  "ages": "Kids from 5",
+  "short": "5 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is Calla worried about?",
+    "Who helps her?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does her head fall off?",
+    "How does Thistle help?",
+    "What does Calla learn from Clementine?",
+    "Do you have to be busy to matter?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help a worried child?",
+    "Do you ever feel you must keep busy to be worth something?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make a list of things that help when you feel worried."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Crabapple Trouble (editions)",
+   "url": "https://openlibrary.org/works/OL20758457W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Kirkus review",
+   "url": "https://www.kirkusreviews.com/book-reviews/kaeti-vandorn/crabapple-trouble",
+   "by": "Kirkus Reviews"
+  },
+  {
+   "label": "Penguin Random House",
+   "url": "https://www.penguinrandomhouse.com/books/607637/crabapple-trouble-by-kaeti-vandorn/",
+   "by": "Penguin Random House"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "billy-and-the-beast",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Nadia Shireen's picture book stars Billy, a brave girl who keeps all sorts of useful things in her big curly hair, and her friend Fatcat. Out walking in the woods they find that the bunnies and mice have gone missing, snatched by a hungry Beast who is cooking up soup. When Fatcat is about to become an ingredient, Billy pulls just the right tools from her hair to save everyone.",
+ "whyNow": "It is a funny, bold adventure with a heroine who solves problems herself.",
+ "setting": {
+  "place": "A wood",
+  "time": "Any time; published 2018"
+ },
+ "themes": [
+  "Courage",
+  "Friendship",
+  "Cleverness",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Read aloud from 3",
+  "short": "3 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Billy keep in her hair?",
+    "Who did the Beast catch?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Billy trick the Beast?",
+    "Were the bunnies as sweet as they looked?",
+    "Why is Billy brave?",
+    "What would you keep in your hair?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you encourage kids to be brave?",
+    "Which stories made you feel brave as a child?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Pack a pretend adventure kit together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Billy and the Beast (editions)",
+   "url": "https://openlibrary.org/works/OL20557780W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "BookTrust",
+   "url": "https://www.booktrust.org.uk/book/b/billy-and-the-beast/",
+   "by": "BookTrust"
+  },
+  {
+   "label": "Penguin",
+   "url": "https://www.penguin.co.uk/books/418526/billy-and-the-beast-by-nadia-shireen/9781787620094",
+   "by": "Penguin"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

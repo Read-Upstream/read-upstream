@@ -1,0 +1,85 @@
+{
+ "slug": "the-land-trap",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mike Bird, Wall Street editor at The Economist, argues that land, the oldest asset of all, quietly shapes the modern economy. Tracing three centuries from colonial American land speculation to China's property crisis, he shows how land came to sit at the heart of banking, and how it drives house prices, inequality and tensions between nations.",
+ "whyNow": "Housing costs are one of the biggest worries for young families, and this book explains where they come from.",
+ "setting": {
+  "place": "America, Britain, Asia and beyond",
+  "time": "The 1700s to today; published 2025"
+ },
+ "themes": [
+  "Economics",
+  "Housing",
+  "Inequality",
+  "Banking"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why is land different from other assets?",
+    "What surprised you most?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did land become tied to banking?",
+    "Why do house prices keep rising?",
+    "What went wrong in China?",
+    "What does Bird think should change?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do housing costs shape choices in your own family?",
+    "Will your kids be able to afford a home?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up what land under your own street is worth, and discuss why."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Land Trap (editions)",
+   "url": "https://openlibrary.org/works/OL44479350W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Penguin Random House",
+   "url": "https://www.penguinrandomhouse.com/books/753001/the-land-trap-by-mike-bird/",
+   "by": "Penguin Random House"
+  },
+  {
+   "label": "Kirkus review",
+   "url": "https://www.kirkusreviews.com/book-reviews/mike-bird/the-land-trap/print/",
+   "by": "Kirkus Reviews"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

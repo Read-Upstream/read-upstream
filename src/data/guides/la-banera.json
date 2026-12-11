@@ -1,0 +1,80 @@
+{
+ "slug": "la-banera",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Lisa Biggi's Spanish picture book, illustrated by Paloma Corral, turns bath time into an adventure. A little boy who doesn't want his bath imagines the comb is a diving tube, the shampoo bottle a submarine or flying saucer and the shower head a firefighter's hose, telling his story while his mother looks on and asks questions.",
+ "whyNow": "It can make bath time a game for families who struggle with it.",
+ "setting": {
+  "place": "A family bathroom",
+  "time": "The present day; published 2020"
+ },
+ "themes": [
+  "Imagination",
+  "Play",
+  "Family",
+  "Routines"
+ ],
+ "kids": {
+  "ages": "Read aloud from 2",
+  "short": "2 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What does the comb become?",
+    "Does the boy like his bath?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What other things does he imagine?",
+    "What does his mother ask?",
+    "Why do routines feel hard?",
+    "What would your bath toys become?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which daily routines are battles in your home?",
+    "How does play help children cooperate?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Turn the next bath into an adventure."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "La Bañera (editions)",
+   "url": "https://openlibrary.org/works/OL35128165W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Anika entre libros",
+   "url": "https://anikaentrelibros.com/la-banera",
+   "by": "Anika entre libros"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
