@@ -71,7 +71,7 @@ also send `client_secret`; apps that can't (phones, single-page apps) leave it o
 
 4. Call the API with `Authorization: Bearer rut_...`.
 
-Tokens don't expire. They end when the member disconnects your app (My clubs →
+Tokens don't expire. They end when the member disconnects your app (My Events →
 Connected apps), when they approve it again (the new token replaces the old),
 when you delete the app, or when you revoke it:
 

@@ -11,7 +11,7 @@ export async function GET(_req: Request, { params }: { params: Promise<{ app: st
   const app = appConfig();
   if (!app || app.id !== appId) return new Response("Not found", { status: 404 });
   const me = await currentPerson();
-  if (!me) return Response.redirect(`${siteUrl()}/signin?next=/me/connections`, 303);
+  if (!me) return Response.redirect(`${siteUrl()}/signin?next=/me`, 303);
 
   const state = randomBytes(24).toString("base64url");
   const verifier = randomBytes(48).toString("base64url");

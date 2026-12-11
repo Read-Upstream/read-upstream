@@ -19,6 +19,8 @@ const nextConfig: NextConfig = {
       { source: "/marathons/:path*", destination: "/read-a-thons/:path*", permanent: true },
       // The home screen steps moved to the bottom of the homepage (10 Dec 2026).
       { source: "/home-screen", destination: "/#home-screen", permanent: false },
+      // Connected apps live on My Events; the connect flow still returns to this path (Jordan, 10 Dec).
+      { source: "/me/connections", destination: "/me#connected-apps", permanent: false },
     ];
   },
   async headers() {

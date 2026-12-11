@@ -9,7 +9,7 @@ import { ClubEmailsToggle } from "./ClubEmailsToggle";
 import { clubEmailsOn } from "@/lib/club-email";
 import { emailOn } from "@/lib/email";
 import { AUDIENCE_LABEL, publicClub } from "@/lib/clubs";
-import { INTEGRATED_APPS, OPEN_CLUBS } from "@/lib/site";
+import { OPEN_CLUBS } from "@/lib/site";
 import { getMarathon } from "@/lib/marathons";
 import { meetingDateLabel } from "@/lib/history";
 import type { Audience } from "@/lib/types";
@@ -17,6 +17,7 @@ import { AudienceIcon } from "@/components/ClubIcons";
 import { EventRow } from "@/components/EventRow";
 import { ShareReview } from "./ShareReview";
 import { AccountSettings } from "./AccountSettings";
+import { ConnectedApps } from "./ConnectedApps";
 import { HomeScreenSteps } from "@/components/HomeScreenSteps";
 import { getChapter } from "@/lib/db";
 import { detailsFor, historyOf, myRsvps, type Answer } from "@/lib/meetings";
@@ -25,14 +26,14 @@ import { addDays, todayISO } from "@/lib/dates";
 import { Cover } from "@/components/Cover";
 import { marathonCover, marathonsOrganizedBy } from "@/lib/marathon-events";
 import { dateLabel } from "@/lib/marathon-event-types";
-import { appConfig, getConnection } from "@/lib/connections";
 
 const ANSWER: Record<Answer, string> = { yes: "You're coming", maybe: "You said maybe", no: "You can't make it" };
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "My Events", robots: { index: false } };
 
-export default async function Me() {
+export default async function Me({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
+  const q = await searchParams;
   const me = await currentPerson();
   if (!me) redirect("/signin?next=/me");
   const [clubs, reminders, clubEmails, marathons] = await Promise.all([
@@ -75,8 +76,6 @@ export default async function Me() {
     .sort((a, b) => b.m.date.localeCompare(a.m.date));
   const cameCount = read.filter((x) => x.h.attended).length;
   const finishedCount = read.filter((x) => x.h.finished).length;
-  const app = appConfig();
-  const linked = app ? await getConnection(me.id, app.id) : null;
   const upcoming = [...nexts.filter((x) => x.m).map((x) => ({ ...x, invited: false })), ...invites]
     .filter((x) => !(x.invited && answers[x.m!.id] === "no"))
     .sort((a, b) => a.m!.date.localeCompare(b.m!.date));
@@ -243,42 +242,7 @@ export default async function Me() {
         </div>
       )}
 
-      <section className="card mt-10 p-5" aria-labelledby="connected-apps">
-        <div className="flex flex-wrap items-baseline justify-between gap-2">
-          <h2 id="connected-apps" className="eyebrow font-sans">Connected apps</h2>
-          <Link href="/me/connections" className="link text-sm">Apps you&rsquo;ve connected</Link>
-        </div>
-        <ul className="mt-3 divide-y divide-line">
-          {INTEGRATED_APPS.map((x) => {
-            const live = app && (app.id === x.id || app.name === x.name) ? app : null;
-            const conn = live ? linked : null;
-            return (
-              <li key={x.id} className="flex flex-wrap items-center gap-x-4 gap-y-2 py-3 first:pt-0 last:pb-0">
-                <span className="min-w-0 flex-1">
-                  <a href={x.url} target="_blank" rel="noopener noreferrer" className="serif block text-subheading leading-tight text-fg no-underline hover:underline">{x.name}</a>
-                  <span className="block text-sm text-fg-muted">
-                    {x.blurb}{" "}
-                    {conn?.status === "active"
-                      ? `Gets ${x.sees}.`
-                      : conn
-                        ? "Needs reconnecting."
-                        : live
-                          ? `Connect it and it gets ${x.sees}. Nothing else.`
-                          : "Connecting is coming soon."}
-                  </span>
-                </span>
-                {conn?.status === "active" ? (
-                  <Link href="/me/connections" className="btn-secondary btn-sm shrink-0">Connected · Manage</Link>
-                ) : live ? (
-                  <a href={`/connect/${live.id}`} className="btn-primary btn-sm shrink-0">{conn ? "Reconnect" : "Connect"}</a>
-                ) : (
-                  <span className="shrink-0 text-sm text-fg-muted">Coming soon</span>
-                )}
-              </li>
-            );
-          })}
-        </ul>
-      </section>
+      <ConnectedApps personId={me.id} error={q.error} />
 
       <AccountSettings name={me.name} email={me.email} />
 

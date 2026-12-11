@@ -40,5 +40,12 @@ export const INTEGRATED_APPS = [
     url: "https://patrolfamily.com",
     blurb: "A free parenting system for raising high-agency kids.",
     sees: "your clubs, the books you finish, and the meetings you go to or host",
+    /** Why connect, in plain words. Shown as fish bullets on My Events. */
+    benefits: [
+      "Your book club meetings show up in Patrol Family, next to the rest of your family's week.",
+      "Books you finish are logged there for you, with no typing anything twice.",
+      "The meetings you go to or host are recorded there too, so your family keeps one record.",
+      "You choose what's shared, club by club, and you can disconnect any time.",
+    ],
   },
 ] as const;

@@ -2,7 +2,7 @@
 
 Read Upstream can send a member's own reading activity to another app they use,
 such as a family planner or a reading tracker, after the member connects it from
-**My clubs → Connected apps**. This document is the whole contract. Any app can
+**My Events → Connected apps**. This document is the whole contract. Any app can
 implement it; nothing in Read Upstream's code is specific to one partner.
 
 Sync runs one way: Read Upstream → your app. Read Upstream stays the source of
@@ -13,7 +13,6 @@ sends a new event that says so; your app updates its own record.
 
 - Nothing is sent until the member connects your app.
 - One switch per topic (below), and one switch per club.
-- A log on Read Upstream shows every event that was sent.
 - Disconnecting deletes the link token on Read Upstream and tells your app (see
   Revoke). Your app can also disconnect (see Revoke).
 - Only the member's **own** activity is sent. Never other members' names, emails,
