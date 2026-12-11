@@ -1,0 +1,86 @@
+{
+ "slug": "the-tale-of-genji",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Written in the early 1000s by Murasaki Shikibu, a lady at the Japanese imperial court, this long tale follows Hikaru Genji, the handsome, gifted son of an emperor, through his many loves, his exile and return, and his life at court, and then the lives of his descendants. It is often called the world's first novel.",
+ "whyNow": "It is a window into a vanished world of poetry, beauty and sorrow. A club ready for a long, rewarding read can talk about love, impermanence and court life.",
+ "setting": {
+  "place": "Heian-kyo (Kyoto) and the Japanese countryside",
+  "time": "Around the 900s; written early 1000s"
+ },
+ "themes": [
+  "Love",
+  "Impermanence",
+  "Beauty",
+  "Power at court",
+  "Women's lives"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "A very long adult classic; read it in parts.",
+  "notes": [
+   "Genji's relationships include troubling ones by today's standards, including with a young girl he raises."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about life at the Heian court?",
+    "Which woman's story moved you most?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How should we judge Genji today?",
+    "What does the book say about impermanence?",
+    "What role does poetry play?",
+    "Why is it called the first novel?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What in your life feels most fleeting?",
+    "How do you teach kids to appreciate other cultures' classics?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Which chapter would you recommend to a friend?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Tale of Genji (editions)",
+   "url": "https://openlibrary.org/works/OL2564006W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Tale of Genji (facts)",
+   "url": "https://www.wikidata.org/wiki/Q8269",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The tale of Genji /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005741742",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

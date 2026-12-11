@@ -1,0 +1,87 @@
+{
+ "slug": "uncle-toms-cabin",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Harriet Beecher Stowe's novel follows enslaved people in Kentucky: Uncle Tom, a faithful Christian man sold away from his family and sent down the river to cruel masters, and Eliza, who flees across the icy Ohio River with her son to escape being sold. It was the best-selling novel of the nineteenth century and stirred anti-slavery feeling before the Civil War.",
+ "whyNow": "It changed American history, and it is now read with care because of its stereotypes. A club can talk about its power, its limits and how stories move a nation.",
+ "setting": {
+  "place": "Kentucky, Louisiana and the Ohio River",
+  "time": "The 1840s and 1850s; published 1852"
+ },
+ "themes": [
+  "Slavery",
+  "Faith",
+  "Family",
+  "Moral courage",
+  "Stories that change history"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A strong teen read with a parent, alongside a history of slavery.",
+  "notes": [
+   "Brutal whippings and a beating to death.",
+   "Racial stereotypes and slurs of its time."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What scene struck you most?",
+    "What surprised you about reading it today?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did the book move so many readers in 1852?",
+    "How does Stowe use faith in the story?",
+    "What do the stereotypes in the book cost it?",
+    "Why did 'Uncle Tom' become an insult?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What book has changed your mind about something?",
+    "How do you teach kids about slavery?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Can a novel change a nation?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Uncle Tom's Cabin (editions)",
+   "url": "https://openlibrary.org/works/OL152161W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Uncle Tom's Cabin (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2222",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Uncle Tom's Cabin, ebook #203",
+   "url": "https://www.gutenberg.org/ebooks/203",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

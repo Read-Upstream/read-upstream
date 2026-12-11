@@ -1,0 +1,86 @@
+{
+ "slug": "under-the-net",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Iris Murdoch's first novel follows Jake Donaghue, a charming, broke and lazy translator in 1950s London, who is thrown out of his lodging and sets off on a series of comic adventures, chasing an old love, a stolen dog and a lost friendship, and learning how little he understands the people around him.",
+ "whyNow": "It is funny, lively and full of ideas about truth and language. A club can talk about how we misread each other.",
+ "setting": {
+  "place": "London and Paris",
+  "time": "The early 1950s; published 1954"
+ },
+ "themes": [
+  "Truth and language",
+  "Friendship",
+  "Love",
+  "Self-deception",
+  "Comedy"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult comic novel.",
+  "notes": [
+   "Drinking and mild sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did Jake make you laugh?",
+    "Which adventure was your favorite?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the title mean?",
+    "How does Jake misjudge Hugo?",
+    "What does the book say about putting experience into words?",
+    "Does Jake change by the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you misread a friend?",
+    "How do you teach kids to see others clearly?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What is under the net?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Under the Net (editions)",
+   "url": "https://openlibrary.org/works/OL1326346W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Under the Net (facts)",
+   "url": "https://www.wikidata.org/wiki/Q466852",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Under the net, a novel.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.$b104423",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

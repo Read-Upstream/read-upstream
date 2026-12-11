@@ -1,0 +1,80 @@
+{
+ "slug": "when-you-trap-a-tiger",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Lily, a Korean American girl, moves with her mother and sister into her grandmother's house as Halmoni falls ill. A magical tiger from Halmoni's stories appears and offers a deal: return the stories Halmoni once stole, and she will be healed. Lily learns her family's history and how to face grief.",
+ "whyNow": "It is a tender, magical story about family, stories and saying goodbye. Families can read it together and talk about the grandparents' stories they carry.",
+ "setting": {
+  "place": "Sunbeam, Washington",
+  "time": "The present; published 2020"
+ },
+ "themes": [
+  "Family stories",
+  "Grief",
+  "Korean folklore",
+  "Courage",
+  "Sisters"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 8",
+  "short": "8 and up",
+  "mode": "A good family read-aloud and a great chapter book for middle grade.",
+  "notes": [
+   "A grandmother's illness and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of the tiger?",
+    "Which of Halmoni's stories was your favorite?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Lily think of herself as a 'quiet Asian girl'?",
+    "What does the tiger stand for?",
+    "How do stories help the family?",
+    "How does Lily change by the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What stories did your grandparents tell?",
+    "How do you talk with kids about a grandparent's illness?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What story would you want to pass down?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "When You Trap a Tiger (editions)",
+   "url": "https://openlibrary.org/works/OL20640211W",
+   "by": "Open Library"
+  },
+  {
+   "label": "When You Trap a Tiger (facts)",
+   "url": "https://www.wikidata.org/wiki/Q105409786",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "slug": "tropic-of-cancer",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Henry Miller's semi-autobiographical novel follows a penniless American writer living among artists, prostitutes and drifters in Paris in the early 1930s. Told in rushing, crude and lyrical prose, it rejects conventional life and morality. Its sexual frankness kept it banned in the United States until the early 1960s.",
+ "whyNow": "It is a landmark in the fight over censorship. A club of adults can talk about freedom of expression, art and where lines should be.",
+ "setting": {
+  "place": "Paris",
+  "time": "The early 1930s; published 1934"
+ },
+ "themes": [
+  "Freedom",
+  "Art and censorship",
+  "Poverty",
+  "Sex",
+  "Rebellion"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult book only.",
+  "notes": [
+   "Very explicit sexual content.",
+   "Crude language and misogyny."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why do you think this book is on great-book lists?",
+    "Was it hard to read? Why?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Was the book rightly banned, or wrongly?",
+    "What is Miller rebelling against?",
+    "How do you weigh the book's art against its treatment of women?",
+    "Does it still shock?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where do you draw lines on what your family reads?",
+    "How do you talk about censorship with older kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Does this book deserve its fame?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Tropic of Cancer (editions)",
+   "url": "https://openlibrary.org/works/OL261866W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Tropic of Cancer (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1501700",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Tropic of Cancer /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.31822025350711",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

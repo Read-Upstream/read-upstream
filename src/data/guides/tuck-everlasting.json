@@ -1,0 +1,76 @@
+{
+ "slug": "tuck-everlasting",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ten-year-old Winnie Foster, restless in her proper family's house, wanders into the woods and finds a boy drinking from a hidden spring. His family, the Tucks, drank from it long ago and can never age or die. They take Winnie home to explain, but a stranger in a yellow suit wants the spring for himself, and Winnie must decide whether she would choose to live forever.",
+ "whyNow": "It is a short, beautiful book about life and death that children and adults read differently. Families can talk about what makes life precious.",
+ "setting": {
+  "place": "Treegap, a small American village",
+  "time": "August 1880; published 1975"
+ },
+ "themes": [
+  "Life and death",
+  "Time",
+  "Choice",
+  "Family",
+  "Growing up"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 8",
+  "short": "8 and up",
+  "mode": "A wonderful family read-aloud with a lot to talk about.",
+  "notes": [
+   "A killing and a jailbreak.",
+   "The theme of death throughout."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Would you drink from the spring?",
+    "Which Tuck did you like best?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Tuck say living forever isn't living?",
+    "Was Mae right to stop the man in the yellow suit?",
+    "What does Winnie decide, and why?",
+    "What does the ending tell you?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you lose if you never grew old?",
+    "How do you talk with kids about death?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is it better to live forever, or to live well?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [
+  {
+   "label": "Tuck everlasting /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015051862293",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
