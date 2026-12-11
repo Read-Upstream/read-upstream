@@ -1,0 +1,85 @@
+{
+ "slug": "the-good-soldier",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ford Madox Ford's novel is narrated by John Dowell, a wealthy American, who tells how he and his wife Florence spent nine years with their English friends Edward and Leonora Ashburnham at German spas. Slowly and unreliably, he reveals the affairs, lies and suicides behind their perfect friendship.",
+ "whyNow": "It is a masterpiece of the unreliable narrator.",
+ "setting": {
+  "place": "German spas and England",
+  "time": "1904 to 1913; published 1915"
+ },
+ "themes": [
+  "Deception",
+  "Marriage",
+  "Passion",
+  "Truth"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Adultery and suicides."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Can you trust Dowell?",
+    "Who was the good soldier?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did Dowell not see?",
+    "Why does Leonora stay?",
+    "What happens to Nancy?",
+    "Why does Dowell tell it out of order?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do couples hide things?",
+    "How do you know who to trust?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the famous first line aloud."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Good Soldier (editions)",
+   "url": "https://openlibrary.org/works/OL509889W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Good Soldier (facts)",
+   "url": "https://www.wikidata.org/wiki/Q767802",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Good Soldier, ebook #2775",
+   "url": "https://www.gutenberg.org/ebooks/2775",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "good-dog-carl",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Alexandra Day's nearly wordless picture book follows Carl, a big Rottweiler left to babysit a baby while Mom goes out. The baby climbs on his back, and they have a wild time, a bath, dancing and a snack, cleaning up before Mom returns.",
+ "whyNow": "It is a funny, cozy book that kids can 'read' themselves.",
+ "setting": {
+  "place": "A family home",
+  "time": "Published 1985"
+ },
+ "themes": [
+  "Pets",
+  "Adventure",
+  "Love",
+  "Fun"
+ ],
+ "kids": {
+  "ages": "Aloud from 1",
+  "short": "1 and up",
+  "mode": "Tell the story together from the pictures.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was the baby's favorite part?",
+    "Did Mom find out?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What do Carl and the baby do?",
+    "How does Carl clean up?",
+    "What does Mom say?",
+    "Why is it funny?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What pets did you have?",
+    "What's your child's favorite mischief?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make up words for the pictures."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Good Dog, Carl (editions)",
+   "url": "https://openlibrary.org/works/OL116565W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Good Dog, Carl (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5582533",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

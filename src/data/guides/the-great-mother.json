@@ -1,0 +1,80 @@
+{
+ "slug": "the-great-mother",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Erich Neumann, a student of Carl Jung, studies the archetype of the Great Mother, the feminine as nourishing and devouring, through goddess figures, myths and hundreds of images of art from prehistory to modern times.",
+ "whyNow": "It is a classic Jungian study of the feminine in myth and art.",
+ "setting": {
+  "place": "World mythology and art",
+  "time": "Published 1955"
+ },
+ "themes": [
+  "Myth",
+  "Femininity",
+  "Psychology",
+  "Art"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Some nude images in the plates."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which image struck you?",
+    "Is the archetype convincing?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is an archetype?",
+    "How is the mother both good and terrible?",
+    "Which goddesses does Neumann discuss?",
+    "Where would critics push back?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What mother figures shaped you?",
+    "How do myths shape ideas of women?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look at images of ancient goddess figures."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Great Mother (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2498050",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The great mother; an analysis of the archetype.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=inu.30000007200144",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

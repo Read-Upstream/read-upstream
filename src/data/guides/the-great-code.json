@@ -1,0 +1,80 @@
+{
+ "slug": "the-great-code",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Northrop Frye, a Canadian literary critic, studies the Bible as a work of literature and argues it is the 'great code' behind Western art and writing. He explores its language, myths, metaphors and patterns of imagery, from creation to apocalypse.",
+ "whyNow": "It is a classic on the Bible's influence on literature.",
+ "setting": {
+  "place": "The Bible and Western literature",
+  "time": "Published 1982"
+ },
+ "themes": [
+  "Bible",
+  "Literature",
+  "Myth",
+  "Language"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about Frye's reading?",
+    "Is the Bible a 'code'?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Frye mean by typology?",
+    "How does he see myth?",
+    "What are the Bible's phases of language?",
+    "How does literature borrow from it?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which Bible stories show up in books you love?",
+    "How does your family read scripture?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Spot a biblical reference in a novel."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Great Code (editions)",
+   "url": "https://openlibrary.org/works/OL1584847W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The great code : the Bible and literature /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106006456864",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

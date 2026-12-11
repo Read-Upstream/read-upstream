@@ -1,0 +1,80 @@
+{
+ "slug": "goodbye-to-all-that",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Robert Graves's memoir tells of his unhappy schooling at Charterhouse, his service as an officer in the trenches of the First World War, where he was so badly wounded he was reported dead, his friendship with Siegfried Sassoon, and his struggle to live afterward.",
+ "whyNow": "It is a classic, unflinching war memoir.",
+ "setting": {
+  "place": "England and the Western Front",
+  "time": "1900s to 1929; published 1929"
+ },
+ "themes": [
+  "War",
+  "Trauma",
+  "Friendship",
+  "Freedom"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with older teens.",
+  "notes": [
+   "War violence and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What shocked you about the trenches?",
+    "Why 'goodbye'?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What was school like for Graves?",
+    "How did he survive the Somme?",
+    "What did Sassoon do?",
+    "Why did Graves leave England?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does war shape families afterward?",
+    "Which war memoirs have moved you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Sassoon's 'Soldier's Declaration.'"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Goodbye to All That (editions)",
+   "url": "https://openlibrary.org/works/OL45046286W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Goodbye to all that.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015008187141",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

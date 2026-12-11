@@ -1,0 +1,85 @@
+{
+ "slug": "the-great-bridge",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "David McCullough's history tells how the Brooklyn Bridge was built between 1869 and 1883. Designer John A. Roebling died early, his son Washington Roebling was crippled by caisson disease, and Washington's wife Emily Warren Roebling helped see the great bridge through.",
+ "whyNow": "It is a gripping story of engineering, politics and perseverance.",
+ "setting": {
+  "place": "New York City",
+  "time": "1869 to 1883; published 1972"
+ },
+ "themes": [
+  "Engineering",
+  "Perseverance",
+  "Politics",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read it with a teen who loves building.",
+  "notes": [
+   "Construction deaths and illness."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about building the bridge?",
+    "Who was the real hero?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did the caissons work?",
+    "What was the bends?",
+    "What did Emily Roebling do?",
+    "How did Boss Tweed's corruption matter?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What have you built with your family?",
+    "How do you finish something hard?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Build a model bridge with straws."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Great Bridge (editions)",
+   "url": "https://openlibrary.org/works/OL7951381W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Great Bridge (facts)",
+   "url": "https://www.wikidata.org/wiki/Q60741554",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Great Bridge /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015009788210",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

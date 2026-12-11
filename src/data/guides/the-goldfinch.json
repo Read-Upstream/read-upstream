@@ -1,0 +1,82 @@
+{
+ "slug": "the-goldfinch",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Donna Tartt's novel follows Theo Decker, who survives a bombing at the Metropolitan Museum of Art that kills his mother when he is thirteen. In the chaos he takes a small Dutch painting, The Goldfinch, which he hides for years as he drifts from New York to Las Vegas and into the art underworld.",
+ "whyNow": "It is a Pulitzer-winning, sweeping novel about grief, art and fate.",
+ "setting": {
+  "place": "New York, Las Vegas and Amsterdam",
+  "time": "The 2000s and 2010s; published 2013"
+ },
+ "themes": [
+  "Grief",
+  "Art",
+  "Fate",
+  "Friendship"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "A bombing, drug use, violence and a mother's death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did Theo keep the painting?",
+    "What did Boris mean to him?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the goldfinch symbolize?",
+    "How does Hobie help Theo?",
+    "What happens in Amsterdam?",
+    "Does art save us?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help a grieving child?",
+    "What object would you save?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look at Fabritius's painting The Goldfinch."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Goldfinch (editions)",
+   "url": "https://openlibrary.org/works/OL16809803W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Goldfinch (facts)",
+   "url": "https://www.wikidata.org/wiki/Q15080194",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for Fiction, 2014"
+ ]
+}

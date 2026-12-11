@@ -1,0 +1,85 @@
+{
+ "slug": "gormenghast",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mervyn Peake's novel, the second of his Gormenghast books, follows Titus Groan, heir to the vast, crumbling castle of Gormenghast, as he grows up rebelling against its endless rituals, while the cunning kitchen boy Steerpike climbs to power through murder and manipulation.",
+ "whyNow": "It is a strange, richly imagined gothic fantasy.",
+ "setting": {
+  "place": "The castle of Gormenghast",
+  "time": "Published 1950"
+ },
+ "themes": [
+  "Tradition",
+  "Power",
+  "Rebellion",
+  "Freedom"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read Titus Groan first.",
+  "notes": [
+   "Murders and dark themes."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who was the strangest character?",
+    "Why does Titus want out?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What do the rituals mean?",
+    "How does Steerpike rise?",
+    "What happens in the flood?",
+    "Why does Titus leave?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which traditions bind your family?",
+    "How do you deal with manipulative people?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw a map of Gormenghast."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Gormenghast (editions)",
+   "url": "https://openlibrary.org/works/OL2917008W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Gormenghast (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5586648",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Gormenghast,",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000003047",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

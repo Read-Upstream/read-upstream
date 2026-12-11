@@ -1,0 +1,82 @@
+{
+ "slug": "the-great-believers",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Rebecca Makkai's novel moves between Chicago in the 1980s, where Yale Tishman, an art gallery development director, watches his friends die of AIDS, and Paris in 2015, where Fiona, the sister of one of the first to die, searches for her estranged daughter.",
+ "whyNow": "It is a moving, award-winning novel about the AIDS crisis and its long aftermath.",
+ "setting": {
+  "place": "Chicago and Paris",
+  "time": "1985 to 1992 and 2015; published 2018"
+ },
+ "themes": [
+  "Friendship",
+  "Grief",
+  "AIDS",
+  "Memory"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Illness, many deaths, sexual content and a terror attack."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which character stayed with you?",
+    "How did the two timelines connect?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Nora's art collection mean?",
+    "How does Yale's life unravel?",
+    "Why is Fiona so devoted?",
+    "What does the title mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you remember friends you've lost?",
+    "What do you know about the AIDS crisis?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit or look up the AIDS Memorial Quilt."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Great Believers (editions)",
+   "url": "https://openlibrary.org/works/OL18819693W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Great Believers (facts)",
+   "url": "https://www.wikidata.org/wiki/Q110552755",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Andrew Carnegie Medal for Excellence in Fiction, 2019"
+ ]
+}

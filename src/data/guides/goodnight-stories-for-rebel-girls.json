@@ -1,0 +1,68 @@
+{
+ "slug": "goodnight-stories-for-rebel-girls",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Elena Favilli and Francesca Cavallo's book offers one hundred one-page stories about real women, such as Ada Lovelace, Frida Kahlo, Malala Yousafzai and Serena Williams, each written like a fairy tale and illustrated by a different woman artist.",
+ "whyNow": "It is an inspiring bedtime book about real women's lives.",
+ "setting": {
+  "place": "The world",
+  "time": "Published 2016"
+ },
+ "themes": [
+  "Courage",
+  "Ambition",
+  "Women",
+  "History"
+ ],
+ "kids": {
+  "ages": "Aloud from 5",
+  "short": "5 and up",
+  "mode": "Read one story a night.",
+  "notes": [
+   "Some stories mention war and persecution."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which woman inspired you?",
+    "Who would you add?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did these women have in common?",
+    "Which story surprised you?",
+    "How do the pictures differ?",
+    "Why write them like fairy tales?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which women inspire you?",
+    "How do you encourage kids to be bold?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a one-page story about a woman you know."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "golem",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "David Wisniewski's picture book, with dramatic cut-paper illustrations, retells the Jewish legend of Rabbi Loew of Prague, who in 1580 shapes a giant out of clay to protect the Jews of the ghetto from persecution, then must return the golem to dust when it grows too powerful.",
+ "whyNow": "It is a Caldecott winner, a dramatic tale of protection and power.",
+ "setting": {
+  "place": "The Prague ghetto",
+  "time": "1580; published 1996"
+ },
+ "themes": [
+  "Protection",
+  "Power",
+  "Faith",
+  "Prejudice"
+ ],
+ "kids": {
+  "ages": "Aloud from 6",
+  "short": "6 and up",
+  "mode": "Read it together and talk about it.",
+  "notes": [
+   "Violence against Jews and the golem's destruction."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did the golem have to end?",
+    "Was the golem alive?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the rabbi make the golem?",
+    "What threatens the Jews?",
+    "What does the golem want?",
+    "What does the legend teach?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do communities protect themselves?",
+    "How do you talk with kids about prejudice?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make a cut-paper picture."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Golem (editions)",
+   "url": "https://openlibrary.org/works/OL1981442W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Golem (facts)",
+   "url": "https://www.wikidata.org/wiki/Q17105827",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Golem /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076002768278",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1997"
+ ]
+}
