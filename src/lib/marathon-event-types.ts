@@ -25,6 +25,8 @@ export type EventDetails = {
   overnight: boolean;
   sleeping: string; // what's provided, what to bring, how rooms are split
   chaperones: string[];
+  /** How many chaperones the organizer wants in all, counting the ones listed above. Unset: no "still needed" line. */
+  chaperonesNeeded?: number;
   food: string;
   cost: string;
   bring: string;
@@ -53,7 +55,17 @@ export type PublicEvent = {
   /** Street address: only once the final date is set. */
   address: string | null;
   createdAt: string;
+  /** How many replies offered to chaperone (on site or overnight). A count only: names stay with the organizer. */
+  chaperoneSignups?: number;
 };
+
+/** The helps that count as signing up to chaperone. */
+export const CHAPERONE_HELPS = ["chaperone", "overnight"] as const;
+
+/** Chaperones still wanted: the organizer's number, less the ones they listed and the families who signed up. */
+export function chaperonesStillNeeded(d: Pick<EventDetails, "chaperonesNeeded" | "chaperones">, signups = 0) {
+  return d.chaperonesNeeded ? Math.max(0, d.chaperonesNeeded - d.chaperones.length - signups) : 0;
+}
 
 export type Answer = "yes" | "maybe" | "no";
 export const HELPS = [

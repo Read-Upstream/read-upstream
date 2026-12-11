@@ -8,7 +8,7 @@ import { MARATHONS, type Marathon } from "./marathons";
 import type { OwnBook } from "./book-marathon";
 import { bookByTitle, coverFor } from "./books";
 import { cachedCover, foundCover } from "./covers";
-import type { Answer, EventDetails, Visibility, Where, EventPrivate, Help, PublicEvent, Response } from "./marathon-event-types";
+import { CHAPERONE_HELPS, type Answer, type EventDetails, type Visibility, type Where, type EventPrivate, type Help, type PublicEvent, type Response } from "./marathon-event-types";
 
 /**
  * Read-a-thon invites. Supabase on Vercel (tables from migration 0005); locally, with
@@ -116,6 +116,34 @@ function toResponse(r: ResponseRow): Response {
 export async function getEvent(slug: string): Promise<PublicEvent | null> {
   const e = await eventBySlug(slug);
   return e ? toPublic(e) : null;
+}
+
+/** The invite as families see it, plus how many replies offered to chaperone (a count, never who). */
+export async function getInvite(slug: string): Promise<PublicEvent | null> {
+  const e = await eventBySlug(slug);
+  if (!e) return null;
+  const db = serviceClient();
+  const rows: Pick<ResponseRow, "helps" | "dates">[] = db
+    ? must(await db.from("marathon_responses").select("helps, dates").eq("event_id", e.id))
+    : (await loadLocal()).responses.filter((r) => r.event_id === e.id);
+  const chaperoneSignups = rows.filter(
+    (r) => (r.helps ?? []).some((h) => (CHAPERONE_HELPS as readonly string[]).includes(h)) && !(e.final_date && r.dates?.[e.final_date] === "no"),
+  ).length;
+  return { ...toPublic(e), chaperoneSignups };
+}
+
+/** Deletes the read-a-thon and its replies (they cascade), if the organizer key is right. */
+export async function deleteEvent(slug: string, key: string): Promise<boolean> {
+  const e = await eventBySlug(slug);
+  if (!e || !(await canOrganize(e, key))) return false;
+  const db = serviceClient();
+  if (db) must(await db.from("marathon_events").delete().eq("id", e.id));
+  else
+    await mutateLocal((l) => {
+      l.events = l.events.filter((x) => x.id !== e.id);
+      l.responses = l.responses.filter((r) => r.event_id !== e.id);
+    });
+  return true;
 }
 
 export const MAX_EVENTS_PER_DAY = 5;

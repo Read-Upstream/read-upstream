@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getEvent, marathonCover } from "@/lib/marathon-events";
+import { getEvent, getInvite, marathonCover } from "@/lib/marathon-events";
 import { shareMeta } from "@/lib/share";
 import { eventMarathon } from "@/lib/book-marathon";
 import { EventInviteView } from "./EventInviteView";
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: PageProps<"/read-a-thons/e/[s
 export default async function EventPage({ params, searchParams }: PageProps<"/read-a-thons/e/[slug]">) {
   const { slug } = await params;
   const saved = (await searchParams).saved === "1";
-  const ev = await getEvent(slug);
+  const ev = await getInvite(slug);
   const m = ev && eventMarathon(ev.details);
   if (!ev || !m) notFound();
   const cover = await marathonCover(m).catch(() => null);
