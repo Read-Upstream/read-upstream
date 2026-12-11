@@ -37,7 +37,7 @@ export default async function Join({ params, searchParams }: PageProps<"/c/[slug
           <p className="text-fg-muted">
             {AUDIENCE_LABEL[c.audience]}
             {c.schedule ? ` · ${c.schedule}` : ""}
-            {c.virtual ? " · Online" : ""}
+            {c.virtual ? " · Virtual" : ""}
           </p>
         </div>
       </div>

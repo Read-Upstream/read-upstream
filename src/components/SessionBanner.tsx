@@ -34,7 +34,7 @@ export function SessionBanner() {
           </span>
           {b.tz && b.rawTime ? <YourTime date={b.date} time={b.rawTime} tz={b.tz} /> : null}
           {": "}
-          {b.club} meets{b.online ? " online" : ""}
+          {b.club} meets{b.online ? " virtually" : ""}
           {b.book ? (
             <>
               {" "}to talk about <em>{b.book}</em>

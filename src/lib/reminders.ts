@@ -75,7 +75,7 @@ export async function sendDueReminders(): Promise<{ status: "off" | "ok"; meetin
         const status = a === "yes" ? "You said you're coming." : a === "maybe" ? "You said maybe. Let the group know if you can make it." : "Let the group know if you're coming.";
         const lines = [
           `Hi ${p.name},`,
-          `${c.name} meets ${when}${c.virtual ? " online" : place ? ` at ${place}` : ""}. You're reading ${book}.`,
+          `${c.name} meets ${when}${c.virtual ? " virtually" : place ? ` at ${place}` : ""}. You're reading ${book}.`,
           ...(video ? [`${videoLabel(video)}: ${video}`] : []),
           status,
         ];

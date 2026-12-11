@@ -42,11 +42,11 @@ export function placeName(place: string, town: string | null) {
 /**
  * The name we suggest. The town shows under the name on the club page, so it isn't repeated in it
  * (Jordan, 10 Dec: "Dad Book Club", not "Dad Book Club, Provo"). Online clubs with no town are named
- * for being online: "Online Dad Book Club". A general club has nothing else to go by, so it takes its town.
+ * for meeting virtually: "Virtual Dad Book Club". A general club has nothing else to go by, so it takes its town.
  */
 export function suggestName(audience: Audience, town: string, virtual = false) {
   const kind = { adults: "", parents: "Parents ", dads: "Dad ", moms: "Mom ", kids: "Kids ", family: "Family " }[audience];
-  if (virtual && !town.trim()) return `Online ${kind}Book Club`;
+  if (virtual && !town.trim()) return `Virtual ${kind}Book Club`;
   if (audience === "adults") return `${cityOf(town)} Book Club`;
   return `${kind}Book Club`;
 }
@@ -225,5 +225,5 @@ export function publicClub<C extends ChapterWithMeetings>(c: C): C {
 
 /** A club's public one-line description: who it's for and its town. */
 export function publicWhere(c: { virtual: boolean; town: string | null }) {
-  return c.virtual ? `Meets online${c.town ? `, from ${c.town}` : ""}` : c.town;
+  return c.virtual ? `Meets virtually${c.town ? `, from ${c.town}` : ""}` : c.town;
 }

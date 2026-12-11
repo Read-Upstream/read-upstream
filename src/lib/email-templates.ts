@@ -41,7 +41,7 @@ const first = (name: string) => name.trim().split(/\s+/)[0] || name;
 const book = (m: TemplateMeeting | null) => (m?.title ? `${m.title}${m.author ? ` by ${m.author}` : ""}` : "[book]");
 const when = (m: TemplateMeeting | null) => (m ? `${formatDate(m.date)}${m.time ? `, ${m.time}` : ""}` : "[date]");
 const where = (m: TemplateMeeting | null) =>
-  m?.online ? ` online${m.video ? ` (video call: ${m.video})` : ""}` : m?.place ? ` at ${m.place}` : "";
+  m?.online ? ` virtually${m.video ? ` (video call: ${m.video})` : ""}` : m?.place ? ` at ${m.place}` : "";
 const meetingUrl = (d: TemplateData, m: TemplateMeeting | null) => (m ? `${d.clubUrl}/m/${m.number}` : d.clubUrl);
 
 export function buildTemplate(kind: TemplateKind, d: TemplateData): Template {
@@ -67,7 +67,7 @@ export function buildTemplate(kind: TemplateKind, d: TemplateData): Template {
     case "details": {
       const lines = [
         `When: ${when(n)}`,
-        n?.online ? `Where: Online${n.video ? `, ${n.video}` : ""}` : `Where: ${n?.place ?? "[place]"}`,
+        n?.online ? `Where: Virtual${n.video ? `, ${n.video}` : ""}` : `Where: ${n?.place ?? "[place]"}`,
         n?.host ? `Host: ${n.host}` : null,
         n?.title ? `Book: ${book(n)}` : null,
       ].filter(Boolean);

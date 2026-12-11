@@ -270,7 +270,7 @@ export async function dashboardFor(v: OrganizerView): Promise<Dashboard> {
     const rs = rsvps.get(m.id) ?? [];
     const answered = new Set(rs.map((r) => r.person_id));
     const none = members.filter((p) => !answered.has(p.id));
-    const place = c.virtual ? (d.video_url ?? v.videoUrl ? "Online" : null) : d.place ?? c.place;
+    const place = c.virtual ? (d.video_url ?? v.videoUrl ? "Virtual" : null) : d.place ?? c.place;
     const time = d.start_time ?? c.meeting_time;
     return {
       number: m.number,

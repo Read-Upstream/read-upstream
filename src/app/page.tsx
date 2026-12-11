@@ -32,10 +32,10 @@ import { todayISO } from "@/lib/dates";
 import { catalogCover, cachedCover } from "@/lib/covers";
 import { bookByTitle, bookCover, bookHref, titleKey } from "@/lib/books";
 import { clubCatalog, type ClubBook } from "@/lib/club-books";
-import { UsMap, projectUS, type MapDot, type MapPin } from "@/components/UsMap";
+import { ClubsMap } from "@/components/ClubsMap";
 import { listedMarathonEvents, pendingLabel } from "@/lib/marathon-events";
 import { dateLabel } from "@/lib/marathon-event-types";
-import { AUDIENCE_LABEL, cityOf } from "@/lib/clubs";
+import { AUDIENCE_LABEL } from "@/lib/clubs";
 import { topTags } from "@/lib/tags";
 import { monthLabel } from "@/lib/history";
 import { STEPS, FORMAT } from "@/lib/content";
@@ -353,21 +353,17 @@ function clubStats(clubs: HomeClub[]) {
   const started = withStart.filter((x) => x.start! < today || x.c.meetings.some((m) => m.date <= today)).sort((x, y) => x.start!.localeCompare(y.start!));
   const upcoming = withStart.filter((x) => !started.includes(x)).sort((x, y) => x.start!.localeCompare(y.start!));
   const books = clubs.reduce((n, c) => n + c.meetings.filter((m) => m.date < today && m.book_title).length, 0);
-  const placeOf = (c: HomeClub) => (c.online ? "Online" : c.town ?? "");
+  const placeOf = (c: HomeClub) => (c.online ? "Virtual" : c.town ?? "");
   const all = [...started, ...upcoming];
   const towns = [...new Set(all.filter((x) => !x.c.online).map((x) => x.c.town ?? "").filter(Boolean))];
   const online = all.filter((x) => x.c.online).length;
-  const where = online ? (towns.length ? `${listAnd(towns)}, plus ${countWord(online)} online` : `${countWord(online)} online`) : listAnd(towns);
+  const where = online ? (towns.length ? `${listAnd(towns)}, plus ${countWord(online)} virtual` : `${countWord(online)} virtual`) : listAnd(towns);
   return { started, upcoming, all, books, where, first: started[0] ?? null, placeOf };
 }
 
 
 export default async function Home() {
   const [clubs, marathons] = await Promise.all([homepageClubs().catch(() => []), listedMarathonEvents().catch(() => [])]);
-  const marathonDots: MapDot[] = marathons.flatMap((m) => {
-    const xy = m.lat != null && m.lng != null ? projectUS(m.lat, m.lng) : null;
-    return xy ? [{ x: xy[0], y: xy[1], label: m.town }] : [];
-  });
   const provo = clubs.find((c) => c.slug === "provo-dads") ?? null;
   // Step 5 demos the record with the online club (Jordan, 10 Dec).
   const virtualClub = clubs.find((c) => c.slug === "read-upstream-parents") ?? clubs.find((c) => c.online) ?? provo;
@@ -375,12 +371,6 @@ export default async function Home() {
   // Up to 5 clubs, longest-standing first; past that, /clubs lists them all. As many read-a-thons as clubs.
   const shownClubs = stats.all.slice(0, 5);
   const shownMarathons = marathons.slice(0, Math.max(shownClubs.length, 1));
-  const pins: MapPin[] = stats.started.flatMap(({ c }) => {
-    const xy = c.pin ? projectUS(c.pin.lat, c.pin.lng) : null;
-    if (!xy) return [];
-    const left = xy[0] < 300;
-    return [{ x: xy[0], y: xy[1], label: c.town ? cityOf(c.town) : c.name, ...(left ? { dx: -28, anchor: "end" as const } : {}) }];
-  });
   const lists = booksData.lists as L[];
   const books = booksData.books as B[];
   const aud = new Map(lists.map((l) => [l.id, l.audience]));
@@ -430,7 +420,7 @@ export default async function Home() {
                 (stats.upcoming.length === 1
                   ? `One starts in ${monthLabel(stats.upcoming[0].start!)}. `
                   : `${countWord(stats.upcoming.length).replace(/^./, (x) => x.toUpperCase())} start soon. `)}
-              <a href="#clubs-map" className="underline underline-offset-2">See them on the map</a>.
+              <Link href="/clubs" className="underline underline-offset-2">See the book club network</Link>.
             </p>
           </div>
           <div>
@@ -441,7 +431,7 @@ export default async function Home() {
             <p className="serif text-headline leading-none">Since {stats.first.start!.slice(0, 4)}</p>
             <p className="mt-2 text-sm text-fg-muted">
               The longest-standing book club on Read Upstream is {stats.first.c.name}
-              {stats.first.c.online ? ", online" : stats.first.c.town ? ` in ${stats.first.c.town}` : ""}.
+              {stats.first.c.online ? ", virtual" : stats.first.c.town ? ` in ${stats.first.c.town}` : ""}.
             </p>
           </div>
         </div>
@@ -468,18 +458,21 @@ export default async function Home() {
                 return (
                   <div
                     key={col}
-                    className={`flex flex-col rounded-lg border p-4 sm:p-5 ${s.highlight ? "band border-band" : "border-line bg-surface"}`}
+                    className={`flex flex-col gap-3 rounded-lg border p-4 sm:flex-row sm:items-start sm:gap-5 sm:p-5 ${s.highlight ? "band border-band" : "border-line bg-surface"}`}
                   >
-                    <div className={`self-start ${s.highlight ? "rounded-md bg-page p-1" : ""}`}>
+                    {/* Icon to the left of the figure on wider screens, so the cards stay short (Jordan, 11 Dec). */}
+                    <div className={`shrink-0 self-start ${s.highlight ? "rounded-md bg-page p-1" : ""}`}>
                       <Icon className="size-8 sm:size-10" />
                     </div>
-                    <p className={`serif mt-3 text-subheading leading-none whitespace-nowrap sm:mt-4 sm:text-headline ${s.highlight ? "text-accent" : "text-fg"}`}>
-                      {s.figure}
-                    </p>
-                    <p className="mt-2 text-sm sm:mt-3 sm:text-base">
-                      {s.body}
-                      <Ref k={s.source} onInk={s.highlight} />
-                    </p>
+                    <div className="min-w-0">
+                      <p className={`serif text-subheading leading-none whitespace-nowrap sm:text-headline ${s.highlight ? "text-accent" : "text-fg"}`}>
+                        {s.figure}
+                      </p>
+                      <p className="mt-2 text-sm sm:mt-3 sm:text-base">
+                        {s.body}
+                        <Ref k={s.source} onInk={s.highlight} />
+                      </p>
+                    </div>
                   </div>
                 );
               })}
@@ -553,7 +546,8 @@ export default async function Home() {
         <h2 id="tools" className="serif mt-2 max-w-reading text-title">Every tool a book club needs, free and open forever.</h2>
         <p className="mt-4 max-w-2xl text-lg">
           Read Upstream is open source: anyone can read its code and use its book data, and{" "}
-          <Link href="/developers" className="link">developers can build on it</Link>.
+          <Link href="/developers" className="link">developers can build on it</Link>.{" "}
+          <Link href="/clubs" className="link">See the book club network</Link>.
         </p>
       </section>
 
@@ -565,27 +559,7 @@ export default async function Home() {
             title="Tried and true solutions and tools"
           >
             <div id="clubs-map" className="scroll-mt-20">
-              <UsMap
-                className="mx-auto w-full max-w-4xl"
-                pins={pins}
-                online={stats.all.filter((x) => x.c.online).map((x) => x.c.name)}
-                dots={marathonDots}
-              />
-              <p className="mt-2 flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-sm text-fg-muted">
-                <span className="flex items-center gap-2">
-                  <svg width="14" height="18" viewBox="-12 -34 24 36" aria-hidden="true">
-                    <path d="M0 0 c-1.8 -6.5 -11 -12 -11 -21 a11 11 0 0 1 22 0 c0 9 -9.2 14.5 -11 21 Z" fill="var(--accent)" stroke="var(--fg)" strokeWidth="2" strokeLinejoin="round" />
-                    <circle cx="0" cy="-21" r="4" fill="var(--surface)" stroke="var(--fg)" strokeWidth="1.6" />
-                  </svg>
-                  Book club
-                </span>
-                {marathons.length > 0 && (
-                  <span className="flex items-center gap-2">
-                    <svg width="14" height="14" viewBox="-10 -10 20 20" aria-hidden="true"><circle r="8" fill="var(--surface)" stroke="var(--fg)" strokeWidth="2" /><circle r="4" fill="var(--accent)" /></svg>
-                    Read-a-thon
-                  </span>
-                )}
-              </p>
+              <ClubsMap clubs={clubs} marathons={marathons} />
 
               <div className="mt-8 grid gap-10 md:grid-cols-[2fr_1fr]">
                 <div>
@@ -594,7 +568,7 @@ export default async function Home() {
                     {shownClubs.map(({ c, start }) => {
                       const upcoming = stats.upcoming.some((u) => u.c === c);
                       const focus = topTags([...c.meetings].reverse().map((m) => m.book_title)).map((t) => t.label);
-                      const where = c.online ? "Online" : stats.placeOf(c) || "Somewhere new";
+                      const where = c.online ? "Virtual" : stats.placeOf(c) || "Somewhere new";
                       const when = upcoming ? `Starting ${monthLabel(start!)}` : `Since ${monthLabel(start!)}`;
                       return (
                         <li key={c.slug} className={`flex items-center gap-3 py-3 ${ROW_H}`}>

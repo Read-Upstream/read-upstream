@@ -1,7 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { shareMeta } from "@/lib/share";
-import { getListedChapters } from "@/lib/db";
+import { getListedChapters, homepageClubs } from "@/lib/db";
+import { listedMarathonEvents } from "@/lib/marathon-events";
 import { todayISO } from "@/lib/dates";
 import { AUDIENCE_LABEL, cityOf } from "@/lib/clubs";
 import { publicDateLabel, monthLabel } from "@/lib/history";
@@ -9,6 +10,8 @@ import { AudienceIcon } from "@/components/ClubIcons";
 import { Cover } from "@/components/Cover";
 import { Stars } from "@/components/Stars";
 import { BookCarousel, type CarouselBook } from "@/components/BookCarousel";
+import { CardRow } from "@/components/CardRow";
+import { ClubsMap } from "@/components/ClubsMap";
 import type { ChapterWithMeetings, Meeting } from "@/lib/types";
 
 /** Served from cache, refreshed at most once a minute (Jordan, 10 Dec: clicks were slow on fully dynamic pages). */
@@ -36,7 +39,11 @@ function ratingOf(m: Meeting) {
 }
 
 export default async function ClubsPage() {
-  const clubs = await getListedChapters().catch(() => []); // empty rather than a failed build where the database isn't connected (previews); refreshed within a minute
+  const [clubs, mapClubs, marathons] = await Promise.all([
+    getListedChapters().catch(() => []),
+    homepageClubs().catch(() => []),
+    listedMarathonEvents().catch(() => []),
+  ]); // empty rather than a failed build where the database isn't connected (previews); refreshed within a minute
   const today = todayISO();
   const reads: Read[] = clubs.flatMap((club) =>
     club.meetings.filter((m) => m.date < today && m.book_title).map((m) => ({ m, club, rating: ratingOf(m) })),
@@ -105,58 +112,59 @@ export default async function ClubsPage() {
       </p>
 
       <section className="mt-10" aria-labelledby="clubs">
-        <h2 id="clubs" className="text-headline">The clubs</h2>
-        <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <CardRow label="The clubs" heading={<h2 id="clubs" className="text-headline">The clubs</h2>}>
           {clubs.map((c) => {
             const past = c.meetings.filter((m) => m.date < today && m.book_title);
             const ahead = c.meetings.filter((m) => m.date >= today && m.book_title);
             const shelf = past.slice(-4).reverse();
             return (
-              <li key={c.id}>
-                <Link href={`/c/${c.slug}`} className="card-link flex h-full flex-col p-5">
-                  <div className="flex items-center gap-3">
-                    <AudienceIcon audience={c.audience} size={36} />
-                    <p className="eyebrow">{AUDIENCE_LABEL[c.audience]}{c.ages ? ` · ${c.ages}` : ""}</p>
+              <Link key={c.id} href={`/c/${c.slug}`} className="card-link flex h-full flex-col p-5">
+                <div className="flex items-center gap-3">
+                  <AudienceIcon audience={c.audience} size={36} />
+                  <p className="eyebrow">{AUDIENCE_LABEL[c.audience]}{c.ages ? ` · ${c.ages}` : ""}</p>
+                </div>
+                <p className="serif mt-2 text-heading leading-tight text-fg">{c.name}</p>
+                <p className="text-sm text-fg-muted">
+                  {[
+                    c.virtual ? "Virtual" : c.town ? cityOf(c.town) : null,
+                    c.founded ? `since ${monthLabel(c.founded)}` : null,
+                    `${past.length} ${past.length === 1 ? "book" : "books"}`,
+                    ahead.length ? `${ahead.length} planned` : null,
+                  ]
+                    .filter(Boolean)
+                    .join(" · ")}
+                </p>
+                {shelf.length > 0 && (
+                  <div className="mt-4 flex gap-2">
+                    {shelf.map((m) => (
+                      <Cover key={m.id} src={m.book_cover_url} title={m.book_title!} author={m.book_author} className="w-12" />
+                    ))}
                   </div>
-                  <p className="serif mt-2 text-heading leading-tight text-fg">{c.name}</p>
-                  <p className="text-sm text-fg-muted">
-                    {[
-                      c.virtual ? "Online" : c.town ? cityOf(c.town) : null,
-                      c.founded ? `since ${monthLabel(c.founded)}` : null,
-                      `${past.length} ${past.length === 1 ? "book" : "books"}`,
-                      ahead.length ? `${ahead.length} planned` : null,
-                    ]
-                      .filter(Boolean)
-                      .join(" · ")}
-                  </p>
-                  {shelf.length > 0 && (
-                    <div className="mt-4 flex gap-2">
-                      {shelf.map((m) => (
-                        <Cover key={m.id} src={m.book_cover_url} title={m.book_title!} author={m.book_author} className="w-12" />
+                )}
+                {ahead.length > 0 && (
+                  <div className="mt-4">
+                    <p className="text-xs font-semibold uppercase tracking-wide text-fg-muted">Planned</p>
+                    <ul className="mt-2 space-y-2">
+                      {ahead.map((m) => (
+                        <li key={m.id} className="flex items-center gap-3">
+                          <Cover src={m.book_cover_url} title={m.book_title!} author={m.book_author} className="w-9 shrink-0" />
+                          <div className="min-w-0 text-sm leading-tight">
+                            <p className="font-semibold text-fg">{m.book_title}</p>
+                            <p className="text-fg-muted">{[m.book_author, publicDateLabel(m)].filter(Boolean).join(" · ")}</p>
+                          </div>
+                        </li>
                       ))}
-                    </div>
-                  )}
-                  {ahead.length > 0 && (
-                    <div className="mt-4">
-                      <p className="text-xs font-semibold uppercase tracking-wide text-fg-muted">Planned</p>
-                      <ul className="mt-2 space-y-2">
-                        {ahead.map((m) => (
-                          <li key={m.id} className="flex items-center gap-3">
-                            <Cover src={m.book_cover_url} title={m.book_title!} author={m.book_author} className="w-9 shrink-0" />
-                            <div className="min-w-0 text-sm leading-tight">
-                              <p className="font-semibold text-fg">{m.book_title}</p>
-                              <p className="text-fg-muted">{[m.book_author, publicDateLabel(m)].filter(Boolean).join(" · ")}</p>
-                            </div>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  )}
-                </Link>
-              </li>
+                    </ul>
+                  </div>
+                )}
+              </Link>
             );
           })}
-        </ul>
+        </CardRow>
+      </section>
+
+      <section className="mt-14" aria-label="Where the clubs meet">
+        <ClubsMap clubs={mapClubs} marathons={marathons} />
       </section>
 
       {recent.length > 0 && (

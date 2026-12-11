@@ -141,7 +141,7 @@ function HowYouMeet({ value, onChange }: { value: Meets; onChange: (v: Meets) =>
         <div className="flex flex-wrap gap-2" role="group">
           {([
             [false, "In person"],
-            [true, "Online, by video call"],
+            [true, "Virtual, by video call"],
           ] as const).map(([v, label]) => (
             <button
               key={label}
@@ -945,7 +945,7 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
       ) : (
         <SavedFacts className="card mt-4 p-5" onEdit={() => setEditing(true)}>
           <Fact label="Club name">{c.name}</Fact>
-          <Fact label="How you meet">{c.virtual ? "Online, by video call" : "In person"}</Fact>
+          <Fact label="How you meet">{c.virtual ? "Virtual, by video call" : "In person"}</Fact>
           {!c.virtual && <Fact label="Name of location">{c.place}</Fact>}
           <Fact label="City">{c.town}</Fact>
           {!c.virtual && <Fact label="Address (members only)">{view.address}</Fact>}

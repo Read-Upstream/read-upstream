@@ -15,7 +15,7 @@ const KINDS = [
 ] as const;
 const MEETS = [
   ["in_person", "In person", "At a home, library, church or anywhere you gather."],
-  ["online", "Online", "By video call: Zoom, Google Meet or any link. Members can be anywhere."],
+  ["online", "Virtual", "By video call: Zoom, Google Meet or any link. Members can be anywhere."],
 ] as const;
 
 export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "existing" }) {
