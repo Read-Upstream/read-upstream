@@ -1,0 +1,81 @@
+{
+ "slug": "oedipus-the-king",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Sophocles's tragedy, first performed in Athens around 429 BC, shows King Oedipus of Thebes, famed for his wisdom, as he hunts the killer of the old king to lift a plague from his city. Step by step he uncovers the truth that he himself killed his father and married his mother, as a prophecy foretold.",
+ "whyNow": "It is the most famous Greek tragedy and a gripping detective story. A club can talk about fate, pride and the search for truth.",
+ "setting": {
+  "place": "Thebes, ancient Greece",
+  "time": "The mythical past; first performed about 429 BC"
+ },
+ "themes": [
+  "Fate",
+  "Pride",
+  "Truth",
+  "Guilt",
+  "Blindness"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A short play; read it aloud together as a family.",
+  "notes": [
+   "Suicide and self-blinding.",
+   "Incest, though not described."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you know the ending before?",
+    "Why does Oedipus keep searching?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Is Oedipus guilty, or a victim of fate?",
+    "What role does his pride play?",
+    "Why does Jocasta want him to stop?",
+    "What does blindness mean in the play?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you wanted the truth even if it hurt?",
+    "How do you talk with kids about fate and choice?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Would you rather know or not know?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Oedipus the King (editions)",
+   "url": "https://openlibrary.org/works/OL24773751W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Oedipus the King (facts)",
+   "url": "https://www.wikidata.org/wiki/Q148643",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

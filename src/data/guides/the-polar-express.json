@@ -1,0 +1,83 @@
+{
+ "slug": "the-polar-express",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Chris Van Allsburg's picture book tells of a boy who, on Christmas Eve, boards a magical train to the North Pole, where Santa offers him the first gift of Christmas. He chooses a silver bell from the reindeer's harness, which only those who believe can hear ring.",
+ "whyNow": "It is a modern Christmas classic about wonder and belief, with glowing paintings. Read it on Christmas Eve.",
+ "setting": {
+  "place": "A train to the North Pole",
+  "time": "Christmas Eve; published 1985"
+ },
+ "themes": [
+  "Belief",
+  "Wonder",
+  "Christmas",
+  "Childhood",
+  "Magic"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "A beautiful read-aloud for the Christmas season.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would you ask Santa for as the first gift?",
+    "Which picture did you love most?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the boy choose a bell?",
+    "Why can't the adults hear it?",
+    "What does it mean to believe?",
+    "How do the pictures make the night feel?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What Christmas magic did you believe in as a child?",
+    "How do you keep wonder alive for your kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Can you still hear the bell?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Polar Express (editions)",
+   "url": "https://openlibrary.org/works/OL3743751W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Polar Express (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1316325",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1986"
+ ]
+}

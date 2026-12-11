@@ -1,0 +1,87 @@
+{
+ "slug": "the-naked-and-the-dead",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Norman Mailer's first novel follows an American infantry platoon fighting to take the fictional Pacific island of Anopopei from the Japanese in World War II, the men's lives back home, and the clash between an idealistic lieutenant and the ruthless general who wants power more than victory.",
+ "whyNow": "It is one of the great American World War II novels, raw and ambitious. A club can talk about power, class and what war does to men.",
+ "setting": {
+  "place": "Anopopei, a fictional Pacific island",
+  "time": "1944; published 1948"
+ },
+ "themes": [
+  "War",
+  "Power",
+  "Class",
+  "Brutality",
+  "Fascism"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "Graphic violence.",
+   "Very strong language and sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which soldier stayed with you?",
+    "How did it compare to other war books you've read?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does General Cummings believe about power?",
+    "Why does Lieutenant Hearn resist him?",
+    "What happens on the mountain?",
+    "What does the ending say about victory?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Did someone in your family serve in the Pacific?",
+    "How do you talk with kids about war?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Who wins on Anopopei?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Naked and the Dead (editions)",
+   "url": "https://openlibrary.org/works/OL1822241W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Naked and the Dead (facts)",
+   "url": "https://www.wikidata.org/wiki/Q646361",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The naked and the dead.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.31158001379592",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "press-here",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Hervé Tullet's interactive picture book asks the reader to press a yellow dot, then shake the book, tilt it, rub and clap, and each page turn shows the dots multiplying, sliding and growing as if the child made it happen.",
+ "whyNow": "It is pure joy for small children and a lesson in how books and imagination work together. Read it on a lap and let your child take charge.",
+ "setting": {
+  "place": "The pages of the book",
+  "time": "Published 2010"
+ },
+ "themes": [
+  "Play",
+  "Cause and effect",
+  "Imagination",
+  "Colors and counting"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "A lap book to do together, not just read.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which page was the most fun?",
+    "Did you really believe you moved the dots?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does the book make you part of the story?",
+    "What happens when you shake it?",
+    "Why does it end where it began?",
+    "What would you add?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What simple game did you love as a child?",
+    "How do you make reading playful?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Press here again!"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Press Here (editions)",
+   "url": "https://openlibrary.org/works/OL15520789W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

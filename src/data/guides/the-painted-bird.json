@@ -1,0 +1,86 @@
+{
+ "slug": "the-painted-bird",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jerzy Kosiński's novel follows a young boy, separated from his parents at the start of World War II, who wanders alone through remote villages in Eastern Europe and suffers horrific cruelty from superstitious peasants and soldiers. It was once taken as autobiography, which Kosiński's account was later shown not to be.",
+ "whyNow": "It is one of the most harrowing novels ever written. A club of adults can talk about cruelty, survival and the truth of a story.",
+ "setting": {
+  "place": "Villages in Eastern Europe",
+  "time": "1939 to 1945; published 1965"
+ },
+ "themes": [
+  "Cruelty",
+  "Survival",
+  "Otherness",
+  "War",
+  "Truth and fiction"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult book only.",
+  "notes": [
+   "Extreme violence, sexual abuse and cruelty to animals and children."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Could you keep reading? Why?",
+    "What does the painted bird mean?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why are the villagers so cruel to the boy?",
+    "How does the boy change?",
+    "Does it matter that it isn't autobiography?",
+    "Why is this book on great-book lists?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you think about suffering in books?",
+    "What do you shield your kids from, and why?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What does survival cost the boy?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Painted Bird (editions)",
+   "url": "https://openlibrary.org/works/OL10695417W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Painted Bird (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2603401",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The painted bird /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015020699693",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

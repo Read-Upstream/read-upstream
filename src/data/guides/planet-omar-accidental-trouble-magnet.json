@@ -1,0 +1,75 @@
+{
+ "slug": "planet-omar-accidental-trouble-magnet",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Zanib Mian's illustrated novel follows Omar, a Pakistani British Muslim boy with a huge imagination, as his family moves to a new house and he starts at a new school. He worries about a bully who says Muslims will be kicked out of the country, and finds friends, courage and kindness from unexpected neighbors.",
+ "whyNow": "It is a funny, warm chapter book about fitting in and kindness across differences.",
+ "setting": {
+  "place": "London",
+  "time": "The present; published 2019"
+ },
+ "themes": [
+  "Fitting in",
+  "Kindness",
+  "Faith and family",
+  "Imagination",
+  "Bullying"
+ ],
+ "kids": {
+  "ages": "Alone from 7; aloud from 6",
+  "short": "6 and up",
+  "mode": "A fun chapter book for early readers or a read-aloud.",
+  "notes": [
+   "Mild bullying and prejudice."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was Omar's funniest daydream?",
+    "Who was your favorite in his family?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Omar worried about the bully?",
+    "How does Mrs. Rogers change?",
+    "What do we learn about Omar's family and faith?",
+    "How does Omar make friends?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When were you the new kid?",
+    "How do you help kids be kind to neighbors?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would Planet You look like?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Planet Omar: Accidental Trouble Magnet (editions)",
+   "url": "https://openlibrary.org/works/OL28960590W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

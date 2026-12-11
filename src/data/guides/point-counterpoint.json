@@ -1,0 +1,75 @@
+{
+ "slug": "point-counterpoint",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Aldous Huxley's novel of ideas follows a large cast of artists, intellectuals, scientists and society people in 1920s London as their love affairs, quarrels and conversations interweave like the lines of a piece of music. One of them, a novelist, plans a book that sounds much like this one.",
+ "whyNow": "It is a witty, crowded satire of the modern mind. A club ready for ideas can talk about reason, passion and how we live.",
+ "setting": {
+  "place": "London and the English countryside",
+  "time": "The 1920s; published 1928"
+ },
+ "themes": [
+  "Ideas and life",
+  "Love and betrayal",
+  "Science and art",
+  "Modernity",
+  "Satire"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "Affairs, a murder and the death of a child."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which character interested you most?",
+    "Did the musical structure work for you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the title mean?",
+    "Who is Huxley mocking, and who does he admire?",
+    "What does Rampion stand for?",
+    "How does this book compare to Brave New World?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which do you trust more, head or heart?",
+    "How do you talk with kids about big ideas?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is anyone in the book happy?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Point Counterpoint (editions)",
+   "url": "https://openlibrary.org/works/OL44190658W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "the-neverending-story-die-unendliche-geschichte",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Michael Ende's fantasy follows Bastian Balthazar Bux, a lonely, bullied boy who steals a mysterious book and hides in his school's attic to read it. The story is of Fantastica, a land being swallowed by the Nothing, and the young hero Atreyu's quest to save it, until Bastian discovers he is part of the tale and must enter it himself.",
+ "whyNow": "It is a rich, wise fantasy about reading, imagination and growing up. The second half, which the film skipped, has much to talk about.",
+ "setting": {
+  "place": "A Munich bookshop and attic, and Fantastica",
+  "time": "The present; published 1979"
+ },
+ "themes": [
+  "Imagination",
+  "Reading",
+  "Identity",
+  "Courage",
+  "Wishes"
+ ],
+ "kids": {
+  "ages": "Alone from 10; aloud from 8",
+  "short": "8 and up",
+  "mode": "A great family read-aloud over several weeks.",
+  "notes": [
+   "Some frightening creatures and the death of Atreyu's horse."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Had you seen the film? How is the book different?",
+    "Which creature in Fantastica was your favorite?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the Nothing?",
+    "How does Bastian change once he enters Fantastica?",
+    "What does he lose with each wish?",
+    "Why does he need to go home?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What book swallowed you as a child?",
+    "How do you nurture imagination?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would you wish for in Fantastica?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Neverending Story (Die unendliche Geschichte) (editions)",
+   "url": "https://openlibrary.org/works/OL2271589W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Neverending Story (Die unendliche Geschichte) (facts)",
+   "url": "https://www.wikidata.org/wiki/Q463108",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The neverending story /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015040128517",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
