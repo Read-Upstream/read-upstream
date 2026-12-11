@@ -308,8 +308,11 @@ function DetailsCard({ slug, number, isOrganizer, members, details, defaults }: 
   );
 }
 
+/** What visitors see of your name: the first name only (the same rule as `firstName` in lib/meetings). */
+const firstName = (name: string) => name.trim().split(/\s+/)[0] || name;
+
 const SHOWN: [Shown, string][] = [
-  ["name", "Everyone, with my name"],
+  ["name", "Everyone, with my first name"],
   ["anonymous", "Everyone, without my name"],
   ["members", "Only my club"],
 ];
@@ -319,7 +322,7 @@ function ReviewCard({ slug, number, myId, myName, clubName, reviews, shareLinks 
   const [finished, setFinished] = useState<boolean | null>(mine ? mine.finished : null);
   const [stars, setStars] = useState<number | null>(mine?.stars ?? null);
   const [text, setText] = useState(mine?.review ?? "");
-  const [shown, setShown] = useState<Shown>(mine?.shown ?? "anonymous");
+  const [shown, setShown] = useState<Shown>(mine?.shown ?? "name");
   const [editing, setEditing] = useState(!mine);
   const [saved, setSaved] = useState(false);
   const { pending, error, run } = useRun();
@@ -342,34 +345,37 @@ function ReviewCard({ slug, number, myId, myName, clubName, reviews, shareLinks 
             <>
               <p className="label">{shown === "members" ? "How your club sees it" : "How visitors see it"}</p>
               <div className="mt-2 rounded-lg border border-line bg-page p-4">
-                <ReviewQuote r={{ text: text.trim(), by: shown === "anonymous" ? null : myName, club: clubName, stars }} />
+                <ReviewQuote r={{ text: text.trim(), by: shown === "anonymous" ? null : shown === "name" ? firstName(myName) : myName, club: clubName, stars }} />
               </div>
               {shareLinks.length > 0 && (
                 <div className="mt-3">
                   <ShareReview links={shareLinks} review={text.trim()} stars={stars} />
                 </div>
               )}
-              <fieldset className="mt-4">
-                <legend className="label">Who sees it</legend>
-                <div className="mt-2 flex flex-wrap gap-2">
-                  {SHOWN.map(([v, label]) => (
-                    <button key={v} type="button" className="chip" aria-pressed={shown === v} disabled={pending} onClick={() => { setShown(v); save(v); }}>
-                      {label}
-                    </button>
-                  ))}
-                </div>
-                <p className="mt-2 text-sm text-fg-muted">
-                  {shown === "members"
-                    ? "Only members of your club see it, with your name."
-                    : "It shows on this meeting's page and the book's page on Read Upstream. Members always see your name."}
-                </p>
-              </fieldset>
             </>
           ) : (
             <p className="flex items-center gap-2">
               {stars ? <Stars value={stars} size={16} label={`${stars} out of 5`} /> : <span className="text-fg-muted">Didn&rsquo;t finish</span>}
-              <span className="text-sm text-fg-muted">Add a sentence or two to share it with other clubs.</span>
+              <span className="text-sm text-fg-muted">Add a sentence or two to say why.</span>
             </p>
+          )}
+          {/* Stars alone show on the book's page too, so a stars-only take gets the same choice. */}
+          {(text.trim() || stars) && (
+            <fieldset className="mt-4">
+              <legend className="label">Who sees it</legend>
+              <div className="mt-2 flex flex-wrap gap-2">
+                {SHOWN.map(([v, label]) => (
+                  <button key={v} type="button" className="chip" aria-pressed={shown === v} disabled={pending} onClick={() => { setShown(v); save(v); }}>
+                    {label}
+                  </button>
+                ))}
+              </div>
+              <p className="mt-2 text-sm text-fg-muted">
+                {shown === "members"
+                  ? "Only members of your club see it, with your name."
+                  : "It shows on this meeting's page and the book's page on Read Upstream. Members always see your full name."}
+              </p>
+            </fieldset>
           )}
           {error && <p role="alert" className="mt-2 font-semibold">{error}</p>}
           <div className="mt-4 flex items-center gap-3">
@@ -379,7 +385,7 @@ function ReviewCard({ slug, number, myId, myName, clubName, reviews, shareLinks 
         </div>
       ) : (
         <>
-          <p className="mt-1 text-sm text-fg-muted">Members see your name with your review. The club&rsquo;s average shows once three people have finished.</p>
+          <p className="mt-1 text-sm text-fg-muted">Your stars and review show on Read Upstream with your first name; you can change who sees them after you save. The club&rsquo;s average shows once three people have finished.</p>
           <form
             className="mt-4 space-y-4"
             onSubmit={(e) => {

@@ -16,6 +16,7 @@ export const metadata: Metadata = { title: "My Reviews · My Account", robots: {
 /**
  * My Account › My Reviews (Jordan, 11 Dec): every book you've rated or reviewed, newest first, each tagged with
  * where you read it (the club, linking to that meeting), with your stars, your words and the links to share them.
+ * Each says who sees it: a review only the club sees never reaches the book's page.
  * Read-a-thons don't take reviews yet; when they do, they get a tag here the same way.
  */
 export default async function MyReviewsTab() {
@@ -53,6 +54,12 @@ export default async function MyReviewsTab() {
                   <p className="text-sm text-fg-muted">{[m.book_author, meetingDateLabel(m, { weekday: false })].filter(Boolean).join(" · ")}</p>
                   <p className="mt-2">
                     <Link href={`/c/${c.slug}/m/${m.number}`} className="tag">{c.name}</Link>
+                    {" "}
+                    <span className="text-sm text-fg-muted">
+                      {h!.shown === "members" ? "Only your club sees it" : "Everyone sees it, on the book’s page too"}
+                      {" · "}
+                      <Link href={`/c/${c.slug}/m/${m.number}#review`} className="link">Change</Link>
+                    </span>
                   </p>
                   {h!.review ? (
                     <div className="mt-3 space-y-1">

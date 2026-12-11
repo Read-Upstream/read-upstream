@@ -3,7 +3,7 @@ import { ANALYSES } from "@/data/book-analysis";
 import { guideFor } from "@/data/book-guides";
 import { CLUB_READS, CLUBS } from "@/data/club-reads";
 import { MARATHONS } from "@/lib/marathons";
-import { publicReviewsFor } from "@/lib/meetings";
+import { firstName, publicReviewsFor } from "@/lib/meetings";
 import { todayISO } from "@/lib/dates";
 import { getChapters } from "@/lib/db";
 import { enrichmentFor } from "@/lib/book-enrichment";
@@ -42,7 +42,6 @@ export type ReadWhen = { year: number; date?: string };
 /** How many reviews the book page shows before linking to /books/[slug]/reviews. That page exists only past this. */
 export const REVIEWS_ON_BOOK_PAGE = 6;
 
-const firstName = (name: string | null) => name?.trim().split(/\s+/)[0] || null;
 
 /** Clubs on Read Upstream that have read this book: live meeting records plus imported club histories. */
 export async function clubRecordsFor(b: Book): Promise<ClubRecord[]> {

@@ -5,7 +5,7 @@ import { MARATHONS } from "./marathons";
 import { clubShape, meetingShape, siteUrl } from "./connections";
 import { todayISO } from "./dates";
 import { clubsOf, roleIn } from "./members";
-import { detailsFor, historyOf, myRsvps, setReview, setRsvp, type Answer } from "./meetings";
+import { detailsFor, historyOf, myRsvps, reviewsFor, setReview, setRsvp, type Answer } from "./meetings";
 import { trackMeeting } from "./connections";
 import type { ChapterWithMeetings, Meeting } from "./types";
 import type { Grant } from "./api";
@@ -170,8 +170,10 @@ export async function apiReview(
   if (finished && input.stars != null && !Number.isFinite(Number(input.stars)))
     return { ok: false, status: 400, error: "invalid_request", message: "stars must be 1 to 5." };
   const review = typeof input.review === "string" ? input.review.trim().slice(0, 600) || null : null;
-  // Reviews written through an app are seen by the club only, like the site's default.
-  await setReview(found.m.id, grant.person_id, { finished, stars, review, shown: "members" });
+  // A new review written through an app is public with the member's first name, like the site's default
+  // (Jordan, 11 Dec). Updating one keeps who the member chose to show it to: an app can't see that choice.
+  const prior = (await reviewsFor(found.m.id)).find((r) => r.person_id === grant.person_id);
+  await setReview(found.m.id, grant.person_id, { finished, stars, review, shown: prior?.shown ?? "name" });
   await trackMeeting(grant.person_id, found.c.slug, found.m.id, "book.finished", { finished, stars: stars ?? undefined, review: review ?? undefined });
   return { ok: true, body: { meeting: meetingShape(found.c, found.m), finished, stars } };
 }

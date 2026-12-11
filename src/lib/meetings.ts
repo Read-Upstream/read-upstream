@@ -318,6 +318,8 @@ export async function claimGuestSpots(chapterId: string, personId: string, email
 
 /** Who sees a member's take: their club only, everyone with their name, or everyone without it. */
 export type Shown = "members" | "name" | "anonymous";
+/** Visitors see only a reviewer's first name (Jordan, 11 Dec); members of the club see the full name. */
+export const firstName = (name: string | null | undefined) => name?.trim().split(/\s+/)[0] || null;
 export type Review = { person_id: string; name: string; finished: boolean; stars: number | null; review: string | null; shown: Shown; updated_at: string };
 
 export async function reviewsFor(meetingId: string): Promise<Review[]> {
@@ -365,7 +367,7 @@ export async function publicReviewsFor(meetingIds: string[]): Promise<Record<str
   for (const r of rows) {
     const text = r.review?.trim() || null;
     if (!text && !r.stars) continue;
-    (out[r.meeting_id] ??= []).push({ text, by: r.shown === "name" ? r.name : null, stars: r.stars, at: r.updated_at });
+    (out[r.meeting_id] ??= []).push({ text, by: r.shown === "name" ? firstName(r.name) : null, stars: r.stars, at: r.updated_at });
   }
   return out;
 }
@@ -401,7 +403,7 @@ export async function takesFor(meetingIds: string[], member: boolean): Promise<R
     if (!r.finished || (!r.stars && !r.review?.trim())) continue;
     const shown = r.shown ?? "members";
     if (!member && shown === "members") continue;
-    const by = member ? r.name ?? "A member" : shown === "name" ? r.name : null;
+    const by = member ? r.name ?? "A member" : shown === "name" ? firstName(r.name) : null;
     (out[r.meeting_id] ??= []).push({ by, stars: r.stars, review: r.review?.trim() || null });
   }
   return out;
@@ -422,17 +424,17 @@ export async function setReview(meetingId: string, personId: string, r: { finish
 
 // ---------- A member's history ----------
 
-export type HistoryEntry = { meeting_id: string; attended: boolean; finished: boolean | null; stars: number | null; review: string | null };
+export type HistoryEntry = { meeting_id: string; attended: boolean; finished: boolean | null; stars: number | null; review: string | null; shown: Shown | null };
 
 /** Meetings a person came to or reviewed, keyed by meeting id. */
 export async function historyOf(personId: string): Promise<Record<string, HistoryEntry>> {
   const db = serviceClient();
   let att: { meeting_id: string }[] = [];
-  let rev: { meeting_id: string; finished: boolean; stars: number | null; review: string | null }[] = [];
+  let rev: { meeting_id: string; finished: boolean; stars: number | null; review: string | null; shown?: Shown | null }[] = [];
   if (db) {
     [att, rev] = await Promise.all([
       db.from("attendance").select("meeting_id").eq("person_id", personId).then((r) => (r.data ?? []) as { meeting_id: string }[]),
-      db.from("member_reviews").select("meeting_id, finished, stars, review").eq("person_id", personId).then((r) => (r.data ?? []) as typeof rev),
+      db.from("member_reviews").select("meeting_id, finished, stars, review, shown").eq("person_id", personId).then((r) => (r.data ?? []) as typeof rev),
     ]);
   } else {
     const l = await loadLocal();
@@ -440,8 +442,8 @@ export async function historyOf(personId: string): Promise<Record<string, Histor
     rev = (l.member_reviews ?? []).filter((r) => r.person_id === personId);
   }
   const out: Record<string, HistoryEntry> = {};
-  for (const a of att) out[a.meeting_id] = { meeting_id: a.meeting_id, attended: true, finished: null, stars: null, review: null };
-  for (const r of rev) out[r.meeting_id] = { meeting_id: r.meeting_id, attended: out[r.meeting_id]?.attended ?? false, finished: r.finished, stars: r.stars, review: r.review?.trim() || null };
+  for (const a of att) out[a.meeting_id] = { meeting_id: a.meeting_id, attended: true, finished: null, stars: null, review: null, shown: null };
+  for (const r of rev) out[r.meeting_id] = { meeting_id: r.meeting_id, attended: out[r.meeting_id]?.attended ?? false, finished: r.finished, stars: r.stars, review: r.review?.trim() || null, shown: r.shown ?? "members" };
   return out;
 }
 
