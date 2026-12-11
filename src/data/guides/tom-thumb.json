@@ -1,0 +1,74 @@
+{
+ "slug": "tom-thumb",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Richard Jesse Watson retells and paints the old English folktale of Tom Thumb, a boy no bigger than his father's thumb. Born to a poor couple thanks to Merlin's wish, Tom has many tiny adventures, being swallowed by a cow and a fish, before he becomes a knight at King Arthur's court.",
+ "whyNow": "It is a lively, beautifully painted folktale about a small hero.",
+ "setting": {
+  "place": "King Arthur's England",
+  "time": "A folktale; published 1989"
+ },
+ "themes": [
+  "Courage",
+  "Smallness",
+  "Adventure",
+  "Folktales"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read it aloud and look closely at the paintings.",
+  "notes": [
+   "Mild peril."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which adventure was your favorite?",
+    "Would you like to be tiny?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How is Tom born?",
+    "How does being small help him?",
+    "Why does he go to King Arthur's court?",
+    "What makes him a hero?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help a small child feel big?",
+    "What folktales did you grow up with?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw your house from Tom's view."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Tom Thumb (editions)",
+   "url": "https://openlibrary.org/works/OL4966721W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "two-new-sciences",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Galileo's last book, written under house arrest after his trial, presents conversations among three friends over four days. They discuss the strength of materials and the laws of motion, including falling bodies and the path of a projectile, laying foundations of modern physics.",
+ "whyNow": "It is a founding work of physics. A family can test its experiments together.",
+ "setting": {
+  "place": "Venice",
+  "time": "Published 1638"
+ },
+ "themes": [
+  "Science",
+  "Motion",
+  "Experiment",
+  "Reason"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Roll balls down a ramp together as you read.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What experiment would you try?",
+    "What surprised you about Galileo?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do heavy and light bodies fall?",
+    "What is the path of a thrown ball?",
+    "Why use a dialogue?",
+    "How did Galileo write this under house arrest?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you encourage curiosity in kids?",
+    "What science questions do you still have?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Drop two objects and time them."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Two New Sciences (editions)",
+   "url": "https://openlibrary.org/works/OL15231447W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Two New Sciences (facts)",
+   "url": "https://www.wikidata.org/wiki/Q575461",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Two new sciences, including centers of gravity & force of percussion /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015072631263",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

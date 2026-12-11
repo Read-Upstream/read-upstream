@@ -1,0 +1,85 @@
+{
+ "slug": "the-true-story-of-the-three-little-pigs",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jon Scieszka's picture book, illustrated by Lane Smith, lets Alexander T. Wolf tell his side of the story. He says he was framed: he only went to borrow a cup of sugar for his granny's birthday cake, and his bad cold made him sneeze the houses down.",
+ "whyNow": "It is a very funny book that teaches kids about point of view.",
+ "setting": {
+  "place": "The pigs' neighborhood",
+  "time": "Published 1989"
+ },
+ "themes": [
+  "Point of view",
+  "Truth",
+  "Humor",
+  "Fairy tales"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read the original first, then this one.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Do you believe the wolf?",
+    "Which version is true?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the wolf say he was framed?",
+    "How do the newspapers change the story?",
+    "What's funny about his excuses?",
+    "Who tells the truth?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you told your side of a story?",
+    "How do you help kids see other points of view?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Retell a fairy tale from the villain's side."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The True Story of the Three Little Pigs (editions)",
+   "url": "https://openlibrary.org/works/OL39550W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The True Story of the Three Little Pigs (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7770540",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The true story of the three little pigs /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015003184208",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

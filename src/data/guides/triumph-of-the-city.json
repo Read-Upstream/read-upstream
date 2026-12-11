@@ -1,0 +1,80 @@
+{
+ "slug": "triumph-of-the-city",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Edward Glaeser, a Harvard economist, argues that cities are humanity's greatest invention, making people richer, smarter, greener and happier. He looks at cities from Bangalore to Detroit and says bad policies, like limits on building, keep cities from thriving.",
+ "whyNow": "It is a lively, data-rich defense of city life. A club can talk about where and how we live.",
+ "setting": {
+  "place": "Cities around the world",
+  "time": "Published 2011"
+ },
+ "themes": [
+  "Cities",
+  "Economics",
+  "Innovation",
+  "Housing",
+  "Environment"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Good for a teen interested in cities or economics.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Are you a city person or a country person?",
+    "What surprised you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why are cities greener than suburbs?",
+    "Why did Detroit decline?",
+    "How do building limits hurt cities?",
+    "What makes cities innovative?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where do you want your kids to grow up?",
+    "What does your town do well?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Map what's within a ten-minute walk of home."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Triumph of the City (editions)",
+   "url": "https://openlibrary.org/works/OL19873317W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Triumph of the City (facts)",
+   "url": "https://www.wikidata.org/wiki/Q120142613",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "the-twits",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Roald Dahl's short book follows Mr. and Mrs. Twit, a horrible old couple who play nasty tricks on each other, trap birds for pie and keep a family of monkeys, the Muggle-Wumps, training them to stand upside down. The monkeys and the Roly-Poly Bird plan a revenge.",
+ "whyNow": "It is a gleefully disgusting, very funny story. A family can laugh and talk about kindness.",
+ "setting": {
+  "place": "The Twits' house",
+  "time": "Published 1980"
+ },
+ "themes": [
+  "Kindness",
+  "Revenge",
+  "Ugliness",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Alone from 7; aloud from 5",
+  "short": "5 and up",
+  "mode": "Read it aloud and enjoy the gross parts.",
+  "notes": [
+   "Cruelty to animals and tricks played in anger."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which trick was the funniest?",
+    "What did you think of the ending?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Dahl say ugly thoughts make you ugly?",
+    "How do the monkeys get revenge?",
+    "Are the Twits ever kind?",
+    "What is the Shrinks?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What makes someone beautiful?",
+    "How do you teach kids kindness?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw Mr. Twit's beard."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Twits (editions)",
+   "url": "https://openlibrary.org/works/OL45884W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Twits (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1217792",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

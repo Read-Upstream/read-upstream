@@ -1,0 +1,86 @@
+{
+ "slug": "twenty-thousand-leagues-under-the-sea",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jules Verne's novel follows Professor Aronnax, his servant Conseil and the harpooner Ned Land, who are captured by the mysterious Captain Nemo aboard his submarine, the Nautilus. They travel the oceans, seeing underwater forests, a sunken Atlantis, the South Pole and a giant squid.",
+ "whyNow": "It is a thrilling science adventure and a portrait of an unforgettable, angry genius.",
+ "setting": {
+  "place": "The oceans of the world",
+  "time": "1866 to 1868; published 1870"
+ },
+ "themes": [
+  "Adventure",
+  "Science",
+  "Freedom",
+  "Revenge",
+  "The sea"
+ ],
+ "kids": {
+  "ages": "Alone from 11; aloud from 9",
+  "short": "9 and up",
+  "mode": "Read it aloud; a good abridged edition helps younger kids.",
+  "notes": [
+   "Battles and deaths at sea."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which undersea wonder would you visit?",
+    "What did you think of Nemo?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why has Nemo left the land?",
+    "Why does Ned want to escape?",
+    "What does the Nautilus show about science?",
+    "Is Nemo a hero or a villain?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What frontier would you explore?",
+    "How do you encourage kids' sense of wonder?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Design your own submarine."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Twenty Thousand Leagues Under the Sea (editions)",
+   "url": "https://openlibrary.org/works/OL1099280W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Twenty Thousand Leagues Under the Sea (facts)",
+   "url": "https://www.wikidata.org/wiki/Q183565",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Vingt mille lieues sous les mers, ebook #54873",
+   "url": "https://www.gutenberg.org/ebooks/54873",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

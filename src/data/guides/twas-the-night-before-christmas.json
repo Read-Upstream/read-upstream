@@ -1,0 +1,80 @@
+{
+ "slug": "twas-the-night-before-christmas",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Clement Clarke Moore's poem, first published in 1823 as 'A Visit from St. Nicholas', tells of a father awakened on Christmas Eve who sees St. Nicholas arrive in a sleigh pulled by eight reindeer. 'Twas the night before Christmas, when all through the house, / Not a creature was stirring, not even a mouse.'",
+ "whyNow": "It shaped how Americans picture Santa Claus. A family can read it aloud every Christmas Eve.",
+ "setting": {
+  "place": "A family home on Christmas Eve",
+  "time": "Published 1823"
+ },
+ "themes": [
+  "Christmas",
+  "Wonder",
+  "Family",
+  "Tradition"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Make it a Christmas Eve tradition.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Can you name all eight reindeer?",
+    "What was your favorite line?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does the poem picture St. Nicholas?",
+    "What does the father see?",
+    "How did the poem shape Christmas?",
+    "Why is it fun to read aloud?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What Christmas traditions did you grow up with?",
+    "How do you keep wonder alive?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn the first verse by heart."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "‘Twas the Night Before Christmas (editions)",
+   "url": "https://openlibrary.org/works/OL20262024W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Twas the Night before Christmas: A Visit from St. Nicholas, ebook #17135",
+   "url": "https://www.gutenberg.org/ebooks/17135",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

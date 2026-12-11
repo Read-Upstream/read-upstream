@@ -1,0 +1,85 @@
+{
+ "slug": "two-essays-on-analytical-psychology",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Carl Jung's two essays, 'On the Psychology of the Unconscious' and 'The Relations between the Ego and the Unconscious', set out his break from Freud. He describes the personal and collective unconscious, archetypes, the persona, and the process of individuation toward wholeness.",
+ "whyNow": "It is the clearest introduction to Jung's own ideas. A club can talk about the inner life and growth.",
+ "setting": {
+  "place": "Zurich, Switzerland",
+  "time": "Published 1917 and 1928; collected in English 1953"
+ },
+ "themes": [
+  "The unconscious",
+  "Archetypes",
+  "Growth",
+  "Psychology"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Better for adults; it is dense.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which idea struck you most?",
+    "Do you recognize your own persona?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Jung differ from Freud?",
+    "What is the collective unconscious?",
+    "What is individuation?",
+    "What are the anima and animus?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What mask do you wear at work?",
+    "What dreams have stayed with you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Keep a dream journal for a week."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Two Essays on Analytical Psychology (editions)",
+   "url": "https://openlibrary.org/works/OL28595508W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Two Essays on Analytical Psychology (facts)",
+   "url": "https://www.wikidata.org/wiki/Q17038523",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Two essays on analytical psychology.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.c029240630",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
