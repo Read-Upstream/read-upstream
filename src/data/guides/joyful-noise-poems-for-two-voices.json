@@ -1,0 +1,82 @@
+{
+ "slug": "joyful-noise-poems-for-two-voices",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Paul Fleischman's poems about insects, such as grasshoppers, fireflies, water striders and honeybees, are written in two columns to be read aloud by two people, sometimes alone and sometimes together.",
+ "whyNow": "It is a Newbery winner and a joy to perform aloud.",
+ "setting": {
+  "place": "The insect world",
+  "time": "Published 1988"
+ },
+ "themes": [
+  "Nature",
+  "Poetry",
+  "Sound",
+  "Cooperation"
+ ],
+ "kids": {
+  "ages": "Aloud from 7",
+  "short": "7 and up",
+  "mode": "Read them aloud as a pair.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which insect poem was best?",
+    "How did two voices feel?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do the two voices work?",
+    "What do the honeybees disagree about?",
+    "What sounds do the poems make?",
+    "Why insects?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you share poetry at home?",
+    "Which insects fascinate you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write your own two-voice poem."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Joyful Noise: Poems for Two Voices (editions)",
+   "url": "https://openlibrary.org/works/OL13693W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Joyful Noise: Poems for Two Voices (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6297713",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1989"
+ ]
+}

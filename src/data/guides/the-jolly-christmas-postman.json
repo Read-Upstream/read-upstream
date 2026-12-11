@@ -1,0 +1,77 @@
+{
+ "slug": "the-jolly-christmas-postman",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Janet and Allan Ahlberg's picture book follows the Jolly Postman on his Christmas Eve rounds, delivering cards, games and puzzles to fairy-tale characters, such as Red Riding Hood and Humpty Dumpty. Real envelopes hold the mail.",
+ "whyNow": "It is a delightful interactive holiday book.",
+ "setting": {
+  "place": "Fairy-tale land",
+  "time": "Published 1991"
+ },
+ "themes": [
+  "Christmas",
+  "Fairy tales",
+  "Letters",
+  "Fun"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read it together and open each envelope.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which letter was best?",
+    "Who would you write to?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who gets mail?",
+    "What games are inside?",
+    "Where does the postman end up?",
+    "Why do we send letters?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What Christmas traditions do you love?",
+    "Who would you write a card to?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a letter to a fairy-tale character."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Jolly Christmas Postman (editions)",
+   "url": "https://openlibrary.org/works/OL807851W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Kate Greenaway Medal, 1991"
+ ]
+}

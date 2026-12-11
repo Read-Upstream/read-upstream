@@ -1,0 +1,85 @@
+{
+ "slug": "journey-to-the-end-of-the-night",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Louis-Ferdinand Céline's novel follows Ferdinand Bardamu, who enlists in the First World War on a whim and then drifts through colonial Africa, Detroit's Ford factories and the Paris slums as a doctor, all narrated in furious, slangy, bitter prose. Céline later wrote vicious antisemitic pamphlets.",
+ "whyNow": "It is a ferocious, influential novel about war and despair.",
+ "setting": {
+  "place": "France, Africa and America",
+  "time": "1914 to the 1920s; published 1932"
+ },
+ "themes": [
+  "War",
+  "Despair",
+  "Poverty",
+  "Cynicism"
+ ],
+ "kids": {
+  "ages": "Not for kids",
+  "short": "Adults",
+  "mode": "Adults only.",
+  "notes": [
+   "Violence, cruelty, sexual content and bleak despair."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did Bardamu's voice grip you?",
+    "Is the book hopeless?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the war teach him?",
+    "How is colonial Africa shown?",
+    "What does Detroit mean?",
+    "Who is Robinson?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you separate art from a hateful author?",
+    "How does war change people?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about the author's later life."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Journey to the End of the Night (editions)",
+   "url": "https://openlibrary.org/works/OL1287903W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Journey to the End of the Night (facts)",
+   "url": "https://www.wikidata.org/wiki/Q774233",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Journey to the end of the night.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015004926724",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

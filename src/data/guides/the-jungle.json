@@ -1,0 +1,85 @@
+{
+ "slug": "the-jungle",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Upton Sinclair's novel follows Jurgis Rudkus, a Lithuanian immigrant who comes to Chicago's stockyards with his family and is ground down by brutal work, crooked landlords, injury, disease and death. The book's descriptions of filthy meatpacking helped lead to the Pure Food and Drug Act of 1906.",
+ "whyNow": "It is a powerful muckraking novel that changed American law.",
+ "setting": {
+  "place": "Packingtown, Chicago",
+  "time": "The early 1900s; published 1906"
+ },
+ "themes": [
+  "Labor",
+  "Immigration",
+  "Poverty",
+  "Justice"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with your teen.",
+  "notes": [
+   "Graphic suffering, death, sexual exploitation and violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which scene shocked you most?",
+    "Is the ending convincing?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the family come to America?",
+    "What happens to Ona?",
+    "How does Jurgis survive?",
+    "Why socialism at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What work did your ancestors do?",
+    "How do you think about workers' rights?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about the Pure Food and Drug Act."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Jungle (editions)",
+   "url": "https://openlibrary.org/works/OL114967W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Jungle (facts)",
+   "url": "https://www.wikidata.org/wiki/Q260205",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Jungle, ebook #140",
+   "url": "https://www.gutenberg.org/ebooks/140",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

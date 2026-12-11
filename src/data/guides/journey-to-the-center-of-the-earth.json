@@ -1,0 +1,85 @@
+{
+ "slug": "journey-to-the-center-of-the-earth",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jules Verne's adventure follows German professor Otto Lidenbrock, his nephew Axel and their Icelandic guide Hans, who climb into a volcano in Iceland following an old coded message. Deep underground they find a vast sea, prehistoric creatures and giant mushrooms.",
+ "whyNow": "It is a classic science adventure.",
+ "setting": {
+  "place": "Iceland and underground",
+  "time": "1863; published 1864"
+ },
+ "themes": [
+  "Adventure",
+  "Science",
+  "Courage",
+  "Discovery"
+ ],
+ "kids": {
+  "ages": "Alone from 10; aloud from 8",
+  "short": "8 and up",
+  "mode": "Read it aloud together.",
+  "notes": [
+   "Peril."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was the most amazing discovery?",
+    "Would you go?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do they decode the message?",
+    "What does Axel fear?",
+    "What do they find underground?",
+    "How do they get out?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you explore?",
+    "How do you encourage curiosity?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about the Earth's real layers."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Journey to the Center of the Earth (editions)",
+   "url": "https://openlibrary.org/works/OL1099513W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Journey to the Center of the Earth (facts)",
+   "url": "https://www.wikidata.org/wiki/Q219457",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A Journey to the Centre of the Earth, ebook #18857",
+   "url": "https://www.gutenberg.org/ebooks/18857",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

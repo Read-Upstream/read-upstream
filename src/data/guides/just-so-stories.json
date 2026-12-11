@@ -1,0 +1,80 @@
+{
+ "slug": "just-so-stories",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Rudyard Kipling's playful 'how' stories, first told to his daughter, explain how the camel got his hump, how the leopard got his spots, how the elephant got his trunk and how the alphabet was made, in rhythmic, funny language.",
+ "whyNow": "They are delightful read-aloud tales that play with words.",
+ "setting": {
+  "place": "Africa, India, Australia and the ancient world",
+  "time": "Published 1902"
+ },
+ "themes": [
+  "Origins",
+  "Humor",
+  "Curiosity",
+  "Language"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read one story aloud a night.",
+  "notes": [
+   "A few dated racial terms in some editions."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which story was funniest?",
+    "Which animal would you explain?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is the Elephant's Child spanked?",
+    "How does the camel get his hump?",
+    "Why does the cat walk by himself?",
+    "What makes the language fun?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which stories did you hear as a child?",
+    "How do you nurture curiosity?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write your own 'just so' story."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Just So Stories (editions)",
+   "url": "https://openlibrary.org/works/OL19899W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Just so stories, ebook #2781",
+   "url": "https://www.gutenberg.org/ebooks/2781",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

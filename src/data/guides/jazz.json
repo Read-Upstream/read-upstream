@@ -1,0 +1,85 @@
+{
+ "slug": "jazz",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Walter Dean Myers's poems, illustrated by his son Christopher Myers, celebrate jazz in New Orleans and beyond, from the ragtime piano to the blues, the drums and the trumpet. A glossary and timeline give some history.",
+ "whyNow": "It is a lively picture book of poems about music.",
+ "setting": {
+  "place": "New Orleans and America",
+  "time": "Published 2006"
+ },
+ "themes": [
+  "Music",
+  "Joy",
+  "History",
+  "Rhythm"
+ ],
+ "kids": {
+  "ages": "Aloud from 5",
+  "short": "5 and up",
+  "mode": "Read it aloud while playing jazz.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which poem had the best rhythm?",
+    "What instrument would you play?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do the poems sound like music?",
+    "What did you learn from the timeline?",
+    "How do the pictures move?",
+    "Why New Orleans?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What music did you grow up with?",
+    "How do you share music with kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Listen to Louis Armstrong together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Jazz (editions)",
+   "url": "https://openlibrary.org/works/OL21227508W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Jazz (facts)",
+   "url": "https://www.wikidata.org/wiki/Q65119524",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Jazz /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015067670466",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

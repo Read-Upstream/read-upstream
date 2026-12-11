@@ -1,0 +1,85 @@
+{
+ "slug": "the-joy-luck-club",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Amy Tan's novel tells the stories of four Chinese immigrant mothers in San Francisco, who play mah-jongg together, and their four American-born daughters. When Jing-mei's mother dies, she takes her seat at the table and learns of sisters left behind in China.",
+ "whyNow": "It is a beloved novel about mothers, daughters and two cultures.",
+ "setting": {
+  "place": "San Francisco and China",
+  "time": "The 1940s to 1980s; published 1989"
+ },
+ "themes": [
+  "Mothers and daughters",
+  "Immigration",
+  "Identity",
+  "Sacrifice"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read it with your teen.",
+  "notes": [
+   "Infant loss, a suicide and abuse."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which mother's story moved you?",
+    "Did the daughters understand their mothers?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Jing-mei feel she fails?",
+    "What does Lindo's marriage story teach?",
+    "What happened to Suyuan's babies?",
+    "What does the swan feather mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did your mother want for you?",
+    "How do cultures clash in families?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Play mah-jongg together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Joy Luck Club (editions)",
+   "url": "https://openlibrary.org/works/OL1843723W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Joy Luck Club (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1857708",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Joy Luck Club /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015038928415",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "joan-of-arc",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mark Twain's historical novel, which he considered his best book, is narrated by Joan's fictional childhood friend and page, Louis de Conte. It follows Joan from her village visions to her leading the French army at Orléans, her capture and her trial and execution in 1431.",
+ "whyNow": "It is Twain's passionate, reverent tribute to Joan.",
+ "setting": {
+  "place": "France",
+  "time": "1412 to 1431; published 1896"
+ },
+ "themes": [
+  "Faith",
+  "Courage",
+  "Leadership",
+  "Injustice"
+ ],
+ "kids": {
+  "ages": "Alone from 12",
+  "short": "12 and up",
+  "mode": "Read it with your teen.",
+  "notes": [
+   "Battles and Joan's burning at the stake."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did Twain love Joan?",
+    "How did Joan defend herself?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are Joan's voices?",
+    "How does she win the army's trust?",
+    "How is the trial unfair?",
+    "Why did Twain write it so differently?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who do you admire for their courage?",
+    "How do you talk about faith and conviction?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the real trial transcripts."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Joan of Arc (editions)",
+   "url": "https://openlibrary.org/works/OL30076528W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

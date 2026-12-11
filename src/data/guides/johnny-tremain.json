@@ -1,0 +1,88 @@
+{
+ "slug": "johnny-tremain",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Esther Forbes's novel follows Johnny Tremain, a proud, talented apprentice silversmith in Boston in 1773. After his hand is badly burned, he becomes a messenger for the Sons of Liberty, joins the Boston Tea Party and is caught up in the start of the American Revolution.",
+ "whyNow": "It is a Newbery classic about pride, courage and the Revolution.",
+ "setting": {
+  "place": "Boston",
+  "time": "1773 to 1775; published 1943"
+ },
+ "themes": [
+  "Pride",
+  "Courage",
+  "Freedom",
+  "Growing up"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it together.",
+  "notes": [
+   "A serious burn injury and war deaths."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did the injury change Johnny?",
+    "What did Rab mean to him?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Johnny so proud?",
+    "What does Otis say men fight for?",
+    "What happens at Lexington?",
+    "How does Johnny grow up?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How did you handle a setback?",
+    "What freedoms matter to you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Walk Boston's Freedom Trail or map it."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Johnny Tremain (editions)",
+   "url": "https://openlibrary.org/works/OL2291764W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Johnny Tremain (facts)",
+   "url": "https://www.wikidata.org/wiki/Q16850701",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Johnny Tremain.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.b3687690",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1944"
+ ]
+}
