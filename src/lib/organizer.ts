@@ -2,7 +2,7 @@ import "server-only";
 import { authorizeOrganizer, organizerViewFor, rawChapter, type OrganizerView } from "./db";
 import { detailsFor, headCount, rsvpsFor } from "./meetings";
 import { todayISO } from "./dates";
-import { weeklyPicks, mixReport, type Pick, type MixReport } from "./switchups";
+import { mixReport, type MixReport } from "./switchups";
 import { signupsFor, type Signup } from "./signups";
 import { currentPerson, membersOf, openProposals, roleIn, type Member, type Proposal } from "./members";
 
@@ -12,8 +12,6 @@ export type OrganizerData = OrganizerView & {
   /** The signed-in person, if any. */
   me: { id: string; name: string } | null;
   /** The next meeting at a glance: head count and what's still missing. */
-  /** This week's switch-up picks (listed clubs with a mix set). */
-  picks: Pick[];
   report: MixReport;
   /** Emails left on the club page (open sign-up). */
   signups: Signup[];
@@ -49,7 +47,6 @@ export async function withExtras(v: OrganizerView): Promise<OrganizerData> {
     ].filter(Boolean) as string[];
     next = { number: m.number, yes: count.yes, people: count.people, maybe: count.maybe, host, missing };
   }
-  const picks = v.mix && v.listed ? weeklyPicks(v.chapter, v.mix) : [];
   const { window, counts, unknown } = mixReport(v.chapter);
-  return { ...v, members, proposals, me: me ? { id: me.id, name: me.name } : null, next, picks, report: { window, counts, unknown }, signups };
+  return { ...v, members, proposals, me: me ? { id: me.id, name: me.name } : null, next, report: { window, counts, unknown }, signups };
 }

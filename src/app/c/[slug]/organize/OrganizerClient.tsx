@@ -20,7 +20,6 @@ import {
   setBookPicking,
   setMix,
   setProposalCap,
-  proposePick,
   type DetailsInput,
 } from "@/app/club-actions";
 import { InvitePanel, ProposalList } from "../MemberArea";
@@ -1584,7 +1583,7 @@ function BringMembersStep({ auth, view }: { auth: Auth; view: OrganizerView }) {
 }
 
 // ---------------------------------------------------------------------------
-// Reading mix and this week's switch-up picks.
+// Reading mix and the switch-up picks.
 // ---------------------------------------------------------------------------
 
 function MixSection({ auth, view, setView }: { auth: Auth; view: OrganizerView; setView: (v: OrganizerView) => void }) {
@@ -1636,7 +1635,7 @@ function MixSection({ auth, view, setView }: { auth: Auth; view: OrganizerView; 
       </div>
       <p className="mt-1 text-fg-muted">
         Choose the kinds of books your club wants and the share of each over time. Pick a whole type, or open it and pick
-        the same category tags the rest of the site uses. Every Monday members get up to 20 picks for whatever you&rsquo;ve read least of.
+        the same category tags the rest of the site uses. After each meeting members get up to 20 new picks for whatever you&rsquo;ve read least of.
       </p>
 
       <div className="card mt-4 p-5">
@@ -1704,39 +1703,7 @@ function MixSection({ auth, view, setView }: { auth: Auth; view: OrganizerView; 
       </div>
 
       {view.mix && !view.listed && (
-        <p className="card mt-4 p-5">Weekly picks are for clubs listed on What clubs are reading. Turn listing on under Details to get them.</p>
-      )}
-      {view.picks.length > 0 && (
-        <div className="card mt-4 p-5">
-          <h3 className="text-subheading">This week&rsquo;s picks</h3>
-          {act.error && !editing && <p role="alert" className="mt-2 font-semibold">{act.error}</p>}
-          <ul className="mt-3 divide-y divide-line">
-            {view.picks.map((p) => (
-              <li key={p.id} className="flex flex-wrap items-center gap-x-3 gap-y-1 py-3">
-                <span className="min-w-0 flex-1">
-                  <span className="serif block text-lg leading-tight">{p.title}</span>
-                  <span className="block text-sm text-fg-muted">
-                    {p.author}
-                    {p.year ? `, ${p.year}` : ""}
-                  </span>
-                  <span className="block text-xs text-fg-muted">{p.reason}</span>
-                </span>
-                {view.proposals.some((x) => x.title === p.title) ? (
-                  <span className="text-sm text-fg-muted">Proposed</span>
-                ) : (
-                  <button
-                    type="button"
-                    disabled={act.pending}
-                    onClick={() => act.run(() => proposePick(auth, p.title, p.author))}
-                    className="btn-secondary btn-sm"
-                  >
-                    Propose
-                  </button>
-                )}
-              </li>
-            ))}
-          </ul>
-        </div>
+        <p className="card mt-4 p-5">Switch-up picks show on the club page for clubs listed on What clubs are reading. Turn listing on under Details to get them.</p>
       )}
     </section>
   );

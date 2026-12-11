@@ -4,7 +4,7 @@ import { getChapter } from "@/lib/db";
 import { appConfig, getConnection, isScope, SCOPES, syncUpcoming, TOPICS } from "@/lib/connections";
 import { grantsOf } from "@/lib/api";
 import { INTEGRATED_APPS } from "@/lib/site";
-import { PatrolFamilyMark } from "@/components/PatrolFamilyMark";
+import { PatrolFamilyLogo } from "@/components/PatrolFamilyLogo";
 import { AppDisconnect, ClubSwitch, DisconnectButton, HistoryAsk, TopicSwitch } from "./ConnectionControls";
 
 const ERRORS: Record<string, string> = {
@@ -39,14 +39,12 @@ export async function ConnectedApps({ personId, error }: { personId: string; err
           const conn = live ? linked : null;
           return (
             <li key={x.id} className="card p-5">
-              <div className="flex items-center gap-3">
-                <PatrolFamilyMark size={36} className="shrink-0 text-fg" />
-                <div className="min-w-0">
-                  <a href={x.url} target="_blank" rel="noopener noreferrer" className="serif block text-subheading leading-tight text-fg no-underline hover:underline">
-                    {x.name}
-                  </a>
-                  <p className="text-sm text-fg-muted">{x.blurb}</p>
-                </div>
+              <div>
+                {/* The logo carries the name: chevrons and the PATROL FAMILY wordmark. */}
+                <a href={x.url} target="_blank" rel="noopener noreferrer" aria-label={x.name} className="inline-block text-fg">
+                  <PatrolFamilyLogo height={24} />
+                </a>
+                <p className="mt-2 text-sm text-fg-muted">{x.blurb}</p>
               </div>
 
               {conn ? (

@@ -6,7 +6,7 @@
     "dev": "next dev",
     "build": "node scripts/migrate.mjs && next build",
     "start": "next start",
-    "lint": "eslint && node scripts/build_tokens.mjs --check && node scripts/check_tokens.mjs",
+    "lint": "eslint && node scripts/build_tokens.mjs --check && node scripts/check_tokens.mjs && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check_age_fit.mjs && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check_rating_merge.mjs",
     "tokens": "node scripts/build_tokens.mjs"
   },
   "dependencies": {
