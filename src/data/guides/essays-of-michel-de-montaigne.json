@@ -1,0 +1,68 @@
+{
+ "slug": "essays-of-michel-de-montaigne",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Michel de Montaigne, a French nobleman who retired to his tower library in 1571, invented the essay as a form for exploring himself. He writes on friendship, death, cannibals, education, experience and his own changing mind, always asking, 'What do I know?'",
+ "whyNow": "It is one of the great, endlessly companionable books.",
+ "setting": {
+  "place": "Montaigne's tower, Bordeaux, France",
+  "time": "Published 1580 to 1595"
+ },
+ "themes": [
+  "Self-knowledge",
+  "Doubt",
+  "Friendship",
+  "Death"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read short essays together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which essay felt modern?",
+    "What did you learn about Montaigne?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does 'essay' mean?",
+    "Why does he write about himself?",
+    "What does he say about cannibals?",
+    "What did La Boétie mean to him?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you know for sure?",
+    "Which friend shaped you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a one-page essay about yourself."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

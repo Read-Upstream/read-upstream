@@ -1,0 +1,74 @@
+{
+ "slug": "existence-a-new-dimension-in-psychiatry-and-psychology",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Rollo May, Ernest Angel and Henri Ellenberger's collection introduced European existential psychiatry to American readers. It includes essays by Ludwig Binswanger and others, with May's introduction on how anxiety, freedom and the meaning of existence shape psychological life.",
+ "whyNow": "It is a founding text of existential psychotherapy.",
+ "setting": {
+  "place": "European and American psychiatry",
+  "time": "Published 1958"
+ },
+ "themes": [
+  "Existence",
+  "Anxiety",
+  "Freedom",
+  "Psychology"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Case discussions of severe mental illness, including a suicide."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What does 'existence' add to psychology?",
+    "Which essay struck you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is Dasein?",
+    "How does May describe anxiety?",
+    "What is the case of Ellen West?",
+    "How does this differ from Freud?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you face anxiety?",
+    "What gives your life meaning?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read May's introductory essays together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Existence: A new dimension in psychiatry and psychology (editions)",
+   "url": "https://openlibrary.org/works/OL20548627W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

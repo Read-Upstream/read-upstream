@@ -1,0 +1,79 @@
+{
+ "slug": "everyone-poops",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Taro Gomi's frank, funny picture book shows that every animal poops, from elephants to fish to people, and that poop comes in all shapes and sizes.",
+ "whyNow": "It is a classic potty-training book.",
+ "setting": {
+  "place": "Animals and people",
+  "time": "Published 1977 in Japan; English 1993"
+ },
+ "themes": [
+  "Bodies",
+  "Potty training",
+  "Animals",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Aloud from 1",
+  "short": "1 and up",
+  "mode": "Read it during potty training.",
+  "notes": [
+   "Pictures of poop."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which animal's poop was funniest?",
+    "Why does everyone poop?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do different animals poop?",
+    "Where do they poop?",
+    "Why is it normal?",
+    "What happens after we eat?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about bodies?",
+    "How did potty training go in your family?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read it at potty time."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Everyone Poops (editions)",
+   "url": "https://openlibrary.org/works/OL2921083W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Everyone Poops (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5417899",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

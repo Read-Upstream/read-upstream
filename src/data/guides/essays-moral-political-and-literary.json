@@ -1,0 +1,80 @@
+{
+ "slug": "essays-moral-political-and-literary",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "David Hume's essays, written for a general audience in the 1740s and after, cover politics, liberty of the press, the parties of Great Britain, taste, superstition and enthusiasm, commerce, money and the idea of a perfect commonwealth.",
+ "whyNow": "They show a great Enlightenment mind writing clearly for ordinary readers.",
+ "setting": {
+  "place": "Scotland and Britain",
+  "time": "Published 1741 to 1777"
+ },
+ "themes": [
+  "Politics",
+  "Taste",
+  "Commerce",
+  "Reason"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which essay is still relevant?",
+    "What is good taste?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Hume say about parties?",
+    "How does he view commerce?",
+    "What is the standard of taste?",
+    "What is his perfect commonwealth?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you judge good art?",
+    "How do you talk politics calmly?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read 'Of the Standard of Taste.'"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Essays Moral, Political, and Literary (editions)",
+   "url": "https://openlibrary.org/works/OL93563W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Essays, moral, political and literary.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106000043866",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

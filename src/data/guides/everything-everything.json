@@ -1,0 +1,79 @@
+{
+ "slug": "everything-everything",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Nicola Yoon's novel follows Madeline Whittier, an eighteen-year-old who has never left her house because she has a rare immune disorder. When Olly moves in next door, they start messaging, and Madeline begins to wonder whether a life without risk is really living.",
+ "whyNow": "It is a sweet, twisty romance about risk and freedom.",
+ "setting": {
+  "place": "Madeline's sealed house and Hawaii",
+  "time": "Published 2015"
+ },
+ "themes": [
+  "Love",
+  "Risk",
+  "Freedom",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Fine for teens.",
+  "notes": [
+   "A parent's deception and some sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was the twist believable?",
+    "Was Madeline right to leave?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why can't Madeline go out?",
+    "How does Olly change her?",
+    "What happens in Hawaii?",
+    "What did her mother do?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you balance safety and freedom?",
+    "When is love controlling?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make a 'life is a gift' list."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Everything, Everything (editions)",
+   "url": "https://openlibrary.org/works/OL17843967W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Everything, Everything (facts)",
+   "url": "https://www.wikidata.org/wiki/Q25212851",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "empty-planet",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Darrell Bricker and John Ibbitson argue that the world's population will peak and begin to decline much sooner than the United Nations predicts, because women in cities everywhere are choosing to have fewer children. They explore what shrinking populations will mean.",
+ "whyNow": "It is a provocative look at falling birthrates.",
+ "setting": {
+  "place": "The world",
+  "time": "Published 2019"
+ },
+ "themes": [
+  "Population",
+  "Family",
+  "Economics",
+  "Change"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read with older teens.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did the argument surprise you?",
+    "Is decline good or bad?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why are birthrates falling?",
+    "What happens to aging societies?",
+    "What does immigration do?",
+    "How might the UN be wrong?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How did your family decide its size?",
+    "What will a smaller world be like?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up your country's birthrate."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Empty Planet (editions)",
+   "url": "https://openlibrary.org/works/OL20162830W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "the-emperor-of-all-maladies",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Siddhartha Mukherjee, an oncologist, tells the 'biography' of cancer, from ancient Egyptian descriptions through the first chemotherapy and radical surgeries to the discoveries of oncogenes and targeted drugs, mixing history with his patients' stories.",
+ "whyNow": "It is a Pulitzer-winning, deeply humane history of cancer.",
+ "setting": {
+  "place": "Hospitals and labs across history",
+  "time": "Ancient times to 2010; published 2010"
+ },
+ "themes": [
+  "Medicine",
+  "Science",
+  "Illness",
+  "Hope"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read with older teens.",
+  "notes": [
+   "Illness and death, including children."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you?",
+    "Will cancer be cured?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who was Sidney Farber?",
+    "Why did radical mastectomy last so long?",
+    "What did tobacco research reveal?",
+    "What is targeted therapy?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How has cancer touched your family?",
+    "How do you talk with kids about illness?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about a cancer survivor's story."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Emperor of All Maladies (editions)",
+   "url": "https://openlibrary.org/works/OL15686144W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Emperor of All Maladies (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4202130",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for General Nonfiction, 2011"
+ ]
+}
