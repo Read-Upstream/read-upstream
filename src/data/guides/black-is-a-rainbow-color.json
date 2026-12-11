@@ -1,0 +1,74 @@
+{
+ "slug": "black-is-a-rainbow-color",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Angela Joy's picture book, illustrated by Ekua Holmes, begins with a child noticing that black is not in the rainbow, then celebrates the many black things in life and Black culture, from braids and crows to soul food, poets and history.",
+ "whyNow": "It is a joyful celebration of Black identity.",
+ "setting": {
+  "place": "The United States",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Identity",
+  "Pride",
+  "Culture",
+  "Color"
+ ],
+ "kids": {
+  "ages": "Read aloud from 4",
+  "short": "4 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What black things do you love?",
+    "What is your color?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why isn't black in the rainbow?",
+    "Which pictures stood out?",
+    "What history does the book mention?",
+    "What does pride feel like?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you celebrate your family's culture?",
+    "What did you learn about history as a child?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make a collage of things in your favorite color."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Black Is a Rainbow Color (editions)",
+   "url": "https://openlibrary.org/works/OL20639677W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

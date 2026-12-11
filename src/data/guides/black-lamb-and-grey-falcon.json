@@ -1,0 +1,85 @@
+{
+ "slug": "black-lamb-and-grey-falcon",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Rebecca West's huge travel book records her journey through Yugoslavia with her husband in 1937. Mixing history, conversation, landscape and argument, she tries to understand the Balkans and warns of the coming war.",
+ "whyNow": "It is a monumental travel book about history and Europe on the brink.",
+ "setting": {
+  "place": "Yugoslavia",
+  "time": "1937; published 1941"
+ },
+ "themes": [
+  "History",
+  "Nationhood",
+  "Travel",
+  "War"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Violence in history."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did West love in Yugoslavia?",
+    "Was she fair?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the book start with Sarajevo?",
+    "Who is Constantine?",
+    "What is the black lamb?",
+    "How does she see the empires?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does history shape a people?",
+    "Which place would you write a book about?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look at a map of the former Yugoslavia."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Black Lamb and Grey Falcon (editions)",
+   "url": "https://openlibrary.org/works/OL7968314W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Black Lamb and Grey Falcon (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4921153",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Black lamb and grey falcon; a journey through Yugoslavia,",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106011905160",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

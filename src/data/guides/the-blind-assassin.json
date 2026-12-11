@@ -1,0 +1,82 @@
+{
+ "slug": "the-blind-assassin",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Margaret Atwood's novel is narrated by Iris Chase Griffen, an old woman in small-town Ontario, who looks back on the life of her sister Laura, dead in a car crash in 1945. Woven through her memoir is a novel within the novel, about a secret affair and a science fiction tale of a blind assassin.",
+ "whyNow": "It is a layered family saga about secrets, class and sisters.",
+ "setting": {
+  "place": "Port Ticonderoga and Toronto, Ontario",
+  "time": "The 1930s to the 1990s; published 2000"
+ },
+ "themes": [
+  "Sisters",
+  "Secrets",
+  "Power",
+  "Storytelling"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Sexual content, abuse and suicide."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who wrote the novel within the novel?",
+    "Did you see the twist coming?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Laura die?",
+    "What did Richard do?",
+    "What is the blind assassin story about?",
+    "Why does Iris tell all now?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What secrets do families keep?",
+    "How do sisters protect each other?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Discuss a family story told two different ways."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Blind Assassin (editions)",
+   "url": "https://openlibrary.org/works/OL675698W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Blind Assassin (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1198405",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Booker Prize, 2000"
+ ]
+}

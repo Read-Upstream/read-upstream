@@ -1,0 +1,74 @@
+{
+ "slug": "the-blackbird-girls",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Anne Blankman's novel begins on the morning of the Chernobyl nuclear disaster in 1986, when two Ukrainian girls who dislike each other, Valentina and Oksana, are sent away together to Leningrad. Their story is woven with that of Rifka, a Jewish girl in Kyiv during the Second World War.",
+ "whyNow": "It is a moving story of friendship, history and courage.",
+ "setting": {
+  "place": "Pripyat, Leningrad and Kyiv",
+  "time": "1986 and 1941; published 2020"
+ },
+ "themes": [
+  "Friendship",
+  "Prejudice",
+  "Courage",
+  "History"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read with a parent.",
+  "notes": [
+   "Nuclear disaster, antisemitism, domestic abuse and wartime peril."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How do Valentina and Oksana become friends?",
+    "How are the two stories linked?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What happened at Chernobyl?",
+    "Why does Oksana distrust Valentina?",
+    "Who is Rifka?",
+    "What do the blackbirds mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach kids to overcome prejudice?",
+    "What history touched your family?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up the history of Chernobyl together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Blackbird Girls (editions)",
+   "url": "https://openlibrary.org/works/OL20660040W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

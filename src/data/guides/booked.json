@@ -1,0 +1,74 @@
+{
+ "slug": "booked",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Kwame Alexander's novel in verse follows Nick Hall, a twelve-year-old soccer star with a word-obsessed linguist father. As his parents' marriage falls apart, Nick faces bullies, a crush and his own anger, helped by a librarian rapper named Mac.",
+ "whyNow": "It is a fast, funny verse novel that gets reluctant readers hooked.",
+ "setting": {
+  "place": "A US suburb",
+  "time": "Published 2016"
+ },
+ "themes": [
+  "Family",
+  "Soccer",
+  "Words",
+  "Friendship"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Parents separating and bullying."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which poem was your favorite?",
+    "How does Nick feel about words?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Nick angry?",
+    "What does Coby do for him?",
+    "What does Mac teach?",
+    "How does soccer help?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids through family change?",
+    "What did you love at twelve?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a poem about your favorite sport."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Booked (editions)",
+   "url": "https://openlibrary.org/works/OL17571929W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

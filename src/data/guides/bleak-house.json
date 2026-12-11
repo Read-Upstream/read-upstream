@@ -1,0 +1,85 @@
+{
+ "slug": "bleak-house",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Charles Dickens's great novel centers on Jarndyce and Jarndyce, a lawsuit over an inheritance that has dragged through England's Court of Chancery for generations. Around it he weaves the story of Esther Summerson, Lady Dedlock's secret and a detective's hunt through foggy London.",
+ "whyNow": "It is one of Dickens's greatest novels, a satire of the law and a mystery.",
+ "setting": {
+  "place": "London and Lincolnshire",
+  "time": "The 1840s; published 1852 to 1853"
+ },
+ "themes": [
+  "Justice",
+  "Secrets",
+  "Family",
+  "Duty"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "Death and illness."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who is Esther's mother?",
+    "What does the fog mean?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the case never end?",
+    "What happens to Richard?",
+    "Who killed Tulkinghorn?",
+    "What is Mrs Jellyby's flaw?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When do institutions fail families?",
+    "How do you raise kind, dutiful kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Watch an adaptation and compare it to the book."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Bleak House (editions)",
+   "url": "https://openlibrary.org/works/OL14868510W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Bleak House (facts)",
+   "url": "https://www.wikidata.org/wiki/Q883305",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Bleak House, ebook #1023",
+   "url": "https://www.gutenberg.org/ebooks/1023",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

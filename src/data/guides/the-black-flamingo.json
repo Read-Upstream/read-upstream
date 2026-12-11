@@ -1,0 +1,77 @@
+{
+ "slug": "the-black-flamingo",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Dean Atta's novel in verse follows Michael, a mixed-race Greek Cypriot and Jamaican boy growing up gay in London. At university he joins a drag society and creates the Black Flamingo, a stage persona that lets him claim who he is.",
+ "whyNow": "It is an uplifting coming-of-age story about identity.",
+ "setting": {
+  "place": "London, England",
+  "time": "Published 2019"
+ },
+ "themes": [
+  "Identity",
+  "Family",
+  "Belonging",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read with older teens.",
+  "notes": [
+   "Homophobia, racism and some sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What does the Black Flamingo mean to Michael?",
+    "Which poem stood out?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Michael's mother support him?",
+    "Why does he search for his father?",
+    "What does drag give him?",
+    "What does it mean to be both?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help a teen who feels different?",
+    "When did you claim who you are?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a poem about your many identities."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Black Flamingo (editions)",
+   "url": "https://openlibrary.org/works/OL20805879W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Stonewall Book Award"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "the-boy-crisis",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Warren Farrell and John Gray argue that boys in America and other developed countries are falling behind in school, health and purpose. They point to the loss of involved fathers as a key cause and offer parents practical ideas for raising boys with direction.",
+ "whyNow": "It gives parents a provocative look at how boys are struggling.",
+ "setting": {
+  "place": "The developed world",
+  "time": "Published 2018"
+ },
+ "themes": [
+  "Boys",
+  "Fathers",
+  "Purpose",
+  "Parenting"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "18 and up",
+  "mode": "For parents.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Do you see a boy crisis?",
+    "What do boys need from fathers?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What evidence do the authors give?",
+    "Why do they stress fathers?",
+    "What is 'purpose void'?",
+    "Which advice is most useful?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help your sons find purpose?",
+    "What did your father give you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Plan a regular one-on-one outing with each child."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Boy Crisis (editions)",
+   "url": "https://openlibrary.org/works/OL17844217W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

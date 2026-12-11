@@ -1,0 +1,85 @@
+{
+ "slug": "black-boy",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Richard Wright's memoir tells of his boyhood and youth in the Jim Crow South, marked by hunger, violence, family strictness and racism. Through books he discovers a different world, and at last he leaves for Chicago, determined to become a writer.",
+ "whyNow": "It is a searing, essential American memoir.",
+ "setting": {
+  "place": "Mississippi, Arkansas, Tennessee and Chicago",
+  "time": "The 1910s to the 1930s; published 1945"
+ },
+ "themes": [
+  "Racism",
+  "Hunger",
+  "Books",
+  "Freedom"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read with older teens.",
+  "notes": [
+   "Racist violence, hunger and abuse."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did books give Richard?",
+    "Why did he have to leave?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did hunger shape him?",
+    "What did he learn about white people's rules?",
+    "How did he get library books?",
+    "Why the title?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do books open doors?",
+    "What did your family endure?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read a book Wright loved, such as one by H. L. Mencken."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Black Boy (editions)",
+   "url": "https://openlibrary.org/works/OL275946W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Black Boy (facts)",
+   "url": "https://www.wikidata.org/wiki/Q880125",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Black boy, a record of childhood and youth /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015066060453",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

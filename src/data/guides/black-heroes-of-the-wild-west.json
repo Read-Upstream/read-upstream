@@ -1,0 +1,74 @@
+{
+ "slug": "black-heroes-of-the-wild-west",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "James Otis Smith's graphic book tells three true stories of Black people in the American West: Mary Fields, known as Stagecoach Mary, who carried the mail in Montana; Bass Reeves, a famed deputy US marshal; and Bob Lemmons, a cowboy who could run with wild mustangs.",
+ "whyNow": "It brings forgotten Western heroes to life in comic form.",
+ "setting": {
+  "place": "The American West",
+  "time": "The 1800s; published 2020"
+ },
+ "themes": [
+  "Courage",
+  "History",
+  "Freedom",
+  "Grit"
+ ],
+ "kids": {
+  "ages": "Alone from 8",
+  "short": "8 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Some frontier violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which hero was your favorite?",
+    "Why were they forgotten?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Mary Fields earn respect?",
+    "What made Bass Reeves famous?",
+    "How did Bob Lemmons catch mustangs?",
+    "What did they face?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What heroes should more kids know?",
+    "How do you teach history fully?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw a comic about a local hero."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Black Heroes of the Wild West (editions)",
+   "url": "https://openlibrary.org/works/OL21896572W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

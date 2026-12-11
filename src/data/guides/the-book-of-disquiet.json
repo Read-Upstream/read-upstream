@@ -1,0 +1,85 @@
+{
+ "slug": "the-book-of-disquiet",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Fernando Pessoa's book is a collection of fragments written over many years by Bernardo Soares, an assistant bookkeeper in Lisbon and one of Pessoa's invented authors. In short entries he records dreams, boredom, city scenes and a deep inner restlessness.",
+ "whyNow": "It is a strange, beautiful masterpiece about the inner life.",
+ "setting": {
+  "place": "Lisbon, Portugal",
+  "time": "Written about 1913 to 1935; published 1982"
+ },
+ "themes": [
+  "Solitude",
+  "Dreams",
+  "Identity",
+  "Writing"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Deep melancholy."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which fragment moved you?",
+    "Who is Bernardo Soares?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are Pessoa's heteronyms?",
+    "Why does Soares prefer dreams?",
+    "How is Lisbon described?",
+    "Is there hope here?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When do you feel restless?",
+    "How do you find meaning in routine?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write one short fragment of your own day."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Book of Disquiet (editions)",
+   "url": "https://openlibrary.org/works/OL847061W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Book of Disquiet (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2632627",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The book of disquiet /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015001275040",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
