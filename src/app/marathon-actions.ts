@@ -37,7 +37,12 @@ async function ipHash() {
 
 export type EventFormState = { status: "idle" | "error"; message: string; field?: string } | { status: "ok"; slug: string; key: string };
 
-function parseEvent(form: FormData): { details: EventDetails; priv: EventPrivate } | { field: string; message: string } {
+/**
+ * `isNew`: the rules added on 10 Dec (who it's for, chaperones for an overnight, an email) apply to new invites. An
+ * invite made before them must still save when edited, or its organizer is stuck on a form that won't take
+ * their changes (Jordan, 10 Dec: "The changes I'm making ... are not saving").
+ */
+function parseEvent(form: FormData, isNew: boolean): { details: EventDetails; priv: EventPrivate } | { field: string; message: string } {
   const m = getMarathon(String(form.get("marathonId") ?? ""));
   if (!m) return { field: "marathonId", message: "Choose a book." };
   const preset = m.presets.find((p) => p.id === form.get("presetId")) ?? m.presets[0];
@@ -52,21 +57,22 @@ function parseEvent(form: FormData): { details: EventDetails; priv: EventPrivate
   const formsUrl = clean(form.get("formsUrl"), 300);
   const email = clean(form.get("email"), 254).toLowerCase();
   const replyBy = String(form.get("replyBy") ?? "");
-  const audienceKind = form.get("audience");
+  const rawAudience = form.get("audience");
+  const audienceKind = isAudience(rawAudience) ? rawAudience : undefined;
   const audienceNote = clean(form.get("audienceNote"), 120);
   const overnight = form.get("overnight") === "yes";
   const chaperones = lines(form.get("chaperones"), 12, 60);
 
   if (group.length < 2) return { field: "group", message: "Add your group's name, like “Maple Grove Youth Group”." };
   if (host.length < 1) return { field: "host", message: "Add the organizer's first name, so families know who to reply to." };
-  if (!isAudience(audienceKind)) return { field: "audience", message: "Choose who it's for." };
+  if (isNew && !audienceKind) return { field: "audience", message: "Choose who it's for." };
   if (dates.length === 0) return { field: "dates", message: "Add at least one date option." };
   if (clean(form.get("town"), 80).length < 2) return { field: "town", message: "Add the city and state." };
   if (formsUrl && !/^https:\/\/\S+$/.test(formsUrl)) return { field: "formsUrl", message: "The forms link should start with https://" };
-  if (overnight && chaperones.length === 0)
+  if (isNew && overnight && chaperones.length === 0)
     return { field: "chaperones", message: "Kids are sleeping over, so add the adults who'll be there, one per line." };
-  if (!email) return { field: "email", message: "Add your email so you can get your organizer link back." };
-  if (!EMAIL.test(email)) return { field: "email", message: "Please check your email address." };
+  if (isNew && !email) return { field: "email", message: "Add your email so you can get your organizer link back." };
+  if (email && !EMAIL.test(email)) return { field: "email", message: "Please check your email address." };
 
   return {
     details: {
@@ -74,7 +80,7 @@ function parseEvent(form: FormData): { details: EventDetails; priv: EventPrivate
       presetId: preset.id,
       group,
       host,
-      audience: audienceText(AUDIENCE_LABEL[audienceKind], audienceNote),
+      audience: audienceText(audienceKind ? AUDIENCE_LABEL[audienceKind] : undefined, audienceNote),
       audienceKind,
       audienceNote,
       dates,
@@ -108,7 +114,7 @@ async function whereOf(form: FormData, town: string): Promise<Where> {
 
 export async function createMarathonEvent(_prev: EventFormState, form: FormData): Promise<EventFormState> {
   if (clean(form.get("website"), 100)) return { status: "error", message: "Something went wrong. Please try again." };
-  const p = parseEvent(form);
+  const p = parseEvent(form, true);
   if ("field" in p) return { status: "error", ...p };
   const base = `${slugify(p.details.group).slice(0, 40) || "group"}-${p.details.marathonId}`.replace(/-+$/g, "");
   const r = await createEvent({ baseSlug: base, details: p.details, priv: p.priv, ipHash: await ipHash(), where: await whereOf(form, p.details.town) });
@@ -117,7 +123,7 @@ export async function createMarathonEvent(_prev: EventFormState, form: FormData)
 }
 
 export async function saveMarathonEvent(slug: string, key: string, form: FormData): Promise<EventFormState> {
-  const p = parseEvent(form);
+  const p = parseEvent(form, false);
   if ("field" in p) return { status: "error", ...p };
   const ok = await updateEvent(slug, key, { details: p.details, priv: p.priv, where: await whereOf(form, p.details.town) });
   return ok ? { status: "ok", slug, key } : { status: "error", message: "That organizer link didn't work." };
