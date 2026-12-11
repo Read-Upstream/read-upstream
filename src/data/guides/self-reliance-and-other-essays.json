@@ -1,0 +1,74 @@
+{
+ "slug": "self-reliance-and-other-essays",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ralph Waldo Emerson's essays, including 'Self-Reliance', 'Nature', 'The American Scholar' and 'Compensation', urge readers to trust their own minds and consciences rather than conforming. 'Trust thyself: every heart vibrates to that iron string.'",
+ "whyNow": "They are founding texts of American individualism. A club can debate where self-reliance helps and where it goes too far.",
+ "setting": {
+  "place": "Concord, Massachusetts",
+  "time": "Written 1836 to 1860"
+ },
+ "themes": [
+  "Self-reliance",
+  "Nonconformity",
+  "Nature",
+  "Conscience"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read 'Self-Reliance' together and argue about it.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which line stayed with you?",
+    "Do you agree with Emerson?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Emerson mean by self-reliance?",
+    "Why does he distrust society?",
+    "What is the role of nature?",
+    "Where might self-reliance go wrong?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you trusted yourself against the crowd?",
+    "How do you raise self-reliant kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write down one belief that is truly yours."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Self-Reliance and Other Essays (editions)",
+   "url": "https://openlibrary.org/works/OL62120W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "sayonara-mrs-kackleman",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Maira Kalman's picture book follows Lulu and her brother Max, who take a trip to Japan. They visit Tokyo and Kyoto, eat sushi, see temples and gardens, and meet people, as Lulu tells about it all in her chatty, funny voice.",
+ "whyNow": "It is a lively, colorful introduction to Japan.",
+ "setting": {
+  "place": "Tokyo and Kyoto, Japan",
+  "time": "Published 1989"
+ },
+ "themes": [
+  "Travel",
+  "Japan",
+  "Siblings",
+  "Curiosity"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Look up the places on a map.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would you want to see in Japan?",
+    "What did Lulu like best?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What surprised Lulu about Japan?",
+    "How is Japan different from home?",
+    "Who is Mrs. Kackleman?",
+    "Why travel?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where would you like to travel with your kids?",
+    "How do you teach kids about other countries?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn to say hello and goodbye in Japanese."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Sayonara, Mrs. Kackleman (editions)",
+   "url": "https://openlibrary.org/works/OL1907350W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

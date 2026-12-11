@@ -1,0 +1,85 @@
+{
+ "slug": "season-of-migration-to-the-north",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Tayeb Salih's novel is narrated by a young Sudanese man who returns to his village on the Nile after studying in England. He meets Mustafa Sa'eed, a stranger who reveals a dark past in London, where he seduced English women who later killed themselves, and his story haunts the narrator.",
+ "whyNow": "It is one of the great Arabic novels, about colonialism and identity.",
+ "setting": {
+  "place": "A Sudanese village on the Nile and London",
+  "time": "The 1920s to 1960s; published 1966"
+ },
+ "themes": [
+  "Colonialism",
+  "Identity",
+  "Violence",
+  "Home"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Sexual violence, murder and suicide."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Mustafa?",
+    "What does the narrator choose?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Mustafa go north?",
+    "How does the book turn Heart of Darkness around?",
+    "What happens to Hosna?",
+    "What does the river mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does living abroad change people?",
+    "What do you carry from your homeland?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Heart of Darkness alongside it."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Season of Migration to the North (editions)",
+   "url": "https://openlibrary.org/works/OL2970107W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Season of Migration to the North (facts)",
+   "url": "https://www.wikidata.org/wiki/Q921128",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Season of migration to the North",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.b3668145",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

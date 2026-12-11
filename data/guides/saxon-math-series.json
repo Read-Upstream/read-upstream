@@ -1,0 +1,39 @@
+{
+ "summary": "John Saxon, a former Air Force officer and math teacher, created this math curriculum for kindergarten through high school. It teaches in small steps, called incremental development, and every lesson keeps reviewing earlier skills, so students practice everything again and again.",
+ "whyNow": "It is a popular curriculum for homeschool families. A family can talk about how they learn best.",
+ "setting": [
+  "Homes and classrooms",
+  "First published 1981"
+ ],
+ "themes": [
+  "Math",
+  "Practice",
+  "Learning",
+  "Persistence"
+ ],
+ "kids": {
+  "ages": "Alone from 5",
+  "short": "5 and up",
+  "mode": "Work through one lesson together each day.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "open": [
+  "Which lesson was hardest?",
+  "Does review help you?"
+ ],
+ "big": [
+  "Why review old problems every day?",
+  "What are the strengths of small steps?",
+  "What might be missing?",
+  "How do you learn math best?"
+ ],
+ "home": [
+  "How did you learn math?",
+  "How do you help a child who struggles?"
+ ],
+ "last": [
+  "Do five mixed review problems together."
+ ]
+}

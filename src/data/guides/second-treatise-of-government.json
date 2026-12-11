@@ -1,0 +1,81 @@
+{
+ "slug": "second-treatise-of-government",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Locke argues that people are born free and equal with natural rights to life, liberty and property. Government exists to protect these rights by the consent of the governed, and when it betrays that trust, the people may resist and replace it.",
+ "whyNow": "It deeply shaped the Declaration of Independence. A club can read it alongside the Declaration.",
+ "setting": {
+  "place": "England",
+  "time": "Published 1689"
+ },
+ "themes": [
+  "Liberty",
+  "Rights",
+  "Property",
+  "Consent",
+  "Government"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read chapters 2, 5 and 9 with a teen.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which idea do you see in the Declaration?",
+    "Do you agree with Locke on property?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the state of nature?",
+    "How does labor create property?",
+    "Why do people form governments?",
+    "When can they rebel?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What rights do you believe are natural?",
+    "How do you teach kids about government by consent?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare Locke with the Declaration of Independence."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Second Treatise Of Government (editions)",
+   "url": "https://openlibrary.org/works/OL39979270W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Second Treatise of Government, ebook #7370",
+   "url": "https://www.gutenberg.org/ebooks/7370",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

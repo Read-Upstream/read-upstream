@@ -1,0 +1,80 @@
+{
+ "slug": "the-savage-detectives",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Roberto Bolaño's novel follows Arturo Belano and Ulises Lima, two young poets in Mexico City in 1975 who lead a movement called the visceral realists. They set off in search of a lost woman poet from the 1920s, and the middle of the book is told by dozens of people who met them over twenty years.",
+ "whyNow": "It is a sprawling, brilliant novel about poetry, youth and searching.",
+ "setting": {
+  "place": "Mexico City, the Sonora desert, Europe and Africa",
+  "time": "1975 to 1996; published 1998"
+ },
+ "themes": [
+  "Poetry",
+  "Youth",
+  "Searching",
+  "Friendship",
+  "Loss"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "18 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Explicit sex, violence, drug use and language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which voice did you like best?",
+    "What were Belano and Lima searching for?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are the visceral realists?",
+    "Why tell their story through so many voices?",
+    "Who is Cesárea Tinajero?",
+    "What does the ending mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did you search for when you were young?",
+    "How do you think about friends who drifted away?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a short poem manifesto."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Savage Detectives (editions)",
+   "url": "https://openlibrary.org/works/OL712032W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Savage Detectives (facts)",
+   "url": "https://www.wikidata.org/wiki/Q898056",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

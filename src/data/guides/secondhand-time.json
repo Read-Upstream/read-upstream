@@ -1,0 +1,80 @@
+{
+ "slug": "secondhand-time",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Svetlana Alexievich, a Belarusian Nobel laureate, gathers the voices of ordinary people across the former Soviet Union about the collapse of communism and the chaotic years after. Their memories of hope, loss, poverty, nostalgia and violence form a chorus of a people losing their country.",
+ "whyNow": "It is a powerful oral history of the end of the Soviet Union. A club can talk about freedom and what it costs.",
+ "setting": {
+  "place": "Russia and the former Soviet Union",
+  "time": "1991 to 2012; published 2013"
+ },
+ "themes": [
+  "Freedom",
+  "Memory",
+  "Loss",
+  "History",
+  "Nostalgia"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Suicides, war, violence and grief."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which voice stayed with you?",
+    "Why are some people nostalgic for the USSR?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did freedom bring?",
+    "Why did many feel betrayed?",
+    "How does memory shape politics?",
+    "What is secondhand time?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What changes has your family lived through?",
+    "How do you talk with kids about history's losers?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Interview an older relative about a big change."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Secondhand Time (editions)",
+   "url": "https://openlibrary.org/works/OL20364856W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Secondhand Time (facts)",
+   "url": "https://www.wikidata.org/wiki/Q18449383",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "santa-evita",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Tomás Eloy Martínez's novel mixes fact and fiction to tell the strange story of the embalmed body of Eva Perón, Argentina's beloved first lady, after her death in 1952. Military officers hide and move the body for years, and the people who guard it become obsessed with her.",
+ "whyNow": "It is a haunting novel about myth, power and how a nation worships its icons.",
+ "setting": {
+  "place": "Buenos Aires and Europe",
+  "time": "1952 to the 1970s; published 1995"
+ },
+ "themes": [
+  "Myth",
+  "Power",
+  "Obsession",
+  "History"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Necrophilia hints, violence and political repression."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you learn about Evita?",
+    "Where did fact end and fiction begin?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did the military fear her body?",
+    "How does myth outlive a person?",
+    "Why do the guards become obsessed?",
+    "How does the author mix fact and fiction?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who are your country's icons?",
+    "How do myths shape politics?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up Eva Perón's life."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Santa Evita (editions)",
+   "url": "https://openlibrary.org/works/OL877301W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Santa Evita (facts)",
+   "url": "https://www.wikidata.org/wiki/Q16166726",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Santa Evita /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015036060781",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

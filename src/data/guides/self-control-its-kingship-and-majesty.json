@@ -1,0 +1,80 @@
+{
+ "slug": "self-control-its-kingship-and-majesty",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "William George Jordan's short book of essays argues that self-control is the key to character. In chapters on the power of calmness, worry, the crimes of the tongue and living in the present, he teaches readers to rule their own moods and habits.",
+ "whyNow": "It is a short, practical classic on character. A family can read one chapter a week.",
+ "setting": {
+  "place": "America",
+  "time": "Published 1899 to 1905"
+ },
+ "themes": [
+  "Self-control",
+  "Character",
+  "Calm",
+  "Habits"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read one chapter together at dinner.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which chapter helped you most?",
+    "Where do you struggle with self-control?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Jordan call self-control kingship?",
+    "What are the crimes of the tongue?",
+    "How does worry harm us?",
+    "How do we build calm?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you model self-control?",
+    "How do you teach kids to manage moods?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Go one day without complaining."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Self-Control: Its Kingship and Majesty (editions)",
+   "url": "https://openlibrary.org/works/OL34074627W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Self-Control, Its Kingship and Majesty, ebook #51469",
+   "url": "https://www.gutenberg.org/ebooks/51469",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

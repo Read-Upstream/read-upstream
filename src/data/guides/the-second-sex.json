@@ -1,0 +1,85 @@
+{
+ "slug": "the-second-sex",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Simone de Beauvoir, a French philosopher, examines how women have been treated as the 'Other', defined in relation to men. She studies biology, history, myth and women's lives from childhood to old age, and argues that 'one is not born, but rather becomes, a woman.'",
+ "whyNow": "It is a founding work of modern feminism. A club can read a section and argue about it.",
+ "setting": {
+  "place": "France",
+  "time": "Published 1949"
+ },
+ "themes": [
+  "Women",
+  "Freedom",
+  "Identity",
+  "Philosophy"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Frank discussion of sex and the body."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which argument struck you most?",
+    "Do you agree with her?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does it mean to be the Other?",
+    "What does she mean by becoming a woman?",
+    "How does myth shape women's lives?",
+    "What has changed since 1949?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you raise girls and boys differently?",
+    "What expectations did you grow up with?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Discuss one chapter with your spouse."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Second Sex (editions)",
+   "url": "https://openlibrary.org/works/OL767941W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Second Sex (facts)",
+   "url": "https://www.wikidata.org/wiki/Q470098",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The second sex;",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106001054508",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
