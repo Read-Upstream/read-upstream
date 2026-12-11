@@ -98,7 +98,7 @@ for (const f of files) {
   lines.forEach((line, i) => {
     if (line.includes("token-exempt")) return;
     // No eyebrow above a page title (Jordan, 11 Dec): say it under the title, in PageTitle's lead or children.
-    if (f.endsWith(".tsx") && /className="eyebrow\b/.test(line) && /<PageTitle\b|<h1\b/.test(lines[i + 1] ?? "")) {
+    if (f.endsWith(".tsx") && /className="eyebrow\b/.test(line) && /^\s*<(?:PageTitle|h1)\b/.test(lines[i + 1] ?? "")) {
       console.error(`${f}:${i + 1}: eyebrow above a page title: drop it, or say it under the title (PageTitle lead or children)\n    ${line.trim().slice(0, 140)}`);
       bad++;
       return;
