@@ -1,0 +1,90 @@
+{
+ "slug": "the-hate-u-give",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Angie Thomas's novel follows Starr Carter, a sixteen-year-old who moves between her poor Black neighborhood, Garden Heights, and her mostly white private school. When she witnesses a police officer shoot her unarmed childhood friend Khalil, she must decide whether to speak out.",
+ "whyNow": "It is a powerful, award-winning novel about police violence, voice and family.",
+ "setting": {
+  "place": "Garden Heights and a suburban school",
+  "time": "Published 2017"
+ },
+ "themes": [
+  "Justice",
+  "Race",
+  "Voice",
+  "Family",
+  "Community"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read it with your teen.",
+  "notes": [
+   "Police and gang violence, death and strong language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "When did Starr find her voice?",
+    "Which character did you admire?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Starr live two lives?",
+    "What does Khalil's death do to the neighborhood?",
+    "How do her parents differ?",
+    "What does THUG LIFE mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about police?",
+    "When have you spoken up?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Tupac's explanation of 'THUG LIFE.'"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Hate U Give (editions)",
+   "url": "https://openlibrary.org/works/OL17714701W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Hate U Give (facts)",
+   "url": "https://www.wikidata.org/wiki/Q29831398",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The hate u give /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2m61bt3h",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "William C. Morris Award, 2018",
+  "Michael L. Printz Honor, 2018"
+ ]
+}

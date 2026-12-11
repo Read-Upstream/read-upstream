@@ -1,0 +1,85 @@
+{
+ "slug": "harry-potter-and-the-deathly-hallows",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "J.K. Rowling's final Harry Potter novel follows Harry, Ron and Hermione as they leave Hogwarts to hunt down Voldemort's remaining Horcruxes, while the Ministry falls to Death Eaters. Harry learns of the Deathly Hallows, faces the truth about Snape and goes to his final battle at Hogwarts.",
+ "whyNow": "It is the epic, emotional finale about love, sacrifice and death.",
+ "setting": {
+  "place": "Britain and Hogwarts",
+  "time": "Published 2007"
+ },
+ "themes": [
+  "Sacrifice",
+  "Love",
+  "Death",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Alone from 11",
+  "short": "11 and up",
+  "mode": "Read it after the first six.",
+  "notes": [
+   "Many deaths, war and torture."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Snape's memories reveal?",
+    "Was the epilogue right?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are the Hallows?",
+    "Why does Harry walk into the forest?",
+    "Why does love defeat Voldemort?",
+    "Who is the bravest?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you sacrifice for others?",
+    "How did the series shape your family?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Rewatch or reread a favorite scene together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Harry Potter and the Deathly Hallows (editions)",
+   "url": "https://openlibrary.org/works/OL82586W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Harry Potter and the Deathly Hallows (facts)",
+   "url": "https://www.wikidata.org/wiki/Q46758",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Harry Potter and the deathly hallows /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076002651854",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

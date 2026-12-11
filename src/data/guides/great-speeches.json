@@ -1,0 +1,74 @@
+{
+ "slug": "great-speeches",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "This collection gathers Abraham Lincoln's great speeches and writings, including the House Divided speech, the Cooper Union address, his inaugural addresses, the Gettysburg Address and his last public address.",
+ "whyNow": "It lets readers hear Lincoln's own words.",
+ "setting": {
+  "place": "Illinois and Washington",
+  "time": "1838 to 1865"
+ },
+ "themes": [
+  "Union",
+  "Freedom",
+  "Leadership",
+  "Language"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Read speeches aloud together.",
+  "notes": [
+   "Discussion of slavery and war."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which speech moved you?",
+    "How did Lincoln's views change?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does 'a house divided' mean?",
+    "Why is the Gettysburg Address so short?",
+    "What does the Second Inaugural say about God and war?",
+    "How does Lincoln persuade?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which speech would you memorize?",
+    "How do you teach kids about Lincoln?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Memorize the Gettysburg Address."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Great Speeches (editions)",
+   "url": "https://openlibrary.org/works/OL15041699W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

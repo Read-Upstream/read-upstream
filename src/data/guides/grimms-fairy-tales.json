@@ -1,0 +1,80 @@
+{
+ "slug": "grimms-fairy-tales",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jacob and Wilhelm Grimm collected these German folktales in the early 1800s, including 'Cinderella,' 'Snow White,' 'Rapunzel,' 'Hansel and Gretel,' 'Rumpelstiltskin' and 'The Frog King.' The original tales are darker and stranger than many later versions.",
+ "whyNow": "It is the great treasury of European fairy tales.",
+ "setting": {
+  "place": "German forests and villages",
+  "time": "Published 1812 to 1857"
+ },
+ "themes": [
+  "Good and evil",
+  "Cleverness",
+  "Family",
+  "Transformation"
+ ],
+ "kids": {
+  "ages": "Aloud from 6",
+  "short": "6 and up",
+  "mode": "Pick tales carefully for young kids.",
+  "notes": [
+   "Violence, cruel punishments and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which tale was your favorite?",
+    "Were the originals scarier?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did the Grimms collect the tales?",
+    "How do the endings differ from films?",
+    "What do the tales teach?",
+    "Why are stepmothers villains?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which fairy tales did you grow up with?",
+    "How do you read scary tales with kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare a Grimm tale with a film version."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Grimm’s Fairy Tales (editions)",
+   "url": "https://openlibrary.org/works/OL24828702W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Grimm's fairy tales /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000027672358",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

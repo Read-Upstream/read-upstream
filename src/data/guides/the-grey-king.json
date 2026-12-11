@@ -1,0 +1,82 @@
+{
+ "slug": "the-grey-king",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Susan Cooper's fourth novel in The Dark Is Rising sequence follows Will Stanton, an Old One, who is sent to Wales after an illness. With Bran, a strange albino boy, and his white dog Cafall, Will must wake the Six Sleepers and find a golden harp before the Grey King's evil overcomes them.",
+ "whyNow": "It is a Newbery winner full of Welsh legend.",
+ "setting": {
+  "place": "North Wales",
+  "time": "Published 1975"
+ },
+ "themes": [
+  "Good and evil",
+  "Legend",
+  "Friendship",
+  "Identity"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read the earlier books first.",
+  "notes": [
+   "A dog is killed."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who is Bran really?",
+    "What did the harp do?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Will in Wales?",
+    "What happens to Cafall?",
+    "What is the Grey King?",
+    "How does it connect to Arthur?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which legends belong to your family's heritage?",
+    "How do you talk with kids about evil?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn some Welsh words from the book."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Grey King (editions)",
+   "url": "https://openlibrary.org/works/OL894246W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Grey King (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7738276",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1976"
+ ]
+}

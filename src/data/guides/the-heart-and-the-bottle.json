@@ -1,0 +1,79 @@
+{
+ "slug": "the-heart-and-the-bottle",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Oliver Jeffers's picture book follows a curious girl who loves exploring the world with her grandfather. When his chair is suddenly empty, she puts her heart in a bottle to keep it safe, and stops feeling wonder, until she meets a younger girl full of questions.",
+ "whyNow": "It is a gentle, wise book about grief.",
+ "setting": {
+  "place": "A girl's world",
+  "time": "Published 2010"
+ },
+ "themes": [
+  "Grief",
+  "Wonder",
+  "Healing",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read it slowly and talk about loss.",
+  "notes": [
+   "The implied death of a grandparent."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did she put her heart in a bottle?",
+    "How did she get it out?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did she love with her grandfather?",
+    "What changed when he was gone?",
+    "Who helps her?",
+    "What does the bottle mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids grieve?",
+    "Who made you curious about the world?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Do something you loved with someone who's gone."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Heart and the Bottle (editions)",
+   "url": "https://openlibrary.org/works/OL5823162W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Heart and the Bottle (facts)",
+   "url": "https://www.wikidata.org/wiki/Q141880795",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
