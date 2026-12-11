@@ -1,0 +1,79 @@
+{
+ "slug": "elmer",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "David McKee's picture book follows Elmer, a patchwork elephant of bright colors who is tired of being different. He rolls in grey berries to look like everyone else, but the herd misses his jokes, and they learn to celebrate him.",
+ "whyNow": "It is a cheerful classic about being yourself.",
+ "setting": {
+  "place": "The jungle",
+  "time": "Published 1989"
+ },
+ "themes": [
+  "Difference",
+  "Self-acceptance",
+  "Humor",
+  "Friendship"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Read it aloud and count the colors.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did Elmer want to change?",
+    "What makes you different?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Elmer disguise himself?",
+    "How is he found out?",
+    "What is Elmer's Day?",
+    "Why do the elephants love him?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids celebrate difference?",
+    "When did you want to fit in?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make a patchwork elephant from paper squares."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Elmer (editions)",
+   "url": "https://openlibrary.org/works/OL10592511W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Elmer (facts)",
+   "url": "https://www.wikidata.org/wiki/Q114245242",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

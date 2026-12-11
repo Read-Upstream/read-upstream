@@ -1,0 +1,79 @@
+{
+ "slug": "elements",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Euclid's Elements, written in Alexandria around 300 BC, builds geometry and number theory from a few definitions and axioms, proving hundreds of theorems step by step, including the Pythagorean theorem and the infinitude of primes.",
+ "whyNow": "It is the most influential math textbook ever written.",
+ "setting": {
+  "place": "Alexandria",
+  "time": "Around 300 BC"
+ },
+ "themes": [
+  "Mathematics",
+  "Logic",
+  "Proof",
+  "Truth"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Work through the first propositions with compass and straightedge.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is a proof?",
+    "Which proposition was beautiful?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are the five postulates?",
+    "How does Proposition 1 work?",
+    "Why is the fifth postulate special?",
+    "How did Lincoln use Euclid?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does logic help in life?",
+    "How do you make math beautiful for kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Construct an equilateral triangle with a compass."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Elements (editions)",
+   "url": "https://openlibrary.org/works/OL912130W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Elements (facts)",
+   "url": "https://www.wikidata.org/wiki/Q172891",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

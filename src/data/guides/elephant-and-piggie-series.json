@@ -1,0 +1,74 @@
+{
+ "slug": "elephant-and-piggie-series",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mo Willems's easy readers follow best friends Gerald, a careful elephant, and Piggie, an exuberant pig. Told entirely in speech bubbles, they deal with big feelings, sharing, waiting, ice cream and whether to play outside.",
+ "whyNow": "It is a hilarious, beloved first-reader series about friendship.",
+ "setting": {
+  "place": "A simple white page",
+  "time": "Published 2007 to 2016"
+ },
+ "themes": [
+  "Friendship",
+  "Feelings",
+  "Humor",
+  "Reading"
+ ],
+ "kids": {
+  "ages": "Alone from 5; aloud from 3",
+  "short": "3 and up",
+  "mode": "Read them aloud in two voices.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Are you more Gerald or Piggie?",
+    "Which book was funniest?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do they show feelings?",
+    "What happens with the ice cream?",
+    "How do they solve problems?",
+    "Why speech bubbles?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who is your best friend?",
+    "How do you help beginning readers?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Act out a book with a friend."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Elephant and Piggie (series) (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5359383",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

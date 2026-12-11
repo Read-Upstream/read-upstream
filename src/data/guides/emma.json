@@ -1,0 +1,85 @@
+{
+ "slug": "emma",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jane Austen's comic novel follows Emma Woodhouse, a clever, rich and self-satisfied young woman in the English village of Highbury who loves matchmaking. Her meddling in the love life of her friend Harriet Smith goes badly wrong, and she slowly discovers her own heart.",
+ "whyNow": "It is a sparkling comedy about self-knowledge and love.",
+ "setting": {
+  "place": "Highbury, Surrey",
+  "time": "The early 1800s; published 1815"
+ },
+ "themes": [
+  "Self-knowledge",
+  "Matchmaking",
+  "Class",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Fine for teens.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Emma likeable?",
+    "Who was right for whom?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Emma meddle?",
+    "What happens at Box Hill?",
+    "How does Mr. Knightley guide her?",
+    "What does she learn?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you meddled?",
+    "How do you take criticism?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Watch an Emma film and compare."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Emma (editions)",
+   "url": "https://openlibrary.org/works/OL66513W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Emma (facts)",
+   "url": "https://www.wikidata.org/wiki/Q223880",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Emma, ebook #158",
+   "url": "https://www.gutenberg.org/ebooks/158",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

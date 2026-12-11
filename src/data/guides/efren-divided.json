@@ -1,0 +1,77 @@
+{
+ "slug": "efren-divided",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ernesto Cisneros's novel follows Efrén Nava, a seventh grader in Los Angeles whose mother, his 'Soperwoman,' is deported to Mexico. With his father working double shifts, Efrén must care for his twin siblings and keep up at school, while his friendships and his own future feel divided.",
+ "whyNow": "It is a moving, award-winning story about immigration and family.",
+ "setting": {
+  "place": "Los Angeles and Tijuana",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Immigration",
+  "Family",
+  "Responsibility",
+  "Friendship"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Read it with your child.",
+  "notes": [
+   "Family separation and deportation."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Efrén cope?",
+    "What made his mom 'Soperwoman'?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Amá deported?",
+    "What does Efrén do for the twins?",
+    "What happens with his friend David?",
+    "What does he risk in Tijuana?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about immigration?",
+    "How do older siblings help?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make sopes together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Efrén Divided (editions)",
+   "url": "https://openlibrary.org/works/OL24211176W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pura Belpré Author Award, 2021"
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "slug": "the-emotional-brain",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Joseph LeDoux, a neuroscientist, explains how the brain produces emotions, especially fear. He traces the fast pathways through the amygdala that let us react to danger before we're aware of it, and what this means for anxiety and memory.",
+ "whyNow": "It is a clear, influential look at the science of emotion.",
+ "setting": {
+  "place": "Neuroscience labs",
+  "time": "Published 1996"
+ },
+ "themes": [
+  "Emotion",
+  "Fear",
+  "The brain",
+  "Memory"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults and older teens.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about fear?",
+    "Can we control emotions?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the amygdala do?",
+    "What is the 'low road'?",
+    "How do fear memories form?",
+    "What does this mean for anxiety?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you handle fear?",
+    "How do you help an anxious child?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Notice your body's first reaction to a startle."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Emotional Brain (editions)",
+   "url": "https://openlibrary.org/works/OL3278267W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The emotional brain : the mysterious underpinnings of emotional life /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015038143783",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

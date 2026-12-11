@@ -1,0 +1,74 @@
+{
+ "slug": "earth-in-human-hands",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "David Grinspoon, an astrobiologist, looks at the Anthropocene, the age when humans became a planetary force. He compares Earth with other planets and argues that we can learn to manage our impact wisely and become a 'self-aware' world.",
+ "whyNow": "It is a hopeful, big-picture book about humanity and the planet.",
+ "setting": {
+  "place": "Earth and other planets",
+  "time": "Published 2016"
+ },
+ "themes": [
+  "Planet",
+  "Climate",
+  "Science",
+  "Hope"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read with older teens.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Are you hopeful after reading?",
+    "What is the Anthropocene?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What do Venus and Mars teach us?",
+    "How have humans changed Earth?",
+    "What is 'terrawisdom'?",
+    "What might other civilizations face?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your family care for the planet?",
+    "How do you talk with kids about climate?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look at Earth from space photos."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Earth in Human Hands (editions)",
+   "url": "https://openlibrary.org/works/OL20042518W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

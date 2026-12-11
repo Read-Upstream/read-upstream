@@ -1,0 +1,85 @@
+{
+ "slug": "east-of-eden",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Steinbeck's novel follows two families in California's Salinas Valley from the Civil War to the First World War: the Trasks and the Hamiltons, Steinbeck's own ancestors. Adam Trask's twin sons, Cal and Aron, retell the story of Cain and Abel, and the Hebrew word timshel, 'thou mayest,' offers the freedom to choose.",
+ "whyNow": "It is Steinbeck's great family epic about good, evil and choice.",
+ "setting": {
+  "place": "The Salinas Valley, California",
+  "time": "1860s to 1918; published 1952"
+ },
+ "themes": [
+  "Good and evil",
+  "Choice",
+  "Family",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with older teens.",
+  "notes": [
+   "Violence, sexual content and a brothel."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What does timshel mean to you?",
+    "Is Cathy pure evil?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How is it like Cain and Abel?",
+    "Who is Lee?",
+    "Why does Cal burn the money?",
+    "What does Adam say at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Do we choose our nature?",
+    "How do parents treat siblings differently?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Genesis 4 together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "East of Eden (editions)",
+   "url": "https://openlibrary.org/works/OL23166W",
+   "by": "Open Library"
+  },
+  {
+   "label": "East of Eden (facts)",
+   "url": "https://www.wikidata.org/wiki/Q849701",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "East of Eden /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=inu.30000117261267",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

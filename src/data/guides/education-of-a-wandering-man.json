@@ -1,0 +1,79 @@
+{
+ "slug": "education-of-a-wandering-man",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Louis L'Amour's memoir tells how he left school at fifteen and educated himself while working as a sailor, miner, lumberjack, boxer and soldier around the world, always reading, and lists the books that shaped him.",
+ "whyNow": "It is an inspiring memoir about self-education and reading.",
+ "setting": {
+  "place": "The American West and the world",
+  "time": "The 1920s to 1940s; published 1989"
+ },
+ "themes": [
+  "Self-education",
+  "Reading",
+  "Adventure",
+  "Work"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Great for teens who love adventure.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which book on his list would you read?",
+    "Can you educate yourself?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did L'Amour leave school?",
+    "What jobs did he do?",
+    "How did he find books?",
+    "What did reading give him?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What books educated you?",
+    "How do you encourage lifelong learning?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Start a family reading list."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Education of a Wandering Man (editions)",
+   "url": "https://openlibrary.org/works/OL50952W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Education of a Wandering Man (facts)",
+   "url": "https://www.wikidata.org/wiki/Q139791967",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
