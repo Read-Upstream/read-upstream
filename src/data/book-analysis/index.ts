@@ -510,341 +510,342 @@ import a506 from "./the-american-political-tradition.json";
 import a507 from "./the-american-tradition.json";
 import a508 from "./the-analects.json";
 import a509 from "./the-antichrist.json";
-import a510 from "./the-art-of-memory.json";
-import a511 from "./the-art-of-the-soluble.json";
-import a512 from "./the-assistant.json";
-import a513 from "./the-autobiography-of-alice-b-toklas.json";
-import a514 from "./the-autobiography-of-benjamin-franklin.json";
-import a515 from "./the-autobiography-of-mark-twain.json";
-import a516 from "./the-bermuda-triangle.json";
-import a517 from "./the-bfg.json";
-import a518 from "./the-big-sleep.json";
-import a519 from "./the-book-of-disquiet.json";
-import a520 from "./the-book-thief.json";
-import a521 from "./the-borrowers.json";
-import a522 from "./the-boys-of-summer.json";
-import a523 from "./the-bridge-of-san-luis-rey.json";
-import a524 from "./the-brief-wondrous-life-of-oscar-wao.json";
-import a525 from "./the-brothers-karamazov.json";
-import a526 from "./the-call-of-the-wild.json";
-import a527 from "./the-canterbury-tales.json";
-import a528 from "./the-castle.json";
-import a529 from "./the-cat-who-went-to-heaven.json";
-import a530 from "./the-catcher-in-the-rye.json";
-import a531 from "./the-chosen.json";
-import a532 from "./the-city-in-history.json";
-import a533 from "./the-civil-war.json";
-import a534 from "./the-clan-of-the-cave-bear.json";
-import a535 from "./the-coldest-winter-ever.json";
-import a536 from "./the-color-purple.json";
-import a537 from "./the-colour-of-magic.json";
-import a538 from "./the-common-sense-book-of-baby-and-child-care.json";
-import a539 from "./the-communist-manifesto.json";
-import a540 from "./the-complete-works-of-william-shakespeare.json";
-import a541 from "./the-confessions-of-nat-turner.json";
-import a542 from "./the-consolation-of-philosophy.json";
-import a543 from "./the-contours-of-american-history.json";
-import a544 from "./the-count-of-monte-cristo.json";
-import a545 from "./the-crisis-of-islam.json";
-import a546 from "./the-crying-of-lot-49.json";
-import a547 from "./the-curious-incident-of-the-dog-in-the-night-time.json";
-import a548 from "./the-da-vinci-code.json";
-import a549 from "./the-dark-frigate.json";
-import a550 from "./the-day-of-the-locust.json";
-import a551 from "./the-days-of-abandonment.json";
-import a552 from "./the-death-of-the-heart.json";
-import a553 from "./the-decameron.json";
-import a554 from "./the-decline-and-fall-of-the-roman-empire.json";
-import a555 from "./the-denial-of-death.json";
-import a556 from "./the-devil-to-pay-in-the-backlands.json";
-import a557 from "./the-devils.json";
-import a558 from "./the-dharma-bums.json";
-import a559 from "./the-diary-of-a-young-girl.json";
-import a560 from "./the-discovery-of-the-unconscious.json";
-import a561 from "./the-divine-comedy-la-divina-commedia.json";
-import a562 from "./the-door-in-the-wall.json";
-import a563 from "./the-double-helix.json";
-import a564 from "./the-education-of-henry-adams.json";
-import a565 from "./the-egg-tree.json";
-import a566 from "./the-electric-kool-aid-acid-test.json";
-import a567 from "./the-elements-of-style.json";
-import a568 from "./the-emotional-brain.json";
-import a569 from "./the-face-of-battle.json";
-import a570 from "./the-federalist-papers.json";
-import a571 from "./the-fifth-season.json";
-import a572 from "./the-first-circle.json";
-import a573 from "./the-fool-of-the-world-and-the-flying-ship.json";
-import a574 from "./the-forge-and-the-crucible.json";
-import a575 from "./the-fratricides.json";
-import a576 from "./the-french-lieutenants-woman.json";
-import a577 from "./the-front-runner.json";
-import a578 from "./the-frontier-in-american-history.json";
-import a579 from "./the-general-theory-of-employment-interest-and-money.json";
-import a580 from "./the-gift-of-the-magi.json";
-import a581 from "./the-ginger-man.json";
-import a582 from "./the-giver.json";
-import a583 from "./the-gnostic-gospels.json";
-import a584 from "./the-goal.json";
-import a585 from "./the-god-of-small-things.json";
-import a586 from "./the-godfather.json";
-import a587 from "./the-golden-bough.json";
-import a588 from "./the-golden-bowl.json";
-import a589 from "./the-golden-notebook.json";
-import a590 from "./the-good-soldier.json";
-import a591 from "./the-gospel-according-to-peanuts.json";
-import a592 from "./the-grapes-of-wrath.json";
-import a593 from "./the-graveyard-book.json";
-import a594 from "./the-great-bridge.json";
-import a595 from "./the-great-code.json";
-import a596 from "./the-great-gatsby.json";
-import a597 from "./the-great-mother.json";
-import a598 from "./the-great-railway-bazaar.json";
-import a599 from "./the-gulag-archipelago-vol-1-vol-2-vol-3.json";
-import a600 from "./the-guns-of-august.json";
-import a601 from "./the-handmaids-tale.json";
-import a602 from "./the-hate-u-give.json";
-import a603 from "./the-heart-is-a-lonely-hunter.json";
-import a604 from "./the-heart-of-the-matter.json";
-import a605 from "./the-hiding-place.json";
-import a606 from "./the-high-king.json";
-import a607 from "./the-higher-power-of-lucky.json";
-import a608 from "./the-histories.json";
-import a609 from "./the-history-of-freedom.json";
-import a610 from "./the-hitchhikers-guide-to-the-galaxy.json";
-import a611 from "./the-hite-report.json";
-import a612 from "./the-hobbit.json";
-import a613 from "./the-horses-mouth.json";
-import a614 from "./the-house-of-god.json";
-import a615 from "./the-house-of-mirth.json";
-import a616 from "./the-house-of-morgan.json";
-import a617 from "./the-house-on-mango-street.json";
-import a618 from "./the-idiot.json";
-import a619 from "./the-illustrated-mum.json";
-import a620 from "./the-interpretation-of-dreams.json";
-import a621 from "./the-intuitionist.json";
-import a622 from "./the-journalist-and-the-murderer.json";
-import a623 from "./the-joy-luck-club.json";
-import a624 from "./the-joy-of-sex.json";
-import a625 from "./the-jungle-book.json";
-import a626 from "./the-jungle.json";
-import a627 from "./the-killer-angels.json";
-import a628 from "./the-kite-runner.json";
-import a629 from "./the-known-world.json";
-import a630 from "./the-last-of-the-mohicans.json";
-import a631 from "./the-last-samurai.json";
-import a632 from "./the-law.json";
-import a633 from "./the-legend-of-sleepy-hollow.json";
-import a634 from "./the-liberal-imagination.json";
-import a635 from "./the-lincoln-douglas-debates.json";
-import a636 from "./the-lion-the-witch-and-the-wardrobe.json";
-import a637 from "./the-little-prince.json";
-import a638 from "./the-lives-of-a-cell.json";
-import a639 from "./the-long-goodbye.json";
-import a640 from "./the-lord-of-the-rings.json";
-import a641 from "./the-lovely-bones.json";
-import a642 from "./the-magic-mountain.json";
-import a643 from "./the-magnificent-ambersons.json";
-import a644 from "./the-magus.json";
-import a645 from "./the-mainspring-of-human-progress.json";
-import a646 from "./the-making-of-the-atomic-bomb.json";
-import a647 from "./the-making-of-the-english-working-class.json";
-import a648 from "./the-maltese-falcon.json";
-import a649 from "./the-man-who-loved-children.json";
-import a650 from "./the-man-with-the-hoe.json";
-import a651 from "./the-man-without-qualities.json";
-import a652 from "./the-master-and-margarita.json";
-import a653 from "./the-matchlock-gun.json";
-import a654 from "./the-mirror-and-the-lamp.json";
-import a655 from "./the-mismeasure-of-man.json";
-import a656 from "./the-moral-judgment-of-the-child.json";
-import a657 from "./the-moviegoer.json";
-import a658 from "./the-mystery-of-capital-why-capitalism-triumphs-in-the-west-and-fails-everywhere-.json";
-import a659 from "./the-naked-and-the-dead.json";
-import a660 from "./the-naked-ape.json";
-import a661 from "./the-name-jar.json";
-import a662 from "./the-name-of-the-rose-il-nome-della-rosa.json";
-import a663 from "./the-neverending-story-die-unendliche-geschichte.json";
-import a664 from "./the-new-jim-crow.json";
-import a665 from "./the-old-man-and-the-sea.json";
-import a666 from "./the-old-wives-tale.json";
-import a667 from "./the-open-society-and-its-enemies.json";
-import a668 from "./the-origins-and-history-of-consciousness.json";
-import a669 from "./the-outsiders.json";
-import a670 from "./the-overstory.json";
-import a671 from "./the-owl-service.json";
-import a672 from "./the-painted-bird.json";
-import a673 from "./the-peloponnesian-war.json";
-import a674 from "./the-phantom-tollbooth.json";
-import a675 from "./the-picture-of-dorian-gray.json";
-import a676 from "./the-pied-piper-of-hamelin.json";
-import a677 from "./the-pilgrims-progress.json";
-import a678 from "./the-pillars-of-the-earth.json";
-import a679 from "./the-plague-la-peste.json";
-import a680 from "./the-plot-against-america.json";
-import a681 from "./the-postman-always-rings-twice.json";
-import a682 from "./the-power-and-the-glory.json";
-import a683 from "./the-power-broker.json";
-import a684 from "./the-power-of-positive-thinking.json";
-import a685 from "./the-prime-of-miss-jean-brodie.json";
-import a686 from "./the-prince.json";
-import a687 from "./the-princess-and-the-pea.json";
-import a688 from "./the-promise-of-american-life.json";
-import a689 from "./the-proper-study-of-mankind.json";
-import a690 from "./the-prophet.json";
-import a691 from "./the-quran.json";
-import a692 from "./the-ragged-trousered-philanthropists.json";
-import a693 from "./the-rainbow.json";
-import a694 from "./the-rape-of-nanking.json";
-import a695 from "./the-real-mother-goose.json";
-import a696 from "./the-recognitions.json";
-import a697 from "./the-red-and-the-black.json";
-import a698 from "./the-republic.json";
-import a699 from "./the-revolt-of-mamie-stover.json";
-import a700 from "./the-rights-of-man.json";
-import a701 from "./the-rise-and-fall-of-the-third-reich.json";
-import a702 from "./the-rise-of-theodore-roosevelt.json";
-import a703 from "./the-road-not-taken.json";
-import a704 from "./the-road.json";
-import a705 from "./the-sacred-and-the-profane.json";
-import a706 from "./the-screwtape-letters.json";
-import a707 from "./the-second-sex.json";
-import a708 from "./the-second-shift.json";
-import a709 from "./the-second-world-war.json";
-import a710 from "./the-secret-agent.json";
-import a711 from "./the-secret-garden.json";
-import a712 from "./the-secret-history.json";
-import a713 from "./the-secret.json";
-import a714 from "./the-sheltering-sky.json";
-import a715 from "./the-sirens-of-titan.json";
-import a716 from "./the-sisterhood-of-the-traveling-pants.json";
-import a717 from "./the-slave-dancer.json";
-import a718 from "./the-song-of-hiawatha.json";
-import a719 from "./the-sot-weed-factor.json";
-import a720 from "./the-souls-of-black-folk.json";
-import a721 from "./the-sound-and-the-fury.json";
-import a722 from "./the-sound-of-the-mountain.json";
-import a723 from "./the-spirit-of-the-laws.json";
-import a724 from "./the-sportswriter.json";
-import a725 from "./the-spy-who-came-in-from-the-cold.json";
-import a726 from "./the-stand.json";
-import a727 from "./the-stinky-cheese-man-and-other-fairly-stupid-tales.json";
-import a728 from "./the-stone-angel.json";
-import a729 from "./the-story-of-mankind.json";
-import a730 from "./the-story-of-my-experiments-with-truth.json";
-import a731 from "./the-story-of-the-other-wise-man.json";
-import a732 from "./the-strange-career-of-jim-crow.json";
-import a733 from "./the-strange-death-of-liberal-england.json";
-import a734 from "./the-stranger.json";
-import a735 from "./the-structure-of-scientific-revolutions.json";
-import a736 from "./the-studs-lonigan-trilogy.json";
-import a737 from "./the-sun-also-rises.json";
-import a738 from "./the-sweet-science.json";
-import a739 from "./the-sympathizer.json";
-import a740 from "./the-tale-of-genji.json";
-import a741 from "./the-tale-of-peter-rabbit.json";
-import a742 from "./the-taming-of-chance.json";
-import a743 from "./the-tao-of-physics.json";
-import a744 from "./the-thin-red-line.json";
-import a745 from "./the-thorn-birds.json";
-import a746 from "./the-tin-drum.json";
-import a747 from "./the-total-woman.json";
-import a748 from "./the-trial.json";
-import a749 from "./the-true-story-of-the-three-little-pigs.json";
-import a750 from "./the-trumpet-of-the-swan.json";
-import a751 from "./the-trumpeter-of-krakow.json";
-import a752 from "./the-twenty-one-balloons.json";
-import a753 from "./the-ugly-duckling.json";
-import a754 from "./the-varieties-of-religious-experience.json";
-import a755 from "./the-virginian.json";
-import a756 from "./the-voyages-of-doctor-dolittle.json";
-import a757 from "./the-wapshot-chronicle.json";
-import a758 from "./the-war-against-boys.json";
-import a759 from "./the-way-of-all-flesh.json";
-import a760 from "./the-wealth-of-nations.json";
-import a761 from "./the-weight-of-glory.json";
-import a762 from "./the-weirdest-people-in-the-world.json";
-import a763 from "./the-westing-game.json";
-import a764 from "./the-wheel-on-the-school.json";
-import a765 from "./the-whipping-boy.json";
-import a766 from "./the-white-stag.json";
-import a767 from "./the-will-to-power.json";
-import a768 from "./the-wind-in-the-willows.json";
-import a769 from "./the-wings-of-the-dove.json";
-import a770 from "./the-witch-of-blackbird-pond.json";
-import a771 from "./the-woman-in-white.json";
-import a772 from "./the-womens-room.json";
-import a773 from "./the-year-of-magical-thinking.json";
-import a774 from "./the-young-guard.json";
-import a775 from "./their-eyes-were-watching-god.json";
-import a776 from "./them.json";
-import a777 from "./thimble-summer.json";
-import a778 from "./things-fall-apart.json";
-import a779 from "./this-present-darkness.json";
-import a780 from "./this-time-is-different.json";
-import a781 from "./thoughts-on-government.json";
-import a782 from "./thus-spoke-zarathustra.json";
-import a783 from "./to-kill-a-mockingbird.json";
-import a784 from "./to-the-lighthouse.json";
-import a785 from "./tobacco-road.json";
-import a786 from "./tolstoy.json";
-import a787 from "./tom-sawyer.json";
-import a788 from "./totto-chan-the-little-girl-at-the-window.json";
-import a789 from "./treasure-island.json";
-import a790 from "./tree-of-smoke.json";
-import a791 from "./tristram-shandy.json";
-import a792 from "./tropic-of-cancer.json";
-import a793 from "./tuck-everlasting.json";
-import a794 from "./tuesdays-with-morrie.json";
-import a795 from "./twas-the-night-before-christmas.json";
-import a796 from "./twenty-thousand-leagues-under-the-sea.json";
-import a797 from "./two-essays-on-analytical-psychology.json";
-import a798 from "./two-new-sciences.json";
-import a799 from "./u-s-a.json";
-import a800 from "./ubik.json";
-import a801 from "./ulysses.json";
-import a802 from "./uncle-toms-cabin.json";
-import a803 from "./under-the-net.json";
-import a804 from "./under-the-volcano.json";
-import a805 from "./up-a-road-slowly.json";
-import a806 from "./up-from-slavery.json";
-import a807 from "./utopia.json";
-import a808 from "./valley-of-the-dolls.json";
-import a809 from "./vanity-fair.json";
-import a810 from "./vermeer.json";
-import a811 from "./veronica.json";
-import a812 from "./vicky-angel.json";
-import a813 from "./virgin-soil-upturned.json";
-import a814 from "./walden.json";
-import a815 from "./war-and-peace.json";
-import a816 from "./watchers.json";
-import a817 from "./watchmen.json";
-import a818 from "./waterless-mountain.json";
-import a819 from "./watership-down.json";
-import a820 from "./wayward-lives-beautiful-experiments.json";
-import a821 from "./we-are-the-ship.json";
-import a822 from "./were-going-on-a-bear-hunt.json";
-import a823 from "./west-with-the-night.json";
-import a824 from "./what-color-is-your-parachute.json";
-import a825 from "./what-to-expect-when-youre-expecting.json";
-import a826 from "./when-you-reach-me.json";
-import a827 from "./where-the-red-fern-grows.json";
-import a828 from "./where-the-sidewalk-ends.json";
-import a829 from "./white-fang.json";
-import a830 from "./white-noise.json";
-import a831 from "./who-moved-my-cheese.json";
-import a832 from "./why-we-cant-wait.json";
-import a833 from "./wide-sargasso-sea.json";
-import a834 from "./wild-swans.json";
-import a835 from "./winesburg-ohio.json";
-import a836 from "./winnie-the-pooh.json";
-import a837 from "./with-the-old-breed.json";
-import a838 from "./women-in-love.json";
-import a839 from "./words-with-power.json";
-import a840 from "./wuthering-heights.json";
-import a841 from "./young-fu-of-the-upper-yangtze.json";
-import a842 from "./zen-and-the-art-of-motorcycle-maintenance.json";
-import a843 from "./zorba-the-greek.json";
-import a844 from "./zuleika-dobson.json";
+import a510 from "./the-arabian-nights.json";
+import a511 from "./the-art-of-memory.json";
+import a512 from "./the-art-of-the-soluble.json";
+import a513 from "./the-assistant.json";
+import a514 from "./the-autobiography-of-alice-b-toklas.json";
+import a515 from "./the-autobiography-of-benjamin-franklin.json";
+import a516 from "./the-autobiography-of-mark-twain.json";
+import a517 from "./the-bermuda-triangle.json";
+import a518 from "./the-bfg.json";
+import a519 from "./the-big-sleep.json";
+import a520 from "./the-book-of-disquiet.json";
+import a521 from "./the-book-thief.json";
+import a522 from "./the-borrowers.json";
+import a523 from "./the-boys-of-summer.json";
+import a524 from "./the-bridge-of-san-luis-rey.json";
+import a525 from "./the-brief-wondrous-life-of-oscar-wao.json";
+import a526 from "./the-brothers-karamazov.json";
+import a527 from "./the-call-of-the-wild.json";
+import a528 from "./the-canterbury-tales.json";
+import a529 from "./the-castle.json";
+import a530 from "./the-cat-who-went-to-heaven.json";
+import a531 from "./the-catcher-in-the-rye.json";
+import a532 from "./the-chosen.json";
+import a533 from "./the-city-in-history.json";
+import a534 from "./the-civil-war.json";
+import a535 from "./the-clan-of-the-cave-bear.json";
+import a536 from "./the-coldest-winter-ever.json";
+import a537 from "./the-color-purple.json";
+import a538 from "./the-colour-of-magic.json";
+import a539 from "./the-common-sense-book-of-baby-and-child-care.json";
+import a540 from "./the-communist-manifesto.json";
+import a541 from "./the-complete-works-of-william-shakespeare.json";
+import a542 from "./the-confessions-of-nat-turner.json";
+import a543 from "./the-consolation-of-philosophy.json";
+import a544 from "./the-contours-of-american-history.json";
+import a545 from "./the-count-of-monte-cristo.json";
+import a546 from "./the-crisis-of-islam.json";
+import a547 from "./the-crying-of-lot-49.json";
+import a548 from "./the-curious-incident-of-the-dog-in-the-night-time.json";
+import a549 from "./the-da-vinci-code.json";
+import a550 from "./the-dark-frigate.json";
+import a551 from "./the-day-of-the-locust.json";
+import a552 from "./the-days-of-abandonment.json";
+import a553 from "./the-death-of-the-heart.json";
+import a554 from "./the-decameron.json";
+import a555 from "./the-decline-and-fall-of-the-roman-empire.json";
+import a556 from "./the-denial-of-death.json";
+import a557 from "./the-devil-to-pay-in-the-backlands.json";
+import a558 from "./the-devils.json";
+import a559 from "./the-dharma-bums.json";
+import a560 from "./the-diary-of-a-young-girl.json";
+import a561 from "./the-discovery-of-the-unconscious.json";
+import a562 from "./the-divine-comedy-la-divina-commedia.json";
+import a563 from "./the-door-in-the-wall.json";
+import a564 from "./the-double-helix.json";
+import a565 from "./the-education-of-henry-adams.json";
+import a566 from "./the-egg-tree.json";
+import a567 from "./the-electric-kool-aid-acid-test.json";
+import a568 from "./the-elements-of-style.json";
+import a569 from "./the-emotional-brain.json";
+import a570 from "./the-face-of-battle.json";
+import a571 from "./the-federalist-papers.json";
+import a572 from "./the-fifth-season.json";
+import a573 from "./the-first-circle.json";
+import a574 from "./the-fool-of-the-world-and-the-flying-ship.json";
+import a575 from "./the-forge-and-the-crucible.json";
+import a576 from "./the-fratricides.json";
+import a577 from "./the-french-lieutenants-woman.json";
+import a578 from "./the-front-runner.json";
+import a579 from "./the-frontier-in-american-history.json";
+import a580 from "./the-general-theory-of-employment-interest-and-money.json";
+import a581 from "./the-gift-of-the-magi.json";
+import a582 from "./the-ginger-man.json";
+import a583 from "./the-giver.json";
+import a584 from "./the-gnostic-gospels.json";
+import a585 from "./the-goal.json";
+import a586 from "./the-god-of-small-things.json";
+import a587 from "./the-godfather.json";
+import a588 from "./the-golden-bough.json";
+import a589 from "./the-golden-bowl.json";
+import a590 from "./the-golden-notebook.json";
+import a591 from "./the-good-soldier.json";
+import a592 from "./the-gospel-according-to-peanuts.json";
+import a593 from "./the-grapes-of-wrath.json";
+import a594 from "./the-graveyard-book.json";
+import a595 from "./the-great-bridge.json";
+import a596 from "./the-great-code.json";
+import a597 from "./the-great-gatsby.json";
+import a598 from "./the-great-mother.json";
+import a599 from "./the-great-railway-bazaar.json";
+import a600 from "./the-gulag-archipelago-vol-1-vol-2-vol-3.json";
+import a601 from "./the-guns-of-august.json";
+import a602 from "./the-handmaids-tale.json";
+import a603 from "./the-hate-u-give.json";
+import a604 from "./the-heart-is-a-lonely-hunter.json";
+import a605 from "./the-heart-of-the-matter.json";
+import a606 from "./the-hiding-place.json";
+import a607 from "./the-high-king.json";
+import a608 from "./the-higher-power-of-lucky.json";
+import a609 from "./the-histories.json";
+import a610 from "./the-history-of-freedom.json";
+import a611 from "./the-hitchhikers-guide-to-the-galaxy.json";
+import a612 from "./the-hite-report.json";
+import a613 from "./the-hobbit.json";
+import a614 from "./the-horses-mouth.json";
+import a615 from "./the-house-of-god.json";
+import a616 from "./the-house-of-mirth.json";
+import a617 from "./the-house-of-morgan.json";
+import a618 from "./the-house-on-mango-street.json";
+import a619 from "./the-idiot.json";
+import a620 from "./the-illustrated-mum.json";
+import a621 from "./the-interpretation-of-dreams.json";
+import a622 from "./the-intuitionist.json";
+import a623 from "./the-journalist-and-the-murderer.json";
+import a624 from "./the-joy-luck-club.json";
+import a625 from "./the-joy-of-sex.json";
+import a626 from "./the-jungle-book.json";
+import a627 from "./the-jungle.json";
+import a628 from "./the-killer-angels.json";
+import a629 from "./the-kite-runner.json";
+import a630 from "./the-known-world.json";
+import a631 from "./the-last-of-the-mohicans.json";
+import a632 from "./the-last-samurai.json";
+import a633 from "./the-law.json";
+import a634 from "./the-legend-of-sleepy-hollow.json";
+import a635 from "./the-liberal-imagination.json";
+import a636 from "./the-lincoln-douglas-debates.json";
+import a637 from "./the-lion-the-witch-and-the-wardrobe.json";
+import a638 from "./the-little-prince.json";
+import a639 from "./the-lives-of-a-cell.json";
+import a640 from "./the-long-goodbye.json";
+import a641 from "./the-lord-of-the-rings.json";
+import a642 from "./the-lovely-bones.json";
+import a643 from "./the-magic-mountain.json";
+import a644 from "./the-magnificent-ambersons.json";
+import a645 from "./the-magus.json";
+import a646 from "./the-mainspring-of-human-progress.json";
+import a647 from "./the-making-of-the-atomic-bomb.json";
+import a648 from "./the-making-of-the-english-working-class.json";
+import a649 from "./the-maltese-falcon.json";
+import a650 from "./the-man-who-loved-children.json";
+import a651 from "./the-man-with-the-hoe.json";
+import a652 from "./the-man-without-qualities.json";
+import a653 from "./the-master-and-margarita.json";
+import a654 from "./the-matchlock-gun.json";
+import a655 from "./the-mirror-and-the-lamp.json";
+import a656 from "./the-mismeasure-of-man.json";
+import a657 from "./the-moral-judgment-of-the-child.json";
+import a658 from "./the-moviegoer.json";
+import a659 from "./the-mystery-of-capital-why-capitalism-triumphs-in-the-west-and-fails-everywhere-.json";
+import a660 from "./the-naked-and-the-dead.json";
+import a661 from "./the-naked-ape.json";
+import a662 from "./the-name-jar.json";
+import a663 from "./the-name-of-the-rose-il-nome-della-rosa.json";
+import a664 from "./the-neverending-story-die-unendliche-geschichte.json";
+import a665 from "./the-new-jim-crow.json";
+import a666 from "./the-old-man-and-the-sea.json";
+import a667 from "./the-old-wives-tale.json";
+import a668 from "./the-open-society-and-its-enemies.json";
+import a669 from "./the-origins-and-history-of-consciousness.json";
+import a670 from "./the-outsiders.json";
+import a671 from "./the-overstory.json";
+import a672 from "./the-owl-service.json";
+import a673 from "./the-painted-bird.json";
+import a674 from "./the-peloponnesian-war.json";
+import a675 from "./the-phantom-tollbooth.json";
+import a676 from "./the-picture-of-dorian-gray.json";
+import a677 from "./the-pied-piper-of-hamelin.json";
+import a678 from "./the-pilgrims-progress.json";
+import a679 from "./the-pillars-of-the-earth.json";
+import a680 from "./the-plague-la-peste.json";
+import a681 from "./the-plot-against-america.json";
+import a682 from "./the-postman-always-rings-twice.json";
+import a683 from "./the-power-and-the-glory.json";
+import a684 from "./the-power-broker.json";
+import a685 from "./the-power-of-positive-thinking.json";
+import a686 from "./the-prime-of-miss-jean-brodie.json";
+import a687 from "./the-prince.json";
+import a688 from "./the-princess-and-the-pea.json";
+import a689 from "./the-promise-of-american-life.json";
+import a690 from "./the-proper-study-of-mankind.json";
+import a691 from "./the-prophet.json";
+import a692 from "./the-quran.json";
+import a693 from "./the-ragged-trousered-philanthropists.json";
+import a694 from "./the-rainbow.json";
+import a695 from "./the-rape-of-nanking.json";
+import a696 from "./the-real-mother-goose.json";
+import a697 from "./the-recognitions.json";
+import a698 from "./the-red-and-the-black.json";
+import a699 from "./the-republic.json";
+import a700 from "./the-revolt-of-mamie-stover.json";
+import a701 from "./the-rights-of-man.json";
+import a702 from "./the-rise-and-fall-of-the-third-reich.json";
+import a703 from "./the-rise-of-theodore-roosevelt.json";
+import a704 from "./the-road-not-taken.json";
+import a705 from "./the-road.json";
+import a706 from "./the-sacred-and-the-profane.json";
+import a707 from "./the-screwtape-letters.json";
+import a708 from "./the-second-sex.json";
+import a709 from "./the-second-shift.json";
+import a710 from "./the-second-world-war.json";
+import a711 from "./the-secret-agent.json";
+import a712 from "./the-secret-garden.json";
+import a713 from "./the-secret-history.json";
+import a714 from "./the-secret.json";
+import a715 from "./the-sheltering-sky.json";
+import a716 from "./the-sirens-of-titan.json";
+import a717 from "./the-sisterhood-of-the-traveling-pants.json";
+import a718 from "./the-slave-dancer.json";
+import a719 from "./the-song-of-hiawatha.json";
+import a720 from "./the-sot-weed-factor.json";
+import a721 from "./the-souls-of-black-folk.json";
+import a722 from "./the-sound-and-the-fury.json";
+import a723 from "./the-sound-of-the-mountain.json";
+import a724 from "./the-spirit-of-the-laws.json";
+import a725 from "./the-sportswriter.json";
+import a726 from "./the-spy-who-came-in-from-the-cold.json";
+import a727 from "./the-stand.json";
+import a728 from "./the-stinky-cheese-man-and-other-fairly-stupid-tales.json";
+import a729 from "./the-stone-angel.json";
+import a730 from "./the-story-of-mankind.json";
+import a731 from "./the-story-of-my-experiments-with-truth.json";
+import a732 from "./the-story-of-the-other-wise-man.json";
+import a733 from "./the-strange-career-of-jim-crow.json";
+import a734 from "./the-strange-death-of-liberal-england.json";
+import a735 from "./the-stranger.json";
+import a736 from "./the-structure-of-scientific-revolutions.json";
+import a737 from "./the-studs-lonigan-trilogy.json";
+import a738 from "./the-sun-also-rises.json";
+import a739 from "./the-sweet-science.json";
+import a740 from "./the-sympathizer.json";
+import a741 from "./the-tale-of-genji.json";
+import a742 from "./the-tale-of-peter-rabbit.json";
+import a743 from "./the-taming-of-chance.json";
+import a744 from "./the-tao-of-physics.json";
+import a745 from "./the-thin-red-line.json";
+import a746 from "./the-thorn-birds.json";
+import a747 from "./the-tin-drum.json";
+import a748 from "./the-total-woman.json";
+import a749 from "./the-trial.json";
+import a750 from "./the-true-story-of-the-three-little-pigs.json";
+import a751 from "./the-trumpet-of-the-swan.json";
+import a752 from "./the-trumpeter-of-krakow.json";
+import a753 from "./the-twenty-one-balloons.json";
+import a754 from "./the-ugly-duckling.json";
+import a755 from "./the-varieties-of-religious-experience.json";
+import a756 from "./the-virginian.json";
+import a757 from "./the-voyages-of-doctor-dolittle.json";
+import a758 from "./the-wapshot-chronicle.json";
+import a759 from "./the-war-against-boys.json";
+import a760 from "./the-way-of-all-flesh.json";
+import a761 from "./the-wealth-of-nations.json";
+import a762 from "./the-weight-of-glory.json";
+import a763 from "./the-weirdest-people-in-the-world.json";
+import a764 from "./the-westing-game.json";
+import a765 from "./the-wheel-on-the-school.json";
+import a766 from "./the-whipping-boy.json";
+import a767 from "./the-white-stag.json";
+import a768 from "./the-will-to-power.json";
+import a769 from "./the-wind-in-the-willows.json";
+import a770 from "./the-wings-of-the-dove.json";
+import a771 from "./the-witch-of-blackbird-pond.json";
+import a772 from "./the-woman-in-white.json";
+import a773 from "./the-womens-room.json";
+import a774 from "./the-year-of-magical-thinking.json";
+import a775 from "./the-young-guard.json";
+import a776 from "./their-eyes-were-watching-god.json";
+import a777 from "./them.json";
+import a778 from "./thimble-summer.json";
+import a779 from "./things-fall-apart.json";
+import a780 from "./this-present-darkness.json";
+import a781 from "./this-time-is-different.json";
+import a782 from "./thoughts-on-government.json";
+import a783 from "./thus-spoke-zarathustra.json";
+import a784 from "./to-kill-a-mockingbird.json";
+import a785 from "./to-the-lighthouse.json";
+import a786 from "./tobacco-road.json";
+import a787 from "./tolstoy.json";
+import a788 from "./tom-sawyer.json";
+import a789 from "./totto-chan-the-little-girl-at-the-window.json";
+import a790 from "./treasure-island.json";
+import a791 from "./tree-of-smoke.json";
+import a792 from "./tristram-shandy.json";
+import a793 from "./tropic-of-cancer.json";
+import a794 from "./tuck-everlasting.json";
+import a795 from "./tuesdays-with-morrie.json";
+import a796 from "./twas-the-night-before-christmas.json";
+import a797 from "./twenty-thousand-leagues-under-the-sea.json";
+import a798 from "./two-essays-on-analytical-psychology.json";
+import a799 from "./two-new-sciences.json";
+import a800 from "./u-s-a.json";
+import a801 from "./ubik.json";
+import a802 from "./ulysses.json";
+import a803 from "./uncle-toms-cabin.json";
+import a804 from "./under-the-net.json";
+import a805 from "./under-the-volcano.json";
+import a806 from "./up-a-road-slowly.json";
+import a807 from "./up-from-slavery.json";
+import a808 from "./utopia.json";
+import a809 from "./valley-of-the-dolls.json";
+import a810 from "./vanity-fair.json";
+import a811 from "./vermeer.json";
+import a812 from "./veronica.json";
+import a813 from "./vicky-angel.json";
+import a814 from "./virgin-soil-upturned.json";
+import a815 from "./walden.json";
+import a816 from "./war-and-peace.json";
+import a817 from "./watchers.json";
+import a818 from "./watchmen.json";
+import a819 from "./waterless-mountain.json";
+import a820 from "./watership-down.json";
+import a821 from "./wayward-lives-beautiful-experiments.json";
+import a822 from "./we-are-the-ship.json";
+import a823 from "./were-going-on-a-bear-hunt.json";
+import a824 from "./west-with-the-night.json";
+import a825 from "./what-color-is-your-parachute.json";
+import a826 from "./what-to-expect-when-youre-expecting.json";
+import a827 from "./when-you-reach-me.json";
+import a828 from "./where-the-red-fern-grows.json";
+import a829 from "./where-the-sidewalk-ends.json";
+import a830 from "./white-fang.json";
+import a831 from "./white-noise.json";
+import a832 from "./who-moved-my-cheese.json";
+import a833 from "./why-we-cant-wait.json";
+import a834 from "./wide-sargasso-sea.json";
+import a835 from "./wild-swans.json";
+import a836 from "./winesburg-ohio.json";
+import a837 from "./winnie-the-pooh.json";
+import a838 from "./with-the-old-breed.json";
+import a839 from "./women-in-love.json";
+import a840 from "./words-with-power.json";
+import a841 from "./wuthering-heights.json";
+import a842 from "./young-fu-of-the-upper-yangtze.json";
+import a843 from "./zen-and-the-art-of-motorcycle-maintenance.json";
+import a844 from "./zorba-the-greek.json";
+import a845 from "./zuleika-dobson.json";
 
 export const ANALYSES: Record<string, TextAnalysis> = {
   "10-04": a0 as unknown as TextAnalysis,
@@ -1357,339 +1358,340 @@ export const ANALYSES: Record<string, TextAnalysis> = {
   "the-american-tradition": a507 as unknown as TextAnalysis,
   "the-analects": a508 as unknown as TextAnalysis,
   "the-antichrist": a509 as unknown as TextAnalysis,
-  "the-art-of-memory": a510 as unknown as TextAnalysis,
-  "the-art-of-the-soluble": a511 as unknown as TextAnalysis,
-  "the-assistant": a512 as unknown as TextAnalysis,
-  "the-autobiography-of-alice-b-toklas": a513 as unknown as TextAnalysis,
-  "the-autobiography-of-benjamin-franklin": a514 as unknown as TextAnalysis,
-  "the-autobiography-of-mark-twain": a515 as unknown as TextAnalysis,
-  "the-bermuda-triangle": a516 as unknown as TextAnalysis,
-  "the-bfg": a517 as unknown as TextAnalysis,
-  "the-big-sleep": a518 as unknown as TextAnalysis,
-  "the-book-of-disquiet": a519 as unknown as TextAnalysis,
-  "the-book-thief": a520 as unknown as TextAnalysis,
-  "the-borrowers": a521 as unknown as TextAnalysis,
-  "the-boys-of-summer": a522 as unknown as TextAnalysis,
-  "the-bridge-of-san-luis-rey": a523 as unknown as TextAnalysis,
-  "the-brief-wondrous-life-of-oscar-wao": a524 as unknown as TextAnalysis,
-  "the-brothers-karamazov": a525 as unknown as TextAnalysis,
-  "the-call-of-the-wild": a526 as unknown as TextAnalysis,
-  "the-canterbury-tales": a527 as unknown as TextAnalysis,
-  "the-castle": a528 as unknown as TextAnalysis,
-  "the-cat-who-went-to-heaven": a529 as unknown as TextAnalysis,
-  "the-catcher-in-the-rye": a530 as unknown as TextAnalysis,
-  "the-chosen": a531 as unknown as TextAnalysis,
-  "the-city-in-history": a532 as unknown as TextAnalysis,
-  "the-civil-war": a533 as unknown as TextAnalysis,
-  "the-clan-of-the-cave-bear": a534 as unknown as TextAnalysis,
-  "the-coldest-winter-ever": a535 as unknown as TextAnalysis,
-  "the-color-purple": a536 as unknown as TextAnalysis,
-  "the-colour-of-magic": a537 as unknown as TextAnalysis,
-  "the-common-sense-book-of-baby-and-child-care": a538 as unknown as TextAnalysis,
-  "the-communist-manifesto": a539 as unknown as TextAnalysis,
-  "the-complete-works-of-william-shakespeare": a540 as unknown as TextAnalysis,
-  "the-confessions-of-nat-turner": a541 as unknown as TextAnalysis,
-  "the-consolation-of-philosophy": a542 as unknown as TextAnalysis,
-  "the-contours-of-american-history": a543 as unknown as TextAnalysis,
-  "the-count-of-monte-cristo": a544 as unknown as TextAnalysis,
-  "the-crisis-of-islam": a545 as unknown as TextAnalysis,
-  "the-crying-of-lot-49": a546 as unknown as TextAnalysis,
-  "the-curious-incident-of-the-dog-in-the-night-time": a547 as unknown as TextAnalysis,
-  "the-da-vinci-code": a548 as unknown as TextAnalysis,
-  "the-dark-frigate": a549 as unknown as TextAnalysis,
-  "the-day-of-the-locust": a550 as unknown as TextAnalysis,
-  "the-days-of-abandonment": a551 as unknown as TextAnalysis,
-  "the-death-of-the-heart": a552 as unknown as TextAnalysis,
-  "the-decameron": a553 as unknown as TextAnalysis,
-  "the-decline-and-fall-of-the-roman-empire": a554 as unknown as TextAnalysis,
-  "the-denial-of-death": a555 as unknown as TextAnalysis,
-  "the-devil-to-pay-in-the-backlands": a556 as unknown as TextAnalysis,
-  "the-devils": a557 as unknown as TextAnalysis,
-  "the-dharma-bums": a558 as unknown as TextAnalysis,
-  "the-diary-of-a-young-girl": a559 as unknown as TextAnalysis,
-  "the-discovery-of-the-unconscious": a560 as unknown as TextAnalysis,
-  "the-divine-comedy-la-divina-commedia": a561 as unknown as TextAnalysis,
-  "the-door-in-the-wall": a562 as unknown as TextAnalysis,
-  "the-double-helix": a563 as unknown as TextAnalysis,
-  "the-education-of-henry-adams": a564 as unknown as TextAnalysis,
-  "the-egg-tree": a565 as unknown as TextAnalysis,
-  "the-electric-kool-aid-acid-test": a566 as unknown as TextAnalysis,
-  "the-elements-of-style": a567 as unknown as TextAnalysis,
-  "the-emotional-brain": a568 as unknown as TextAnalysis,
-  "the-face-of-battle": a569 as unknown as TextAnalysis,
-  "the-federalist-papers": a570 as unknown as TextAnalysis,
-  "the-fifth-season": a571 as unknown as TextAnalysis,
-  "the-first-circle": a572 as unknown as TextAnalysis,
-  "the-fool-of-the-world-and-the-flying-ship": a573 as unknown as TextAnalysis,
-  "the-forge-and-the-crucible": a574 as unknown as TextAnalysis,
-  "the-fratricides": a575 as unknown as TextAnalysis,
-  "the-french-lieutenants-woman": a576 as unknown as TextAnalysis,
-  "the-front-runner": a577 as unknown as TextAnalysis,
-  "the-frontier-in-american-history": a578 as unknown as TextAnalysis,
-  "the-general-theory-of-employment-interest-and-money": a579 as unknown as TextAnalysis,
-  "the-gift-of-the-magi": a580 as unknown as TextAnalysis,
-  "the-ginger-man": a581 as unknown as TextAnalysis,
-  "the-giver": a582 as unknown as TextAnalysis,
-  "the-gnostic-gospels": a583 as unknown as TextAnalysis,
-  "the-goal": a584 as unknown as TextAnalysis,
-  "the-god-of-small-things": a585 as unknown as TextAnalysis,
-  "the-godfather": a586 as unknown as TextAnalysis,
-  "the-golden-bough": a587 as unknown as TextAnalysis,
-  "the-golden-bowl": a588 as unknown as TextAnalysis,
-  "the-golden-notebook": a589 as unknown as TextAnalysis,
-  "the-good-soldier": a590 as unknown as TextAnalysis,
-  "the-gospel-according-to-peanuts": a591 as unknown as TextAnalysis,
-  "the-grapes-of-wrath": a592 as unknown as TextAnalysis,
-  "the-graveyard-book": a593 as unknown as TextAnalysis,
-  "the-great-bridge": a594 as unknown as TextAnalysis,
-  "the-great-code": a595 as unknown as TextAnalysis,
-  "the-great-gatsby": a596 as unknown as TextAnalysis,
-  "the-great-mother": a597 as unknown as TextAnalysis,
-  "the-great-railway-bazaar": a598 as unknown as TextAnalysis,
-  "the-gulag-archipelago-vol-1-vol-2-vol-3": a599 as unknown as TextAnalysis,
-  "the-guns-of-august": a600 as unknown as TextAnalysis,
-  "the-handmaids-tale": a601 as unknown as TextAnalysis,
-  "the-hate-u-give": a602 as unknown as TextAnalysis,
-  "the-heart-is-a-lonely-hunter": a603 as unknown as TextAnalysis,
-  "the-heart-of-the-matter": a604 as unknown as TextAnalysis,
-  "the-hiding-place": a605 as unknown as TextAnalysis,
-  "the-high-king": a606 as unknown as TextAnalysis,
-  "the-higher-power-of-lucky": a607 as unknown as TextAnalysis,
-  "the-histories": a608 as unknown as TextAnalysis,
-  "the-history-of-freedom": a609 as unknown as TextAnalysis,
-  "the-hitchhikers-guide-to-the-galaxy": a610 as unknown as TextAnalysis,
-  "the-hite-report": a611 as unknown as TextAnalysis,
-  "the-hobbit": a612 as unknown as TextAnalysis,
-  "the-horses-mouth": a613 as unknown as TextAnalysis,
-  "the-house-of-god": a614 as unknown as TextAnalysis,
-  "the-house-of-mirth": a615 as unknown as TextAnalysis,
-  "the-house-of-morgan": a616 as unknown as TextAnalysis,
-  "the-house-on-mango-street": a617 as unknown as TextAnalysis,
-  "the-idiot": a618 as unknown as TextAnalysis,
-  "the-illustrated-mum": a619 as unknown as TextAnalysis,
-  "the-interpretation-of-dreams": a620 as unknown as TextAnalysis,
-  "the-intuitionist": a621 as unknown as TextAnalysis,
-  "the-journalist-and-the-murderer": a622 as unknown as TextAnalysis,
-  "the-joy-luck-club": a623 as unknown as TextAnalysis,
-  "the-joy-of-sex": a624 as unknown as TextAnalysis,
-  "the-jungle-book": a625 as unknown as TextAnalysis,
-  "the-jungle": a626 as unknown as TextAnalysis,
-  "the-killer-angels": a627 as unknown as TextAnalysis,
-  "the-kite-runner": a628 as unknown as TextAnalysis,
-  "the-known-world": a629 as unknown as TextAnalysis,
-  "the-last-of-the-mohicans": a630 as unknown as TextAnalysis,
-  "the-last-samurai": a631 as unknown as TextAnalysis,
-  "the-law": a632 as unknown as TextAnalysis,
-  "the-legend-of-sleepy-hollow": a633 as unknown as TextAnalysis,
-  "the-liberal-imagination": a634 as unknown as TextAnalysis,
-  "the-lincoln-douglas-debates": a635 as unknown as TextAnalysis,
-  "the-lion-the-witch-and-the-wardrobe": a636 as unknown as TextAnalysis,
-  "the-little-prince": a637 as unknown as TextAnalysis,
-  "the-lives-of-a-cell": a638 as unknown as TextAnalysis,
-  "the-long-goodbye": a639 as unknown as TextAnalysis,
-  "the-lord-of-the-rings": a640 as unknown as TextAnalysis,
-  "the-lovely-bones": a641 as unknown as TextAnalysis,
-  "the-magic-mountain": a642 as unknown as TextAnalysis,
-  "the-magnificent-ambersons": a643 as unknown as TextAnalysis,
-  "the-magus": a644 as unknown as TextAnalysis,
-  "the-mainspring-of-human-progress": a645 as unknown as TextAnalysis,
-  "the-making-of-the-atomic-bomb": a646 as unknown as TextAnalysis,
-  "the-making-of-the-english-working-class": a647 as unknown as TextAnalysis,
-  "the-maltese-falcon": a648 as unknown as TextAnalysis,
-  "the-man-who-loved-children": a649 as unknown as TextAnalysis,
-  "the-man-with-the-hoe": a650 as unknown as TextAnalysis,
-  "the-man-without-qualities": a651 as unknown as TextAnalysis,
-  "the-master-and-margarita": a652 as unknown as TextAnalysis,
-  "the-matchlock-gun": a653 as unknown as TextAnalysis,
-  "the-mirror-and-the-lamp": a654 as unknown as TextAnalysis,
-  "the-mismeasure-of-man": a655 as unknown as TextAnalysis,
-  "the-moral-judgment-of-the-child": a656 as unknown as TextAnalysis,
-  "the-moviegoer": a657 as unknown as TextAnalysis,
-  "the-mystery-of-capital-why-capitalism-triumphs-in-the-west-and-fails-everywhere-": a658 as unknown as TextAnalysis,
-  "the-naked-and-the-dead": a659 as unknown as TextAnalysis,
-  "the-naked-ape": a660 as unknown as TextAnalysis,
-  "the-name-jar": a661 as unknown as TextAnalysis,
-  "the-name-of-the-rose-il-nome-della-rosa": a662 as unknown as TextAnalysis,
-  "the-neverending-story-die-unendliche-geschichte": a663 as unknown as TextAnalysis,
-  "the-new-jim-crow": a664 as unknown as TextAnalysis,
-  "the-old-man-and-the-sea": a665 as unknown as TextAnalysis,
-  "the-old-wives-tale": a666 as unknown as TextAnalysis,
-  "the-open-society-and-its-enemies": a667 as unknown as TextAnalysis,
-  "the-origins-and-history-of-consciousness": a668 as unknown as TextAnalysis,
-  "the-outsiders": a669 as unknown as TextAnalysis,
-  "the-overstory": a670 as unknown as TextAnalysis,
-  "the-owl-service": a671 as unknown as TextAnalysis,
-  "the-painted-bird": a672 as unknown as TextAnalysis,
-  "the-peloponnesian-war": a673 as unknown as TextAnalysis,
-  "the-phantom-tollbooth": a674 as unknown as TextAnalysis,
-  "the-picture-of-dorian-gray": a675 as unknown as TextAnalysis,
-  "the-pied-piper-of-hamelin": a676 as unknown as TextAnalysis,
-  "the-pilgrims-progress": a677 as unknown as TextAnalysis,
-  "the-pillars-of-the-earth": a678 as unknown as TextAnalysis,
-  "the-plague-la-peste": a679 as unknown as TextAnalysis,
-  "the-plot-against-america": a680 as unknown as TextAnalysis,
-  "the-postman-always-rings-twice": a681 as unknown as TextAnalysis,
-  "the-power-and-the-glory": a682 as unknown as TextAnalysis,
-  "the-power-broker": a683 as unknown as TextAnalysis,
-  "the-power-of-positive-thinking": a684 as unknown as TextAnalysis,
-  "the-prime-of-miss-jean-brodie": a685 as unknown as TextAnalysis,
-  "the-prince": a686 as unknown as TextAnalysis,
-  "the-princess-and-the-pea": a687 as unknown as TextAnalysis,
-  "the-promise-of-american-life": a688 as unknown as TextAnalysis,
-  "the-proper-study-of-mankind": a689 as unknown as TextAnalysis,
-  "the-prophet": a690 as unknown as TextAnalysis,
-  "the-quran": a691 as unknown as TextAnalysis,
-  "the-ragged-trousered-philanthropists": a692 as unknown as TextAnalysis,
-  "the-rainbow": a693 as unknown as TextAnalysis,
-  "the-rape-of-nanking": a694 as unknown as TextAnalysis,
-  "the-real-mother-goose": a695 as unknown as TextAnalysis,
-  "the-recognitions": a696 as unknown as TextAnalysis,
-  "the-red-and-the-black": a697 as unknown as TextAnalysis,
-  "the-republic": a698 as unknown as TextAnalysis,
-  "the-revolt-of-mamie-stover": a699 as unknown as TextAnalysis,
-  "the-rights-of-man": a700 as unknown as TextAnalysis,
-  "the-rise-and-fall-of-the-third-reich": a701 as unknown as TextAnalysis,
-  "the-rise-of-theodore-roosevelt": a702 as unknown as TextAnalysis,
-  "the-road-not-taken": a703 as unknown as TextAnalysis,
-  "the-road": a704 as unknown as TextAnalysis,
-  "the-sacred-and-the-profane": a705 as unknown as TextAnalysis,
-  "the-screwtape-letters": a706 as unknown as TextAnalysis,
-  "the-second-sex": a707 as unknown as TextAnalysis,
-  "the-second-shift": a708 as unknown as TextAnalysis,
-  "the-second-world-war": a709 as unknown as TextAnalysis,
-  "the-secret-agent": a710 as unknown as TextAnalysis,
-  "the-secret-garden": a711 as unknown as TextAnalysis,
-  "the-secret-history": a712 as unknown as TextAnalysis,
-  "the-secret": a713 as unknown as TextAnalysis,
-  "the-sheltering-sky": a714 as unknown as TextAnalysis,
-  "the-sirens-of-titan": a715 as unknown as TextAnalysis,
-  "the-sisterhood-of-the-traveling-pants": a716 as unknown as TextAnalysis,
-  "the-slave-dancer": a717 as unknown as TextAnalysis,
-  "the-song-of-hiawatha": a718 as unknown as TextAnalysis,
-  "the-sot-weed-factor": a719 as unknown as TextAnalysis,
-  "the-souls-of-black-folk": a720 as unknown as TextAnalysis,
-  "the-sound-and-the-fury": a721 as unknown as TextAnalysis,
-  "the-sound-of-the-mountain": a722 as unknown as TextAnalysis,
-  "the-spirit-of-the-laws": a723 as unknown as TextAnalysis,
-  "the-sportswriter": a724 as unknown as TextAnalysis,
-  "the-spy-who-came-in-from-the-cold": a725 as unknown as TextAnalysis,
-  "the-stand": a726 as unknown as TextAnalysis,
-  "the-stinky-cheese-man-and-other-fairly-stupid-tales": a727 as unknown as TextAnalysis,
-  "the-stone-angel": a728 as unknown as TextAnalysis,
-  "the-story-of-mankind": a729 as unknown as TextAnalysis,
-  "the-story-of-my-experiments-with-truth": a730 as unknown as TextAnalysis,
-  "the-story-of-the-other-wise-man": a731 as unknown as TextAnalysis,
-  "the-strange-career-of-jim-crow": a732 as unknown as TextAnalysis,
-  "the-strange-death-of-liberal-england": a733 as unknown as TextAnalysis,
-  "the-stranger": a734 as unknown as TextAnalysis,
-  "the-structure-of-scientific-revolutions": a735 as unknown as TextAnalysis,
-  "the-studs-lonigan-trilogy": a736 as unknown as TextAnalysis,
-  "the-sun-also-rises": a737 as unknown as TextAnalysis,
-  "the-sweet-science": a738 as unknown as TextAnalysis,
-  "the-sympathizer": a739 as unknown as TextAnalysis,
-  "the-tale-of-genji": a740 as unknown as TextAnalysis,
-  "the-tale-of-peter-rabbit": a741 as unknown as TextAnalysis,
-  "the-taming-of-chance": a742 as unknown as TextAnalysis,
-  "the-tao-of-physics": a743 as unknown as TextAnalysis,
-  "the-thin-red-line": a744 as unknown as TextAnalysis,
-  "the-thorn-birds": a745 as unknown as TextAnalysis,
-  "the-tin-drum": a746 as unknown as TextAnalysis,
-  "the-total-woman": a747 as unknown as TextAnalysis,
-  "the-trial": a748 as unknown as TextAnalysis,
-  "the-true-story-of-the-three-little-pigs": a749 as unknown as TextAnalysis,
-  "the-trumpet-of-the-swan": a750 as unknown as TextAnalysis,
-  "the-trumpeter-of-krakow": a751 as unknown as TextAnalysis,
-  "the-twenty-one-balloons": a752 as unknown as TextAnalysis,
-  "the-ugly-duckling": a753 as unknown as TextAnalysis,
-  "the-varieties-of-religious-experience": a754 as unknown as TextAnalysis,
-  "the-virginian": a755 as unknown as TextAnalysis,
-  "the-voyages-of-doctor-dolittle": a756 as unknown as TextAnalysis,
-  "the-wapshot-chronicle": a757 as unknown as TextAnalysis,
-  "the-war-against-boys": a758 as unknown as TextAnalysis,
-  "the-way-of-all-flesh": a759 as unknown as TextAnalysis,
-  "the-wealth-of-nations": a760 as unknown as TextAnalysis,
-  "the-weight-of-glory": a761 as unknown as TextAnalysis,
-  "the-weirdest-people-in-the-world": a762 as unknown as TextAnalysis,
-  "the-westing-game": a763 as unknown as TextAnalysis,
-  "the-wheel-on-the-school": a764 as unknown as TextAnalysis,
-  "the-whipping-boy": a765 as unknown as TextAnalysis,
-  "the-white-stag": a766 as unknown as TextAnalysis,
-  "the-will-to-power": a767 as unknown as TextAnalysis,
-  "the-wind-in-the-willows": a768 as unknown as TextAnalysis,
-  "the-wings-of-the-dove": a769 as unknown as TextAnalysis,
-  "the-witch-of-blackbird-pond": a770 as unknown as TextAnalysis,
-  "the-woman-in-white": a771 as unknown as TextAnalysis,
-  "the-womens-room": a772 as unknown as TextAnalysis,
-  "the-year-of-magical-thinking": a773 as unknown as TextAnalysis,
-  "the-young-guard": a774 as unknown as TextAnalysis,
-  "their-eyes-were-watching-god": a775 as unknown as TextAnalysis,
-  "them": a776 as unknown as TextAnalysis,
-  "thimble-summer": a777 as unknown as TextAnalysis,
-  "things-fall-apart": a778 as unknown as TextAnalysis,
-  "this-present-darkness": a779 as unknown as TextAnalysis,
-  "this-time-is-different": a780 as unknown as TextAnalysis,
-  "thoughts-on-government": a781 as unknown as TextAnalysis,
-  "thus-spoke-zarathustra": a782 as unknown as TextAnalysis,
-  "to-kill-a-mockingbird": a783 as unknown as TextAnalysis,
-  "to-the-lighthouse": a784 as unknown as TextAnalysis,
-  "tobacco-road": a785 as unknown as TextAnalysis,
-  "tolstoy": a786 as unknown as TextAnalysis,
-  "tom-sawyer": a787 as unknown as TextAnalysis,
-  "totto-chan-the-little-girl-at-the-window": a788 as unknown as TextAnalysis,
-  "treasure-island": a789 as unknown as TextAnalysis,
-  "tree-of-smoke": a790 as unknown as TextAnalysis,
-  "tristram-shandy": a791 as unknown as TextAnalysis,
-  "tropic-of-cancer": a792 as unknown as TextAnalysis,
-  "tuck-everlasting": a793 as unknown as TextAnalysis,
-  "tuesdays-with-morrie": a794 as unknown as TextAnalysis,
-  "twas-the-night-before-christmas": a795 as unknown as TextAnalysis,
-  "twenty-thousand-leagues-under-the-sea": a796 as unknown as TextAnalysis,
-  "two-essays-on-analytical-psychology": a797 as unknown as TextAnalysis,
-  "two-new-sciences": a798 as unknown as TextAnalysis,
-  "u-s-a": a799 as unknown as TextAnalysis,
-  "ubik": a800 as unknown as TextAnalysis,
-  "ulysses": a801 as unknown as TextAnalysis,
-  "uncle-toms-cabin": a802 as unknown as TextAnalysis,
-  "under-the-net": a803 as unknown as TextAnalysis,
-  "under-the-volcano": a804 as unknown as TextAnalysis,
-  "up-a-road-slowly": a805 as unknown as TextAnalysis,
-  "up-from-slavery": a806 as unknown as TextAnalysis,
-  "utopia": a807 as unknown as TextAnalysis,
-  "valley-of-the-dolls": a808 as unknown as TextAnalysis,
-  "vanity-fair": a809 as unknown as TextAnalysis,
-  "vermeer": a810 as unknown as TextAnalysis,
-  "veronica": a811 as unknown as TextAnalysis,
-  "vicky-angel": a812 as unknown as TextAnalysis,
-  "virgin-soil-upturned": a813 as unknown as TextAnalysis,
-  "walden": a814 as unknown as TextAnalysis,
-  "war-and-peace": a815 as unknown as TextAnalysis,
-  "watchers": a816 as unknown as TextAnalysis,
-  "watchmen": a817 as unknown as TextAnalysis,
-  "waterless-mountain": a818 as unknown as TextAnalysis,
-  "watership-down": a819 as unknown as TextAnalysis,
-  "wayward-lives-beautiful-experiments": a820 as unknown as TextAnalysis,
-  "we-are-the-ship": a821 as unknown as TextAnalysis,
-  "were-going-on-a-bear-hunt": a822 as unknown as TextAnalysis,
-  "west-with-the-night": a823 as unknown as TextAnalysis,
-  "what-color-is-your-parachute": a824 as unknown as TextAnalysis,
-  "what-to-expect-when-youre-expecting": a825 as unknown as TextAnalysis,
-  "when-you-reach-me": a826 as unknown as TextAnalysis,
-  "where-the-red-fern-grows": a827 as unknown as TextAnalysis,
-  "where-the-sidewalk-ends": a828 as unknown as TextAnalysis,
-  "white-fang": a829 as unknown as TextAnalysis,
-  "white-noise": a830 as unknown as TextAnalysis,
-  "who-moved-my-cheese": a831 as unknown as TextAnalysis,
-  "why-we-cant-wait": a832 as unknown as TextAnalysis,
-  "wide-sargasso-sea": a833 as unknown as TextAnalysis,
-  "wild-swans": a834 as unknown as TextAnalysis,
-  "winesburg-ohio": a835 as unknown as TextAnalysis,
-  "winnie-the-pooh": a836 as unknown as TextAnalysis,
-  "with-the-old-breed": a837 as unknown as TextAnalysis,
-  "women-in-love": a838 as unknown as TextAnalysis,
-  "words-with-power": a839 as unknown as TextAnalysis,
-  "wuthering-heights": a840 as unknown as TextAnalysis,
-  "young-fu-of-the-upper-yangtze": a841 as unknown as TextAnalysis,
-  "zen-and-the-art-of-motorcycle-maintenance": a842 as unknown as TextAnalysis,
-  "zorba-the-greek": a843 as unknown as TextAnalysis,
-  "zuleika-dobson": a844 as unknown as TextAnalysis,
+  "the-arabian-nights": a510 as unknown as TextAnalysis,
+  "the-art-of-memory": a511 as unknown as TextAnalysis,
+  "the-art-of-the-soluble": a512 as unknown as TextAnalysis,
+  "the-assistant": a513 as unknown as TextAnalysis,
+  "the-autobiography-of-alice-b-toklas": a514 as unknown as TextAnalysis,
+  "the-autobiography-of-benjamin-franklin": a515 as unknown as TextAnalysis,
+  "the-autobiography-of-mark-twain": a516 as unknown as TextAnalysis,
+  "the-bermuda-triangle": a517 as unknown as TextAnalysis,
+  "the-bfg": a518 as unknown as TextAnalysis,
+  "the-big-sleep": a519 as unknown as TextAnalysis,
+  "the-book-of-disquiet": a520 as unknown as TextAnalysis,
+  "the-book-thief": a521 as unknown as TextAnalysis,
+  "the-borrowers": a522 as unknown as TextAnalysis,
+  "the-boys-of-summer": a523 as unknown as TextAnalysis,
+  "the-bridge-of-san-luis-rey": a524 as unknown as TextAnalysis,
+  "the-brief-wondrous-life-of-oscar-wao": a525 as unknown as TextAnalysis,
+  "the-brothers-karamazov": a526 as unknown as TextAnalysis,
+  "the-call-of-the-wild": a527 as unknown as TextAnalysis,
+  "the-canterbury-tales": a528 as unknown as TextAnalysis,
+  "the-castle": a529 as unknown as TextAnalysis,
+  "the-cat-who-went-to-heaven": a530 as unknown as TextAnalysis,
+  "the-catcher-in-the-rye": a531 as unknown as TextAnalysis,
+  "the-chosen": a532 as unknown as TextAnalysis,
+  "the-city-in-history": a533 as unknown as TextAnalysis,
+  "the-civil-war": a534 as unknown as TextAnalysis,
+  "the-clan-of-the-cave-bear": a535 as unknown as TextAnalysis,
+  "the-coldest-winter-ever": a536 as unknown as TextAnalysis,
+  "the-color-purple": a537 as unknown as TextAnalysis,
+  "the-colour-of-magic": a538 as unknown as TextAnalysis,
+  "the-common-sense-book-of-baby-and-child-care": a539 as unknown as TextAnalysis,
+  "the-communist-manifesto": a540 as unknown as TextAnalysis,
+  "the-complete-works-of-william-shakespeare": a541 as unknown as TextAnalysis,
+  "the-confessions-of-nat-turner": a542 as unknown as TextAnalysis,
+  "the-consolation-of-philosophy": a543 as unknown as TextAnalysis,
+  "the-contours-of-american-history": a544 as unknown as TextAnalysis,
+  "the-count-of-monte-cristo": a545 as unknown as TextAnalysis,
+  "the-crisis-of-islam": a546 as unknown as TextAnalysis,
+  "the-crying-of-lot-49": a547 as unknown as TextAnalysis,
+  "the-curious-incident-of-the-dog-in-the-night-time": a548 as unknown as TextAnalysis,
+  "the-da-vinci-code": a549 as unknown as TextAnalysis,
+  "the-dark-frigate": a550 as unknown as TextAnalysis,
+  "the-day-of-the-locust": a551 as unknown as TextAnalysis,
+  "the-days-of-abandonment": a552 as unknown as TextAnalysis,
+  "the-death-of-the-heart": a553 as unknown as TextAnalysis,
+  "the-decameron": a554 as unknown as TextAnalysis,
+  "the-decline-and-fall-of-the-roman-empire": a555 as unknown as TextAnalysis,
+  "the-denial-of-death": a556 as unknown as TextAnalysis,
+  "the-devil-to-pay-in-the-backlands": a557 as unknown as TextAnalysis,
+  "the-devils": a558 as unknown as TextAnalysis,
+  "the-dharma-bums": a559 as unknown as TextAnalysis,
+  "the-diary-of-a-young-girl": a560 as unknown as TextAnalysis,
+  "the-discovery-of-the-unconscious": a561 as unknown as TextAnalysis,
+  "the-divine-comedy-la-divina-commedia": a562 as unknown as TextAnalysis,
+  "the-door-in-the-wall": a563 as unknown as TextAnalysis,
+  "the-double-helix": a564 as unknown as TextAnalysis,
+  "the-education-of-henry-adams": a565 as unknown as TextAnalysis,
+  "the-egg-tree": a566 as unknown as TextAnalysis,
+  "the-electric-kool-aid-acid-test": a567 as unknown as TextAnalysis,
+  "the-elements-of-style": a568 as unknown as TextAnalysis,
+  "the-emotional-brain": a569 as unknown as TextAnalysis,
+  "the-face-of-battle": a570 as unknown as TextAnalysis,
+  "the-federalist-papers": a571 as unknown as TextAnalysis,
+  "the-fifth-season": a572 as unknown as TextAnalysis,
+  "the-first-circle": a573 as unknown as TextAnalysis,
+  "the-fool-of-the-world-and-the-flying-ship": a574 as unknown as TextAnalysis,
+  "the-forge-and-the-crucible": a575 as unknown as TextAnalysis,
+  "the-fratricides": a576 as unknown as TextAnalysis,
+  "the-french-lieutenants-woman": a577 as unknown as TextAnalysis,
+  "the-front-runner": a578 as unknown as TextAnalysis,
+  "the-frontier-in-american-history": a579 as unknown as TextAnalysis,
+  "the-general-theory-of-employment-interest-and-money": a580 as unknown as TextAnalysis,
+  "the-gift-of-the-magi": a581 as unknown as TextAnalysis,
+  "the-ginger-man": a582 as unknown as TextAnalysis,
+  "the-giver": a583 as unknown as TextAnalysis,
+  "the-gnostic-gospels": a584 as unknown as TextAnalysis,
+  "the-goal": a585 as unknown as TextAnalysis,
+  "the-god-of-small-things": a586 as unknown as TextAnalysis,
+  "the-godfather": a587 as unknown as TextAnalysis,
+  "the-golden-bough": a588 as unknown as TextAnalysis,
+  "the-golden-bowl": a589 as unknown as TextAnalysis,
+  "the-golden-notebook": a590 as unknown as TextAnalysis,
+  "the-good-soldier": a591 as unknown as TextAnalysis,
+  "the-gospel-according-to-peanuts": a592 as unknown as TextAnalysis,
+  "the-grapes-of-wrath": a593 as unknown as TextAnalysis,
+  "the-graveyard-book": a594 as unknown as TextAnalysis,
+  "the-great-bridge": a595 as unknown as TextAnalysis,
+  "the-great-code": a596 as unknown as TextAnalysis,
+  "the-great-gatsby": a597 as unknown as TextAnalysis,
+  "the-great-mother": a598 as unknown as TextAnalysis,
+  "the-great-railway-bazaar": a599 as unknown as TextAnalysis,
+  "the-gulag-archipelago-vol-1-vol-2-vol-3": a600 as unknown as TextAnalysis,
+  "the-guns-of-august": a601 as unknown as TextAnalysis,
+  "the-handmaids-tale": a602 as unknown as TextAnalysis,
+  "the-hate-u-give": a603 as unknown as TextAnalysis,
+  "the-heart-is-a-lonely-hunter": a604 as unknown as TextAnalysis,
+  "the-heart-of-the-matter": a605 as unknown as TextAnalysis,
+  "the-hiding-place": a606 as unknown as TextAnalysis,
+  "the-high-king": a607 as unknown as TextAnalysis,
+  "the-higher-power-of-lucky": a608 as unknown as TextAnalysis,
+  "the-histories": a609 as unknown as TextAnalysis,
+  "the-history-of-freedom": a610 as unknown as TextAnalysis,
+  "the-hitchhikers-guide-to-the-galaxy": a611 as unknown as TextAnalysis,
+  "the-hite-report": a612 as unknown as TextAnalysis,
+  "the-hobbit": a613 as unknown as TextAnalysis,
+  "the-horses-mouth": a614 as unknown as TextAnalysis,
+  "the-house-of-god": a615 as unknown as TextAnalysis,
+  "the-house-of-mirth": a616 as unknown as TextAnalysis,
+  "the-house-of-morgan": a617 as unknown as TextAnalysis,
+  "the-house-on-mango-street": a618 as unknown as TextAnalysis,
+  "the-idiot": a619 as unknown as TextAnalysis,
+  "the-illustrated-mum": a620 as unknown as TextAnalysis,
+  "the-interpretation-of-dreams": a621 as unknown as TextAnalysis,
+  "the-intuitionist": a622 as unknown as TextAnalysis,
+  "the-journalist-and-the-murderer": a623 as unknown as TextAnalysis,
+  "the-joy-luck-club": a624 as unknown as TextAnalysis,
+  "the-joy-of-sex": a625 as unknown as TextAnalysis,
+  "the-jungle-book": a626 as unknown as TextAnalysis,
+  "the-jungle": a627 as unknown as TextAnalysis,
+  "the-killer-angels": a628 as unknown as TextAnalysis,
+  "the-kite-runner": a629 as unknown as TextAnalysis,
+  "the-known-world": a630 as unknown as TextAnalysis,
+  "the-last-of-the-mohicans": a631 as unknown as TextAnalysis,
+  "the-last-samurai": a632 as unknown as TextAnalysis,
+  "the-law": a633 as unknown as TextAnalysis,
+  "the-legend-of-sleepy-hollow": a634 as unknown as TextAnalysis,
+  "the-liberal-imagination": a635 as unknown as TextAnalysis,
+  "the-lincoln-douglas-debates": a636 as unknown as TextAnalysis,
+  "the-lion-the-witch-and-the-wardrobe": a637 as unknown as TextAnalysis,
+  "the-little-prince": a638 as unknown as TextAnalysis,
+  "the-lives-of-a-cell": a639 as unknown as TextAnalysis,
+  "the-long-goodbye": a640 as unknown as TextAnalysis,
+  "the-lord-of-the-rings": a641 as unknown as TextAnalysis,
+  "the-lovely-bones": a642 as unknown as TextAnalysis,
+  "the-magic-mountain": a643 as unknown as TextAnalysis,
+  "the-magnificent-ambersons": a644 as unknown as TextAnalysis,
+  "the-magus": a645 as unknown as TextAnalysis,
+  "the-mainspring-of-human-progress": a646 as unknown as TextAnalysis,
+  "the-making-of-the-atomic-bomb": a647 as unknown as TextAnalysis,
+  "the-making-of-the-english-working-class": a648 as unknown as TextAnalysis,
+  "the-maltese-falcon": a649 as unknown as TextAnalysis,
+  "the-man-who-loved-children": a650 as unknown as TextAnalysis,
+  "the-man-with-the-hoe": a651 as unknown as TextAnalysis,
+  "the-man-without-qualities": a652 as unknown as TextAnalysis,
+  "the-master-and-margarita": a653 as unknown as TextAnalysis,
+  "the-matchlock-gun": a654 as unknown as TextAnalysis,
+  "the-mirror-and-the-lamp": a655 as unknown as TextAnalysis,
+  "the-mismeasure-of-man": a656 as unknown as TextAnalysis,
+  "the-moral-judgment-of-the-child": a657 as unknown as TextAnalysis,
+  "the-moviegoer": a658 as unknown as TextAnalysis,
+  "the-mystery-of-capital-why-capitalism-triumphs-in-the-west-and-fails-everywhere-": a659 as unknown as TextAnalysis,
+  "the-naked-and-the-dead": a660 as unknown as TextAnalysis,
+  "the-naked-ape": a661 as unknown as TextAnalysis,
+  "the-name-jar": a662 as unknown as TextAnalysis,
+  "the-name-of-the-rose-il-nome-della-rosa": a663 as unknown as TextAnalysis,
+  "the-neverending-story-die-unendliche-geschichte": a664 as unknown as TextAnalysis,
+  "the-new-jim-crow": a665 as unknown as TextAnalysis,
+  "the-old-man-and-the-sea": a666 as unknown as TextAnalysis,
+  "the-old-wives-tale": a667 as unknown as TextAnalysis,
+  "the-open-society-and-its-enemies": a668 as unknown as TextAnalysis,
+  "the-origins-and-history-of-consciousness": a669 as unknown as TextAnalysis,
+  "the-outsiders": a670 as unknown as TextAnalysis,
+  "the-overstory": a671 as unknown as TextAnalysis,
+  "the-owl-service": a672 as unknown as TextAnalysis,
+  "the-painted-bird": a673 as unknown as TextAnalysis,
+  "the-peloponnesian-war": a674 as unknown as TextAnalysis,
+  "the-phantom-tollbooth": a675 as unknown as TextAnalysis,
+  "the-picture-of-dorian-gray": a676 as unknown as TextAnalysis,
+  "the-pied-piper-of-hamelin": a677 as unknown as TextAnalysis,
+  "the-pilgrims-progress": a678 as unknown as TextAnalysis,
+  "the-pillars-of-the-earth": a679 as unknown as TextAnalysis,
+  "the-plague-la-peste": a680 as unknown as TextAnalysis,
+  "the-plot-against-america": a681 as unknown as TextAnalysis,
+  "the-postman-always-rings-twice": a682 as unknown as TextAnalysis,
+  "the-power-and-the-glory": a683 as unknown as TextAnalysis,
+  "the-power-broker": a684 as unknown as TextAnalysis,
+  "the-power-of-positive-thinking": a685 as unknown as TextAnalysis,
+  "the-prime-of-miss-jean-brodie": a686 as unknown as TextAnalysis,
+  "the-prince": a687 as unknown as TextAnalysis,
+  "the-princess-and-the-pea": a688 as unknown as TextAnalysis,
+  "the-promise-of-american-life": a689 as unknown as TextAnalysis,
+  "the-proper-study-of-mankind": a690 as unknown as TextAnalysis,
+  "the-prophet": a691 as unknown as TextAnalysis,
+  "the-quran": a692 as unknown as TextAnalysis,
+  "the-ragged-trousered-philanthropists": a693 as unknown as TextAnalysis,
+  "the-rainbow": a694 as unknown as TextAnalysis,
+  "the-rape-of-nanking": a695 as unknown as TextAnalysis,
+  "the-real-mother-goose": a696 as unknown as TextAnalysis,
+  "the-recognitions": a697 as unknown as TextAnalysis,
+  "the-red-and-the-black": a698 as unknown as TextAnalysis,
+  "the-republic": a699 as unknown as TextAnalysis,
+  "the-revolt-of-mamie-stover": a700 as unknown as TextAnalysis,
+  "the-rights-of-man": a701 as unknown as TextAnalysis,
+  "the-rise-and-fall-of-the-third-reich": a702 as unknown as TextAnalysis,
+  "the-rise-of-theodore-roosevelt": a703 as unknown as TextAnalysis,
+  "the-road-not-taken": a704 as unknown as TextAnalysis,
+  "the-road": a705 as unknown as TextAnalysis,
+  "the-sacred-and-the-profane": a706 as unknown as TextAnalysis,
+  "the-screwtape-letters": a707 as unknown as TextAnalysis,
+  "the-second-sex": a708 as unknown as TextAnalysis,
+  "the-second-shift": a709 as unknown as TextAnalysis,
+  "the-second-world-war": a710 as unknown as TextAnalysis,
+  "the-secret-agent": a711 as unknown as TextAnalysis,
+  "the-secret-garden": a712 as unknown as TextAnalysis,
+  "the-secret-history": a713 as unknown as TextAnalysis,
+  "the-secret": a714 as unknown as TextAnalysis,
+  "the-sheltering-sky": a715 as unknown as TextAnalysis,
+  "the-sirens-of-titan": a716 as unknown as TextAnalysis,
+  "the-sisterhood-of-the-traveling-pants": a717 as unknown as TextAnalysis,
+  "the-slave-dancer": a718 as unknown as TextAnalysis,
+  "the-song-of-hiawatha": a719 as unknown as TextAnalysis,
+  "the-sot-weed-factor": a720 as unknown as TextAnalysis,
+  "the-souls-of-black-folk": a721 as unknown as TextAnalysis,
+  "the-sound-and-the-fury": a722 as unknown as TextAnalysis,
+  "the-sound-of-the-mountain": a723 as unknown as TextAnalysis,
+  "the-spirit-of-the-laws": a724 as unknown as TextAnalysis,
+  "the-sportswriter": a725 as unknown as TextAnalysis,
+  "the-spy-who-came-in-from-the-cold": a726 as unknown as TextAnalysis,
+  "the-stand": a727 as unknown as TextAnalysis,
+  "the-stinky-cheese-man-and-other-fairly-stupid-tales": a728 as unknown as TextAnalysis,
+  "the-stone-angel": a729 as unknown as TextAnalysis,
+  "the-story-of-mankind": a730 as unknown as TextAnalysis,
+  "the-story-of-my-experiments-with-truth": a731 as unknown as TextAnalysis,
+  "the-story-of-the-other-wise-man": a732 as unknown as TextAnalysis,
+  "the-strange-career-of-jim-crow": a733 as unknown as TextAnalysis,
+  "the-strange-death-of-liberal-england": a734 as unknown as TextAnalysis,
+  "the-stranger": a735 as unknown as TextAnalysis,
+  "the-structure-of-scientific-revolutions": a736 as unknown as TextAnalysis,
+  "the-studs-lonigan-trilogy": a737 as unknown as TextAnalysis,
+  "the-sun-also-rises": a738 as unknown as TextAnalysis,
+  "the-sweet-science": a739 as unknown as TextAnalysis,
+  "the-sympathizer": a740 as unknown as TextAnalysis,
+  "the-tale-of-genji": a741 as unknown as TextAnalysis,
+  "the-tale-of-peter-rabbit": a742 as unknown as TextAnalysis,
+  "the-taming-of-chance": a743 as unknown as TextAnalysis,
+  "the-tao-of-physics": a744 as unknown as TextAnalysis,
+  "the-thin-red-line": a745 as unknown as TextAnalysis,
+  "the-thorn-birds": a746 as unknown as TextAnalysis,
+  "the-tin-drum": a747 as unknown as TextAnalysis,
+  "the-total-woman": a748 as unknown as TextAnalysis,
+  "the-trial": a749 as unknown as TextAnalysis,
+  "the-true-story-of-the-three-little-pigs": a750 as unknown as TextAnalysis,
+  "the-trumpet-of-the-swan": a751 as unknown as TextAnalysis,
+  "the-trumpeter-of-krakow": a752 as unknown as TextAnalysis,
+  "the-twenty-one-balloons": a753 as unknown as TextAnalysis,
+  "the-ugly-duckling": a754 as unknown as TextAnalysis,
+  "the-varieties-of-religious-experience": a755 as unknown as TextAnalysis,
+  "the-virginian": a756 as unknown as TextAnalysis,
+  "the-voyages-of-doctor-dolittle": a757 as unknown as TextAnalysis,
+  "the-wapshot-chronicle": a758 as unknown as TextAnalysis,
+  "the-war-against-boys": a759 as unknown as TextAnalysis,
+  "the-way-of-all-flesh": a760 as unknown as TextAnalysis,
+  "the-wealth-of-nations": a761 as unknown as TextAnalysis,
+  "the-weight-of-glory": a762 as unknown as TextAnalysis,
+  "the-weirdest-people-in-the-world": a763 as unknown as TextAnalysis,
+  "the-westing-game": a764 as unknown as TextAnalysis,
+  "the-wheel-on-the-school": a765 as unknown as TextAnalysis,
+  "the-whipping-boy": a766 as unknown as TextAnalysis,
+  "the-white-stag": a767 as unknown as TextAnalysis,
+  "the-will-to-power": a768 as unknown as TextAnalysis,
+  "the-wind-in-the-willows": a769 as unknown as TextAnalysis,
+  "the-wings-of-the-dove": a770 as unknown as TextAnalysis,
+  "the-witch-of-blackbird-pond": a771 as unknown as TextAnalysis,
+  "the-woman-in-white": a772 as unknown as TextAnalysis,
+  "the-womens-room": a773 as unknown as TextAnalysis,
+  "the-year-of-magical-thinking": a774 as unknown as TextAnalysis,
+  "the-young-guard": a775 as unknown as TextAnalysis,
+  "their-eyes-were-watching-god": a776 as unknown as TextAnalysis,
+  "them": a777 as unknown as TextAnalysis,
+  "thimble-summer": a778 as unknown as TextAnalysis,
+  "things-fall-apart": a779 as unknown as TextAnalysis,
+  "this-present-darkness": a780 as unknown as TextAnalysis,
+  "this-time-is-different": a781 as unknown as TextAnalysis,
+  "thoughts-on-government": a782 as unknown as TextAnalysis,
+  "thus-spoke-zarathustra": a783 as unknown as TextAnalysis,
+  "to-kill-a-mockingbird": a784 as unknown as TextAnalysis,
+  "to-the-lighthouse": a785 as unknown as TextAnalysis,
+  "tobacco-road": a786 as unknown as TextAnalysis,
+  "tolstoy": a787 as unknown as TextAnalysis,
+  "tom-sawyer": a788 as unknown as TextAnalysis,
+  "totto-chan-the-little-girl-at-the-window": a789 as unknown as TextAnalysis,
+  "treasure-island": a790 as unknown as TextAnalysis,
+  "tree-of-smoke": a791 as unknown as TextAnalysis,
+  "tristram-shandy": a792 as unknown as TextAnalysis,
+  "tropic-of-cancer": a793 as unknown as TextAnalysis,
+  "tuck-everlasting": a794 as unknown as TextAnalysis,
+  "tuesdays-with-morrie": a795 as unknown as TextAnalysis,
+  "twas-the-night-before-christmas": a796 as unknown as TextAnalysis,
+  "twenty-thousand-leagues-under-the-sea": a797 as unknown as TextAnalysis,
+  "two-essays-on-analytical-psychology": a798 as unknown as TextAnalysis,
+  "two-new-sciences": a799 as unknown as TextAnalysis,
+  "u-s-a": a800 as unknown as TextAnalysis,
+  "ubik": a801 as unknown as TextAnalysis,
+  "ulysses": a802 as unknown as TextAnalysis,
+  "uncle-toms-cabin": a803 as unknown as TextAnalysis,
+  "under-the-net": a804 as unknown as TextAnalysis,
+  "under-the-volcano": a805 as unknown as TextAnalysis,
+  "up-a-road-slowly": a806 as unknown as TextAnalysis,
+  "up-from-slavery": a807 as unknown as TextAnalysis,
+  "utopia": a808 as unknown as TextAnalysis,
+  "valley-of-the-dolls": a809 as unknown as TextAnalysis,
+  "vanity-fair": a810 as unknown as TextAnalysis,
+  "vermeer": a811 as unknown as TextAnalysis,
+  "veronica": a812 as unknown as TextAnalysis,
+  "vicky-angel": a813 as unknown as TextAnalysis,
+  "virgin-soil-upturned": a814 as unknown as TextAnalysis,
+  "walden": a815 as unknown as TextAnalysis,
+  "war-and-peace": a816 as unknown as TextAnalysis,
+  "watchers": a817 as unknown as TextAnalysis,
+  "watchmen": a818 as unknown as TextAnalysis,
+  "waterless-mountain": a819 as unknown as TextAnalysis,
+  "watership-down": a820 as unknown as TextAnalysis,
+  "wayward-lives-beautiful-experiments": a821 as unknown as TextAnalysis,
+  "we-are-the-ship": a822 as unknown as TextAnalysis,
+  "were-going-on-a-bear-hunt": a823 as unknown as TextAnalysis,
+  "west-with-the-night": a824 as unknown as TextAnalysis,
+  "what-color-is-your-parachute": a825 as unknown as TextAnalysis,
+  "what-to-expect-when-youre-expecting": a826 as unknown as TextAnalysis,
+  "when-you-reach-me": a827 as unknown as TextAnalysis,
+  "where-the-red-fern-grows": a828 as unknown as TextAnalysis,
+  "where-the-sidewalk-ends": a829 as unknown as TextAnalysis,
+  "white-fang": a830 as unknown as TextAnalysis,
+  "white-noise": a831 as unknown as TextAnalysis,
+  "who-moved-my-cheese": a832 as unknown as TextAnalysis,
+  "why-we-cant-wait": a833 as unknown as TextAnalysis,
+  "wide-sargasso-sea": a834 as unknown as TextAnalysis,
+  "wild-swans": a835 as unknown as TextAnalysis,
+  "winesburg-ohio": a836 as unknown as TextAnalysis,
+  "winnie-the-pooh": a837 as unknown as TextAnalysis,
+  "with-the-old-breed": a838 as unknown as TextAnalysis,
+  "women-in-love": a839 as unknown as TextAnalysis,
+  "words-with-power": a840 as unknown as TextAnalysis,
+  "wuthering-heights": a841 as unknown as TextAnalysis,
+  "young-fu-of-the-upper-yangtze": a842 as unknown as TextAnalysis,
+  "zen-and-the-art-of-motorcycle-maintenance": a843 as unknown as TextAnalysis,
+  "zorba-the-greek": a844 as unknown as TextAnalysis,
+  "zuleika-dobson": a845 as unknown as TextAnalysis,
 };
