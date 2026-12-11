@@ -230,6 +230,7 @@ type LocalDB = {
   rsvps?: { meeting_id: string; person_id: string; answer: "yes" | "maybe" | "no"; guests: number; updated_at: string }[];
   proposal_votes?: { proposal_id: string; person_id: string; created_at: string }[];
   attendance?: { meeting_id: string; person_id: string; marked_at: string }[];
+  meeting_guests?: { id: string; meeting_id: string; name: string; email: string | null; created_at: string }[];
   member_reviews?: { meeting_id: string; person_id: string; finished: boolean; stars: number | null; review: string | null; shown?: "members" | "name" | "anonymous"; updated_at: string }[];
   meeting_questions?: { id: string; meeting_id: string; person_id: string | null; body: string; hidden: boolean; created_at: string }[];
   // Connected apps (see connections.ts).

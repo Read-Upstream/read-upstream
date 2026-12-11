@@ -315,6 +315,35 @@ export async function saveMeetingAction(a: Auth, input: MeetingInput): Promise<R
   return refreshed(a);
 }
 
+export type PastMeetingInput = { date: string; title: string; author?: string };
+
+/**
+ * A meeting that already happened, such as one before the club came to Read Upstream (Jordan, 10 Dec). It goes in
+ * by date, so later meetings move up a number. Unlike a pasted reading list, it is a full meeting: the organizer
+ * marks who came on its page, and members can rate and review it, so it counts in everyone's "meetings attended".
+ */
+export async function addPastMeetingAction(a: Auth, input: PastMeetingInput): Promise<Result> {
+  const v = await organizerAccess(a.slug, a.key);
+  if (!v) return NO_ACCESS;
+  const today = todayISO();
+  if (!isValidISODate(input.date)) return { ok: false, error: "Pick the date it happened." };
+  if (input.date >= today) return { ok: false, error: "Pick a date before today. Add upcoming meetings with Add meeting." };
+  const title = clean(input.title, 200);
+  if (!title) return { ok: false, error: "Pick the book you read." };
+  const ms = v.chapter.meetings;
+  if (ms.some((m) => m.date === input.date)) return { ok: false, error: "There's already a meeting on that date. Edit that one instead." };
+  // Its number: right after the last meeting before it. Everything after moves up one.
+  const later = ms.filter((m) => m.date > input.date).sort((x, y) => x.number - y.number);
+  const number = later.length ? later[0].number : Math.max(0, ...ms.map((m) => m.number)) + 1;
+  const book = await resolveBook(title, clean(input.author, 120) || null);
+  await placeHistory(v.chapter.id, {
+    remove: [],
+    rows: [{ number, date: input.date, date_precision: "day", club_rating: null, imported: false, ...book }],
+    move: later.map((m) => ({ from: m.number, to: m.number + 1 })),
+  });
+  return refreshed(a);
+}
+
 export async function deleteMeetingAction(a: Auth, number: number): Promise<Result> {
   const v = await organizerAccess(a.slug, a.key);
   if (!v) return NO_ACCESS;

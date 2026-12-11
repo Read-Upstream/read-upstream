@@ -13,6 +13,7 @@ import {
   resetInviteLink,
   saveDetails,
   saveMeetingAction,
+  addPastMeetingAction,
   setRole,
   setWhoCanInvite,
   setInvitePrompt,
@@ -729,6 +730,7 @@ function RecordCard({ auth, view, m, tonight }: { auth: Auth; view: OrganizerVie
 function Meetings({ auth, view, setView }: { auth: Auth; view: OrganizerView; setView: (v: OrganizerView) => void }) {
   const c = view.chapter;
   const [editing, setEditing] = useState<number | null>(null);
+  const [addingPast, setAddingPast] = useState(false);
   const last = c.meetings[c.meetings.length - 1];
   const sched = parseSchedule(c.schedule, c.meeting_time);
   const weeks = FREQUENCIES.find((f) => f.id === sched.freq)?.weeks ?? 4;
@@ -768,6 +770,9 @@ function Meetings({ auth, view, setView }: { auth: Auth; view: OrganizerView; se
                   </p>
                   <p className="serif text-lg leading-tight">{m.book_title ?? "Book to be chosen"}</p>
                   {m.book_author && <p className="text-sm text-fg-muted">{m.book_author}</p>}
+                  {m.date <= todayISO() && !m.imported && (
+                    <Link href={`/c/${c.slug}/m/${m.number}#came`} className="link text-sm">Who came</Link>
+                  )}
                 </div>
                 <button type="button" onClick={() => setEditing(m.number)} className="btn-secondary btn-sm">
                   Edit
@@ -799,7 +804,56 @@ function Meetings({ auth, view, setView }: { auth: Auth; view: OrganizerView; se
           Add meeting No. {newNumber}
         </button>
       )}
+      {addingPast ? (
+        <div className="card mt-3 p-4">
+          <PastMeetingEditor auth={auth} view={view} setView={setView} onClose={() => setAddingPast(false)} />
+        </div>
+      ) : (
+        <button type="button" onClick={() => setAddingPast(true)} className="btn-quiet mt-3 sm:ml-2">
+          Add a meeting that already happened
+        </button>
+      )}
     </section>
+  );
+}
+
+/**
+ * A meeting that already happened, such as one before the club came here. Saved, it shows in the list above
+ * with a "Who came" link to its page, where the organizer ticks members and adds people who haven't joined yet.
+ */
+function PastMeetingEditor({ auth, view, setView, onClose }: { auth: Auth; view: OrganizerView; setView: (v: OrganizerView) => void; onClose: () => void }) {
+  const [date, setDate] = useState("");
+  const [book, setBook] = useState<PickedBook | null>(null);
+  const act = useAction(auth, setView);
+  const yesterday = addDays(todayISO(), -1);
+  return (
+    <div className="space-y-4">
+      <p className="font-semibold">A meeting that already happened</p>
+      <p className="help">
+        For a meeting before your club was on Read Upstream. It goes in by date, so later meetings move up a number.
+        After you save, open it with Who came to tick who was there.
+      </p>
+      <div>
+        <label htmlFor="past-date" className="label">Date it happened</label>
+        <input id="past-date" type="date" max={yesterday} value={date} onChange={(e) => setDate(e.target.value)} className="field sm:max-w-xs" />
+      </div>
+      <div>
+        <p className="label">Book</p>
+        <BookPicker forKids={isKidsClub(view.chapter.audience)} value={book} onPick={setBook} />
+      </div>
+      {act.error && <p role="alert" className="font-semibold">{act.error}</p>}
+      <div className="flex flex-wrap gap-2">
+        <button
+          type="button"
+          disabled={act.pending || !date || !book}
+          className="btn-primary"
+          onClick={() => act.run(() => addPastMeetingAction(auth, { date, title: book?.title ?? "", author: book?.author ?? "" }), onClose)}
+        >
+          {act.pending ? "Saving…" : "Save"}
+        </button>
+        <button type="button" onClick={onClose} className="btn-secondary">Cancel</button>
+      </div>
+    </div>
   );
 }
 

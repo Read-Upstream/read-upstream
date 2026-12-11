@@ -2,7 +2,7 @@
 
 import { cleanVideoUrl } from "@/lib/where";
 import { getChapter } from "@/lib/db";
-import { addMember, currentPerson, membersOf, roleIn } from "@/lib/members";
+import { addMember, currentPerson, membersOf, personByEmail, roleIn } from "@/lib/members";
 import { OPEN_CLUBS } from "@/lib/site";
 import {
   addQuestion as addQ,
@@ -15,6 +15,8 @@ import {
   setQuestionHidden,
   setRsvp,
   setAttendance,
+  setGuests,
+  type Guest,
   setReview,
   setMeetingAddress,
   type Answer,
@@ -140,15 +142,33 @@ export async function saveMeetingDetails(
 }
 
 /** Who came: organizer or host, on or after the meeting date. */
-export async function saveAttendance(slug: string, number: number, personIds: string[]): Promise<Result> {
+export async function saveAttendance(slug: string, number: number, personIds: string[], guests: Guest[] = []): Promise<Result> {
   const a = await access(slug, number);
   if ("error" in a) return fail(a.error!);
   if (!a.canRun) return fail("Only the organizer or this meeting's host can mark who came.");
   if (a.m.date > todayISO()) return fail("You can mark who came on the day of the meeting.");
-  const ids = new Set((await membersOf(a.c.id)).map((x) => x.id));
+  const members = await membersOf(a.c.id);
+  const ids = new Set(members.map((x) => x.id));
   const before = new Set(await attendanceFor(a.m.id));
   const now = Array.from(new Set(personIds)).filter((id) => ids.has(id));
+  // People who came but haven't joined: a name, and an email so it counts for them when they do.
+  const cleaned: Guest[] = [];
+  for (const g of (Array.isArray(guests) ? guests : []).slice(0, 60)) {
+    const name = String(g?.name ?? "").trim().replace(/\s+/g, " ").slice(0, 80);
+    const email = String(g?.email ?? "").trim().toLowerCase().slice(0, 254) || null;
+    if (!name && !email) continue;
+    if (!name) return fail("Add a name for each person who came.");
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return fail(`${name}'s email doesn't look right.`);
+    // Already a member: tick them instead of keeping them as a guest.
+    const member = email ? await personByEmail(email) : null;
+    if (member && ids.has(member.id)) {
+      if (!now.includes(member.id)) now.push(member.id);
+      continue;
+    }
+    if (!cleaned.some((x) => (email && x.email === email) || (!email && x.name === name))) cleaned.push({ name, email });
+  }
   await setAttendance(a.m.id, now);
+  await setGuests(a.m.id, cleaned);
   const marked = new Set(now);
   for (const id of marked) if (!before.has(id)) await trackMeeting(id, slug, a.m.id, "meeting.attended", { attended: true });
   for (const id of before) if (!marked.has(id)) await trackMeeting(id, slug, a.m.id, "meeting.attended", { attended: false });

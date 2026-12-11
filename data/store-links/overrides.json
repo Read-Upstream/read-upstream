@@ -1,0 +1,16 @@
+{
+  "_about": "Hand fixes for src/data/store-links.json, keyed by book slug. Fields: isbn13, isbn10, asin, goodreads (edition id from goodreads.com/book/show/<id>), storygraph (the id from app.thestorygraph.com/books/<id>), librarything (work id from librarything.com/work/<id>). null removes a field.",
+  "the-new-dark-ages": {
+    "_why": "2026 book, not on Open Library yet. US hardcover (Doubleday), per penguinrandomhouse.com.",
+    "isbn13": "9780385552943",
+    "isbn10": "0385552947",
+    "asin": "0385552947"
+  },
+  "to-kill-a-mockingbird": {
+    "_why": "Open Library gave no English print ISBN. Harper Perennial Modern Classics paperback; Goodreads' main page.",
+    "isbn13": "9780060935467",
+    "isbn10": "0060935464",
+    "asin": "0060935464",
+    "goodreads": "2657"
+  }
+}
