@@ -1,0 +1,80 @@
+{
+ "slug": "wolf-totem",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jiang Rong's novel, partly based on his own life, follows Chen Zhen, a student from Beijing sent to the grasslands of Inner Mongolia during the Cultural Revolution. Living with Mongolian herders, he comes to revere the wolves that keep the grassland in balance, raises a wolf cub, and watches as Chinese settlers and policies destroy the wolves and the land.",
+ "whyNow": "It was a huge bestseller in China, about nature, freedom and national character. A club can talk about ecology and culture.",
+ "setting": {
+  "place": "The Inner Mongolian grasslands",
+  "time": "The late 1960s and 1970s; published 2004"
+ },
+ "themes": [
+  "Nature",
+  "Freedom",
+  "Culture",
+  "Ecology",
+  "The Cultural Revolution"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "Graphic hunting and killing of wolves and other animals."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you learn about the wolves?",
+    "How did you feel about the wolf cub?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Chen admire in the wolves?",
+    "How do the herders see their place in nature?",
+    "What does the book say about Chinese and Mongolian culture?",
+    "Is the novel's message about national character fair?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How has the land where you live changed?",
+    "How do you teach kids to respect nature?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Can freedom be kept on a leash?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Wolf Totem (狼图腾) (editions)",
+   "url": "https://openlibrary.org/works/OL11785553W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Wolf Totem (狼图腾) (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3115559",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

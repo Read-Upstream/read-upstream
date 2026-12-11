@@ -1,0 +1,81 @@
+{
+ "slug": "with-the-fire-on-high",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Elizabeth Acevedo's novel follows Emoni Santiago, a high school senior in Philadelphia who had a baby in ninth grade and lives with her grandmother. She has a magical gift for cooking, and a culinary arts class and a trip to Spain test whether she can chase her dream while caring for her daughter.",
+ "whyNow": "It is a warm, hopeful story about ambition, motherhood and food. A parent and teen can talk about dreams and responsibility.",
+ "setting": {
+  "place": "Philadelphia and Spain",
+  "time": "Senior year; published 2019"
+ },
+ "themes": [
+  "Ambition",
+  "Motherhood",
+  "Family",
+  "Food",
+  "Identity"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A good read for a teen and parent together.",
+  "notes": [
+   "Teen pregnancy and some sexual references.",
+   "Mild language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which dish would you want Emoni to cook for you?",
+    "What did you admire about her?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Emoni balance her daughter and her dreams?",
+    "What does her grandmother give her?",
+    "What does cooking mean to her?",
+    "How does she handle her daughter's father?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What dream did you set aside, or chase anyway?",
+    "How do you help a teen balance responsibility and ambition?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What does fire on high mean?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "With the Fire on High (editions)",
+   "url": "https://openlibrary.org/works/OL20153019W",
+   "by": "Open Library"
+  },
+  {
+   "label": "With the Fire on High (facts)",
+   "url": "https://www.wikidata.org/wiki/Q109329324",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

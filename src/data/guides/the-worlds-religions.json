@@ -1,0 +1,80 @@
+{
+ "slug": "the-worlds-religions",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Huston Smith, a scholar of religion, introduces the world's great faiths, Hinduism, Buddhism, Confucianism, Taoism, Islam, Judaism and Christianity, along with native traditions, explaining each from the inside with sympathy and respect for what its followers find true and life-giving.",
+ "whyNow": "It is the classic, fair-minded introduction to world religions. A club can talk about what different faiths share and where they differ.",
+ "setting": {
+  "place": "The world's religious traditions",
+  "time": "Published 1958, revised 1991"
+ },
+ "themes": [
+  "Faith",
+  "Wisdom",
+  "Religious traditions",
+  "Understanding",
+  "Meaning"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A great book for a parent and teen curious about other faiths.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which faith did you learn the most about?",
+    "Which chapter challenged you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What do the religions seem to share?",
+    "Where do they truly differ?",
+    "Is it possible to describe a faith fairly from outside?",
+    "What did Smith leave out?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with your kids about other faiths?",
+    "What does your own faith teach about others?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What did you learn about your own faith?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The World’s Religions (editions)",
+   "url": "https://openlibrary.org/works/OL3930654W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The World’s Religions (facts)",
+   "url": "https://www.wikidata.org/wiki/Q16979667",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
