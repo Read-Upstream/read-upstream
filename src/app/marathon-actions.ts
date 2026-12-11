@@ -1,6 +1,7 @@
 "use server";
 
 import { headers } from "next/headers";
+import { revalidatePath } from "next/cache";
 import { createHash } from "crypto";
 import { slugify } from "@/lib/clubs";
 import { getMarathon } from "@/lib/marathons";
@@ -9,6 +10,7 @@ import { isValidISODate } from "@/lib/dates";
 import {
   addResponse,
   createEvent,
+  deleteEvent,
   organizerEvent,
   removeResponse,
   updateEvent,
@@ -29,6 +31,16 @@ const lines = (v: unknown, max: number, len: number) =>
     .slice(0, max);
 const TIME = /^([01]\d|2[0-4]):[0-5]\d$/;
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+/**
+ * The homepage and /read-a-thons list upcoming read-a-thons and are cached (60 s and 10 min). Refresh both after
+ * any change to who can find one, its name, town or dates, so "Private group" is private the moment it's saved
+ * (Jordan, 11 Dec: switching to Private "didn't work" because /read-a-thons kept the old listing for 10 minutes).
+ */
+function refreshListings() {
+  revalidatePath("/");
+  revalidatePath("/read-a-thons");
+}
 
 async function ipHash() {
   const h = await headers();
@@ -73,6 +85,8 @@ function parseEvent(form: FormData, isNew: boolean): { details: EventDetails; pr
   const audienceNote = clean(form.get("audienceNote"), 120);
   const overnight = form.get("overnight") === "yes";
   const chaperones = lines(form.get("chaperones"), 12, 60);
+  const needed = Math.round(Number(form.get("chaperonesNeeded")));
+  const chaperonesNeeded = Number.isFinite(needed) && needed > 0 ? Math.min(needed, 30) : undefined;
 
   if (group.length < 2) return { field: "group", message: "Add your group's name, like “Maple Grove Youth Group”." };
   if (host.length < 1) return { field: "host", message: "Add the organizer's first name, so families know who to reply to." };
@@ -102,6 +116,7 @@ function parseEvent(form: FormData, isNew: boolean): { details: EventDetails; pr
       overnight,
       sleeping: overnight ? cleanBlock(form.get("sleeping"), 500) : "",
       chaperones,
+      ...(chaperonesNeeded ? { chaperonesNeeded } : {}),
       food: cleanBlock(form.get("food"), 400),
       cost: clean(form.get("cost"), 120),
       bring: cleanBlock(form.get("bring"), 400),
@@ -132,6 +147,7 @@ export async function createMarathonEvent(_prev: EventFormState, form: FormData)
   const base = `${slugify(p.details.group).slice(0, 40) || "group"}-${bookPart}`.replace(/-+$/g, "");
   const r = await createEvent({ baseSlug: base, details: p.details, priv: p.priv, ipHash: await ipHash(), where: await whereOf(form, p.details.town) });
   if (r === "rate_limited") return { status: "error", message: "That's a lot of new read-a-thons from here today. Please try again tomorrow." };
+  refreshListings();
   return { status: "ok", slug: r.slug, key: r.key };
 }
 
@@ -139,6 +155,7 @@ export async function saveMarathonEvent(slug: string, key: string, form: FormDat
   const p = parseEvent(form, false);
   if ("field" in p) return { status: "error", ...p };
   const ok = await updateEvent(slug, key, { details: p.details, priv: p.priv, where: await whereOf(form, p.details.town) });
+  if (ok) refreshListings();
   return ok ? { status: "ok", slug, key } : { status: "error", message: "That organizer link didn't work." };
 }
 
@@ -151,7 +168,15 @@ export async function setFinalDate(slug: string, key: string, date: string | nul
   if (!ev) return null;
   if (date !== null && !ev.details.dates.includes(date)) return ev;
   await updateEvent(slug, key, { finalDate: date });
+  refreshListings();
   return organizerEvent(slug, key);
+}
+
+/** The organizer deletes the read-a-thon for good, replies and all (Jordan, 11 Dec). The page asks first. */
+export async function deleteMarathonEvent(slug: string, key: string): Promise<boolean> {
+  const ok = await deleteEvent(slug, key);
+  if (ok) refreshListings();
+  return ok;
 }
 
 export async function deleteReply(slug: string, key: string, id: string): Promise<OrganizerEvent | null> {

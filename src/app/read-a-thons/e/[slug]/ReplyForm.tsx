@@ -6,7 +6,26 @@ import { replyToMarathon, type ReplyState } from "@/app/marathon-actions";
 import { HELPS, dateLabel } from "@/lib/marathon-event-types";
 
 
-export function ReplyForm({ slug, dates, days, final, host }: { slug: string; dates: string[]; days: number; final: boolean; host: string }) {
+/**
+ * A family's reply. `chaperone`: the shorter sign-up to chaperone on the invite page (Jordan, 11 Dec): no kids, one
+ * adult, the chaperone help ticked (overnight too when kids sleep over). It is still a reply, so the organizer sees it
+ * with the others, under "Chaperone".
+ */
+export function ReplyForm({
+  slug,
+  dates,
+  days,
+  final,
+  host,
+  chaperone,
+}: {
+  slug: string;
+  dates: string[];
+  days: number;
+  final: boolean;
+  host: string;
+  chaperone?: "day" | "overnight";
+}) {
   const [state, setState] = useState<ReplyState>({ status: "idle", message: "" });
   const [pending, startTransition] = useTransition();
   const [kids, setKids] = useState(1);
@@ -15,7 +34,7 @@ export function ReplyForm({ slug, dates, days, final, host }: { slug: string; da
   if (state.status === "ok")
     return (
       <div aria-live="polite">
-        <p className="serif text-heading">Thanks, {state.name}. {host} has your reply.</p>
+        <p className="serif text-heading">Thanks, {state.name}. {chaperone ? `${host} knows you can chaperone.` : `${host} has your reply.`}</p>
         <p className="mt-2">Final details will come from {host} directly. Need to change something? Reply again and mention it in the note.</p>
         <p className="mt-4">
           While you&rsquo;re here: <Link href="/read-a-thons" className="link">how a read-a-thon works</Link>, or{" "}
@@ -33,6 +52,13 @@ export function ReplyForm({ slug, dates, days, final, host }: { slug: string; da
   return (
     <form onSubmit={submit} className="space-y-6" noValidate>
       <input type="hidden" name="slug" value={slug} />
+      {chaperone && (
+        <>
+          <input type="hidden" name="help" value="chaperone" />
+          {chaperone === "overnight" && <input type="hidden" name="help" value="overnight" />}
+          <input type="hidden" name="adults" value="1" />
+        </>
+      )}
       <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden />
 
       <fieldset>
@@ -59,17 +85,19 @@ export function ReplyForm({ slug, dates, days, final, host }: { slug: string; da
 
       <div className="grid gap-4 @xl:grid-cols-2">
         <div>
-          <label htmlFor="r-name" className="label">Your name</label>
-          <input id="r-name" name="name" className="field" autoComplete="name" required />
+          <label htmlFor={`r-name${chaperone ? "-c" : ""}`} className="label">Your name</label>
+          <input id={`r-name${chaperone ? "-c" : ""}`} name="name" className="field" autoComplete="name" required />
           {err?.field === "name" && <p role="alert" className="mt-1 font-semibold">{err.message}</p>}
         </div>
         <div>
-          <label htmlFor="r-contact" className="label">Email or phone</label>
-          <input id="r-contact" name="contact" className="field" autoComplete="email" required />
+          <label htmlFor={`r-contact${chaperone ? "-c" : ""}`} className="label">Email or phone</label>
+          <input id={`r-contact${chaperone ? "-c" : ""}`} name="contact" className="field" autoComplete="email" required />
           {err?.field === "contact" && <p role="alert" className="mt-1 font-semibold">{err.message}</p>}
         </div>
       </div>
 
+      {!chaperone && (
+        <>
       <fieldset>
         <legend className="label">Kids coming</legend>
         <p className="mb-2 text-sm text-fg-muted">First names only.</p>
@@ -94,8 +122,8 @@ export function ReplyForm({ slug, dates, days, final, host }: { slug: string; da
       </fieldset>
 
       <div className="max-w-40">
-        <label htmlFor="r-adults" className="label">Adults coming</label>
-        <input id="r-adults" name="adults" type="number" min={0} max={20} defaultValue={1} className="field" />
+        <label htmlFor={`r-adults${chaperone ? "-c" : ""}`} className="label">Adults coming</label>
+        <input id={`r-adults${chaperone ? "-c" : ""}`} name="adults" type="number" min={0} max={20} defaultValue={1} className="field" />
       </div>
 
       <fieldset>
@@ -110,24 +138,27 @@ export function ReplyForm({ slug, dates, days, final, host }: { slug: string; da
         </div>
       </fieldset>
 
+        </>
+      )}
+
       <div>
-        <label htmlFor="r-food" className="label">Allergies or food needs (optional)</label>
-        <input id="r-food" name="foodNeeds" className="field" />
+        <label htmlFor={`r-food${chaperone ? "-c" : ""}`} className="label">Allergies or food needs (optional)</label>
+        <input id={`r-food${chaperone ? "-c" : ""}`} name="foodNeeds" className="field" />
       </div>
       <div>
-        <label htmlFor="r-note" className="label">Anything else (optional)</label>
-        <textarea id="r-note" name="note" rows={2} className="field" />
+        <label htmlFor={`r-note${chaperone ? "-c" : ""}`} className="label">Anything else (optional)</label>
+        <textarea id={`r-note${chaperone ? "-c" : ""}`} name="note" rows={2} className="field" />
       </div>
 
       <label className="flex items-start gap-2">
         <input type="checkbox" name="adult" value="yes" className="mt-1" />
-        <span>I&rsquo;m a parent or another adult replying for my family.</span>
+        <span>{chaperone ? "I’m an adult, and I can chaperone." : <>I&rsquo;m a parent or another adult replying for my family.</>}</span>
       </label>
       {err?.field === "adult" && <p role="alert" className="font-semibold">{err.message}</p>}
       {err && !err.field && <p role="alert" className="font-semibold">{err.message}</p>}
 
       <button className="btn-primary w-full @xl:w-auto" disabled={pending}>
-        {pending ? "Sending…" : "Send my reply"}
+        {pending ? "Sending…" : chaperone ? "Sign up to chaperone" : "Send my reply"}
       </button>
     </form>
   );

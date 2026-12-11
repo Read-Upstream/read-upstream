@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { fmtHours, readingHours, fmtTime, parseTime, planFromPreset, schedule, type Marathon } from "@/lib/marathons";
 import { ReadingSchedule } from "@/components/ReadingSchedule";
-import { dateLabel, fmtDate, type PublicEvent } from "@/lib/marathon-event-types";
+import { chaperonesStillNeeded, dateLabel, fmtDate, type PublicEvent } from "@/lib/marathon-event-types";
 import { Mark } from "@/components/Mark";
 import { Cover } from "@/components/Cover";
 import { ReplyForm } from "./ReplyForm";
@@ -24,6 +24,10 @@ function Item({ label, children }: { label: string; children: React.ReactNode })
 export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Marathon; cover: string | null; top?: ReactNode }) {
   const d = ev.details;
   const two = d.days.length > 1;
+  // Chaperone sign-up (Jordan, 11 Dec): on any overnight, or whenever the organizer says how many they need.
+  const stillNeeded = chaperonesStillNeeded(d, ev.chaperoneSignups);
+  const chaperoneSignup = d.overnight || Boolean(d.chaperonesNeeded);
+  const moreLine = stillNeeded > 0 ? `We need ${stillNeeded} more chaperone${stillNeeded === 1 ? "" : "s"}.` : null;
   // The organizer's own times with the format's breaks: the same done-by times as the wall chart.
   const preset = m.presets.find((p) => p.id === d.presetId) ?? m.presets[0];
   const plan = schedule(m, { ...planFromPreset(preset), days: d.days });
@@ -94,7 +98,15 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
           {!ev.address && !ev.finalDate && <span className="block text-sm text-fg-muted">The address comes with the final date.</span>}
         </Item>
         {d.overnight && <Item label="Overnight">{d.sleeping || "Chaperoned sleepover at the venue."}</Item>}
-        {d.chaperones.length > 0 && <Item label="Chaperones">{d.chaperones.join("\n")}</Item>}
+        {(d.chaperones.length > 0 || chaperoneSignup) && (
+          <Item label="Chaperones">
+            {d.chaperones.join("\n")}
+            {moreLine && <span className="mt-1 block font-semibold">{moreLine}</span>}
+            {chaperoneSignup && (
+              <a href="#chaperone" className="btn-secondary btn-sm mt-3">Sign up to chaperone</a>
+            )}
+          </Item>
+        )}
         {d.food && <Item label="Food">{d.food}</Item>}
         {d.cost && <Item label="Cost">{d.cost}</Item>}
         {d.bring && <Item label="What to bring">{d.bring}</Item>}
@@ -116,6 +128,27 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
           <ReadingSchedule days={plan.days} tf={d.timeFormat ?? "12h"} headingLevel="h3" />
         </div>
       </section>
+
+      {chaperoneSignup && (
+        <section id="chaperone" className="card mt-10 scroll-mt-6 p-5 @xl:p-6" aria-labelledby="chaperone-h">
+          <h2 id="chaperone-h" className="text-headline">Sign up to chaperone</h2>
+          <p className="mt-1 text-fg-muted">
+            {moreLine ? `${moreLine} ` : ""}
+            {d.overnight ? "Chaperones are adults who stay on site, overnight too. " : "Chaperones are adults who stay on site. "}
+            Only {d.host} sees your contact details.
+          </p>
+          <div className="mt-5">
+            <ReplyForm
+              slug={ev.slug}
+              dates={ev.finalDate ? [ev.finalDate] : d.dates}
+              days={d.days.length}
+              final={Boolean(ev.finalDate)}
+              host={d.host}
+              chaperone={d.overnight ? "overnight" : "day"}
+            />
+          </div>
+        </section>
+      )}
 
       <section id="reply" className="card mt-10 scroll-mt-6 p-5 @xl:p-6" aria-labelledby="reply-h">
         <h2 id="reply-h" className="text-headline">Reply</h2>

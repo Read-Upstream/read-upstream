@@ -6,10 +6,11 @@ import QRCode from "qrcode";
 import { useRouter } from "next/navigation";
 import { rememberKey } from "@/lib/organizer-key";
 import { CopyShare } from "@/components/CopyShare";
-import { deleteReply, getOrganizerEvent, setFinalDate } from "@/app/marathon-actions";
-import { EventForm } from "@/app/read-a-thons/invite/EventForm";
+import { deleteMarathonEvent, deleteReply, getOrganizerEvent, setFinalDate } from "@/app/marathon-actions";
+import { EventForm, VISIBILITY } from "@/app/read-a-thons/invite/EventForm";
+import { Fact, SavedFacts } from "@/components/Saved";
 import type { OrganizerEvent } from "@/lib/marathon-events";
-import { HELPS, dateLabel, type Response } from "@/lib/marathon-event-types";
+import { HELPS, chaperonesStillNeeded, dateLabel, type Response } from "@/lib/marathon-event-types";
 import { QR_COLORS } from "@/design/brand";
 
 function going(r: Response, date: string | null) {
@@ -48,6 +49,8 @@ export function EventOrganizer({
     () => "https://readupstream.org",
   );
   const [removing, setRemoving] = useState<string | null>(null);
+  const [confirmDelete, setConfirmDelete] = useState(false);
+  const [deleteError, setDeleteError] = useState("");
   const inviteUrl = `${origin}/read-a-thons/e/${slug}`;
   const orgUrl = `${origin}/read-a-thons/e/${slug}/organize?k=${encodeURIComponent(orgKey)}`;
   // No date picked yet: ask families outright to choose the date that works best (Jordan, 10 Dec). A date picked but
@@ -86,6 +89,15 @@ export function EventOrganizer({
   const adultsCount = coming.reduce((a, r) => a + r.adults, 0);
 
   const refresh = () => startTransition(async () => setEv((await getOrganizerEvent(slug, orgKey)) ?? ev));
+  const seen = VISIBILITY.find(([v]) => v === ev.visibility) ?? VISIBILITY[0];
+  const chaperoneVolunteers = coming.filter((r) => r.helps.includes("chaperone") || r.helps.includes("overnight")).length;
+  const chaperonesWanted = chaperonesStillNeeded(d, chaperoneVolunteers);
+  const remove = () =>
+    startTransition(async () => {
+      setDeleteError("");
+      if (await deleteMarathonEvent(slug, orgKey)) router.push("/read-a-thons");
+      else setDeleteError("That didn't work. Open this page from your organizer link and try again.");
+    });
   const pick = (date: string | null) => startTransition(async () => setEv((await setFinalDate(slug, orgKey, date)) ?? ev));
 
   if (editing)
@@ -115,6 +127,18 @@ export function EventOrganizer({
         <button type="button" className="btn-secondary" onClick={() => setEditing(true)}>Edit the invite</button>
         <Link href={`/read-a-thons/e/${slug}`} className="btn-quiet">See the invite as families will</Link>
       </div>
+      {/* The saved settings, read-only, so the organizer can see a change took (Jordan, 11 Dec). */}
+      <SavedFacts className="card mt-6 p-5" onEdit={() => setEditing(true)}>
+        <Fact label="Who can find it">
+          <span className="font-semibold">{seen[1]}</span>
+          <span className="block text-sm text-fg-muted">{seen[2]}</span>
+        </Fact>
+        <Fact label="Chaperones">
+          {d.chaperones.length + chaperoneVolunteers} so far
+          {d.chaperonesNeeded ? ` of ${d.chaperonesNeeded} needed` : ""}
+          {chaperonesWanted > 0 && <span className="block text-sm text-fg-muted">The invite asks for {chaperonesWanted} more, with a sign-up.</span>}
+        </Fact>
+      </SavedFacts>
       {isNew && (
         <p className="mt-3 text-fg-muted">Check the invite page, and edit anything, before you share it. Changes show up right away.</p>
       )}
@@ -264,6 +288,29 @@ export function EventOrganizer({
             </li>
           ))}
         </ul>
+      </section>
+
+      <section className="mt-12 border-t border-line pt-6" aria-labelledby="delete-h">
+        <h2 id="delete-h" className="text-subheading">Delete this read-a-thon</h2>
+        {confirmDelete ? (
+          <div className="mt-2" role="alert">
+            <p className="font-semibold">
+              Delete it for good? The invite link stops working and all {ev.responses.length} {ev.responses.length === 1 ? "reply is" : "replies are"} deleted too. This can&rsquo;t be undone.
+            </p>
+            <div className="mt-3 flex flex-wrap gap-3">
+              <button type="button" className="btn-primary" disabled={pending} onClick={remove}>
+                {pending ? "Deleting…" : "Yes, delete it"}
+              </button>
+              <button type="button" className="btn-secondary" disabled={pending} onClick={() => setConfirmDelete(false)}>Keep it</button>
+            </div>
+            {deleteError && <p className="mt-2 font-semibold">{deleteError}</p>}
+          </div>
+        ) : (
+          <>
+            <p className="mt-1 text-sm text-fg-muted">Takes it off the site, with its replies. You&rsquo;ll be asked to confirm.</p>
+            <button type="button" className="btn-secondary mt-3" onClick={() => setConfirmDelete(true)}>Delete this read-a-thon</button>
+          </>
+        )}
       </section>
     </div>
   );

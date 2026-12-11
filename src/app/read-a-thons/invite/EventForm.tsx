@@ -13,7 +13,7 @@ import type { Audience } from "@/lib/types";
 
 // No field starts filled in with made-up answers: an empty field with an "e.g." example (Jordan, 10 Dec).
 // Private group is the default: a read-a-thon is usually for one ward, troop or co-op (Jordan, 10 Dec).
-const VISIBILITY = [
+export const VISIBILITY = [
   ["private", "Private group", "The map shows a dot in your town marked \u201cPrivate group\u201d, with no name or link. Only people you send the link to can see it."],
   ["listed", "Anyone", "Listed under Coming up on the Read-a-thons page and as a dot on the map. Families can reply."],
   ["hidden", "Only people with the link", "Not listed anywhere on the site."],
@@ -267,6 +267,22 @@ export function EventForm({
             aria-invalid={e("chaperones") ? true : undefined}
             defaultValue={d?.chaperones.join("\n")}
             placeholder={"e.g. Sarah (organizer)\nMike (overnight)"}
+          />
+        </Field>
+        <Field
+          id="f-chaperonesNeeded"
+          label="Chaperones needed in all (optional)"
+          hint="Counting the ones above. The invite then says how many more you need, with a button to sign up as one."
+        >
+          <input
+            id="f-chaperonesNeeded"
+            name="chaperonesNeeded"
+            type="number"
+            inputMode="numeric"
+            min={1}
+            max={30}
+            className="field max-w-32"
+            defaultValue={d?.chaperonesNeeded}
           />
         </Field>
       </fieldset>
