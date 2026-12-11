@@ -1,0 +1,74 @@
+{
+ "slug": "the-monroe-doctrine",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "In his annual message to Congress in 1823, President James Monroe declared that the Americas were no longer open to new European colonization, and that the United States would see any European interference in the Western Hemisphere as a threat, while staying out of Europe's own affairs.",
+ "whyNow": "It became a cornerstone of American foreign policy. A family can read the key passages in a few minutes.",
+ "setting": {
+  "place": "Washington",
+  "time": "December 1823"
+ },
+ "themes": [
+  "Foreign policy",
+  "Independence",
+  "The Americas",
+  "Power"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Read the key paragraphs together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did Monroe make this declaration?",
+    "Is it still policy?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did the doctrine forbid Europe?",
+    "What did America promise in return?",
+    "How did later presidents use it?",
+    "How did Latin Americans see it?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does it mean to protect your neighbors?",
+    "How do you teach kids about foreign policy?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Find the Monroe Doctrine on a timeline."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Monroe Doctrine (editions)",
+   "url": "https://openlibrary.org/works/OL2471677W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

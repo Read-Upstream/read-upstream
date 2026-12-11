@@ -1,0 +1,85 @@
+{
+ "slug": "modern-man-in-search-of-a-soul",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Carl Jung's collection of lectures and essays, published in English in 1933, explains his psychology for general readers. He writes about dream analysis, the stages of life, the differences between his ideas and Freud's, and the spiritual crisis of modern people who have lost religious faith.",
+ "whyNow": "It is one of the most readable introductions to Jung. A club can talk about meaning at different stages of life.",
+ "setting": {
+  "place": "Zurich",
+  "time": "Essays from the 1920s and 1930s; published 1933"
+ },
+ "themes": [
+  "Meaning",
+  "Dreams",
+  "Faith",
+  "The stages of life"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Read 'The Stages of Life' with an older teen.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which essay spoke to you?",
+    "Do you feel the crisis Jung describes?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Jung say about dreams?",
+    "How does midlife change us?",
+    "Why do modern people search for a soul?",
+    "How does Jung differ from Freud?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What stage of life are you in?",
+    "How do you find meaning?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write down one dream this week."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Modern Man in Search of a Soul (editions)",
+   "url": "https://openlibrary.org/works/OL95175W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Modern Man in Search of a Soul (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3203815",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Modern man in search of a soul,",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uga1.32108049182739",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

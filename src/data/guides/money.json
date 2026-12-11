@@ -1,0 +1,85 @@
+{
+ "slug": "money",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Martin Amis's novel is narrated by John Self, a crude, greedy British director of TV commercials in 1981, who shuttles between London and New York to make his first film. Drinking, eating junk and chasing pleasure, he is being manipulated, and one of the characters he meets is a writer named Martin Amis.",
+ "whyNow": "It is a savage, very funny satire of greed in the 1980s.",
+ "setting": {
+  "place": "London and New York",
+  "time": "1981; published 1984"
+ },
+ "themes": [
+  "Greed",
+  "Excess",
+  "Satire",
+  "Identity"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "18 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Explicit sex, drinking, violence and constant language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you laugh at John Self?",
+    "What did you think of 'Martin Amis' appearing?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does money mean to John Self?",
+    "Who is manipulating him?",
+    "Why does Amis put himself in?",
+    "What is the book saying about the 1980s?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does money change people?",
+    "What do you consume too much?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read a review from 1984."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Money (editions)",
+   "url": "https://openlibrary.org/works/OL16847W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Money (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3860773",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Money : a suicide note /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015054076289",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

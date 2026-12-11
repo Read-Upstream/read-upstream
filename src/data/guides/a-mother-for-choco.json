@@ -1,0 +1,74 @@
+{
+ "slug": "a-mother-for-choco",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Keiko Kasza's picture book follows Choco, a little bird who lives alone and goes looking for a mother. He asks a giraffe, a penguin and a walrus, but none look like him. Then Mrs. Bear offers him a hug and a home, along with her other adopted children, a hippo, an alligator and a piglet.",
+ "whyNow": "It is a warm, gentle book about adoption and what makes a family.",
+ "setting": {
+  "place": "The countryside",
+  "time": "Published 1992"
+ },
+ "themes": [
+  "Adoption",
+  "Family",
+  "Love",
+  "Belonging"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "A lovely book for adoptive and blended families.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did Choco want a mother who looked like him?",
+    "What made Mrs. Bear his mother?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Choco feel alone?",
+    "What does each animal say?",
+    "What does Mrs. Bear do?",
+    "What makes a family?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What makes your family a family?",
+    "How do you talk with kids about adoption?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw your family, including pets."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Mother for Choco (editions)",
+   "url": "https://openlibrary.org/works/OL1876483W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

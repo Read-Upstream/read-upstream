@@ -1,0 +1,89 @@
+{
+ "slug": "miracles-on-maple-hill",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Virginia Sorensen's novel follows ten-year-old Marly, whose family moves to her grandmother's old farmhouse on Maple Hill in Pennsylvania, hoping the country will help her father recover from being a prisoner of war. Over the seasons, with the help of kind neighbors Mr. and Mrs. Chris, Marly sees small miracles, like sugaring maple trees.",
+ "whyNow": "It is a warm, gentle story about healing, nature and family.",
+ "setting": {
+  "place": "Maple Hill, Pennsylvania",
+  "time": "After the Second World War; published 1956"
+ },
+ "themes": [
+  "Healing",
+  "Nature",
+  "Family",
+  "Seasons",
+  "Kindness"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Read it in late winter, at maple sugaring time.",
+  "notes": [
+   "A father's war trauma and a neighbor's illness."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What miracle did you like best?",
+    "How did Maple Hill help Marly's father?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the family move?",
+    "How do the Chrises help?",
+    "What is maple sugaring?",
+    "What does Marly learn about miracles?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What helps your family heal?",
+    "What small miracles have you seen?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Taste real maple syrup and learn how it's made."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Miracles on Maple Hill (editions)",
+   "url": "https://openlibrary.org/works/OL18968W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Miracles on Maple Hill (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6872515",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Miracles on Maple Hill /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015027228116",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1957"
+ ]
+}

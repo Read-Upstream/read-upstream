@@ -1,0 +1,80 @@
+{
+ "slug": "the-moral-judgment-of-the-child",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jean Piaget, the Swiss psychologist, studied how children think about rules, lying, punishment and justice. By watching them play marbles and asking them about stories, he found that young children see rules as fixed by adults, while older children see them as agreements that can change.",
+ "whyNow": "It is a classic study of how children's moral thinking grows. Parents can try his questions at home.",
+ "setting": {
+  "place": "Geneva, Switzerland",
+  "time": "Published 1932"
+ },
+ "themes": [
+  "Morality",
+  "Childhood",
+  "Rules",
+  "Justice"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For parents.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How do your kids think about rules?",
+    "What surprised you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did Piaget learn from marbles?",
+    "How do young children judge lying?",
+    "What is the difference between heteronomy and autonomy?",
+    "How does cooperation build morality?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do your kids decide what's fair?",
+    "How did you learn right and wrong?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Ask your child Piaget's story about broken cups."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Moral Judgment of the Child (editions)",
+   "url": "https://openlibrary.org/works/OL37809884W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The moral judgment of the child /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015013951465",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "mommys-khimar",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jamilah Thompkins-Bigelow's picture book, illustrated by Ebony Glenn, follows a young Muslim girl who tries on her mother's colorful headscarves, called khimars. Wearing them, she imagines being a queen, a superhero and a mama bird, and she feels her mother's love wrapped around her.",
+ "whyNow": "It is a joyful book about family, faith and imagination.",
+ "setting": {
+  "place": "An American home and neighborhood",
+  "time": "Published 2018"
+ },
+ "themes": [
+  "Family",
+  "Faith",
+  "Imagination",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Talk about something special that belongs to a parent.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would you pretend in Mommy's khimar?",
+    "What is your favorite color?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is a khimar?",
+    "How does it make her feel?",
+    "Who does she see in the neighborhood?",
+    "How does she feel her mother's love?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What of yours do your kids love to wear?",
+    "How do you share your faith's traditions?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Play dress-up with a family item."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Mommy’s Khimar (editions)",
+   "url": "https://openlibrary.org/works/OL19739468W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

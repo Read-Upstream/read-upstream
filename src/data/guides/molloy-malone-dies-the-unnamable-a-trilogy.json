@@ -1,0 +1,68 @@
+{
+ "slug": "molloy-malone-dies-the-unnamable-a-trilogy",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Samuel Beckett's three novels move ever deeper into darkness. In Molloy, a crippled vagrant searches for his mother while a detective searches for him; in Malone Dies, a dying man tells stories in bed; in The Unnamable, a voice with no body or place keeps talking: 'I can't go on, I'll go on.'",
+ "whyNow": "It is a landmark of modernist literature by a Nobel laureate. A club should be ready for something very difficult.",
+ "setting": {
+  "place": "Nowhere in particular",
+  "time": "Published 1951 to 1953"
+ },
+ "themes": [
+  "Existence",
+  "Language",
+  "Death",
+  "Endurance"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "18 and up",
+  "mode": "For adventurous adult readers.",
+  "notes": [
+   "Bleak themes, bodily functions and some violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you finish all three?",
+    "What did the last line mean to you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Molloy search for his mother?",
+    "How do the novels shrink?",
+    "What is the Unnamable?",
+    "Why go on?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What keeps you going when life feels pointless?",
+    "Why do people read hard books?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the last page aloud."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

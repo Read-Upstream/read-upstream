@@ -1,0 +1,80 @@
+{
+ "slug": "mockingjay",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Suzanne Collins's final Hunger Games novel follows Katniss Everdeen after the Quarter Quell, as the rebel District 13 makes her the Mockingjay, the symbol of revolution against the Capitol. As war spreads and Peeta is turned against her, Katniss learns that the rebels may be no better than President Snow.",
+ "whyNow": "It is a dark, thoughtful ending to the trilogy about war, propaganda and trauma.",
+ "setting": {
+  "place": "District 13 and the Capitol, in Panem",
+  "time": "The future; published 2010"
+ },
+ "themes": [
+  "War",
+  "Propaganda",
+  "Trauma",
+  "Power",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read it alongside your teen.",
+  "notes": [
+   "War violence, the deaths of children, torture and trauma."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did the ending satisfy you?",
+    "Was Coin any better than Snow?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does District 13 need Katniss?",
+    "How is propaganda used?",
+    "What happens to Prim?",
+    "Why does Katniss make her final choice?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with teens about war?",
+    "How do people heal from trauma?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Design a propaganda poster, then rewrite it honestly."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Mockingjay (editions)",
+   "url": "https://openlibrary.org/works/OL14908941W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Mockingjay (facts)",
+   "url": "https://www.wikidata.org/wiki/Q40354",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
