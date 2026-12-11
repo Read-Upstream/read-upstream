@@ -1,0 +1,80 @@
+{
+ "slug": "pulphead",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Jeremiah Sullivan's essays, first published in magazines, explore American life: a Christian rock festival, a reality TV star, Axl Rose, Michael Jackson, the reggae singer Bunny Wailer, ancient cave art in Tennessee and his own brother's near death.",
+ "whyNow": "It is a funny, warm and brilliant essay collection. A club can read two or three essays.",
+ "setting": {
+  "place": "America and Jamaica",
+  "time": "Published 2011"
+ },
+ "themes": [
+  "America",
+  "Music",
+  "Faith",
+  "Culture",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Drug use, language and sexual references."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which essay was your favorite?",
+    "What surprised you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Sullivan find at the Christian rock festival?",
+    "How does he write about celebrities?",
+    "Why does he care about cave art?",
+    "What makes his voice special?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What American scene would you write about?",
+    "How do you see your own culture?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a short essay about a local event."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Pulphead (editions)",
+   "url": "https://openlibrary.org/works/OL15980842W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Pulphead (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7259591",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "psychology-and-alchemy",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Carl Jung's book compares the dreams of a modern patient with the symbols of medieval alchemy. He argues that the alchemists' search to turn lead into gold was really a picture of the soul's journey toward wholeness, which he calls individuation.",
+ "whyNow": "It is one of Jung's most original works, richly illustrated. A club can talk about dreams and symbols.",
+ "setting": {
+  "place": "Zurich and the alchemical tradition",
+  "time": "Published 1944"
+ },
+ "themes": [
+  "Symbols",
+  "Dreams",
+  "Wholeness",
+  "Alchemy"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which image struck you?",
+    "Did the link between alchemy and dreams persuade you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What were the alchemists really doing?",
+    "What is the mandala?",
+    "What is individuation?",
+    "Why does Jung use dreams?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What dreams have stayed with you?",
+    "How do you talk with kids about dreams?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw a mandala."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Psychology and Alchemy (editions)",
+   "url": "https://openlibrary.org/works/OL19063487W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Psychology and Alchemy (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7256407",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Psychology and alchemy /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.31822023192875",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

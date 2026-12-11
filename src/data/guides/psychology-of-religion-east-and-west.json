@@ -1,0 +1,68 @@
+{
+ "slug": "psychology-of-religion-east-and-west",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "This volume of Carl Jung's collected works brings together his writings on religion: the Terry Lectures given at Yale, 'Answer to Job', essays on the Mass and the Trinity, and commentaries on Eastern texts such as the Tibetan Book of the Dead and the I Ching.",
+ "whyNow": "It gathers Jung's most important thought on religion. A club can talk about faith and the psyche.",
+ "setting": {
+  "place": "Zurich, Yale and the East",
+  "time": "Writings from the 1930s to 1950s; collected 1958"
+ },
+ "themes": [
+  "Religion",
+  "The psyche",
+  "Symbol",
+  "East and West"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults; it is dense.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which essay struck you most?",
+    "What did you think of 'Answer to Job'?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Jung see religion?",
+    "What does he find in the Mass?",
+    "How does he read Eastern texts?",
+    "Is religion only psychology to him?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does faith work in your life?",
+    "How do you talk with kids about religion?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the Book of Job."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

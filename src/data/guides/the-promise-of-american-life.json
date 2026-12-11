@@ -1,0 +1,85 @@
+{
+ "slug": "the-promise-of-american-life",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Herbert Croly, a political writer and founder of The New Republic, argued that America's promise of a better life for all needed a stronger national government. He called for using Hamiltonian means, an active national state, for Jeffersonian ends, democracy and equality.",
+ "whyNow": "It shaped Theodore Roosevelt's New Nationalism and the progressive movement.",
+ "setting": {
+  "place": "The United States",
+  "time": "Published 1909"
+ },
+ "themes": [
+  "Democracy",
+  "Government",
+  "Progress",
+  "Nationalism"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults interested in political history.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is the promise of American life?",
+    "Did Croly persuade you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does he mean by Hamiltonian means for Jeffersonian ends?",
+    "Why did he distrust laissez-faire?",
+    "How did he influence Roosevelt?",
+    "What are the dangers of his approach?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What is America's promise for your kids?",
+    "How much should government do?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare Croly with Benson's view of government."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Promise of American Life (editions)",
+   "url": "https://openlibrary.org/works/OL8730039W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Promise of American Life (facts)",
+   "url": "https://www.wikidata.org/wiki/Q17123458",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Promise of American Life, ebook #14422",
+   "url": "https://www.gutenberg.org/ebooks/14422",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

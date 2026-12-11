@@ -1,0 +1,82 @@
+{
+ "slug": "prayer-for-a-child",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Rachel Field's bedtime prayer, illustrated by Elizabeth Orton Jones, asks God to bless the child's milk and bread, toys and bed, friends and family, and children everywhere, and to keep the child safe through the night.",
+ "whyNow": "It is a gentle bedtime prayer for little ones.",
+ "setting": {
+  "place": "A child's bedroom",
+  "time": "Published 1944"
+ },
+ "themes": [
+  "Prayer",
+  "Gratitude",
+  "Bedtime",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Pray it together at bedtime.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What are you thankful for?",
+    "Who would you pray for?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the child give thanks for?",
+    "Why pray for children everywhere?",
+    "How do the pictures show peace?",
+    "What makes a bedtime prayer special?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What prayers did you say as a child?",
+    "How do you end your children's day?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write your own bedtime prayer."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Prayer for a Child (editions)",
+   "url": "https://openlibrary.org/works/OL997635W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Prayer for a Child (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7239020",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1945"
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "a-preface-to-morals",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Walter Lippmann, a leading American journalist, argued that modern science, cities and freedom had dissolved the old religious faith that once guided morals, which he called 'the acids of modernity'. He proposed a humanist morality of mature, disinterested wisdom to replace it.",
+ "whyNow": "It is a thoughtful book about faith and morality in modern life. A club can debate his answer.",
+ "setting": {
+  "place": "America",
+  "time": "Published 1929"
+ },
+ "themes": [
+  "Morality",
+  "Faith",
+  "Modernity",
+  "Wisdom"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did Lippmann describe our world?",
+    "Was his answer enough?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are the acids of modernity?",
+    "Why did faith weaken?",
+    "What is disinterestedness?",
+    "Can morality stand without religion?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where do your morals come from?",
+    "How do you pass on values?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write down three rules your family lives by."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Preface to Morals (editions)",
+   "url": "https://openlibrary.org/works/OL42344W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Preface to Morals (facts)",
+   "url": "https://www.wikidata.org/wiki/Q131299911",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A preface to morals, ebook #77019",
+   "url": "https://www.gutenberg.org/ebooks/77019",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "principia-ethica",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "G.E. Moore, a Cambridge philosopher, argues that 'good' is a simple quality that can't be defined in terms of anything else, such as pleasure, and that trying to do so is the 'naturalistic fallacy'. He concludes that the greatest goods are personal affection and the enjoyment of beauty.",
+ "whyNow": "It shaped modern ethics and the Bloomsbury group. A club can talk about what is good.",
+ "setting": {
+  "place": "Cambridge, England",
+  "time": "Published 1903"
+ },
+ "themes": [
+  "Goodness",
+  "Ethics",
+  "Beauty",
+  "Friendship"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Can 'good' be defined?",
+    "Do you agree about the greatest goods?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the naturalistic fallacy?",
+    "Why is good indefinable?",
+    "Why are friendship and beauty the highest goods?",
+    "How did Moore influence Bloomsbury?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What is the greatest good in your life?",
+    "How do you teach kids what is good?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "List the things you think are good in themselves."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Principia Ethica (editions)",
+   "url": "https://openlibrary.org/works/OL3907953W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Principia Ethica (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2344885",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Principia Ethica, ebook #53430",
+   "url": "https://www.gutenberg.org/ebooks/53430",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
