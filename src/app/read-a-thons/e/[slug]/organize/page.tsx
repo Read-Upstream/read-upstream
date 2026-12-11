@@ -20,7 +20,10 @@ export default async function EventOrganizePage({ params, searchParams }: PagePr
   const ev = await organizerEvent(slug, key);
   const me = ev && key ? await currentPerson() : null;
   if (me) await claimEvent(slug, key, me.id);
-  if (!ev) return <EventGate slug={slug} tried={Boolean(key)} />;
+  if (!ev) {
+    const who = await currentPerson();
+    return <EventGate slug={slug} tried={Boolean(key)} signedInAs={who?.email ?? null} />;
+  }
   const m = eventMarathon(ev.details)!;
   const covers = await popularCovers();
   return <EventOrganizer slug={slug} orgKey={key} initial={ev} bookTitle={m.title} isNew={isNew === "1"} startEditing={edit === "1"} covers={covers} />;

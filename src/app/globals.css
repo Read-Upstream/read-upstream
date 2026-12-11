@@ -225,6 +225,10 @@ select.field {
 @utility badge {
   @apply inline-flex items-center rounded-sm bg-accent/30 px-1.5 py-0.5 font-sans text-xs font-semibold text-fg no-underline;
 }
+/* A header link. The page you're on is underlined in the accent colour, a thicker line than hover's. */
+@utility nav-link {
+  @apply text-fg underline-offset-[6px] hover:underline aria-[current=page]:underline aria-[current=page]:decoration-accent aria-[current=page]:decoration-2;
+}
 @utility link {
   @apply font-semibold underline decoration-current/45 underline-offset-[3px] transition-colors hover:decoration-current;
 }
