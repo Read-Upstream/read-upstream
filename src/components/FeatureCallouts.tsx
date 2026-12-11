@@ -20,7 +20,7 @@ export function FeatureCallouts({ items, more, moreLabel = "Other features" }: {
                 <p className="mt-0.5">
                   {body}
                   {body && href && " "}
-                  {href && <Link href={href} className="font-semibold underline underline-offset-2">{cta ?? "See it"}</Link>}
+                  {href && <Link href={href} className="link-quiet">{cta ?? "See it"}</Link>}
                 </p>
               )}
             </div>

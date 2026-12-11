@@ -251,6 +251,10 @@ body:has([data-subnav="account"]) [data-section="account"] {
 @utility link {
   @apply font-semibold underline decoration-current/45 underline-offset-[3px] transition-colors hover:decoration-current;
 }
+/* A quiet link under a point or heading: small, regular weight, muted, so it doesn't compete with what it sits under. */
+@utility link-quiet {
+  @apply text-sm font-normal text-fg-muted underline decoration-current/45 underline-offset-[3px] transition-colors hover:text-fg hover:decoration-current;
+}
 
 /* ---------- Shared patterns (one way to draw each; see "Standards" on /design-system) ---------- */
 
