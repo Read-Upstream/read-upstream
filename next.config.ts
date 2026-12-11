@@ -26,6 +26,8 @@ const nextConfig: NextConfig = {
       { source: "/home-screen", destination: "/#home-screen", permanent: false },
       // My Account's Dashboard became Organizer, at /organizer (Jordan, 11 Dec). ?club= carries over.
       { source: "/me/dashboard", destination: "/organizer", permanent: true },
+      // The About page was folded into the homepage (Jordan, 11 Dec).
+      { source: "/about", destination: "/", permanent: true },
       // Connected apps live on My Events; the connect flow still returns to this path (Jordan, 10 Dec).
       { source: "/me/connections", destination: "/me#connected-apps", permanent: false },
     ];

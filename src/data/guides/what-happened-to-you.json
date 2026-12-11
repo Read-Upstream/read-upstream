@@ -1,0 +1,75 @@
+{
+ "slug": "what-happened-to-you",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "James Catchpole's picture book, illustrated by Karen George, follows Joe, a boy with one leg, playing pirates at the playground. Every child who comes along asks 'What happened to you?' and Joe gets fed up, until they learn to stop asking and just play.",
+ "whyNow": "It is a funny, wise book about disability and curiosity, written by a father who has one leg himself. It teaches kids how to treat people with differences.",
+ "setting": {
+  "place": "A playground",
+  "time": "One afternoon; published 2021"
+ },
+ "themes": [
+  "Disability",
+  "Curiosity",
+  "Respect",
+  "Play",
+  "Friendship"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "A great read-aloud for talking about differences.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why was Joe getting annoyed?",
+    "What game would you play with Joe?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do kids keep asking?",
+    "How does Joe feel?",
+    "What should the kids have done?",
+    "How did they finally become friends?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach your kids to treat people with differences?",
+    "When have you been asked the same question too many times?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Let's play!"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "What Happened To You? (editions)",
+   "url": "https://openlibrary.org/works/OL21672212W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

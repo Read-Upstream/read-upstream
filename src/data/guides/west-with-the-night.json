@@ -1,0 +1,86 @@
+{
+ "slug": "west-with-the-night",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Beryl Markham tells of her extraordinary life: growing up on her father's farm in colonial Kenya, hunting barefoot with Nandi warriors, training racehorses, becoming a bush pilot who scouted elephants from the air, and in 1936 becoming the first person to fly solo across the Atlantic from east to west.",
+ "whyNow": "It is a beautifully written memoir of adventure and courage. A club can talk about daring, Africa and a woman ahead of her time.",
+ "setting": {
+  "place": "Kenya and the Atlantic Ocean",
+  "time": "About 1906 to 1936; published 1942"
+ },
+ "themes": [
+  "Adventure",
+  "Courage",
+  "Flight",
+  "Africa",
+  "Independence"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A great book for an adventurous teen.",
+  "notes": [
+   "Hunting and a lion attack; colonial attitudes of its time."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which adventure was most thrilling?",
+    "What did you think of Markham's writing?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What made Markham so fearless?",
+    "How does she describe Africa and its people?",
+    "Why did she fly the Atlantic?",
+    "What does the title mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What daring thing have you done?",
+    "How do you encourage kids' courage?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Would you have flown with her?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "West with the Night (editions)",
+   "url": "https://openlibrary.org/works/OL3471099W",
+   "by": "Open Library"
+  },
+  {
+   "label": "West with the Night (facts)",
+   "url": "https://www.wikidata.org/wiki/Q17144269",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "West with the night /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.$b59042",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

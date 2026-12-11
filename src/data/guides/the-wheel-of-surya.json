@@ -1,0 +1,75 @@
+{
+ "slug": "the-wheel-of-surya",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jamila Gavin's novel follows Marvinder and her brother Jaspal, Sikh children in a Punjab village, whose father has gone to England. When the partition of India in 1947 brings violence to their village, they escape and journey alone across India and to England to find him, only to face new struggles there.",
+ "whyNow": "It is a gripping story about family, Partition and immigration for older children.",
+ "setting": {
+  "place": "Punjab, Bombay and England",
+  "time": "1947 and after; published 1992"
+ },
+ "themes": [
+  "Family",
+  "Partition",
+  "Immigration",
+  "Courage",
+  "Identity"
+ ],
+ "kids": {
+  "ages": "Alone from 11",
+  "short": "11 and up",
+  "mode": "A strong read for an older child with a parent.",
+  "notes": [
+   "Violence and death during Partition."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What part of the journey was hardest?",
+    "How did Marvinder and Jaspal differ?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Partition bring such violence?",
+    "What do the children find in England?",
+    "How does their father disappoint them?",
+    "What does the wheel of Surya mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What journey has your family made?",
+    "How do you talk with kids about immigration?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Where is home for Marvinder?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Wheel of Surya (editions)",
+   "url": "https://openlibrary.org/works/OL5282454W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "what-sound-is-morning",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Grant Snider's picture book follows the sounds of a day beginning, from birdsong and the hum of the coffee maker to the city waking and the school bus, encouraging young children to listen closely to the world around them.",
+ "whyNow": "It is a gentle, beautiful book about noticing. Read it at breakfast.",
+ "setting": {
+  "place": "A home and town waking up",
+  "time": "Morning; published 2020"
+ },
+ "themes": [
+  "Listening",
+  "Morning",
+  "Noticing",
+  "Calm"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "A quiet read-aloud; go outside and listen afterward.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What sound do you hear first in the morning?",
+    "Which picture was your favorite?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does the morning get louder?",
+    "Which sounds are quiet?",
+    "What does your house sound like in the morning?",
+    "Why is listening important?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What morning sounds do you love?",
+    "How do you help kids slow down and notice?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Listen for one minute and name the sounds."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "What Sound Is Morning? (editions)",
+   "url": "https://openlibrary.org/works/OL20746634W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

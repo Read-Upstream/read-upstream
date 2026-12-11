@@ -1,0 +1,74 @@
+{
+ "slug": "when-we-cease-to-understand-the-world",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Benjamín Labatut's book, part history and part fiction, tells of the scientists and mathematicians whose discoveries, from the chemist Fritz Haber's poison gas and fertilizers to Karl Schwarzschild's black holes, Alexander Grothendieck's mathematics and the quantum physics of Heisenberg and Schrödinger, revealed truths that seemed to drive them toward madness and despair.",
+ "whyNow": "It is a haunting, original book about the cost of knowledge. A club can talk about science, genius and where fact ends and fiction begins.",
+ "setting": {
+  "place": "Europe, from the 1910s on",
+  "time": "The 1900s; published 2020"
+ },
+ "themes": [
+  "Science and madness",
+  "Genius",
+  "Knowledge and its cost",
+  "Truth and fiction"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult book.",
+  "notes": [
+   "Suicides and war deaths, including poison gas."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which scientist's story stayed with you?",
+    "Did it matter that some of it is invented?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the title mean?",
+    "Why does knowledge seem to destroy these men?",
+    "How does Labatut mix fact and fiction?",
+    "Is science dangerous?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has learning something changed how you see the world?",
+    "How do you talk with kids about the limits of science?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is there knowledge we shouldn't seek?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "When We Cease to Understand the World (facts)",
+   "url": "https://www.wikidata.org/wiki/Q114762016",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

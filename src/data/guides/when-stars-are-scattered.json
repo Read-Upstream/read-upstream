@@ -1,0 +1,75 @@
+{
+ "slug": "when-stars-are-scattered",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Victoria Jamieson and Omar Mohamed's graphic memoir tells of Omar, who fled Somalia's civil war as a small child and grew up with his nonverbal younger brother Hassan in Dadaab, a huge refugee camp in Kenya. Omar has to choose between going to school and caring for Hassan, while hoping for a chance at resettlement.",
+ "whyNow": "It is a moving, hopeful true story about family, education and life as a refugee. Families can read it together.",
+ "setting": {
+  "place": "Dadaab refugee camp, Kenya",
+  "time": "About 1997 to 2009; published 2020"
+ },
+ "themes": [
+  "Family",
+  "Education",
+  "Refugees",
+  "Hope",
+  "Responsibility"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "A great graphic memoir for a middle schooler and parent.",
+  "notes": [
+   "Hunger and the loss of family in war."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What part of Omar's life surprised you?",
+    "What did you think of Hassan?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is school so important to Omar?",
+    "How does he care for Hassan?",
+    "What makes life in the camp hard?",
+    "What does the title mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who have you had to take care of?",
+    "How do you teach kids about refugees?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would you hope for in Omar's place?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "When Stars Are Scattered (editions)",
+   "url": "https://openlibrary.org/works/OL20757578W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

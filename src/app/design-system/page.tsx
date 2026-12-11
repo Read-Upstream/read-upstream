@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { Fact, SavedFacts } from "@/components/Saved";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
@@ -848,8 +847,7 @@ export default function DesignSystem() {
       </div>
 
       <p className="mt-14 text-sm text-fg-muted">
-        Questions or ideas? The design system is part of the <a className="link" href={SITE.repo}>open-source repo</a>.{" "}
-        <Link className="link" href="/about">About Read Upstream</Link>.
+        Questions or ideas? The design system is part of the <a className="link" href={SITE.repo}>open-source repo</a>.
       </p>
     </div>
   );

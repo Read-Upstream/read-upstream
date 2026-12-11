@@ -1,0 +1,81 @@
+{
+ "slug": "when-the-moon-was-ours",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Anna-Marie McLemore's novel follows Miel, a girl who appeared from a water tower as a child and grows roses from her wrist, and her best friend Sam, a boy known for painting moons and hanging them in trees, who was born a girl. In a small town, four sisters rumored to be witches want Miel's roses, and secrets threaten both of them.",
+ "whyNow": "It is a lyrical, magical young adult novel about love and identity. Families will bring their own views to its themes.",
+ "setting": {
+  "place": "A small town with a water tower",
+  "time": "The present; published 2016"
+ },
+ "themes": [
+  "Identity",
+  "Love",
+  "Secrets",
+  "Magic",
+  "Belonging"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "An older teen read; parents may want to read alongside.",
+  "notes": [
+   "A transgender character's story.",
+   "Some sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What image from the book was most beautiful?",
+    "What did you think of the Bonner sisters?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What do the roses and moons stand for?",
+    "Why do Miel and Sam keep secrets?",
+    "How does magic realism shape the story?",
+    "What does the book say about love?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with your teen about identity?",
+    "What secrets have you carried?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would you hang in the trees?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "When the Moon Was Ours (editions)",
+   "url": "https://openlibrary.org/works/OL17934980W",
+   "by": "Open Library"
+  },
+  {
+   "label": "When the Moon Was Ours (facts)",
+   "url": "https://www.wikidata.org/wiki/Q44097105",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

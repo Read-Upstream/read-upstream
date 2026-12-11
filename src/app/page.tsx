@@ -41,6 +41,8 @@ import { monthLabel } from "@/lib/history";
 import { STEPS, FORMAT } from "@/lib/content";
 import { BOOK, SOURCES, LEAD_QUOTE, STATS, BOOK_QUOTE, COGNITION_QUOTE, type SourceKey } from "@/data/new-dark-ages";
 import { QuoteCarousel } from "@/components/QuoteCarousel";
+import { UpstreamNav } from "@/components/SubNav";
+import { SITE } from "@/lib/site";
 import booksData from "@/data/books.json";
 
 /** Built ahead and served from Vercel's cache, refreshed at most once a minute, so a click lands at once. Club edits call revalidatePath("/"). */
@@ -394,6 +396,7 @@ export default async function Home() {
 
   return (
     <>
+      <UpstreamNav />
       <section className="relative">
         <HeroCurrent />
         <div className="page relative z-10 pb-44 pt-12 sm:pb-24 sm:pt-20">
@@ -541,6 +544,12 @@ export default async function Home() {
               </li>
             ))}
           </ul>
+          {/* From the About page, folded in here (Jordan, 11 Dec). */}
+          <p className="mt-10 max-w-2xl text-lg">
+            All it takes is a place, a date, and a few people who want to read. Each book club names itself for its own community
+            and sets its own book criteria.
+          </p>
+          <Link href="/start" className="btn-primary mt-4">Start a book club</Link>
         </div>
       </section>
 
@@ -548,9 +557,14 @@ export default async function Home() {
         <p className="eyebrow">Our mission</p>
         <h2 id="tools" className="serif mt-2 max-w-reading text-title">Every tool a book club needs, free and open forever.</h2>
         <p className="mt-4 max-w-2xl text-lg">
-          Read Upstream is open source: anyone can read its code and use its book data, and{" "}
+          Good books, a simple format, and a record of what you read together, with no ads, no affiliate links and nothing to
+          sell. Read Upstream is open source: anyone can read its code and use its book data, and{" "}
           <Link href="/developers" className="link">developers can build on it</Link>.{" "}
           <Link href="/clubs" className="link">See the book club network</Link>.
+        </p>
+        <p className="mt-3 max-w-2xl text-fg-muted">
+          A free program of the {SITE.foundation}, supported by{" "}
+          <a href={SITE.supporters[0].url} className="link">{SITE.supporters[0].name}</a>.
         </p>
       </section>
 

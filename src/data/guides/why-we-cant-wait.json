@@ -1,0 +1,86 @@
+{
+ "slug": "why-we-cant-wait",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Martin Luther King Jr. tells the story of the 1963 civil rights campaign in Birmingham, Alabama, one of the most segregated cities in America, and explains why Black Americans could no longer wait for justice. The book includes his 'Letter from Birmingham Jail', written to white clergymen who had called the protests 'unwise and untimely'.",
+ "whyNow": "It is King's own account of a turning point, and the Letter is one of the great American documents. A club can talk about justice, patience and protest.",
+ "setting": {
+  "place": "Birmingham, Alabama",
+  "time": "1963; published 1964"
+ },
+ "themes": [
+  "Justice",
+  "Nonviolence",
+  "Patience and urgency",
+  "Faith",
+  "Civil rights"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read the Letter from Birmingham Jail aloud together as a family.",
+  "notes": [
+   "Accounts of police violence, dogs and fire hoses."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What part of the Letter stayed with you?",
+    "What surprised you about Birmingham in 1963?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why couldn't they wait?",
+    "What does King say to the moderate white clergy?",
+    "How did nonviolence work in Birmingham?",
+    "What does King mean by just and unjust laws?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has 'wait' meant 'never' for you?",
+    "How do you teach kids about justice?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would King say we can't wait for now?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Why We Can’t Wait (editions)",
+   "url": "https://openlibrary.org/works/OL1945932W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Why We Can’t Wait (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7997883",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Why we can't wait /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015050141731",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

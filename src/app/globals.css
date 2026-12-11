@@ -239,6 +239,7 @@ select.field {
   @apply text-fg underline-offset-[6px] hover:underline aria-[current=page]:underline aria-[current=page]:decoration-accent aria-[current=page]:decoration-2;
 }
 /* A header section link (SectionLink) is underlined while its section's sub-menu (SubNav) is on the page. */
+body:has([data-subnav="upstream"]) [data-section="upstream"],
 body:has([data-subnav="books"]) [data-section="books"],
 body:has([data-subnav="clubs"]) [data-section="clubs"],
 body:has([data-subnav="account"]) [data-section="account"] {

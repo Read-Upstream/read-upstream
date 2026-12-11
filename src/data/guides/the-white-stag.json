@@ -1,0 +1,89 @@
+{
+ "slug": "the-white-stag",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Kate Seredy's novel retells the legends of the Huns and Magyars, the ancestors of the Hungarian people, as they migrate west from Asia, led by a miraculous white stag sent by their god, from the hunter Nimrod through the twins Hunor and Magyar to the warrior Attila.",
+ "whyNow": "It is a stirring, beautifully illustrated legend. A family can talk about faith, leadership and how peoples tell their origins.",
+ "setting": {
+  "place": "The plains of Asia to the Carpathian Basin",
+  "time": "A legendary past; published 1937"
+ },
+ "themes": [
+  "Legend",
+  "Faith",
+  "Leadership",
+  "Migration",
+  "War"
+ ],
+ "kids": {
+  "ages": "Alone from 10; aloud from 9",
+  "short": "9 and up",
+  "mode": "Read it aloud and look at Seredy's drawings together.",
+  "notes": [
+   "Battle violence; Attila is portrayed as a hero."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of the white stag?",
+    "Which leader did you admire most?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the stag lead the people west?",
+    "How does Attila differ from his father?",
+    "What do legends tell us about a people?",
+    "Is Attila a hero?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What story does your family tell about where you came from?",
+    "How do you teach kids about legends and history?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Where would your white stag lead?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The White Stag (editions)",
+   "url": "https://openlibrary.org/works/OL4467518W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The White Stag (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7774584",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The white stag;",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000467734",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1938"
+ ]
+}
