@@ -104,7 +104,7 @@ export function Planner({ m }: { m: Marathon }) {
               value={plan.nightAfter ?? "auto"}
               onChange={(e) => set({ nightAfter: e.target.value === "auto" ? null : Number(e.target.value) })}
             >
-              <option value="auto">Choose for me (even pace both days): {m.chunks[autoNight(m, plan) - 1].label}</option>
+              <option value="auto">Where day 1’s time runs out: {m.chunks[autoNight(m, plan) - 1].label}</option>
               {m.chunks.slice(0, -1).map((c) => (
                 <option key={c.n} value={c.n}>{c.label}</option>
               ))}

@@ -91,7 +91,7 @@ export function EventForm({
   }));
   const pace = (() => {
     if (!m || !preset || !liveDays.length) return null;
-    const r = schedule(m, { ...planFromPreset(preset), days: liveDays });
+    const r = schedule(m, { ...planFromPreset(preset), days: liveDays, nightAfter: null });
     const reading = r.days.reduce((a, x) => a + x.readingMinutes, 0);
     return { wpm: m.words / reading, hours: m.words / STEADY_WPM / 60 };
   })();

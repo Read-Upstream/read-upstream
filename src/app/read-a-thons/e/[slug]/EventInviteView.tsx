@@ -30,7 +30,7 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
   const moreLine = stillNeeded > 0 ? `We need ${stillNeeded} more chaperone${stillNeeded === 1 ? "" : "s"}.` : null;
   // The organizer's own times with the format's breaks: the same done-by times as the wall chart.
   const preset = m.presets.find((p) => p.id === d.presetId) ?? m.presets[0];
-  const plan = schedule(m, { ...planFromPreset(preset), days: d.days });
+  const plan = schedule(m, { ...planFromPreset(preset), days: d.days, nightAfter: null });
   const hours = Math.round(
     d.days.reduce((a, day) => {
       let e = parseTime(day.end);
