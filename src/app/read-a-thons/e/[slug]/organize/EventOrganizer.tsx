@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState, useSyncExternalStore, useTransition } from "react";
 import QRCode from "qrcode";
+import { useRouter } from "next/navigation";
+import { rememberKey } from "@/lib/organizer-key";
 import { CopyShare } from "@/components/CopyShare";
 import { deleteReply, getOrganizerEvent, setFinalDate } from "@/app/marathon-actions";
 import { EventForm } from "@/app/read-a-thons/invite/EventForm";
@@ -36,6 +38,7 @@ export function EventOrganizer({
 }) {
   const [ev, setEv] = useState(initial);
   const [editing, setEditing] = useState(startEditing);
+  const router = useRouter();
   const [qr, setQr] = useState("");
   const [pending, startTransition] = useTransition();
   const d = ev.details;
@@ -47,9 +50,15 @@ export function EventOrganizer({
   const [removing, setRemoving] = useState<string | null>(null);
   const inviteUrl = `${origin}/read-a-thons/e/${slug}`;
   const orgUrl = `${origin}/read-a-thons/e/${slug}/organize?k=${encodeURIComponent(orgKey)}`;
+  // No date picked yet: ask families outright to choose the date that works best (Jordan, 10 Dec). A date picked but
+  // only its month shown: say the day isn't set yet. A set day: say it.
   const message = `You're invited: ${bookTitle}, read aloud, cover to cover, with ${d.group}. ${
-    ev.finalDate ? `It's on ${dateLabel(ev.finalDate, d.days.length, d.monthOnly)}.` : "Which date works for your family?"
-  } Reply here: ${inviteUrl}`;
+    !ev.finalDate
+      ? `Please choose the date that works best for your family here`
+      : d.monthOnly
+        ? `It's planned for ${dateLabel(ev.finalDate, d.days.length, true)}, and the exact day isn't set yet. Say you're coming here, and we'll confirm the day`
+        : `It's on ${dateLabel(ev.finalDate, d.days.length)}. Reply here`
+  }: ${inviteUrl}`;
 
   useEffect(() => {
     QRCode.toDataURL(demo ? `${origin}/read-a-thons` : inviteUrl, { margin: 1, width: 320, color: QR_COLORS }).then(setQr, () => {});
@@ -88,8 +97,9 @@ export function EventOrganizer({
           <EventForm
             edit={{ slug, orgKey, details: d, priv: ev.priv, visibility: ev.visibility }}
             onSaved={() => {
-              setEditing(false);
-              refresh();
+              // Saved, then show it: the invite page, with the saved details read-only (Jordan, 10 Dec).
+              rememberKey(`marathon:${slug}`, orgKey);
+              router.push(`/read-a-thons/e/${slug}?saved=1`);
             }}
           />
         </div>

@@ -58,7 +58,7 @@ function parseEvent(form: FormData): { details: EventDetails; priv: EventPrivate
   const chaperones = lines(form.get("chaperones"), 12, 60);
 
   if (group.length < 2) return { field: "group", message: "Add your group's name, like “Maple Grove Youth Group”." };
-  if (host.length < 1) return { field: "host", message: "Add your first name so families know who's organizing." };
+  if (host.length < 1) return { field: "host", message: "Add the organizer's first name, so families know who to reply to." };
   if (!isAudience(audienceKind)) return { field: "audience", message: "Choose who it's for." };
   if (dates.length === 0) return { field: "dates", message: "Add at least one date option." };
   if (clean(form.get("town"), 80).length < 2) return { field: "town", message: "Add the city and state." };

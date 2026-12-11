@@ -3,12 +3,13 @@ import type { Metadata } from "next";
 import { shareMeta } from "@/lib/share";
 import { CalendarIcon, KeyIcon, ListIcon, RecordIcon, ShareIcon, ShelfIcon } from "@/components/ClubIcons";
 import { CLUBS } from "@/data/club-reads";
+import { MembersGet } from "@/components/ClubBenefits";
 
 export const metadata: Metadata = shareMeta({
   path: "/bring",
   title: "Bring your book club",
   description:
-    "Your club isn't the only one reading upstream. Join a network of book clubs led by parents, with free tools to run your club and read-a-thons. Free forever, no ads.",
+    "Your club isn't the only one reading upstream. Join a network of book clubs led by parents, with free tools to run your club. Free forever, no ads.",
 });
 
 const REASONS = [
@@ -22,7 +23,7 @@ const REASONS = [
   },
   {
     title: "Everything your club needs, free forever",
-    body: "Run your meetings, your members and your read-a-thons in one place. No ads, no affiliate links, open source. Nothing to sell you.",
+    body: "Run your meetings and your members in one place. No ads, no affiliate links, open source. Nothing to sell you.",
   },
 ];
 
@@ -33,13 +34,6 @@ const CLUB_TOOLS = [
   { icon: KeyIcon, title: "Members and invites", body: "Invite by link or QR code. Decide whether only organizers or any member can invite. Share the running of it with co-organizers." },
   { icon: ListIcon, title: "Book proposals and lists", body: "Members propose books; you make one the next book in a tap. Browse books that many trusted best-book lists agree on." },
   { icon: RecordIcon, title: "A record of every meeting", body: "Two minutes on your phones: stars, the questions it raised, who should read it. Download your whole record any time." },
-];
-
-const MARATHON_TOOLS = [
-  { title: "Plans with done-by times", body: "Read a whole book aloud in a day or a weekend, split into chunks with a time each one should be done by." },
-  { title: "Pacing calculator", body: "Time your own group’s reading speed and see when you’ll finish." },
-  { title: "Wall chart", body: "Print every chunk and its done-by time for the wall." },
-  { title: "Invites with date voting", body: "Offer a few dates. Families say which work and who’s coming; you pick the winner." },
 ];
 
 const STEPS = [
@@ -103,22 +97,8 @@ export default function BringPage() {
         </ul>
       </section>
 
-      <section className="mt-16 band rounded-lg p-6 sm:p-10" aria-labelledby="marathons">
-        <p className="eyebrow text-on-band/80">Read-a-thons</p>
-        <h2 id="marathons" className="mt-1 max-w-2xl text-headline text-on-band sm:text-headline">Read a whole book aloud, together, in one go</h2>
-        <p className="mt-3 max-w-2xl">
-          Once a year, try something your club will talk about for years: a whole book, cover to cover, one voice at a time. We give
-          you the plan and the paperwork.
-        </p>
-        <ul className="mt-6 grid gap-5 sm:grid-cols-2">
-          {MARATHON_TOOLS.map((t) => (
-            <li key={t.title} className="border-l-2 border-accent pl-4">
-              <p className="font-semibold text-on-band">{t.title}</p>
-              <p className="mt-1 text-on-band/85">{t.body}</p>
-            </li>
-          ))}
-        </ul>
-        <Link href="/read-a-thons" className="btn-primary mt-8">See the read-a-thons</Link>
+      <section className="mt-16" aria-labelledby="members-get">
+        <MembersGet headingId="members-get" />
       </section>
 
       <section className="mt-16" aria-labelledby="how">

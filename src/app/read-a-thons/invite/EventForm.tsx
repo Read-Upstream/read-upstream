@@ -151,8 +151,8 @@ export function EventForm({
           {/* Invites from before the audience cards kept who it's for as one line: it carries over here. */}
           <input id="f-audienceNote" name="audienceNote" className="field" maxLength={120} defaultValue={d ? (d.audienceKind ? d.audienceNote : d.audience) : undefined} placeholder="e.g. Ages 12 to 17, with their dads" />
         </Field>
-        <Field id="f-host" label="Your first name" err={e("host")}>
-          <input id="f-host" name="host" className="field" defaultValue={d?.host} autoComplete="given-name" required />
+        <Field id="f-host" label="Organizer's first name" hint={"A person, not the group: the invite says \u201cOrganized by\u201d this name, and families reply to them."} err={e("host")}>
+          <input id="f-host" name="host" className="field" defaultValue={d?.host} autoComplete="given-name" maxLength={40} placeholder="e.g. Sarah" required />
         </Field>
         <div id="f-dates">
           <p className="label">Date options</p>
@@ -272,7 +272,19 @@ export function EventForm({
         <OrganizerEmail what="read-a-thon" defaultValue={filled?.priv.email || undefined} error={e("email")} />
       </fieldset>
 
-      {err && !err.field && <p role="alert" className="font-semibold">{err.message}</p>}
+      {/* Next to the button too, so a Save that didn't go through never looks like one that did. */}
+      {err && (
+        <p role="alert" className="font-semibold">
+          {err.field ? (
+            <>
+              Not saved yet. {err.message}{" "}
+              <a href={`#f-${err.field}`} className="link font-normal">Go to it</a>
+            </>
+          ) : (
+            err.message
+          )}
+        </p>
+      )}
       <button className="btn-primary w-full @xl:w-auto" disabled={pending}>
         {pending ? "Saving…" : edit ? "Save changes" : "Make the invite"}
       </button>
