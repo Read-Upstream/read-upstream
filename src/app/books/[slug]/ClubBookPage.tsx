@@ -76,7 +76,7 @@ export async function ClubBookPage({ c }: { c: ClubBook }) {
           ) : (
             "We haven't found it on Open Library yet; we look again in the background."
           )}{" "}
-          <Link href="/lists" className="link">See it in the catalog</Link>.
+          <Link href="/books" className="link">Find it in the catalog</Link>.
         </p>
       </section>
     </div>
