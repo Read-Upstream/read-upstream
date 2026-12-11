@@ -1,10 +1,10 @@
-import { ClubsNav } from "@/components/SubNav";
+import { UpstreamNav } from "@/components/SubNav";
 
-/** The Clubs sub-menu (Book Clubs, Start a Book Club, Bring Your Book Club; Jordan, 11 Dec). */
+/** /clubs sits under Read Upstream's Book Clubs (Jordan, 11 Dec). */
 export default function Layout({ children }: LayoutProps<"/clubs">) {
   return (
     <>
-      <ClubsNav />
+      <UpstreamNav />
       {children}
     </>
   );

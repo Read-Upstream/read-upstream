@@ -38,11 +38,10 @@ export function Footer() {
           <p className="flex flex-wrap gap-x-4 gap-y-1">
             <Link href="/start" className="text-on-band underline">Start a book club</Link>
             <Link href="/bring" className="text-on-band underline">Bring your club</Link>
-            <Link href="/clubs" className="text-on-band underline">What clubs are reading</Link>
+            <Link href="/clubs" className="text-on-band underline">Book clubs</Link>
             <Link href="/books" className="text-on-band underline">Books</Link>
             <Link href="/lists" className="text-on-band underline">Book lists</Link>
             <Link href="/read-a-thons" className="text-on-band underline">Read-a-thons</Link>
-            <Link href="/about" className="text-on-band underline">About</Link>
             <Link href="/developers" className="text-on-band underline">Developers</Link>
             <Link href="/privacy" className="text-on-band underline">Privacy</Link>
           </p>

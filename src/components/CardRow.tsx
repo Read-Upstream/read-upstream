@@ -5,8 +5,9 @@ import { Children, isValidElement, useCallback, useEffect, useRef, useState, typ
  * A heading with a horizontal row of cards under it. Three cards fit across on a wide screen, two on a tablet,
  * one and a bit on a phone. Once there are more than fit, left and right arrows appear beside the heading and
  * page through the row; it also scrolls by swipe or trackpad. Each child is one card; this wraps it in its <li>.
+ * `action`, such as a button, sits at the right end of the heading row, before the arrows.
  */
-export function CardRow({ heading, label, children }: { heading: ReactNode; label: string; children: ReactNode }) {
+export function CardRow({ heading, label, action, children }: { heading: ReactNode; label: string; action?: ReactNode; children: ReactNode }) {
   const cards = Children.toArray(children);
   const row = useRef<HTMLUListElement>(null);
   const [edges, setEdges] = useState({ start: true, end: true });
@@ -36,16 +37,19 @@ export function CardRow({ heading, label, children }: { heading: ReactNode; labe
     <div>
       <div className="flex items-end justify-between gap-4">
         {heading}
-        {overflows && (
-          <div className="flex shrink-0 gap-2">
-            <button type="button" onClick={() => page(-1)} disabled={edges.start} aria-label="Previous clubs" className={arrow}>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
-            </button>
-            <button type="button" onClick={() => page(1)} disabled={edges.end} aria-label="Next clubs" className={arrow}>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
-            </button>
-          </div>
-        )}
+        <div className="flex shrink-0 items-center gap-2">
+          {action}
+          {overflows && (
+            <>
+              <button type="button" onClick={() => page(-1)} disabled={edges.start} aria-label="Previous clubs" className={arrow}>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+              </button>
+              <button type="button" onClick={() => page(1)} disabled={edges.end} aria-label="Next clubs" className={arrow}>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+              </button>
+            </>
+          )}
+        </div>
       </div>
       <ul
         ref={row}
