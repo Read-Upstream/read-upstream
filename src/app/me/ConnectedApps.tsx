@@ -42,7 +42,7 @@ export async function ConnectedApps({ personId, error }: { personId: string; err
               <div>
                 {/* The logo carries the name: chevrons and the PATROL FAMILY wordmark. */}
                 <a href={x.url} target="_blank" rel="noopener noreferrer" aria-label={x.name} className="inline-block text-fg">
-                  <PatrolFamilyLogo height={24} />
+                  <PatrolFamilyLogo size={22} />
                 </a>
                 <p className="mt-2 text-sm text-fg-muted">{x.blurb}</p>
               </div>

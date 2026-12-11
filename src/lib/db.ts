@@ -837,3 +837,11 @@ export async function placeHistory(
 export async function removeMeeting(chapterId: string, number: number) {
   await store().deleteMeeting(chapterId, number);
 }
+
+/** A cancelled meeting (Jordan, 11 Dec): it comes off the calendar and the meetings after it move down a
+ *  number, so the club's numbering has no gap. Deleted after the number below is free, one at a time. */
+export async function cancelMeetingRow(chapterId: string, number: number, later: number[]) {
+  const s = store();
+  await s.deleteMeeting(chapterId, number);
+  for (const n of [...later].sort((a, b) => a - b)) await s.renumberMeeting(chapterId, n, n - 1);
+}

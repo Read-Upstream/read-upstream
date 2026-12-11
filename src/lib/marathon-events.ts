@@ -455,3 +455,29 @@ export async function heldReadathonBooks(): Promise<{ title: string; date: strin
     return title && e.final_date && e.final_date < today ? [{ title, date: e.final_date }] : [];
   });
 }
+
+/** For My Events: how many families have replied to each read-a-thon a person organizes, and how many
+ *  readers they're bringing (adults and kids), keyed by slug. */
+export async function replyCountsFor(personId: string): Promise<Record<string, { families: number; readers: number }>> {
+  const db = serviceClient();
+  let events: Pick<EventRow, "id" | "slug">[];
+  let rows: Pick<ResponseRow, "event_id" | "adults" | "kids">[];
+  if (db) {
+    const { data, error } = await db.from("marathon_events").select("id, slug").eq("organizer_id", personId);
+    if (error) return {};
+    events = (data ?? []) as Pick<EventRow, "id" | "slug">[];
+    if (!events.length) return {};
+    rows = must(await db.from("marathon_responses").select("event_id, adults, kids").in("event_id", events.map((e) => e.id)));
+  } else {
+    const l = await loadLocal();
+    events = l.events.filter((e) => e.organizer_id === personId);
+    const ids = new Set(events.map((e) => e.id));
+    rows = l.responses.filter((r) => ids.has(r.event_id));
+  }
+  const out: Record<string, { families: number; readers: number }> = {};
+  for (const e of events) {
+    const mine = rows.filter((r) => r.event_id === e.id);
+    out[e.slug] = { families: mine.length, readers: mine.reduce((n, r) => n + (r.adults ?? 0) + (r.kids?.length ?? 0), 0) };
+  }
+  return out;
+}

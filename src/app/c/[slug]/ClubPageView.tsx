@@ -80,7 +80,7 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
             <span className="text-fg-muted">Reading stats, attendance, members and what&rsquo;s next.</span>
           </p>
           <span className="flex flex-wrap gap-2">
-            <Link href={`/c/${c.slug}/dashboard`} className="btn-primary btn-sm">Dashboard</Link>
+            <Link href={`/me#dash-${c.slug}`} className="btn-primary btn-sm">Dashboard</Link>
             <Link href={`/c/${c.slug}/organize`} className="btn-secondary btn-sm">Edit club</Link>
           </span>
         </div>
@@ -154,33 +154,40 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
           <h2 id="next" className="mb-4 text-subheading">
             {tonight ? "Today" : "Next meeting"}
           </h2>
-          <MeetingHeader m={next} time={nextDetails?.start_time ?? c.meeting_time} tz={c.virtual ? c.time_zone : null} big />
-          <PlaceLines
-            place={!c.virtual && nextDetails?.place && nextDetails.place !== c.place ? nextDetails.place : null}
-            address={nextAddress}
-            town={c.town}
-            size={20}
-            className="mt-3"
-          />
-          {nextRsvp && (
-            <p className="mt-3 text-sm">
-              {nextRsvp.mine === "yes" ? "You're coming." : nextRsvp.mine === "maybe" ? "You said maybe." : nextRsvp.mine === "no" ? "You can't make it." : "You haven't given your RSVP yet."}
-              {nextRsvp.count.yes > 0 && <span className="text-fg-muted"> · {nextRsvp.count.yes} coming</span>}
-            </p>
-          )}
-          <div className="mt-4 flex flex-wrap gap-2">
-            {nextVideo && (
-              <a href={nextVideo} target="_blank" rel="noopener noreferrer" className={`${tonight ? "btn-primary" : "btn-secondary"} gap-2`}>
-                <VideoIcon size={20} />
-                {videoLabel(nextVideo)}
-              </a>
-            )}
-            <Link href={`/c/${c.slug}/m/${next.number}`} className={member && !(tonight && nextVideo) ? "btn-primary" : "btn-secondary"}>
-              {member ? "RSVP" : "Meeting details"}
-            </Link>
-            {member && !demo && !isUndated(next.date) && (
-              <CalendarButtons slug={c.slug} number={next.number} signedIn={signedIn} dated={next.date_precision === "day"} className="order-last mt-2" />
-            )}
+          {/* Two columns once there's room (Jordan, 11 Dec): the book and where on the left; whether you're
+              coming, RSVP and Add to calendar on the right. A phone stacks them as before. */}
+          <div className="grid gap-5 @2xl:grid-cols-[minmax(0,1fr)_auto] @2xl:gap-8">
+            <MeetingHeader m={next} time={nextDetails?.start_time ?? c.meeting_time} tz={c.virtual ? c.time_zone : null} big href={`/c/${c.slug}/m/${next.number}`}>
+              <PlaceLines
+                place={!c.virtual && nextDetails?.place && nextDetails.place !== c.place ? nextDetails.place : null}
+                address={nextAddress}
+                town={c.town}
+                size={20}
+                className="mt-3"
+              />
+            </MeetingHeader>
+            <div className="@2xl:min-w-64 @2xl:border-l @2xl:border-line @2xl:pl-8">
+              {nextRsvp && (
+                <p className="text-sm">
+                  {nextRsvp.mine === "yes" ? "You're coming." : nextRsvp.mine === "maybe" ? "You said maybe." : nextRsvp.mine === "no" ? "You can't make it." : "You haven't given your RSVP yet."}
+                  {nextRsvp.count.yes > 0 && <span className="text-fg-muted"> · {nextRsvp.count.yes} coming</span>}
+                </p>
+              )}
+              <div className={`${nextRsvp ? "mt-3" : ""} flex flex-wrap gap-2`}>
+                {nextVideo && (
+                  <a href={nextVideo} target="_blank" rel="noopener noreferrer" className={`${tonight ? "btn-primary" : "btn-secondary"} gap-2`}>
+                    <VideoIcon size={20} />
+                    {videoLabel(nextVideo)}
+                  </a>
+                )}
+                <Link href={`/c/${c.slug}/m/${next.number}`} className={member && !(tonight && nextVideo) ? "btn-primary" : "btn-secondary"}>
+                  {member ? "RSVP" : "Meeting details"}
+                </Link>
+              </div>
+              {member && !demo && !isUndated(next.date) && (
+                <CalendarButtons slug={c.slug} number={next.number} signedIn={signedIn} dated={next.date_precision === "day"} className="mt-4" />
+              )}
+            </div>
           </div>
           {tonight && (tonight.results.members_rated > 0 || tonight.notes) ? (
             <div className="mt-5 border-t border-line pt-4">
