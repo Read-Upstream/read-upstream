@@ -1,0 +1,68 @@
+{
+ "slug": "collected-works-of-edgar-a-guest",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Edgar A. Guest, called 'the People's Poet,' wrote homespun, rhyming verse in the Detroit Free Press for decades. His poems, such as 'It Couldn't Be Done,' 'Home' and 'Myself,' praise hard work, family and ordinary goodness.",
+ "whyNow": "They are cheerful, old-fashioned poems about everyday virtue.",
+ "setting": {
+  "place": "Detroit and small-town America",
+  "time": "Published 1910s to 1950s"
+ },
+ "themes": [
+  "Work",
+  "Family",
+  "Optimism",
+  "Character"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 7",
+  "short": "7 and up",
+  "mode": "Read one poem a night.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which poem did you like?",
+    "Is it too sentimental?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does 'It Couldn't Be Done' teach?",
+    "What makes a house a home?",
+    "How does Guest write about fathers?",
+    "Why was he so popular?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which poems did your grandparents know?",
+    "What virtues do you want to pass on?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Memorize 'It Couldn't Be Done.'"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

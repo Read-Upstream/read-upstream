@@ -1,0 +1,74 @@
+{
+ "slug": "coming-to-england",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Floella Benjamin's memoir for young readers tells how, as a girl in Trinidad, she moved to England in 1960 to join her parents. She faced racism, cold and loneliness, and with her mother's encouragement found her way, later becoming a well-known TV presenter.",
+ "whyNow": "It is an honest, hopeful story of migration.",
+ "setting": {
+  "place": "Trinidad and London",
+  "time": "The 1950s and 1960s; published 1995"
+ },
+ "themes": [
+  "Migration",
+  "Racism",
+  "Family",
+  "Resilience"
+ ],
+ "kids": {
+  "ages": "Alone from 8",
+  "short": "8 and up",
+  "mode": "Read it with your child.",
+  "notes": [
+   "Racism and bullying."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Floella cope with racism?",
+    "What did her mother teach her?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What was life like in Trinidad?",
+    "What surprised her about England?",
+    "How did school treat her?",
+    "How did she find confidence?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What's your family's migration story?",
+    "How do you help kids face prejudice?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about the Windrush generation."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Coming to England (editions)",
+   "url": "https://openlibrary.org/works/OL20802596W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

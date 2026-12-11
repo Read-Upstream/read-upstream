@@ -1,0 +1,75 @@
+{
+ "slug": "complete-works-of-shakespeare",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "This collection gathers all of William Shakespeare's plays and poems: the comedies, such as A Midsummer Night's Dream and Twelfth Night; the histories, such as Henry V; the tragedies, such as Hamlet, Macbeth, Othello and King Lear; the romances, such as The Tempest; and the sonnets.",
+ "whyNow": "It is the foundation of English literature, best enjoyed aloud.",
+ "setting": {
+  "place": "Elizabethan and Jacobean England",
+  "time": "Written around 1590 to 1613"
+ },
+ "themes": [
+  "Love",
+  "Power",
+  "Ambition",
+  "Fate",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Start with a comedy, read aloud or watched.",
+  "notes": [
+   "Violence, death and bawdy jokes in some plays."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which play is your favorite?",
+    "Which line do you know by heart?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do the comedies end in marriage?",
+    "What makes a tragic hero?",
+    "How do the histories treat kings?",
+    "What do the sonnets say about time?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which Shakespeare did you study in school?",
+    "How do you make Shakespeare fun for kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Act out a scene as a family."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Complete Works of Shakespeare (editions)",
+   "url": "https://openlibrary.org/works/OL24458824W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

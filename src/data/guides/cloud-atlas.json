@@ -1,0 +1,85 @@
+{
+ "slug": "cloud-atlas",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "David Mitchell's novel nests six stories across centuries: a 19th-century notary's Pacific journal, a composer's letters in 1930s Belgium, a 1970s California thriller, a modern British comedy, a cloned server's testimony in future Korea and a tale from a post-apocalyptic Hawaii. Each story breaks off and then returns.",
+ "whyNow": "It is an ambitious, dazzling novel about power and connection.",
+ "setting": {
+  "place": "The Pacific, Belgium, California, England, Korea and Hawaii",
+  "time": "1850 to the far future; published 2004"
+ },
+ "themes": [
+  "Power",
+  "Connection",
+  "Freedom",
+  "Storytelling"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Violence, suicide and sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which story did you like best?",
+    "What connects them?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why the nested structure?",
+    "What is the comet birthmark?",
+    "What does Sonmi-451 reveal?",
+    "How does the book end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How are we connected across time?",
+    "How does power repeat itself?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Map how the six stories connect."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Cloud Atlas (editions)",
+   "url": "https://openlibrary.org/works/OL28773233W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Cloud Atlas (facts)",
+   "url": "https://www.wikidata.org/wiki/Q40205",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Cloud atlas : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044121366223",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

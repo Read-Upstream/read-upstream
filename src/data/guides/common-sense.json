@@ -1,0 +1,85 @@
+{
+ "slug": "common-sense",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Thomas Paine's pamphlet, published in January 1776, argued in plain language that the American colonies should declare independence from Britain. He attacked monarchy and hereditary rule and made the case for a republic. It sold more than 100,000 copies within months.",
+ "whyNow": "It is the pamphlet that pushed America toward independence.",
+ "setting": {
+  "place": "Philadelphia",
+  "time": "Published 1776"
+ },
+ "themes": [
+  "Independence",
+  "Liberty",
+  "Government",
+  "Persuasion"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Read it aloud together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What made it so persuasive?",
+    "Which argument is strongest?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Paine attack monarchy?",
+    "What is his view of government?",
+    "Why is now the time?",
+    "How did it change opinion?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you persuade people?",
+    "What ideas would you fight for?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a one-page pamphlet on a cause."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Common Sense (editions)",
+   "url": "https://openlibrary.org/works/OL16672369W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Common Sense (facts)",
+   "url": "https://www.wikidata.org/wiki/Q843940",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Common Sense, ebook #147",
+   "url": "https://www.gutenberg.org/ebooks/147",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

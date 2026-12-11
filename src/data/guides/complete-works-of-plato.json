@@ -1,0 +1,69 @@
+{
+ "slug": "complete-works-of-plato",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "This collection gathers all the dialogues of Plato, most featuring Socrates questioning Athenians about justice, virtue, love, knowledge and the soul. It includes the Apology, Crito and Phaedo on Socrates's trial and death, the Symposium, the Republic and the Laws.",
+ "whyNow": "It is the foundation of Western philosophy.",
+ "setting": {
+  "place": "Ancient Athens",
+  "time": "Written around 399 to 347 BC"
+ },
+ "themes": [
+  "Justice",
+  "Virtue",
+  "Knowledge",
+  "Love",
+  "The soul"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Start with the Apology and Crito.",
+  "notes": [
+   "Socrates's execution."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which dialogue did you like?",
+    "Was Socrates wise?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Socrates say he knows nothing?",
+    "Why won't he escape in the Crito?",
+    "What is the Allegory of the Cave?",
+    "What is love in the Symposium?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you question your own beliefs?",
+    "How do you teach kids to argue well?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Hold a Socratic dialogue at dinner."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

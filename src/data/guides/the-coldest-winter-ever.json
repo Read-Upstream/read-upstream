@@ -1,0 +1,85 @@
+{
+ "slug": "the-coldest-winter-ever",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Sister Souljah's novel follows Winter Santiaga, the spoiled daughter of a Brooklyn drug kingpin. When her father is arrested and her family collapses, Winter refuses to change her ways, and her choices lead her steadily downward.",
+ "whyNow": "It is a raw, bestselling cautionary tale about street life.",
+ "setting": {
+  "place": "Brooklyn and Long Island",
+  "time": "The 1990s; published 1999"
+ },
+ "themes": [
+  "Choices",
+  "Family",
+  "Drugs",
+  "Consequences"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for older teens and adults.",
+  "notes": [
+   "Drug dealing, violence, sexual content and strong language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did Winter ever learn?",
+    "What did Sister Souljah want her to see?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Winter's life fall apart?",
+    "Why won't she change?",
+    "What does Sister Souljah offer?",
+    "What does the ending mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do choices shape kids' futures?",
+    "How do you talk with teens about the street?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Discuss what Winter could have done differently."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Coldest Winter Ever (editions)",
+   "url": "https://openlibrary.org/works/OL55286W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Coldest Winter Ever (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7726644",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The coldest winter ever : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046410166",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

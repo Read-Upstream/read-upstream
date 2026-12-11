@@ -1,0 +1,74 @@
+{
+ "slug": "the-collected-stories-of-lydia-davis",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Lydia Davis's collected stories range from one-sentence pieces to longer works, with sharp, funny and strange observations about everyday life, grammar, marriage, mothers and the workings of the mind.",
+ "whyNow": "It gathers the work of a master of the very short story.",
+ "setting": {
+  "place": "Everyday life",
+  "time": "Published 2009"
+ },
+ "themes": [
+  "Attention",
+  "Language",
+  "Relationships",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Some sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which tiny story stuck with you?",
+    "Is a one-sentence story a story?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Davis use repetition?",
+    "What happens in 'The Cows'?",
+    "What does she notice?",
+    "How does she play with grammar?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What small thing did you notice today?",
+    "How do you find meaning in ordinary days?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a one-sentence story."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Collected Stories of Lydia Davis (editions)",
+   "url": "https://openlibrary.org/works/OL8034232W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

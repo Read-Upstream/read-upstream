@@ -1,0 +1,40 @@
+{
+ "summary": "This collection gathers all the dialogues of Plato, most featuring Socrates questioning Athenians about justice, virtue, love, knowledge and the soul. It includes the Apology, Crito and Phaedo on Socrates's trial and death, the Symposium, the Republic and the Laws.",
+ "whyNow": "It is the foundation of Western philosophy.",
+ "setting": [
+  "Ancient Athens",
+  "Written around 399 to 347 BC"
+ ],
+ "themes": [
+  "Justice",
+  "Virtue",
+  "Knowledge",
+  "Love",
+  "The soul"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Start with the Apology and Crito.",
+  "notes": [
+   "Socrates's execution."
+  ]
+ },
+ "open": [
+  "Which dialogue did you like?",
+  "Was Socrates wise?"
+ ],
+ "big": [
+  "Why does Socrates say he knows nothing?",
+  "Why won't he escape in the Crito?",
+  "What is the Allegory of the Cave?",
+  "What is love in the Symposium?"
+ ],
+ "home": [
+  "How do you question your own beliefs?",
+  "How do you teach kids to argue well?"
+ ],
+ "last": [
+  "Hold a Socratic dialogue at dinner."
+ ]
+}

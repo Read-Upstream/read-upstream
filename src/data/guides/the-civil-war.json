@@ -1,0 +1,85 @@
+{
+ "slug": "the-civil-war",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Shelby Foote's three-volume narrative history, written over twenty years, tells the American Civil War from Fort Sumter to Appomattox like a great novel, with battles, generals, politicians and soldiers on both sides.",
+ "whyNow": "It is a sweeping, beautifully written history of the war.",
+ "setting": {
+  "place": "The United States",
+  "time": "1861 to 1865; published 1958 to 1974"
+ },
+ "themes": [
+  "War",
+  "Union",
+  "Leadership",
+  "Sacrifice"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with older teens.",
+  "notes": [
+   "War violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which battle gripped you?",
+    "Is Foote fair to both sides?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Foote portray Lincoln and Davis?",
+    "What happened at Gettysburg?",
+    "Why did the war last so long?",
+    "What do critics say about his Southern sympathy?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about the Civil War?",
+    "Did your ancestors fight?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Watch Ken Burns's The Civil War, where Foote appears."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Civil War (editions)",
+   "url": "https://openlibrary.org/works/OL88783W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Civil War (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7723239",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Civil War, a narrative /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015052308940",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
