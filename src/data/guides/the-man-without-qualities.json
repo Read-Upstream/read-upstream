@@ -1,0 +1,86 @@
+{
+ "slug": "the-man-without-qualities",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Robert Musil's vast, unfinished novel is set in Vienna in 1913, the year before the First World War. Ulrich, a thirty-two-year-old former mathematician who feels he has no fixed qualities, takes a year off from life and becomes secretary of a grand patriotic campaign, as the old Austrian empire drifts toward collapse.",
+ "whyNow": "It is one of the great novels of ideas of the twentieth century. A club should take it slowly.",
+ "setting": {
+  "place": "Vienna, Austria-Hungary",
+  "time": "1913; published 1930 to 1943"
+ },
+ "themes": [
+  "Identity",
+  "Ideas",
+  "Society",
+  "Decline",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For ambitious adult readers.",
+  "notes": [
+   "Sexual content, a murderer's case and incestuous themes."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What does it mean to be a man without qualities?",
+    "Did you finish it?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the Parallel Campaign?",
+    "Why does Ulrich take a year off?",
+    "What does Moosbrugger represent?",
+    "What does the book say about the empire's end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you felt you had no fixed self?",
+    "How do you choose who to be?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the first chapter aloud."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Man Without Qualities (editions)",
+   "url": "https://openlibrary.org/works/OL1330245W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Man Without Qualities (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1195668",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The man without qualities /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005293272",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

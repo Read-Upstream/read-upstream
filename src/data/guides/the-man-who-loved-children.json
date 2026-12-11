@@ -1,0 +1,85 @@
+{
+ "slug": "the-man-who-loved-children",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Christina Stead's novel follows the Pollit family in Washington and Annapolis in the 1930s. Sam Pollit, a self-righteous, idealistic government naturalist, smothers his many children with games and lectures, while his bitter wife, Henny, sinks into debt and despair. Their eldest daughter, Louie, plans her escape.",
+ "whyNow": "It is a ferocious, brilliant portrait of a family at war. A club can talk about marriage and childhood.",
+ "setting": {
+  "place": "Washington, D.C., and Annapolis, Maryland",
+  "time": "The 1930s; published 1940"
+ },
+ "themes": [
+  "Family",
+  "Marriage",
+  "Childhood",
+  "Escape"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Domestic abuse, a suicide and an attempted poisoning."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you sympathize with Sam or Henny?",
+    "What did you think of Louie?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Sam treat his children?",
+    "Why is Henny so bitter?",
+    "How does Louie survive?",
+    "What does the title mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What patterns from your childhood do you avoid?",
+    "How do you protect kids from conflict?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write about a family dinner from a child's point of view."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Man Who Loved Children (editions)",
+   "url": "https://openlibrary.org/works/OL3648127W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Man Who Loved Children (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7749958",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The man who loved children.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=inu.32000009260748",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

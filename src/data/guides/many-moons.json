@@ -1,0 +1,88 @@
+{
+ "slug": "many-moons",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "James Thurber's story, illustrated by Louis Slobodkin, tells of Princess Lenore, who falls ill and says she will be well only if she has the moon. The king's wise men say it is impossible, but the court jester simply asks the princess what she thinks the moon is.",
+ "whyNow": "It is a witty, wise fairy tale about seeing through a child's eyes.",
+ "setting": {
+  "place": "A royal kingdom",
+  "time": "Published 1943"
+ },
+ "themes": [
+  "Wisdom",
+  "Childhood",
+  "Imagination",
+  "Listening"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Ask your child what they think the moon is.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Lenore think the moon was?",
+    "Who was the wisest person?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why can't the wise men help?",
+    "What does the jester do differently?",
+    "How do they solve the second problem?",
+    "What does the story say about grown-ups?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has a child seen something you missed?",
+    "How do you listen to kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw the moon the way you see it."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Many Moons (editions)",
+   "url": "https://openlibrary.org/works/OL14857159W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Many Moons (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6753355",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Many moons /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015008312020",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1944"
+ ]
+}

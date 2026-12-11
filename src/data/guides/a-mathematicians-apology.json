@@ -1,0 +1,85 @@
+{
+ "slug": "a-mathematicians-apology",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "G.H. Hardy, a great Cambridge mathematician, wrote this short essay in 1940, near the end of his career. He defends pure mathematics as an art, valued for its beauty rather than its usefulness, reflects on his life and his collaboration with Srinivasa Ramanujan, and mourns his fading powers.",
+ "whyNow": "It is a moving, beautifully written essay about beauty, creativity and aging.",
+ "setting": {
+  "place": "Cambridge, England",
+  "time": "Published 1940"
+ },
+ "themes": [
+  "Beauty",
+  "Mathematics",
+  "Creativity",
+  "Aging"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with a math-loving teen.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Is math beautiful to you?",
+    "What did you think of Hardy's sadness?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Hardy value useless math?",
+    "What makes a proof beautiful?",
+    "Why does he say math is a young man's game?",
+    "What did Ramanujan mean to him?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What work do you find beautiful?",
+    "How do you help kids love learning for its own sake?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look at Euclid's proof that there are infinitely many primes."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Mathematician’s Apology (editions)",
+   "url": "https://openlibrary.org/works/OL11373174W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Mathematician’s Apology (facts)",
+   "url": "https://www.wikidata.org/wiki/Q619599",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A mathematician's apology,",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x001445931",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

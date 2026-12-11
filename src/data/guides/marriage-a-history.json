@@ -1,0 +1,80 @@
+{
+ "slug": "marriage-a-history",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Stephanie Coontz, a historian, traces marriage from the ancient world to today. She shows that for most of history, marriage was about property, alliances and labor, not love, and that the idea of marrying for love, which became common around 1800, made marriage both more satisfying and more fragile.",
+ "whyNow": "It is an eye-opening history that helps couples see their own marriage in context.",
+ "setting": {
+  "place": "Cultures around the world",
+  "time": "From ancient times to today; published 2005"
+ },
+ "themes": [
+  "Marriage",
+  "Love",
+  "Family",
+  "History"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For couples and adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about the history of marriage?",
+    "Is love a good basis for marriage?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did people marry before love matches?",
+    "How did the love match change marriage?",
+    "What happened in the 1950s?",
+    "Why is marriage more fragile today?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Why did you marry?",
+    "What do you want your kids to know about marriage?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Ask grandparents how they decided to marry."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Marriage, a History (editions)",
+   "url": "https://openlibrary.org/works/OL16028808W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Marriage, a history : from obedience to intimacy, or how love conquered marriage /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106018638442",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "masnavi",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Rumi, the thirteenth-century Persian poet and Sufi mystic, wrote this long poem of about 25,000 verses in six books. It is filled with stories, fables and teachings about the soul's longing for God, beginning with the song of a reed flute crying for the reed bed it was cut from.",
+ "whyNow": "It is one of the great works of Islamic mysticism and world poetry. A club can read a few stories at a time.",
+ "setting": {
+  "place": "Konya, in present-day Turkey",
+  "time": "Written in the 1260s"
+ },
+ "themes": [
+  "Longing",
+  "Love",
+  "God",
+  "The soul",
+  "Wisdom"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read 'The Song of the Reed' together.",
+  "notes": [
+   "Some bawdy tales used as teaching stories."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which story stayed with you?",
+    "What does the reed flute long for?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the Sufi path?",
+    "Why does Rumi use stories?",
+    "What does love mean in the Masnavi?",
+    "How is it read today?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you long for most deeply?",
+    "How do you share wisdom stories with kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read 'The Song of the Reed' aloud."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Masnavi (editions)",
+   "url": "https://openlibrary.org/works/OL18993W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Masnavi (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6579646",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Ma̲snavī /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.b3182532",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

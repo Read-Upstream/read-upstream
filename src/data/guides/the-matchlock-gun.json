@@ -1,0 +1,88 @@
+{
+ "slug": "the-matchlock-gun",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Walter D. Edmonds's short novel, based on a family story, is set in the Hudson Valley of New York in 1756, during the French and Indian War. While his father is away with the militia, ten-year-old Edward must defend his mother and sister with an old Spanish matchlock gun when raiders attack.",
+ "whyNow": "It is a Newbery winner. A family should also talk about its one-sided portrayal of Native Americans.",
+ "setting": {
+  "place": "The Hudson Valley, New York",
+  "time": "1756; published 1941"
+ },
+ "themes": [
+  "Courage",
+  "Family",
+  "Danger",
+  "History"
+ ],
+ "kids": {
+  "ages": "Alone from 8",
+  "short": "8 and up",
+  "mode": "Read it with your child and talk about how it portrays Native people.",
+  "notes": [
+   "Violence and a one-sided, stereotyped portrayal of Native Americans."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Edward show courage?",
+    "What does the book leave out?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is the family alone?",
+    "How does Edward use the gun?",
+    "How are the raiders shown?",
+    "How would a Native writer tell this story?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you read old books with stereotypes?",
+    "What does courage look like for a child?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about the French and Indian War."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Matchlock Gun (editions)",
+   "url": "https://openlibrary.org/works/OL2943573W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Matchlock Gun (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7750648",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The matchlock gun,",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x001541231",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1942"
+ ]
+}

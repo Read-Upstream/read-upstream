@@ -1,0 +1,79 @@
+{
+ "slug": "the-man-who-mistook-his-wife-for-a-hat",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Oliver Sacks, a neurologist, tells the stories of patients with unusual brain conditions: a music teacher who could no longer recognize faces and mistook his wife for a hat, a man who lost his memory after 1945, twins with astonishing number skills, and others. He writes about them with curiosity and compassion.",
+ "whyNow": "It is a fascinating, humane book about the brain and identity.",
+ "setting": {
+  "place": "Sacks's clinics in New York",
+  "time": "Published 1985"
+ },
+ "themes": [
+  "The brain",
+  "Identity",
+  "Compassion",
+  "Medicine"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read one case study together.",
+  "notes": [
+   "Some frank medical descriptions."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which case amazed you most?",
+    "What makes someone themselves?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What happened to Dr. P.?",
+    "What does 'The Lost Mariner' show about memory?",
+    "How do the twins see numbers?",
+    "How does Sacks treat his patients?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you care for someone whose mind is changing?",
+    "What makes you who you are?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn one fact about how the brain works."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Man who Mistook his Wife for a Hat (editions)",
+   "url": "https://openlibrary.org/works/OL1811898W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Man who Mistook his Wife for a Hat (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2603302",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
