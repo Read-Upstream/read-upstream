@@ -1,0 +1,68 @@
+{
+ "slug": "collected-speeches-of-winston-churchill",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "This collection gathers speeches by Winston Churchill across his long career, above all his wartime addresses of 1940, 'blood, toil, tears and sweat,' 'we shall fight on the beaches' and 'their finest hour,' and later speeches such as the 'Iron Curtain' address.",
+ "whyNow": "They are among the greatest speeches of the twentieth century.",
+ "setting": {
+  "place": "Britain and the world",
+  "time": "1900s to 1950s"
+ },
+ "themes": [
+  "Courage",
+  "Leadership",
+  "War",
+  "Language"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Listen to the recordings together.",
+  "notes": [
+   "Discussion of war."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which speech moved you?",
+    "How did words help win a war?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did 'blood, toil, tears and sweat' promise?",
+    "Why 'their finest hour'?",
+    "What is the Iron Curtain?",
+    "How does Churchill use rhythm?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who inspires you in hard times?",
+    "How do words lead people?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Listen to 'We Shall Fight on the Beaches.'"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

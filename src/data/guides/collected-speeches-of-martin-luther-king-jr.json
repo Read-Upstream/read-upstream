@@ -1,0 +1,68 @@
+{
+ "slug": "collected-speeches-of-martin-luther-king-jr",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "This collection gathers the speeches and sermons of Dr. Martin Luther King Jr., from the Montgomery bus boycott to 'I Have a Dream,' his Nobel lecture, 'Beyond Vietnam' and his last speech, 'I've Been to the Mountaintop.'",
+ "whyNow": "They are essential words of the civil rights movement.",
+ "setting": {
+  "place": "Montgomery, Birmingham, Washington and Memphis",
+  "time": "1955 to 1968"
+ },
+ "themes": [
+  "Justice",
+  "Nonviolence",
+  "Faith",
+  "Equality"
+ ],
+ "kids": {
+  "ages": "Teens from 10",
+  "short": "10 and up",
+  "mode": "Read or listen to speeches together.",
+  "notes": [
+   "Discussion of racist violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which speech moved you most?",
+    "What is the beloved community?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is nonviolent resistance?",
+    "Why did he speak against Vietnam?",
+    "What did he foresee in Memphis?",
+    "How does he use scripture?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about justice?",
+    "Which of his words guide you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Listen to 'I've Been to the Mountaintop.'"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

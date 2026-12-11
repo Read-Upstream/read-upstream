@@ -1,0 +1,74 @@
+{
+ "slug": "click-clack-moo-cows-that-type",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Doreen Cronin's picture book, illustrated by Betsy Lewin, follows Farmer Brown's cows, who find an old typewriter and start leaving notes demanding electric blankets. When he refuses, they go on strike, and the hens join them.",
+ "whyNow": "It is a funny book about negotiation and fairness.",
+ "setting": {
+  "place": "Farmer Brown's farm",
+  "time": "Published 2000"
+ },
+ "themes": [
+  "Fairness",
+  "Negotiation",
+  "Humor",
+  "Teamwork"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read it aloud and click-clack together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Were the cows fair?",
+    "Who won?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What do the cows want?",
+    "Why do the hens join?",
+    "How does Duck negotiate?",
+    "What's the surprise ending?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you negotiate in your family?",
+    "When is it right to strike?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Type or write a demand note."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Click, Clack, Moo Cows That Type (editions)",
+   "url": "https://openlibrary.org/works/OL5703631W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

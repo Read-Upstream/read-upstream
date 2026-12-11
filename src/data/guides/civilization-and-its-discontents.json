@@ -1,0 +1,85 @@
+{
+ "slug": "civilization-and-its-discontents",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Sigmund Freud's short book argues that civilization requires people to repress their instincts for sex and aggression, and that this repression causes guilt and unhappiness. He asks whether humanity can master its aggressive drive.",
+ "whyNow": "It is Freud's most famous book on society.",
+ "setting": {
+  "place": "Vienna",
+  "time": "Published 1930"
+ },
+ "themes": [
+  "Civilization",
+  "Aggression",
+  "Guilt",
+  "Happiness"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Is civilization worth the cost?",
+    "Was Freud right about aggression?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the 'oceanic feeling'?",
+    "Why does civilization cause guilt?",
+    "What is the superego?",
+    "How does Freud end the book?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do families tame aggression?",
+    "What makes you happy?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Discuss whether rules make people unhappy."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Civilization and Its Discontents (editions)",
+   "url": "https://openlibrary.org/works/OL1069203W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Civilization and Its Discontents (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1170621",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Civilization and its discontents, ebook #78221",
+   "url": "https://www.gutenberg.org/ebooks/78221",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

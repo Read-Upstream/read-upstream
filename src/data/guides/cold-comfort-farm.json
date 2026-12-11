@@ -1,0 +1,85 @@
+{
+ "slug": "cold-comfort-farm",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Stella Gibbons's comic novel follows Flora Poste, a sensible, orphaned young Londoner who goes to live with her gloomy relatives, the Starkadders, at their wild Sussex farm. She sets about tidying up their passions and doom, and fixing their lives.",
+ "whyNow": "It is a hilarious parody of gloomy rural novels.",
+ "setting": {
+  "place": "Cold Comfort Farm, Sussex",
+  "time": "The near future of the 1930s; published 1932"
+ },
+ "themes": [
+  "Humor",
+  "Common sense",
+  "Family",
+  "Satire"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Fine for teens.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Aunt Ada see in the woodshed?",
+    "Who was funniest?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Flora go to the farm?",
+    "How does she fix each Starkadder?",
+    "What is she parodying?",
+    "How does it end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you handle dramatic relatives?",
+    "What does common sense mean to you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the 'something nasty in the woodshed' scene."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Cold Comfort Farm (editions)",
+   "url": "https://openlibrary.org/works/OL2396156W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Cold Comfort Farm (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5142221",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Cold Comfort farm,",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uiug.30112002609532",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

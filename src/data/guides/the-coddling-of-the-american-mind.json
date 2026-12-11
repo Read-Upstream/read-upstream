@@ -1,0 +1,79 @@
+{
+ "slug": "the-coddling-of-the-american-mind",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Greg Lukianoff, a free speech advocate, and Jonathan Haidt, a social psychologist, argue that three 'great untruths,' that what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good and evil people, have harmed young people's mental health and campus culture.",
+ "whyNow": "It is a widely discussed book about resilience and free speech.",
+ "setting": {
+  "place": "American campuses and families",
+  "time": "Published 2018"
+ },
+ "themes": [
+  "Resilience",
+  "Free speech",
+  "Mental health",
+  "Parenting"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with older teens.",
+  "notes": [
+   "Discussion of anxiety and depression."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which untruth did you see in your life?",
+    "What would you change?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are the three great untruths?",
+    "What is safetyism?",
+    "How does CBT help?",
+    "What do they recommend for parents?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you build kids' resilience?",
+    "How do you handle disagreement?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Try a cognitive-behavioral exercise together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Coddling of the American Mind (editions)",
+   "url": "https://openlibrary.org/works/OL19664112W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Coddling of the American Mind (facts)",
+   "url": "https://www.wikidata.org/wiki/Q65074280",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

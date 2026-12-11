@@ -1,0 +1,74 @@
+{
+ "slug": "the-code-of-man",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Waller Newell, a political philosopher, argues for a renewal of traditional manliness grounded in love, honor, pride, family and country. He draws on Plato, Aristotle, Shakespeare and other classics to describe the virtues of a good man.",
+ "whyNow": "It is a thoughtful argument for traditional masculine virtue.",
+ "setting": {
+  "place": "Western thought",
+  "time": "Published 2003"
+ },
+ "themes": [
+  "Manliness",
+  "Honor",
+  "Love",
+  "Virtue"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Read with older teens.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What makes a good man?",
+    "Do you agree with Newell?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Newell mean by honor?",
+    "How do the classics describe love?",
+    "What does he say about pride?",
+    "What would critics say?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did your father teach you about being a man?",
+    "How do you raise good boys?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Discuss what honor means in your family."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Code of Man (editions)",
+   "url": "https://openlibrary.org/works/OL272688W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

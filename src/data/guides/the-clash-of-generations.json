@@ -1,0 +1,74 @@
+{
+ "slug": "the-clash-of-generations",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Laurence Kotlikoff, an economist, and Scott Burns, a financial writer, argue that the United States has promised far more in future benefits, such as Social Security and Medicare, than it can pay, leaving an enormous 'fiscal gap' for younger generations. They propose reforms.",
+ "whyNow": "It is a pointed warning about generational fairness.",
+ "setting": {
+  "place": "The United States",
+  "time": "Published 2012"
+ },
+ "themes": [
+  "Debt",
+  "Generations",
+  "Fairness",
+  "Economics"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Is the fiscal gap real?",
+    "What reform would you choose?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is generational accounting?",
+    "Why are promises unfunded?",
+    "What reforms do they propose?",
+    "What would critics say?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do we owe our children?",
+    "How do you teach kids about debt?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up your country's long-term budget outlook."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Clash of Generations (editions)",
+   "url": "https://openlibrary.org/works/OL20349865W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
