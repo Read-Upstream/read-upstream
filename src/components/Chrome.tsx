@@ -13,11 +13,10 @@ export function Header() {
           <span className="serif text-lg whitespace-nowrap text-fg sm:text-subheading">Read Upstream</span>
         </Link>
         <nav className="flex items-center gap-2 text-sm font-semibold whitespace-nowrap sm:gap-4">
-          {/* Books is the one link phones keep. It fits at 360px signed in only with the tighter phone gaps,
-              mark and wordmark above (about 4px to spare); Read-a-thons lives in the footer there, or the
-              page scrolls sideways. The book lists are reached from the top of /books (Jordan, 11 Dec). */}
+          {/* Books is the only page link (Jordan, 11 Dec): the book lists are reached from the top of /books, and
+              read-a-thons from the homepage hero, My Events and the footer. On phones it fits at 360px signed
+              in only with the tighter phone gaps, mark and wordmark above (about 4px to spare). */}
           <Link href="/books" className="text-fg hover:underline">Books</Link>
-          <Link href="/read-a-thons" className="hidden text-fg hover:underline sm:inline">Read-a-thons</Link>
           <AccountLink />
           <ThemeToggle />
         </nav>
