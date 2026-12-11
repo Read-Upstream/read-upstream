@@ -1,0 +1,86 @@
+{
+ "slug": "metamorphoses",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ovid's long Latin poem tells about 250 myths, linked by the theme of transformation, from the creation of the world to the deification of Julius Caesar. It includes Daphne becoming a laurel, Narcissus and Echo, Pyramus and Thisbe, Midas, Icarus, and Orpheus and Eurydice.",
+ "whyNow": "It is the source of many of the myths that later poets and artists retold. A club can read a few stories at a time.",
+ "setting": {
+  "place": "The ancient Mediterranean world",
+  "time": "Written around AD 8"
+ },
+ "themes": [
+  "Change",
+  "Love",
+  "Myth",
+  "Power",
+  "Pride"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read the story of Icarus or Pyramus and Thisbe together.",
+  "notes": [
+   "Sexual violence, cruelty and violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which transformation stayed with you?",
+    "Which myth do you know from somewhere else?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is change the theme?",
+    "How do the gods treat humans?",
+    "What does Narcissus teach?",
+    "How did Shakespeare use Ovid?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How have you changed?",
+    "How do you talk with kids about myths?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Find a painting of one of Ovid's stories."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Metamorphoses (editions)",
+   "url": "https://openlibrary.org/works/OL15292640W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Metamorphoses (facts)",
+   "url": "https://www.wikidata.org/wiki/Q184742",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Metamorphoses : an English version /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000009553866",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

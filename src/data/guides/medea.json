@@ -1,0 +1,86 @@
+{
+ "slug": "medea",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Euripides's tragedy, first performed in 431 BC, follows Medea, a foreign princess who helped Jason win the Golden Fleece and bore him two sons. When Jason abandons her to marry the king of Corinth's daughter, Medea takes a terrible revenge, killing his new bride and her own children.",
+ "whyNow": "It is one of the most powerful and disturbing Greek tragedies. A club can talk about betrayal and revenge.",
+ "setting": {
+  "place": "Corinth, Greece",
+  "time": "Mythical past; first performed 431 BC"
+ },
+ "themes": [
+  "Betrayal",
+  "Revenge",
+  "Women",
+  "Exile",
+  "Passion"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Read it with an older teen.",
+  "notes": [
+   "Murder of children and poisoning."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you understand Medea?",
+    "Who was more to blame?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Jason leave Medea?",
+    "How does Medea see herself as a foreigner?",
+    "Why does she kill her children?",
+    "What does the chorus say?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does betrayal do to people?",
+    "How do you talk with kids about anger?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Act out the scene between Jason and Medea."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Medea (editions)",
+   "url": "https://openlibrary.org/works/OL66501W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Medea (facts)",
+   "url": "https://www.wikidata.org/wiki/Q286381",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Medea /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000028963",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

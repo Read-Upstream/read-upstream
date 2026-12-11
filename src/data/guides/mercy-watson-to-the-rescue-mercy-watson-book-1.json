@@ -1,0 +1,80 @@
+{
+ "slug": "mercy-watson-to-the-rescue-mercy-watson-book-1",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Kate DiCamillo's early chapter book, illustrated by Chris Van Dusen, introduces Mercy Watson, a pig who lives with Mr. and Mrs. Watson and loves hot buttered toast. When the Watsons' bed starts falling through the floor one night, Mercy goes for help, or maybe for toast, and becomes a hero.",
+ "whyNow": "It is a funny, colorful first chapter book.",
+ "setting": {
+  "place": "The Watsons' house on Deckawoo Drive",
+  "time": "Published 2005"
+ },
+ "themes": [
+  "Humor",
+  "Heroes",
+  "Friendship",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Alone from 6; aloud from 4",
+  "short": "4 and up",
+  "mode": "A perfect first chapter book.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Mercy really a hero?",
+    "Do you like toast with butter?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Mercy leave the house?",
+    "What does the neighbor think?",
+    "How does the fire department help?",
+    "Why do the Watsons love Mercy?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What heroes have surprised you?",
+    "How do you help a new reader?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make buttered toast together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Mercy Watson to the Rescue: Mercy Watson, Book 1 (facts)",
+   "url": "https://www.wikidata.org/wiki/Q139798874",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Mercy Watson to the rescue /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015063285079",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
