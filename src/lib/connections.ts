@@ -818,12 +818,12 @@ export async function trackMarathonReply(slug: string, dates: Record<string, "ye
     const me = await currentPerson();
     if (!me || !(await destinations(me.id)).length) return;
     const { getEvent } = await import("./marathon-events");
-    const { getMarathon } = await import("./marathons");
+    const { eventMarathon } = await import("./book-marathon");
     const e = await getEvent(slug);
     if (!e) return;
     const vals = e.finalDate ? [dates[e.finalDate]].filter(Boolean) : Object.values(dates);
     const answer = vals.includes("yes") ? "yes" : vals.includes("maybe") ? "maybe" : "no";
-    const book = getMarathon(e.details.marathonId);
+    const book = eventMarathon(e.details);
     await emit(me.id, "marathon.joined", {
       marathon: {
         id: e.slug,

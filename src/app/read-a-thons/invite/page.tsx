@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { EventForm } from "./EventForm";
+import { popularCovers } from "@/lib/marathon-events";
 
 export const metadata: Metadata = {
   title: "Invite people to a read-a-thon",
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
 
 export default async function InvitePage({ searchParams }: PageProps<"/read-a-thons/invite">) {
   const { book } = await searchParams;
+  const covers = await popularCovers();
   return (
     <div className="page py-10">
       <p className="eyebrow">
@@ -20,7 +22,7 @@ export default async function InvitePage({ searchParams }: PageProps<"/read-a-th
         You see the headcount and pick the date. Free, no account.
       </p>
       <div className="mt-8">
-        <EventForm initialBook={typeof book === "string" ? book : undefined} />
+        <EventForm initialBook={typeof book === "string" ? book : undefined} covers={covers} />
       </div>
     </div>
   );

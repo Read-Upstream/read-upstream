@@ -1,9 +1,13 @@
 // Shared (server and browser) types and helpers for marathon invites.
 
 import type { Audience } from "./types";
+import type { OwnBook } from "./book-marathon";
 
 export type EventDetails = {
+  /** A curated read-a-thon's id, or "own" (OWN_BOOK_ID) for a book found by search, stored in `book`. */
   marathonId: string;
+  /** The searched book: title, author and pages. Its chunks and formats are worked out from the pages (bookMarathon). */
+  book?: OwnBook;
   presetId: string;
   group: string; // "Provo 3rd Ward Young Men"
   host: string; // organizer's first name

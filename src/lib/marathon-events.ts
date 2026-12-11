@@ -5,6 +5,7 @@ import { randomBytes, randomUUID } from "crypto";
 import { hashKey, keyMatches, serviceClient } from "./db";
 import { currentPerson } from "./members";
 import { MARATHONS, type Marathon } from "./marathons";
+import type { OwnBook } from "./book-marathon";
 import { bookByTitle, coverFor } from "./books";
 import { cachedCover, foundCover } from "./covers";
 import type { Answer, EventDetails, Visibility, Where, EventPrivate, Help, PublicEvent, Response } from "./marathon-event-types";
@@ -264,6 +265,8 @@ export type ListedMarathonEvent = {
   /** null for a private event: never link to it. */
   slug: string | null;
   marathonId: string;
+  /** A searched book (marathonId "own"). */
+  book?: OwnBook;
   title: string;
   /** "Private group" for a private event. */
   group: string;
@@ -324,7 +327,8 @@ export async function listedMarathonEvents(): Promise<ListedMarathonEvent[]> {
       return [{
         slug: isPrivate ? null : e.slug,
         marathonId: e.marathon_id,
-        title: titles.get(e.marathon_id) ?? e.marathon_id,
+        book: e.details.book,
+        title: titles.get(e.marathon_id) ?? e.details.book?.title ?? e.marathon_id,
         group: isPrivate ? "Private group" : e.details.group,
         town: e.details.town,
         lat: typeof e.lat === "number" ? e.lat : null,
@@ -371,6 +375,8 @@ export async function claimEvent(slug: string, key: string, personId: string) {
 export type MyMarathon = {
   slug: string;
   marathonId: string;
+  /** A searched book (marathonId "own"). */
+  book?: OwnBook;
   title: string;
   group: string;
   town: string;
@@ -399,7 +405,8 @@ export async function marathonsOrganizedBy(personId: string): Promise<MyMarathon
     .map((e) => ({
       slug: e.slug,
       marathonId: e.marathon_id,
-      title: titles.get(e.marathon_id) ?? "Read-a-thon",
+      book: e.details.book,
+      title: titles.get(e.marathon_id) ?? e.details.book?.title ?? "Read-a-thon",
       group: e.details.group,
       town: e.details.town ?? "",
       dates: e.details.dates ?? [],
@@ -422,23 +429,29 @@ export async function marathonCover(m: Pick<Marathon, "id" | "title" | "traditio
   return cachedCover(m.title, m.tradition);
 }
 
+/** Every popular read-a-thon book's cover, by id, for the book chooser on the invite form. */
+export async function popularCovers(): Promise<Record<string, string | null>> {
+  return Object.fromEntries(await Promise.all(MARATHONS.map(async (m) => [m.id, await marathonCover(m).catch(() => null)] as const)));
+}
+
 /**
  * Read-a-thons that have happened, by the book read: every invite whose date was set and has passed, listed or
  * not, private or not. Only the count leaves this function, never a group, town or link. For the read-count
  * badges on covers (src/lib/read-counts.ts).
  */
 export async function heldReadathonBooks(): Promise<{ title: string; date: string }[]> {
-  let rows: Pick<EventRow, "marathon_id" | "final_date">[] = [];
+  let rows: Pick<EventRow, "marathon_id" | "details" | "final_date">[] = [];
   const db = serviceClient();
   if (db) {
-    const { data, error } = await db.from("marathon_events").select("marathon_id, final_date").not("final_date", "is", null);
+    const { data, error } = await db.from("marathon_events").select("marathon_id, details, final_date").not("final_date", "is", null);
     if (error) throw new Error(error.message);
     rows = data ?? [];
   } else rows = (await loadLocal()).events;
   const today = new Date().toISOString().slice(0, 10);
   const titles = new Map(MARATHONS.map((m) => [m.id, m.title]));
   return rows.flatMap((e) => {
-    const title = titles.get(e.marathon_id);
+    // A popular read-a-thon by its id, or a book the organizer searched for (stored on the invite).
+    const title = titles.get(e.marathon_id) ?? e.details?.book?.title;
     return title && e.final_date && e.final_date < today ? [{ title, date: e.final_date }] : [];
   });
 }

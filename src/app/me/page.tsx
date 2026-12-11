@@ -10,7 +10,7 @@ import { clubEmailsOn } from "@/lib/club-email";
 import { emailOn } from "@/lib/email";
 import { AUDIENCE_LABEL, publicClub } from "@/lib/clubs";
 import { OPEN_CLUBS } from "@/lib/site";
-import { getMarathon } from "@/lib/marathons";
+import { eventMarathon } from "@/lib/book-marathon";
 import { meetingDateLabel } from "@/lib/history";
 import type { Audience } from "@/lib/types";
 import { AudienceIcon } from "@/components/ClubIcons";
@@ -66,7 +66,7 @@ export default async function Me({ searchParams }: { searchParams: Promise<Recor
   ).filter((x) => x !== null);
   const covers = await Promise.all(
     marathons.map((m) => {
-      const book = getMarathon(m.marathonId);
+      const book = eventMarathon(m);
       return book ? marathonCover(book).catch(() => null) : Promise.resolve(null);
     }),
   );
@@ -125,7 +125,7 @@ export default async function Me({ searchParams }: { searchParams: Promise<Recor
       row: (
         <EventRow
           href={`/read-a-thons/e/${m.slug}`}
-          art={<Cover src={covers[i]} title={m.title} author={getMarathon(m.marathonId)?.tradition ?? null} className="w-14" />}
+          art={<Cover src={covers[i]} title={m.title} author={eventMarathon(m)?.tradition ?? null} className="w-14" />}
           eyebrow={`Read-a-thon · ${
             m.finalDate
               ? dateLabel(m.finalDate, m.days, m.monthOnly)

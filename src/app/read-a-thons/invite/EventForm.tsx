@@ -1,9 +1,11 @@
 "use client";
 
-import { useState, useTransition } from "react";
+import { useMemo, useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import { createMarathonEvent, saveMarathonEvent, type EventFormState } from "@/app/marathon-actions";
 import { MARATHONS } from "@/lib/marathons";
+import { MIN_PAGES, OWN_BOOK_ID, bookMarathon } from "@/lib/book-marathon";
+import { BookChoice, type Choice } from "./BookChoice";
 import { SAMPLE_RULES, type EventDetails, type EventPrivate, type Visibility } from "@/lib/marathon-event-types";
 import { rememberKey } from "@/lib/organizer-key";
 import { AudiencePicker, OptionCards, OrganizerEmail } from "@/components/FormChoices";
@@ -31,22 +33,43 @@ function Field({ id, label, hint, err, children }: { id: string; label: string; 
 export function EventForm({
   initialBook,
   edit,
-  sample,
+  covers = {},
   onSaved,
 }: {
   initialBook?: string;
   edit?: { slug: string; orgKey: string; details: EventDetails; priv: EventPrivate; visibility?: Visibility };
-  /** Filled-in example answers for a new invite (the demo phone on /read-a-thons). Not saved anywhere. */
-  sample?: { details: EventDetails; priv: EventPrivate; visibility?: Visibility };
+  /** Covers of the popular read-a-thon books, by id, for the book chooser. */
+  covers?: Record<string, string | null>;
   onSaved?: () => void;
 }) {
-  const filled = edit ?? sample;
+  const filled = edit;
   const d = filled?.details;
-  const [book, setBook] = useState(d?.marathonId ?? (MARATHONS.some((m) => m.id === initialBook) ? initialBook! : MARATHONS[0].id));
-  const m = MARATHONS.find((x) => x.id === book)!;
-  const [presetId, setPresetId] = useState(d?.presetId ?? m.presets[0].id);
-  const preset = m.presets.find((p) => p.id === presetId) ?? m.presets[0];
-  const [overnight, setOvernight] = useState(d ? d.overnight : preset.days.length > 1);
+  // No book is chosen for you: search for one, or pick a popular one (Jordan, 11 Dec). "Organize it" on a book brings it along.
+  const [choice, setChoice] = useState<Choice | null>(() =>
+    d?.book
+      ? { kind: "own", title: d.book.title, author: d.book.author, pages: String(d.book.pages), found: "yes" }
+      : d && d.marathonId !== OWN_BOOK_ID
+        ? { kind: "curated", id: d.marathonId }
+        : MARATHONS.some((x) => x.id === initialBook)
+          ? { kind: "curated", id: initialBook! }
+          : null,
+  );
+  const ownPages = choice?.kind === "own" ? Number(choice.pages) : 0;
+  const ownTitle = choice?.kind === "own" ? choice.title : "";
+  const ownAuthor = choice?.kind === "own" ? choice.author : "";
+  const curatedId = choice?.kind === "curated" ? choice.id : null;
+  const m = useMemo(
+    () =>
+      curatedId
+        ? MARATHONS.find((x) => x.id === curatedId)
+        : ownTitle && ownPages >= MIN_PAGES
+          ? bookMarathon({ title: ownTitle, author: ownAuthor, pages: Math.round(ownPages) })
+          : undefined,
+    [curatedId, ownTitle, ownAuthor, ownPages],
+  );
+  const [presetId, setPresetId] = useState(d?.presetId ?? "");
+  const preset = m ? (m.presets.find((p) => p.id === presetId) ?? m.presets[0]) : undefined;
+  const [overnight, setOvernight] = useState(d ? d.overnight : false);
   const [audience, setAudience] = useState<Audience | null>(d?.audienceKind ?? null);
   const [visibility, setVisibility] = useState<Visibility>(filled?.visibility ?? "private");
   const [dates, setDates] = useState<string[]>(d?.dates.length ? [...d.dates, ...Array(Math.max(0, 3 - d.dates.length)).fill("")] : ["", "", ""]);
@@ -55,13 +78,17 @@ export function EventForm({
   const router = useRouter();
   const err = state.status === "error" ? state : null;
   const e = (f: string) => (err?.field === f ? err.message : undefined);
-  const days = d && d.presetId === preset.id && d.marathonId === m.id ? d.days : preset.days;
+  const days = !m || !preset ? [] : d && d.presetId === preset.id && d.marathonId === m.id && d.book?.title === (m.id === OWN_BOOK_ID ? m.title : undefined) ? d.days : preset.days;
 
-  function chooseBook(id: string) {
-    setBook(id);
-    const nm = MARATHONS.find((x) => x.id === id)!;
-    setPresetId(nm.presets[0].id);
-    setOvernight(nm.presets[0].days.length > 1);
+  function chooseBook(c: Choice | null) {
+    // A different book starts on its best-fitting format; editing the page count keeps the chosen one if it still fits.
+    if (c?.kind !== choice?.kind || (c?.kind === "curated" && choice?.kind === "curated" && c.id !== choice.id) || (c?.kind === "own" && choice?.kind === "own" && c.title !== choice.title)) setPresetId("");
+    setChoice(c);
+  }
+  function choosePreset(id: string) {
+    setPresetId(id);
+    const p = m?.presets.find((x) => x.id === id);
+    if (p) setOvernight(p.days.length > 1);
   }
 
   function submit(ev: React.FormEvent<HTMLFormElement>) {
@@ -87,21 +114,19 @@ export function EventForm({
 
       <fieldset className="space-y-4">
         <legend className="serif text-heading">The reading</legend>
-        <Field id="f-marathonId" label="Book">
-          <select id="f-marathonId" name="marathonId" className="field" value={book} onChange={(x) => chooseBook(x.target.value)}>
-            {MARATHONS.map((x) => (
-              <option key={x.id} value={x.id}>{x.title}</option>
-            ))}
-          </select>
-        </Field>
-        <Field id="f-presetId" label="Format">
-          <select id="f-presetId" name="presetId" className="field" value={preset.id} onChange={(x) => setPresetId(x.target.value)}>
+        <div id="f-marathonId">
+          <BookChoice value={choice} onChange={chooseBook} covers={covers} err={err?.field ? { field: err.field, message: err.message } : undefined} />
+        </div>
+        {m && preset && (
+        <>
+        <Field id="f-presetId" label="Format" hint={m.id === OWN_BOOK_ID ? "Worked out from the page count: the formats a group could read it in, best fit first." : undefined}>
+          <select id="f-presetId" name="presetId" className="field" value={preset.id} onChange={(x) => choosePreset(x.target.value)}>
             {m.presets.map((p) => (
               <option key={p.id} value={p.id}>{p.name}</option>
             ))}
           </select>
         </Field>
-        <div className="grid gap-4 @xl:grid-cols-2" key={`${m.id}-${preset.id}`}>
+        <div className="grid gap-4 @xl:grid-cols-2" key={`${m.id}-${m.words}-${preset.id}`}>
           {days.map((day, i) => (
             <fieldset key={i} className="inset">
               <legend className="px-1 text-sm font-semibold">{days.length > 1 ? `Day ${i + 1}` : "The day"}</legend>
@@ -132,7 +157,13 @@ export function EventForm({
             </label>
           </div>
         </fieldset>
-        <p className="text-sm text-fg-muted">You can fine-tune breaks and print the wall chart from the book&rsquo;s page once you&rsquo;ve set a date.</p>
+        <p className="text-sm text-fg-muted">
+          {m.id === OWN_BOOK_ID
+            ? "The invite shows the full reading schedule, with a done-by time for each part of the book."
+            : "You can fine-tune breaks and print the wall chart from the book\u2019s page once you\u2019ve set a date."}
+        </p>
+        </>
+        )}
       </fieldset>
 
       <fieldset className="space-y-4">

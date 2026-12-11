@@ -24,7 +24,7 @@ export function EventOrganizer({
   bookTitle,
   isNew,
   startEditing = false,
-  demo = false,
+  covers,
 }: {
   slug: string;
   orgKey: string;
@@ -33,8 +33,8 @@ export function EventOrganizer({
   isNew: boolean;
   /** Open straight into the edit form (?edit=1, e.g. from My Events or the invite page). */
   startEditing?: boolean;
-  /** The demo phone on /read-a-thons: its sample invite doesn't exist, so the QR code opens /read-a-thons instead. */
-  demo?: boolean;
+  /** Popular read-a-thon covers for the edit form's book chooser. */
+  covers?: Record<string, string | null>;
 }) {
   const [ev, setEv] = useState(initial);
   const [editing, setEditing] = useState(startEditing);
@@ -61,8 +61,8 @@ export function EventOrganizer({
   }: ${inviteUrl}`;
 
   useEffect(() => {
-    QRCode.toDataURL(demo ? `${origin}/read-a-thons` : inviteUrl, { margin: 1, width: 320, color: QR_COLORS }).then(setQr, () => {});
-  }, [inviteUrl, demo, origin]);
+    QRCode.toDataURL(inviteUrl, { margin: 1, width: 320, color: QR_COLORS }).then(setQr, () => {});
+  }, [inviteUrl]);
 
   const tally = useMemo(
     () =>
@@ -96,6 +96,7 @@ export function EventOrganizer({
         <div className="mt-6">
           <EventForm
             edit={{ slug, orgKey, details: d, priv: ev.priv, visibility: ev.visibility }}
+            covers={covers}
             onSaved={() => {
               // Saved, then show it: the invite page, with the saved details read-only (Jordan, 10 Dec).
               rememberKey(`marathon:${slug}`, orgKey);
@@ -149,7 +150,11 @@ export function EventOrganizer({
           <p className="label mt-5">A message you can paste</p>
           <p className="inset text-sm">{message}</p>
           <div className="mt-4 flex flex-wrap gap-4 text-sm font-semibold">
-            <Link href={`/read-a-thons/${d.marathonId}`} className="underline">Reading plan and wall chart</Link>
+            {d.book ? (
+              <Link href={`/read-a-thons/e/${slug}#schedule-h`} className="underline">Reading schedule</Link>
+            ) : (
+              <Link href={`/read-a-thons/${d.marathonId}`} className="underline">Reading plan and wall chart</Link>
+            )}
           </div>
         </div>
         {qr && <img src={qr} alt="QR code for the invite" width={160} height={160} className="rounded-sm border border-line" />}
