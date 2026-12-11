@@ -1,0 +1,74 @@
+{
+ "slug": "the-rise-of-statistical-thinking-1820-1900",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Theodore M. Porter, a historian of science, traces how statistics grew in the 1800s, from counting crimes and births to explaining society and then shaping physics and biology. He shows how thinkers like Quetelet, Maxwell and Galton made statistics a way of understanding the world.",
+ "whyNow": "It is a clear history of the numbers that rule our lives. A club can talk about what statistics show and hide.",
+ "setting": {
+  "place": "Europe",
+  "time": "1820 to 1900; published 1986"
+ },
+ "themes": [
+  "Statistics",
+  "Science",
+  "Society",
+  "Thinking"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults; it is scholarly.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about the history of statistics?",
+    "Did it change how you see numbers?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the 'average man'?",
+    "How did statistics enter physics?",
+    "What was Galton's role?",
+    "What do statistics hide?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What numbers shape your family's choices?",
+    "How do you teach kids to question data?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Find the average of something in your home."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Rise of Statistical Thinking 1820-1900 (editions)",
+   "url": "https://openlibrary.org/works/OL3487516W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

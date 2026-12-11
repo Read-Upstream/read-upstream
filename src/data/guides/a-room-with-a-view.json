@@ -1,0 +1,85 @@
+{
+ "slug": "a-room-with-a-view",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "E.M. Forster's novel follows Lucy Honeychurch, a young Englishwoman on holiday in Florence with her fussy cousin Charlotte. She meets the free-spirited George Emerson, who kisses her in a field of violets. Back in England, she gets engaged to the snobbish Cecil Vyse, and must decide what she truly wants.",
+ "whyNow": "It is a witty, warm comedy about choosing love and honesty over convention.",
+ "setting": {
+  "place": "Florence, Italy, and Surrey, England",
+  "time": "The early 1900s; published 1908"
+ },
+ "themes": [
+  "Love",
+  "Honesty",
+  "Convention",
+  "Freedom"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read it, then watch the 1985 film together.",
+  "notes": [
+   "A kiss and some romance."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Should Lucy have chosen George?",
+    "What did you think of Cecil?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the room with a view mean?",
+    "Why does Lucy lie to herself?",
+    "How does Italy change her?",
+    "What does Mr. Emerson teach?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you chosen what others expected?",
+    "How do you help kids be honest about feelings?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Describe the view from your window."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Room with a View (editions)",
+   "url": "https://openlibrary.org/works/OL27112627W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Room with a View (facts)",
+   "url": "https://www.wikidata.org/wiki/Q120288",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A Room with a View, ebook #2641",
+   "url": "https://www.gutenberg.org/ebooks/2641",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

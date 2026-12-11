@@ -1,0 +1,81 @@
+{
+ "slug": "ronia-the-robbers-daughter",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Astrid Lindgren's novel follows Ronia, the daughter of the robber chief Mattis, who grows up in a castle split in two by lightning, in a forest full of harpies and gnomes. When she befriends Birk, the son of her father's rival robber, the two run away to the forest when their families won't make peace.",
+ "whyNow": "It is a magical, brave story about friendship and standing up to your parents.",
+ "setting": {
+  "place": "Matt's Forest, a Scandinavian wilderness",
+  "time": "A timeless past; published 1981"
+ },
+ "themes": [
+  "Friendship",
+  "Family",
+  "Nature",
+  "Freedom",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 7",
+  "short": "7 and up",
+  "mode": "Read it aloud; the forest creatures are wonderful.",
+  "notes": [
+   "Robbers fight and a character dies of old age."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would you do in Matt's Forest?",
+    "Who was braver, Ronia or Birk?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Mattis hate Borka?",
+    "Why does Ronia run away?",
+    "What does the forest teach them?",
+    "How do the families make peace?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you handle kids who disagree with you?",
+    "What made your parents proud?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Spend an afternoon exploring the woods."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Ronia, the Robber's Daughter (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1144655",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Ronia, the robber's daughter /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015021971133",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

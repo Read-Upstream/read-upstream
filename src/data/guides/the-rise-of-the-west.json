@@ -1,0 +1,79 @@
+{
+ "slug": "the-rise-of-the-west",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "William H. McNeill, a University of Chicago historian, tells the history of the world from its beginnings, focusing on how civilizations met, borrowed from and changed each other, and how the West came to dominate after 1500.",
+ "whyNow": "It is a landmark of world history. A club can read one period at a time.",
+ "setting": {
+  "place": "The whole world",
+  "time": "From prehistory to the 1960s; published 1963"
+ },
+ "themes": [
+  "Civilization",
+  "History",
+  "Exchange",
+  "Power"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults; it is long.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which era interested you most?",
+    "Do you agree with McNeill's story?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do civilizations learn from each other?",
+    "Why did the West rise after 1500?",
+    "What does McNeill leave out?",
+    "How would we tell it today?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does your family owe to other cultures?",
+    "How do you teach kids world history?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make a timeline of world civilizations."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Rise of the West (editions)",
+   "url": "https://openlibrary.org/works/OL469169W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Rise of the West (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7760901",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

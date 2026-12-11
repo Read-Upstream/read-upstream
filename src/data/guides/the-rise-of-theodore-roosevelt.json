@@ -1,0 +1,89 @@
+{
+ "slug": "the-rise-of-theodore-roosevelt",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Edmund Morris's first volume tells the life of Theodore Roosevelt from his sickly childhood in New York through his ranching in the Dakota Badlands, his reforms as police commissioner, and his charge up San Juan Hill with the Rough Riders, to the day he became president in 1901.",
+ "whyNow": "It is one of the great American biographies, of a man who made himself. A club can talk about energy and character.",
+ "setting": {
+  "place": "New York, the Dakota Badlands and Cuba",
+  "time": "1858 to 1901; published 1979"
+ },
+ "themes": [
+  "Character",
+  "Courage",
+  "Energy",
+  "Leadership",
+  "Grief"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Good for a teen who loves history or adventure.",
+  "notes": [
+   "War violence, hunting and family deaths."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about young Roosevelt?",
+    "What made him who he was?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did he overcome his asthma?",
+    "How did the Badlands change him?",
+    "How did he deal with grief?",
+    "Why did he charge up San Juan Hill?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you build character?",
+    "What hardship made you stronger?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Try a strenuous outdoor activity."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Rise of Theodore Roosevelt (editions)",
+   "url": "https://openlibrary.org/works/OL1962001W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Rise of Theodore Roosevelt (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2534271",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The rise of Theodore Roosevelt /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000246366",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for Biography, 1980"
+ ]
+}

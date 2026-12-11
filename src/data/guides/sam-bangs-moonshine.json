@@ -1,0 +1,77 @@
+{
+ "slug": "sam-bangs-moonshine",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Evaline Ness's picture book follows Samantha, a fisherman's daughter called Sam, who tells wild stories, which her father calls 'moonshine'. She says her mother is a mermaid and that she has a baby kangaroo. When one of her tales sends her friend Thomas and her cat Bangs into danger in a storm, Sam learns the difference between real and moonshine.",
+ "whyNow": "It is a thoughtful book about imagination and honesty.",
+ "setting": {
+  "place": "A fishing village",
+  "time": "Published 1966"
+ },
+ "themes": [
+  "Honesty",
+  "Imagination",
+  "Friendship",
+  "Grief"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Talk about when stories are fun and when they hurt.",
+  "notes": [
+   "A storm puts a boy and a cat in danger; a mother has died."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What story would you tell?",
+    "Why did Sam make things up?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is moonshine?",
+    "Why does Sam miss her mother?",
+    "What happens to Thomas?",
+    "What does Sam learn?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When is a story a lie?",
+    "How do you encourage imagination and honesty together?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Tell one 'moonshine' story and one true story."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Sam, Bangs & Moonshine (editions)",
+   "url": "https://openlibrary.org/works/OL1687454W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1967"
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "slug": "roman-honor",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Carlin Barton, a historian, explores the emotional world of ancient Romans: how they felt honor and shame, competed for glory, risked their bodies and lives, and how this changed as the Republic turned to Empire.",
+ "whyNow": "It is a vivid study of a warrior culture's soul. A club can compare Roman honor with our own.",
+ "setting": {
+  "place": "Ancient Rome",
+  "time": "From the Republic to the Empire; published 2001"
+ },
+ "themes": [
+  "Honor",
+  "Shame",
+  "Competition",
+  "Courage",
+  "Rome"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults; it is scholarly.",
+  "notes": [
+   "Discussion of violence and suicide."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about Roman honor?",
+    "Do we still have honor?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Romans feel shame?",
+    "Why did they compete so fiercely?",
+    "What happened to honor under the emperors?",
+    "What does 'fire in the bones' mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does honor mean in your family?",
+    "How do you teach boys about honor?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a family code of honor."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Roman Honor (editions)",
+   "url": "https://openlibrary.org/works/OL4286397W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Roman honor : the fire in the bones /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044066207168",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "saint-george-and-the-dragon",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Margaret Hodges retells part of Edmund Spenser's poem The Faerie Queene, illustrated by Trina Schart Hyman. The Red Cross Knight rides with the princess Una to free her kingdom from a terrible dragon, and fights it for three days before he wins.",
+ "whyNow": "It is a stirring, beautifully illustrated tale of courage and good versus evil.",
+ "setting": {
+  "place": "England, in legend",
+  "time": "A legend; published 1984"
+ },
+ "themes": [
+  "Courage",
+  "Good and evil",
+  "Faith",
+  "Chivalry"
+ ],
+ "kids": {
+  "ages": "Aloud from 5",
+  "short": "5 and up",
+  "mode": "Look at the border pictures closely.",
+  "notes": [
+   "A fierce dragon fight."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What helped the knight win?",
+    "Which picture was your favorite?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Una need help?",
+    "How does the knight keep going for three days?",
+    "What does the dragon stand for?",
+    "What helps him heal each night?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What dragons do your kids face?",
+    "How do you teach kids courage?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw your own dragon."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Saint George and the Dragon (editions)",
+   "url": "https://openlibrary.org/works/OL1903685W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Saint George and the Dragon (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7401307",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1985"
+ ]
+}

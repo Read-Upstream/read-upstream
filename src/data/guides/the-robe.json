@@ -1,0 +1,79 @@
+{
+ "slug": "the-robe",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Lloyd C. Douglas's novel follows Marcellus Gallio, a Roman tribune who commands the soldiers at the crucifixion of Jesus and wins his robe in a dice game. Haunted by guilt, he travels through Galilee with his Greek slave Demetrius, learning about Jesus, and comes to faith.",
+ "whyNow": "It is a best-selling Christian novel about conversion and courage.",
+ "setting": {
+  "place": "Rome, Jerusalem and Galilee",
+  "time": "The time of Jesus; published 1942"
+ },
+ "themes": [
+  "Faith",
+  "Guilt",
+  "Courage",
+  "Conversion"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Read it with your teen.",
+  "notes": [
+   "The crucifixion and the execution of Christians."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did the robe do to Marcellus?",
+    "Which character did you admire?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Marcellus haunted?",
+    "What does Demetrius see in Jesus?",
+    "How do the people of Galilee change Marcellus?",
+    "What does he choose at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would change you if you saw it?",
+    "How do you share faith with kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the Gospel account of the crucifixion."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Robe (editions)",
+   "url": "https://openlibrary.org/works/OL9152703W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Robe (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3554584",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
