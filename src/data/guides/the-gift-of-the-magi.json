@@ -1,0 +1,85 @@
+{
+ "slug": "the-gift-of-the-magi",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "O. Henry's short story follows Della and Jim Dillingham Young, a poor young couple in New York. On Christmas Eve, Della sells her long hair to buy Jim a chain for his gold watch, while Jim sells the watch to buy her combs for her hair.",
+ "whyNow": "It is a short classic about sacrificial love.",
+ "setting": {
+  "place": "New York City",
+  "time": "Christmas Eve; published 1905"
+ },
+ "themes": [
+  "Love",
+  "Sacrifice",
+  "Christmas",
+  "Poverty"
+ ],
+ "kids": {
+  "ages": "Alone from 10; aloud from 8",
+  "short": "8 and up",
+  "mode": "Read it aloud at Christmas.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Were their gifts wasted?",
+    "Who are the magi?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Della sell her hair?",
+    "What did Jim sell?",
+    "Why are they the wisest?",
+    "What makes a gift good?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What's the best gift you've given?",
+    "How do you teach kids about sacrifice?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Give a homemade gift."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Gift of the Magi (editions)",
+   "url": "https://openlibrary.org/works/OL27792187W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Gift of the Magi (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1168338",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Gift of the Magi, ebook #7256",
+   "url": "https://www.gutenberg.org/ebooks/7256",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

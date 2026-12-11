@@ -1,0 +1,82 @@
+{
+ "slug": "the-glorious-flight-across-the-channel-with-louis-bleriot",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Alice and Martin Provensen's picture book tells the true story of Louis Blériot, a French father who saw an airship in 1901 and spent years building flying machines, crashing many times, until in 1909 he became the first person to fly across the English Channel.",
+ "whyNow": "It is a Caldecott winner about persistence and invention.",
+ "setting": {
+  "place": "Cambrai, France, and the English Channel",
+  "time": "1901 to 1909; published 1983"
+ },
+ "themes": [
+  "Persistence",
+  "Invention",
+  "Family",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read it aloud.",
+  "notes": [
+   "Crashes and injuries."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How many tries did it take?",
+    "Would you have flown?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What inspired Blériot?",
+    "How did his family help?",
+    "What went wrong with each plane?",
+    "How did he cross the Channel?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you kept trying?",
+    "What would you invent?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Fold paper airplanes and test them."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Glorious Flight: Across the Channel with Louis Blériot (editions)",
+   "url": "https://openlibrary.org/works/OL892271W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Glorious Flight: Across the Channel with Louis Blériot (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7736812",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1984"
+ ]
+}

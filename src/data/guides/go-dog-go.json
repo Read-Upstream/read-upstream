@@ -1,0 +1,79 @@
+{
+ "slug": "go-dog-go",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "P.D. Eastman's beginner book follows dogs of every size and color, going up, down, around and in cars, until they all race to a big dog party in a tree. One dog keeps asking another if she likes his hat.",
+ "whyNow": "It is a cheerful classic for brand-new readers.",
+ "setting": {
+  "place": "Everywhere dogs go",
+  "time": "Published 1961"
+ },
+ "themes": [
+  "Reading",
+  "Opposites",
+  "Fun",
+  "Colors"
+ ],
+ "kids": {
+  "ages": "Alone from 4; aloud from 2",
+  "short": "2 and up",
+  "mode": "Let early readers try it.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Do you like the hat?",
+    "Which dog was funniest?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Where are the dogs going?",
+    "What opposites do you see?",
+    "What colors are the dogs?",
+    "What happens at the party?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which books taught you to read?",
+    "How do you help early readers?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Have a dog party with stuffed animals."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Go, Dog. Go! (editions)",
+   "url": "https://openlibrary.org/works/OL517220W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Go, Dog. Go! (facts)",
+   "url": "https://www.wikidata.org/wiki/Q16385821",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

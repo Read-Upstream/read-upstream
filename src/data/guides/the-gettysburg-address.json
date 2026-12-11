@@ -1,0 +1,79 @@
+{
+ "slug": "the-gettysburg-address",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Abraham Lincoln delivered this short speech on November 19, 1863, at the dedication of a military cemetery at Gettysburg, Pennsylvania, months after the battle. In about 270 words he honored the dead and called for 'a new birth of freedom.'",
+ "whyNow": "It is the most famous speech in American history.",
+ "setting": {
+  "place": "Gettysburg, Pennsylvania",
+  "time": "November 19, 1863"
+ },
+ "themes": [
+  "Freedom",
+  "Sacrifice",
+  "Democracy",
+  "Memory"
+ ],
+ "kids": {
+  "ages": "Aloud from 8",
+  "short": "8 and up",
+  "mode": "Read it aloud and memorize it.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which line moved you?",
+    "What is 'a new birth of freedom'?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why 'four score and seven years ago'?",
+    "Who does Lincoln honor?",
+    "What is 'the unfinished work'?",
+    "Why is it so short?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who in your family served?",
+    "What does government 'of the people' mean?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Memorize it as a family."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Gettysburg Address (editions)",
+   "url": "https://openlibrary.org/works/OL64760W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Gettysburg Address (facts)",
+   "url": "https://www.wikidata.org/wiki/Q214524",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

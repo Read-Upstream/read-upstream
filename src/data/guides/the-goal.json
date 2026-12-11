@@ -1,0 +1,80 @@
+{
+ "slug": "the-goal",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Eliyahu M. Goldratt's business novel follows Alex Rogo, a plant manager whose factory has three months to improve or close. Guided by a mentor named Jonah, he learns the Theory of Constraints, finding bottlenecks and focusing everything on the goal, while his marriage strains.",
+ "whyNow": "It is a classic business book told as a novel.",
+ "setting": {
+  "place": "A manufacturing plant",
+  "time": "The 1980s; published 1984"
+ },
+ "themes": [
+  "Work",
+  "Problem solving",
+  "Management",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Good for teens interested in business.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What's a bottleneck in your life?",
+    "What did Herbie teach Alex?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the goal?",
+    "How does the scout hike explain bottlenecks?",
+    "What does Jonah ask?",
+    "How does Alex balance work and family?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where are the bottlenecks in your family's day?",
+    "How do you solve problems at work?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Find one bottleneck at home and fix it."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Goal (editions)",
+   "url": "https://openlibrary.org/works/OL2463051W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The goal : excellence in manufacturing /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.b4948825",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

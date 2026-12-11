@@ -1,0 +1,79 @@
+{
+ "slug": "the-girl-and-the-ghost",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Hanna Alkaf's middle-grade novel follows Suraya, a lonely girl in Malaysia who inherits a pelesit, a spirit servant, from her witch grandmother. The ghost, whom she names Pink, becomes her best friend, until a new friend enters her life and Pink grows jealous and dangerous.",
+ "whyNow": "It is a spooky, moving story about friendship and jealousy, steeped in Malaysian folklore.",
+ "setting": {
+  "place": "Malaysia",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Friendship",
+  "Jealousy",
+  "Folklore",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it with your child.",
+  "notes": [
+   "Ghostly scares, a mother's coldness and danger."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Pink a friend?",
+    "How did Suraya break free?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is a pelesit?",
+    "Why is Suraya lonely?",
+    "How does Pink change?",
+    "How does her mother's past matter?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you handle a jealous friend?",
+    "Which ghost stories come from your heritage?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about Malaysian folklore."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Girl and the Ghost (editions)",
+   "url": "https://openlibrary.org/works/OL20760636W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Girl and the Ghost (facts)",
+   "url": "https://www.wikidata.org/wiki/Q133573583",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
