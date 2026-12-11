@@ -1,0 +1,88 @@
+{
+ "slug": "caddie-woodlawn",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Carol Ryrie Brink's novel, based on her grandmother's childhood, follows red-haired Caddie, a tomboy who runs wild with her brothers on the Wisconsin frontier in the 1860s. She befriends local Dakota people, plays pranks and slowly decides what kind of young woman to become.",
+ "whyNow": "It is a lively frontier story with a spirited heroine.",
+ "setting": {
+  "place": "Western Wisconsin",
+  "time": "1864 to 1865; published 1935"
+ },
+ "themes": [
+  "Growing up",
+  "Family",
+  "Friendship",
+  "Fairness"
+ ],
+ "kids": {
+  "ages": "Alone from 8",
+  "short": "8 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Dated depictions of Native people and fear of a massacre."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Would you want to be Caddie's friend?",
+    "What does Caddie's father tell her?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Caddie warn the Dakota?",
+    "How do the cousins from Boston change things?",
+    "What does Caddie learn about being a lady?",
+    "How has the book aged?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you raise daring kids?",
+    "What family stories should be written down?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Interview a grandparent about their childhood."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Caddie Woodlawn (editions)",
+   "url": "https://openlibrary.org/works/OL2621470W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Caddie Woodlawn (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5016298",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Caddie Woodlawn,",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000778605",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1936"
+ ]
+}

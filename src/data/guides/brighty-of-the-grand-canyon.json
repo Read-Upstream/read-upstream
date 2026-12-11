@@ -1,0 +1,74 @@
+{
+ "slug": "brighty-of-the-grand-canyon",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Marguerite Henry's novel is based on a real burro who roamed the Grand Canyon in the early 1900s. Brighty is a free spirit who helps an old prospector, outwits a murderer, and carries Theodore Roosevelt across the canyon.",
+ "whyNow": "It is an adventurous animal story set in a spectacular place.",
+ "setting": {
+  "place": "The Grand Canyon, Arizona",
+  "time": "The early 1900s; published 1953"
+ },
+ "themes": [
+  "Freedom",
+  "Loyalty",
+  "Nature",
+  "Justice"
+ ],
+ "kids": {
+  "ages": "Alone from 8",
+  "short": "8 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "A murder and some animal peril."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Would you want to meet Brighty?",
+    "Why does Brighty stay free?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What happened to Old Timer?",
+    "How does Brighty help solve the crime?",
+    "What does Roosevelt do?",
+    "What makes the canyon special?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Why do wild things need freedom?",
+    "Have you seen the Grand Canyon?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up the Brighty statue at the canyon's North Rim."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Brighty: Of the Grand Canyon (editions)",
+   "url": "https://openlibrary.org/works/OL1480377W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

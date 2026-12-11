@@ -1,0 +1,82 @@
+{
+ "slug": "the-bronze-bow",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Elizabeth George Speare's novel is set in Galilee in the time of Jesus. Daniel bar Jamin, an eighteen-year-old consumed by hatred of the Romans who killed his parents, joins a band of rebels, until the teaching of a carpenter named Jesus challenges everything he believes.",
+ "whyNow": "It is a powerful story about hate, love and forgiveness.",
+ "setting": {
+  "place": "Galilee and Capernaum",
+  "time": "The first century; published 1961"
+ },
+ "themes": [
+  "Hate",
+  "Forgiveness",
+  "Faith",
+  "Freedom"
+ ],
+ "kids": {
+  "ages": "Alone from 11",
+  "short": "11 and up",
+  "mode": "Fine for older kids.",
+  "notes": [
+   "Violence and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Can love bend a bow of bronze?",
+    "Why can't Daniel let go?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Daniel hate Rome?",
+    "What does Rosh really want?",
+    "How does Jesus change Daniel?",
+    "What heals Leah?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach kids to forgive?",
+    "What hatred have you let go?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Psalm 18, which gives the book its title."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Bronze Bow (editions)",
+   "url": "https://openlibrary.org/works/OL4783048W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Bronze Bow (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7720309",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1962"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "brick-by-brick",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Heidi Woodward Sheffield's picture book follows Ty, whose father is a bricklayer building tall buildings in the city. While Papi works brick by brick, Ty builds too, at school and at home, dreaming of what they will make together.",
+ "whyNow": "It is a warm picture book about work, family and dreams.",
+ "setting": {
+  "place": "A city",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Work",
+  "Family",
+  "Building",
+  "Dreams"
+ ],
+ "kids": {
+  "ages": "Read aloud from 3",
+  "short": "3 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would you build?",
+    "What does Papi build?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How is Ty like his father?",
+    "What does brick by brick mean?",
+    "How are the pictures made?",
+    "What is Ty's dream?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk about your work with your kids?",
+    "What do you build together?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Build a tower with blocks, one at a time."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Brick by Brick (editions)",
+   "url": "https://openlibrary.org/works/OL20825514W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

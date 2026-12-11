@@ -1,0 +1,85 @@
+{
+ "slug": "cadillac-desert",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Marc Reisner's history tells how the American West was built on water: the dams, aqueducts and canals that turned deserts into farms and cities like Los Angeles and Phoenix. He follows the feuds of the Bureau of Reclamation and the Army Corps of Engineers and warns that the West is using more water than it has.",
+ "whyNow": "It is the essential book on water in the American West.",
+ "setting": {
+  "place": "The American West",
+  "time": "Published 1986"
+ },
+ "themes": [
+  "Water",
+  "Power",
+  "Nature",
+  "Growth"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Where does your water come from?",
+    "Was the West built on a mistake?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Los Angeles get its water?",
+    "What did the big dams change?",
+    "Why do agencies compete to build?",
+    "What is the threat now?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your family use water?",
+    "What would you sacrifice to conserve it?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Find your local water source on a map."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Cadillac Desert (editions)",
+   "url": "https://openlibrary.org/works/OL4037585W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Cadillac Desert (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5016473",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Cadillac desert : the American West and its disappearing water /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106015844373",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "cancer-ward",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Aleksandr Solzhenitsyn's novel is set in a cancer ward in Soviet Central Asia in 1955, just after Stalin's death. Patients, among them Oleg Kostoglotov, a former prisoner in exile, and Rusanov, a party bureaucrat, argue about life, death and how to live in a system built on fear.",
+ "whyNow": "It uses illness to ask what a good life is under tyranny.",
+ "setting": {
+  "place": "Tashkent, Soviet Uzbekistan",
+  "time": "1955; written 1960s, published abroad 1968"
+ },
+ "themes": [
+  "Illness",
+  "Freedom",
+  "Truth",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Serious illness and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What do people live by?",
+    "Is Oleg free?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Rusanov fear the thaw?",
+    "What does Oleg want from his doctors?",
+    "What is the Tolstoy story about?",
+    "How does the ending feel?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you live by?",
+    "How do you speak truth when it costs?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Tolstoy's 'What Men Live By' together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Cancer Ward (editions)",
+   "url": "https://openlibrary.org/works/OL33835176W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Cancer Ward (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1093483",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The cancer ward",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106001609038",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
