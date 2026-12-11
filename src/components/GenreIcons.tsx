@@ -158,7 +158,7 @@ export function GenreTag({ code, className = "" }: { code: string; className?: s
   );
 }
 
-/** A row of genre tags, with an optional label on its own line above (e.g. a club's "Mostly reads:"). */
+/** A row of genre tags, with an optional label on its own line above (e.g. "Most read:"). */
 export function GenreTags({ codes, label, className = "" }: { codes: string[]; label?: string; className?: string }) {
   const known = codes.filter(isGenre);
   if (!known.length) return null;
