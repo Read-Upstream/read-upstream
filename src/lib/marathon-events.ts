@@ -433,3 +433,25 @@ export async function marathonCover(m: Pick<Marathon, "id" | "title" | "traditio
 export async function popularCovers(): Promise<Record<string, string | null>> {
   return Object.fromEntries(await Promise.all(MARATHONS.map(async (m) => [m.id, await marathonCover(m).catch(() => null)] as const)));
 }
+
+/**
+ * Read-a-thons that have happened, by the book read: every invite whose date was set and has passed, listed or
+ * not, private or not. Only the count leaves this function, never a group, town or link. For the read-count
+ * badges on covers (src/lib/read-counts.ts).
+ */
+export async function heldReadathonBooks(): Promise<{ title: string; date: string }[]> {
+  let rows: Pick<EventRow, "marathon_id" | "details" | "final_date">[] = [];
+  const db = serviceClient();
+  if (db) {
+    const { data, error } = await db.from("marathon_events").select("marathon_id, details, final_date").not("final_date", "is", null);
+    if (error) throw new Error(error.message);
+    rows = data ?? [];
+  } else rows = (await loadLocal()).events;
+  const today = new Date().toISOString().slice(0, 10);
+  const titles = new Map(MARATHONS.map((m) => [m.id, m.title]));
+  return rows.flatMap((e) => {
+    // A popular read-a-thon by its id, or a book the organizer searched for (stored on the invite).
+    const title = titles.get(e.marathon_id) ?? e.details?.book?.title;
+    return title && e.final_date && e.final_date < today ? [{ title, date: e.final_date }] : [];
+  });
+}

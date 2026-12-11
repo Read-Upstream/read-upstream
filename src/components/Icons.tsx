@@ -320,6 +320,73 @@ export function IconInvite(p: P) {
 }
 
 /** A section divider: a few engraved current lines with one small fish heading upstream. */
+/* ---------- Get a copy (book pages) ---------- */
+
+/** A library: pediment, columns and steps, a salmon book on the steps. */
+export function IconLibrary(p: P) {
+  return (
+    <Svg {...p}>
+      <path d="M6 15 L24 6 L42 15 Z" />
+      <path d="M8 15 h32 M8 35 h32 M5 39 h38" />
+      <path d="M12 18 v14 M20 18 v14 M28 18 v14 M36 18 v14" />
+      <rect x="21" y="9.5" width="6" height="3.4" rx=".5" fill={SALMON} stroke="none" />
+      <Ripples y={44} />
+    </Svg>
+  );
+}
+
+/** A paper shopping bag with a book standing in it. */
+export function IconBuy(p: P) {
+  return (
+    <Svg {...p}>
+      <path d="M9 17 h30 l-2.5 22 h-25 Z" />
+      <path d="M18 17 v-3 a6 6 0 0 1 12 0 v3" />
+      <rect x="20" y="10" width="8" height="12" rx="1" transform="rotate(8 24 16)" fill={SALMON} stroke="none" />
+      <path d="M14 23 h20 M14 28 h20" stroke={STREAM} strokeWidth="1.2" />
+      <Ripples y={44} />
+    </Svg>
+  );
+}
+
+/** An e-reader showing lines of text: a free ebook. */
+export function IconEbook(p: P) {
+  return (
+    <Svg {...p}>
+      <rect x="12" y="5" width="24" height="33" rx="3" />
+      <rect x="15.5" y="9" width="17" height="23" rx="1" />
+      <path d="M18.5 14 h11 M18.5 18 h11 M18.5 22 h11 M18.5 26 h7" stroke={STREAM} strokeWidth="1.2" />
+      <circle cx="24" cy="35" r="1.4" fill={SALMON} stroke="none" />
+      <Ripples y={43} x1={10} x2={38} />
+    </Svg>
+  );
+}
+
+/** An open book set in careful type: a large salmon initial and even lines. */
+export function IconTypeset(p: P) {
+  return (
+    <Svg {...p}>
+      <path d="M24 12 C18 8 11 7.5 5 9.5 V34 C11 32 18 32.5 24 36 C30 32.5 37 32 43 34 V9.5 C37 7.5 30 8 24 12 Z" />
+      <path d="M24 12 V36" />
+      <rect x="9" y="14" width="5" height="5" rx=".5" fill={SALMON} stroke="none" />
+      <path d="M16 15.5 h4.5 M16 18.5 h4.5 M9 22.5 h11.5 M9 26 h11.5 M28 15 h11 M28 18.5 h11 M28 22 h11 M28 25.5 h11" stroke={STREAM} strokeWidth="1.2" />
+      <Ripples y={42} />
+    </Svg>
+  );
+}
+
+/** Headphones: a free audiobook. */
+export function IconAudiobook(p: P) {
+  return (
+    <Svg {...p}>
+      <path d="M10 28 v-5 a14 14 0 0 1 28 0 v5" />
+      <rect x="7" y="26" width="7" height="11" rx="2.5" />
+      <rect x="34" y="26" width="7" height="11" rx="2.5" />
+      <path d="M19 29 v4 M22 26.5 v9 M25 28 v6 M28 30 v2" stroke={SALMON} strokeWidth="1.8" />
+      <Ripples y={44} />
+    </Svg>
+  );
+}
+
 export function CurrentDivider({ className = "" }: { className?: string }) {
   return (
     <svg viewBox="0 0 400 40" className={`h-10 w-full max-w-md ${className}`} aria-hidden="true" preserveAspectRatio="xMidYMid meet">
