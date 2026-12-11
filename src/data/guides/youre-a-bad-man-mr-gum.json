@@ -1,0 +1,74 @@
+{
+ "slug": "youre-a-bad-man-mr-gum",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Andy Stanton's comic novel, the first of a series, takes place in the town of Lamonic Bibber, where Mr. Gum, a horrible, dirty old man who hates children, animals and fun, keeps a perfect garden thanks to a bossy fairy. When Mr. Gum plots against a lovely dog, the brave girl Polly and the gingerbread-loving Friday O'Leary set out to stop him.",
+ "whyNow": "It is a wildly silly, laugh-out-loud book for young readers. Great for reading aloud.",
+ "setting": {
+  "place": "Lamonic Bibber, an English town",
+  "time": "Published 2006"
+ },
+ "themes": [
+  "Silliness",
+  "Courage",
+  "Friendship",
+  "Good and bad"
+ ],
+ "kids": {
+  "ages": "Alone from 7; aloud from 6",
+  "short": "6 and up",
+  "mode": "A hilarious read-aloud; the voices are half the fun.",
+  "notes": [
+   "Mild cartoon threats; nothing worrying."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was the silliest part?",
+    "What would you do to Mr. Gum?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Mr. Gum so bad?",
+    "How does Polly stop him?",
+    "Who is Friday O'Leary?",
+    "Why is nonsense so funny?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What silly books did you love as a kid?",
+    "How do you get reluctant readers laughing?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Invent a word as silly as Lamonic Bibber."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "You're a Bad Man, Mr Gum! (editions)",
+   "url": "https://openlibrary.org/works/OL8719532W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

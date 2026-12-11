@@ -1,0 +1,69 @@
+{
+ "slug": "girls-on-the-edge",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Leonard Sax, a family physician and psychologist, describes four factors he believes are putting girls at risk today: confusion over sexual identity, the 'cyberbubble' of social media, obsessions with achievement or perfection, and environmental chemicals. Through stories from his practice, he offers parents ways to help girls develop a strong sense of self.",
+ "whyNow": "It is a practical, sometimes controversial book for parents of daughters. A club can weigh its four factors against their own experience.",
+ "setting": {
+  "place": "American homes and schools",
+  "time": "The present; published 2010"
+ },
+ "themes": [
+  "Girls' development",
+  "Identity",
+  "Social media",
+  "Perfectionism",
+  "Parenting"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "A parents' book.",
+  "notes": [
+   "Frank discussion of sexuality, eating disorders and self-harm."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which factor did you recognize in your own family?",
+    "What surprised you most?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Sax mean by the cyberbubble?",
+    "How do obsessions take over a girl's life?",
+    "Is his concern about chemicals well supported?",
+    "What does he suggest parents do?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What helped you develop a sense of self as a girl, or watching your daughters?",
+    "What will you change at home?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What does a girl need most today?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

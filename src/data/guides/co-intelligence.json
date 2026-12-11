@@ -1,0 +1,69 @@
+{
+ "slug": "co-intelligence",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ethan Mollick, a Wharton professor who studies innovation, explains how large AI models like ChatGPT work in everyday terms and how to use them well. He suggests treating AI as a coworker, tutor and creative partner while keeping a human in the loop, and looks at what AI means for work, school and creativity.",
+ "whyNow": "It is a clear, practical guide to the technology changing our kids' world. Parents can talk about how to use AI wisely at home and school.",
+ "setting": {
+  "place": "Workplaces, classrooms and homes",
+  "time": "The present; published 2024"
+ },
+ "themes": [
+  "Artificial intelligence",
+  "Work",
+  "Education",
+  "Creativity",
+  "Judgment"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A good book for a parent and teen to read and test ideas together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How do you use AI now?",
+    "Which of Mollick's rules was most useful?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does it mean to treat AI as a 'co-intelligence'?",
+    "How should schools respond to AI?",
+    "What jobs will change most?",
+    "What should always stay human?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you want your kids to use AI?",
+    "Where do you draw the line?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Will AI make us smarter or lazier?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

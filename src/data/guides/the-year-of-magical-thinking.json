@@ -1,0 +1,86 @@
+{
+ "slug": "the-year-of-magical-thinking",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Joan Didion, the essayist, tells of the year after her husband, the writer John Gregory Dunne, died suddenly of a heart attack at their dinner table in December 2003, while their daughter Quintana lay in a coma in a hospital. She describes the irrational 'magical thinking' of grief, such as keeping his shoes in case he returned.",
+ "whyNow": "It is one of the most honest books ever written about grief. A club can talk about loss and how we live through it.",
+ "setting": {
+  "place": "New York City, California and Hawaii",
+  "time": "December 2003 to 2004; published 2005"
+ },
+ "themes": [
+  "Grief",
+  "Marriage",
+  "Memory",
+  "Mortality",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult memoir.",
+  "notes": [
+   "A sudden death and a child's grave illness."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What passage stayed with you?",
+    "Had you read Didion before?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is 'magical thinking'?",
+    "How does Didion use facts and research to cope?",
+    "What does the book say about marriage?",
+    "Is grief something we finish?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How have you grieved?",
+    "How do you help your kids through loss?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What did Didion learn in her year?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Year of Magical Thinking (editions)",
+   "url": "https://openlibrary.org/works/OL500181W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Year of Magical Thinking (facts)",
+   "url": "https://www.wikidata.org/wiki/Q993664",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The year of magical thinking /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015062555282",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

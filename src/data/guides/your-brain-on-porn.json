@@ -1,0 +1,75 @@
+{
+ "slug": "your-brain-on-porn",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Gary Wilson, a former science teacher, argues that internet pornography is especially addictive because of its endless novelty, and that it can change the brain's reward system, causing problems such as compulsive use and sexual dysfunction in young men. He draws on neuroscience and the accounts of people who quit. Some researchers dispute parts of his case.",
+ "whyNow": "It is a widely shared book on a hard subject parents need to face. A club of parents can talk about protecting kids and talking about sex and screens.",
+ "setting": {
+  "place": "The internet and the brain",
+  "time": "The present; published 2014"
+ },
+ "themes": [
+  "Addiction",
+  "The brain",
+  "Technology",
+  "Sexuality",
+  "Recovery"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "A parents' book; parents may share parts with older teens.",
+  "notes": [
+   "Frank discussion of pornography and sexual function."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you learn that surprised you?",
+    "How strong did you find the evidence?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Wilson think internet porn is different from what came before?",
+    "What does the brain science claim?",
+    "What do his critics say?",
+    "What helps people quit?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you protect your kids online?",
+    "How do you talk with your kids about this?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What should every parent know?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Your Brain on Porn (editions)",
+   "url": "https://openlibrary.org/works/OL20027935W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

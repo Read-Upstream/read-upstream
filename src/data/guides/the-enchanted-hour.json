@@ -1,0 +1,69 @@
+{
+ "slug": "the-enchanted-hour",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Meghan Cox Gurdon, a children's book critic, makes the case for reading aloud to children of all ages, and to adults. Drawing on brain science, history and stories of families, she shows how being read to builds language, attention, imagination and close bonds, and offers a counterweight to screens.",
+ "whyNow": "It is a warm, practical book that will make any parent want to read aloud tonight. A club can share favorite read-alouds.",
+ "setting": {
+  "place": "Homes, schools and libraries",
+  "time": "The present; published 2019"
+ },
+ "themes": [
+  "Reading aloud",
+  "Attention",
+  "Family bonds",
+  "Language",
+  "Screens"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A parents' book.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What book do you remember being read to you?",
+    "What surprised you in the science?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does reading aloud change a child's brain?",
+    "Why should we keep reading aloud to older kids?",
+    "How do screens compete with reading?",
+    "What makes a great read-aloud?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When does your family read aloud now?",
+    "What will you read aloud next?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Which book would you read to the whole club?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

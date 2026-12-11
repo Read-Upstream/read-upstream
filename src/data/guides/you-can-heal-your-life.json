@@ -1,0 +1,80 @@
+{
+ "slug": "you-can-heal-your-life",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Louise Hay's self-help book argues that our thoughts and beliefs, especially self-criticism and resentment, create our experiences, including illness, and that loving ourselves and repeating positive affirmations can heal both. It includes a long list linking illnesses to mental patterns. Doctors reject the claim that thinking causes or cures disease.",
+ "whyNow": "It is one of the best-selling self-help books ever. A club can talk about why it moves people and where it goes wrong.",
+ "setting": {
+  "place": "The United States",
+  "time": "Published 1984"
+ },
+ "themes": [
+  "Self-love",
+  "Affirmations",
+  "Healing",
+  "Responsibility",
+  "Belief"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult self-help book.",
+  "notes": [
+   "Claims about illness that can mislead sick people."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did any affirmations help you?",
+    "What did you make of the list of illnesses?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is self-love so central to Hay?",
+    "What is helpful, and what is harmful, in her claims about illness?",
+    "Why did the book sell so many copies?",
+    "How should we weigh health advice from self-help?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk to yourself on a bad day?",
+    "How do you teach kids to tell good advice from bad?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What is true in this book?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "You Can Heal Your Life (editions)",
+   "url": "https://openlibrary.org/works/OL8700257W",
+   "by": "Open Library"
+  },
+  {
+   "label": "You Can Heal Your Life (facts)",
+   "url": "https://www.wikidata.org/wiki/Q8057104",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

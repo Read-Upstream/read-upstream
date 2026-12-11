@@ -1,0 +1,69 @@
+{
+ "slug": "what-to-expect-when-no-ones-expecting",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jonathan V. Last, a journalist, looks at the fall in birthrates across America and the developed world and what he thinks it means for the economy, social programs, family life and culture. He explores why people are having fewer children, from the cost of raising kids and college to car seats and changing values.",
+ "whyNow": "It is a lively, provocative book on a trend shaping our kids' future. A club can talk about why families are smaller and whether it matters.",
+ "setting": {
+  "place": "The United States and the developed world",
+  "time": "The present; published 2013"
+ },
+ "themes": [
+  "Birthrates",
+  "Family",
+  "Economics",
+  "Culture",
+  "The future"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "A parents' book.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you in the numbers?",
+    "Why did your family have as many kids as it did?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why are people having fewer children?",
+    "What happens to a country with fewer young people?",
+    "Can government policy raise birthrates?",
+    "Is a falling birthrate a problem or a choice?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What makes raising kids hard today?",
+    "What do you want your kids to think about family?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would make it easier to have children?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
