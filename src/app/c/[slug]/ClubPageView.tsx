@@ -45,9 +45,11 @@ export type ClubPageViewProps = {
   memberArea?: ReactNode;
   /** Just joined: show how to put Read Upstream on the home screen, at the very bottom. */
   homeScreen?: boolean;
+  /** The homepage demo turns this off: it shows only the month, so the buttons would sit there greyed out. */
+  calendar?: boolean;
 };
 
-export function ClubPageView({ c: club, signedIn, role, member, nextDetails: details, nextAddress, nextRsvp, memberArea, homeScreen = false, takes }: ClubPageViewProps) {
+export function ClubPageView({ c: club, signedIn, role, member, nextDetails: details, nextAddress, nextRsvp, memberArea, homeScreen = false, calendar = true, takes }: ClubPageViewProps) {
   // Visitors see the city and the month; the venue, schedule and times are for members.
   const c = member ? club : publicClub(club);
   const nextDetails = member ? details : null;
@@ -171,7 +173,7 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
             <Link href={`/c/${c.slug}/m/${next.number}`} className={member && !(tonight && nextVideo) ? "btn-primary" : "btn-secondary"}>
               {member ? "RSVP" : "Meeting details"}
             </Link>
-            {member && !isUndated(next.date) && (
+            {member && calendar && !isUndated(next.date) && (
               <CalendarButtons slug={c.slug} number={next.number} signedIn={signedIn} dated={next.date_precision === "day"} className="order-last mt-2" />
             )}
           </div>
