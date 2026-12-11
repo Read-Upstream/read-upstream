@@ -1,0 +1,68 @@
+{
+ "slug": "little-bear-series",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Else Holmelund Minarik's early readers, illustrated by Maurice Sendak, follow Little Bear and his gentle Mother Bear, Father Bear and friends Duck, Hen, Cat and Owl, in short chapters about birthday soup, a wish and a trip to the moon.",
+ "whyNow": "It is a classic, cozy first-reader series.",
+ "setting": {
+  "place": "Little Bear's home and woods",
+  "time": "Published from 1957"
+ },
+ "themes": [
+  "Family",
+  "Friendship",
+  "Imagination",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Alone from 5; aloud from 3",
+  "short": "3 and up",
+  "mode": "Let new readers try a chapter aloud.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which story was best?",
+    "What would you wish for?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Little Bear wish for?",
+    "How does Mother Bear show love?",
+    "What happens on the moon trip?",
+    "Who are his friends?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What made you feel loved as a child?",
+    "How do you help early readers?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make birthday soup."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

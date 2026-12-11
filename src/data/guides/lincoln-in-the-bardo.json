@@ -1,0 +1,82 @@
+{
+ "slug": "lincoln-in-the-bardo",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "George Saunders's novel is set in a Washington cemetery in February 1862, the night after President Lincoln's eleven-year-old son Willie is buried. The ghosts trapped there, in a Buddhist 'bardo' between death and what comes next, watch Lincoln grieve and fight over Willie's soul.",
+ "whyNow": "It is a strange, moving Booker winner about grief and letting go.",
+ "setting": {
+  "place": "Oak Hill Cemetery, Washington, D.C.",
+  "time": "1862; published 2017"
+ },
+ "themes": [
+  "Grief",
+  "Death",
+  "Fathers and sons",
+  "Compassion"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Crude language, sexual references and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which ghost did you like?",
+    "How did the format affect you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why can't the ghosts move on?",
+    "What does Lincoln learn?",
+    "Why does Willie stay?",
+    "How does the war enter the story?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you grieve?",
+    "How do you talk with kids about death?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read some of the quoted historical sources."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Lincoln in the Bardo (editions)",
+   "url": "https://openlibrary.org/works/OL17635834W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Lincoln in the Bardo (facts)",
+   "url": "https://www.wikidata.org/wiki/Q28841909",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Booker Prize, 2017"
+ ]
+}

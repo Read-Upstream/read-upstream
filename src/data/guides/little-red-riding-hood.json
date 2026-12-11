@@ -1,0 +1,74 @@
+{
+ "slug": "little-red-riding-hood",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Candice Ransom's retelling of the classic folktale follows a girl in a red hood who walks through the woods to her grandmother's house and meets a sly wolf who races ahead to trick her.",
+ "whyNow": "It is a simple, classic tale about listening and danger.",
+ "setting": {
+  "place": "The woods and grandmother's house",
+  "time": "Published 2001"
+ },
+ "themes": [
+  "Caution",
+  "Trickery",
+  "Family",
+  "Folktales"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read it aloud and talk about the wolf's tricks.",
+  "notes": [
+   "A scary wolf."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did she talk to the wolf?",
+    "How was she saved?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did Mother tell her?",
+    "How does the wolf trick her?",
+    "What big things does Grandma have?",
+    "What's the lesson?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach kids about strangers?",
+    "What folktales did you grow up with?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare it with Lon Po Po."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Little Red Riding Hood (editions)",
+   "url": "https://openlibrary.org/works/OL8212603W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

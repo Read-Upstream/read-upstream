@@ -1,0 +1,82 @@
+{
+ "slug": "locomotive",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Brian Floca's picture book follows a mother and her two children riding the new transcontinental railroad west from Omaha to Sacramento in 1869. Rhythmic verse and detailed pictures show how the steam engine works, what the crew does and how the country looks from the train.",
+ "whyNow": "It is a Caldecott winner that brings a great journey and machine to life.",
+ "setting": {
+  "place": "Omaha to Sacramento",
+  "time": "1869; published 2013"
+ },
+ "themes": [
+  "Travel",
+  "Machines",
+  "History",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read it aloud; the sounds are fun to say.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What part of the train did you like best?",
+    "Would you ride it?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the fireman do?",
+    "How does the engine work?",
+    "What do they see on the way?",
+    "How long did the trip take?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What's the best trip your family has taken?",
+    "How has travel changed?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit a railroad museum or ride a train."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Locomotive (editions)",
+   "url": "https://openlibrary.org/works/OL16811467W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Locomotive (facts)",
+   "url": "https://www.wikidata.org/wiki/Q18350105",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 2014"
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "little-science-big-science",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Derek J. de Solla Price's short book, based on lectures, shows that science has been growing exponentially for centuries, measured by numbers of scientists, papers and journals. He asks what happens when 'little science' becomes 'big science' and that growth must slow.",
+ "whyNow": "It is a short, founding book in the study of science itself.",
+ "setting": {
+  "place": "The history of science",
+  "time": "Published 1963"
+ },
+ "themes": [
+  "Science",
+  "Growth",
+  "Measurement",
+  "Society"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults and older teens.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about science's growth?",
+    "Has it slowed since?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Price measure science?",
+    "Why must exponential growth end?",
+    "What are 'invisible colleges'?",
+    "How has big science changed research?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your work use science?",
+    "How do you teach kids about numbers that grow fast?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Graph something doubling every year."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Little Science, Big Science (editions)",
+   "url": "https://openlibrary.org/works/OL5103180W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Little Science, Big Science (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4277559",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Little science, big science.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015000306887",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "slug": "the-little-britches-series",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ralph Moody's memoir series begins in 1906, when eight-year-old Ralph moves with his family from New Hampshire to a ranch in Colorado. He learns to ride, work cattle and keep his word from his father, and after his father dies he becomes the man of the family.",
+ "whyNow": "It is a wholesome, true series about work, honesty and growing up.",
+ "setting": {
+  "place": "Colorado and the American West",
+  "time": "From 1906; published from 1950"
+ },
+ "themes": [
+  "Work",
+  "Honesty",
+  "Family",
+  "Growing up"
+ ],
+ "kids": {
+  "ages": "Alone from 10; aloud from 8",
+  "short": "8 and up",
+  "mode": "Great as a family read-aloud.",
+  "notes": [
+   "A father's death and some ranch dangers."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Ralph learn from his father?",
+    "Which adventure was best?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the family move?",
+    "What does Father teach about character?",
+    "How does Ralph handle responsibility?",
+    "How does he grow?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did you learn from your parents about work?",
+    "How do you teach honesty?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about ranch life in early Colorado."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "the-lion-the-mouse",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jerry Pinkney's nearly wordless picture book retells Aesop's fable, set on the African Serengeti. A lion spares a little mouse, and later the mouse frees the lion from a hunter's net.",
+ "whyNow": "It is a gorgeous Caldecott winner about kindness and how the small can help the great.",
+ "setting": {
+  "place": "The Serengeti",
+  "time": "Published 2009"
+ },
+ "themes": [
+  "Kindness",
+  "Gratitude",
+  "Courage",
+  "Fables"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Tell the story together from the pictures.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did the lion let the mouse go?",
+    "How did the mouse help?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What sounds are in the book?",
+    "How do the pictures tell the story?",
+    "Why does the mouse go back?",
+    "What's the lesson?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who helped you when you didn't expect it?",
+    "How do you teach kids kindness?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Tell the story in your own words."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Lion & the Mouse (editions)",
+   "url": "https://openlibrary.org/works/OL15004668W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Lion & the Mouse (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7747470",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 2010"
+ ]
+}

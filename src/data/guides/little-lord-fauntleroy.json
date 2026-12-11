@@ -1,0 +1,85 @@
+{
+ "slug": "little-lord-fauntleroy",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Frances Hodgson Burnett's novel follows Cedric Errol, a kind, cheerful boy living with his widowed mother in New York, who learns he is heir to an English earldom. He goes to live near his grandfather, a bitter old earl, and softens him with his trust and goodness.",
+ "whyNow": "It is a sweet, old-fashioned story about kindness changing a hard heart.",
+ "setting": {
+  "place": "New York and England",
+  "time": "The 1880s; published 1886"
+ },
+ "themes": [
+  "Kindness",
+  "Family",
+  "Wealth",
+  "Trust"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 7",
+  "short": "7 and up",
+  "mode": "Read it aloud together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Cedric change his grandfather?",
+    "What did you think of his mother?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the earl dislike Cedric's mother?",
+    "What does Cedric do with his power?",
+    "What happens with the false heir?",
+    "What makes Cedric good?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who softened your heart?",
+    "How do you raise kind kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Do something kind for a grandparent."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Little Lord Fauntleroy (editions)",
+   "url": "https://openlibrary.org/works/OL69665W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Little Lord Fauntleroy (facts)",
+   "url": "https://www.wikidata.org/wiki/Q387480",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Little Lord Fauntleroy, ebook #479",
+   "url": "https://www.gutenberg.org/ebooks/479",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

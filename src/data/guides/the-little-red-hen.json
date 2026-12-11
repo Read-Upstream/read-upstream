@@ -1,0 +1,74 @@
+{
+ "slug": "the-little-red-hen",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "This retelling of the old folktale follows the Little Red Hen, who finds wheat and asks the cat, dog and duck to help plant, harvest and bake it. 'Not I,' they say every time, until the bread is ready to eat.",
+ "whyNow": "It is a classic tale about work and fairness.",
+ "setting": {
+  "place": "A farmyard",
+  "time": "Traditional tale"
+ },
+ "themes": [
+  "Work",
+  "Fairness",
+  "Responsibility",
+  "Sharing"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Read it aloud and let kids say 'Not I!'",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Should the hen share?",
+    "Who was laziest?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the hen ask?",
+    "Why do the others refuse?",
+    "What happens when the bread is done?",
+    "Is that fair?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do chores work in your house?",
+    "When is it right to share anyway?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Bake bread together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Little Red Hen (editions)",
+   "url": "https://openlibrary.org/works/OL5846533W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

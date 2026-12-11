@@ -1,0 +1,85 @@
+{
+ "slug": "little-men",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Louisa May Alcott's sequel to Little Women follows Jo March Bhaer and her husband, Professor Bhaer, as they run Plumfield, a lively school for boys, and a few girls. Orphans and runaways like Nat and the wild Dan learn through kindness, work, play and gardening.",
+ "whyNow": "It is a warm, gentle book about a loving school.",
+ "setting": {
+  "place": "Plumfield, New England",
+  "time": "The 1860s; published 1871"
+ },
+ "themes": [
+  "Education",
+  "Kindness",
+  "Growing up",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 7",
+  "short": "7 and up",
+  "mode": "Read a chapter a night.",
+  "notes": [
+   "A death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which boy did you like?",
+    "Would you want to go to Plumfield?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Jo teach?",
+    "Why is Dan so wild?",
+    "What do the gardens teach?",
+    "How do the boys change?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What made a great teacher for you?",
+    "How do you discipline with kindness?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Plant something together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Little Men (editions)",
+   "url": "https://openlibrary.org/works/OL5712882W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Little Men (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3902626",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Little Men: Life at Plumfield With Jo's Boys, ebook #2788",
+   "url": "https://www.gutenberg.org/ebooks/2788",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
