@@ -1,0 +1,74 @@
+{
+ "slug": "the-great-big-book-of-families",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mary Hoffman's picture book, illustrated by Ros Asquith, shows all kinds of families: big and small, with one parent or two, with two moms or two dads, adopted or blended, rich or poor, and how they live, eat, celebrate and get along.",
+ "whyNow": "It is a cheerful book about how families differ and what they share.",
+ "setting": {
+  "place": "Families everywhere",
+  "time": "Published 2010"
+ },
+ "themes": [
+  "Family",
+  "Diversity",
+  "Home",
+  "Belonging"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read it and spot your own family.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which family is like yours?",
+    "What do all families share?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do families differ?",
+    "What do they celebrate?",
+    "Where do they live?",
+    "What makes a family?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about different families?",
+    "What makes your family special?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw your family tree."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Great Big Book of Families (editions)",
+   "url": "https://openlibrary.org/works/OL15506975W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

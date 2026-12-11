@@ -1,0 +1,74 @@
+{
+ "slug": "the-goose-that-laid-golden-eggs",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "This retelling of Aesop's fable follows a farmer and his wife whose goose lays a golden egg each day. Growing greedy, they kill the goose to get all the gold at once, and find nothing inside.",
+ "whyNow": "It is a classic fable about greed and patience.",
+ "setting": {
+  "place": "A farm",
+  "time": "An ancient fable"
+ },
+ "themes": [
+  "Greed",
+  "Patience",
+  "Gratitude",
+  "Fables"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read it aloud and talk about the lesson.",
+  "notes": [
+   "The goose is killed."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did they kill the goose?",
+    "What would you do?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did the goose give them?",
+    "Why weren't they happy?",
+    "What did they find?",
+    "What's the moral?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach kids patience?",
+    "When has wanting more cost you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read another Aesop fable."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Goose that Laid Golden Eggs (editions)",
+   "url": "https://openlibrary.org/works/OL17525513W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

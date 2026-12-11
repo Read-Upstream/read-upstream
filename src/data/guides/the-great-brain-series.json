@@ -1,0 +1,68 @@
+{
+ "slug": "the-great-brain-series",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John D. Fitzgerald's stories, based on his own childhood, are narrated by J.D., whose older brother Tom, 'the Great Brain,' schemes to make money off the other kids in Adenville, Utah, in the 1890s. Tom's swindles often end up helping someone.",
+ "whyNow": "They are funny, nostalgic stories about brothers and small-town life.",
+ "setting": {
+  "place": "Adenville, Utah",
+  "time": "The 1890s; published from 1967"
+ },
+ "themes": [
+  "Siblings",
+  "Cleverness",
+  "Community",
+  "Growing up"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Read them aloud together.",
+  "notes": [
+   "Some period attitudes and a few sad moments."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which scheme was best?",
+    "Is Tom a good brother?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Tom swindle people?",
+    "How does he help Andy?",
+    "What does J.D. think of him?",
+    "What was life like in 1890s Utah?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which sibling schemes did you pull?",
+    "How do you teach kids honesty?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Plan a harmless family 'scheme.'"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

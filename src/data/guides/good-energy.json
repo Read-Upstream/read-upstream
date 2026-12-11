@@ -1,0 +1,74 @@
+{
+ "slug": "good-energy",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Casey Means, a physician, and her brother Calley Means argue that many chronic diseases share a root cause in poor metabolic health, how our cells make energy. They point to processed food, sedentary life, poor sleep and stress, and give practical steps for better health.",
+ "whyNow": "It is a popular, debated health book about metabolism.",
+ "setting": {
+  "place": "Modern American health",
+  "time": "Published 2024"
+ },
+ "themes": [
+  "Health",
+  "Food",
+  "Habits",
+  "Medicine"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "For adults and older teens.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did the argument convince you?",
+    "What will you change?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is metabolic health?",
+    "Why do they blame processed food?",
+    "What do they say about doctors?",
+    "What do critics say?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What health habits do you want to build?",
+    "How do you talk about food with kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Try one of their habit suggestions for a week."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Good Energy (editions)",
+   "url": "https://openlibrary.org/works/OL37826565W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

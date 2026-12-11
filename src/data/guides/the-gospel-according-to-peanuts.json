@@ -1,0 +1,85 @@
+{
+ "slug": "the-gospel-according-to-peanuts",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Robert L. Short, a Christian writer, uses Charles Schulz's Peanuts comic strips to explain Christian ideas about sin, grace, faith and love, showing how Charlie Brown, Lucy and Linus reflect human nature and the gospel.",
+ "whyNow": "It is a gentle, popular book connecting comics and faith.",
+ "setting": {
+  "place": "The world of Peanuts",
+  "time": "Published 1965"
+ },
+ "themes": [
+  "Faith",
+  "Grace",
+  "Human nature",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Read it with comic strips handy.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which strip fit best?",
+    "Is Charlie Brown a believer?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Lucy show sin?",
+    "What does Linus represent?",
+    "How does Short use humor?",
+    "What would Schulz say?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your family talk about faith?",
+    "Which comics did you love?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read 'A Charlie Brown Christmas' together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Gospel According to Peanuts (editions)",
+   "url": "https://openlibrary.org/works/OL108563W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Gospel According to Peanuts (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7737364",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The gospel according to Peanuts /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015001403354",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "good-masters-sweet-ladies-voices-from-a-medieval-village",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Laura Amy Schlitz's collection of short monologues, written for students to perform, gives voice to young people in an English village in 1255: the lord's nephew, a miller's son, a glassblower's daughter, a runaway villein, a doctor's daughter and many more.",
+ "whyNow": "It is a Newbery winner that makes the Middle Ages vivid.",
+ "setting": {
+  "place": "An English manor village",
+  "time": "1255; published 2007"
+ },
+ "themes": [
+  "History",
+  "Community",
+  "Class",
+  "Voices"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Perform them aloud.",
+  "notes": [
+   "Some hardship and a hunting death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which voice did you like?",
+    "Would you want to live then?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who has power in the village?",
+    "What do the kids worry about?",
+    "How are Jews treated?",
+    "What do the side notes explain?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which job from 1255 would you have had?",
+    "How do you bring history to life?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Perform a monologue for your family."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Good Masters! Sweet Ladies! Voices from a Medieval Village (editions)",
+   "url": "https://openlibrary.org/works/OL5846850W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Good Masters! Sweet Ladies! Voices from a Medieval Village (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5582748",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 2008"
+ ]
+}
