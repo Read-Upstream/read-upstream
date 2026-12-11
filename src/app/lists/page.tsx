@@ -1,15 +1,17 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { shareMeta } from "@/lib/share";
 import { after } from "next/server";
 import { ListsClient, type ClubRow } from "./ListsClient";
 import { BOOKS } from "@/lib/books";
 import { factsFor, type Facts } from "@/lib/catalog-facts";
 import { clubBookFacts, clubCatalog, refreshClubBookLookups } from "@/lib/club-books";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = shareMeta({
+  path: "/lists",
   title: "Book lists",
   description: "Turn trusted best-book lists on and off, and filter by genre, era, country, length and more. Books rank by how many of your chosen lists include them.",
-};
+});
 
 /** Served from cache, refreshed at most once a minute; the catalog only grows when clubs add books. */
 export const revalidate = 60;

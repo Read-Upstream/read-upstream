@@ -16,7 +16,9 @@ export const metadata: Metadata = {
   description: SITE.mission,
   applicationName: SITE.name,
   appleWebApp: { capable: true, title: SITE.name, statusBarStyle: "default" },
-  openGraph: { siteName: SITE.name, type: "website", description: SITE.mission },
+  // No description here: Next.js would show this one on every page that sets only its own (see src/lib/share.ts).
+  openGraph: { siteName: SITE.name, type: "website", locale: "en_US" },
+  twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = {

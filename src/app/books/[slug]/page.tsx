@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { shareMeta } from "@/lib/share";
 import { notFound } from "next/navigation";
 import { bookBySlug, LISTS } from "@/lib/books";
 import { bookContext } from "@/lib/book-page";
@@ -22,12 +23,19 @@ export async function generateMetadata({ params }: PageProps<"/books/[slug]">): 
   const b = bookBySlug(slug);
   if (!b) {
     const c = await clubBookBySlug(slug).catch(() => null);
-    return c ? { title: `${c.t}${c.a ? ` by ${c.a}` : ""}: for book clubs`, description: `${c.t}, added to the Read Upstream catalog by a book club. What clubs thought and where to get a copy.` } : {};
+    return c
+      ? shareMeta({
+          path: `/books/${slug}`,
+          title: `${c.t}${c.a ? ` by ${c.a}` : ""}: for book clubs`,
+          description: `${c.t}, added to the Read Upstream catalog by a book club. What clubs thought and where to get a copy.`,
+        })
+      : {};
   }
-  return {
+  return shareMeta({
+    path: `/books/${b.slug}`,
     title: `${b.t} by ${b.a}: for book clubs`,
     description: `Is ${b.t} right for your book club? On ${b.l.length} of ${LISTS.length} best-book lists. Length, difficulty, discussion questions and what other clubs thought. Free.`,
-  };
+  });
 }
 
 function Section({ id, title, intro, children }: { id: string; title: string; intro?: string; children: React.ReactNode }) {

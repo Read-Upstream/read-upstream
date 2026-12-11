@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { shareMeta } from "@/lib/share";
 import { getListedChapters } from "@/lib/db";
 import { todayISO } from "@/lib/dates";
 import { AUDIENCE_LABEL, cityOf } from "@/lib/clubs";
@@ -13,11 +14,12 @@ import type { ChapterWithMeetings, Meeting } from "@/lib/types";
 /** Served from cache, refreshed at most once a minute (Jordan, 10 Dec: clicks were slow on fully dynamic pages). */
 export const revalidate = 60;
 
-export const metadata: Metadata = {
+export const metadata: Metadata = shareMeta({
+  path: "/clubs",
   title: "What clubs are reading",
   description:
     "Every Read Upstream book club's shelf, ratings and the questions their books raised, so your next pick is never a guess.",
-};
+});
 
 type Read = { m: Meeting; club: ChapterWithMeetings; rating: number | null };
 
