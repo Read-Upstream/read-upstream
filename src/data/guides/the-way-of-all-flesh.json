@@ -1,0 +1,86 @@
+{
+ "slug": "the-way-of-all-flesh",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Samuel Butler's novel, published after his death, follows four generations of the Pontifex family, focusing on Ernest, who is raised by a cruel, pious clergyman father. Ernest stumbles through school, ordination and prison before finding his own way, free of his family's hypocrisy.",
+ "whyNow": "It is a sharp, funny attack on Victorian family life. A club can talk about how parents shape and harm children.",
+ "setting": {
+  "place": "England",
+  "time": "The 1800s; published 1903"
+ },
+ "themes": [
+  "Family",
+  "Hypocrisy",
+  "Faith",
+  "Freedom",
+  "Growing up"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for older teens; it is long and satirical.",
+  "notes": [
+   "Harsh child punishment, a prison term and a sexual assault attempt."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Theobald as a father?",
+    "Did Ernest find freedom?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Butler mock Victorian religion?",
+    "Why does Ernest fail at first?",
+    "What does Overton add as narrator?",
+    "Is the book fair to parents?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did you inherit from your parents that you want to change?",
+    "How do you avoid repeating mistakes?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What advice would you give Ernest?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Way of All Flesh (editions)",
+   "url": "https://openlibrary.org/works/OL22372W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Way of All Flesh (facts)",
+   "url": "https://www.wikidata.org/wiki/Q255074",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Way of All Flesh, ebook #2084",
+   "url": "https://www.gutenberg.org/ebooks/2084",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

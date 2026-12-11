@@ -1,0 +1,74 @@
+{
+ "slug": "were-different-were-the-same",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Bobbi Kates's Sesame Street picture book, illustrated by Joe Mathieu, shows the Muppets comparing their noses, hair, skin and homes. Everyone looks different on the outside, but everyone has the same feelings and needs on the inside.",
+ "whyNow": "It is a gentle first book about human differences and what we share.",
+ "setting": {
+  "place": "Sesame Street",
+  "time": "Published 1992"
+ },
+ "themes": [
+  "Differences",
+  "Belonging",
+  "Friendship",
+  "The body"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Point to your own nose, hair and hands as you read.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How are you different from your friends?",
+    "How are you the same?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do people look different?",
+    "What does everyone have in common?",
+    "Which Muppet was your favorite?",
+    "Why does the book say we are the same inside?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How did you learn about differences as a kid?",
+    "How do you talk with kids about how people look?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw yourself and a friend."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "We're Different, We're the Same (editions)",
+   "url": "https://openlibrary.org/works/OL4115058W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

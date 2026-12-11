@@ -1,0 +1,88 @@
+{
+ "slug": "waterless-mountain",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Laura Adams Armer's novel follows Younger Brother, a Navajo boy in Arizona who is training to become a medicine man. He learns the songs and stories of his people, travels to the Pacific, and comes to see the world through Navajo beliefs about harmony with nature.",
+ "whyNow": "It is a quiet, spiritual portrait of Navajo life in the early 1900s, written by an artist who lived among them. A family can talk about how it portrays a culture.",
+ "setting": {
+  "place": "Arizona and the Southwest",
+  "time": "Early 1900s; published 1931"
+ },
+ "themes": [
+  "Nature",
+  "Faith",
+  "Culture",
+  "Growing up"
+ ],
+ "kids": {
+  "ages": "Alone from 10; aloud from 9",
+  "short": "9 and up",
+  "mode": "Read it with a modern Navajo author's book too.",
+  "notes": [
+   "It is an outsider's view of Navajo life; some depictions are dated."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you learn about Navajo life?",
+    "What did Younger Brother learn?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Younger Brother see nature?",
+    "What songs and stories does he learn?",
+    "How does the outside world appear?",
+    "How would a Navajo writer tell this story?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach kids to respect nature?",
+    "Who should tell a culture's stories?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would you sing to the mountain?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Waterless Mountain (editions)",
+   "url": "https://openlibrary.org/works/OL193208W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Waterless Mountain (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7974168",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Waterless mountain,",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.b4087990",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1932"
+ ]
+}
