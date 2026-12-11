@@ -1,0 +1,85 @@
+{
+ "slug": "fox-and-little-tanuki",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mi Tagawa's gentle fantasy manga is about Senzo, an arrogant fox spirit who has been locked up by the gods for three hundred years. He is released on one condition: before he can get his powers back, he must raise a mischievous little tanuki, Manpachi, to become a servant of the gods. Magic beads keep the grumpy fox tied to the cheerful cub, and slowly the two become a family.",
+ "whyNow": "It is a sweet, funny story about patience and caring for someone small.",
+ "setting": {
+  "place": "Japan, among gods and animal spirits",
+  "time": "A folkloric Japan; serialized 2018, in English 2020"
+ },
+ "themes": [
+  "Responsibility",
+  "Humility",
+  "Family",
+  "Japanese folklore"
+ ],
+ "kids": {
+  "ages": "Kids from 8",
+  "short": "8 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why was Senzo imprisoned?",
+    "What is Manpachi like?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why must Senzo raise the cub?",
+    "How does Senzo change?",
+    "What do the gods want?",
+    "Which spirit would you be?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did caring for someone younger teach you?",
+    "How do children change grown-ups?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read a Japanese folktale about a fox or a tanuki."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Fox and Little Tanuki (editions)",
+   "url": "https://openlibrary.org/works/OL27820131W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Anime News Network",
+   "url": "https://www.animenewsnetwork.com/encyclopedia/manga.php?id=23421",
+   "by": "Anime News Network"
+  },
+  {
+   "label": "TOKYOPOP",
+   "url": "https://tokyopop.com/collections/the-fox-little-tanuki",
+   "by": "TOKYOPOP"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

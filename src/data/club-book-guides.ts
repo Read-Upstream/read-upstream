@@ -14,6 +14,19 @@ export const CLUB_BOOK_GENRES: Record<string, string> = {
   "how-the-west-won": "T",
 };
 
+/**
+ * Hand-checked facts for club-added books Open Library gets wrong or misses (first publication year, page count of
+ * the usual edition, and its ISBN for the cover). Checked against the publisher's page; these win over the lookup.
+ */
+export const CLUB_BOOK_FACTS: Record<string, { y?: number; pages?: number; isbn?: string }> = {
+  "confronting-the-presidents": { y: 2024, pages: 432, isbn: "9781250346414" },
+  "made-in-america": { y: 1992, pages: 368, isbn: "9780553562835" },
+  "marco-polo-from-venice-to-xanadu": { y: 2007, pages: 464, isbn: "9781400078806" },
+  "the-mysterious-case-of-rudolf-diesel": { y: 2023, pages: 384, isbn: "9781982169909" },
+  corruptible: { y: 2021, pages: 336, isbn: "9781982154097" },
+  "empire-of-the-summer-moon": { y: 2010, pages: 384, isbn: "9781416591061" },
+};
+
 export const CLUB_BOOK_GUIDES: BookGuide[] = [
   {
     slug: "how-the-west-won",

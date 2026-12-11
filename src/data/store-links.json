@@ -3,9 +3,9 @@
 "updated":"2026-12-11",
 "counts":{
 "books":1789,
-"isbn13":1490,
-"isbn10":1442,
-"asin":334,
+"isbn13":1489,
+"isbn10":1441,
+"asin":333,
 "goodreads":1015,
 "storygraph":2,
 "librarything":1212
@@ -4108,9 +4108,6 @@
 "checked":"2026-12-11"
 },
 "little-boy-blue":{
-"isbn13":"9781101991374",
-"isbn10":"1101991372",
-"asin":"1101991372",
 "checked":"2026-12-11"
 },
 "little-house-on-the-prairie":{

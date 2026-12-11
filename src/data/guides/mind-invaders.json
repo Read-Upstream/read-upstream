@@ -1,0 +1,74 @@
+{
+ "slug": "mind-invaders",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Dave Hunt's Christian thriller, also published as The Archon Conspiracy, imagines the CIA and Soviet leaders racing to harness psychic power. Computer expert Ken Inman seeks contact with mysterious beings called the Archons, and the experiment turns into a nightmare when they try to take over his mind, while journalist Carla Bertelli investigates whether these beings are higher intelligences or demons.",
+ "whyNow": "It is a Cold War-era novel from a well-known Christian critic of the New Age movement, and a window on the fears of its time.",
+ "setting": {
+  "place": "The United States and the Soviet Union",
+  "time": "The 1980s; published 1989"
+ },
+ "themes": [
+  "Spiritual warfare",
+  "Deception",
+  "Faith",
+  "Power"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read with your teen.",
+  "notes": [
+   "Occult themes, demonic possession and some violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who are the Archons?",
+    "What does Ken want?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do governments want psychic power?",
+    "How does Carla investigate?",
+    "What is Hunt warning readers about?",
+    "Is the novel fair to the New Age?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your faith shape what stories you read?",
+    "Where do people look for spiritual power today?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Discuss how fiction can carry an argument."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [
+  {
+   "label": "FictionDB",
+   "url": "https://www.fictiondb.com/title/the-mind-invaders-the-archon-conspiracy~dave-hunt~81549.htm",
+   "by": "FictionDB"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

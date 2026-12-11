@@ -1,0 +1,74 @@
+{
+ "slug": "god-save-the-flag",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Oliver Wendell Holmes's patriotic poem is a hymn to the American flag. In five stanzas it praises the flag as washed in the courage of those who defended it, standing for justice and mercy together, carried like Noah's ark through floods of tyranny, and it ends with a blessing on the flag and those who serve it.",
+ "whyNow": "It is a short poem to read aloud on Flag Day or the Fourth of July and talk about what the flag stands for.",
+ "setting": {
+  "place": "The United States",
+  "time": "The nineteenth century"
+ },
+ "themes": [
+  "Patriotism",
+  "Sacrifice",
+  "Justice",
+  "Mercy"
+ ],
+ "kids": {
+  "ages": "Read aloud from 6",
+  "short": "6 and up",
+  "mode": "Read together.",
+  "notes": [
+   "Mentions soldiers who died in war."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What does the flag stand for in the poem?",
+    "Which line did you like best?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why pair justice with mercy?",
+    "Why compare the flag to Noah's ark?",
+    "Who is the poem honoring?",
+    "How has the flag's meaning changed?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does the flag mean to your family?",
+    "How do you honor those who served?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the poem aloud together on Flag Day."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [
+  {
+   "label": "California Cadet Corps text",
+   "url": "https://strands.cacadets.org/strands/Strand_040/Strand_040_Handouts/TA_40-H-3_God_Save_the_Flag.pdf",
+   "by": "California Cadet Corps"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

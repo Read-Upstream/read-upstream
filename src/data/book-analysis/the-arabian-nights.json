@@ -1,0 +1,645 @@
+{
+ "slug": "the-arabian-nights",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 44105,
+  "title": "The Arabian Nights, Volume 3 (of 4)",
+  "url": "https://www.gutenberg.org/ebooks/44105"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 114044,
+ "sentences": 3439,
+ "hours_silent": 7.6,
+ "hours_aloud": 12.7,
+ "difficulty": {
+  "fk_grade": 13.3,
+  "words_per_sentence": 33.2,
+  "median_sentence": 29,
+  "long_sentence_share": 0.286,
+  "syllables_per_word": 1.35
+ },
+ "sentence_hist": [
+  0.0142,
+  0.0436,
+  0.0884,
+  0.1195,
+  0.1259,
+  0.1346,
+  0.203,
+  0.1227,
+  0.148
+ ],
+ "dialogue_share": 0.0,
+ "generated": "2026-12-11",
+ "vocabulary": {
+  "unique_words": 5926,
+  "ttr_1000": 0.388,
+  "rare_share": 0.037,
+  "distinctive": [
+   {
+    "w": "syndic",
+    "n": 23
+   },
+   {
+    "w": "caliph",
+    "n": 339
+   },
+   {
+    "w": "vizier",
+    "n": 157
+   },
+   {
+    "w": "viziers",
+    "n": 12
+   },
+   {
+    "w": "soever",
+    "n": 12
+   },
+   {
+    "w": "pizzle",
+    "n": 9
+   },
+   {
+    "w": "genii",
+    "n": 27
+   },
+   {
+    "w": "prostrated",
+    "n": 10
+   },
+   {
+    "w": "acquainting",
+    "n": 8
+   },
+   {
+    "w": "insensibly",
+    "n": 10
+   },
+   {
+    "w": "emirs",
+    "n": 10
+   },
+   {
+    "w": "forbear",
+    "n": 12
+   },
+   {
+    "w": "acquaint",
+    "n": 31
+   },
+   {
+    "w": "alighted",
+    "n": 11
+   },
+   {
+    "w": "eunuchs",
+    "n": 28
+   },
+   {
+    "w": "ravished",
+    "n": 8
+   },
+   {
+    "w": "thither",
+    "n": 21
+   },
+   {
+    "w": "misfortunes",
+    "n": 35
+   },
+   {
+    "w": "hither",
+    "n": 31
+   },
+   {
+    "w": "punctually",
+    "n": 8
+   },
+   {
+    "w": "mien",
+    "n": 10
+   },
+   {
+    "w": "redoubled",
+    "n": 8
+   },
+   {
+    "w": "brocade",
+    "n": 19
+   },
+   {
+    "w": "beseech",
+    "n": 24
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "caliph",
+    "n": 339
+   },
+   {
+    "w": "vizier",
+    "n": 157
+   },
+   {
+    "w": "misfortunes",
+    "n": 35
+   },
+   {
+    "w": "affliction",
+    "n": 34
+   },
+   {
+    "w": "hither",
+    "n": 31
+   },
+   {
+    "w": "acquaint",
+    "n": 31
+   },
+   {
+    "w": "eunuchs",
+    "n": 28
+   },
+   {
+    "w": "genii",
+    "n": 27
+   },
+   {
+    "w": "agreeable",
+    "n": 26
+   },
+   {
+    "w": "overjoyed",
+    "n": 24
+   },
+   {
+    "w": "beseech",
+    "n": 24
+   },
+   {
+    "w": "whence",
+    "n": 22
+   },
+   {
+    "w": "thither",
+    "n": 21
+   },
+   {
+    "w": "obeyed",
+    "n": 20
+   },
+   {
+    "w": "oblige",
+    "n": 19
+   },
+   {
+    "w": "imaginable",
+    "n": 19
+   },
+   {
+    "w": "dominions",
+    "n": 19
+   },
+   {
+    "w": "countenance",
+    "n": 19
+   },
+   {
+    "w": "brocade",
+    "n": 19
+   },
+   {
+    "w": "perceiving",
+    "n": 18
+   },
+   {
+    "w": "obliging",
+    "n": 16
+   },
+   {
+    "w": "hitherto",
+    "n": 16
+   },
+   {
+    "w": "charmed",
+    "n": 16
+   },
+   {
+    "w": "sorceress",
+    "n": 14
+   },
+   {
+    "w": "courtiers",
+    "n": 14
+   },
+   {
+    "w": "beheld",
+    "n": 14
+   },
+   {
+    "w": "astonished",
+    "n": 14
+   },
+   {
+    "w": "whither",
+    "n": 13
+   },
+   {
+    "w": "heartily",
+    "n": 13
+   },
+   {
+    "w": "dismal",
+    "n": 13
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 114044,
+   "aloud_min": 760,
+   "silent_min": 456
+  }
+ ],
+ "first_line": "London; Printed for Rodwell & Martin; and the other Proprietors. 1819.",
+ "arc": {
+  "points": [
+   0.611,
+   0.466,
+   0.262,
+   0.164,
+   0.139,
+   0.093,
+   -0.013,
+   -0.053,
+   -0.036,
+   0.091,
+   0.242,
+   0.413,
+   0.569,
+   0.7,
+   0.777,
+   0.877,
+   0.949,
+   0.995,
+   0.983,
+   1.057,
+   1.272,
+   1.428,
+   1.523,
+   1.608,
+   1.704,
+   1.79,
+   1.822,
+   1.858,
+   1.785,
+   1.599,
+   1.386,
+   1.182,
+   1.024,
+   0.839,
+   0.627,
+   0.426,
+   0.258,
+   0.093,
+   -0.084,
+   -0.205,
+   -0.289,
+   -0.368,
+   -0.454,
+   -0.525,
+   -0.53,
+   -0.59,
+   -0.664,
+   -0.691,
+   -0.768,
+   -0.846,
+   -0.994,
+   -1.138,
+   -1.24,
+   -1.365,
+   -1.452,
+   -1.411,
+   -1.312,
+   -1.109,
+   -0.924,
+   -0.689,
+   -0.386,
+   -0.163,
+   0.008,
+   0.142,
+   0.165,
+   0.092,
+   -0.109,
+   -0.328,
+   -0.609,
+   -0.985,
+   -1.231,
+   -1.39,
+   -1.451,
+   -1.467,
+   -1.428,
+   -1.237,
+   -0.955,
+   -0.515,
+   -0.005,
+   0.395,
+   0.731,
+   0.942,
+   1.13,
+   1.271,
+   1.313,
+   1.265,
+   1.034,
+   0.775,
+   0.531,
+   0.269,
+   0.03,
+   -0.268,
+   -0.557,
+   -0.855,
+   -1.193,
+   -1.451,
+   -1.597,
+   -1.758,
+   -1.92,
+   -2.094
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Hassan",
+    "mentions": 306,
+    "first_chapter": 1,
+    "by_chapter": [
+     306
+    ]
+   },
+   {
+    "id": "Abon",
+    "mentions": 284,
+    "first_chapter": 1,
+    "by_chapter": [
+     284
+    ]
+   },
+   {
+    "id": "Noureddin",
+    "mentions": 199,
+    "first_chapter": 1,
+    "by_chapter": [
+     199
+    ]
+   },
+   {
+    "id": "Ganem",
+    "mentions": 158,
+    "first_chapter": 1,
+    "by_chapter": [
+     158
+    ]
+   },
+   {
+    "id": "Persian",
+    "mentions": 121,
+    "first_chapter": 1,
+    "by_chapter": [
+     121
+    ]
+   },
+   {
+    "id": "Beder",
+    "mentions": 106,
+    "first_chapter": 1,
+    "by_chapter": [
+     106
+    ]
+   },
+   {
+    "id": "Persia",
+    "mentions": 103,
+    "first_chapter": 1,
+    "by_chapter": [
+     103
+    ]
+   },
+   {
+    "id": "Fetnah",
+    "mentions": 94,
+    "first_chapter": 1,
+    "by_chapter": [
+     94
+    ]
+   },
+   {
+    "id": "Zobeide",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     93
+    ]
+   },
+   {
+    "id": "Ibrahim",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     91
+    ]
+   },
+   {
+    "id": "Scheich",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     91
+    ]
+   },
+   {
+    "id": "Mesrour",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     78
+    ]
+   },
+   {
+    "id": "Codadad",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     75
+    ]
+   },
+   {
+    "id": "Saleh",
+    "mentions": 69,
+    "first_chapter": 1,
+    "by_chapter": [
+     69
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Abon",
+    "b": "Hassan",
+    "w": 169
+   },
+   {
+    "a": "Noureddin",
+    "b": "Persian",
+    "w": 66
+   },
+   {
+    "a": "Ibrahim",
+    "b": "Scheich",
+    "w": 55
+   },
+   {
+    "a": "Fetnah",
+    "b": "Ganem",
+    "w": 38
+   },
+   {
+    "a": "Ibrahim",
+    "b": "Noureddin",
+    "w": 33
+   },
+   {
+    "a": "Noureddin",
+    "b": "Scheich",
+    "w": 33
+   },
+   {
+    "a": "Hassan",
+    "b": "Zobeide",
+    "w": 33
+   },
+   {
+    "a": "Abon",
+    "b": "Zobeide",
+    "w": 33
+   },
+   {
+    "a": "Hassan",
+    "b": "Mesrour",
+    "w": 32
+   },
+   {
+    "a": "Abon",
+    "b": "Mesrour",
+    "w": 32
+   },
+   {
+    "a": "Persia",
+    "b": "Saleh",
+    "w": 27
+   },
+   {
+    "a": "Ibrahim",
+    "b": "Persian",
+    "w": 24
+   },
+   {
+    "a": "Persian",
+    "b": "Scheich",
+    "w": 24
+   },
+   {
+    "a": "Mesrour",
+    "b": "Zobeide",
+    "w": 23
+   },
+   {
+    "a": "Beder",
+    "b": "Persia",
+    "w": 20
+   },
+   {
+    "a": "Beder",
+    "b": "Saleh",
+    "w": 16
+   },
+   {
+    "a": "Hassan",
+    "b": "Noureddin",
+    "w": 8
+   },
+   {
+    "a": "Fetnah",
+    "b": "Mesrour",
+    "w": 8
+   },
+   {
+    "a": "Fetnah",
+    "b": "Zobeide",
+    "w": 7
+   },
+   {
+    "a": "Hassan",
+    "b": "Persian",
+    "w": 6
+   },
+   {
+    "a": "Ibrahim",
+    "b": "Mesrour",
+    "w": 6
+   },
+   {
+    "a": "Mesrour",
+    "b": "Scheich",
+    "w": 6
+   },
+   {
+    "a": "Ganem",
+    "b": "Zobeide",
+    "w": 6
+   },
+   {
+    "a": "Ganem",
+    "b": "Mesrour",
+    "w": 4
+   },
+   {
+    "a": "Persia",
+    "b": "Persian",
+    "w": 3
+   },
+   {
+    "a": "Ganem",
+    "b": "Persian",
+    "w": 2
+   },
+   {
+    "a": "Beder",
+    "b": "Persian",
+    "w": 2
+   },
+   {
+    "a": "Codadad",
+    "b": "Persian",
+    "w": 2
+   },
+   {
+    "a": "Codadad",
+    "b": "Hassan",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "_about": "Hand corrections to catalog rows from the source spreadsheet, by exact title. Applied by scripts/build_books.py after every rebuild. Keys set a field; null removes it.",
+  "Essays of Michel de Montaigne": {"_why": "The sheet swapped the two essayists' names.", "a": "Michel de Montaigne", "y": 1580},
+  "Essays of Ralph Waldo Emerson": {"_why": "The sheet swapped the two essayists' names.", "a": "Ralph Waldo Emerson", "y": 1841},
+  "The Arabian Nights": {"_why": "The sheet credited Tahir Shah, who wrote the travel book In Arabian Nights. The tales are anonymous; the linked edition is Richard Burton's translation.", "a": "Anonymous"},
+  "Little Boy Blue": {"_why": "TJEd's list means Eugene Field's 1888 poem; the sheet matched M.J. Arlidge's 2016 thriller of the same name.", "a": "Eugene Field", "y": 1888, "amz": null, "isbn": null},
+  "Soldiers, Statesmen & Heroes": {"_why": "First published 1987 by the National Center for Constitutional Studies (ISBN 0880800275).", "a": "Jay A. Parry", "y": 1987}
+}

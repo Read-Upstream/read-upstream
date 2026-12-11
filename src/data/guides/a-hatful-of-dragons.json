@@ -1,0 +1,74 @@
+{
+ "slug": "a-hatful-of-dragons",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Vikram Madan's illustrated collection of funny poems is full of dragons, aliens, musical pandas and pangolins, eggs that hatch dinosaurs and a robot uncle. It plays with limericks, puzzles and rebuses, and one mix-and-match poem can be put together in billions of different ways.",
+ "whyNow": "It shows children how much fun poetry can be.",
+ "setting": {
+  "place": "The page and the imagination",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Humor",
+  "Wordplay",
+  "Imagination",
+  "Poetry"
+ ],
+ "kids": {
+  "ages": "Kids from 6",
+  "short": "6 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which poem made you laugh?",
+    "What is a limerick?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do the rhymes work?",
+    "Which picture-poem was hardest to read?",
+    "How does the mix-and-match poem work?",
+    "What makes a poem funny?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which poems did you learn as a child?",
+    "How do you make poetry fun at home?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a limerick together about a family pet."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [
+  {
+   "label": "Bookroo",
+   "url": "https://bookroo.com/books/a-hatful-of-dragons?isbn=9781684371501",
+   "by": "Bookroo"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

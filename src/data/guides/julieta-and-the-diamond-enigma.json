@@ -1,0 +1,85 @@
+{
+ "slug": "julieta-and-the-diamond-enigma",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Luisana Duarte Armendáriz's mystery follows nine-year-old Julieta, who travels to Paris with her father, an art handler collecting pieces for a museum exhibit in Boston. At the Louvre they walk in on a thief stealing a famous diamond, and when Julieta accidentally helps the thief get away, her father becomes a suspect. She has to crack the case to clear his name.",
+ "whyNow": "It is a fun first mystery that mixes art history, Paris and a close-knit family.",
+ "setting": {
+  "place": "Paris and the Louvre",
+  "time": "The present day; published 2020"
+ },
+ "themes": [
+  "Mystery",
+  "Family",
+  "Art",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Kids from 8",
+  "short": "8 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was stolen?",
+    "Why is Julieta's dad suspected?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Which clues matter most?",
+    "How does Julieta use what she knows about art?",
+    "Who did it?",
+    "What does she learn about herself?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which museum would your family visit?",
+    "How do you encourage curiosity?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up the real Regent Diamond and its history."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Julieta and the Diamond Enigma (editions)",
+   "url": "https://openlibrary.org/works/OL22160433W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Lee & Low Books",
+   "url": "https://leeandlow.com/books/julieta-and-the-diamond-enigma",
+   "by": "Lee & Low Books"
+  },
+  {
+   "label": "Kirkus review",
+   "url": "https://www.kirkusreviews.com/book-reviews/luisana-duarte-armendariz/julieta-and-the-diamond-enigma/print",
+   "by": "Kirkus Reviews"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

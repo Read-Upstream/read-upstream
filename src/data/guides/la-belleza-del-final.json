@@ -1,0 +1,77 @@
+{
+ "slug": "la-belleza-del-final",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Alfredo Colella's Spanish picture book, illustrated by Jorge González, follows Nina, a hundred-year-old tortoise, who sets out to find what 'the end' means. An ant, a caterpillar, a swallow and a snake each give a different answer, from running out of food to a new beginning to a circle that never stops, and the forest grows darker as her journey nears its close.",
+ "whyNow": "It is a gentle, thoughtful way to talk with children about endings and the cycle of life.",
+ "setting": {
+  "place": "A forest",
+  "time": "Any time; published 2020"
+ },
+ "themes": [
+  "Endings",
+  "Life and death",
+  "Change",
+  "Wisdom"
+ ],
+ "kids": {
+  "ages": "Read aloud from 6",
+  "short": "6 and up",
+  "mode": "Read together.",
+  "notes": [
+   "It touches on death and endings."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is Nina looking for?",
+    "Which animal's answer did you like best?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does each animal answer differently?",
+    "What does the caterpillar know?",
+    "Why do the pictures grow darker?",
+    "What does Nina decide?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about death?",
+    "What endings have you found beautiful?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Watch a caterpillar become a butterfly, or read about it together."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [
+  {
+   "label": "The White Ravens",
+   "url": "https://whiteravens.ijb.de/book/2181",
+   "by": "International Youth Library"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "The White Ravens selection, 2021"
+ ]
+}

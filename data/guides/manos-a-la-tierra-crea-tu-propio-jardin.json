@@ -1,0 +1,46 @@
+{
+ "summary": "Kirsten Bradley's Spanish-language book is a hands-on gardening guide for children. It walks young gardeners through simple projects that work even in small spaces and apartments, such as pots made from milk cartons, saving and sprouting seeds, building homes for bugs and making seed bombs.",
+ "whyNow": "It gets children's hands in the dirt and teaches where food and flowers come from.",
+ "setting": [
+  "Gardens, balconies and windowsills",
+  "Published 2020"
+ ],
+ "themes": [
+  "Gardening",
+  "Nature",
+  "Making things",
+  "Patience"
+ ],
+ "kids": {
+  "ages": "Kids from 7",
+  "short": "7 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "open": [
+  "Which project do you want to try first?",
+  "What do seeds need to sprout?"
+ ],
+ "big": [
+  "Why do bugs matter in a garden?",
+  "What is a seed bomb?",
+  "How can you garden without a yard?",
+  "What did you learn from your project?"
+ ],
+ "home": [
+  "Did you garden as a child?",
+  "How do you get kids outdoors?"
+ ],
+ "last": [
+  "Make a seed bomb or a milk-carton pot together."
+ ],
+ "sources": [
+  {
+   "label": "School Library Journal review",
+   "url": "https://prod.slj.com/review/manos-a-la-tierra-crea-tu-propio-jardn",
+   "by": "School Library Journal"
+  }
+ ]
+}

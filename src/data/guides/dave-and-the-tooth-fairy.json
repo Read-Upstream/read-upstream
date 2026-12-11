@@ -1,0 +1,85 @@
+{
+ "slug": "dave-and-the-tooth-fairy",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Verna Wilkins's picture book is about Dave, whose wobbly tooth finally flies out with an enormous sneeze and vanishes. With no tooth to put under his pillow, Dave has to come up with a clever plan to make sure the tooth fairy still visits. First published in 1993, it was one of the early British picture books with a Black family at its center, and was later reissued with new pictures.",
+ "whyNow": "It is a funny take on a childhood milestone that every family goes through.",
+ "setting": {
+  "place": "Dave's home",
+  "time": "Any time; published 1993"
+ },
+ "themes": [
+  "Childhood",
+  "Cleverness",
+  "Family",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Read aloud from 3",
+  "short": "3 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Dave lose his tooth?",
+    "What was his plan?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Was Dave's plan fair?",
+    "What would you have done?",
+    "What is the tooth fairy like in this book?",
+    "Why was this book important when it came out?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What tooth-fairy traditions does your family have?",
+    "Why do children need to see themselves in books?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a letter to the tooth fairy together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Dave and the Tooth Fairy (editions)",
+   "url": "https://openlibrary.org/works/OL2732120W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Books for Keeps review",
+   "url": "https://booksforkeeps.co.uk/review/dave-and-the-tooth-fairy/",
+   "by": "Books for Keeps"
+  },
+  {
+   "label": "BookTrust",
+   "url": "https://www.booktrust.org.uk/book/d/dave-and-the-tooth-fairy/",
+   "by": "BookTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

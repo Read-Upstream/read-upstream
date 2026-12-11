@@ -1,0 +1,806 @@
+{
+ "slug": "essays-of-michel-de-montaigne",
+ "source": {
+  "name": "HathiTrust",
+  "id": "chi.37904775",
+  "title": "The essays of Michel de Montaigne,",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=chi.37904775",
+  "edition": "1892"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 248889,
+ "sentences": 9123,
+ "pages": 638,
+ "hours_silent": 16.6,
+ "hours_aloud": 27.7,
+ "difficulty": {
+  "fk_grade": 12.2,
+  "words_per_sentence": 27.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.45
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-11",
+ "vocabulary": {
+  "unique_words": 18665,
+  "ttr_1000": 0.454,
+  "rare_share": 0.0549,
+  "distinctive": [
+   {
+    "w": "peradventure",
+    "n": 58
+   },
+   {
+    "w": "soever",
+    "n": 59
+   },
+   {
+    "w": "sepulture",
+    "n": 9
+   },
+   {
+    "w": "neque",
+    "n": 21
+   },
+   {
+    "w": "atque",
+    "n": 41
+   },
+   {
+    "w": "animi",
+    "n": 12
+   },
+   {
+    "w": "quisque",
+    "n": 8
+   },
+   {
+    "w": "multa",
+    "n": 10
+   },
+   {
+    "w": "tamen",
+    "n": 15
+   },
+   {
+    "w": "etiam",
+    "n": 21
+   },
+   {
+    "w": "ipse",
+    "n": 20
+   },
+   {
+    "w": "quidem",
+    "n": 10
+   },
+   {
+    "w": "extremest",
+    "n": 10
+   },
+   {
+    "w": "quam",
+    "n": 59
+   },
+   {
+    "w": "enim",
+    "n": 32
+   },
+   {
+    "w": "magis",
+    "n": 20
+   },
+   {
+    "w": "hominum",
+    "n": 8
+   },
+   {
+    "w": "withal",
+    "n": 50
+   },
+   {
+    "w": "potest",
+    "n": 8
+   },
+   {
+    "w": "poesy",
+    "n": 14
+   },
+   {
+    "w": "haud",
+    "n": 9
+   },
+   {
+    "w": "ofttimes",
+    "n": 10
+   },
+   {
+    "w": "fuit",
+    "n": 10
+   },
+   {
+    "w": "insensibility",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "withal",
+    "n": 50
+   },
+   {
+    "w": "thence",
+    "n": 46
+   },
+   {
+    "w": "valor",
+    "n": 45
+   },
+   {
+    "w": "reverence",
+    "n": 43
+   },
+   {
+    "w": "forasmuch",
+    "n": 42
+   },
+   {
+    "w": "countenance",
+    "n": 36
+   },
+   {
+    "w": "vices",
+    "n": 34
+   },
+   {
+    "w": "prudence",
+    "n": 34
+   },
+   {
+    "w": "whence",
+    "n": 33
+   },
+   {
+    "w": "vigor",
+    "n": 32
+   },
+   {
+    "w": "methinks",
+    "n": 31
+   },
+   {
+    "w": "ancients",
+    "n": 31
+   },
+   {
+    "w": "repose",
+    "n": 28
+   },
+   {
+    "w": "omnia",
+    "n": 28
+   },
+   {
+    "w": "nihil",
+    "n": 27
+   },
+   {
+    "w": "humors",
+    "n": 26
+   },
+   {
+    "w": "constancy",
+    "n": 26
+   },
+   {
+    "w": "wherewith",
+    "n": 25
+   },
+   {
+    "w": "repute",
+    "n": 25
+   },
+   {
+    "w": "grandeur",
+    "n": 25
+   },
+   {
+    "w": "discern",
+    "n": 25
+   },
+   {
+    "w": "eloquence",
+    "n": 24
+   },
+   {
+    "w": "discourses",
+    "n": 24
+   },
+   {
+    "w": "ardor",
+    "n": 24
+   },
+   {
+    "w": "reputed",
+    "n": 23
+   },
+   {
+    "w": "apprehension",
+    "n": 23
+   },
+   {
+    "w": "fancies",
+    "n": 22
+   },
+   {
+    "w": "doubtless",
+    "n": 22
+   },
+   {
+    "w": "complexion",
+    "n": 22
+   },
+   {
+    "w": "precepts",
+    "n": 21
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.152,
+   -1.171,
+   -1.248,
+   -1.323,
+   -1.412,
+   -1.568,
+   -1.718,
+   -1.861,
+   -2.04,
+   -2.213,
+   -2.359,
+   -2.431,
+   -2.44,
+   -2.353,
+   -2.125,
+   -1.868,
+   -1.566,
+   -1.232,
+   -0.882,
+   -0.508,
+   -0.114,
+   0.259,
+   0.575,
+   0.83,
+   1.105,
+   1.339,
+   1.549,
+   1.699,
+   1.791,
+   1.797,
+   1.736,
+   1.656,
+   1.454,
+   1.165,
+   0.882,
+   0.57,
+   0.247,
+   -0.039,
+   -0.26,
+   -0.408,
+   -0.52,
+   -0.521,
+   -0.503,
+   -0.552,
+   -0.528,
+   -0.386,
+   -0.265,
+   -0.164,
+   -0.111,
+   -0.113,
+   -0.1,
+   -0.04,
+   0.109,
+   0.223,
+   0.266,
+   0.331,
+   0.405,
+   0.504,
+   0.646,
+   0.68,
+   0.703,
+   0.709,
+   0.726,
+   0.75,
+   0.761,
+   0.707,
+   0.62,
+   0.481,
+   0.48,
+   0.438,
+   0.355,
+   0.269,
+   0.165,
+   0.082,
+   0.115,
+   0.176,
+   0.28,
+   0.315,
+   0.388,
+   0.503,
+   0.586,
+   0.681,
+   0.722,
+   0.648,
+   0.576,
+   0.538,
+   0.504,
+   0.413,
+   0.32,
+   0.24,
+   0.172,
+   0.16,
+   0.214,
+   0.257,
+   0.239,
+   0.164,
+   0.182,
+   0.19,
+   0.212,
+   0.23
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Plutarch",
+    "mentions": 156,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     9,
+     21,
+     11,
+     17,
+     19,
+     15,
+     25,
+     17,
+     13
+    ]
+   },
+   {
+    "id": "Plato",
+    "mentions": 146,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     5,
+     22,
+     11,
+     6,
+     9,
+     12,
+     9,
+     49,
+     17
+    ]
+   },
+   {
+    "id": "Cicero",
+    "mentions": 114,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     6,
+     12,
+     3,
+     16,
+     1,
+     12,
+     16,
+     29,
+     9
+    ]
+   },
+   {
+    "id": "Montaigne",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     41,
+     2,
+     4,
+     10,
+     3,
+     3,
+     5,
+     5,
+     5,
+     0
+    ]
+   },
+   {
+    "id": "Diogenes",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     7,
+     5,
+     4,
+     4,
+     11,
+     3,
+     18,
+     12
+    ]
+   },
+   {
+    "id": "Seneca",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     9,
+     7,
+     0,
+     17,
+     3,
+     7,
+     4,
+     6,
+     3
+    ]
+   },
+   {
+    "id": "Rome",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     5,
+     3,
+     5,
+     4,
+     5,
+     8,
+     9,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "Aristotle",
+    "mentions": 54,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     8,
+     6,
+     0,
+     2,
+     4,
+     7,
+     16,
+     7
+    ]
+   },
+   {
+    "id": "Laertius",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     5,
+     3,
+     2,
+     3,
+     8,
+     2,
+     15,
+     9
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     3,
+     9,
+     5,
+     8,
+     8,
+     5,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Tusc",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     6,
+     4,
+     9,
+     1,
+     4,
+     7,
+     5,
+     6
+    ]
+   },
+   {
+    "id": "Charles",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     2,
+     1,
+     3,
+     1,
+     4,
+     3,
+     0,
+     0,
+     19
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Diogenes",
+    "b": "Laertius",
+    "w": 47
+   },
+   {
+    "a": "Cicero",
+    "b": "Plutarch",
+    "w": 28
+   },
+   {
+    "a": "Cicero",
+    "b": "Tusc",
+    "w": 21
+   },
+   {
+    "a": "Cicero",
+    "b": "Plato",
+    "w": 21
+   },
+   {
+    "a": "Diogenes",
+    "b": "Plato",
+    "w": 21
+   },
+   {
+    "a": "Plato",
+    "b": "Plutarch",
+    "w": 18
+   },
+   {
+    "a": "Laertius",
+    "b": "Plato",
+    "w": 16
+   },
+   {
+    "a": "Plutarch",
+    "b": "Seneca",
+    "w": 16
+   },
+   {
+    "a": "Aristotle",
+    "b": "Plato",
+    "w": 16
+   },
+   {
+    "a": "Plutarch",
+    "b": "Rome",
+    "w": 15
+   },
+   {
+    "a": "Aristotle",
+    "b": "Cicero",
+    "w": 15
+   },
+   {
+    "a": "Cicero",
+    "b": "Diogenes",
+    "w": 15
+   },
+   {
+    "a": "Cicero",
+    "b": "Seneca",
+    "w": 14
+   },
+   {
+    "a": "Cicero",
+    "b": "Laertius",
+    "w": 14
+   },
+   {
+    "a": "Diogenes",
+    "b": "Plutarch",
+    "w": 14
+   },
+   {
+    "a": "Aristotle",
+    "b": "Diogenes",
+    "w": 13
+   },
+   {
+    "a": "Aristotle",
+    "b": "Plutarch",
+    "w": 12
+   },
+   {
+    "a": "Laertius",
+    "b": "Plutarch",
+    "w": 11
+   },
+   {
+    "a": "Aristotle",
+    "b": "Laertius",
+    "w": 10
+   },
+   {
+    "a": "Plato",
+    "b": "Tusc",
+    "w": 8
+   },
+   {
+    "a": "Plato",
+    "b": "Seneca",
+    "w": 7
+   },
+   {
+    "a": "Aristotle",
+    "b": "Seneca",
+    "w": 7
+   },
+   {
+    "a": "Montaigne",
+    "b": "Plato",
+    "w": 7
+   },
+   {
+    "a": "Diogenes",
+    "b": "Seneca",
+    "w": 7
+   },
+   {
+    "a": "France",
+    "b": "Plutarch",
+    "w": 7
+   },
+   {
+    "a": "Laertius",
+    "b": "Seneca",
+    "w": 6
+   },
+   {
+    "a": "Plato",
+    "b": "Rome",
+    "w": 6
+   },
+   {
+    "a": "Cicero",
+    "b": "Montaigne",
+    "w": 5
+   },
+   {
+    "a": "Montaigne",
+    "b": "Rome",
+    "w": 5
+   },
+   {
+    "a": "France",
+    "b": "Montaigne",
+    "w": 5
+   },
+   {
+    "a": "Montaigne",
+    "b": "Plutarch",
+    "w": 5
+   },
+   {
+    "a": "Charles",
+    "b": "Plutarch",
+    "w": 5
+   },
+   {
+    "a": "Rome",
+    "b": "Seneca",
+    "w": 5
+   },
+   {
+    "a": "France",
+    "b": "Plato",
+    "w": 5
+   },
+   {
+    "a": "Plutarch",
+    "b": "Tusc",
+    "w": 5
+   },
+   {
+    "a": "Seneca",
+    "b": "Tusc",
+    "w": 5
+   },
+   {
+    "a": "Aristotle",
+    "b": "Tusc",
+    "w": 5
+   },
+   {
+    "a": "Aristotle",
+    "b": "Montaigne",
+    "w": 4
+   },
+   {
+    "a": "France",
+    "b": "Rome",
+    "w": 4
+   },
+   {
+    "a": "Laertius",
+    "b": "Tusc",
+    "w": 4
+   },
+   {
+    "a": "Cicero",
+    "b": "Rome",
+    "w": 4
+   },
+   {
+    "a": "Aristotle",
+    "b": "Rome",
+    "w": 4
+   },
+   {
+    "a": "Diogenes",
+    "b": "Tusc",
+    "w": 4
+   },
+   {
+    "a": "Charles",
+    "b": "Rome",
+    "w": 3
+   },
+   {
+    "a": "Montaigne",
+    "b": "Seneca",
+    "w": 3
+   },
+   {
+    "a": "Diogenes",
+    "b": "Rome",
+    "w": 3
+   },
+   {
+    "a": "Montaigne",
+    "b": "Tusc",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

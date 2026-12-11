@@ -1,0 +1,85 @@
+{
+ "slug": "mary-underwater",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Shannon Doleski's middle-grade novel follows Mary Murphy, who lives on an island in the Chesapeake Bay and is struggling at school while her father, just out of prison, makes home a frightening place. Teamed with a classmate on a science project to build a remote-controlled submarine, she discovers a talent and a passion, and with the help of a retired Navy scientist begins planning a real submersible, even as her father's violence threatens everything.",
+ "whyNow": "It is a hopeful story about a girl finding her strength and the adults who help her.",
+ "setting": {
+  "place": "An island in the Chesapeake Bay",
+  "time": "The present day; published 2020"
+ },
+ "themes": [
+  "Courage",
+  "Science",
+  "Family violence",
+  "Friendship"
+ ],
+ "kids": {
+  "ages": "Kids from 10",
+  "short": "10 and up",
+  "mode": "Read with your child.",
+  "notes": [
+   "Domestic abuse and a frightening, violent father."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What does Mary build?",
+    "Who helps her?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is home unsafe for Mary?",
+    "What does science give her?",
+    "How do Kip and Ford help?",
+    "How does Mary find her courage?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How can kids tell a trusted adult when something is wrong?",
+    "Which teacher or mentor changed your life?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Build a simple boat or diver from a bottle and test it."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Mary Underwater (editions)",
+   "url": "https://openlibrary.org/works/OL20663529W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Kirkus review",
+   "url": "https://www.kirkusreviews.com/book-reviews/shannon-doleski/mary-underwater/print",
+   "by": "Kirkus Reviews"
+  },
+  {
+   "label": "Abrams",
+   "url": "https://abramsbooks.com/product/mary-underwater_9781419740800",
+   "by": "Abrams Books"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

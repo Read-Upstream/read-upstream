@@ -1,0 +1,80 @@
+{
+ "slug": "king-of-the-birds",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Elise Gravel's comic for young readers, the first Arlo & Pips book, pairs Arlo, a crow who is sure he is the greatest bird in the world, with Pips, a tiny bird who isn't so impressed. As they get to know each other, the jokes are mixed with real facts about how clever crows are, from using tools to tricking other animals out of food.",
+ "whyNow": "It is a funny, fact-filled comic that will make kids look at crows differently.",
+ "setting": {
+  "place": "A city park",
+  "time": "The present day; published 2020"
+ },
+ "themes": [
+  "Friendship",
+  "Pride",
+  "Nature",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Kids from 6",
+  "short": "6 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why does Arlo think he's king?",
+    "What does Pips think?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Which crow fact surprised you?",
+    "Is Arlo a good friend?",
+    "Why does Pips put up with him?",
+    "Are crows really clever?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you handle a friend who brags?",
+    "What animals are around your home?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Watch crows in your neighborhood and note what they do."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "King of the Birds (editions)",
+   "url": "https://openlibrary.org/works/OL39182326W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Publishers Weekly review",
+   "url": "https://www.publishersweekly.com/9780062982223",
+   "by": "Publishers Weekly"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "slug": "embassy-of-the-dead",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Will Mabbitt's spooky, funny adventure follows Jake Green, an ordinary boy who opens a strange package and finds a severed finger inside. It belongs to a dark being who wants to rebuild himself, and Jake, who discovers he can talk to the dead, is suddenly on the run. With help from Cora, a girl who has recently died, and Stiffkey, a long-dead undertaker, he has to stop the villain, all while his parents are splitting up.",
+ "whyNow": "It is a quick, ghoulish, laugh-out-loud read for kids who like their stories a little scary.",
+ "setting": {
+  "place": "England and the world of the dead",
+  "time": "The present day; published 2018"
+ },
+ "themes": [
+  "Courage",
+  "Friendship",
+  "Death",
+  "Family change"
+ ],
+ "kids": {
+  "ages": "Kids from 9",
+  "short": "9 and up",
+  "mode": "Read together or alone.",
+  "notes": [
+   "Ghosts, a severed finger and creepy villains; also parents divorcing."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was in the package?",
+    "Who are Cora and Stiffkey?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why can Jake talk to the dead?",
+    "What does the villain want?",
+    "How do the ghosts help Jake?",
+    "How does the divorce affect him?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Why do kids enjoy being a little scared?",
+    "How do you talk with children about death?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Tell a ghost story by flashlight."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Embassy of the Dead (editions)",
+   "url": "https://openlibrary.org/works/OL21622619W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Kirkus review",
+   "url": "https://www.kirkusreviews.com/book-reviews/will-mabbitt/embassy-of-the-dead/print",
+   "by": "Kirkus Reviews"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

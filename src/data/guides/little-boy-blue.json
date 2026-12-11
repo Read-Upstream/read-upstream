@@ -1,0 +1,74 @@
+{
+ "slug": "little-boy-blue",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Eugene Field's short poem of 1888 looks at a child's toys, a little toy dog and a little toy soldier, standing where the boy left them after kissing them goodnight. The years pass, the dog gathers dust and the soldier rust, but they wait faithfully for Little Boy Blue, who was woken that night by an angel's song and never came back to play.",
+ "whyNow": "It is one of the best-loved American poems of grief, and a gentle way to talk with children about loss.",
+ "setting": {
+  "place": "A child's room",
+  "time": "Published 1888"
+ },
+ "themes": [
+  "Grief",
+  "Faithfulness",
+  "Childhood",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Read aloud from 7",
+  "short": "7 and up",
+  "mode": "Read together.",
+  "notes": [
+   "It is about the death of a small child."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What are the toys waiting for?",
+    "How do you feel at the end?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why don't the toys move?",
+    "What happened to the little boy?",
+    "Why does the poem stay with the toys?",
+    "How does the poet show grief without saying it?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with children about death?",
+    "Which objects keep someone's memory for you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the poem aloud slowly, then share a memory of someone you miss."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [
+  {
+   "label": "Representative Poetry Online",
+   "url": "https://rpo.library.utoronto.ca/poems/little-boy-blue",
+   "by": "University of Toronto Libraries"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

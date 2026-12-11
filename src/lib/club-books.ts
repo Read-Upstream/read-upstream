@@ -13,10 +13,11 @@ import "server-only";
  */
 import { cache } from "react";
 import { BOOKS, bookByTitle, bookCover, slugify, titleKey, type Book } from "@/lib/books";
+import { coverFromIsbn } from "@/lib/covers";
 import { CLUB_READS } from "@/data/club-reads";
 import { loadLocal, serviceClient, trustedChapters } from "@/lib/db";
 import { clubFacts, genreFromSubjects, type Facts } from "@/lib/catalog-facts";
-import { CLUB_BOOK_GENRES } from "@/data/club-book-guides";
+import { CLUB_BOOK_FACTS, CLUB_BOOK_GENRES } from "@/data/club-book-guides";
 
 export type ClubBook = {
   key: string;
@@ -128,14 +129,15 @@ export const clubCatalog = cache(async (): Promise<{ listed: Set<number>; added:
     const ok = l?.found ? l : null;
     if (!ok && !g.some((s) => s.vouched)) continue; // a title Open Library doesn't know, from a newer club: no page
     const subjects = ok?.subjects ?? [];
+    const fix = CLUB_BOOK_FACTS[slug] ?? {};
     added.push({
       key: k,
       slug,
       t,
       a,
-      y: ok?.year ?? null,
-      pages: ok?.pages ?? null,
-      cover: g.find((s) => s.cover)?.cover ?? (ok?.cover_id ? `https://covers.openlibrary.org/b/id/${ok.cover_id}-M.jpg` : null),
+      y: fix.y ?? ok?.year ?? null,
+      pages: fix.pages ?? ok?.pages ?? null,
+      cover: g.find((s) => s.cover)?.cover ?? (ok?.cover_id ? `https://covers.openlibrary.org/b/id/${ok.cover_id}-M.jpg` : null) ?? coverFromIsbn(fix.isbn),
       genre: CLUB_BOOK_GENRES[slug] ?? genreFromSubjects(subjects),
       subjects,
       olWork: ok?.ol_work ?? null,
