@@ -1,0 +1,81 @@
+{
+ "slug": "postwar",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Tony Judt, a historian at New York University, tells the history of Europe from the end of the Second World War in 1945 to 2005. He covers the rebuilding of Western Europe, Soviet rule in the East, the fall of communism in 1989 and the growth of the European Union.",
+ "whyNow": "It is a magisterial history of modern Europe. A club can read one section at a time.",
+ "setting": {
+  "place": "Europe",
+  "time": "1945 to 2005; published 2005"
+ },
+ "themes": [
+  "History",
+  "Memory",
+  "Democracy",
+  "Communism",
+  "Europe"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults; it is long but readable.",
+  "notes": [
+   "War crimes and repression are described."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which part of the story interested you most?",
+    "What did you learn about 1989?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Europe rebuild?",
+    "What was life under Soviet rule like?",
+    "Why did communism fall?",
+    "How does Europe remember the war?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your family remember the war?",
+    "How do you teach kids recent history?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up the fall of the Berlin Wall."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Postwar (editions)",
+   "url": "https://openlibrary.org/works/OL1894813W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Postwar : a history of Europe since 1945 /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2bg2hr6s",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

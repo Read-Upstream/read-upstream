@@ -1,0 +1,89 @@
+{
+ "slug": "pilgrim-at-tinker-creek",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Annie Dillard spent a year living by Tinker Creek in Virginia's Blue Ridge Mountains, watching closely. She writes about muskrats, praying mantises, frogs, light and seasons, and about the beauty and the cruelty of nature and what they say about God.",
+ "whyNow": "It is a dazzling book about attention and wonder. A club can talk about how to see.",
+ "setting": {
+  "place": "Tinker Creek in Virginia's Blue Ridge",
+  "time": "A year in the early 1970s; published 1974"
+ },
+ "themes": [
+  "Nature",
+  "Attention",
+  "Wonder",
+  "God",
+  "Death"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read a chapter, then sit outside together.",
+  "notes": [
+   "Vivid descriptions of animals eating each other."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Dillard help you see?",
+    "Did the cruelty of nature bother you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Dillard mean by seeing?",
+    "Why is nature so extravagant?",
+    "How does she wrestle with suffering?",
+    "What does the creek teach her?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What have you noticed outside lately?",
+    "How do you teach kids to pay attention?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Sit by water for half an hour and write what you see."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Pilgrim at Tinker Creek (editions)",
+   "url": "https://openlibrary.org/works/OL14857913W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Pilgrim at Tinker Creek (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4752686",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Pilgrim at Tinker Creek.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076006409879",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for General Nonfiction, 1975"
+ ]
+}

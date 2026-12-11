@@ -1,0 +1,85 @@
+{
+ "slug": "pollyanna",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Eleanor H. Porter's novel follows Pollyanna Whittier, an orphan who goes to live with her stern, rich Aunt Polly in Vermont. She plays the 'glad game', finding something to be glad about in everything, and she changes the whole town, until an accident tests her own gladness.",
+ "whyNow": "It is a much-loved classic about gratitude and optimism.",
+ "setting": {
+  "place": "Beldingsville, Vermont",
+  "time": "The early 1900s; published 1913"
+ },
+ "themes": [
+  "Gladness",
+  "Gratitude",
+  "Kindness",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Alone from 8; aloud from 7",
+  "short": "7 and up",
+  "mode": "Play the glad game together at dinner.",
+  "notes": [
+   "A car accident leaves Pollyanna unable to walk."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would you be glad about today?",
+    "How did Pollyanna change Aunt Polly?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Where did the glad game come from?",
+    "How does it change the townspeople?",
+    "Why is it hard after the accident?",
+    "Is too much gladness a problem?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you practice gratitude?",
+    "How do you help kids in hard times?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Play the glad game for a day."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Pollyanna (editions)",
+   "url": "https://openlibrary.org/works/OL2775807W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Pollyanna (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2348190",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Pollyanna, ebook #1450",
+   "url": "https://www.gutenberg.org/ebooks/1450",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

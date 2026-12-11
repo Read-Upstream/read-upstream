@@ -1,0 +1,86 @@
+{
+ "slug": "the-power-and-the-glory",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Graham Greene's novel follows a nameless 'whisky priest' in a Mexican state in the 1930s where the Catholic Church is outlawed. He is a drunk who has fathered a child, but as the last priest left, he keeps giving the sacraments while a determined police lieutenant hunts him.",
+ "whyNow": "It is a great novel about grace in a weak and sinful man. A club can talk about faith and failure.",
+ "setting": {
+  "place": "Tabasco, Mexico",
+  "time": "The 1930s; published 1940"
+ },
+ "themes": [
+  "Faith",
+  "Grace",
+  "Sin",
+  "Courage",
+  "Persecution"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for older readers.",
+  "notes": [
+   "Executions, drinking and violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of the priest?",
+    "Is he a saint?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the priest stay?",
+    "What does the lieutenant believe?",
+    "How does grace work in the book?",
+    "What does the ending mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does God work through weak people?",
+    "How do you talk with kids about failure?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about a modern persecuted Christian."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Power and the Glory (editions)",
+   "url": "https://openlibrary.org/works/OL106084W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Power and the Glory (facts)",
+   "url": "https://www.wikidata.org/wiki/Q431524",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The power and the glory /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uiug.30112000561248",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

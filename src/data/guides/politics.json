@@ -1,0 +1,81 @@
+{
+ "slug": "politics",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Aristotle's Politics studies the city-state, calling man a 'political animal' who lives best in a community. He compares kinds of constitutions, monarchy, aristocracy and polity and their corruptions, discusses citizenship, education and the best regime, and defends slavery, which a club should examine critically.",
+ "whyNow": "It is a founding work of political science. A club can talk about what makes a good community.",
+ "setting": {
+  "place": "Athens and the Greek city-states",
+  "time": "The 300s BC"
+ },
+ "themes": [
+  "Politics",
+  "Citizenship",
+  "Constitutions",
+  "Virtue",
+  "Community"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Read Books 1 and 3 together.",
+  "notes": [
+   "Aristotle defends slavery and the inferiority of women."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What does it mean to be a political animal?",
+    "What do you make of his defense of slavery?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What makes a good citizen?",
+    "What are the six kinds of constitution?",
+    "Why does Aristotle favor the middle class?",
+    "What is the purpose of the city?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What makes a good community?",
+    "How do you teach kids citizenship?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare Aristotle's constitutions with our government."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Politics (editions)",
+   "url": "https://openlibrary.org/works/OL41438445W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Politics, books III-V ; On interpretation, chapters 1-10 /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000492926",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
