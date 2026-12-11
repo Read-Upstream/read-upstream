@@ -1,0 +1,82 @@
+{
+ "slug": "freewater",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Amina Luqman-Dawson's novel follows twelve-year-old Homer, who escapes from a Virginia plantation with his little sister Ada and finds Freewater, a hidden community of formerly enslaved people and their children living free in the swamp. When danger threatens, Homer must find the courage to go back for his mother.",
+ "whyNow": "It is a Newbery winner about freedom, community and courage.",
+ "setting": {
+  "place": "A Virginia plantation and the Great Dismal Swamp",
+  "time": "The 1800s; published 2022"
+ },
+ "themes": [
+  "Freedom",
+  "Community",
+  "Courage",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Read it with your child.",
+  "notes": [
+   "Slavery and danger."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Freewater mean to Homer?",
+    "Was it worth the risk?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do they escape?",
+    "How does Freewater survive?",
+    "Who are the community's leaders?",
+    "How does Homer find courage?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What makes a community strong?",
+    "How do you teach kids about slavery?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about the real maroon communities of the Great Dismal Swamp."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Freewater (editions)",
+   "url": "https://openlibrary.org/works/OL25461255W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Freewater (facts)",
+   "url": "https://www.wikidata.org/wiki/Q118907950",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 2023"
+ ]
+}

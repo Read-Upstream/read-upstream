@@ -1,0 +1,39 @@
+{
+ "summary": "Claudius Ptolemy's Geography, written in Alexandria around 150 AD, gathered everything the Greeks and Romans knew about the shape of the known world. It explains how to draw maps with latitude and longitude and lists coordinates for some eight thousand places.",
+ "whyNow": "It is a primary source for the history of mapmaking.",
+ "setting": [
+  "Alexandria, Egypt",
+  "Around 150 AD"
+ ],
+ "themes": [
+  "Geography",
+  "Science",
+  "Knowledge",
+  "Exploration"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Look at reconstructed maps together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "open": [
+  "What did Ptolemy get wrong?",
+  "How did his maps shape exploration?"
+ ],
+ "big": [
+  "How does he use latitude and longitude?",
+  "How did he project a globe onto a flat map?",
+  "Why did Columbus misjudge distances?",
+  "Why was it rediscovered in the Renaissance?"
+ ],
+ "home": [
+  "How do you find your way today?",
+  "What maps did you love as a child?"
+ ],
+ "last": [
+  "Draw a map of your neighborhood with a grid."
+ ]
+}

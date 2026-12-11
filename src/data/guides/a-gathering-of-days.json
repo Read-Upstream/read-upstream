@@ -1,0 +1,88 @@
+{
+ "slug": "a-gathering-of-days",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Joan W. Blos's novel is the journal of Catherine Hall, a thirteen-year-old on a New Hampshire farm in 1830 and 1831. She keeps house for her widowed father, secretly helps a runaway slave, faces a new stepmother and grieves her best friend.",
+ "whyNow": "It is a quiet Newbery winner about growing up in early New England.",
+ "setting": {
+  "place": "A New Hampshire farm",
+  "time": "1830 to 1832; published 1979"
+ },
+ "themes": [
+  "Growing up",
+  "Grief",
+  "Family",
+  "Freedom"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it with your child.",
+  "notes": [
+   "A friend's death and slavery."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Should Catherine have helped the runaway?",
+    "How did she feel about her stepmother?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Catherine keep a journal?",
+    "What happens to Cassie?",
+    "How does she change?",
+    "What is life like in 1830?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Did you keep a journal?",
+    "How do you help kids through change?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Keep a journal for a week."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Gathering of Days (editions)",
+   "url": "https://openlibrary.org/works/OL1869479W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Gathering of Days (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4656936",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A gathering of days : a New England girl's journal, 1830-32 : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005746436",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1980"
+ ]
+}

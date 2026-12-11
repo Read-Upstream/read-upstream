@@ -1,0 +1,79 @@
+{
+ "slug": "the-gate-of-heavenly-peace",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jonathan D. Spence's history tells the story of China's revolution from 1895 to 1980 through the lives of writers and thinkers, including Kang Youwei, Lu Xun and Ding Ling, who struggled with how to modernize China and paid dearly for their ideas.",
+ "whyNow": "It is a moving history of modern China's intellectuals.",
+ "setting": {
+  "place": "China",
+  "time": "1895 to 1980; published 1981"
+ },
+ "themes": [
+  "Revolution",
+  "Ideas",
+  "China",
+  "Freedom"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Political violence and persecution."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which thinker moved you?",
+    "Why were ideas so dangerous?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did Kang Youwei want?",
+    "How did Lu Xun change Chinese writing?",
+    "What happened to Ding Ling?",
+    "What does the title mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do ideas change countries?",
+    "What would you risk for your beliefs?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read 'A Madman's Diary.'"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Gate of Heavenly Peace (editions)",
+   "url": "https://openlibrary.org/works/OL1842802W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Gate of Heavenly Peace (facts)",
+   "url": "https://www.wikidata.org/wiki/Q138507817",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

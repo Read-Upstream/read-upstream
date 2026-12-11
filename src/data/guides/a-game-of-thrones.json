@@ -1,0 +1,85 @@
+{
+ "slug": "a-game-of-thrones",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "George R.R. Martin's first Song of Ice and Fire novel follows the noble Stark family of Winterfell as Lord Eddard Stark becomes the king's Hand in the treacherous capital, while exiled princess Daenerys Targaryen rises across the sea and an ancient threat stirs beyond the Wall.",
+ "whyNow": "It is a sprawling, gripping fantasy about power and its cost.",
+ "setting": {
+  "place": "Westeros and Essos",
+  "time": "Published 1996"
+ },
+ "themes": [
+  "Power",
+  "Honor",
+  "Family",
+  "Betrayal"
+ ],
+ "kids": {
+  "ages": "Not for kids",
+  "short": "Adults",
+  "mode": "Adults only.",
+  "notes": [
+   "Graphic violence, sexual violence and incest."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Ned too honorable?",
+    "Whom did you root for?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Ned go south?",
+    "What happened to Bran?",
+    "How does Daenerys change?",
+    "What is coming beyond the Wall?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Can honesty survive in politics?",
+    "Why do people love dark fantasy?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw your family's 'house' sigil."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Game of Thrones (editions)",
+   "url": "https://openlibrary.org/works/OL257943W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Game of Thrones (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1751870",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A game of thrones /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015050507618",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
