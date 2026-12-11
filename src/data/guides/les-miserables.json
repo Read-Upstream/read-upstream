@@ -1,0 +1,87 @@
+{
+ "slug": "les-miserables",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Victor Hugo's epic follows Jean Valjean, a convict released after nineteen years for stealing bread, whom a bishop's mercy turns toward goodness. Pursued for decades by the relentless police inspector Javert, he raises the orphan Cosette, and the story builds to the street barricades of the Paris uprising of 1832.",
+ "whyNow": "It is one of the great novels about mercy, justice and redemption. A club can talk about law, grace and how to be good in a harsh world.",
+ "setting": {
+  "place": "France, especially Paris",
+  "time": "1815 to 1833; published 1862"
+ },
+ "themes": [
+  "Mercy and justice",
+  "Redemption",
+  "Poverty",
+  "Love",
+  "Revolution"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "A great family read in an abridged edition; adults should try the full book.",
+  "notes": [
+   "Poverty, prostitution and death.",
+   "Battle violence at the barricades."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Had you seen the musical? How did the book compare?",
+    "Which character moved you most?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the bishop's mercy change Valjean?",
+    "Is Javert evil or just rigid?",
+    "What does Hugo say about poverty?",
+    "Why does Javert make his final choice?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has someone's mercy changed you?",
+    "How do you teach kids the difference between law and justice?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What does it mean to be a good person here?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Les Miserables (editions)",
+   "url": "https://openlibrary.org/works/OL1063588W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Les Miserables (facts)",
+   "url": "https://www.wikidata.org/wiki/Q180736",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Les Misérables, ebook #135",
+   "url": "https://www.gutenberg.org/ebooks/135",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

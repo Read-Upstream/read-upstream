@@ -1,0 +1,75 @@
+{
+ "slug": "march-book-one",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "The first volume of a graphic memoir by Congressman John Lewis with Andrew Aydin and the artist Nate Powell tells of Lewis's childhood on an Alabama farm, his awakening to the civil rights movement, and his role in the Nashville lunch-counter sit-ins of 1960, framed by Barack Obama's inauguration in 2009.",
+ "whyNow": "It is a powerful way for teens to learn the civil rights movement from one of its leaders. Families can read it together.",
+ "setting": {
+  "place": "Troy, Alabama, Nashville and Washington, D.C.",
+  "time": "The 1940s to 1960, framed by 2009; published 2013"
+ },
+ "themes": [
+  "Nonviolence",
+  "Courage",
+  "Civil rights",
+  "Faith",
+  "Justice"
+ ],
+ "kids": {
+  "ages": "Alone from 12",
+  "short": "12 and up",
+  "mode": "A great graphic memoir for a parent and teen.",
+  "notes": [
+   "Racist violence and slurs."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did the drawings help you feel the history?",
+    "What surprised you about the sit-ins?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Lewis choose nonviolence?",
+    "How did the students train for the sit-ins?",
+    "Why frame the book with Obama's inauguration?",
+    "What did Lewis risk?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you sit in for?",
+    "How do you teach kids courage?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What does 'good trouble' mean?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "March: Book One (editions)",
+   "url": "https://openlibrary.org/works/OL18143575W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

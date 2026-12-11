@@ -1,0 +1,86 @@
+{
+ "slug": "the-moviegoer",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Walker Percy's novel follows Binx Bolling, a stockbroker in New Orleans who lives quietly in the suburbs, chases his secretaries and finds real life only at the movies. In the week before Mardi Gras, approaching his thirtieth birthday, he sets out on a 'search' for meaning and grows close to his troubled cousin Kate.",
+ "whyNow": "It is a short, wry novel about the modern search for meaning. A club can talk about faith, despair and how we fill our days.",
+ "setting": {
+  "place": "New Orleans and Chicago",
+  "time": "A week before Mardi Gras, about 1960; published 1961"
+ },
+ "themes": [
+  "The search for meaning",
+  "Despair",
+  "Faith",
+  "Family",
+  "Modern life"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "Drug use and a suicide attempt."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you make of Binx?",
+    "Did the book's humor work for you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is Binx's 'search'?",
+    "Why does he love the movies?",
+    "What does Kate need from him?",
+    "What does the ending mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What distracts you from life's big questions?",
+    "How do you help kids find meaning?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Has Binx found what he was looking for?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Moviegoer (editions)",
+   "url": "https://openlibrary.org/works/OL38282W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Moviegoer (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7752560",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The moviegoer /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000667934",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

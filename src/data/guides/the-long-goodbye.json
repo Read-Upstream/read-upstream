@@ -1,0 +1,87 @@
+{
+ "slug": "the-long-goodbye",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Raymond Chandler's detective novel follows Philip Marlowe, a Los Angeles private eye, who befriends Terry Lennox, a charming, drunken war veteran. When Terry's wealthy wife is murdered and Terry flees to Mexico, Marlowe refuses to believe the worst, while he takes on a case involving a blocked novelist and his wife.",
+ "whyNow": "It is Chandler's richest novel, about friendship and loyalty in a corrupt city. A club can talk about honor and the hard-boiled hero.",
+ "setting": {
+  "place": "Los Angeles and the Southern California suburbs",
+  "time": "The early 1950s; published 1953"
+ },
+ "themes": [
+  "Loyalty",
+  "Friendship",
+  "Corruption",
+  "Honor",
+  "Alcoholism"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult crime novel.",
+  "notes": [
+   "Murder and violence.",
+   "Heavy drinking."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Marlowe?",
+    "Did you guess the twist?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Marlowe loyal to Terry?",
+    "What does the book say about wealth?",
+    "How does Chandler write about drinking?",
+    "What does the title mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has loyalty to a friend cost you?",
+    "How do you teach kids about honor?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is Marlowe a good man?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Long Goodbye (editions)",
+   "url": "https://openlibrary.org/works/OL15400581W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Long Goodbye (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2464542",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The long goodbye.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=iau.31858019993058",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

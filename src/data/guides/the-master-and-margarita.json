@@ -1,0 +1,87 @@
+{
+ "slug": "the-master-and-margarita",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mikhail Bulgakov's novel brings the Devil, as the mysterious foreign professor Woland, with his retinue including a huge talking black cat, to 1930s Moscow, where they expose the greed and cowardice of the Soviet elite. Interwoven are the story of the Master, a persecuted writer, and his lover Margarita, and his novel about Pontius Pilate.",
+ "whyNow": "It is a wild, funny and profound satire that was suppressed for decades. A club can talk about courage, art, faith and tyranny.",
+ "setting": {
+  "place": "Moscow and ancient Jerusalem",
+  "time": "The 1930s and about AD 30; written 1928 to 1940, published 1967"
+ },
+ "themes": [
+  "Good and evil",
+  "Courage and cowardice",
+  "Art and censorship",
+  "Love",
+  "Faith"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "Violent and grotesque scenes.",
+   "Nudity at Satan's ball."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which scene with Woland's gang did you enjoy most?",
+    "How did you read the Pilate chapters?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Bulgakov make the Devil a force for justice?",
+    "What does Pilate's cowardice have to do with Moscow?",
+    "What does Margarita risk for love?",
+    "What does 'manuscripts don't burn' mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you been a coward, or brave?",
+    "How do you talk with kids about censorship?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Who is the hero of this book?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Master and Margarita (editions)",
+   "url": "https://openlibrary.org/works/OL676009W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Master and Margarita (facts)",
+   "url": "https://www.wikidata.org/wiki/Q188538",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The master and Margarita /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015070043271",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

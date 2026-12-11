@@ -1,0 +1,87 @@
+{
+ "slug": "memoirs-of-a-geisha",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Arthur Golden's novel is the fictional memoir of Chiyo, a fishing-village girl sold as a child in the 1920s to a geisha house in Kyoto. Renamed Sayuri, she endures cruelty from a jealous rival, trains in the arts of the geisha, and rises to fame while longing for a man she met as a child.",
+ "whyNow": "It was a huge bestseller that opened a hidden world. A club can talk about its portrait of women's choices and the debate over its accuracy.",
+ "setting": {
+  "place": "Gion, Kyoto, Japan",
+  "time": "The late 1920s to the 1940s; published 1997"
+ },
+ "themes": [
+  "Survival",
+  "Women's choices",
+  "Love",
+  "Beauty and power",
+  "Japan"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "The sale of a young girl's virginity.",
+   "Sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about the world of the geisha?",
+    "Did you root for Sayuri?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How much choice does Sayuri have?",
+    "Why is Hatsumomo so cruel?",
+    "Is the ending happy?",
+    "Why did the real geisha Golden interviewed object to the book?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What choices did women in your family not have?",
+    "How do you teach kids about other cultures?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What is the cost of Sayuri's success?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Memoirs of a Geisha (editions)",
+   "url": "https://openlibrary.org/works/OL1856675W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Memoirs of a Geisha (facts)",
+   "url": "https://www.wikidata.org/wiki/Q829130",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Memoirs of a geisha : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046375104",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

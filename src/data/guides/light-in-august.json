@@ -1,0 +1,87 @@
+{
+ "slug": "light-in-august",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "William Faulkner's novel weaves together Lena Grove, a pregnant young woman walking from Alabama to Mississippi in search of the father of her child, and Joe Christmas, a drifter tormented by not knowing whether he has Black ancestry, whose story moves toward murder and a lynching in the town of Jefferson.",
+ "whyNow": "It is one of Faulkner's most readable novels, about race, identity and violence in the South. A club can talk about how a community makes and destroys people.",
+ "setting": {
+  "place": "Jefferson, Mississippi",
+  "time": "The early 1930s; published 1932"
+ },
+ "themes": [
+  "Race and identity",
+  "Violence",
+  "Community",
+  "Religion",
+  "Hope"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "A murder and a lynching with mutilation.",
+   "Racist language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which thread did you prefer, Lena's or Joe's?",
+    "How did you manage Faulkner's style?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Joe Christmas so tormented?",
+    "What does Lena bring to the story?",
+    "How does Jefferson treat outsiders?",
+    "What does the title mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does a community shape who we become?",
+    "How do you talk with kids about race and violence?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is there hope at the end?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Light in August (editions)",
+   "url": "https://openlibrary.org/works/OL82931W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Light in August (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1823273",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Light in August /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015047734325",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

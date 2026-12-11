@@ -1,0 +1,86 @@
+{
+ "slug": "meditations",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Marcus Aurelius, Roman emperor from AD 161 to 180, kept private notes to himself during his military campaigns. Never meant for publication, they remind him to accept what he can't control, do his duty, treat others justly, and remember that life is short, the core of Stoic philosophy.",
+ "whyNow": "It is one of the most practical books of wisdom ever written, read by leaders for two thousand years. A club can try its advice on their own lives.",
+ "setting": {
+  "place": "The Roman frontier on the Danube",
+  "time": "About AD 170 to 180"
+ },
+ "themes": [
+  "Stoicism",
+  "Duty",
+  "Self-control",
+  "Mortality",
+  "Justice"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Great for a parent and teen to read a few lines a day.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which passage would you write on your mirror?",
+    "What surprised you about an emperor's private thoughts?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Marcus mean by focusing on what's in our control?",
+    "How does he handle difficult people?",
+    "Why does he think about death so much?",
+    "Is Stoicism too cold?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What's in your control this week, and what isn't?",
+    "How do you teach kids to handle frustration?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would Marcus write about your day?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Meditations (editions)",
+   "url": "https://openlibrary.org/works/OL1317211W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Meditations (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1152283",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Meditations, ebook #2680",
+   "url": "https://www.gutenberg.org/ebooks/2680",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
