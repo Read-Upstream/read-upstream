@@ -1,0 +1,86 @@
+{
+ "slug": "of-mice-and-men",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Steinbeck's short novel follows George Milton and Lennie Small, two migrant ranch workers in California during the Great Depression. Lennie is huge and strong but has an intellectual disability, and George looks after him. They dream of owning a small farm, until Lennie accidentally kills the boss's son's wife.",
+ "whyNow": "It is a short, devastating story about friendship, dreams and loneliness. A club can talk about George's final choice.",
+ "setting": {
+  "place": "A ranch near Soledad, California",
+  "time": "The 1930s; published 1937"
+ },
+ "themes": [
+  "Friendship",
+  "Dreams",
+  "Loneliness",
+  "Disability",
+  "Mercy"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read it together; it is short and very sad.",
+  "notes": [
+   "A killing, a dog's death, racist language and violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of George's choice?",
+    "Who was the loneliest character?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does George stay with Lennie?",
+    "What does the dream farm mean?",
+    "Why is Crooks so alone?",
+    "Was George right?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who looks out for you?",
+    "How do you talk with kids about hard endings?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the Robert Burns poem the title comes from."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Of Mice and Men (editions)",
+   "url": "https://openlibrary.org/works/OL17829994W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Of Mice and Men (facts)",
+   "url": "https://www.wikidata.org/wiki/Q457977",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Of mice and men.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002260167",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

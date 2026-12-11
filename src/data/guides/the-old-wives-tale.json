@@ -1,0 +1,85 @@
+{
+ "slug": "the-old-wives-tale",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Arnold Bennett's novel follows two sisters, Constance and Sophia Baines, daughters of a draper in a pottery town in the English Midlands. Constance stays and marries the shop assistant, while Sophia runs off with a salesman to Paris, where she survives the siege of 1870. In old age, the sisters meet again.",
+ "whyNow": "It is a quiet, moving novel about ordinary lives and time.",
+ "setting": {
+  "place": "Bursley in the Potteries and Paris",
+  "time": "The 1860s to 1900s; published 1908"
+ },
+ "themes": [
+  "Sisters",
+  "Time",
+  "Aging",
+  "Ordinary life"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Abandonment and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which sister's life did you prefer?",
+    "What did the ending make you feel?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do the sisters' choices differ?",
+    "How does Paris change Sophia?",
+    "How does time pass in the book?",
+    "What does Bennett say about ordinary life?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which sibling stayed and which left in your family?",
+    "How do you see your own aging?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write to a sibling."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Old Wives’ Tale (editions)",
+   "url": "https://openlibrary.org/works/OL109236W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Old Wives’ Tale (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7754941",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Old Wives' Tale, ebook #5247",
+   "url": "https://www.gutenberg.org/ebooks/5247",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

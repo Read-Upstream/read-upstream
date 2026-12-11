@@ -1,0 +1,74 @@
+{
+ "slug": "old-ironsides",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Oliver Wendell Holmes Sr. wrote this poem in 1830 when he read that the Navy planned to scrap the USS Constitution, the famous frigate of the War of 1812. The poem, which begins 'Ay, tear her tattered ensign down!', stirred such public feeling that the ship was saved.",
+ "whyNow": "It is a short poem that changed history. A family can visit the ship, still afloat in Boston.",
+ "setting": {
+  "place": "Boston and the USS Constitution",
+  "time": "Published 1830"
+ },
+ "themes": [
+  "Patriotism",
+  "History",
+  "Protest",
+  "Poetry"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 7",
+  "short": "7 and up",
+  "mode": "Read it aloud and look up the ship.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did Holmes write the poem?",
+    "How did it save the ship?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did the Constitution do in the War of 1812?",
+    "What does Holmes say should happen instead?",
+    "How can a poem change things?",
+    "What should we preserve from the past?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you write a poem to save?",
+    "How do you teach kids about history?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up the USS Constitution."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Old Ironsides (editions)",
+   "url": "https://openlibrary.org/works/OL1108974W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

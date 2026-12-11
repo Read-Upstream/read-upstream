@@ -1,0 +1,85 @@
+{
+ "slug": "on-growth-and-form",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "D'Arcy Wentworth Thompson, a Scottish biologist and classicist, argues that the shapes of living things, from shells and horns to cells, bones and honeycombs, can be explained by physics and mathematics. He shows that forces like surface tension and growth rates shape life.",
+ "whyNow": "It is a beautiful, classic book linking biology and mathematics. A club can look at nature's patterns together.",
+ "setting": {
+  "place": "Scotland",
+  "time": "Published 1917; revised 1942"
+ },
+ "themes": [
+  "Nature",
+  "Mathematics",
+  "Form",
+  "Biology"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults; the abridged edition is easier.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which shape in nature amazed you?",
+    "Did the math help you see?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why are cells round?",
+    "How do spirals form in shells?",
+    "What is the theory of transformations?",
+    "How does this relate to Darwin?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What pattern in nature do you love?",
+    "How do you teach kids to see math in nature?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Collect shells or pine cones and look for spirals."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "On Growth and Form (editions)",
+   "url": "https://openlibrary.org/works/OL1549602W",
+   "by": "Open Library"
+  },
+  {
+   "label": "On Growth and Form (facts)",
+   "url": "https://www.wikidata.org/wiki/Q19902738",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "On Growth and Form, ebook #55264",
+   "url": "https://www.gutenberg.org/ebooks/55264",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

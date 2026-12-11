@@ -1,0 +1,88 @@
+{
+ "slug": "onion-john",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Joseph Krumgold's novel follows Andy Rusch, a twelve-year-old boy in a small New Jersey town, who becomes friends with Onion John, an immigrant who lives in a stone hut and believes in old-world magic. When Andy's father and the town try to give John a modern house, things go wrong.",
+ "whyNow": "It is a thoughtful story about friendship, fathers and sons, and respecting difference.",
+ "setting": {
+  "place": "Serenity, New Jersey",
+  "time": "The 1950s; published 1959"
+ },
+ "themes": [
+  "Friendship",
+  "Fathers and sons",
+  "Difference",
+  "Community"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it alongside your child.",
+  "notes": [
+   "A house fire."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Onion John?",
+    "Was the town right to build him a house?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Andy love Onion John?",
+    "Why does Andy's father want a different life for him?",
+    "What goes wrong with the house?",
+    "What does Andy learn?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you respect people who live differently?",
+    "What did you want that your parents didn't?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about an old-world custom in your family."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Onion John (editions)",
+   "url": "https://openlibrary.org/works/OL184430W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Onion John (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7093918",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Onion John.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000442706",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1960"
+ ]
+}

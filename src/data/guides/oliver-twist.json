@@ -1,0 +1,86 @@
+{
+ "slug": "oliver-twist",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Charles Dickens's novel follows Oliver Twist, an orphan born in a workhouse, who famously asks for more gruel. He escapes to London, where he falls in with Fagin's gang of child pickpockets, the Artful Dodger and the brutal Bill Sikes, until kind people help him find who he is.",
+ "whyNow": "It is a classic about poverty, cruelty and goodness. A family can also talk about its antisemitic portrayal of Fagin.",
+ "setting": {
+  "place": "A workhouse and London",
+  "time": "The 1830s; published 1837 to 1839"
+ },
+ "themes": [
+  "Poverty",
+  "Goodness",
+  "Crime",
+  "Justice",
+  "Childhood"
+ ],
+ "kids": {
+  "ages": "Alone from 12; aloud from 10",
+  "short": "10 and up",
+  "mode": "Read a children's version aloud, or watch Oliver!",
+  "notes": [
+   "Murder, child abuse and an antisemitic portrayal of Fagin."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you feel for Oliver?",
+    "Who was the worst villain?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Oliver ask for more?",
+    "How does Fagin trap children?",
+    "Why does Nancy help Oliver?",
+    "How does Dickens criticize the workhouse?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How should we care for poor children?",
+    "How do you read old books with prejudice?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up what workhouses were like."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Oliver Twist (editions)",
+   "url": "https://openlibrary.org/works/OL210220W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Oliver Twist (facts)",
+   "url": "https://www.wikidata.org/wiki/Q164974",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Oliver Twist, ebook #56586",
+   "url": "https://www.gutenberg.org/ebooks/56586",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

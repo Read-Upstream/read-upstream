@@ -1,0 +1,68 @@
+{
+ "slug": "the-oldest-student-how-mary-walker-learned-to-read",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Rita Lorraine Hubbard's picture book, illustrated by Oge Mora, tells the true story of Mary Walker, born into slavery in Alabama in 1848. Freed at fifteen, she worked hard all her life, and at 116, she finally learned to read, becoming known as the nation's oldest student.",
+ "whyNow": "It is an inspiring true story about persistence and the joy of reading.",
+ "setting": {
+  "place": "Alabama and Chattanooga, Tennessee",
+  "time": "1848 to 1969; published 2020"
+ },
+ "themes": [
+  "Learning",
+  "Persistence",
+  "Freedom",
+  "Reading"
+ ],
+ "kids": {
+  "ages": "Aloud from 5",
+  "short": "5 and up",
+  "mode": "Read it and talk about what you want to learn.",
+  "notes": [
+   "Slavery and family deaths."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about Mary Walker?",
+    "What do you want to learn?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why couldn't Mary learn to read earlier?",
+    "What kept her going?",
+    "How did she learn at 116?",
+    "What did reading give her?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What is it never too late to learn?",
+    "How do you encourage a love of reading?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Help someone learn something new."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

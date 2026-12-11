@@ -1,0 +1,74 @@
+{
+ "slug": "ohana-means-family",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ilima Loomis's picture book, illustrated by Kenard Pak, follows the making of poi from taro for a family luau in Hawaii. In a cumulative rhyme, it shows the land, the rain, the farmers and the family who come together for the celebration.",
+ "whyNow": "It is a warm picture book about Hawaiian culture, land and family.",
+ "setting": {
+  "place": "Hawaii",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Family",
+  "Land",
+  "Culture",
+  "Celebration"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Learn about taro and poi together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is poi?",
+    "What would you bring to a luau?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How is taro grown?",
+    "Who helps make the poi?",
+    "What does ohana mean?",
+    "How does the land connect the family?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What foods bring your family together?",
+    "How do you teach kids about their heritage?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Cook a family recipe together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Ohana Means Family (editions)",
+   "url": "https://openlibrary.org/works/OL20644620W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "slug": "on-becoming-a-person",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Carl Rogers, the founder of person-centered therapy, gathers essays on what he learned from decades of counseling. He describes how people grow when they feel deeply accepted, understood and listened to, and how they become more open, trusting and fully themselves.",
+ "whyNow": "It is a classic of psychology about growth and good relationships.",
+ "setting": {
+  "place": "America",
+  "time": "Published 1961"
+ },
+ "themes": [
+  "Growth",
+  "Empathy",
+  "Listening",
+  "Acceptance"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "For parents and older teens.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Rogers teach you about listening?",
+    "Do you agree that acceptance helps people change?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are the conditions for growth?",
+    "What does it mean to be fully functioning?",
+    "How do teachers and parents use these ideas?",
+    "What are the limits?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you show your kids acceptance?",
+    "Who listened to you well?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Listen to a family member for ten minutes without advice."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "On Becoming a Person (editions)",
+   "url": "https://openlibrary.org/works/OL2354102W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "On becoming a person ; a therapist's view of psychotherapy.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000882731",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

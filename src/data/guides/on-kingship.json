@@ -1,0 +1,80 @@
+{
+ "slug": "on-kingship",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Thomas Aquinas wrote this short treatise for the King of Cyprus. He argues that monarchy is the best form of government when the king rules for the common good, warns of the dangers of tyranny, and explains that a king should lead his people toward virtue and their final end in God.",
+ "whyNow": "It is a classic of medieval political thought. A club can talk about leadership and the common good.",
+ "setting": {
+  "place": "Medieval Europe",
+  "time": "Written around 1267"
+ },
+ "themes": [
+  "Leadership",
+  "Common good",
+  "Tyranny",
+  "Virtue",
+  "Faith"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Read it with an older teen interested in politics.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What makes a good ruler?",
+    "Did Aquinas persuade you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Aquinas favor monarchy?",
+    "What is tyranny?",
+    "What is the common good?",
+    "What is a ruler's reward?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What makes a good leader in a family?",
+    "How do you teach kids about the common good?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare Aquinas's ideal king with a modern leader."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "On Kingship (editions)",
+   "url": "https://openlibrary.org/works/OL546879W",
+   "by": "Open Library"
+  },
+  {
+   "label": "On Kingship (facts)",
+   "url": "https://www.wikidata.org/wiki/Q331046",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "on-the-genealogy-of-morals",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Friedrich Nietzsche's three essays trace where our ideas of good and evil come from. He argues that 'slave morality', which praises meekness and pity, grew out of resentment of the strong, and he examines guilt, bad conscience and the ascetic ideal.",
+ "whyNow": "It is a provocative, influential attack on traditional morality. A club can argue with it.",
+ "setting": {
+  "place": "Europe",
+  "time": "Published 1887"
+ },
+ "themes": [
+  "Morality",
+  "Power",
+  "Guilt",
+  "Religion"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Harsh attacks on Christianity; some antisemitic interpretations have been drawn from it."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did Nietzsche persuade you?",
+    "What would you say back to him?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the difference between master and slave morality?",
+    "What is ressentiment?",
+    "Where does guilt come from?",
+    "What is the ascetic ideal?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where do your morals come from?",
+    "How do you teach kids why kindness matters?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a reply to Nietzsche."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "On the Genealogy of Morals (editions)",
+   "url": "https://openlibrary.org/works/OL98083W",
+   "by": "Open Library"
+  },
+  {
+   "label": "On the Genealogy of Morals (facts)",
+   "url": "https://www.wikidata.org/wiki/Q230302",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "On the genealogy of morals.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076005295923",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
