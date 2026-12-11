@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
 import type { Dashboard, Upcoming } from "@/lib/dashboard";
 import { formatDate } from "@/lib/dates";
@@ -17,7 +18,8 @@ const plural = (n: number, word: string, many = `${word}s`) => `${n} ${n === 1 ?
  * the Meetings table, members, picking and growth. My Account's Organizer tab shows every club you organize, one
  * after another (Jordan, 11 Dec); /c/[slug]/dashboard still shows it on its own for organizer links that use a key.
  * `idp` keeps heading ids unique when several clubs share a page. `next={false}` leaves out the Next
- * meeting card where the page already shows that meeting.
+ * meeting card where the page already shows that meeting. `preview` draws every link as plain text, for the
+ * invented sample club on /bring, whose meetings have no pages.
  */
 export function ClubDashboard({
   d,
@@ -27,6 +29,7 @@ export function ClubDashboard({
   inviteCode,
   idp = "",
   next = true,
+  preview = false,
 }: {
   d: Dashboard;
   slug: string;
@@ -35,11 +38,12 @@ export function ClubDashboard({
   inviteCode: string;
   idp?: string;
   next?: boolean;
+  preview?: boolean;
 }) {
   const started = d.booksRead > 0 || d.attendance.marked > 0;
   return (
     <>
-    {next && <NextUp d={d} slug={slug} organize={organize} idp={idp} />}
+    {next && <NextUp d={d} slug={slug} organize={organize} idp={idp} preview={preview} />}
 
     {d.starter ? (
       <>
@@ -51,11 +55,11 @@ export function ClubDashboard({
           organize={organize}
           clubName={clubName}
           inviteUrl={`${SITE.url}/c/${slug}/join?i=${encodeURIComponent(inviteCode)}`}
-          history={<MeetingHistory d={d} slug={slug} idp={idp} />}
+          history={<MeetingHistory d={d} slug={slug} idp={idp} preview={preview} />}
         />
         {d.picking.open > 0 && (
           <div className="mt-6 max-w-xl">
-            <Picking d={d} organize={organize} idp={idp} />
+            <Picking d={d} organize={organize} idp={idp} preview={preview} />
           </div>
         )}
       </>
@@ -89,20 +93,20 @@ export function ClubDashboard({
 
         <Attendance d={d} idp={idp} />
 
-        <div className="mt-6 grid gap-4 md:grid-cols-2">
+        <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
           <Reading d={d} idp={idp} />
-          <Landed d={d} slug={slug} idp={idp} />
+          <Landed d={d} slug={slug} idp={idp} preview={preview} />
         </div>
 
-        <MeetingHistory d={d} slug={slug} idp={idp} />
+        <MeetingHistory d={d} slug={slug} idp={idp} preview={preview} />
       </>
     ) : null}
 
     {!d.starter && (
-    <div className="mt-6 grid gap-4 md:grid-cols-2">
+    <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
       <Members d={d} idp={idp} />
       <div className="space-y-4">
-        <Picking d={d} organize={organize} idp={idp} />
+        <Picking d={d} organize={organize} idp={idp} preview={preview} />
         <Growth d={d} idp={idp} />
       </div>
     </div>
@@ -116,7 +120,7 @@ export function ClubDashboard({
  * rating and the questions. Was "Your first meetings", the first three only; this one keeps working at meeting
  * 100 (Jordan, 11 Dec). The header row stays put while the rows scroll.
  */
-function MeetingHistory({ d, slug, idp }: { d: Dashboard; slug: string; idp: string }) {
+function MeetingHistory({ d, slug, idp, preview }: { d: Dashboard; slug: string; idp: string; preview: boolean }) {
   if (!d.history.length) return null;
   return (
     <section aria-labelledby={`history${idp}`} className="card mt-6 p-5">
@@ -139,10 +143,10 @@ function MeetingHistory({ d, slug, idp }: { d: Dashboard; slug: string; idp: str
             {d.history.map((m) => (
               <tr key={m.number}>
                 <td className="py-2 pr-3">
-                  <Link href={`/c/${slug}/m/${m.number}`} className="no-underline hover:underline">
+                  <L preview={preview} href={`/c/${slug}/m/${m.number}`} className="no-underline hover:underline">
                     <span className="block">{m.title ?? `Meeting ${m.number}`}</span>
                     <span className="block text-xs text-fg-muted">No. {m.number} · {formatDate(m.date, { weekday: false })}</span>
-                  </Link>
+                  </L>
                 </td>
                 <td className="px-2 py-2">{m.came ?? <span className="text-fg-muted">not marked</span>}</td>
                 <td className="px-2 py-2">{m.rated ? `${m.finished} of ${m.rated}` : "–"}</td>
@@ -171,20 +175,20 @@ function when(u: Upcoming) {
   return u.date ? formatDate(u.date) + (u.time ? `, ${u.time}` : "") : "Date not set";
 }
 
-function NextUp({ d, slug, organize, idp }: { d: Dashboard; slug: string; organize: string; idp: string }) {
+function NextUp({ d, slug, organize, idp, preview }: { d: Dashboard; slug: string; organize: string; idp: string; preview: boolean }) {
   const n = d.next;
   if (!n)
     return (
       <section className="card mt-6 p-5">
         <p className="serif text-subheading">No meeting on the calendar.</p>
         <p className="mt-1 text-fg-muted">
-          <Link href={organize} className="link">Add the next date</Link> so members can RSVP.
+          <L preview={preview} href={organize} className="link">Add the next date</L> so members can RSVP.
         </p>
       </section>
     );
   return (
     <section aria-labelledby={`next-up${idp}`} className="card mt-6 grid gap-6 p-5 md:grid-cols-[2fr_1.3fr_1fr]">
-      <Link href={`/c/${slug}/m/${n.number}`} className="flex gap-4 no-underline">
+      <L preview={preview} href={`/c/${slug}/m/${n.number}`} className="flex gap-4 no-underline">
         <Cover src={n.cover} title={n.title ?? "Book to be chosen"} author={n.author} className="w-16 shrink-0" />
         <span className="min-w-0">
           <span id={`next-up${idp}`} className="eyebrow block">Next meeting · {when(n)}</span>
@@ -194,7 +198,7 @@ function NextUp({ d, slug, organize, idp }: { d: Dashboard; slug: string; organi
           </span>
           {n.missing.length > 0 && <span className="mt-2 block text-sm font-semibold text-fg">Still needs {n.missing.join(", ")}</span>}
         </span>
-      </Link>
+      </L>
       <div>
         <p className="eyebrow">RSVPs</p>
         <RsvpSummary rsvp={n.rsvp} className="mt-2" />
@@ -205,16 +209,16 @@ function NextUp({ d, slug, organize, idp }: { d: Dashboard; slug: string; organi
           <ul className="mt-2 space-y-1 text-sm">
             {d.later.map((u) => (
               <li key={u.number}>
-                <Link href={`/c/${slug}/m/${u.number}`} className="no-underline hover:underline">
+                <L preview={preview} href={`/c/${slug}/m/${u.number}`} className="no-underline hover:underline">
                   {u.date ? formatDate(u.date, { weekday: false }) : "Date not set"} · {u.title ?? <span className="font-semibold">no book yet</span>}
-                </Link>
+                </L>
               </li>
             ))}
             {d.undatedLater > 0 && <li className="text-fg-muted">and {d.undatedLater} more</li>}
           </ul>
         ) : (
           <p className="mt-2 text-sm text-fg-muted">
-            Nothing yet. <Link href={organize} className="link">Plan ahead</Link>
+            Nothing yet. <L preview={preview} href={organize} className="link">Plan ahead</L>
           </p>
         )}
       </div>
@@ -262,14 +266,17 @@ function Attendance({ d, idp }: { d: Dashboard; idp: string }) {
         <span>{formatDate(first.date, { weekday: false })}</span>
         <span>{formatDate(last.date, { weekday: false })}</span>
       </div>
-      <table className="sr-only">
-        <caption>People who came to each meeting</caption>
-        <tbody>
-          {d.chart.map((x) => (
-            <tr key={x.number}><td>{x.date}</td><td>{x.title}</td><td>{x.count}</td></tr>
-          ))}
-        </tbody>
-      </table>
+      {/* A table ignores sr-only's 1px width and widens the page on a phone, so the box around it is what hides it. */}
+      <div className="sr-only">
+        <table>
+          <caption>People who came to each meeting</caption>
+          <tbody>
+            {d.chart.map((x) => (
+              <tr key={x.number}><td>{x.date}</td><td>{x.title}</td><td>{x.count}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
       {d.best && (
         <p className="mt-3 text-sm text-fg-muted">
           Best turnout: {d.best.count} for {d.best.title ?? "a meeting"} on {formatDate(d.best.date, { weekday: false })}.
@@ -333,7 +340,7 @@ function Reading({ d, idp }: { d: Dashboard; idp: string }) {
   );
 }
 
-function Landed({ d, slug, idp }: { d: Dashboard; slug: string; idp: string }) {
+function Landed({ d, slug, idp, preview }: { d: Dashboard; slug: string; idp: string; preview: boolean }) {
   return (
     <section aria-labelledby={`landed${idp}`} className="card p-5">
       <h2 id={`landed${idp}`} className="text-heading">How the books landed</h2>
@@ -343,7 +350,7 @@ function Landed({ d, slug, idp }: { d: Dashboard; slug: string; idp: string }) {
           <ul className="mt-1 divide-y divide-line">
             {d.topRated.map((b) => (
               <li key={b.number} className="flex items-center justify-between gap-3 py-2">
-                <Link href={`/c/${slug}/m/${b.number}`} className="min-w-0 truncate no-underline hover:underline">{b.title}</Link>
+                <L preview={preview} href={`/c/${slug}/m/${b.number}`} className="min-w-0 truncate no-underline hover:underline">{b.title}</L>
                 <span className="flex shrink-0 items-center gap-2 text-sm text-fg-muted">
                   {one(b.rating!)}
                   <Stars value={Math.round(b.rating! * 2) / 2} size={14} label={`${one(b.rating!)} out of 5`} />
@@ -361,7 +368,7 @@ function Landed({ d, slug, idp }: { d: Dashboard; slug: string; idp: string }) {
           <ul className="mt-1 divide-y divide-line">
             {d.leastFinished.map((b) => (
               <li key={b.number} className="flex items-center justify-between gap-3 py-2">
-                <Link href={`/c/${slug}/m/${b.number}`} className="min-w-0 truncate no-underline hover:underline">{b.title}</Link>
+                <L preview={preview} href={`/c/${slug}/m/${b.number}`} className="min-w-0 truncate no-underline hover:underline">{b.title}</L>
                 <span className="shrink-0 text-sm text-fg-muted">{pct(b.finishRate!)} finished</span>
               </li>
             ))}
@@ -421,7 +428,7 @@ function Members({ d, idp }: { d: Dashboard; idp: string }) {
 
 const PICKING = { organizer: "Organizer picks", vote: "Members vote", group: "Decided together at the meeting" } as const;
 
-function Picking({ d, organize, idp }: { d: Dashboard; organize: string; idp: string }) {
+function Picking({ d, organize, idp, preview }: { d: Dashboard; organize: string; idp: string; preview: boolean }) {
   const p = d.picking;
   return (
     <section aria-labelledby={`picking${idp}`} className="card p-5">
@@ -432,7 +439,7 @@ function Picking({ d, organize, idp }: { d: Dashboard; organize: string; idp: st
         {p.mode === "vote" && <Row k="Members who've voted" v={`${p.voters} of ${d.growth.total}`} />}
         {p.leading && <Row k="Leading" v={`${p.leading.title} · ${plural(p.leading.votes, "vote")}`} />}
       </dl>
-      <p className="mt-3 text-sm"><Link href={organize} className="link">See proposals</Link></p>
+      <p className="mt-3 text-sm"><L preview={preview} href={organize} className="link">See proposals</L></p>
     </section>
   );
 }
@@ -474,4 +481,10 @@ function Row({ k, v }: { k: string; v: string }) {
       <dd className="text-right">{v}</dd>
     </div>
   );
+}
+
+/** A link, or with `preview` (the sample club on /bring) the same text with nowhere to go. */
+function L({ preview, href, className, children }: { preview: boolean; href: string; className?: string; children: ReactNode }) {
+  if (preview) return <span className={className?.replace(/\b(link|hover:underline|no-underline)\b/g, "").trim() || undefined}>{children}</span>;
+  return <Link href={href} className={className}>{children}</Link>;
 }
