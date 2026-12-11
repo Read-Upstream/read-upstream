@@ -1,0 +1,88 @@
+{
+ "slug": "evicted",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Matthew Desmond, a sociologist, lived among tenants in Milwaukee in 2008 and 2009 and follows eight families, as well as two landlords, through the cycle of rent, eviction and moving. He shows how eviction is a cause, not only a result, of poverty.",
+ "whyNow": "It is a Pulitzer-winning, eye-opening book about housing and poverty.",
+ "setting": {
+  "place": "Milwaukee, Wisconsin",
+  "time": "2008 to 2009; published 2016"
+ },
+ "themes": [
+  "Poverty",
+  "Housing",
+  "Family",
+  "Inequality"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with older teens.",
+  "notes": [
+   "Drug use, a child's death and violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which family stayed with you?",
+    "What would you change?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do evictions keep happening?",
+    "How do landlords see it?",
+    "What does eviction do to kids?",
+    "What does Desmond propose?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How secure is housing in your community?",
+    "How do you teach kids about poverty?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up eviction data for your city."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Evicted (editions)",
+   "url": "https://openlibrary.org/works/OL17828326W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Evicted (facts)",
+   "url": "https://www.wikidata.org/wiki/Q30078322",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Evicted : poverty and profit in the American city /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2tb0xx5q",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for General Nonfiction, 2017"
+ ]
+}

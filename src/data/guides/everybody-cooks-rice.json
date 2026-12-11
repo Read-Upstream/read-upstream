@@ -1,0 +1,74 @@
+{
+ "slug": "everybody-cooks-rice",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Norah Dooley's picture book, illustrated by Peter J. Thornton, follows Carrie, who goes looking for her little brother at dinnertime and stops at each neighbor's house. Each family, from Barbados, Puerto Rico, Vietnam, India, China and Haiti, is cooking rice in its own way.",
+ "whyNow": "It is a warm book about neighbors and food.",
+ "setting": {
+  "place": "A diverse neighborhood",
+  "time": "Published 1991"
+ },
+ "themes": [
+  "Food",
+  "Community",
+  "Diversity",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read it and try a recipe.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which rice dish would you try?",
+    "How do the families differ?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Where does Carrie go?",
+    "What do the families cook?",
+    "What do they have in common?",
+    "Where is Anthony?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What rice dishes does your family make?",
+    "Who are your neighbors?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Cook one of the recipes in the back."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Everybody Cooks Rice (editions)",
+   "url": "https://openlibrary.org/works/OL3746179W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

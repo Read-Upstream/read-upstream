@@ -1,0 +1,68 @@
+{
+ "slug": "essays-of-ralph-waldo-emerson",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ralph Waldo Emerson's essays, including 'Self-Reliance,' 'Nature,' 'The Over-Soul,' 'Compensation' and 'The American Scholar,' urge readers to trust themselves, find the divine in nature and think independently of tradition.",
+ "whyNow": "They are founding texts of American thought.",
+ "setting": {
+  "place": "Concord, Massachusetts",
+  "time": "Published 1836 to 1860"
+ },
+ "themes": [
+  "Self-reliance",
+  "Nature",
+  "Individualism",
+  "Spirit"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read one essay at a time.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What does self-reliance mean?",
+    "Which line stuck with you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Emerson distrust conformity?",
+    "What does nature teach?",
+    "What is the Over-Soul?",
+    "How did Emerson influence Thoreau?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When do you trust yourself over others?",
+    "How do you teach kids independence?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read 'Self-Reliance' and discuss one paragraph."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

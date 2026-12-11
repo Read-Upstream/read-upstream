@@ -1,0 +1,85 @@
+{
+ "slug": "exit-west",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mohsin Hamid's novel follows Saeed and Nadia, a young couple who fall in love in an unnamed city as it collapses into civil war. Rumors spread of mysterious doors that lead to other places, and they step through one, becoming migrants in Greece, London and California.",
+ "whyNow": "It is a short, haunting novel about migration and love.",
+ "setting": {
+  "place": "An unnamed city, Mykonos, London and California",
+  "time": "Published 2017"
+ },
+ "themes": [
+  "Migration",
+  "Love",
+  "War",
+  "Belonging"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "War violence and some sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What do the doors mean?",
+    "Did Saeed and Nadia belong together?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does the war change daily life?",
+    "What happens in London?",
+    "Why do they drift apart?",
+    "What does the ending suggest?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What is your family's migration story?",
+    "How should communities welcome migrants?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Discuss where you'd go through a door."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Exit West (editions)",
+   "url": "https://openlibrary.org/works/OL17635446W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Exit West (facts)",
+   "url": "https://www.wikidata.org/wiki/Q29344661",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Exit west : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2ms3k39h",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

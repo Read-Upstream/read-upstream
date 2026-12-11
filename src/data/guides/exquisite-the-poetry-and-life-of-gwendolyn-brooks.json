@@ -1,0 +1,68 @@
+{
+ "slug": "exquisite-the-poetry-and-life-of-gwendolyn-brooks",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Suzanne Slade's picture book biography, illustrated by Cozbi A. Cabrera, tells the life of Gwendolyn Brooks, who grew up in Chicago filling notebooks with poems, kept writing through rejection and became the first Black writer to win the Pulitzer Prize.",
+ "whyNow": "It is an inspiring life of a great American poet.",
+ "setting": {
+  "place": "Chicago",
+  "time": "1917 to 1950; published 2020"
+ },
+ "themes": [
+  "Poetry",
+  "Perseverance",
+  "Family",
+  "Dreams"
+ ],
+ "kids": {
+  "ages": "Aloud from 5",
+  "short": "5 and up",
+  "mode": "Read it aloud with a Brooks poem.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What made Gwendolyn keep writing?",
+    "Which line of hers did you like?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did her parents support her?",
+    "What setbacks did she face?",
+    "What did she write about?",
+    "Why was her Pulitzer important?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who encouraged your dreams?",
+    "How do you nurture a young writer?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read 'We Real Cool' together."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

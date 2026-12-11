@@ -1,0 +1,85 @@
+{
+ "slug": "erasure",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Percival Everett's satirical novel follows Thelonious 'Monk' Ellison, an experimental Black novelist whose books don't sell because they aren't 'Black enough.' Furious at a bestseller full of stereotypes, he writes a parody under a pseudonym, and it becomes a huge hit.",
+ "whyNow": "It is a sharp, funny satire about race and publishing.",
+ "setting": {
+  "place": "Washington, D.C., and Los Angeles",
+  "time": "Published 2001"
+ },
+ "themes": [
+  "Race",
+  "Identity",
+  "Art",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Strong language, violence and sexual content in the parody."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is Monk satirizing?",
+    "Was the success worth it?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why won't publishers take Monk's work?",
+    "What is 'My Pafology'?",
+    "How does his family's story fit?",
+    "What does the ending mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do stereotypes shape what sells?",
+    "How do you talk about race and art?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Watch the film American Fiction and compare."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Erasure (editions)",
+   "url": "https://openlibrary.org/works/OL8386917W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Erasure (facts)",
+   "url": "https://www.wikidata.org/wiki/Q16837095",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Erasure : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015053402908",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

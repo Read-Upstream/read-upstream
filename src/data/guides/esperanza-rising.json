@@ -1,0 +1,82 @@
+{
+ "slug": "esperanza-rising",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Pam Muñoz Ryan's novel follows Esperanza Ortega, a wealthy girl on her family's ranch in Mexico. After her father is killed, she and her mother flee to California in 1930 and work in a farm labor camp during the Depression, where Esperanza must learn to work and to hope.",
+ "whyNow": "It is an award-winning story about resilience and family.",
+ "setting": {
+  "place": "Aguascalientes, Mexico, and California",
+  "time": "1924 to 1931; published 2000"
+ },
+ "themes": [
+  "Resilience",
+  "Family",
+  "Immigration",
+  "Work"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Read it with your child.",
+  "notes": [
+   "A father's death and illness."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Esperanza change?",
+    "What did Miguel teach her?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do they flee Mexico?",
+    "What is life in the camp like?",
+    "What do the strikes mean?",
+    "What does 'rising' mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How has your family started over?",
+    "How do you teach kids resilience?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Crochet a simple blanket like Abuelita's."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Esperanza Rising (editions)",
+   "url": "https://openlibrary.org/works/OL784051W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Esperanza Rising (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5398909",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pura Belpré Author Award, 2002"
+ ]
+}

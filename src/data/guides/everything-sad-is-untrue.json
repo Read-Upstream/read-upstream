@@ -1,0 +1,82 @@
+{
+ "slug": "everything-sad-is-untrue",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Daniel Nayeri's autobiographical novel is told by Khosrou, called Daniel, a boy in Oklahoma who fled Iran with his mother and sister when his mother converted to Christianity. Bullied at school, he tells his classmates, Scheherazade-style, the stories of his family, his ancestors and their escape.",
+ "whyNow": "It is a Printz winner, funny and heartbreaking, about memory and refugees.",
+ "setting": {
+  "place": "Oklahoma and Iran",
+  "time": "The 1980s; published 2020"
+ },
+ "themes": [
+  "Refugees",
+  "Memory",
+  "Family",
+  "Faith"
+ ],
+ "kids": {
+  "ages": "Alone from 11",
+  "short": "11 and up",
+  "mode": "Read it together.",
+  "notes": [
+   "Domestic violence, persecution and bullying."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which story stuck with you?",
+    "Is everything sad untrue?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Daniel tell stories?",
+    "What did his mother risk?",
+    "What is his father like?",
+    "What does the title mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What family stories do you tell?",
+    "How do you welcome refugee kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write down a family story."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Everything Sad Is Untrue (editions)",
+   "url": "https://openlibrary.org/works/OL20744409W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Everything Sad Is Untrue (facts)",
+   "url": "https://www.wikidata.org/wiki/Q111169540",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Michael L. Printz Award, 2021"
+ ]
+}
