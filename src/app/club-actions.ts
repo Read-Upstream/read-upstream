@@ -10,7 +10,7 @@ import { createClub, placeHistory, rawChapter, removeMeeting, saveMeeting, updat
 import { MAX_HISTORY_ROWS, parseHistory, placeDates } from "@/lib/history";
 import { organizerAccess, withExtras, type OrganizerData } from "@/lib/organizer";
 import { cleanMix } from "@/lib/tag-list";
-import { addMember, addProposal, currentPerson, getProposal, removeMember, setProposalStatus } from "@/lib/members";
+import { addMember, currentPerson, getProposal, removeMember, setProposalStatus } from "@/lib/members";
 import {
   CRITERIA_SUGGESTIONS,
   FORMAT_DEFAULTS,
@@ -467,17 +467,6 @@ export async function setProposalCap(a: Auth, cap: number | null): Promise<Resul
   if (!v) return NO_ACCESS;
   const n = cap == null ? null : Math.max(1, Math.min(50, Math.round(Number(cap)) || 5));
   await updateClub(v.chapter.id, { proposal_cap: n });
-  return refreshed(a);
-}
-
-/** Organizer adds one of the current switch-up picks to the proposed books. */
-export async function proposePick(a: Auth, title: string, author: string): Promise<Result> {
-  const base = await organizerAccess(a.slug, a.key);
-  if (!base) return NO_ACCESS;
-  const v = await withExtras(base);
-  const pick = v.picks.find((p) => p.title === title && p.author === author);
-  if (!pick) return { ok: false, error: "That pick isn't on the list anymore. New picks come after each meeting." };
-  await addProposal({ chapter_id: v.chapter.id, person_id: v.me?.id ?? null, title: pick.title, author: pick.author, cover_url: null, note: "From the switch-up picks" });
   return refreshed(a);
 }
 

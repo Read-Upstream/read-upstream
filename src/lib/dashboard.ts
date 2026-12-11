@@ -1,4 +1,5 @@
 import "server-only";
+import { mergeRatings } from "./rating-merge";
 import { loadLocal, serviceClient, type OrganizerView } from "./db";
 import { detailsFor, questionsFor, type Answer } from "./meetings";
 import { membersOf, openProposals, type Member } from "./members";
@@ -116,7 +117,7 @@ async function loadRows(meetingIds: string[]) {
     const [attendance, reviews, ratings, rsvps, questions] = await Promise.all([
       chunked(meetingIds, (p) => q<{ meeting_id: string; person_id: string }>("attendance", "meeting_id, person_id", p)),
       chunked(meetingIds, (p) => q<Rating & { person_id: string }>("member_reviews", "meeting_id, person_id, finished, stars", p)),
-      chunked(meetingIds, (p) => q<Rating>("ratings", "meeting_id, finished, stars", p)),
+      chunked(meetingIds, (p) => q<Rating & { updated_at: string }>("ratings", "meeting_id, finished, stars, updated_at", p)),
       chunked(meetingIds, (p) => q<Rsvp>("rsvps", "meeting_id, person_id, answer", p)),
       chunked(meetingIds, (p) => q<{ meeting_id: string; hidden: boolean }>("meeting_questions", "meeting_id, hidden", p)),
     ]);
@@ -159,7 +160,8 @@ export async function dashboardFor(v: OrganizerView): Promise<Dashboard> {
     return map;
   };
   const att = byMeeting(rows.attendance);
-  const rated = byMeeting<Rating>([...rows.ratings, ...rows.reviews]);
+  // One rating per person: a member who rated on the record page and also reviewed counts once (rating-merge.ts).
+  const rated = byMeeting<Rating>(mergeRatings(rows.ratings, rows.reviews, rows.attendance));
   const rsvps = byMeeting(rows.rsvps);
 
   // ---- Books ----
@@ -333,7 +335,6 @@ export async function dashboardFor(v: OrganizerView): Promise<Dashboard> {
       },
       { label: "Invite your first member", done: others > 0, href: "invite", hint: "Send the invite link to two or three friends directly." },
       { label: "Get to 3 members", done: members.length >= 3, href: "invite", hint: "Three is enough for a good conversation." },
-      { label: "Post a question for the next meeting", done: Boolean(next && next.questions > 0), href: "next", hint: "A question or two gives people a reason to finish the book." },
       {
         label: "Mark who came to the first meeting",
         done: Boolean(firstPast && (att.get(firstPast.id)?.length ?? 0) > 0),
