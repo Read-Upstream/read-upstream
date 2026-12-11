@@ -29,7 +29,7 @@ export function NavLink({ href, also, exact, current: force, prefetch, className
 }
 
 /**
- * A header link to a section (Books, Clubs, My Account). It is underlined while that section's sub-menu is on the
+ * A header link to a section (Read Upstream, Books, Clubs, My Account). It is underlined while that section's sub-menu is on the
  * page (globals.css, from SubNav's data-subnav), so the header always agrees with the sub-menu, including where the
  * path alone can't tell: a club you're in sits under My Account, one you're not in under Clubs.
  */

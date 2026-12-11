@@ -24,7 +24,12 @@ export function ReadAThonsNav() {
   return path.startsWith("/read-a-thons/e/") ? null : <BooksNav />;
 }
 
-/** /clubs, /start, /bring, and a club's pages for anyone not in the club. */
+/** The homepage, /clubs, and a club's pages for anyone not in the club. */
+export function UpstreamNav() {
+  return <SubNav section="upstream" />;
+}
+
+/** /start and /bring. */
 export function ClubsNav() {
   return <SubNav section="clubs" />;
 }

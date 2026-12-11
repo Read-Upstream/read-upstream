@@ -19,7 +19,7 @@ export const revalidate = 60;
 
 export const metadata: Metadata = shareMeta({
   path: "/clubs",
-  title: "What clubs are reading",
+  title: "Read Upstream Book Clubs",
   description:
     "Every Read Upstream book club's shelf, ratings and the questions their books raised, so your next pick is never a guess.",
 });
@@ -100,8 +100,13 @@ export default async function ClubsPage() {
 
   return (
     <div className="page py-10 sm:py-14">
-      <p className="eyebrow">The network</p>
-      <h1 className="mt-2 max-w-reading text-title">What clubs are reading</h1>
+      <div className="flex flex-wrap items-start justify-between gap-x-6 gap-y-4">
+        <div>
+          <p className="eyebrow">The network</p>
+          <h1 className="mt-2 max-w-reading text-title">Read Upstream Book Clubs</h1>
+        </div>
+        <Link href="/start" className="btn-primary shrink-0">Start a Book Club</Link>
+      </div>
       <p className="mt-3 max-w-2xl text-lg">
         Book clubs led by parents, keeping their families reading. Every club&rsquo;s shelf, ratings and the questions its books
         raised are open to the others, so your next pick is never a guess.
@@ -112,7 +117,11 @@ export default async function ClubsPage() {
       </p>
 
       <section className="mt-10" aria-labelledby="clubs">
-        <CardRow label="The clubs" heading={<h2 id="clubs" className="text-headline">The clubs</h2>}>
+        <CardRow
+          label="The clubs"
+          heading={<h2 id="clubs" className="text-headline">The clubs</h2>}
+          action={<Link href="/bring" className="btn-secondary btn-sm whitespace-nowrap">Bring your book club</Link>}
+        >
           {clubs.map((c) => {
             const past = c.meetings.filter((m) => m.date < today && m.book_title);
             const ahead = c.meetings.filter((m) => m.date >= today && m.book_title);
