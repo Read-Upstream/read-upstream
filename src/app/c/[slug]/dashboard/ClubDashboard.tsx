@@ -14,8 +14,8 @@ const plural = (n: number, word: string, many = `${word}s`) => `${n} ${n === 1 ?
 
 /**
  * One club's organizer dashboard, everything under its title: next meeting, stats, attendance, reading,
- * members, picking and growth. My Account's Dashboard tab shows one club at a time, picked with the club
- * toggle (Jordan, 11 Dec); /c/[slug]/dashboard still shows it on its own for organizer links that use a key.
+ * the Meetings table, members, picking and growth. My Account's Organizer tab shows every club you organize, one
+ * after another (Jordan, 11 Dec); /c/[slug]/dashboard still shows it on its own for organizer links that use a key.
  * `idp` keeps heading ids unique when several clubs share a page. `next={false}` leaves out the Next
  * meeting card where the page already shows that meeting.
  */
@@ -51,6 +51,7 @@ export function ClubDashboard({
           organize={organize}
           clubName={clubName}
           inviteUrl={`${SITE.url}/c/${slug}/join?i=${encodeURIComponent(inviteCode)}`}
+          history={<MeetingHistory d={d} slug={slug} idp={idp} />}
         />
         {d.picking.open > 0 && (
           <div className="mt-6 max-w-xl">
@@ -92,6 +93,8 @@ export function ClubDashboard({
           <Reading d={d} idp={idp} />
           <Landed d={d} slug={slug} idp={idp} />
         </div>
+
+        <MeetingHistory d={d} slug={slug} idp={idp} />
       </>
     ) : null}
 
@@ -105,6 +108,52 @@ export function ClubDashboard({
     </div>
     )}
     </>
+  );
+}
+
+/**
+ * Every past meeting, newest first, in a table that scrolls inside its card: who came, how many finished, the
+ * rating and the questions. Was "Your first meetings", the first three only; this one keeps working at meeting
+ * 100 (Jordan, 11 Dec). The header row stays put while the rows scroll.
+ */
+function MeetingHistory({ d, slug, idp }: { d: Dashboard; slug: string; idp: string }) {
+  if (!d.history.length) return null;
+  return (
+    <section aria-labelledby={`history${idp}`} className="card mt-6 p-5">
+      <div className="flex flex-wrap items-baseline justify-between gap-2">
+        <h2 id={`history${idp}`} className="text-heading">Meetings</h2>
+        <p className="text-sm text-fg-muted">{plural(d.history.length, "meeting")}, newest first</p>
+      </div>
+      <div className="mt-3 max-h-96 overflow-auto" tabIndex={0} aria-label="Past meetings, scrollable">
+        <table className="w-full text-left text-sm">
+          <thead className="sticky top-0 bg-surface text-xs text-fg-muted">
+            <tr>
+              <th scope="col" className="py-2 pr-3 font-semibold">Meeting</th>
+              <th scope="col" className="px-2 py-2 font-semibold">Came</th>
+              <th scope="col" className="px-2 py-2 font-semibold">Finished</th>
+              <th scope="col" className="px-2 py-2 font-semibold">Rating</th>
+              <th scope="col" className="py-2 pl-2 font-semibold">Questions</th>
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-line">
+            {d.history.map((m) => (
+              <tr key={m.number}>
+                <td className="py-2 pr-3">
+                  <Link href={`/c/${slug}/m/${m.number}`} className="no-underline hover:underline">
+                    <span className="block">{m.title ?? `Meeting ${m.number}`}</span>
+                    <span className="block text-xs text-fg-muted">No. {m.number} · {formatDate(m.date, { weekday: false })}</span>
+                  </Link>
+                </td>
+                <td className="px-2 py-2">{m.came ?? <span className="text-fg-muted">not marked</span>}</td>
+                <td className="px-2 py-2">{m.rated ? `${m.finished} of ${m.rated}` : "–"}</td>
+                <td className="px-2 py-2">{m.stars != null ? <Stars value={Math.round(m.stars * 2) / 2} size={13} label={`${m.stars.toFixed(1)} out of 5`} /> : "–"}</td>
+                <td className="py-2 pl-2">{m.questions || "–"}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
   );
 }
 

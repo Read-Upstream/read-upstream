@@ -23,8 +23,3 @@ export async function requireAccount(path: string) {
 export function byRole(clubs: MyClub[]) {
   return [...clubs].sort((a, b) => (a.role === b.role ? 0 : a.role === "organizer" ? -1 : 1));
 }
-
-/** The club a tab shows: the one in ?club= if it's one of `clubs`, else the first. */
-export function pickClub<T extends { slug: string }>(clubs: T[], slug: string | string[] | undefined): T | null {
-  return clubs.find((c) => c.slug === slug) ?? clubs[0] ?? null;
-}

@@ -43,6 +43,7 @@ const PER_PERSON_PAGES = new Set([
   "src/app/(account)/me/clubs/page.tsx",
   "src/app/(account)/me/events/page.tsx",
   "src/app/(account)/me/settings/page.tsx",
+  "src/app/(account)/me/reviews/page.tsx",
   "src/app/signin/page.tsx",
   "src/app/signup/page.tsx",
   "src/app/reset/page.tsx",

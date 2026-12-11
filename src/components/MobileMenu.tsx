@@ -7,11 +7,10 @@ import { myAccountHref, useSignedIn, useSignOut } from "./AccountLink";
 import { useWho } from "./Who";
 import { NavLink, SectionLink } from "./NavLink";
 import { accountTabs, SECTIONS, type Section, type SubTab } from "./sections";
-import { ThemeToggle } from "./ThemeToggle";
 
 /**
  * Phones: the header's links fold into a menu button (Jordan, 11 Dec). The menu holds Books and Clubs with their
- * tabs, My Account with its tabs (Organizer only for organizers), Sign in or Sign out, and the light/dark switch. Who
+ * tabs, My Account with its tabs (Organizer only for organizers), and Sign in or Sign out. Light and dark live in Settings. Who
  * is signed in, and whether they organize, comes from the ru_who cookie (Who), so pages stay cacheable.
  * Only the section whose sub-menu is on the page lights a tab, so a club you're in lights My Book Clubs, not Book Clubs.
  */
@@ -83,9 +82,6 @@ export function MobileMenu() {
                   <Link href="/signup" className="flex min-h-11 items-center text-fg no-underline">Sign up</Link>
                 </li>
               )}
-              <li className="mt-2 border-t border-line pt-2">
-                <ThemeToggle label className="font-semibold text-fg" />
-              </li>
             </ul>
           </nav>
         </div>

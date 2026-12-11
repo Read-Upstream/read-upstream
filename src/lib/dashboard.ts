@@ -56,9 +56,11 @@ export const NEW_CLUB_MEETINGS = 4;
 export type Step = { label: string; done: boolean; actionable?: boolean; href: "details" | "members" | "meetings" | "next" | "invite"; hint: string };
 export type Sign = { label: string; good: boolean | null; detail: string; tip: string | null };
 
+/** One past meeting in the dashboard's Meetings table. */
+export type MeetingStat = { number: number; date: string; title: string | null; came: number | null; rated: number; finished: number; stars: number | null; questions: number };
+
 export type Starter = {
   steps: Step[];
-  meetings: { number: number; date: string; title: string | null; came: number | null; rated: number; finished: number; stars: number | null; questions: number }[];
   signs: Sign[];
   newest: { name: string; joined: string }[];
   signupsLatest: { label: string; at: string }[];
@@ -95,6 +97,8 @@ export type Dashboard = {
   signups: { total: number; last30: number; weeks: { week: string; count: number }[] } | null;
   /** Set while the club has had fewer than NEW_CLUB_MEETINGS meetings. */
   starter: Starter | null;
+  /** Every past meeting, newest first: who came, who finished, the rating and the questions (the Meetings table). */
+  history: MeetingStat[];
 };
 
 async function chunked<T>(ids: string[], get: (part: string[]) => Promise<T[]>): Promise<T[]> {
@@ -344,22 +348,6 @@ export async function dashboardFor(v: OrganizerView): Promise<Dashboard> {
       },
       { label: "Plan two meetings ahead", done: dated.length >= 2, href: "meetings", hint: "Clubs that know the next date before they leave keep meeting." },
     ];
-    const qCount = (id: string) => rows.questions.filter((x) => x.meeting_id === id && !x.hidden).length;
-    const starterMeetings = past.map((m) => {
-      const rs = rated.get(m.id) ?? [];
-      const stars = rs.filter((r) => r.finished && r.stars).map((r) => r.stars!);
-      const came = att.get(m.id)?.length ?? 0;
-      return {
-        number: m.number,
-        date: m.date,
-        title: m.book_title,
-        came: came || null,
-        rated: rs.length,
-        finished: rs.filter((r) => r.finished).length,
-        stars: stars.length ? avg(stars) : null,
-        questions: qCount(m.id),
-      };
-    });
 
     const signs: Sign[] = [];
     if (next && members.length >= 2) {
@@ -406,7 +394,6 @@ export async function dashboardFor(v: OrganizerView): Promise<Dashboard> {
 
     starter = {
       steps,
-      meetings: starterMeetings,
       signs,
       newest: [...members].sort((a, b) => b.joined_at.localeCompare(a.joined_at)).slice(0, 5).map((p) => ({ name: p.name, joined: p.joined_at.slice(0, 10) })),
       signupsLatest: (signups ?? [])
@@ -416,8 +403,30 @@ export async function dashboardFor(v: OrganizerView): Promise<Dashboard> {
     };
   }
 
+  // Every past meeting, newest first (was "Your first meetings", the first three only; Jordan, 11 Dec).
+  const qCount = (id: string) => rows.questions.filter((x) => x.meeting_id === id && !x.hidden).length;
+  const history: MeetingStat[] = past
+    .filter((m) => !m.imported)
+    .map((m) => {
+      const rs = rated.get(m.id) ?? [];
+      const stars = rs.filter((r) => r.finished && r.stars).map((r) => r.stars!);
+      const came = att.get(m.id)?.length ?? 0;
+      return {
+        number: m.number,
+        date: m.date,
+        title: m.book_title,
+        came: came || null,
+        rated: rs.length,
+        finished: rs.filter((r) => r.finished).length,
+        stars: m.club_rating ?? (stars.length ? avg(stars) : null),
+        questions: qCount(m.id),
+      };
+    })
+    .reverse();
+
   return {
     starter,
+    history,
     since: c.founded ?? past.find((m) => m.date_precision !== "none")?.date ?? null,
     booksRead: read.length,
     rating: { value: avg(withRating.map((b) => b.rating!)), books: withRating.length },

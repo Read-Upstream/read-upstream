@@ -4,133 +4,128 @@ import { AUDIENCE_LABEL } from "@/lib/clubs";
 import type { Audience } from "@/lib/types";
 import { AudienceIcon } from "@/components/ClubIcons";
 import { EventRow } from "@/components/EventRow";
-import { Cover } from "@/components/Cover";
+import { BookCarousel } from "@/components/BookCarousel";
 import { getChapter } from "@/lib/db";
-import { detailsFor, historyOf, myRsvps, type Answer, type MeetingDetails } from "@/lib/meetings";
-import { Stars } from "@/components/Stars";
-import { ShareReview } from "@/components/ShareReview";
-import { storeLinksForTitle } from "@/lib/store-links";
+import { detailsFor, historyOf, myRsvps } from "@/lib/meetings";
 import { meetingDateLabel } from "@/lib/history";
 import { todayISO } from "@/lib/dates";
-import { byRole, pickClub, requireAccount } from "../account";
-import { ClubSwitch } from "../ClubSwitch";
+import { byRole, requireAccount } from "../account";
 import { MeetingRow } from "../rows";
 import { PageTop } from "../PageTop";
+import { RoleSwitch } from "./RoleSwitch";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "My Book Clubs · My Account", robots: { index: false } };
 
 /**
- * My Account › My Book Clubs: one of your clubs at a time. The title at the left and, at the right, the club toggle
- * with Start a book club under it, as on Organizer (Jordan, 11 Dec). Then the club's row (with
- * Edit club for its organizers; Jordan, 11 Dec), its next meeting, and the books it has read, each with your
- * own stars and review and the links to share it (Jordan, 11 Dec: your reviews live with the club, the meeting
- * and the book, not on Events).
+ * My Account › My Book Clubs: every club you're in, one after another (Jordan, 11 Dec). Organizers get an
+ * Organizer / Member toggle at the top right, with Start a book club under it: Organizer lists the clubs you run,
+ * Member the ones you belong to. Each club: its row (Edit club for its organizers), its next meeting and its shelf,
+ * a book row of what it has read with your own stars. Your reviews live on My Reviews.
  */
-export default async function BookClubTab({ searchParams }: PageProps<"/me/clubs">) {
-  const { me, clubs } = await requireAccount("/me/clubs");
-  const sorted = byRole(clubs);
-  const club = pickClub(sorted, (await searchParams).club);
+export default async function MyBookClubsTab({ searchParams }: PageProps<"/me/clubs">) {
+  const { me, clubs, organizer } = await requireAccount("/me/clubs");
+  const sp = await searchParams;
+  // ?club= (from a club's breadcrumbs) opens the side that club is on.
+  const asked = clubs.find((c) => c.slug === sp.club);
+  const wantMember = asked ? asked.role !== "organizer" : sp.view === "member";
+  const view = organizer ? (wantMember ? "member" : "organizer") : "all";
+  const shown = byRole(clubs).filter((c) => (view === "all" ? true : view === "organizer" ? c.role === "organizer" : c.role !== "organizer"));
 
   const startLink = <Link href="/start" className="btn-secondary btn-sm">Start a book club</Link>;
-  if (!club)
+  const top = (
+    <PageTop
+      title="My Book Clubs"
+      action={
+        <>
+          {organizer && <RoleSwitch current={view === "member" ? "member" : "organizer"} />}
+          {startLink}
+        </>
+      }
+    />
+  );
+
+  if (!shown.length)
     return (
       <div className="page py-8">
-        <PageTop title="My Book Clubs" action={startLink} />
+        {top}
         <div className="card mt-6 p-5">
-          <p className="serif text-subheading">You&rsquo;re not in a book club yet.</p>
-          <p className="mt-1 text-fg-muted">Open an invite link from a friend, or start one yourself.</p>
+          {view === "member" ? (
+            <p className="text-fg-muted">You organize every club you&rsquo;re in. Clubs you join as a member show here.</p>
+          ) : (
+            <>
+              <p className="serif text-subheading">You&rsquo;re not in a book club yet.</p>
+              <p className="mt-1 text-fg-muted">Open an invite link from a friend, or start one yourself.</p>
+            </>
+          )}
         </div>
       </div>
     );
 
-  const organizer = club.role === "organizer";
-  const c = await getChapter(club.slug).catch(() => null);
   const today = todayISO();
-  const next = c?.meetings.find((m) => m.date >= today) ?? null;
-  const past = (c?.meetings ?? []).filter((m) => m.date < today).reverse();
-  const [[details, answers], history]: [[Record<string, MeetingDetails>, Record<string, Answer>], Awaited<ReturnType<typeof historyOf>>] = await Promise.all([
-    next ? Promise.all([detailsFor([next.id]), myRsvps(me.id, [next.id])]) : Promise.resolve([{}, {}] as [Record<string, MeetingDetails>, Record<string, Answer>]),
-    historyOf(me.id),
-  ]);
+  const full = await Promise.all(shown.map((club) => getChapter(club.slug).catch(() => null)));
+  const nexts = full.map((c) => c?.meetings.find((m) => m.date >= today) ?? null);
+  const ids = nexts.filter((m) => m !== null).map((m) => m.id);
+  const [details, answers, history] = await Promise.all([detailsFor(ids), myRsvps(me.id, ids), historyOf(me.id)]);
 
   return (
     <div className="page py-8">
-      <PageTop
-        title="My Book Clubs"
-        action={
-          <>
-            {sorted.length > 1 && <ClubSwitch clubs={sorted} current={club.slug} path="/me/clubs" />}
-            {startLink}
-          </>
-        }
-      />
+      {top}
+      {shown.map((club, i) => {
+        const c = full[i];
+        const next = nexts[i];
+        const isOrganizer = club.role === "organizer";
+        const past = (c?.meetings ?? []).filter((m) => m.date < today && m.book_title).reverse();
+        return (
+          <section key={club.slug} id={`club-${club.slug}`} aria-label={club.name} className={`scroll-mt-20 ${i ? "mt-14 border-t border-line pt-10" : "mt-8"}`}>
+            <EventRow
+              href={`/c/${club.slug}`}
+              art={<AudienceIcon audience={club.audience as Audience} size={44} />}
+              title={club.name}
+              sub={`${AUDIENCE_LABEL[club.audience as Audience] ?? "Book club"} · ${isOrganizer ? "Organizer" : "Member"}`}
+              manage={isOrganizer ? { href: `/c/${club.slug}/organize`, label: "Edit club" } : undefined}
+            />
 
-      <div className="mt-8">
-        <EventRow
-          href={`/c/${club.slug}`}
-          art={<AudienceIcon audience={club.audience as Audience} size={44} />}
-          title={club.name}
-          sub={`${AUDIENCE_LABEL[club.audience as Audience] ?? "Book club"} · ${organizer ? "Organizer" : "Member"}`}
-          manage={organizer ? { href: `/c/${club.slug}/organize`, label: "Edit club" } : undefined}
-        />
-      </div>
-
-      <section className="mt-10" aria-labelledby="club-next">
-        <h2 id="club-next" className="text-heading">Next meeting</h2>
-        {next ? (
-          <div className="mt-3">
-            <MeetingRow club={club} c={c} m={next} d={details[next.id]} answer={answers[next.id]} organizer={organizer} />
-          </div>
-        ) : (
-          <p className="card mt-3 p-5 text-fg-muted">
-            {organizer ? (
-              <>No meeting set yet. <Link href={`/c/${club.slug}/organize`} className="link">Set the next one</Link>.</>
+            <h3 className="mt-6 text-subheading">Next meeting</h3>
+            {next ? (
+              <div className="mt-2">
+                <MeetingRow club={club} c={c} m={next} d={details[next.id]} answer={answers[next.id]} organizer={isOrganizer} />
+              </div>
             ) : (
-              "No meeting set yet. Your organizer will add the next one."
+              <p className="card mt-2 p-5 text-fg-muted">
+                {isOrganizer ? (
+                  <>No meeting set yet. <Link href={`/c/${club.slug}/organize`} className="link">Set the next one</Link>.</>
+                ) : (
+                  "No meeting set yet. Your organizer will add the next one."
+                )}
+              </p>
             )}
-          </p>
-        )}
-      </section>
 
-      {past.length > 0 && (
-        <section className="mt-10" aria-labelledby="club-read">
-          <h2 id="club-read" className="text-heading">Books the club has read</h2>
-          <ul className="mt-3 divide-y divide-line">
-            {past.map((m) => {
-              const h = history[m.id];
-              return (
-                <li key={m.id} className="py-3">
-                  <Link href={`/c/${club.slug}/m/${m.number}`} className="flex items-center gap-4 no-underline">
-                    <Cover src={m.book_cover_url} title={m.book_title ?? "Untitled"} author={m.book_author} className="w-10 shrink-0" />
-                    <span className="min-w-0 flex-1">
-                      <span className="serif block text-lg leading-tight text-fg">{m.book_title ?? `No. ${m.number}`}</span>
-                      <span className="block text-sm text-fg-muted">
-                        {[m.book_author, meetingDateLabel(m, { weekday: false }), h?.attended ? "you came" : null].filter(Boolean).join(" · ")}
-                      </span>
-                    </span>
-                    {h?.stars ? (
-                      <Stars value={h.stars} size={14} label={`You gave it ${h.stars} out of 5`} />
-                    ) : h?.finished === false ? (
-                      <span className="text-xs text-fg-muted">Didn&rsquo;t finish</span>
-                    ) : null}
-                  </Link>
-                  {h?.review && m.book_title ? (
-                    <div className="mt-2 space-y-1 pl-14">
-                      <p className="max-w-reading text-fg">&ldquo;{h.review}&rdquo;</p>
-                      <ShareReview links={storeLinksForTitle(m.book_title, m.book_author)} review={h.review} stars={h.stars} />
-                    </div>
-                  ) : (!h || h.finished === null) && !m.imported && m.book_title ? (
-                    <p className="mt-1 pl-14 text-sm">
-                      <Link href={`/c/${club.slug}/m/${m.number}#review`} className="link">Add your take</Link>
-                    </p>
-                  ) : null}
-                </li>
-              );
-            })}
-          </ul>
-        </section>
-      )}
+            {past.length > 0 && (
+              <>
+                <div className="mt-6 flex flex-wrap items-baseline justify-between gap-2">
+                  <h3 className="text-subheading">The club&rsquo;s shelf</h3>
+                  <Link href="/me/reviews" className="link text-sm">Your reviews</Link>
+                </div>
+                <div className="mt-2">
+                  <BookCarousel
+                    label={`Books ${club.name} has read`}
+                    center={0}
+                    books={past.map((m) => ({
+                      t: m.book_title ?? "Untitled",
+                      a: m.book_author ?? "",
+                      src: m.book_cover_url,
+                      href: `/c/${club.slug}/m/${m.number}`,
+                      rating: history[m.id]?.stars ?? null,
+                      note: m.imported ? meetingDateLabel(m, { weekday: false }) : `No. ${m.number} · ${meetingDateLabel(m, { weekday: false })}`,
+                    }))}
+                  />
+                </div>
+              </>
+            )}
+          </section>
+        );
+      })}
     </div>
   );
 }

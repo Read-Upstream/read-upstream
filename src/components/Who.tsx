@@ -69,22 +69,3 @@ export function initials(name: string) {
   if (!parts.length) return "?";
   return (parts.length === 1 ? parts[0].slice(0, 2) : `${parts[0][0]}${parts.at(-1)![0]}`).toUpperCase();
 }
-
-/** The initials and name at the left of every sub-menu (Jordan, 11 Dec). */
-export function WhoChip({ name }: { name: string }) {
-  return (
-    <p className="flex items-center gap-2 text-sm text-fg-muted" title={`Signed in as ${name}`}>
-      <span className="sr-only">Signed in as </span>
-      <span aria-hidden="true" className="grid size-7 place-items-center rounded-full bg-fg text-xs font-semibold text-page">
-        {initials(name)}
-      </span>
-      <span className="hidden max-w-48 truncate sm:inline">{name}</span>
-    </p>
-  );
-}
-
-/** The chip for sub-menus on static pages (Books, Clubs): nothing when signed out. */
-export function SignedInChip() {
-  const who = useWho();
-  return who ? <WhoChip name={who.name} /> : null;
-}

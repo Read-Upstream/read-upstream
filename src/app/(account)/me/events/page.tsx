@@ -106,7 +106,7 @@ export default async function EventsTab() {
           invited={invited}
           organizer={organizer}
           next={dn && dn.number === m.number ? dn : null}
-          dashboard={`/organizer?club=${encodeURIComponent(club.slug)}`}
+          dashboard={`/organizer#org-${club.slug}`}
         />
       ),
     };

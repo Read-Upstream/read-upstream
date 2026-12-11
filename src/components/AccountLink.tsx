@@ -1,11 +1,9 @@
 "use client";
 
-import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useTransition } from "react";
 import { signOut } from "@/app/member-actions";
-import { SectionLink } from "./NavLink";
-import { useSignedIn, useWho } from "./Who";
+import { useSignedIn } from "./Who";
 
 export { useSignedIn };
 
@@ -28,26 +26,4 @@ export function useSignOut() {
       router.refresh();
     });
   return [pending, run] as const;
-}
-
-/** Signed out: Sign up and Sign in. Signed in: My Account and Sign out. On computers and tablets; phones use MobileMenu. */
-export function AccountLink() {
-  const signedIn = useSignedIn();
-  const who = useWho();
-  const [pending, out] = useSignOut();
-  if (!signedIn)
-    return (
-      <>
-        <Link href="/signup" className="text-fg hover:underline">Sign up</Link>
-        <Link href="/signin" className="text-fg hover:underline">Sign in</Link>
-      </>
-    );
-  return (
-    <>
-      <SectionLink section="account" href={myAccountHref(who)} prefetch>My Account</SectionLink>
-      <button type="button" disabled={pending} onClick={out} className="font-semibold text-fg hover:underline">
-        {pending ? "Signing out…" : "Sign out"}
-      </button>
-    </>
-  );
 }

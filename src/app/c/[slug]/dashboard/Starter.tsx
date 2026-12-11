@@ -1,8 +1,8 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 import type { Dashboard, Starter as StarterData, Step } from "@/lib/dashboard";
 import { formatDate } from "@/lib/dates";
 import { CopyShare } from "@/components/CopyShare";
-import { Stars } from "@/components/Stars";
 
 /** The dashboard for a club still in its first few meetings: what to do next, and whether it's taking hold. */
 export function Starter({
@@ -13,6 +13,7 @@ export function Starter({
   inviteUrl,
   clubName,
   idp = "",
+  history,
 }: {
   d: Dashboard;
   s: StarterData;
@@ -22,22 +23,29 @@ export function Starter({
   /** Keeps heading ids unique when several clubs share a page (My Events). */
   idp?: string;
   clubName: string;
+  /** The Meetings table (every past meeting), drawn under Getting started and Who's in. */
+  history?: ReactNode;
 }) {
   const done = s.steps.filter((x) => x.done).length;
   const href = (h: Step["href"]) =>
     h === "next" && d.next ? `/c/${slug}/m/${d.next.number}` : `${organize}#${h === "invite" ? "members" : h === "next" ? "meetings" : h}`;
   return (
     <>
-      <div className="mt-6 grid gap-4 md:grid-cols-[3fr_2fr]">
-        <section aria-labelledby={`steps${idp}`} className="card p-5">
-          <div className="flex flex-wrap items-baseline justify-between gap-2">
-            <h2 id={`steps${idp}`} className="text-heading">Getting started</h2>
-            <p className="text-sm text-fg-muted">{done} of {s.steps.length} done</p>
-          </div>
-          <div className="mt-3 h-2 rounded-full bg-line" role="progressbar" aria-valuemin={0} aria-valuemax={s.steps.length} aria-valuenow={done} aria-label="Steps done">
-            <div className="h-2 rounded-full bg-accent" style={{ width: `${(done / s.steps.length) * 100}%` }} />
-          </div>
-          <ul className="mt-4 divide-y divide-line">
+      <div className="mt-6 grid gap-4">
+        {/* Folds shut, like Show more elsewhere (Jordan, 11 Dec): the progress stays visible on the folded card. */}
+        <details className="disclosure" aria-labelledby={`steps${idp}`}>
+          <summary>
+            <span className="min-w-0 flex-1">
+              <span className="flex flex-wrap items-baseline justify-between gap-2">
+                <span id={`steps${idp}`} className="serif text-heading font-normal">Getting started</span>
+                <span className="text-sm font-normal text-fg-muted">{done} of {s.steps.length} done</span>
+              </span>
+              <span className="mt-2 block h-2 rounded-full bg-line" role="progressbar" aria-valuemin={0} aria-valuemax={s.steps.length} aria-valuenow={done} aria-label="Steps done">
+                <span className="block h-2 rounded-full bg-accent" style={{ width: `${(done / s.steps.length) * 100}%` }} />
+              </span>
+            </span>
+          </summary>
+          <ul className="divide-y divide-line">
             {s.steps.map((x) => (
               <li key={x.label} className="flex gap-3 py-3">
                 <span
@@ -62,7 +70,7 @@ export function Starter({
               </li>
             ))}
           </ul>
-        </section>
+        </details>
 
         <section aria-labelledby={`whos-in${idp}`} className="card p-5">
           <h2 id={`whos-in${idp}`} className="text-heading">Who&rsquo;s in</h2>
@@ -106,40 +114,7 @@ export function Starter({
         </section>
       </div>
 
-      {s.meetings.length > 0 && (
-        <section aria-labelledby={`first${idp}`} className="card mt-6 p-5">
-          <h2 id={`first${idp}`} className="text-heading">Your first {s.meetings.length === 1 ? "meeting" : "meetings"}</h2>
-          <div className="mt-3 overflow-x-auto">
-            <table className="w-full text-left text-sm">
-              <thead className="text-xs text-fg-muted">
-                <tr>
-                  <th scope="col" className="py-2 pr-3 font-semibold">Meeting</th>
-                  <th scope="col" className="px-2 py-2 font-semibold">Came</th>
-                  <th scope="col" className="px-2 py-2 font-semibold">Finished</th>
-                  <th scope="col" className="px-2 py-2 font-semibold">Rating</th>
-                  <th scope="col" className="py-2 pl-2 font-semibold">Questions</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-line">
-                {s.meetings.map((m) => (
-                  <tr key={m.number}>
-                    <td className="py-2 pr-3">
-                      <Link href={`/c/${slug}/m/${m.number}`} className="no-underline hover:underline">
-                        <span className="block">{m.title ?? `Meeting ${m.number}`}</span>
-                        <span className="block text-xs text-fg-muted">{formatDate(m.date, { weekday: false })}</span>
-                      </Link>
-                    </td>
-                    <td className="px-2 py-2">{m.came ?? <span className="text-fg-muted">not marked</span>}</td>
-                    <td className="px-2 py-2">{m.rated ? `${m.finished} of ${m.rated}` : "–"}</td>
-                    <td className="px-2 py-2">{m.stars != null ? <Stars value={Math.round(m.stars * 2) / 2} size={13} label={`${m.stars.toFixed(1)} out of 5`} /> : "–"}</td>
-                    <td className="py-2 pl-2">{m.questions || "–"}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </section>
-      )}
+      {history}
 
       {s.signs.length > 0 && (
         <section aria-labelledby={`signs${idp}`} className="card mt-6 p-5">
