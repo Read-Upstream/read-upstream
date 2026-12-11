@@ -1,3 +1,5 @@
+import type { ReactNode } from "react";
+import Link from "next/link";
 import { Cover } from "./Cover";
 import { Stars } from "./Stars";
 import { meetingDateLabel } from "@/lib/history";
@@ -77,21 +79,54 @@ export function MeetingWhen({ m, time, tz, prefix, className = "eyebrow" }: { m:
   );
 }
 
-export function MeetingHeader({ m, time, tz, big = false }: { m: Meeting; time?: string | null; tz?: string | null; big?: boolean }) {
+export function MeetingHeader({
+  m,
+  time,
+  tz,
+  big = false,
+  href,
+  children,
+}: {
+  m: Meeting;
+  time?: string | null;
+  tz?: string | null;
+  big?: boolean;
+  /** The meeting's own page: the cover and title open it (Jordan, 11 Dec). */
+  href?: string;
+  /** More lines under the author, in the text column (the club page puts the place here). */
+  children?: ReactNode;
+}) {
+  const title = m.book_title ? <em className="not-italic">{m.book_title}</em> : "Book to be chosen";
+  const cover = (
+    <Cover
+      src={m.book_cover_url}
+      title={m.book_title ?? "Book to be chosen"}
+      author={m.book_author}
+      className={big ? "w-24 sm:w-28" : "w-16"}
+    />
+  );
   return (
     <div className="flex gap-4">
-      <Cover
-        src={m.book_cover_url}
-        title={m.book_title ?? "Book to be chosen"}
-        author={m.book_author}
-        className={big ? "w-24 sm:w-28" : "w-16"}
-      />
+      {href ? (
+        <Link href={href} tabIndex={-1} aria-hidden="true" className="shrink-0 self-start transition-opacity hover:opacity-85">
+          {cover}
+        </Link>
+      ) : (
+        cover
+      )}
       <div className="min-w-0">
         <MeetingWhen m={m} time={time} tz={tz} />
         <h3 className={`${big ? "text-heading" : "text-subheading"} mt-1 leading-snug`}>
-          {m.book_title ? <em className="not-italic">{m.book_title}</em> : "Book to be chosen"}
+          {href ? (
+            <Link href={href} className="text-fg no-underline hover:underline">
+              {title}
+            </Link>
+          ) : (
+            title
+          )}
         </h3>
         {m.book_author && <p className="text-fg-muted">{m.book_author}</p>}
+        {children}
       </div>
     </div>
   );

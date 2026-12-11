@@ -17,6 +17,7 @@ export function EventRow({
   status,
   statusStrong = false,
   manage,
+  more,
 }: {
   href?: string;
   art: ReactNode;
@@ -27,11 +28,13 @@ export function EventRow({
   /** A call to action (e.g. "RSVP now") rather than a settled answer. */
   statusStrong?: boolean;
   manage?: { href: string; label?: string };
+  /** More under the status, e.g. the RSVP summary an organizer sees on My Events. */
+  more?: ReactNode;
 }) {
   return (
     <div className={`card relative flex items-center gap-4 p-4 ${href ? "transition-colors hover:border-fg" : ""}`}>
       <span className="shrink-0 self-start">{art}</span>
-      <span className="min-w-0 flex-1">
+      <div className="min-w-0 flex-1">
         {eyebrow && <span className="eyebrow block">{eyebrow}</span>}
         {href ? (
           <Link href={href} className="serif block text-subheading leading-tight text-fg no-underline after:absolute after:inset-0 after:content-['']">
@@ -42,7 +45,8 @@ export function EventRow({
         )}
         {sub && <span className="block text-sm text-fg-muted">{sub}</span>}
         {status && <span className={`mt-1 block text-sm text-fg ${statusStrong ? "font-semibold" : ""}`}>{status}</span>}
-      </span>
+        {more && <div className="mt-3 max-w-md">{more}</div>}
+      </div>
       {manage ? (
         <Link href={manage.href} className="btn-secondary btn-sm relative z-10 shrink-0">
           {manage.label ?? "Manage"}
