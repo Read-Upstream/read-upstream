@@ -267,3 +267,101 @@ export function paceVerdict(wpm: number) {
   if (wpm < 125) return "slow" as const;
   return "ok" as const;
 }
+
+/**
+ * Jordan's test (11 Dec): reading 1 Nephi 1–11 (9,778 words) aloud as fast as he could took 50 minutes, about 196
+ * words a minute. A schedule at 80% of that or faster gets a warning: few groups can keep it up for hours.
+ */
+export const FASTEST_TESTED_WPM = 9778 / 50;
+export const PACE_WARNING_SHARE = 0.8;
+export const PACE_WARNING_WPM = FASTEST_TESTED_WPM * PACE_WARNING_SHARE;
+export const paceWarning = (wpm: number) => wpm >= PACE_WARNING_WPM;
+
+/** A break at a time of day, on one day of the read-a-thon. */
+export type ClockBreak = { day: number; at: number; label: string; minutes: number };
+
+/**
+ * Breaks that follow the clock for any hours: lunch near 12:30 and dinner near 6 when a day spans the meal, and a
+ * 15-minute break so no stretch of reading runs past about two hours.
+ */
+export function clockBreaks(days: DaySpec[]): ClockBreak[] {
+  const out: ClockBreak[] = [];
+  days.forEach((d, i) => {
+    const { s, e } = span(d);
+    const meals: ClockBreak[] = [];
+    for (const [label, at, minutes] of [["Lunch", 12 * 60 + 30, 45], ["Dinner", 18 * 60, 45]] as const) {
+      for (const t of [at, at + 1440]) if (s + 60 <= t && t + minutes + 60 <= e) meals.push({ day: i, at: t, label, minutes });
+    }
+    // Fill the gaps between the start, the meals and the end with short breaks.
+    const marks = [{ at: s, minutes: 0 }, ...meals, { at: e, minutes: 0 }];
+    for (let k = 0; k < marks.length - 1; k++) {
+      const from = marks[k].at + marks[k].minutes;
+      const gap = marks[k + 1].at - from;
+      const n = Math.ceil(gap / 120) - 1;
+      for (let j = 1; j <= n; j++) out.push({ day: i, at: Math.round(from + (gap * j) / (n + 1)), label: "Stretch", minutes: 15 });
+    }
+    out.push(...meals);
+  });
+  return out.sort((a, b) => a.day - b.day || a.at - b.at);
+}
+
+/**
+ * The reading schedule for any book and any hours: breaks at their times of day (clockBreaks), and every chunk read
+ * at one overall pace, all the words over all the reading minutes left after the breaks. Each day ends at the chunk
+ * boundary nearest its end time, so the overnight stop moves with the hours (Jordan, 11 Dec).
+ */
+export function readingPlan(m: Marathon, daySpecs: DaySpec[]) {
+  const breaks = clockBreaks(daySpecs);
+  const total = daySpecs.reduce((a, d) => a + span(d).e - span(d).s, 0);
+  const words = m.chunks.reduce((a, c) => a + c.words, 0);
+  const lay = (wpm: number) => {
+    const n = daySpecs.length;
+    let k = 0;
+    let used = 0;
+    const cuts: number[] = [];
+    const days: DayResult[] = daySpecs.map((d, i) => {
+      const { s, e } = span(d);
+      const last = i === n - 1;
+      const pending = breaks.filter((b) => b.day === i);
+      const rows: Row[] = [];
+      let t = s;
+      let w = 0;
+      const first = k;
+      while (k < m.chunks.length) {
+        if (!last && k >= m.chunks.length - (n - 1 - i)) break;
+        const dur = m.chunks[k].words / wpm;
+        // A break whose time comes before the middle of the next chunk goes first.
+        while (pending.length && pending[0].at <= t + dur / 2 && pending[0].at < e) {
+          const b = pending.shift()!;
+          rows.push({ kind: "break", label: b.label, start: t, end: t + b.minutes });
+          t += b.minutes;
+          used += b.minutes;
+        }
+        if (!last && k > first && t + dur - e > e - t) break;
+        rows.push({ kind: "chunk", chunk: m.chunks[k], start: t, end: t + dur, done: false });
+        t += dur;
+        w += m.chunks[k].words;
+        k++;
+      }
+      // A trailing break: drop it rather than end the day on one.
+      while (rows.length && rows[rows.length - 1].kind === "break") {
+        const b = rows.pop()!;
+        used -= b.end - b.start;
+        t -= b.end - b.start;
+      }
+      if (!last) cuts.push(k);
+      return { label: d.label, start: s, end: e, rows, words: w, readingMinutes: Math.max(1, w / wpm), wpm, finishAt: t, overrun: t - e };
+    });
+    return { days, cuts, used };
+  };
+  // The pace depends on which breaks fall inside the reading, and they on the pace: settle it in a few rounds.
+  let wpm = words / Math.max(1, total - breaks.reduce((a, b) => a + b.minutes, 0));
+  let r = lay(wpm);
+  for (let i = 0; i < 4; i++) {
+    const next = words / Math.max(1, total - r.used);
+    if (Math.abs(next - wpm) < 0.5) break;
+    wpm = next;
+    r = lay(wpm);
+  }
+  return { days: r.days, cuts: r.cuts, night: r.cuts[0] ?? m.chunks.length, wpm };
+}

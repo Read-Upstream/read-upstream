@@ -15,7 +15,7 @@ import {
   schedule,
   toInputTime,
 } from "@/lib/marathons";
-import { ReadingSchedule } from "@/components/ReadingSchedule";
+import { PaceWarning, ReadingSchedule } from "@/components/ReadingSchedule";
 
 export function Planner({ m }: { m: Marathon }) {
   const [presetId, setPresetId] = useState(m.presets[0]?.id ?? "");
@@ -211,6 +211,7 @@ export function Planner({ m }: { m: Marathon }) {
               Overall: about {Math.round(wpm)} words a minute, the same pace for every chunk.
             </p>
           )}
+          <PaceWarning wpm={wpm} />
           {days.map((d, i) => {
             const v = paceVerdict(d.wpm);
             return (

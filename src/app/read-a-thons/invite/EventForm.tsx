@@ -3,7 +3,8 @@
 import { useMemo, useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import { createMarathonEvent, saveMarathonEvent, type EventFormState } from "@/app/marathon-actions";
-import { MARATHONS, STEADY_WPM, TYPICAL_HIGH, TYPICAL_LOW, planFromPreset, schedule } from "@/lib/marathons";
+import { MARATHONS, readingPlan } from "@/lib/marathons";
+import { PaceWarning } from "@/components/ReadingSchedule";
 import { MIN_PAGES, OWN_BOOK_ID, bookMarathon } from "@/lib/book-marathon";
 import { BookChoice, type Choice } from "./BookChoice";
 import { SAMPLE_RULES, type EventDetails, type EventPrivate, type Visibility } from "@/lib/marathon-event-types";
@@ -89,11 +90,7 @@ export function EventForm({
     start: typed[`${gridKey}:${i}:start`] || day.start,
     end: typed[`${gridKey}:${i}:end`] || day.end,
   }));
-  const pace = (() => {
-    if (!m || !preset || !liveDays.length) return null;
-    const r = schedule(m, { ...planFromPreset(preset), days: liveDays, nightAfter: null });
-    return { wpm: r.wpm, hours: m.words / STEADY_WPM / 60 };
-  })();
+  const pace = m && preset && liveDays.length ? readingPlan(m, liveDays).wpm : null;
 
   function chooseBook(c: Choice | null) {
     // A different book starts on its best-fitting format; editing the page count keeps the chosen one if it still fits.
@@ -159,7 +156,14 @@ export function EventForm({
             </fieldset>
           ))}
         </div>
-        {pace && <PaceNote {...pace} />}
+        {pace !== null && (
+          <>
+            <p className="text-sm text-fg-muted">
+              Every chunk is read at about {Math.round(pace)} words a minute, with lunch, dinner and short breaks at their usual times.
+            </p>
+            <PaceWarning wpm={pace} />
+          </>
+        )}
         <fieldset>
           <legend className="label">Show times as</legend>
           <div className="mt-1 flex flex-wrap gap-x-6 gap-y-2">
@@ -352,19 +356,5 @@ export function EventForm({
         {pending ? "Saving…" : edit ? "Save changes" : "Make the invite"}
       </button>
     </form>
-  );
-}
-
-/**
- * The pace these times work out to, as a small note: the organizer's hours stay as they set them. Jordan's test
- * (11 Dec): reading as fast as he could came to about 196 words a minute.
- */
-function PaceNote({ wpm }: { wpm: number; hours: number }) {
-  const n = Math.round(wpm);
-  return (
-    <p role="status" className="text-sm text-fg-muted">
-      Every chunk is read at about {n} words a minute
-      {n > TYPICAL_HIGH ? `, faster than most groups read aloud (${TYPICAL_LOW} to ${TYPICAL_HIGH}).` : "."}
-    </p>
   );
 }

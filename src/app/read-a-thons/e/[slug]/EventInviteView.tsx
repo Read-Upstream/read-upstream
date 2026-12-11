@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { fmtHours, readingHours, fmtTime, parseTime, planFromPreset, schedule, type Marathon } from "@/lib/marathons";
-import { ReadingSchedule } from "@/components/ReadingSchedule";
+import { fmtHours, readingHours, fmtTime, parseTime, readingPlan, type Marathon } from "@/lib/marathons";
+import { PaceWarning, ReadingSchedule } from "@/components/ReadingSchedule";
 import { chaperonesStillNeeded, dateLabel, fmtDate, type PublicEvent } from "@/lib/marathon-event-types";
 import { Mark } from "@/components/Mark";
 import { Cover } from "@/components/Cover";
@@ -28,9 +28,8 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
   const stillNeeded = chaperonesStillNeeded(d, ev.chaperoneSignups);
   const chaperoneSignup = d.overnight || Boolean(d.chaperonesNeeded);
   const moreLine = stillNeeded > 0 ? `We need ${stillNeeded} more chaperone${stillNeeded === 1 ? "" : "s"}.` : null;
-  // The organizer's own times with the format's breaks: the same done-by times as the wall chart.
-  const preset = m.presets.find((p) => p.id === d.presetId) ?? m.presets[0];
-  const plan = schedule(m, { ...planFromPreset(preset), days: d.days, nightAfter: null });
+  // The organizer's own hours, with meals and breaks at their times of day and one pace throughout.
+  const plan = readingPlan(m, d.days);
   const hours = Math.round(
     d.days.reduce((a, day) => {
       let e = parseTime(day.end);
@@ -126,6 +125,7 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
           {two && <> Overnight {plan.cuts.length > 1 ? "stops" : "stop"} after {plan.cuts.map((c) => m.chunks[c - 1].label).join(" and ")}.</>}
         </p>
         <div className="mt-4">
+          <PaceWarning wpm={plan.wpm} className="mb-4" />
           <ReadingSchedule days={plan.days} tf={d.timeFormat ?? "12h"} headingLevel="h3" />
         </div>
       </section>
