@@ -1,0 +1,68 @@
+{
+ "slug": "our-culture-whats-left-of-it",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Theodore Dalrymple, the pen name of Anthony Daniels, a British prison doctor and psychiatrist, gathers essays on culture and society. Drawing on his patients and on literature from Shakespeare to Turgenev, he argues that the decline of manners, family and moral standards has hurt the poor most of all.",
+ "whyNow": "It is a sharp, provocative cultural critique. A club can debate it.",
+ "setting": {
+  "place": "Britain",
+  "time": "Published 2005"
+ },
+ "themes": [
+  "Culture",
+  "Morality",
+  "Poverty",
+  "Literature"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Descriptions of violence and abuse among patients."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which essay struck you most?",
+    "Do you agree with Dalrymple?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does he say culture matters to the poor?",
+    "What does he see in Shakespeare?",
+    "What does he blame for decline?",
+    "What would critics say?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What culture do you want to pass on?",
+    "How do you teach kids manners?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read one Shakespeare scene he discusses."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

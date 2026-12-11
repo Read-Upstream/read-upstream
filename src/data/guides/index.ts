@@ -58,801 +58,826 @@ import g54 from "./amelia-bedelia.json";
 import g55 from "./american-kingpin.json";
 import g56 from "./americanah.json";
 import g57 from "./an-american-tragedy.json";
-import g58 from "./and-then-there-were-none.json";
-import g59 from "./andersens-fairy-tales.json";
-import g60 from "./animal-farm.json";
-import g61 from "./anna-karenina.json";
-import g62 from "./appointment-in-samarra.json";
-import g63 from "./are-you-there-god-its-me-margaret.json";
-import g64 from "./atlas-shrugged.json";
-import g65 from "./atonement.json";
-import g66 from "./band-of-brothers.json";
-import g67 from "./because-of-winn-dixie.json";
-import g68 from "./beezus-and-ramona.json";
-import g69 from "./beloved.json";
-import g70 from "./ben-hur-a-tale-of-the-christ.json";
-import g71 from "./beneath-a-scarlet-sky.json";
-import g72 from "./beyond-good-and-evil.json";
-import g73 from "./big-book-of-the-berenstain-bears-and-the-rest-of-the-series-this-book-is-a-great.json";
-import g74 from "./black-beauty.json";
-import g75 from "./black-hawk-down.json";
-import g76 from "./blood-meridian.json";
-import g77 from "./boys-adrift.json";
-import g78 from "./brave-new-world.json";
-import g79 from "./bread-and-jam-for-frances.json";
-import g80 from "./brideshead-revisited.json";
-import g81 from "./bridge-to-terabithia.json";
-import g82 from "./bridget-joness-diary.json";
-import g83 from "./brown-girl-dreaming.json";
-import g84 from "./bud-not-buddy.json";
-import g85 from "./capital-gains.json";
-import g86 from "./catch-22.json";
-import g87 from "./chaos.json";
-import g88 from "./charlie-and-the-chocolate-factory.json";
-import g89 from "./charlottes-web.json";
-import g90 from "./chicka-chicka-boom-boom.json";
-import g91 from "./co-intelligence.json";
-import g92 from "./code-talker.json";
-import g93 from "./confronting-the-presidents.json";
-import g94 from "./constitution-of-the-united-states.json";
-import g95 from "./corduroy.json";
-import g96 from "./corruptible.json";
-import g97 from "./crime-and-punishment.json";
-import g98 from "./david-copperfield.json";
-import g99 from "./dear-zoo.json";
-import g100 from "./death-comes-for-the-archbishop.json";
-import g101 from "./deliverance.json";
-import g102 from "./democracy-in-america.json";
-import g103 from "./destiny-of-the-republic.json";
-import g104 from "./don-quixote.json";
-import g105 from "./dont-let-the-pigeon-drive-the-bus.json";
-import g106 from "./dune.json";
-import g107 from "./elon-musk.json";
-import g108 from "./empire-of-pain.json";
-import g109 from "./empire-of-the-summer-moon.json";
-import g110 from "./enders-game.json";
-import g111 from "./endurance.json";
-import g112 from "./extreme-ownership.json";
-import g113 from "./fahrenheit-451.json";
-import g114 from "./faith-for-exiles.json";
-import g115 from "./faust.json";
-import g116 from "./fearless.json";
-import g117 from "./fifty-shades-of-grey.json";
-import g118 from "./flash-boys.json";
-import g119 from "./flowers-in-the-attic.json";
-import g120 from "./for-whom-the-bell-tolls.json";
-import g121 from "./frankenstein.json";
-import g122 from "./freakonomics.json";
-import g123 from "./from-here-to-eternity.json";
-import g124 from "./from-the-ground-up.json";
-import g125 from "./from-the-mixed-up-files-of-mrs-basil-e-frankweiler.json";
-import g126 from "./ghost-soldiers.json";
-import g127 from "./gilead.json";
-import g128 from "./girls-on-the-edge.json";
-import g129 from "./go-tell-it-on-the-mountain.json";
-import g130 from "./going-infinite.json";
-import g131 from "./gone-girl.json";
-import g132 from "./gone-with-the-wind.json";
-import g133 from "./goodnight-mister-tom.json";
-import g134 from "./goodnight-moon.json";
-import g135 from "./grandfathers-journey.json";
-import g136 from "./great-expectations.json";
-import g137 from "./green-eggs-and-ham.json";
-import g138 from "./gullivers-travels.json";
-import g139 from "./hamlet.json";
-import g140 from "./harold-and-the-purple-crayon.json";
-import g141 from "./harry-potter-and-the-chamber-of-secrets.json";
-import g142 from "./harry-potter-and-the-goblet-of-fire.json";
-import g143 from "./harry-potter-and-the-prisoner-of-azkaban.json";
-import g144 from "./harry-potter-and-the-sorcerers-stone.json";
-import g145 from "./harry-the-dirty-dog.json";
-import g146 from "./hatchet.json";
-import g147 from "./heart-of-darkness.json";
-import g148 from "./heidi.json";
-import g149 from "./helmet-for-my-pillow.json";
-import g150 from "./hero-of-the-empire.json";
-import g151 from "./hillbilly-elegy.json";
-import g152 from "./his-excellency.json";
-import g153 from "./holes.json";
-import g154 from "./how-to-win-friends-and-influence-people.json";
-import g155 from "./i-claudius.json";
-import g156 from "./i-want-my-hat-back.json";
-import g157 from "./if-you-give-a-mouse-a-cookie.json";
-import g158 from "./in-order-to-live.json";
-import g159 from "./in-search-of-lost-time.json";
-import g160 from "./into-the-wild.json";
-import g161 from "./into-thin-air.json";
-import g162 from "./invisible-man.json";
-import g163 from "./island-of-the-blue-dolphins.json";
-import g164 from "./james-and-the-giant-peach.json";
-import g165 from "./jane-eyre.json";
-import g166 from "./jaws.json";
-import g167 from "./journey.json";
-import g168 from "./julian-is-a-mermaid.json";
-import g169 from "./jumanji.json";
-import g170 from "./kane-and-abel.json";
-import g171 from "./killers-of-the-flower-moon.json";
-import g172 from "./killing-england.json";
-import g173 from "./killing-kennedy.json";
-import g174 from "./killing-the-killers.json";
-import g175 from "./killing-the-mob.json";
-import g176 from "./killing-the-witches.json";
-import g177 from "./knuffle-bunny.json";
-import g178 from "./last-stop-on-market-street.json";
-import g179 from "./legacy-of-ashes.json";
-import g180 from "./les-miserables.json";
-import g181 from "./leviathan-wakes.json";
-import g182 from "./leviathan.json";
-import g183 from "./light-in-august.json";
-import g184 from "./little-house-on-the-prairie.json";
-import g185 from "./little-women.json";
-import g186 from "./lolita.json";
-import g187 from "./lonesome-dove.json";
-import g188 from "./long-walk-to-freedom.json";
-import g189 from "./lord-of-the-flies.json";
-import g190 from "./love-in-the-time-of-cholera.json";
-import g191 from "./love-you-forever.json";
-import g192 from "./loving.json";
-import g193 from "./madame-bovary.json";
-import g194 from "./made-in-america.json";
-import g195 from "./madeline.json";
-import g196 from "./make-way-for-ducklings.json";
-import g197 from "./mans-search-for-meaning.json";
-import g198 from "./march-book-one.json";
-import g199 from "./marco-polo-from-venice-to-xanadu.json";
-import g200 from "./masters-of-the-air.json";
-import g201 from "./matilda.json";
-import g202 from "./meditations.json";
-import g203 from "./memoirs-of-a-geisha.json";
-import g204 from "./middlemarch.json";
-import g205 from "./midnights-children.json";
-import g206 from "./moby-dick.json";
-import g207 from "./moneyball.json";
-import g208 from "./mr-poppers-penguins.json";
-import g209 from "./mrs-dalloway.json";
-import g210 from "./murder-on-the-orient-express.json";
-import g211 from "./narrative-of-the-life-of-frederick-douglass-an-american-slave.json";
-import g212 from "./native-son.json";
-import g213 from "./never-let-me-go.json";
-import g214 from "./new-kid.json";
-import g215 from "./nicomachean-ethics.json";
-import g216 from "./nostromo.json";
-import g217 from "./noughts-and-crosses.json";
-import g218 from "./oedipus-the-king.json";
-import g219 from "./oh-the-places-youll-go.json";
-import g220 from "./oil.json";
-import g221 from "./on-liberty.json";
-import g222 from "./on-the-road.json";
-import g223 from "./one-bullet-away.json";
-import g224 from "./one-day-in-the-life-of-ivan-denisovich.json";
-import g225 from "./one-flew-over-the-cuckoos-nest.json";
-import g226 from "./one-hundred-years-of-solitude.json";
-import g227 from "./one-second-after.json";
-import g228 from "./origin.json";
-import g229 from "./outlaw-platoon.json";
-import g230 from "./owl-moon.json";
-import g231 from "./packs-strength-in-numbers.json";
-import g232 from "./paddle-to-the-sea.json";
-import g233 from "./pale-fire.json";
-import g234 from "./parades-end.json";
-import g235 from "./paradise-lost.json";
-import g236 from "./paradise-regained.json";
-import g237 from "./pastoralia.json";
-import g238 from "./patriotic-gore.json";
-import g239 from "./patriots.json";
-import g240 from "./paul-bunyan-and-other-tall-tales.json";
-import g241 from "./paul-et-virginie.json";
-import g242 from "./paul-reveres-ride.json";
-import g243 from "./pedro-paramo.json";
-import g244 from "./peepo.json";
-import g245 from "./perfume-das-parfum.json";
-import g246 from "./perloo-the-bold.json";
-import g247 from "./permanent-record.json";
-import g248 from "./persepolis.json";
-import g249 from "./persuasion.json";
-import g250 from "./pet.json";
-import g251 from "./pete-the-cat-i-love-my-white-shoes.json";
-import g252 from "./pete-the-cat-series.json";
-import g253 from "./peter-pan.json";
-import g254 from "./peyton-place.json";
-import g255 from "./philosophae-naturalis-principia-mathematica.json";
-import g256 from "./philosophy-and-civilization.json";
-import g257 from "./pilgrim-at-tinker-creek.json";
-import g258 from "./pippi-longstocking.json";
-import g259 from "./planet-omar-accidental-trouble-magnet.json";
-import g260 from "./planetarium.json";
-import g261 from "./play-dreams-and-imitation-in-childhood.json";
-import g262 from "./play-it-as-it-lays.json";
-import g263 from "./plutarch-ten-famous-lives.json";
-import g264 from "./poems-aloud.json";
-import g265 from "./poems.json";
-import g266 from "./point-counterpoint.json";
-import g267 from "./politics.json";
-import g268 from "./pollyanna.json";
-import g269 from "./portnoys-complaint.json";
-import g270 from "./possession.json";
-import g271 from "./postwar.json";
-import g272 from "./prairie-lotus.json";
-import g273 from "./prayer-for-a-child.json";
-import g274 from "./present-at-the-creation.json";
-import g275 from "./press-here.json";
-import g276 from "./pride-and-prejudice.json";
-import g277 from "./princess-smartypants.json";
-import g278 from "./principia-ethica.json";
-import g279 from "./principia-mathematica.json";
-import g280 from "./prisoners-of-geography.json";
-import g281 from "./problems-in-chinas-socialist-economy.json";
-import g282 from "./progress-ten-reasons-to-look-forward-to-the-future.json";
-import g283 from "./psychology-and-alchemy.json";
-import g284 from "./psychology-of-religion-east-and-west.json";
-import g285 from "./pulphead.json";
-import g286 from "./puss-in-boots.json";
-import g287 from "./rabbit-hill.json";
-import g288 from "./rabbit-run.json";
-import g289 from "./radiant-child-the-story-of-young-artist-jean-michel-basquiat.json";
-import g290 from "./radium-girls.json";
-import g291 from "./ragtime.json";
-import g292 from "./rain-makes-applesauce.json";
-import g293 from "./rainbow-boys.json";
-import g294 from "./ramayana.json";
-import g295 from "./random-family.json";
-import g296 from "./rapunzel-grimm.json";
-import g297 from "./rapunzel-zelinsky.json";
-import g298 from "./ready-player-one.json";
-import g299 from "./rebecca.json";
-import g300 from "./red-harvest.json";
-import g301 from "./religion-and-the-rise-of-capitalism.json";
-import g302 from "./resilience.json";
-import g303 from "./revolution-is-not-a-dinner-party.json";
-import g304 from "./revolutionary-road.json";
-import g305 from "./rhetoric.json";
-import g306 from "./rifles-for-watie.json";
-import g307 from "./rikki-tikki-tavi.json";
-import g308 from "./rip-van-winkle.json";
-import g309 from "./river-of-the-gods.json";
-import g310 from "./road-to-wigan-pier.json";
-import g311 from "./robin-hood.json";
-import g312 from "./robinson-crusoe.json";
-import g313 from "./roll-of-thunder-hear-my-cry.json";
-import g314 from "./roller-skates.json";
-import g315 from "./roman-honor.json";
-import g316 from "./ronia-the-robbers-daughter.json";
-import g317 from "./rumpelstiltskin.json";
-import g318 from "./runaway.json";
-import g319 from "./saint-george-and-the-dragon.json";
-import g320 from "./salt-to-the-sea.json";
-import g321 from "./salvage-the-bones.json";
-import g322 from "./sam-bangs-moonshine.json";
-import g323 from "./samuel-johnson.json";
-import g324 from "./sandworm.json";
-import g325 from "./santa-evita.json";
-import g326 from "./sarah-plain-and-tall.json";
-import g327 from "./saxon-math-series.json";
-import g328 from "./say-hello.json";
-import g329 from "./say-nothing.json";
-import g330 from "./sayonara-mrs-kackleman.json";
-import g331 from "./schindlers-list.json";
-import g332 from "./science-and-civilisation-in-china.json";
-import g333 from "./scoop.json";
-import g334 from "./scythe.json";
-import g335 from "./season-of-migration-to-the-north.json";
-import g336 from "./second-treatise-of-government.json";
-import g337 from "./secondhand-time.json";
-import g338 from "./secret-of-the-andes.json";
-import g339 from "./selected-essays-1917-1932.json";
-import g340 from "./self-control-its-kingship-and-majesty.json";
-import g341 from "./self-reliance-and-other-essays.json";
-import g342 from "./sense-and-sensibility.json";
-import g343 from "./sentimental-education.json";
-import g344 from "./septology.json";
-import g345 from "./shadow-and-act.json";
-import g346 from "./shadow-of-a-bull.json";
-import g347 from "./shadow.json";
-import g348 from "./shakespeares-sonnets.json";
-import g349 from "./shakuntala.json";
-import g350 from "./shamanism-archaic-techniques-of-ecstasy.json";
-import g351 from "./sharko-and-hippo.json";
-import g352 from "./sharuko.json";
-import g353 from "./she-a-history-of-adventure.json";
-import g354 from "./shen-of-the-sea.json";
-import g355 from "./shiloh.json";
-import g356 from "./ship-breaker.json";
-import g357 from "./shirley-and-jamila-save-their-summer.json";
-import g358 from "./shirley-chisholm-is-a-verb.json";
-import g359 from "./shogun.json";
-import g360 from "./short-stories.json";
-import g361 from "./show-me-a-sign.json";
-import g362 from "./siddhartha.json";
-import g363 from "./silent-spring.json";
-import g364 from "./silver-sword.json";
-import g365 from "./simon-vs-the-homo-sapiens-agenda.json";
-import g366 from "./sing-unburied-sing.json";
-import g367 from "./sister-carrie.json";
-import g368 from "./six-easy-pieces.json";
-import g369 from "./six-of-crows.json";
-import g370 from "./skellig.json";
-import g371 from "./skunk-and-badger.json";
-import g372 from "./slaughterhouse-five.json";
-import g373 from "./sleeping-beauty.json";
-import g374 from "./slow-loris.json";
-import g375 from "./small-things-like-these.json";
-import g376 from "./smoky-night.json";
-import g377 from "./smoky-the-cow-horse.json";
-import g378 from "./snapdragon.json";
-import g379 from "./snow-crash.json";
-import g380 from "./snow-white-and-the-seven-dwarfs.json";
-import g381 from "./snowflake-bentley.json";
-import g382 from "./snuggle-puppy.json";
-import g383 from "./so-much.json";
-import g384 from "./so-you-want-to-be-president.json";
-import g385 from "./sofia-valdez-future-prez.json";
-import g386 from "./sometimes-a-great-notion.json";
-import g387 from "./son-of-hamas.json";
-import g388 from "./song-and-dance-man.json";
-import g389 from "./song-of-the-swallows.json";
-import g390 from "./sons-and-lovers.json";
-import g391 from "./sophies-choice.json";
-import g392 from "./sophies-world-sofies-verden.json";
-import g393 from "./sounder.json";
-import g394 from "./speak-memory.json";
-import g395 from "./speak.json";
-import g396 from "./spiritual-lives-of-the-great-composers.json";
-import g397 from "./stalin-the-first-in-depth-biography-based-on-explosive-new-documents-from-russia.json";
-import g398 from "./stamped-racism-antiracism-and-you.json";
-import g399 from "./stargirl.json";
-import g400 from "./starship-troopers.json";
-import g401 from "./station-eleven.json";
-import g402 from "./stay-true.json";
-import g403 from "./stellaluna.json";
-import g404 from "./steppenwolf.json";
-import g405 from "./still-connected.json";
-import g406 from "./stolen-focus.json";
-import g407 from "./stories.json";
-import g408 from "./strange-new-world.json";
-import g409 from "./strawberry-girl.json";
-import g410 from "./strega-nona.json";
-import g411 from "./stuart-little.json";
-import g412 from "./studies-in-iconology.json";
-import g413 from "./summer-of-the-monkeys.json";
-import g414 from "./summer-of-the-swans.json";
-import g415 from "./swallows-and-amazons.json";
-import g416 from "./swan-song.json";
-import g417 from "./swiss-family-robinson.json";
-import g418 from "./sylvester-and-the-magic-pebble.json";
-import g419 from "./symbols-of-transformation.json";
-import g420 from "./systemantics-how-systems-work-and-especially-how-they-fail.json";
-import g421 from "./tales-from-silver-lands.json";
-import g422 from "./tales-of-a-fourth-grade-nothing.json";
-import g423 from "./tales-of-the-city.json";
-import g424 from "./tales.json";
-import g425 from "./talking-to-strangers.json";
-import g426 from "./tall-story.json";
-import g427 from "./tarzan-of-the-apes.json";
-import g428 from "./ten-little-fingers-and-ten-little-toes.json";
-import g429 from "./ten-reasons-were-wrong-about-the-world-and-why-things-are-better-than-you-think.json";
-import g430 from "./tender-is-the-night.json";
-import g431 from "./tenth-of-december.json";
-import g432 from "./tess-of-the-durbervilles.json";
-import g433 from "./that-which-is-seen-and-that-which-is-not-seen.json";
-import g434 from "./the-7-habits-of-highly-effective-people.json";
-import g435 from "./the-adventures-of-augie-march.json";
-import g436 from "./the-adventures-of-pinocchio-le-avventure-di-pinocchio.json";
-import g437 from "./the-alchemist-o-alquimista.json";
-import g438 from "./the-art-of-war.json";
-import g439 from "./the-autobiography-of-benjamin-franklin.json";
-import g440 from "./the-autobiography-of-malcolm-x.json";
-import g441 from "./the-bfg.json";
-import g442 from "./the-bible.json";
-import g443 from "./the-big-sleep.json";
-import g444 from "./the-black-and-the-blue.json";
-import g445 from "./the-bomber-mafia.json";
-import g446 from "./the-book-thief.json";
-import g447 from "./the-borrowers.json";
-import g448 from "./the-boys-in-the-boat.json";
-import g449 from "./the-bridge-of-san-luis-rey.json";
-import g450 from "./the-brief-wondrous-life-of-oscar-wao.json";
-import g451 from "./the-brothers-karamazov.json";
-import g452 from "./the-call-of-the-wild.json";
-import g453 from "./the-canterbury-tales.json";
-import g454 from "./the-cat-in-the-hat.json";
-import g455 from "./the-catcher-in-the-rye.json";
-import g456 from "./the-clan-of-the-cave-bear.json";
-import g457 from "./the-code-breaker.json";
-import g458 from "./the-color-purple.json";
-import g459 from "./the-communist-manifesto.json";
-import g460 from "./the-consolations-of-philosophy.json";
-import g461 from "./the-corrections.json";
-import g462 from "./the-count-of-monte-cristo.json";
-import g463 from "./the-crossover.json";
-import g464 from "./the-da-vinci-code.json";
-import g465 from "./the-day-of-the-locust.json";
-import g466 from "./the-day-the-crayons-quit.json";
-import g467 from "./the-death-of-the-heart.json";
-import g468 from "./the-declaration-of-independence.json";
-import g469 from "./the-deficit-myth.json";
-import g470 from "./the-diary-of-anne-frank-het-achterhuis.json";
-import g471 from "./the-divine-comedy-la-divina-commedia.json";
-import g472 from "./the-education-of-henry-adams.json";
-import g473 from "./the-enchanted-hour.json";
-import g474 from "./the-fault-in-our-stars.json";
-import g475 from "./the-federalist-papers.json";
-import g476 from "./the-frog-and-toad-treasury.json";
-import g477 from "./the-ginger-man.json";
-import g478 from "./the-giver.json";
-import g479 from "./the-giving-tree.json";
-import g480 from "./the-glass-castle.json";
-import g481 from "./the-godfather.json";
-import g482 from "./the-golden-notebook.json";
-import g483 from "./the-grapes-of-wrath.json";
-import g484 from "./the-great-escape.json";
-import g485 from "./the-gruffalo.json";
-import g486 from "./the-gulag-archipelago-vol-1-vol-2-vol-3.json";
-import g487 from "./the-heart-is-a-lonely-hunter.json";
-import g488 from "./the-heart-of-the-matter.json";
-import g489 from "./the-help.json";
-import g490 from "./the-hitchhikers-guide-to-the-galaxy.json";
-import g491 from "./the-hobbit.json";
-import g492 from "./the-hound-of-the-baskervilles.json";
-import g493 from "./the-hunger-games.json";
-import g494 from "./the-idiot.json";
-import g495 from "./the-iliad-and-the-odyssey.json";
-import g496 from "./the-interpretation-of-dreams.json";
-import g497 from "./the-killer-angels.json";
-import g498 from "./the-last-of-the-mohicans.json";
-import g499 from "./the-last-stand-of-fox-company.json";
-import g500 from "./the-lion-the-witch-and-the-wardrobe.json";
-import g501 from "./the-little-engine-that-could.json";
-import g502 from "./the-little-prince.json";
-import g503 from "./the-long-goodbye.json";
-import g504 from "./the-looming-tower.json";
-import g505 from "./the-lorax.json";
-import g506 from "./the-lord-of-the-rings.json";
-import g507 from "./the-lost-city-of-z.json";
-import g508 from "./the-lovely-bones.json";
-import g509 from "./the-magic-faraway-tree.json";
-import g510 from "./the-magus.json";
-import g511 from "./the-maltese-falcon.json";
-import g512 from "./the-martian.json";
-import g513 from "./the-master-and-margarita.json";
-import g514 from "./the-meaning-of-relativity.json";
-import g515 from "./the-mote-in-gods-eye.json";
-import g516 from "./the-moviegoer.json";
-import g517 from "./the-mysterious-case-of-rudolf-diesel.json";
-import g518 from "./the-naked-and-the-dead.json";
-import g519 from "./the-neverending-story-die-unendliche-geschichte.json";
-import g520 from "./the-old-man-and-the-sea.json";
-import g521 from "./the-outsiders.json";
-import g522 from "./the-painted-bird.json";
-import g523 from "./the-paper-bag-princess.json";
-import g524 from "./the-paper-boat-a-refugee-story.json";
-import g525 from "./the-passage-of-power.json";
-import g526 from "./the-peloponnesian-war.json";
-import g527 from "./the-phantom-tollbooth.json";
-import g528 from "./the-picture-of-dorian-gray.json";
-import g529 from "./the-pied-piper-of-hamelin.json";
-import g530 from "./the-pilgrims-progress.json";
-import g531 from "./the-pillars-of-the-earth.json";
-import g532 from "./the-plague-la-peste.json";
-import g533 from "./the-plot-against-america.json";
-import g534 from "./the-poet-x.json";
-import g535 from "./the-poky-little-puppy.json";
-import g536 from "./the-polar-express.json";
-import g537 from "./the-postman-always-rings-twice.json";
-import g538 from "./the-postman-from-space.json";
-import g539 from "./the-power-and-the-glory.json";
-import g540 from "./the-power-broker.json";
-import g541 from "./the-power-of-positive-thinking.json";
-import g542 from "./the-present-crisis.json";
-import g543 from "./the-prime-of-miss-jean-brodie.json";
-import g544 from "./the-prince.json";
-import g545 from "./the-princess-and-the-pea.json";
-import g546 from "./the-princess-diaries.json";
-import g547 from "./the-promise-of-american-life.json";
-import g548 from "./the-proper-role-of-government.json";
-import g549 from "./the-proper-study-of-mankind.json";
-import g550 from "./the-prophet.json";
-import g551 from "./the-purpose-driven-life.json";
-import g552 from "./the-quran.json";
-import g553 from "./the-ragged-trousered-philanthropists.json";
-import g554 from "./the-rainbow.json";
-import g555 from "./the-rape-of-nanking.json";
-import g556 from "./the-rational-optimist-how-prosperity-evolves.json";
-import g557 from "./the-real-anthony-fauci.json";
-import g558 from "./the-real-benjamin-franklin.json";
-import g559 from "./the-real-george-washington.json";
-import g560 from "./the-real-mother-goose.json";
-import g561 from "./the-real-thomas-jefferson.json";
-import g562 from "./the-recognitions.json";
-import g563 from "./the-red-and-the-black.json";
-import g564 from "./the-red-balloon.json";
-import g565 from "./the-republic-and-the-laws.json";
-import g566 from "./the-republic.json";
-import g567 from "./the-return.json";
-import g568 from "./the-revolt-of-mamie-stover.json";
-import g569 from "./the-right-stuff.json";
-import g570 from "./the-righteous-mind.json";
-import g571 from "./the-rights-of-man.json";
-import g572 from "./the-rise-and-fall-of-the-third-reich.json";
-import g573 from "./the-rise-of-statistical-thinking-1820-1900.json";
-import g574 from "./the-rise-of-the-west.json";
-import g575 from "./the-rise-of-theodore-roosevelt.json";
-import g576 from "./the-river-of-doubt.json";
-import g577 from "./the-road-not-taken.json";
-import g578 from "./the-road.json";
-import g579 from "./the-robe.json";
-import g580 from "./the-rooster-crows.json";
-import g581 from "./the-runaway-bunny.json";
-import g582 from "./the-sackett-series.json";
-import g583 from "./the-sacred-and-the-profane.json";
-import g584 from "./the-savage-detectives.json";
-import g585 from "./the-screwtape-letters.json";
-import g586 from "./the-second-sex.json";
-import g587 from "./the-second-shift.json";
-import g588 from "./the-second-world-war.json";
-import g589 from "./the-secret-agent.json";
-import g590 from "./the-secret-diary-of-adrian-mole-aged-133-4.json";
-import g591 from "./the-secret-garden.json";
-import g592 from "./the-secret-history.json";
-import g593 from "./the-secret.json";
-import g594 from "./the-sellout.json";
-import g595 from "./the-shack.json";
-import g596 from "./the-shadow-of-the-wind-la-sombra-del-viento.json";
-import g597 from "./the-sheep-pig.json";
-import g598 from "./the-shell-seekers.json";
-import g599 from "./the-sheltering-sky.json";
-import g600 from "./the-sirens-of-titan.json";
-import g601 from "./the-sisterhood-of-the-traveling-pants.json";
-import g602 from "./the-skin-you-live-in.json";
-import g603 from "./the-slave-dancer.json";
-import g604 from "./the-snakehead.json";
-import g605 from "./the-snowman.json";
-import g606 from "./the-snowy-day.json";
-import g607 from "./the-song-of-hiawatha.json";
-import g608 from "./the-sot-weed-factor.json";
-import g609 from "./the-souls-of-black-folk.json";
-import g610 from "./the-sound-and-the-fury.json";
-import g611 from "./the-sound-of-the-mountain.json";
-import g612 from "./the-spirit-of-the-laws.json";
-import g613 from "./the-sportswriter.json";
-import g614 from "./the-spy-and-the-traitor.json";
-import g615 from "./the-spy-who-came-in-from-the-cold.json";
-import g616 from "./the-stand.json";
-import g617 from "./the-stinky-cheese-man-and-other-fairly-stupid-tales.json";
-import g618 from "./the-stone-angel.json";
-import g619 from "./the-storm-whale.json";
-import g620 from "./the-story-of-babar.json";
-import g621 from "./the-story-of-civilization-11-volume-set.json";
-import g622 from "./the-story-of-ferdinand.json";
-import g623 from "./the-story-of-mankind.json";
-import g624 from "./the-story-of-my-experiments-with-truth.json";
-import g625 from "./the-story-of-the-lost-child.json";
-import g626 from "./the-story-of-the-other-wise-man.json";
-import g627 from "./the-story-of-tracy-beaker.json";
-import g628 from "./the-story-of-william-tell.json";
-import g629 from "./the-strange-career-of-jim-crow.json";
-import g630 from "./the-strange-death-of-liberal-england.json";
-import g631 from "./the-stranger.json";
-import g632 from "./the-structure-of-scientific-revolutions.json";
-import g633 from "./the-studs-lonigan-trilogy.json";
-import g634 from "./the-sun-also-rises.json";
-import g635 from "./the-sun-is-also-a-star.json";
-import g636 from "./the-sweet-science.json";
-import g637 from "./the-symbolic-life.json";
-import g638 from "./the-sympathizer.json";
-import g639 from "./the-tale-of-despereaux.json";
-import g640 from "./the-tale-of-genji.json";
-import g641 from "./the-tale-of-peter-rabbit.json";
-import g642 from "./the-talk-conversations-about-race-love-truth.json";
-import g643 from "./the-taming-of-chance.json";
-import g644 from "./the-tao-of-physics.json";
-import g645 from "./the-technology-trap.json";
-import g646 from "./the-thin-red-line.json";
-import g647 from "./the-thorn-birds.json";
-import g648 from "./the-three-billy-goats-gruff.json";
-import g649 from "./the-three-little-pigs.json";
-import g650 from "./the-three-pigs.json";
-import g651 from "./the-three-questions.json";
-import g652 from "./the-tibetan-book-of-living-and-dying.json";
-import g653 from "./the-tiger-who-came-to-tea.json";
-import g654 from "./the-tin-drum.json";
-import g655 from "./the-total-eclipse-of-nestor-lopez.json";
-import g656 from "./the-total-woman.json";
-import g657 from "./the-trial.json";
-import g658 from "./the-true-story-of-the-three-little-pigs.json";
-import g659 from "./the-trumpet-of-the-swan.json";
-import g660 from "./the-trumpeter-of-krakow.json";
-import g661 from "./the-twenty-one-balloons.json";
-import g662 from "./the-twits.json";
-import g663 from "./the-two-parent-privilege.json";
-import g664 from "./the-ugly-duckling.json";
-import g665 from "./the-undefeated.json";
-import g666 from "./the-underground-railroad.json";
-import g667 from "./the-undoing-project.json";
-import g668 from "./the-varieties-of-religious-experience.json";
-import g669 from "./the-vegetarian.json";
-import g670 from "./the-velveteen-rabbit.json";
-import g671 from "./the-very-hungry-caterpillar.json";
-import g672 from "./the-view-from-saturday.json";
-import g673 from "./the-virginian.json";
-import g674 from "./the-voyages-of-doctor-dolittle.json";
-import g675 from "./the-wager.json";
-import g676 from "./the-wapshot-chronicle.json";
-import g677 from "./the-war-against-boys.json";
-import g678 from "./the-war-inevitable.json";
-import g679 from "./the-warmth-of-other-suns.json";
-import g680 from "./the-way-of-all-flesh.json";
-import g681 from "./the-wealth-of-nations.json";
-import g682 from "./the-weight-of-glory.json";
-import g683 from "./the-weirdest-people-in-the-world.json";
-import g684 from "./the-westing-game.json";
-import g685 from "./the-wheel-of-surya.json";
-import g686 from "./the-wheel-of-time.json";
-import g687 from "./the-wheel-on-the-school.json";
-import g688 from "./the-whipping-boy.json";
-import g689 from "./the-white-stag.json";
-import g690 from "./the-wide-wide-sea.json";
-import g691 from "./the-will-to-power.json";
-import g692 from "./the-wind-in-the-willows.json";
-import g693 from "./the-wings-of-the-dove.json";
-import g694 from "./the-witch-of-blackbird-pond.json";
-import g695 from "./the-wolves-of-currumpaw.json";
-import g696 from "./the-woman-in-white.json";
-import g697 from "./the-womens-room.json";
-import g698 from "./the-wonderful-wizard-of-oz.json";
-import g699 from "./the-worlds-religions.json";
-import g700 from "./the-year-of-magical-thinking.json";
-import g701 from "./the-years.json";
-import g702 from "./the-young-guard.json";
-import g703 from "./their-eyes-were-watching-god.json";
-import g704 from "./them.json";
-import g705 from "./theodore-roosevelt-trilogy.json";
-import g706 from "./they-were-strong-and-good.json";
-import g707 from "./thimble-summer.json";
-import g708 from "./things-fall-apart.json";
-import g709 from "./this-boys-life.json";
-import g710 from "./this-is-how-we-do-it.json";
-import g711 from "./this-is-not-my-hat.json";
-import g712 from "./this-is-our-house.json";
-import g713 from "./this-present-darkness.json";
-import g714 from "./thoughts-on-government.json";
-import g715 from "./through-the-magic-mirror.json";
-import g716 from "./thunder-boy-jr.json";
-import g717 from "./thus-spoke-zarathustra.json";
-import g718 from "./tikki-tikki-tembo.json";
-import g719 from "./time-of-wonder.json";
-import g720 from "./tip-of-the-spear.json";
-import g721 from "./to-all-the-boys-ive-loved-before.json";
-import g722 from "./to-the-lighthouse.json";
-import g723 from "./tobacco-road.json";
-import g724 from "./tolstoy.json";
-import g725 from "./tom-sawyer.json";
-import g726 from "./tom-thumb.json";
-import g727 from "./tomorrow-and-tomorrow-and-tomorrow.json";
-import g728 from "./tomorrow-ill-be-brave.json";
-import g729 from "./totto-chan-the-little-girl-at-the-window.json";
-import g730 from "./train-dreams.json";
-import g731 from "./treasure-island.json";
-import g732 from "./tree-of-smoke.json";
-import g733 from "./tristram-shandy.json";
-import g734 from "./triumph-of-the-city.json";
-import g735 from "./tropic-of-cancer.json";
-import g736 from "./trust.json";
-import g737 from "./tuck-everlasting.json";
-import g738 from "./tuesday.json";
-import g739 from "./tuesdays-with-morrie.json";
-import g740 from "./twas-the-night-before-christmas.json";
-import g741 from "./twenty-thousand-leagues-under-the-sea.json";
-import g742 from "./twilight.json";
-import g743 from "./two-essays-on-analytical-psychology.json";
-import g744 from "./two-new-sciences.json";
-import g745 from "./tyrell.json";
-import g746 from "./u-s-a.json";
-import g747 from "./ubik.json";
-import g748 from "./ultra-processed-people.json";
-import g749 from "./ulysses.json";
-import g750 from "./unbroken.json";
-import g751 from "./uncle-bobbys-wedding.json";
-import g752 from "./uncle-styopa.json";
-import g753 from "./uncle-toms-cabin.json";
-import g754 from "./undaunted-courage.json";
-import g755 from "./under-pressure.json";
-import g756 from "./under-the-moon-and-over-the-sea.json";
-import g757 from "./under-the-net.json";
-import g758 from "./under-the-volcano.json";
-import g759 from "./up-a-road-slowly.json";
-import g760 from "./up-from-slavery.json";
-import g761 from "./utopia.json";
-import g762 from "./valiant-ambition.json";
-import g763 from "./valley-of-the-dolls.json";
-import g764 from "./vanity-fair.json";
-import g765 from "./varjak-paw.json";
-import g766 from "./vermeer.json";
-import g767 from "./veronica.json";
-import g768 from "./vicky-angel.json";
-import g769 from "./virgin-soil-upturned.json";
-import g770 from "./walden.json";
-import g771 from "./walk-two-moons.json";
-import g772 from "./war-and-peace.json";
-import g773 from "./watchers.json";
-import g774 from "./watchmen.json";
-import g775 from "./watercress.json";
-import g776 from "./waterless-mountain.json";
-import g777 from "./watership-down.json";
-import g778 from "./ways-to-make-sunshine.json";
-import g779 from "./wayward-lives-beautiful-experiments.json";
-import g780 from "./we-are-not-free.json";
-import g781 from "./we-are-okay.json";
-import g782 from "./we-are-the-ants.json";
-import g783 from "./we-are-the-ship.json";
-import g784 from "./we-are-water-protectors.json";
-import g785 from "./we-dream-of-space.json";
-import g786 from "./we-the-animals.json";
-import g787 from "./we-were-soldiers-once-and-young.json";
-import g788 from "./weetzie-bat.json";
-import g789 from "./were-different-were-the-same.json";
-import g790 from "./were-going-on-a-bear-hunt.json";
-import g791 from "./werewolf-club-rules.json";
-import g792 from "./west-with-the-night.json";
-import g793 from "./what-color-is-your-parachute.json";
-import g794 from "./what-happened-to-you.json";
-import g795 from "./what-sound-is-morning.json";
-import g796 from "./what-to-expect-when-no-ones-expecting.json";
-import g797 from "./what-to-expect-when-youre-expecting.json";
-import g798 from "./when-dimple-met-rishi.json";
-import g799 from "./when-mckinsey-comes-to-town.json";
-import g800 from "./when-stars-are-scattered.json";
-import g801 from "./when-the-moon-was-ours.json";
-import g802 from "./when-the-sea-turned-to-silver.json";
-import g803 from "./when-we-cease-to-understand-the-world.json";
-import g804 from "./when-you-reach-me.json";
-import g805 from "./when-you-trap-a-tiger.json";
-import g806 from "./where-the-crawdads-sing.json";
-import g807 from "./where-the-red-fern-grows.json";
-import g808 from "./where-the-sidewalk-ends.json";
-import g809 from "./where-the-wild-things-are.json";
-import g810 from "./whistle-for-willie.json";
-import g811 from "./white-fang.json";
-import g812 from "./white-noise.json";
-import g813 from "./white-snow-bright-snow.json";
-import g814 from "./white-teeth.json";
-import g815 from "./who-moved-my-cheese.json";
-import g816 from "./why-mosquitoes-buzz-in-peoples-ears.json";
-import g817 from "./why-we-cant-wait.json";
-import g818 from "./why-we-sleep.json";
-import g819 from "./wide-sargasso-sea.json";
-import g820 from "./wild-at-heart.json";
-import g821 from "./wild-swans.json";
-import g822 from "./winesburg-ohio.json";
-import g823 from "./wink.json";
-import g824 from "./winnie-the-pooh.json";
-import g825 from "./witches-of-brooklyn.json";
-import g826 from "./with-the-fire-on-high.json";
-import g827 from "./with-the-old-breed.json";
-import g828 from "./woke-a-young-poets-call-to-justice.json";
-import g829 from "./wolf-hall.json";
-import g830 from "./wolf-in-the-snow.json";
-import g831 from "./wolf-totem.json";
-import g832 from "./women-in-love.json";
-import g833 from "./wonder.json";
-import g834 from "./words-with-power.json";
-import g835 from "./working.json";
-import g836 from "./would-you-rather.json";
-import g837 from "./wrath-of-the-khans.json";
-import g838 from "./wuthering-heights.json";
-import g839 from "./yertle-the-turtle-and-other-stories.json";
-import g840 from "./you-can-heal-your-life.json";
-import g841 from "./you-matter.json";
-import g842 from "./you-should-see-me-in-a-crown.json";
-import g843 from "./young-fu-of-the-upper-yangtze.json";
-import g844 from "./your-brain-on-porn.json";
-import g845 from "./your-erroneous-zones.json";
-import g846 from "./your-name-is-a-song.json";
-import g847 from "./youre-a-bad-man-mr-gum.json";
-import g848 from "./yuzu-the-pet-vet.json";
-import g849 from "./zen-and-the-art-of-motorcycle-maintenance.json";
-import g850 from "./zodiac.json";
-import g851 from "./zorba-the-greek.json";
-import g852 from "./zuleika-dobson.json";
+import g58 from "./an-outline-of-psychoanalysis.json";
+import g59 from "./and-then-there-were-none.json";
+import g60 from "./andersens-fairy-tales.json";
+import g61 from "./animal-farm.json";
+import g62 from "./anna-karenina.json";
+import g63 from "./appointment-in-samarra.json";
+import g64 from "./are-you-there-god-its-me-margaret.json";
+import g65 from "./atlas-shrugged.json";
+import g66 from "./atonement.json";
+import g67 from "./band-of-brothers.json";
+import g68 from "./because-of-winn-dixie.json";
+import g69 from "./beezus-and-ramona.json";
+import g70 from "./beloved.json";
+import g71 from "./ben-hur-a-tale-of-the-christ.json";
+import g72 from "./beneath-a-scarlet-sky.json";
+import g73 from "./beyond-good-and-evil.json";
+import g74 from "./big-book-of-the-berenstain-bears-and-the-rest-of-the-series-this-book-is-a-great.json";
+import g75 from "./black-beauty.json";
+import g76 from "./black-hawk-down.json";
+import g77 from "./blood-meridian.json";
+import g78 from "./boys-adrift.json";
+import g79 from "./brave-new-world.json";
+import g80 from "./bread-and-jam-for-frances.json";
+import g81 from "./brideshead-revisited.json";
+import g82 from "./bridge-to-terabithia.json";
+import g83 from "./bridget-joness-diary.json";
+import g84 from "./brown-girl-dreaming.json";
+import g85 from "./bud-not-buddy.json";
+import g86 from "./capital-gains.json";
+import g87 from "./catch-22.json";
+import g88 from "./chaos.json";
+import g89 from "./charlie-and-the-chocolate-factory.json";
+import g90 from "./charlottes-web.json";
+import g91 from "./chicka-chicka-boom-boom.json";
+import g92 from "./co-intelligence.json";
+import g93 from "./code-talker.json";
+import g94 from "./confronting-the-presidents.json";
+import g95 from "./constitution-of-the-united-states.json";
+import g96 from "./corduroy.json";
+import g97 from "./corruptible.json";
+import g98 from "./crime-and-punishment.json";
+import g99 from "./david-copperfield.json";
+import g100 from "./dear-zoo.json";
+import g101 from "./death-comes-for-the-archbishop.json";
+import g102 from "./deliverance.json";
+import g103 from "./democracy-in-america.json";
+import g104 from "./destiny-of-the-republic.json";
+import g105 from "./don-quixote.json";
+import g106 from "./dont-let-the-pigeon-drive-the-bus.json";
+import g107 from "./dune.json";
+import g108 from "./elon-musk.json";
+import g109 from "./empire-of-pain.json";
+import g110 from "./empire-of-the-summer-moon.json";
+import g111 from "./enders-game.json";
+import g112 from "./endurance.json";
+import g113 from "./extreme-ownership.json";
+import g114 from "./fahrenheit-451.json";
+import g115 from "./faith-for-exiles.json";
+import g116 from "./faust.json";
+import g117 from "./fearless.json";
+import g118 from "./fifty-shades-of-grey.json";
+import g119 from "./flash-boys.json";
+import g120 from "./flowers-in-the-attic.json";
+import g121 from "./for-whom-the-bell-tolls.json";
+import g122 from "./frankenstein.json";
+import g123 from "./freakonomics.json";
+import g124 from "./from-here-to-eternity.json";
+import g125 from "./from-the-ground-up.json";
+import g126 from "./from-the-mixed-up-files-of-mrs-basil-e-frankweiler.json";
+import g127 from "./ghost-soldiers.json";
+import g128 from "./gilead.json";
+import g129 from "./girls-on-the-edge.json";
+import g130 from "./go-tell-it-on-the-mountain.json";
+import g131 from "./going-infinite.json";
+import g132 from "./gone-girl.json";
+import g133 from "./gone-with-the-wind.json";
+import g134 from "./goodnight-mister-tom.json";
+import g135 from "./goodnight-moon.json";
+import g136 from "./grandfathers-journey.json";
+import g137 from "./great-expectations.json";
+import g138 from "./green-eggs-and-ham.json";
+import g139 from "./gullivers-travels.json";
+import g140 from "./hamlet.json";
+import g141 from "./harold-and-the-purple-crayon.json";
+import g142 from "./harry-potter-and-the-chamber-of-secrets.json";
+import g143 from "./harry-potter-and-the-goblet-of-fire.json";
+import g144 from "./harry-potter-and-the-prisoner-of-azkaban.json";
+import g145 from "./harry-potter-and-the-sorcerers-stone.json";
+import g146 from "./harry-the-dirty-dog.json";
+import g147 from "./hatchet.json";
+import g148 from "./heart-of-darkness.json";
+import g149 from "./heidi.json";
+import g150 from "./helmet-for-my-pillow.json";
+import g151 from "./hero-of-the-empire.json";
+import g152 from "./hillbilly-elegy.json";
+import g153 from "./his-excellency.json";
+import g154 from "./holes.json";
+import g155 from "./how-to-win-friends-and-influence-people.json";
+import g156 from "./i-claudius.json";
+import g157 from "./i-want-my-hat-back.json";
+import g158 from "./if-you-give-a-mouse-a-cookie.json";
+import g159 from "./in-order-to-live.json";
+import g160 from "./in-search-of-lost-time.json";
+import g161 from "./into-the-wild.json";
+import g162 from "./into-thin-air.json";
+import g163 from "./invisible-man.json";
+import g164 from "./island-of-the-blue-dolphins.json";
+import g165 from "./james-and-the-giant-peach.json";
+import g166 from "./jane-eyre.json";
+import g167 from "./jaws.json";
+import g168 from "./journey.json";
+import g169 from "./julian-is-a-mermaid.json";
+import g170 from "./jumanji.json";
+import g171 from "./kane-and-abel.json";
+import g172 from "./killers-of-the-flower-moon.json";
+import g173 from "./killing-england.json";
+import g174 from "./killing-kennedy.json";
+import g175 from "./killing-the-killers.json";
+import g176 from "./killing-the-mob.json";
+import g177 from "./killing-the-witches.json";
+import g178 from "./knuffle-bunny.json";
+import g179 from "./last-stop-on-market-street.json";
+import g180 from "./legacy-of-ashes.json";
+import g181 from "./les-miserables.json";
+import g182 from "./leviathan-wakes.json";
+import g183 from "./leviathan.json";
+import g184 from "./light-in-august.json";
+import g185 from "./little-house-on-the-prairie.json";
+import g186 from "./little-women.json";
+import g187 from "./lolita.json";
+import g188 from "./lonesome-dove.json";
+import g189 from "./long-walk-to-freedom.json";
+import g190 from "./lord-of-the-flies.json";
+import g191 from "./love-in-the-time-of-cholera.json";
+import g192 from "./love-you-forever.json";
+import g193 from "./loving.json";
+import g194 from "./madame-bovary.json";
+import g195 from "./made-in-america.json";
+import g196 from "./madeline.json";
+import g197 from "./make-way-for-ducklings.json";
+import g198 from "./mans-search-for-meaning.json";
+import g199 from "./march-book-one.json";
+import g200 from "./marco-polo-from-venice-to-xanadu.json";
+import g201 from "./masters-of-the-air.json";
+import g202 from "./matilda.json";
+import g203 from "./meditations.json";
+import g204 from "./memoirs-of-a-geisha.json";
+import g205 from "./middlemarch.json";
+import g206 from "./midnights-children.json";
+import g207 from "./moby-dick.json";
+import g208 from "./moneyball.json";
+import g209 from "./mr-poppers-penguins.json";
+import g210 from "./mrs-dalloway.json";
+import g211 from "./murder-on-the-orient-express.json";
+import g212 from "./narrative-of-the-life-of-frederick-douglass-an-american-slave.json";
+import g213 from "./native-son.json";
+import g214 from "./never-let-me-go.json";
+import g215 from "./new-kid.json";
+import g216 from "./nicomachean-ethics.json";
+import g217 from "./nostromo.json";
+import g218 from "./noughts-and-crosses.json";
+import g219 from "./oedipus-the-king.json";
+import g220 from "./oh-the-places-youll-go.json";
+import g221 from "./oil.json";
+import g222 from "./on-liberty.json";
+import g223 from "./on-the-revolutions-of-heavenly-spheres.json";
+import g224 from "./on-the-road.json";
+import g225 from "./on-war.json";
+import g226 from "./one-bullet-away.json";
+import g227 from "./one-day-in-the-life-of-ivan-denisovich.json";
+import g228 from "./one-flew-over-the-cuckoos-nest.json";
+import g229 from "./one-hundred-years-of-solitude.json";
+import g230 from "./one-second-after.json";
+import g231 from "./operating-instructions.json";
+import g232 from "./ordinary-men.json";
+import g233 from "./orientalism.json";
+import g234 from "./origin.json";
+import g235 from "./orthodoxy.json";
+import g236 from "./othello.json";
+import g237 from "./our-culture-whats-left-of-it.json";
+import g238 from "./out-of-africa.json";
+import g239 from "./out-of-my-mind.json";
+import g240 from "./out-of-the-dust.json";
+import g241 from "./out-the-door.json";
+import g242 from "./outlander.json";
+import g243 from "./outlaw-platoon.json";
+import g244 from "./outline.json";
+import g245 from "./outside-in.json";
+import g246 from "./overground-railroad.json";
+import g247 from "./owl-babies.json";
+import g248 from "./owl-moon.json";
+import g249 from "./ox-cart-man.json";
+import g250 from "./pachinko.json";
+import g251 from "./packs-strength-in-numbers.json";
+import g252 from "./paddle-to-the-sea.json";
+import g253 from "./pale-fire.json";
+import g254 from "./parades-end.json";
+import g255 from "./paradise-lost.json";
+import g256 from "./paradise-regained.json";
+import g257 from "./pastoralia.json";
+import g258 from "./patriotic-gore.json";
+import g259 from "./patriots.json";
+import g260 from "./paul-bunyan-and-other-tall-tales.json";
+import g261 from "./paul-et-virginie.json";
+import g262 from "./paul-reveres-ride.json";
+import g263 from "./pedro-paramo.json";
+import g264 from "./peepo.json";
+import g265 from "./perfume-das-parfum.json";
+import g266 from "./perloo-the-bold.json";
+import g267 from "./permanent-record.json";
+import g268 from "./persepolis.json";
+import g269 from "./persuasion.json";
+import g270 from "./pet.json";
+import g271 from "./pete-the-cat-i-love-my-white-shoes.json";
+import g272 from "./pete-the-cat-series.json";
+import g273 from "./peter-pan.json";
+import g274 from "./peyton-place.json";
+import g275 from "./philosophae-naturalis-principia-mathematica.json";
+import g276 from "./philosophy-and-civilization.json";
+import g277 from "./pilgrim-at-tinker-creek.json";
+import g278 from "./pippi-longstocking.json";
+import g279 from "./planet-omar-accidental-trouble-magnet.json";
+import g280 from "./planetarium.json";
+import g281 from "./play-dreams-and-imitation-in-childhood.json";
+import g282 from "./play-it-as-it-lays.json";
+import g283 from "./plutarch-ten-famous-lives.json";
+import g284 from "./poems-aloud.json";
+import g285 from "./poems.json";
+import g286 from "./point-counterpoint.json";
+import g287 from "./politics.json";
+import g288 from "./pollyanna.json";
+import g289 from "./portnoys-complaint.json";
+import g290 from "./possession.json";
+import g291 from "./postwar.json";
+import g292 from "./prairie-lotus.json";
+import g293 from "./prayer-for-a-child.json";
+import g294 from "./present-at-the-creation.json";
+import g295 from "./press-here.json";
+import g296 from "./pride-and-prejudice.json";
+import g297 from "./princess-smartypants.json";
+import g298 from "./principia-ethica.json";
+import g299 from "./principia-mathematica.json";
+import g300 from "./prisoners-of-geography.json";
+import g301 from "./problems-in-chinas-socialist-economy.json";
+import g302 from "./progress-ten-reasons-to-look-forward-to-the-future.json";
+import g303 from "./psychology-and-alchemy.json";
+import g304 from "./psychology-of-religion-east-and-west.json";
+import g305 from "./pulphead.json";
+import g306 from "./puss-in-boots.json";
+import g307 from "./rabbit-hill.json";
+import g308 from "./rabbit-run.json";
+import g309 from "./radiant-child-the-story-of-young-artist-jean-michel-basquiat.json";
+import g310 from "./radium-girls.json";
+import g311 from "./ragtime.json";
+import g312 from "./rain-makes-applesauce.json";
+import g313 from "./rainbow-boys.json";
+import g314 from "./ramayana.json";
+import g315 from "./random-family.json";
+import g316 from "./rapunzel-grimm.json";
+import g317 from "./rapunzel-zelinsky.json";
+import g318 from "./ready-player-one.json";
+import g319 from "./rebecca.json";
+import g320 from "./red-harvest.json";
+import g321 from "./religion-and-the-rise-of-capitalism.json";
+import g322 from "./resilience.json";
+import g323 from "./revolution-is-not-a-dinner-party.json";
+import g324 from "./revolutionary-road.json";
+import g325 from "./rhetoric.json";
+import g326 from "./rifles-for-watie.json";
+import g327 from "./rikki-tikki-tavi.json";
+import g328 from "./rip-van-winkle.json";
+import g329 from "./river-of-the-gods.json";
+import g330 from "./road-to-wigan-pier.json";
+import g331 from "./robin-hood.json";
+import g332 from "./robinson-crusoe.json";
+import g333 from "./roll-of-thunder-hear-my-cry.json";
+import g334 from "./roller-skates.json";
+import g335 from "./roman-honor.json";
+import g336 from "./ronia-the-robbers-daughter.json";
+import g337 from "./rumpelstiltskin.json";
+import g338 from "./runaway.json";
+import g339 from "./saint-george-and-the-dragon.json";
+import g340 from "./salt-to-the-sea.json";
+import g341 from "./salvage-the-bones.json";
+import g342 from "./sam-bangs-moonshine.json";
+import g343 from "./samuel-johnson.json";
+import g344 from "./sandworm.json";
+import g345 from "./santa-evita.json";
+import g346 from "./sarah-plain-and-tall.json";
+import g347 from "./saxon-math-series.json";
+import g348 from "./say-hello.json";
+import g349 from "./say-nothing.json";
+import g350 from "./sayonara-mrs-kackleman.json";
+import g351 from "./schindlers-list.json";
+import g352 from "./science-and-civilisation-in-china.json";
+import g353 from "./scoop.json";
+import g354 from "./scythe.json";
+import g355 from "./season-of-migration-to-the-north.json";
+import g356 from "./second-treatise-of-government.json";
+import g357 from "./secondhand-time.json";
+import g358 from "./secret-of-the-andes.json";
+import g359 from "./selected-essays-1917-1932.json";
+import g360 from "./self-control-its-kingship-and-majesty.json";
+import g361 from "./self-reliance-and-other-essays.json";
+import g362 from "./sense-and-sensibility.json";
+import g363 from "./sentimental-education.json";
+import g364 from "./septology.json";
+import g365 from "./shadow-and-act.json";
+import g366 from "./shadow-of-a-bull.json";
+import g367 from "./shadow.json";
+import g368 from "./shakespeares-sonnets.json";
+import g369 from "./shakuntala.json";
+import g370 from "./shamanism-archaic-techniques-of-ecstasy.json";
+import g371 from "./sharko-and-hippo.json";
+import g372 from "./sharuko.json";
+import g373 from "./she-a-history-of-adventure.json";
+import g374 from "./shen-of-the-sea.json";
+import g375 from "./shiloh.json";
+import g376 from "./ship-breaker.json";
+import g377 from "./shirley-and-jamila-save-their-summer.json";
+import g378 from "./shirley-chisholm-is-a-verb.json";
+import g379 from "./shogun.json";
+import g380 from "./short-stories.json";
+import g381 from "./show-me-a-sign.json";
+import g382 from "./siddhartha.json";
+import g383 from "./silent-spring.json";
+import g384 from "./silver-sword.json";
+import g385 from "./simon-vs-the-homo-sapiens-agenda.json";
+import g386 from "./sing-unburied-sing.json";
+import g387 from "./sister-carrie.json";
+import g388 from "./six-easy-pieces.json";
+import g389 from "./six-of-crows.json";
+import g390 from "./skellig.json";
+import g391 from "./skunk-and-badger.json";
+import g392 from "./slaughterhouse-five.json";
+import g393 from "./sleeping-beauty.json";
+import g394 from "./slow-loris.json";
+import g395 from "./small-things-like-these.json";
+import g396 from "./smoky-night.json";
+import g397 from "./smoky-the-cow-horse.json";
+import g398 from "./snapdragon.json";
+import g399 from "./snow-crash.json";
+import g400 from "./snow-white-and-the-seven-dwarfs.json";
+import g401 from "./snowflake-bentley.json";
+import g402 from "./snuggle-puppy.json";
+import g403 from "./so-much.json";
+import g404 from "./so-you-want-to-be-president.json";
+import g405 from "./sofia-valdez-future-prez.json";
+import g406 from "./sometimes-a-great-notion.json";
+import g407 from "./son-of-hamas.json";
+import g408 from "./song-and-dance-man.json";
+import g409 from "./song-of-the-swallows.json";
+import g410 from "./sons-and-lovers.json";
+import g411 from "./sophies-choice.json";
+import g412 from "./sophies-world-sofies-verden.json";
+import g413 from "./sounder.json";
+import g414 from "./speak-memory.json";
+import g415 from "./speak.json";
+import g416 from "./spiritual-lives-of-the-great-composers.json";
+import g417 from "./stalin-the-first-in-depth-biography-based-on-explosive-new-documents-from-russia.json";
+import g418 from "./stamped-racism-antiracism-and-you.json";
+import g419 from "./stargirl.json";
+import g420 from "./starship-troopers.json";
+import g421 from "./station-eleven.json";
+import g422 from "./stay-true.json";
+import g423 from "./stellaluna.json";
+import g424 from "./steppenwolf.json";
+import g425 from "./still-connected.json";
+import g426 from "./stolen-focus.json";
+import g427 from "./stories.json";
+import g428 from "./strange-new-world.json";
+import g429 from "./strawberry-girl.json";
+import g430 from "./strega-nona.json";
+import g431 from "./stuart-little.json";
+import g432 from "./studies-in-iconology.json";
+import g433 from "./summer-of-the-monkeys.json";
+import g434 from "./summer-of-the-swans.json";
+import g435 from "./swallows-and-amazons.json";
+import g436 from "./swan-song.json";
+import g437 from "./swiss-family-robinson.json";
+import g438 from "./sylvester-and-the-magic-pebble.json";
+import g439 from "./symbols-of-transformation.json";
+import g440 from "./systemantics-how-systems-work-and-especially-how-they-fail.json";
+import g441 from "./tales-from-silver-lands.json";
+import g442 from "./tales-of-a-fourth-grade-nothing.json";
+import g443 from "./tales-of-the-city.json";
+import g444 from "./tales.json";
+import g445 from "./talking-to-strangers.json";
+import g446 from "./tall-story.json";
+import g447 from "./tarzan-of-the-apes.json";
+import g448 from "./ten-little-fingers-and-ten-little-toes.json";
+import g449 from "./ten-reasons-were-wrong-about-the-world-and-why-things-are-better-than-you-think.json";
+import g450 from "./tender-is-the-night.json";
+import g451 from "./tenth-of-december.json";
+import g452 from "./tess-of-the-durbervilles.json";
+import g453 from "./that-which-is-seen-and-that-which-is-not-seen.json";
+import g454 from "./the-7-habits-of-highly-effective-people.json";
+import g455 from "./the-adventures-of-augie-march.json";
+import g456 from "./the-adventures-of-pinocchio-le-avventure-di-pinocchio.json";
+import g457 from "./the-alchemist-o-alquimista.json";
+import g458 from "./the-art-of-war.json";
+import g459 from "./the-autobiography-of-benjamin-franklin.json";
+import g460 from "./the-autobiography-of-malcolm-x.json";
+import g461 from "./the-bfg.json";
+import g462 from "./the-bible.json";
+import g463 from "./the-big-sleep.json";
+import g464 from "./the-black-and-the-blue.json";
+import g465 from "./the-bomber-mafia.json";
+import g466 from "./the-book-thief.json";
+import g467 from "./the-borrowers.json";
+import g468 from "./the-boys-in-the-boat.json";
+import g469 from "./the-bridge-of-san-luis-rey.json";
+import g470 from "./the-brief-wondrous-life-of-oscar-wao.json";
+import g471 from "./the-brothers-karamazov.json";
+import g472 from "./the-call-of-the-wild.json";
+import g473 from "./the-canterbury-tales.json";
+import g474 from "./the-cat-in-the-hat.json";
+import g475 from "./the-catcher-in-the-rye.json";
+import g476 from "./the-clan-of-the-cave-bear.json";
+import g477 from "./the-code-breaker.json";
+import g478 from "./the-color-purple.json";
+import g479 from "./the-communist-manifesto.json";
+import g480 from "./the-consolations-of-philosophy.json";
+import g481 from "./the-corrections.json";
+import g482 from "./the-count-of-monte-cristo.json";
+import g483 from "./the-crossover.json";
+import g484 from "./the-da-vinci-code.json";
+import g485 from "./the-day-of-the-locust.json";
+import g486 from "./the-day-the-crayons-quit.json";
+import g487 from "./the-death-of-the-heart.json";
+import g488 from "./the-declaration-of-independence.json";
+import g489 from "./the-deficit-myth.json";
+import g490 from "./the-diary-of-anne-frank-het-achterhuis.json";
+import g491 from "./the-divine-comedy-la-divina-commedia.json";
+import g492 from "./the-education-of-henry-adams.json";
+import g493 from "./the-enchanted-hour.json";
+import g494 from "./the-fault-in-our-stars.json";
+import g495 from "./the-federalist-papers.json";
+import g496 from "./the-frog-and-toad-treasury.json";
+import g497 from "./the-ginger-man.json";
+import g498 from "./the-giver.json";
+import g499 from "./the-giving-tree.json";
+import g500 from "./the-glass-castle.json";
+import g501 from "./the-godfather.json";
+import g502 from "./the-golden-notebook.json";
+import g503 from "./the-grapes-of-wrath.json";
+import g504 from "./the-great-escape.json";
+import g505 from "./the-gruffalo.json";
+import g506 from "./the-gulag-archipelago-vol-1-vol-2-vol-3.json";
+import g507 from "./the-heart-is-a-lonely-hunter.json";
+import g508 from "./the-heart-of-the-matter.json";
+import g509 from "./the-help.json";
+import g510 from "./the-hitchhikers-guide-to-the-galaxy.json";
+import g511 from "./the-hobbit.json";
+import g512 from "./the-hound-of-the-baskervilles.json";
+import g513 from "./the-hunger-games.json";
+import g514 from "./the-idiot.json";
+import g515 from "./the-iliad-and-the-odyssey.json";
+import g516 from "./the-interpretation-of-dreams.json";
+import g517 from "./the-killer-angels.json";
+import g518 from "./the-last-of-the-mohicans.json";
+import g519 from "./the-last-stand-of-fox-company.json";
+import g520 from "./the-lion-the-witch-and-the-wardrobe.json";
+import g521 from "./the-little-engine-that-could.json";
+import g522 from "./the-little-prince.json";
+import g523 from "./the-long-goodbye.json";
+import g524 from "./the-looming-tower.json";
+import g525 from "./the-lorax.json";
+import g526 from "./the-lord-of-the-rings.json";
+import g527 from "./the-lost-city-of-z.json";
+import g528 from "./the-lovely-bones.json";
+import g529 from "./the-magic-faraway-tree.json";
+import g530 from "./the-magus.json";
+import g531 from "./the-maltese-falcon.json";
+import g532 from "./the-martian.json";
+import g533 from "./the-master-and-margarita.json";
+import g534 from "./the-meaning-of-relativity.json";
+import g535 from "./the-mote-in-gods-eye.json";
+import g536 from "./the-moviegoer.json";
+import g537 from "./the-mysterious-case-of-rudolf-diesel.json";
+import g538 from "./the-naked-and-the-dead.json";
+import g539 from "./the-neverending-story-die-unendliche-geschichte.json";
+import g540 from "./the-old-man-and-the-sea.json";
+import g541 from "./the-open-society-and-its-enemies.json";
+import g542 from "./the-original-torah.json";
+import g543 from "./the-origins-and-history-of-consciousness.json";
+import g544 from "./the-outsiders.json";
+import g545 from "./the-overstory.json";
+import g546 from "./the-owl-service.json";
+import g547 from "./the-painted-bird.json";
+import g548 from "./the-paper-bag-princess.json";
+import g549 from "./the-paper-boat-a-refugee-story.json";
+import g550 from "./the-passage-of-power.json";
+import g551 from "./the-peloponnesian-war.json";
+import g552 from "./the-phantom-tollbooth.json";
+import g553 from "./the-picture-of-dorian-gray.json";
+import g554 from "./the-pied-piper-of-hamelin.json";
+import g555 from "./the-pilgrims-progress.json";
+import g556 from "./the-pillars-of-the-earth.json";
+import g557 from "./the-plague-la-peste.json";
+import g558 from "./the-plot-against-america.json";
+import g559 from "./the-poet-x.json";
+import g560 from "./the-poky-little-puppy.json";
+import g561 from "./the-polar-express.json";
+import g562 from "./the-postman-always-rings-twice.json";
+import g563 from "./the-postman-from-space.json";
+import g564 from "./the-power-and-the-glory.json";
+import g565 from "./the-power-broker.json";
+import g566 from "./the-power-of-positive-thinking.json";
+import g567 from "./the-present-crisis.json";
+import g568 from "./the-prime-of-miss-jean-brodie.json";
+import g569 from "./the-prince.json";
+import g570 from "./the-princess-and-the-pea.json";
+import g571 from "./the-princess-diaries.json";
+import g572 from "./the-promise-of-american-life.json";
+import g573 from "./the-proper-role-of-government.json";
+import g574 from "./the-proper-study-of-mankind.json";
+import g575 from "./the-prophet.json";
+import g576 from "./the-purpose-driven-life.json";
+import g577 from "./the-quran.json";
+import g578 from "./the-ragged-trousered-philanthropists.json";
+import g579 from "./the-rainbow.json";
+import g580 from "./the-rape-of-nanking.json";
+import g581 from "./the-rational-optimist-how-prosperity-evolves.json";
+import g582 from "./the-real-anthony-fauci.json";
+import g583 from "./the-real-benjamin-franklin.json";
+import g584 from "./the-real-george-washington.json";
+import g585 from "./the-real-mother-goose.json";
+import g586 from "./the-real-thomas-jefferson.json";
+import g587 from "./the-recognitions.json";
+import g588 from "./the-red-and-the-black.json";
+import g589 from "./the-red-balloon.json";
+import g590 from "./the-republic-and-the-laws.json";
+import g591 from "./the-republic.json";
+import g592 from "./the-return.json";
+import g593 from "./the-revolt-of-mamie-stover.json";
+import g594 from "./the-right-stuff.json";
+import g595 from "./the-righteous-mind.json";
+import g596 from "./the-rights-of-man.json";
+import g597 from "./the-rise-and-fall-of-the-third-reich.json";
+import g598 from "./the-rise-of-statistical-thinking-1820-1900.json";
+import g599 from "./the-rise-of-the-west.json";
+import g600 from "./the-rise-of-theodore-roosevelt.json";
+import g601 from "./the-river-of-doubt.json";
+import g602 from "./the-road-not-taken.json";
+import g603 from "./the-road.json";
+import g604 from "./the-robe.json";
+import g605 from "./the-rooster-crows.json";
+import g606 from "./the-runaway-bunny.json";
+import g607 from "./the-sackett-series.json";
+import g608 from "./the-sacred-and-the-profane.json";
+import g609 from "./the-savage-detectives.json";
+import g610 from "./the-screwtape-letters.json";
+import g611 from "./the-second-sex.json";
+import g612 from "./the-second-shift.json";
+import g613 from "./the-second-world-war.json";
+import g614 from "./the-secret-agent.json";
+import g615 from "./the-secret-diary-of-adrian-mole-aged-133-4.json";
+import g616 from "./the-secret-garden.json";
+import g617 from "./the-secret-history.json";
+import g618 from "./the-secret.json";
+import g619 from "./the-sellout.json";
+import g620 from "./the-shack.json";
+import g621 from "./the-shadow-of-the-wind-la-sombra-del-viento.json";
+import g622 from "./the-sheep-pig.json";
+import g623 from "./the-shell-seekers.json";
+import g624 from "./the-sheltering-sky.json";
+import g625 from "./the-sirens-of-titan.json";
+import g626 from "./the-sisterhood-of-the-traveling-pants.json";
+import g627 from "./the-skin-you-live-in.json";
+import g628 from "./the-slave-dancer.json";
+import g629 from "./the-snakehead.json";
+import g630 from "./the-snowman.json";
+import g631 from "./the-snowy-day.json";
+import g632 from "./the-song-of-hiawatha.json";
+import g633 from "./the-sot-weed-factor.json";
+import g634 from "./the-souls-of-black-folk.json";
+import g635 from "./the-sound-and-the-fury.json";
+import g636 from "./the-sound-of-the-mountain.json";
+import g637 from "./the-spirit-of-the-laws.json";
+import g638 from "./the-sportswriter.json";
+import g639 from "./the-spy-and-the-traitor.json";
+import g640 from "./the-spy-who-came-in-from-the-cold.json";
+import g641 from "./the-stand.json";
+import g642 from "./the-stinky-cheese-man-and-other-fairly-stupid-tales.json";
+import g643 from "./the-stone-angel.json";
+import g644 from "./the-storm-whale.json";
+import g645 from "./the-story-of-babar.json";
+import g646 from "./the-story-of-civilization-11-volume-set.json";
+import g647 from "./the-story-of-ferdinand.json";
+import g648 from "./the-story-of-mankind.json";
+import g649 from "./the-story-of-my-experiments-with-truth.json";
+import g650 from "./the-story-of-the-lost-child.json";
+import g651 from "./the-story-of-the-other-wise-man.json";
+import g652 from "./the-story-of-tracy-beaker.json";
+import g653 from "./the-story-of-william-tell.json";
+import g654 from "./the-strange-career-of-jim-crow.json";
+import g655 from "./the-strange-death-of-liberal-england.json";
+import g656 from "./the-stranger.json";
+import g657 from "./the-structure-of-scientific-revolutions.json";
+import g658 from "./the-studs-lonigan-trilogy.json";
+import g659 from "./the-sun-also-rises.json";
+import g660 from "./the-sun-is-also-a-star.json";
+import g661 from "./the-sweet-science.json";
+import g662 from "./the-symbolic-life.json";
+import g663 from "./the-sympathizer.json";
+import g664 from "./the-tale-of-despereaux.json";
+import g665 from "./the-tale-of-genji.json";
+import g666 from "./the-tale-of-peter-rabbit.json";
+import g667 from "./the-talk-conversations-about-race-love-truth.json";
+import g668 from "./the-taming-of-chance.json";
+import g669 from "./the-tao-of-physics.json";
+import g670 from "./the-technology-trap.json";
+import g671 from "./the-thin-red-line.json";
+import g672 from "./the-thorn-birds.json";
+import g673 from "./the-three-billy-goats-gruff.json";
+import g674 from "./the-three-little-pigs.json";
+import g675 from "./the-three-pigs.json";
+import g676 from "./the-three-questions.json";
+import g677 from "./the-tibetan-book-of-living-and-dying.json";
+import g678 from "./the-tiger-who-came-to-tea.json";
+import g679 from "./the-tin-drum.json";
+import g680 from "./the-total-eclipse-of-nestor-lopez.json";
+import g681 from "./the-total-woman.json";
+import g682 from "./the-trial.json";
+import g683 from "./the-true-story-of-the-three-little-pigs.json";
+import g684 from "./the-trumpet-of-the-swan.json";
+import g685 from "./the-trumpeter-of-krakow.json";
+import g686 from "./the-twenty-one-balloons.json";
+import g687 from "./the-twits.json";
+import g688 from "./the-two-parent-privilege.json";
+import g689 from "./the-ugly-duckling.json";
+import g690 from "./the-undefeated.json";
+import g691 from "./the-underground-railroad.json";
+import g692 from "./the-undoing-project.json";
+import g693 from "./the-varieties-of-religious-experience.json";
+import g694 from "./the-vegetarian.json";
+import g695 from "./the-velveteen-rabbit.json";
+import g696 from "./the-very-hungry-caterpillar.json";
+import g697 from "./the-view-from-saturday.json";
+import g698 from "./the-virginian.json";
+import g699 from "./the-voyages-of-doctor-dolittle.json";
+import g700 from "./the-wager.json";
+import g701 from "./the-wapshot-chronicle.json";
+import g702 from "./the-war-against-boys.json";
+import g703 from "./the-war-inevitable.json";
+import g704 from "./the-warmth-of-other-suns.json";
+import g705 from "./the-way-of-all-flesh.json";
+import g706 from "./the-wealth-of-nations.json";
+import g707 from "./the-weight-of-glory.json";
+import g708 from "./the-weirdest-people-in-the-world.json";
+import g709 from "./the-westing-game.json";
+import g710 from "./the-wheel-of-surya.json";
+import g711 from "./the-wheel-of-time.json";
+import g712 from "./the-wheel-on-the-school.json";
+import g713 from "./the-whipping-boy.json";
+import g714 from "./the-white-stag.json";
+import g715 from "./the-wide-wide-sea.json";
+import g716 from "./the-will-to-power.json";
+import g717 from "./the-wind-in-the-willows.json";
+import g718 from "./the-wings-of-the-dove.json";
+import g719 from "./the-witch-of-blackbird-pond.json";
+import g720 from "./the-wolves-of-currumpaw.json";
+import g721 from "./the-woman-in-white.json";
+import g722 from "./the-womens-room.json";
+import g723 from "./the-wonderful-wizard-of-oz.json";
+import g724 from "./the-worlds-religions.json";
+import g725 from "./the-year-of-magical-thinking.json";
+import g726 from "./the-years.json";
+import g727 from "./the-young-guard.json";
+import g728 from "./their-eyes-were-watching-god.json";
+import g729 from "./them.json";
+import g730 from "./theodore-roosevelt-trilogy.json";
+import g731 from "./they-were-strong-and-good.json";
+import g732 from "./thimble-summer.json";
+import g733 from "./things-fall-apart.json";
+import g734 from "./this-boys-life.json";
+import g735 from "./this-is-how-we-do-it.json";
+import g736 from "./this-is-not-my-hat.json";
+import g737 from "./this-is-our-house.json";
+import g738 from "./this-present-darkness.json";
+import g739 from "./thoughts-on-government.json";
+import g740 from "./through-the-magic-mirror.json";
+import g741 from "./thunder-boy-jr.json";
+import g742 from "./thus-spoke-zarathustra.json";
+import g743 from "./tikki-tikki-tembo.json";
+import g744 from "./time-of-wonder.json";
+import g745 from "./tip-of-the-spear.json";
+import g746 from "./to-all-the-boys-ive-loved-before.json";
+import g747 from "./to-the-lighthouse.json";
+import g748 from "./tobacco-road.json";
+import g749 from "./tolstoy.json";
+import g750 from "./tom-sawyer.json";
+import g751 from "./tom-thumb.json";
+import g752 from "./tomorrow-and-tomorrow-and-tomorrow.json";
+import g753 from "./tomorrow-ill-be-brave.json";
+import g754 from "./totto-chan-the-little-girl-at-the-window.json";
+import g755 from "./train-dreams.json";
+import g756 from "./treasure-island.json";
+import g757 from "./tree-of-smoke.json";
+import g758 from "./tristram-shandy.json";
+import g759 from "./triumph-of-the-city.json";
+import g760 from "./tropic-of-cancer.json";
+import g761 from "./trust.json";
+import g762 from "./tuck-everlasting.json";
+import g763 from "./tuesday.json";
+import g764 from "./tuesdays-with-morrie.json";
+import g765 from "./twas-the-night-before-christmas.json";
+import g766 from "./twenty-thousand-leagues-under-the-sea.json";
+import g767 from "./twilight.json";
+import g768 from "./two-essays-on-analytical-psychology.json";
+import g769 from "./two-new-sciences.json";
+import g770 from "./tyrell.json";
+import g771 from "./u-s-a.json";
+import g772 from "./ubik.json";
+import g773 from "./ultra-processed-people.json";
+import g774 from "./ulysses.json";
+import g775 from "./unbroken.json";
+import g776 from "./uncle-bobbys-wedding.json";
+import g777 from "./uncle-styopa.json";
+import g778 from "./uncle-toms-cabin.json";
+import g779 from "./undaunted-courage.json";
+import g780 from "./under-pressure.json";
+import g781 from "./under-the-moon-and-over-the-sea.json";
+import g782 from "./under-the-net.json";
+import g783 from "./under-the-volcano.json";
+import g784 from "./up-a-road-slowly.json";
+import g785 from "./up-from-slavery.json";
+import g786 from "./utopia.json";
+import g787 from "./valiant-ambition.json";
+import g788 from "./valley-of-the-dolls.json";
+import g789 from "./vanity-fair.json";
+import g790 from "./varjak-paw.json";
+import g791 from "./vermeer.json";
+import g792 from "./veronica.json";
+import g793 from "./vicky-angel.json";
+import g794 from "./virgin-soil-upturned.json";
+import g795 from "./walden.json";
+import g796 from "./walk-two-moons.json";
+import g797 from "./war-and-peace.json";
+import g798 from "./watchers.json";
+import g799 from "./watchmen.json";
+import g800 from "./watercress.json";
+import g801 from "./waterless-mountain.json";
+import g802 from "./watership-down.json";
+import g803 from "./ways-to-make-sunshine.json";
+import g804 from "./wayward-lives-beautiful-experiments.json";
+import g805 from "./we-are-not-free.json";
+import g806 from "./we-are-okay.json";
+import g807 from "./we-are-the-ants.json";
+import g808 from "./we-are-the-ship.json";
+import g809 from "./we-are-water-protectors.json";
+import g810 from "./we-dream-of-space.json";
+import g811 from "./we-the-animals.json";
+import g812 from "./we-were-soldiers-once-and-young.json";
+import g813 from "./weetzie-bat.json";
+import g814 from "./were-different-were-the-same.json";
+import g815 from "./were-going-on-a-bear-hunt.json";
+import g816 from "./werewolf-club-rules.json";
+import g817 from "./west-with-the-night.json";
+import g818 from "./what-color-is-your-parachute.json";
+import g819 from "./what-happened-to-you.json";
+import g820 from "./what-sound-is-morning.json";
+import g821 from "./what-to-expect-when-no-ones-expecting.json";
+import g822 from "./what-to-expect-when-youre-expecting.json";
+import g823 from "./when-dimple-met-rishi.json";
+import g824 from "./when-mckinsey-comes-to-town.json";
+import g825 from "./when-stars-are-scattered.json";
+import g826 from "./when-the-moon-was-ours.json";
+import g827 from "./when-the-sea-turned-to-silver.json";
+import g828 from "./when-we-cease-to-understand-the-world.json";
+import g829 from "./when-you-reach-me.json";
+import g830 from "./when-you-trap-a-tiger.json";
+import g831 from "./where-the-crawdads-sing.json";
+import g832 from "./where-the-red-fern-grows.json";
+import g833 from "./where-the-sidewalk-ends.json";
+import g834 from "./where-the-wild-things-are.json";
+import g835 from "./whistle-for-willie.json";
+import g836 from "./white-fang.json";
+import g837 from "./white-noise.json";
+import g838 from "./white-snow-bright-snow.json";
+import g839 from "./white-teeth.json";
+import g840 from "./who-moved-my-cheese.json";
+import g841 from "./why-mosquitoes-buzz-in-peoples-ears.json";
+import g842 from "./why-we-cant-wait.json";
+import g843 from "./why-we-sleep.json";
+import g844 from "./wide-sargasso-sea.json";
+import g845 from "./wild-at-heart.json";
+import g846 from "./wild-swans.json";
+import g847 from "./winesburg-ohio.json";
+import g848 from "./wink.json";
+import g849 from "./winnie-the-pooh.json";
+import g850 from "./witches-of-brooklyn.json";
+import g851 from "./with-the-fire-on-high.json";
+import g852 from "./with-the-old-breed.json";
+import g853 from "./woke-a-young-poets-call-to-justice.json";
+import g854 from "./wolf-hall.json";
+import g855 from "./wolf-in-the-snow.json";
+import g856 from "./wolf-totem.json";
+import g857 from "./women-in-love.json";
+import g858 from "./wonder.json";
+import g859 from "./words-with-power.json";
+import g860 from "./working.json";
+import g861 from "./would-you-rather.json";
+import g862 from "./wrath-of-the-khans.json";
+import g863 from "./wuthering-heights.json";
+import g864 from "./yertle-the-turtle-and-other-stories.json";
+import g865 from "./you-can-heal-your-life.json";
+import g866 from "./you-matter.json";
+import g867 from "./you-should-see-me-in-a-crown.json";
+import g868 from "./young-fu-of-the-upper-yangtze.json";
+import g869 from "./your-brain-on-porn.json";
+import g870 from "./your-erroneous-zones.json";
+import g871 from "./your-name-is-a-song.json";
+import g872 from "./youre-a-bad-man-mr-gum.json";
+import g873 from "./yuzu-the-pet-vet.json";
+import g874 from "./zen-and-the-art-of-motorcycle-maintenance.json";
+import g875 from "./zodiac.json";
+import g876 from "./zorba-the-greek.json";
+import g877 from "./zuleika-dobson.json";
 
 export const JSON_GUIDES: Record<string, BookGuide> = {
   "1776": g0 as BookGuide,
@@ -913,799 +938,824 @@ export const JSON_GUIDES: Record<string, BookGuide> = {
   "american-kingpin": g55 as BookGuide,
   "americanah": g56 as BookGuide,
   "an-american-tragedy": g57 as BookGuide,
-  "and-then-there-were-none": g58 as BookGuide,
-  "andersens-fairy-tales": g59 as BookGuide,
-  "animal-farm": g60 as BookGuide,
-  "anna-karenina": g61 as BookGuide,
-  "appointment-in-samarra": g62 as BookGuide,
-  "are-you-there-god-its-me-margaret": g63 as BookGuide,
-  "atlas-shrugged": g64 as BookGuide,
-  "atonement": g65 as BookGuide,
-  "band-of-brothers": g66 as BookGuide,
-  "because-of-winn-dixie": g67 as BookGuide,
-  "beezus-and-ramona": g68 as BookGuide,
-  "beloved": g69 as BookGuide,
-  "ben-hur-a-tale-of-the-christ": g70 as BookGuide,
-  "beneath-a-scarlet-sky": g71 as BookGuide,
-  "beyond-good-and-evil": g72 as BookGuide,
-  "big-book-of-the-berenstain-bears-and-the-rest-of-the-series-this-book-is-a-great": g73 as BookGuide,
-  "black-beauty": g74 as BookGuide,
-  "black-hawk-down": g75 as BookGuide,
-  "blood-meridian": g76 as BookGuide,
-  "boys-adrift": g77 as BookGuide,
-  "brave-new-world": g78 as BookGuide,
-  "bread-and-jam-for-frances": g79 as BookGuide,
-  "brideshead-revisited": g80 as BookGuide,
-  "bridge-to-terabithia": g81 as BookGuide,
-  "bridget-joness-diary": g82 as BookGuide,
-  "brown-girl-dreaming": g83 as BookGuide,
-  "bud-not-buddy": g84 as BookGuide,
-  "capital-gains": g85 as BookGuide,
-  "catch-22": g86 as BookGuide,
-  "chaos": g87 as BookGuide,
-  "charlie-and-the-chocolate-factory": g88 as BookGuide,
-  "charlottes-web": g89 as BookGuide,
-  "chicka-chicka-boom-boom": g90 as BookGuide,
-  "co-intelligence": g91 as BookGuide,
-  "code-talker": g92 as BookGuide,
-  "confronting-the-presidents": g93 as BookGuide,
-  "constitution-of-the-united-states": g94 as BookGuide,
-  "corduroy": g95 as BookGuide,
-  "corruptible": g96 as BookGuide,
-  "crime-and-punishment": g97 as BookGuide,
-  "david-copperfield": g98 as BookGuide,
-  "dear-zoo": g99 as BookGuide,
-  "death-comes-for-the-archbishop": g100 as BookGuide,
-  "deliverance": g101 as BookGuide,
-  "democracy-in-america": g102 as BookGuide,
-  "destiny-of-the-republic": g103 as BookGuide,
-  "don-quixote": g104 as BookGuide,
-  "dont-let-the-pigeon-drive-the-bus": g105 as BookGuide,
-  "dune": g106 as BookGuide,
-  "elon-musk": g107 as BookGuide,
-  "empire-of-pain": g108 as BookGuide,
-  "empire-of-the-summer-moon": g109 as BookGuide,
-  "enders-game": g110 as BookGuide,
-  "endurance": g111 as BookGuide,
-  "extreme-ownership": g112 as BookGuide,
-  "fahrenheit-451": g113 as BookGuide,
-  "faith-for-exiles": g114 as BookGuide,
-  "faust": g115 as BookGuide,
-  "fearless": g116 as BookGuide,
-  "fifty-shades-of-grey": g117 as BookGuide,
-  "flash-boys": g118 as BookGuide,
-  "flowers-in-the-attic": g119 as BookGuide,
-  "for-whom-the-bell-tolls": g120 as BookGuide,
-  "frankenstein": g121 as BookGuide,
-  "freakonomics": g122 as BookGuide,
-  "from-here-to-eternity": g123 as BookGuide,
-  "from-the-ground-up": g124 as BookGuide,
-  "from-the-mixed-up-files-of-mrs-basil-e-frankweiler": g125 as BookGuide,
-  "ghost-soldiers": g126 as BookGuide,
-  "gilead": g127 as BookGuide,
-  "girls-on-the-edge": g128 as BookGuide,
-  "go-tell-it-on-the-mountain": g129 as BookGuide,
-  "going-infinite": g130 as BookGuide,
-  "gone-girl": g131 as BookGuide,
-  "gone-with-the-wind": g132 as BookGuide,
-  "goodnight-mister-tom": g133 as BookGuide,
-  "goodnight-moon": g134 as BookGuide,
-  "grandfathers-journey": g135 as BookGuide,
-  "great-expectations": g136 as BookGuide,
-  "green-eggs-and-ham": g137 as BookGuide,
-  "gullivers-travels": g138 as BookGuide,
-  "hamlet": g139 as BookGuide,
-  "harold-and-the-purple-crayon": g140 as BookGuide,
-  "harry-potter-and-the-chamber-of-secrets": g141 as BookGuide,
-  "harry-potter-and-the-goblet-of-fire": g142 as BookGuide,
-  "harry-potter-and-the-prisoner-of-azkaban": g143 as BookGuide,
-  "harry-potter-and-the-sorcerers-stone": g144 as BookGuide,
-  "harry-the-dirty-dog": g145 as BookGuide,
-  "hatchet": g146 as BookGuide,
-  "heart-of-darkness": g147 as BookGuide,
-  "heidi": g148 as BookGuide,
-  "helmet-for-my-pillow": g149 as BookGuide,
-  "hero-of-the-empire": g150 as BookGuide,
-  "hillbilly-elegy": g151 as BookGuide,
-  "his-excellency": g152 as BookGuide,
-  "holes": g153 as BookGuide,
-  "how-to-win-friends-and-influence-people": g154 as BookGuide,
-  "i-claudius": g155 as BookGuide,
-  "i-want-my-hat-back": g156 as BookGuide,
-  "if-you-give-a-mouse-a-cookie": g157 as BookGuide,
-  "in-order-to-live": g158 as BookGuide,
-  "in-search-of-lost-time": g159 as BookGuide,
-  "into-the-wild": g160 as BookGuide,
-  "into-thin-air": g161 as BookGuide,
-  "invisible-man": g162 as BookGuide,
-  "island-of-the-blue-dolphins": g163 as BookGuide,
-  "james-and-the-giant-peach": g164 as BookGuide,
-  "jane-eyre": g165 as BookGuide,
-  "jaws": g166 as BookGuide,
-  "journey": g167 as BookGuide,
-  "julian-is-a-mermaid": g168 as BookGuide,
-  "jumanji": g169 as BookGuide,
-  "kane-and-abel": g170 as BookGuide,
-  "killers-of-the-flower-moon": g171 as BookGuide,
-  "killing-england": g172 as BookGuide,
-  "killing-kennedy": g173 as BookGuide,
-  "killing-the-killers": g174 as BookGuide,
-  "killing-the-mob": g175 as BookGuide,
-  "killing-the-witches": g176 as BookGuide,
-  "knuffle-bunny": g177 as BookGuide,
-  "last-stop-on-market-street": g178 as BookGuide,
-  "legacy-of-ashes": g179 as BookGuide,
-  "les-miserables": g180 as BookGuide,
-  "leviathan-wakes": g181 as BookGuide,
-  "leviathan": g182 as BookGuide,
-  "light-in-august": g183 as BookGuide,
-  "little-house-on-the-prairie": g184 as BookGuide,
-  "little-women": g185 as BookGuide,
-  "lolita": g186 as BookGuide,
-  "lonesome-dove": g187 as BookGuide,
-  "long-walk-to-freedom": g188 as BookGuide,
-  "lord-of-the-flies": g189 as BookGuide,
-  "love-in-the-time-of-cholera": g190 as BookGuide,
-  "love-you-forever": g191 as BookGuide,
-  "loving": g192 as BookGuide,
-  "madame-bovary": g193 as BookGuide,
-  "made-in-america": g194 as BookGuide,
-  "madeline": g195 as BookGuide,
-  "make-way-for-ducklings": g196 as BookGuide,
-  "mans-search-for-meaning": g197 as BookGuide,
-  "march-book-one": g198 as BookGuide,
-  "marco-polo-from-venice-to-xanadu": g199 as BookGuide,
-  "masters-of-the-air": g200 as BookGuide,
-  "matilda": g201 as BookGuide,
-  "meditations": g202 as BookGuide,
-  "memoirs-of-a-geisha": g203 as BookGuide,
-  "middlemarch": g204 as BookGuide,
-  "midnights-children": g205 as BookGuide,
-  "moby-dick": g206 as BookGuide,
-  "moneyball": g207 as BookGuide,
-  "mr-poppers-penguins": g208 as BookGuide,
-  "mrs-dalloway": g209 as BookGuide,
-  "murder-on-the-orient-express": g210 as BookGuide,
-  "narrative-of-the-life-of-frederick-douglass-an-american-slave": g211 as BookGuide,
-  "native-son": g212 as BookGuide,
-  "never-let-me-go": g213 as BookGuide,
-  "new-kid": g214 as BookGuide,
-  "nicomachean-ethics": g215 as BookGuide,
-  "nostromo": g216 as BookGuide,
-  "noughts-and-crosses": g217 as BookGuide,
-  "oedipus-the-king": g218 as BookGuide,
-  "oh-the-places-youll-go": g219 as BookGuide,
-  "oil": g220 as BookGuide,
-  "on-liberty": g221 as BookGuide,
-  "on-the-road": g222 as BookGuide,
-  "one-bullet-away": g223 as BookGuide,
-  "one-day-in-the-life-of-ivan-denisovich": g224 as BookGuide,
-  "one-flew-over-the-cuckoos-nest": g225 as BookGuide,
-  "one-hundred-years-of-solitude": g226 as BookGuide,
-  "one-second-after": g227 as BookGuide,
-  "origin": g228 as BookGuide,
-  "outlaw-platoon": g229 as BookGuide,
-  "owl-moon": g230 as BookGuide,
-  "packs-strength-in-numbers": g231 as BookGuide,
-  "paddle-to-the-sea": g232 as BookGuide,
-  "pale-fire": g233 as BookGuide,
-  "parades-end": g234 as BookGuide,
-  "paradise-lost": g235 as BookGuide,
-  "paradise-regained": g236 as BookGuide,
-  "pastoralia": g237 as BookGuide,
-  "patriotic-gore": g238 as BookGuide,
-  "patriots": g239 as BookGuide,
-  "paul-bunyan-and-other-tall-tales": g240 as BookGuide,
-  "paul-et-virginie": g241 as BookGuide,
-  "paul-reveres-ride": g242 as BookGuide,
-  "pedro-paramo": g243 as BookGuide,
-  "peepo": g244 as BookGuide,
-  "perfume-das-parfum": g245 as BookGuide,
-  "perloo-the-bold": g246 as BookGuide,
-  "permanent-record": g247 as BookGuide,
-  "persepolis": g248 as BookGuide,
-  "persuasion": g249 as BookGuide,
-  "pet": g250 as BookGuide,
-  "pete-the-cat-i-love-my-white-shoes": g251 as BookGuide,
-  "pete-the-cat-series": g252 as BookGuide,
-  "peter-pan": g253 as BookGuide,
-  "peyton-place": g254 as BookGuide,
-  "philosophae-naturalis-principia-mathematica": g255 as BookGuide,
-  "philosophy-and-civilization": g256 as BookGuide,
-  "pilgrim-at-tinker-creek": g257 as BookGuide,
-  "pippi-longstocking": g258 as BookGuide,
-  "planet-omar-accidental-trouble-magnet": g259 as BookGuide,
-  "planetarium": g260 as BookGuide,
-  "play-dreams-and-imitation-in-childhood": g261 as BookGuide,
-  "play-it-as-it-lays": g262 as BookGuide,
-  "plutarch-ten-famous-lives": g263 as BookGuide,
-  "poems-aloud": g264 as BookGuide,
-  "poems": g265 as BookGuide,
-  "point-counterpoint": g266 as BookGuide,
-  "politics": g267 as BookGuide,
-  "pollyanna": g268 as BookGuide,
-  "portnoys-complaint": g269 as BookGuide,
-  "possession": g270 as BookGuide,
-  "postwar": g271 as BookGuide,
-  "prairie-lotus": g272 as BookGuide,
-  "prayer-for-a-child": g273 as BookGuide,
-  "present-at-the-creation": g274 as BookGuide,
-  "press-here": g275 as BookGuide,
-  "pride-and-prejudice": g276 as BookGuide,
-  "princess-smartypants": g277 as BookGuide,
-  "principia-ethica": g278 as BookGuide,
-  "principia-mathematica": g279 as BookGuide,
-  "prisoners-of-geography": g280 as BookGuide,
-  "problems-in-chinas-socialist-economy": g281 as BookGuide,
-  "progress-ten-reasons-to-look-forward-to-the-future": g282 as BookGuide,
-  "psychology-and-alchemy": g283 as BookGuide,
-  "psychology-of-religion-east-and-west": g284 as BookGuide,
-  "pulphead": g285 as BookGuide,
-  "puss-in-boots": g286 as BookGuide,
-  "rabbit-hill": g287 as BookGuide,
-  "rabbit-run": g288 as BookGuide,
-  "radiant-child-the-story-of-young-artist-jean-michel-basquiat": g289 as BookGuide,
-  "radium-girls": g290 as BookGuide,
-  "ragtime": g291 as BookGuide,
-  "rain-makes-applesauce": g292 as BookGuide,
-  "rainbow-boys": g293 as BookGuide,
-  "ramayana": g294 as BookGuide,
-  "random-family": g295 as BookGuide,
-  "rapunzel-grimm": g296 as BookGuide,
-  "rapunzel-zelinsky": g297 as BookGuide,
-  "ready-player-one": g298 as BookGuide,
-  "rebecca": g299 as BookGuide,
-  "red-harvest": g300 as BookGuide,
-  "religion-and-the-rise-of-capitalism": g301 as BookGuide,
-  "resilience": g302 as BookGuide,
-  "revolution-is-not-a-dinner-party": g303 as BookGuide,
-  "revolutionary-road": g304 as BookGuide,
-  "rhetoric": g305 as BookGuide,
-  "rifles-for-watie": g306 as BookGuide,
-  "rikki-tikki-tavi": g307 as BookGuide,
-  "rip-van-winkle": g308 as BookGuide,
-  "river-of-the-gods": g309 as BookGuide,
-  "road-to-wigan-pier": g310 as BookGuide,
-  "robin-hood": g311 as BookGuide,
-  "robinson-crusoe": g312 as BookGuide,
-  "roll-of-thunder-hear-my-cry": g313 as BookGuide,
-  "roller-skates": g314 as BookGuide,
-  "roman-honor": g315 as BookGuide,
-  "ronia-the-robbers-daughter": g316 as BookGuide,
-  "rumpelstiltskin": g317 as BookGuide,
-  "runaway": g318 as BookGuide,
-  "saint-george-and-the-dragon": g319 as BookGuide,
-  "salt-to-the-sea": g320 as BookGuide,
-  "salvage-the-bones": g321 as BookGuide,
-  "sam-bangs-moonshine": g322 as BookGuide,
-  "samuel-johnson": g323 as BookGuide,
-  "sandworm": g324 as BookGuide,
-  "santa-evita": g325 as BookGuide,
-  "sarah-plain-and-tall": g326 as BookGuide,
-  "saxon-math-series": g327 as BookGuide,
-  "say-hello": g328 as BookGuide,
-  "say-nothing": g329 as BookGuide,
-  "sayonara-mrs-kackleman": g330 as BookGuide,
-  "schindlers-list": g331 as BookGuide,
-  "science-and-civilisation-in-china": g332 as BookGuide,
-  "scoop": g333 as BookGuide,
-  "scythe": g334 as BookGuide,
-  "season-of-migration-to-the-north": g335 as BookGuide,
-  "second-treatise-of-government": g336 as BookGuide,
-  "secondhand-time": g337 as BookGuide,
-  "secret-of-the-andes": g338 as BookGuide,
-  "selected-essays-1917-1932": g339 as BookGuide,
-  "self-control-its-kingship-and-majesty": g340 as BookGuide,
-  "self-reliance-and-other-essays": g341 as BookGuide,
-  "sense-and-sensibility": g342 as BookGuide,
-  "sentimental-education": g343 as BookGuide,
-  "septology": g344 as BookGuide,
-  "shadow-and-act": g345 as BookGuide,
-  "shadow-of-a-bull": g346 as BookGuide,
-  "shadow": g347 as BookGuide,
-  "shakespeares-sonnets": g348 as BookGuide,
-  "shakuntala": g349 as BookGuide,
-  "shamanism-archaic-techniques-of-ecstasy": g350 as BookGuide,
-  "sharko-and-hippo": g351 as BookGuide,
-  "sharuko": g352 as BookGuide,
-  "she-a-history-of-adventure": g353 as BookGuide,
-  "shen-of-the-sea": g354 as BookGuide,
-  "shiloh": g355 as BookGuide,
-  "ship-breaker": g356 as BookGuide,
-  "shirley-and-jamila-save-their-summer": g357 as BookGuide,
-  "shirley-chisholm-is-a-verb": g358 as BookGuide,
-  "shogun": g359 as BookGuide,
-  "short-stories": g360 as BookGuide,
-  "show-me-a-sign": g361 as BookGuide,
-  "siddhartha": g362 as BookGuide,
-  "silent-spring": g363 as BookGuide,
-  "silver-sword": g364 as BookGuide,
-  "simon-vs-the-homo-sapiens-agenda": g365 as BookGuide,
-  "sing-unburied-sing": g366 as BookGuide,
-  "sister-carrie": g367 as BookGuide,
-  "six-easy-pieces": g368 as BookGuide,
-  "six-of-crows": g369 as BookGuide,
-  "skellig": g370 as BookGuide,
-  "skunk-and-badger": g371 as BookGuide,
-  "slaughterhouse-five": g372 as BookGuide,
-  "sleeping-beauty": g373 as BookGuide,
-  "slow-loris": g374 as BookGuide,
-  "small-things-like-these": g375 as BookGuide,
-  "smoky-night": g376 as BookGuide,
-  "smoky-the-cow-horse": g377 as BookGuide,
-  "snapdragon": g378 as BookGuide,
-  "snow-crash": g379 as BookGuide,
-  "snow-white-and-the-seven-dwarfs": g380 as BookGuide,
-  "snowflake-bentley": g381 as BookGuide,
-  "snuggle-puppy": g382 as BookGuide,
-  "so-much": g383 as BookGuide,
-  "so-you-want-to-be-president": g384 as BookGuide,
-  "sofia-valdez-future-prez": g385 as BookGuide,
-  "sometimes-a-great-notion": g386 as BookGuide,
-  "son-of-hamas": g387 as BookGuide,
-  "song-and-dance-man": g388 as BookGuide,
-  "song-of-the-swallows": g389 as BookGuide,
-  "sons-and-lovers": g390 as BookGuide,
-  "sophies-choice": g391 as BookGuide,
-  "sophies-world-sofies-verden": g392 as BookGuide,
-  "sounder": g393 as BookGuide,
-  "speak-memory": g394 as BookGuide,
-  "speak": g395 as BookGuide,
-  "spiritual-lives-of-the-great-composers": g396 as BookGuide,
-  "stalin-the-first-in-depth-biography-based-on-explosive-new-documents-from-russia": g397 as BookGuide,
-  "stamped-racism-antiracism-and-you": g398 as BookGuide,
-  "stargirl": g399 as BookGuide,
-  "starship-troopers": g400 as BookGuide,
-  "station-eleven": g401 as BookGuide,
-  "stay-true": g402 as BookGuide,
-  "stellaluna": g403 as BookGuide,
-  "steppenwolf": g404 as BookGuide,
-  "still-connected": g405 as BookGuide,
-  "stolen-focus": g406 as BookGuide,
-  "stories": g407 as BookGuide,
-  "strange-new-world": g408 as BookGuide,
-  "strawberry-girl": g409 as BookGuide,
-  "strega-nona": g410 as BookGuide,
-  "stuart-little": g411 as BookGuide,
-  "studies-in-iconology": g412 as BookGuide,
-  "summer-of-the-monkeys": g413 as BookGuide,
-  "summer-of-the-swans": g414 as BookGuide,
-  "swallows-and-amazons": g415 as BookGuide,
-  "swan-song": g416 as BookGuide,
-  "swiss-family-robinson": g417 as BookGuide,
-  "sylvester-and-the-magic-pebble": g418 as BookGuide,
-  "symbols-of-transformation": g419 as BookGuide,
-  "systemantics-how-systems-work-and-especially-how-they-fail": g420 as BookGuide,
-  "tales-from-silver-lands": g421 as BookGuide,
-  "tales-of-a-fourth-grade-nothing": g422 as BookGuide,
-  "tales-of-the-city": g423 as BookGuide,
-  "tales": g424 as BookGuide,
-  "talking-to-strangers": g425 as BookGuide,
-  "tall-story": g426 as BookGuide,
-  "tarzan-of-the-apes": g427 as BookGuide,
-  "ten-little-fingers-and-ten-little-toes": g428 as BookGuide,
-  "ten-reasons-were-wrong-about-the-world-and-why-things-are-better-than-you-think": g429 as BookGuide,
-  "tender-is-the-night": g430 as BookGuide,
-  "tenth-of-december": g431 as BookGuide,
-  "tess-of-the-durbervilles": g432 as BookGuide,
-  "that-which-is-seen-and-that-which-is-not-seen": g433 as BookGuide,
-  "the-7-habits-of-highly-effective-people": g434 as BookGuide,
-  "the-adventures-of-augie-march": g435 as BookGuide,
-  "the-adventures-of-pinocchio-le-avventure-di-pinocchio": g436 as BookGuide,
-  "the-alchemist-o-alquimista": g437 as BookGuide,
-  "the-art-of-war": g438 as BookGuide,
-  "the-autobiography-of-benjamin-franklin": g439 as BookGuide,
-  "the-autobiography-of-malcolm-x": g440 as BookGuide,
-  "the-bfg": g441 as BookGuide,
-  "the-bible": g442 as BookGuide,
-  "the-big-sleep": g443 as BookGuide,
-  "the-black-and-the-blue": g444 as BookGuide,
-  "the-bomber-mafia": g445 as BookGuide,
-  "the-book-thief": g446 as BookGuide,
-  "the-borrowers": g447 as BookGuide,
-  "the-boys-in-the-boat": g448 as BookGuide,
-  "the-bridge-of-san-luis-rey": g449 as BookGuide,
-  "the-brief-wondrous-life-of-oscar-wao": g450 as BookGuide,
-  "the-brothers-karamazov": g451 as BookGuide,
-  "the-call-of-the-wild": g452 as BookGuide,
-  "the-canterbury-tales": g453 as BookGuide,
-  "the-cat-in-the-hat": g454 as BookGuide,
-  "the-catcher-in-the-rye": g455 as BookGuide,
-  "the-clan-of-the-cave-bear": g456 as BookGuide,
-  "the-code-breaker": g457 as BookGuide,
-  "the-color-purple": g458 as BookGuide,
-  "the-communist-manifesto": g459 as BookGuide,
-  "the-consolations-of-philosophy": g460 as BookGuide,
-  "the-corrections": g461 as BookGuide,
-  "the-count-of-monte-cristo": g462 as BookGuide,
-  "the-crossover": g463 as BookGuide,
-  "the-da-vinci-code": g464 as BookGuide,
-  "the-day-of-the-locust": g465 as BookGuide,
-  "the-day-the-crayons-quit": g466 as BookGuide,
-  "the-death-of-the-heart": g467 as BookGuide,
-  "the-declaration-of-independence": g468 as BookGuide,
-  "the-deficit-myth": g469 as BookGuide,
-  "the-diary-of-anne-frank-het-achterhuis": g470 as BookGuide,
-  "the-divine-comedy-la-divina-commedia": g471 as BookGuide,
-  "the-education-of-henry-adams": g472 as BookGuide,
-  "the-enchanted-hour": g473 as BookGuide,
-  "the-fault-in-our-stars": g474 as BookGuide,
-  "the-federalist-papers": g475 as BookGuide,
-  "the-frog-and-toad-treasury": g476 as BookGuide,
-  "the-ginger-man": g477 as BookGuide,
-  "the-giver": g478 as BookGuide,
-  "the-giving-tree": g479 as BookGuide,
-  "the-glass-castle": g480 as BookGuide,
-  "the-godfather": g481 as BookGuide,
-  "the-golden-notebook": g482 as BookGuide,
-  "the-grapes-of-wrath": g483 as BookGuide,
-  "the-great-escape": g484 as BookGuide,
-  "the-gruffalo": g485 as BookGuide,
-  "the-gulag-archipelago-vol-1-vol-2-vol-3": g486 as BookGuide,
-  "the-heart-is-a-lonely-hunter": g487 as BookGuide,
-  "the-heart-of-the-matter": g488 as BookGuide,
-  "the-help": g489 as BookGuide,
-  "the-hitchhikers-guide-to-the-galaxy": g490 as BookGuide,
-  "the-hobbit": g491 as BookGuide,
-  "the-hound-of-the-baskervilles": g492 as BookGuide,
-  "the-hunger-games": g493 as BookGuide,
-  "the-idiot": g494 as BookGuide,
-  "the-iliad-and-the-odyssey": g495 as BookGuide,
-  "the-interpretation-of-dreams": g496 as BookGuide,
-  "the-killer-angels": g497 as BookGuide,
-  "the-last-of-the-mohicans": g498 as BookGuide,
-  "the-last-stand-of-fox-company": g499 as BookGuide,
-  "the-lion-the-witch-and-the-wardrobe": g500 as BookGuide,
-  "the-little-engine-that-could": g501 as BookGuide,
-  "the-little-prince": g502 as BookGuide,
-  "the-long-goodbye": g503 as BookGuide,
-  "the-looming-tower": g504 as BookGuide,
-  "the-lorax": g505 as BookGuide,
-  "the-lord-of-the-rings": g506 as BookGuide,
-  "the-lost-city-of-z": g507 as BookGuide,
-  "the-lovely-bones": g508 as BookGuide,
-  "the-magic-faraway-tree": g509 as BookGuide,
-  "the-magus": g510 as BookGuide,
-  "the-maltese-falcon": g511 as BookGuide,
-  "the-martian": g512 as BookGuide,
-  "the-master-and-margarita": g513 as BookGuide,
-  "the-meaning-of-relativity": g514 as BookGuide,
-  "the-mote-in-gods-eye": g515 as BookGuide,
-  "the-moviegoer": g516 as BookGuide,
-  "the-mysterious-case-of-rudolf-diesel": g517 as BookGuide,
-  "the-naked-and-the-dead": g518 as BookGuide,
-  "the-neverending-story-die-unendliche-geschichte": g519 as BookGuide,
-  "the-old-man-and-the-sea": g520 as BookGuide,
-  "the-outsiders": g521 as BookGuide,
-  "the-painted-bird": g522 as BookGuide,
-  "the-paper-bag-princess": g523 as BookGuide,
-  "the-paper-boat-a-refugee-story": g524 as BookGuide,
-  "the-passage-of-power": g525 as BookGuide,
-  "the-peloponnesian-war": g526 as BookGuide,
-  "the-phantom-tollbooth": g527 as BookGuide,
-  "the-picture-of-dorian-gray": g528 as BookGuide,
-  "the-pied-piper-of-hamelin": g529 as BookGuide,
-  "the-pilgrims-progress": g530 as BookGuide,
-  "the-pillars-of-the-earth": g531 as BookGuide,
-  "the-plague-la-peste": g532 as BookGuide,
-  "the-plot-against-america": g533 as BookGuide,
-  "the-poet-x": g534 as BookGuide,
-  "the-poky-little-puppy": g535 as BookGuide,
-  "the-polar-express": g536 as BookGuide,
-  "the-postman-always-rings-twice": g537 as BookGuide,
-  "the-postman-from-space": g538 as BookGuide,
-  "the-power-and-the-glory": g539 as BookGuide,
-  "the-power-broker": g540 as BookGuide,
-  "the-power-of-positive-thinking": g541 as BookGuide,
-  "the-present-crisis": g542 as BookGuide,
-  "the-prime-of-miss-jean-brodie": g543 as BookGuide,
-  "the-prince": g544 as BookGuide,
-  "the-princess-and-the-pea": g545 as BookGuide,
-  "the-princess-diaries": g546 as BookGuide,
-  "the-promise-of-american-life": g547 as BookGuide,
-  "the-proper-role-of-government": g548 as BookGuide,
-  "the-proper-study-of-mankind": g549 as BookGuide,
-  "the-prophet": g550 as BookGuide,
-  "the-purpose-driven-life": g551 as BookGuide,
-  "the-quran": g552 as BookGuide,
-  "the-ragged-trousered-philanthropists": g553 as BookGuide,
-  "the-rainbow": g554 as BookGuide,
-  "the-rape-of-nanking": g555 as BookGuide,
-  "the-rational-optimist-how-prosperity-evolves": g556 as BookGuide,
-  "the-real-anthony-fauci": g557 as BookGuide,
-  "the-real-benjamin-franklin": g558 as BookGuide,
-  "the-real-george-washington": g559 as BookGuide,
-  "the-real-mother-goose": g560 as BookGuide,
-  "the-real-thomas-jefferson": g561 as BookGuide,
-  "the-recognitions": g562 as BookGuide,
-  "the-red-and-the-black": g563 as BookGuide,
-  "the-red-balloon": g564 as BookGuide,
-  "the-republic-and-the-laws": g565 as BookGuide,
-  "the-republic": g566 as BookGuide,
-  "the-return": g567 as BookGuide,
-  "the-revolt-of-mamie-stover": g568 as BookGuide,
-  "the-right-stuff": g569 as BookGuide,
-  "the-righteous-mind": g570 as BookGuide,
-  "the-rights-of-man": g571 as BookGuide,
-  "the-rise-and-fall-of-the-third-reich": g572 as BookGuide,
-  "the-rise-of-statistical-thinking-1820-1900": g573 as BookGuide,
-  "the-rise-of-the-west": g574 as BookGuide,
-  "the-rise-of-theodore-roosevelt": g575 as BookGuide,
-  "the-river-of-doubt": g576 as BookGuide,
-  "the-road-not-taken": g577 as BookGuide,
-  "the-road": g578 as BookGuide,
-  "the-robe": g579 as BookGuide,
-  "the-rooster-crows": g580 as BookGuide,
-  "the-runaway-bunny": g581 as BookGuide,
-  "the-sackett-series": g582 as BookGuide,
-  "the-sacred-and-the-profane": g583 as BookGuide,
-  "the-savage-detectives": g584 as BookGuide,
-  "the-screwtape-letters": g585 as BookGuide,
-  "the-second-sex": g586 as BookGuide,
-  "the-second-shift": g587 as BookGuide,
-  "the-second-world-war": g588 as BookGuide,
-  "the-secret-agent": g589 as BookGuide,
-  "the-secret-diary-of-adrian-mole-aged-133-4": g590 as BookGuide,
-  "the-secret-garden": g591 as BookGuide,
-  "the-secret-history": g592 as BookGuide,
-  "the-secret": g593 as BookGuide,
-  "the-sellout": g594 as BookGuide,
-  "the-shack": g595 as BookGuide,
-  "the-shadow-of-the-wind-la-sombra-del-viento": g596 as BookGuide,
-  "the-sheep-pig": g597 as BookGuide,
-  "the-shell-seekers": g598 as BookGuide,
-  "the-sheltering-sky": g599 as BookGuide,
-  "the-sirens-of-titan": g600 as BookGuide,
-  "the-sisterhood-of-the-traveling-pants": g601 as BookGuide,
-  "the-skin-you-live-in": g602 as BookGuide,
-  "the-slave-dancer": g603 as BookGuide,
-  "the-snakehead": g604 as BookGuide,
-  "the-snowman": g605 as BookGuide,
-  "the-snowy-day": g606 as BookGuide,
-  "the-song-of-hiawatha": g607 as BookGuide,
-  "the-sot-weed-factor": g608 as BookGuide,
-  "the-souls-of-black-folk": g609 as BookGuide,
-  "the-sound-and-the-fury": g610 as BookGuide,
-  "the-sound-of-the-mountain": g611 as BookGuide,
-  "the-spirit-of-the-laws": g612 as BookGuide,
-  "the-sportswriter": g613 as BookGuide,
-  "the-spy-and-the-traitor": g614 as BookGuide,
-  "the-spy-who-came-in-from-the-cold": g615 as BookGuide,
-  "the-stand": g616 as BookGuide,
-  "the-stinky-cheese-man-and-other-fairly-stupid-tales": g617 as BookGuide,
-  "the-stone-angel": g618 as BookGuide,
-  "the-storm-whale": g619 as BookGuide,
-  "the-story-of-babar": g620 as BookGuide,
-  "the-story-of-civilization-11-volume-set": g621 as BookGuide,
-  "the-story-of-ferdinand": g622 as BookGuide,
-  "the-story-of-mankind": g623 as BookGuide,
-  "the-story-of-my-experiments-with-truth": g624 as BookGuide,
-  "the-story-of-the-lost-child": g625 as BookGuide,
-  "the-story-of-the-other-wise-man": g626 as BookGuide,
-  "the-story-of-tracy-beaker": g627 as BookGuide,
-  "the-story-of-william-tell": g628 as BookGuide,
-  "the-strange-career-of-jim-crow": g629 as BookGuide,
-  "the-strange-death-of-liberal-england": g630 as BookGuide,
-  "the-stranger": g631 as BookGuide,
-  "the-structure-of-scientific-revolutions": g632 as BookGuide,
-  "the-studs-lonigan-trilogy": g633 as BookGuide,
-  "the-sun-also-rises": g634 as BookGuide,
-  "the-sun-is-also-a-star": g635 as BookGuide,
-  "the-sweet-science": g636 as BookGuide,
-  "the-symbolic-life": g637 as BookGuide,
-  "the-sympathizer": g638 as BookGuide,
-  "the-tale-of-despereaux": g639 as BookGuide,
-  "the-tale-of-genji": g640 as BookGuide,
-  "the-tale-of-peter-rabbit": g641 as BookGuide,
-  "the-talk-conversations-about-race-love-truth": g642 as BookGuide,
-  "the-taming-of-chance": g643 as BookGuide,
-  "the-tao-of-physics": g644 as BookGuide,
-  "the-technology-trap": g645 as BookGuide,
-  "the-thin-red-line": g646 as BookGuide,
-  "the-thorn-birds": g647 as BookGuide,
-  "the-three-billy-goats-gruff": g648 as BookGuide,
-  "the-three-little-pigs": g649 as BookGuide,
-  "the-three-pigs": g650 as BookGuide,
-  "the-three-questions": g651 as BookGuide,
-  "the-tibetan-book-of-living-and-dying": g652 as BookGuide,
-  "the-tiger-who-came-to-tea": g653 as BookGuide,
-  "the-tin-drum": g654 as BookGuide,
-  "the-total-eclipse-of-nestor-lopez": g655 as BookGuide,
-  "the-total-woman": g656 as BookGuide,
-  "the-trial": g657 as BookGuide,
-  "the-true-story-of-the-three-little-pigs": g658 as BookGuide,
-  "the-trumpet-of-the-swan": g659 as BookGuide,
-  "the-trumpeter-of-krakow": g660 as BookGuide,
-  "the-twenty-one-balloons": g661 as BookGuide,
-  "the-twits": g662 as BookGuide,
-  "the-two-parent-privilege": g663 as BookGuide,
-  "the-ugly-duckling": g664 as BookGuide,
-  "the-undefeated": g665 as BookGuide,
-  "the-underground-railroad": g666 as BookGuide,
-  "the-undoing-project": g667 as BookGuide,
-  "the-varieties-of-religious-experience": g668 as BookGuide,
-  "the-vegetarian": g669 as BookGuide,
-  "the-velveteen-rabbit": g670 as BookGuide,
-  "the-very-hungry-caterpillar": g671 as BookGuide,
-  "the-view-from-saturday": g672 as BookGuide,
-  "the-virginian": g673 as BookGuide,
-  "the-voyages-of-doctor-dolittle": g674 as BookGuide,
-  "the-wager": g675 as BookGuide,
-  "the-wapshot-chronicle": g676 as BookGuide,
-  "the-war-against-boys": g677 as BookGuide,
-  "the-war-inevitable": g678 as BookGuide,
-  "the-warmth-of-other-suns": g679 as BookGuide,
-  "the-way-of-all-flesh": g680 as BookGuide,
-  "the-wealth-of-nations": g681 as BookGuide,
-  "the-weight-of-glory": g682 as BookGuide,
-  "the-weirdest-people-in-the-world": g683 as BookGuide,
-  "the-westing-game": g684 as BookGuide,
-  "the-wheel-of-surya": g685 as BookGuide,
-  "the-wheel-of-time": g686 as BookGuide,
-  "the-wheel-on-the-school": g687 as BookGuide,
-  "the-whipping-boy": g688 as BookGuide,
-  "the-white-stag": g689 as BookGuide,
-  "the-wide-wide-sea": g690 as BookGuide,
-  "the-will-to-power": g691 as BookGuide,
-  "the-wind-in-the-willows": g692 as BookGuide,
-  "the-wings-of-the-dove": g693 as BookGuide,
-  "the-witch-of-blackbird-pond": g694 as BookGuide,
-  "the-wolves-of-currumpaw": g695 as BookGuide,
-  "the-woman-in-white": g696 as BookGuide,
-  "the-womens-room": g697 as BookGuide,
-  "the-wonderful-wizard-of-oz": g698 as BookGuide,
-  "the-worlds-religions": g699 as BookGuide,
-  "the-year-of-magical-thinking": g700 as BookGuide,
-  "the-years": g701 as BookGuide,
-  "the-young-guard": g702 as BookGuide,
-  "their-eyes-were-watching-god": g703 as BookGuide,
-  "them": g704 as BookGuide,
-  "theodore-roosevelt-trilogy": g705 as BookGuide,
-  "they-were-strong-and-good": g706 as BookGuide,
-  "thimble-summer": g707 as BookGuide,
-  "things-fall-apart": g708 as BookGuide,
-  "this-boys-life": g709 as BookGuide,
-  "this-is-how-we-do-it": g710 as BookGuide,
-  "this-is-not-my-hat": g711 as BookGuide,
-  "this-is-our-house": g712 as BookGuide,
-  "this-present-darkness": g713 as BookGuide,
-  "thoughts-on-government": g714 as BookGuide,
-  "through-the-magic-mirror": g715 as BookGuide,
-  "thunder-boy-jr": g716 as BookGuide,
-  "thus-spoke-zarathustra": g717 as BookGuide,
-  "tikki-tikki-tembo": g718 as BookGuide,
-  "time-of-wonder": g719 as BookGuide,
-  "tip-of-the-spear": g720 as BookGuide,
-  "to-all-the-boys-ive-loved-before": g721 as BookGuide,
-  "to-the-lighthouse": g722 as BookGuide,
-  "tobacco-road": g723 as BookGuide,
-  "tolstoy": g724 as BookGuide,
-  "tom-sawyer": g725 as BookGuide,
-  "tom-thumb": g726 as BookGuide,
-  "tomorrow-and-tomorrow-and-tomorrow": g727 as BookGuide,
-  "tomorrow-ill-be-brave": g728 as BookGuide,
-  "totto-chan-the-little-girl-at-the-window": g729 as BookGuide,
-  "train-dreams": g730 as BookGuide,
-  "treasure-island": g731 as BookGuide,
-  "tree-of-smoke": g732 as BookGuide,
-  "tristram-shandy": g733 as BookGuide,
-  "triumph-of-the-city": g734 as BookGuide,
-  "tropic-of-cancer": g735 as BookGuide,
-  "trust": g736 as BookGuide,
-  "tuck-everlasting": g737 as BookGuide,
-  "tuesday": g738 as BookGuide,
-  "tuesdays-with-morrie": g739 as BookGuide,
-  "twas-the-night-before-christmas": g740 as BookGuide,
-  "twenty-thousand-leagues-under-the-sea": g741 as BookGuide,
-  "twilight": g742 as BookGuide,
-  "two-essays-on-analytical-psychology": g743 as BookGuide,
-  "two-new-sciences": g744 as BookGuide,
-  "tyrell": g745 as BookGuide,
-  "u-s-a": g746 as BookGuide,
-  "ubik": g747 as BookGuide,
-  "ultra-processed-people": g748 as BookGuide,
-  "ulysses": g749 as BookGuide,
-  "unbroken": g750 as BookGuide,
-  "uncle-bobbys-wedding": g751 as BookGuide,
-  "uncle-styopa": g752 as BookGuide,
-  "uncle-toms-cabin": g753 as BookGuide,
-  "undaunted-courage": g754 as BookGuide,
-  "under-pressure": g755 as BookGuide,
-  "under-the-moon-and-over-the-sea": g756 as BookGuide,
-  "under-the-net": g757 as BookGuide,
-  "under-the-volcano": g758 as BookGuide,
-  "up-a-road-slowly": g759 as BookGuide,
-  "up-from-slavery": g760 as BookGuide,
-  "utopia": g761 as BookGuide,
-  "valiant-ambition": g762 as BookGuide,
-  "valley-of-the-dolls": g763 as BookGuide,
-  "vanity-fair": g764 as BookGuide,
-  "varjak-paw": g765 as BookGuide,
-  "vermeer": g766 as BookGuide,
-  "veronica": g767 as BookGuide,
-  "vicky-angel": g768 as BookGuide,
-  "virgin-soil-upturned": g769 as BookGuide,
-  "walden": g770 as BookGuide,
-  "walk-two-moons": g771 as BookGuide,
-  "war-and-peace": g772 as BookGuide,
-  "watchers": g773 as BookGuide,
-  "watchmen": g774 as BookGuide,
-  "watercress": g775 as BookGuide,
-  "waterless-mountain": g776 as BookGuide,
-  "watership-down": g777 as BookGuide,
-  "ways-to-make-sunshine": g778 as BookGuide,
-  "wayward-lives-beautiful-experiments": g779 as BookGuide,
-  "we-are-not-free": g780 as BookGuide,
-  "we-are-okay": g781 as BookGuide,
-  "we-are-the-ants": g782 as BookGuide,
-  "we-are-the-ship": g783 as BookGuide,
-  "we-are-water-protectors": g784 as BookGuide,
-  "we-dream-of-space": g785 as BookGuide,
-  "we-the-animals": g786 as BookGuide,
-  "we-were-soldiers-once-and-young": g787 as BookGuide,
-  "weetzie-bat": g788 as BookGuide,
-  "were-different-were-the-same": g789 as BookGuide,
-  "were-going-on-a-bear-hunt": g790 as BookGuide,
-  "werewolf-club-rules": g791 as BookGuide,
-  "west-with-the-night": g792 as BookGuide,
-  "what-color-is-your-parachute": g793 as BookGuide,
-  "what-happened-to-you": g794 as BookGuide,
-  "what-sound-is-morning": g795 as BookGuide,
-  "what-to-expect-when-no-ones-expecting": g796 as BookGuide,
-  "what-to-expect-when-youre-expecting": g797 as BookGuide,
-  "when-dimple-met-rishi": g798 as BookGuide,
-  "when-mckinsey-comes-to-town": g799 as BookGuide,
-  "when-stars-are-scattered": g800 as BookGuide,
-  "when-the-moon-was-ours": g801 as BookGuide,
-  "when-the-sea-turned-to-silver": g802 as BookGuide,
-  "when-we-cease-to-understand-the-world": g803 as BookGuide,
-  "when-you-reach-me": g804 as BookGuide,
-  "when-you-trap-a-tiger": g805 as BookGuide,
-  "where-the-crawdads-sing": g806 as BookGuide,
-  "where-the-red-fern-grows": g807 as BookGuide,
-  "where-the-sidewalk-ends": g808 as BookGuide,
-  "where-the-wild-things-are": g809 as BookGuide,
-  "whistle-for-willie": g810 as BookGuide,
-  "white-fang": g811 as BookGuide,
-  "white-noise": g812 as BookGuide,
-  "white-snow-bright-snow": g813 as BookGuide,
-  "white-teeth": g814 as BookGuide,
-  "who-moved-my-cheese": g815 as BookGuide,
-  "why-mosquitoes-buzz-in-peoples-ears": g816 as BookGuide,
-  "why-we-cant-wait": g817 as BookGuide,
-  "why-we-sleep": g818 as BookGuide,
-  "wide-sargasso-sea": g819 as BookGuide,
-  "wild-at-heart": g820 as BookGuide,
-  "wild-swans": g821 as BookGuide,
-  "winesburg-ohio": g822 as BookGuide,
-  "wink": g823 as BookGuide,
-  "winnie-the-pooh": g824 as BookGuide,
-  "witches-of-brooklyn": g825 as BookGuide,
-  "with-the-fire-on-high": g826 as BookGuide,
-  "with-the-old-breed": g827 as BookGuide,
-  "woke-a-young-poets-call-to-justice": g828 as BookGuide,
-  "wolf-hall": g829 as BookGuide,
-  "wolf-in-the-snow": g830 as BookGuide,
-  "wolf-totem": g831 as BookGuide,
-  "women-in-love": g832 as BookGuide,
-  "wonder": g833 as BookGuide,
-  "words-with-power": g834 as BookGuide,
-  "working": g835 as BookGuide,
-  "would-you-rather": g836 as BookGuide,
-  "wrath-of-the-khans": g837 as BookGuide,
-  "wuthering-heights": g838 as BookGuide,
-  "yertle-the-turtle-and-other-stories": g839 as BookGuide,
-  "you-can-heal-your-life": g840 as BookGuide,
-  "you-matter": g841 as BookGuide,
-  "you-should-see-me-in-a-crown": g842 as BookGuide,
-  "young-fu-of-the-upper-yangtze": g843 as BookGuide,
-  "your-brain-on-porn": g844 as BookGuide,
-  "your-erroneous-zones": g845 as BookGuide,
-  "your-name-is-a-song": g846 as BookGuide,
-  "youre-a-bad-man-mr-gum": g847 as BookGuide,
-  "yuzu-the-pet-vet": g848 as BookGuide,
-  "zen-and-the-art-of-motorcycle-maintenance": g849 as BookGuide,
-  "zodiac": g850 as BookGuide,
-  "zorba-the-greek": g851 as BookGuide,
-  "zuleika-dobson": g852 as BookGuide,
+  "an-outline-of-psychoanalysis": g58 as BookGuide,
+  "and-then-there-were-none": g59 as BookGuide,
+  "andersens-fairy-tales": g60 as BookGuide,
+  "animal-farm": g61 as BookGuide,
+  "anna-karenina": g62 as BookGuide,
+  "appointment-in-samarra": g63 as BookGuide,
+  "are-you-there-god-its-me-margaret": g64 as BookGuide,
+  "atlas-shrugged": g65 as BookGuide,
+  "atonement": g66 as BookGuide,
+  "band-of-brothers": g67 as BookGuide,
+  "because-of-winn-dixie": g68 as BookGuide,
+  "beezus-and-ramona": g69 as BookGuide,
+  "beloved": g70 as BookGuide,
+  "ben-hur-a-tale-of-the-christ": g71 as BookGuide,
+  "beneath-a-scarlet-sky": g72 as BookGuide,
+  "beyond-good-and-evil": g73 as BookGuide,
+  "big-book-of-the-berenstain-bears-and-the-rest-of-the-series-this-book-is-a-great": g74 as BookGuide,
+  "black-beauty": g75 as BookGuide,
+  "black-hawk-down": g76 as BookGuide,
+  "blood-meridian": g77 as BookGuide,
+  "boys-adrift": g78 as BookGuide,
+  "brave-new-world": g79 as BookGuide,
+  "bread-and-jam-for-frances": g80 as BookGuide,
+  "brideshead-revisited": g81 as BookGuide,
+  "bridge-to-terabithia": g82 as BookGuide,
+  "bridget-joness-diary": g83 as BookGuide,
+  "brown-girl-dreaming": g84 as BookGuide,
+  "bud-not-buddy": g85 as BookGuide,
+  "capital-gains": g86 as BookGuide,
+  "catch-22": g87 as BookGuide,
+  "chaos": g88 as BookGuide,
+  "charlie-and-the-chocolate-factory": g89 as BookGuide,
+  "charlottes-web": g90 as BookGuide,
+  "chicka-chicka-boom-boom": g91 as BookGuide,
+  "co-intelligence": g92 as BookGuide,
+  "code-talker": g93 as BookGuide,
+  "confronting-the-presidents": g94 as BookGuide,
+  "constitution-of-the-united-states": g95 as BookGuide,
+  "corduroy": g96 as BookGuide,
+  "corruptible": g97 as BookGuide,
+  "crime-and-punishment": g98 as BookGuide,
+  "david-copperfield": g99 as BookGuide,
+  "dear-zoo": g100 as BookGuide,
+  "death-comes-for-the-archbishop": g101 as BookGuide,
+  "deliverance": g102 as BookGuide,
+  "democracy-in-america": g103 as BookGuide,
+  "destiny-of-the-republic": g104 as BookGuide,
+  "don-quixote": g105 as BookGuide,
+  "dont-let-the-pigeon-drive-the-bus": g106 as BookGuide,
+  "dune": g107 as BookGuide,
+  "elon-musk": g108 as BookGuide,
+  "empire-of-pain": g109 as BookGuide,
+  "empire-of-the-summer-moon": g110 as BookGuide,
+  "enders-game": g111 as BookGuide,
+  "endurance": g112 as BookGuide,
+  "extreme-ownership": g113 as BookGuide,
+  "fahrenheit-451": g114 as BookGuide,
+  "faith-for-exiles": g115 as BookGuide,
+  "faust": g116 as BookGuide,
+  "fearless": g117 as BookGuide,
+  "fifty-shades-of-grey": g118 as BookGuide,
+  "flash-boys": g119 as BookGuide,
+  "flowers-in-the-attic": g120 as BookGuide,
+  "for-whom-the-bell-tolls": g121 as BookGuide,
+  "frankenstein": g122 as BookGuide,
+  "freakonomics": g123 as BookGuide,
+  "from-here-to-eternity": g124 as BookGuide,
+  "from-the-ground-up": g125 as BookGuide,
+  "from-the-mixed-up-files-of-mrs-basil-e-frankweiler": g126 as BookGuide,
+  "ghost-soldiers": g127 as BookGuide,
+  "gilead": g128 as BookGuide,
+  "girls-on-the-edge": g129 as BookGuide,
+  "go-tell-it-on-the-mountain": g130 as BookGuide,
+  "going-infinite": g131 as BookGuide,
+  "gone-girl": g132 as BookGuide,
+  "gone-with-the-wind": g133 as BookGuide,
+  "goodnight-mister-tom": g134 as BookGuide,
+  "goodnight-moon": g135 as BookGuide,
+  "grandfathers-journey": g136 as BookGuide,
+  "great-expectations": g137 as BookGuide,
+  "green-eggs-and-ham": g138 as BookGuide,
+  "gullivers-travels": g139 as BookGuide,
+  "hamlet": g140 as BookGuide,
+  "harold-and-the-purple-crayon": g141 as BookGuide,
+  "harry-potter-and-the-chamber-of-secrets": g142 as BookGuide,
+  "harry-potter-and-the-goblet-of-fire": g143 as BookGuide,
+  "harry-potter-and-the-prisoner-of-azkaban": g144 as BookGuide,
+  "harry-potter-and-the-sorcerers-stone": g145 as BookGuide,
+  "harry-the-dirty-dog": g146 as BookGuide,
+  "hatchet": g147 as BookGuide,
+  "heart-of-darkness": g148 as BookGuide,
+  "heidi": g149 as BookGuide,
+  "helmet-for-my-pillow": g150 as BookGuide,
+  "hero-of-the-empire": g151 as BookGuide,
+  "hillbilly-elegy": g152 as BookGuide,
+  "his-excellency": g153 as BookGuide,
+  "holes": g154 as BookGuide,
+  "how-to-win-friends-and-influence-people": g155 as BookGuide,
+  "i-claudius": g156 as BookGuide,
+  "i-want-my-hat-back": g157 as BookGuide,
+  "if-you-give-a-mouse-a-cookie": g158 as BookGuide,
+  "in-order-to-live": g159 as BookGuide,
+  "in-search-of-lost-time": g160 as BookGuide,
+  "into-the-wild": g161 as BookGuide,
+  "into-thin-air": g162 as BookGuide,
+  "invisible-man": g163 as BookGuide,
+  "island-of-the-blue-dolphins": g164 as BookGuide,
+  "james-and-the-giant-peach": g165 as BookGuide,
+  "jane-eyre": g166 as BookGuide,
+  "jaws": g167 as BookGuide,
+  "journey": g168 as BookGuide,
+  "julian-is-a-mermaid": g169 as BookGuide,
+  "jumanji": g170 as BookGuide,
+  "kane-and-abel": g171 as BookGuide,
+  "killers-of-the-flower-moon": g172 as BookGuide,
+  "killing-england": g173 as BookGuide,
+  "killing-kennedy": g174 as BookGuide,
+  "killing-the-killers": g175 as BookGuide,
+  "killing-the-mob": g176 as BookGuide,
+  "killing-the-witches": g177 as BookGuide,
+  "knuffle-bunny": g178 as BookGuide,
+  "last-stop-on-market-street": g179 as BookGuide,
+  "legacy-of-ashes": g180 as BookGuide,
+  "les-miserables": g181 as BookGuide,
+  "leviathan-wakes": g182 as BookGuide,
+  "leviathan": g183 as BookGuide,
+  "light-in-august": g184 as BookGuide,
+  "little-house-on-the-prairie": g185 as BookGuide,
+  "little-women": g186 as BookGuide,
+  "lolita": g187 as BookGuide,
+  "lonesome-dove": g188 as BookGuide,
+  "long-walk-to-freedom": g189 as BookGuide,
+  "lord-of-the-flies": g190 as BookGuide,
+  "love-in-the-time-of-cholera": g191 as BookGuide,
+  "love-you-forever": g192 as BookGuide,
+  "loving": g193 as BookGuide,
+  "madame-bovary": g194 as BookGuide,
+  "made-in-america": g195 as BookGuide,
+  "madeline": g196 as BookGuide,
+  "make-way-for-ducklings": g197 as BookGuide,
+  "mans-search-for-meaning": g198 as BookGuide,
+  "march-book-one": g199 as BookGuide,
+  "marco-polo-from-venice-to-xanadu": g200 as BookGuide,
+  "masters-of-the-air": g201 as BookGuide,
+  "matilda": g202 as BookGuide,
+  "meditations": g203 as BookGuide,
+  "memoirs-of-a-geisha": g204 as BookGuide,
+  "middlemarch": g205 as BookGuide,
+  "midnights-children": g206 as BookGuide,
+  "moby-dick": g207 as BookGuide,
+  "moneyball": g208 as BookGuide,
+  "mr-poppers-penguins": g209 as BookGuide,
+  "mrs-dalloway": g210 as BookGuide,
+  "murder-on-the-orient-express": g211 as BookGuide,
+  "narrative-of-the-life-of-frederick-douglass-an-american-slave": g212 as BookGuide,
+  "native-son": g213 as BookGuide,
+  "never-let-me-go": g214 as BookGuide,
+  "new-kid": g215 as BookGuide,
+  "nicomachean-ethics": g216 as BookGuide,
+  "nostromo": g217 as BookGuide,
+  "noughts-and-crosses": g218 as BookGuide,
+  "oedipus-the-king": g219 as BookGuide,
+  "oh-the-places-youll-go": g220 as BookGuide,
+  "oil": g221 as BookGuide,
+  "on-liberty": g222 as BookGuide,
+  "on-the-revolutions-of-heavenly-spheres": g223 as BookGuide,
+  "on-the-road": g224 as BookGuide,
+  "on-war": g225 as BookGuide,
+  "one-bullet-away": g226 as BookGuide,
+  "one-day-in-the-life-of-ivan-denisovich": g227 as BookGuide,
+  "one-flew-over-the-cuckoos-nest": g228 as BookGuide,
+  "one-hundred-years-of-solitude": g229 as BookGuide,
+  "one-second-after": g230 as BookGuide,
+  "operating-instructions": g231 as BookGuide,
+  "ordinary-men": g232 as BookGuide,
+  "orientalism": g233 as BookGuide,
+  "origin": g234 as BookGuide,
+  "orthodoxy": g235 as BookGuide,
+  "othello": g236 as BookGuide,
+  "our-culture-whats-left-of-it": g237 as BookGuide,
+  "out-of-africa": g238 as BookGuide,
+  "out-of-my-mind": g239 as BookGuide,
+  "out-of-the-dust": g240 as BookGuide,
+  "out-the-door": g241 as BookGuide,
+  "outlander": g242 as BookGuide,
+  "outlaw-platoon": g243 as BookGuide,
+  "outline": g244 as BookGuide,
+  "outside-in": g245 as BookGuide,
+  "overground-railroad": g246 as BookGuide,
+  "owl-babies": g247 as BookGuide,
+  "owl-moon": g248 as BookGuide,
+  "ox-cart-man": g249 as BookGuide,
+  "pachinko": g250 as BookGuide,
+  "packs-strength-in-numbers": g251 as BookGuide,
+  "paddle-to-the-sea": g252 as BookGuide,
+  "pale-fire": g253 as BookGuide,
+  "parades-end": g254 as BookGuide,
+  "paradise-lost": g255 as BookGuide,
+  "paradise-regained": g256 as BookGuide,
+  "pastoralia": g257 as BookGuide,
+  "patriotic-gore": g258 as BookGuide,
+  "patriots": g259 as BookGuide,
+  "paul-bunyan-and-other-tall-tales": g260 as BookGuide,
+  "paul-et-virginie": g261 as BookGuide,
+  "paul-reveres-ride": g262 as BookGuide,
+  "pedro-paramo": g263 as BookGuide,
+  "peepo": g264 as BookGuide,
+  "perfume-das-parfum": g265 as BookGuide,
+  "perloo-the-bold": g266 as BookGuide,
+  "permanent-record": g267 as BookGuide,
+  "persepolis": g268 as BookGuide,
+  "persuasion": g269 as BookGuide,
+  "pet": g270 as BookGuide,
+  "pete-the-cat-i-love-my-white-shoes": g271 as BookGuide,
+  "pete-the-cat-series": g272 as BookGuide,
+  "peter-pan": g273 as BookGuide,
+  "peyton-place": g274 as BookGuide,
+  "philosophae-naturalis-principia-mathematica": g275 as BookGuide,
+  "philosophy-and-civilization": g276 as BookGuide,
+  "pilgrim-at-tinker-creek": g277 as BookGuide,
+  "pippi-longstocking": g278 as BookGuide,
+  "planet-omar-accidental-trouble-magnet": g279 as BookGuide,
+  "planetarium": g280 as BookGuide,
+  "play-dreams-and-imitation-in-childhood": g281 as BookGuide,
+  "play-it-as-it-lays": g282 as BookGuide,
+  "plutarch-ten-famous-lives": g283 as BookGuide,
+  "poems-aloud": g284 as BookGuide,
+  "poems": g285 as BookGuide,
+  "point-counterpoint": g286 as BookGuide,
+  "politics": g287 as BookGuide,
+  "pollyanna": g288 as BookGuide,
+  "portnoys-complaint": g289 as BookGuide,
+  "possession": g290 as BookGuide,
+  "postwar": g291 as BookGuide,
+  "prairie-lotus": g292 as BookGuide,
+  "prayer-for-a-child": g293 as BookGuide,
+  "present-at-the-creation": g294 as BookGuide,
+  "press-here": g295 as BookGuide,
+  "pride-and-prejudice": g296 as BookGuide,
+  "princess-smartypants": g297 as BookGuide,
+  "principia-ethica": g298 as BookGuide,
+  "principia-mathematica": g299 as BookGuide,
+  "prisoners-of-geography": g300 as BookGuide,
+  "problems-in-chinas-socialist-economy": g301 as BookGuide,
+  "progress-ten-reasons-to-look-forward-to-the-future": g302 as BookGuide,
+  "psychology-and-alchemy": g303 as BookGuide,
+  "psychology-of-religion-east-and-west": g304 as BookGuide,
+  "pulphead": g305 as BookGuide,
+  "puss-in-boots": g306 as BookGuide,
+  "rabbit-hill": g307 as BookGuide,
+  "rabbit-run": g308 as BookGuide,
+  "radiant-child-the-story-of-young-artist-jean-michel-basquiat": g309 as BookGuide,
+  "radium-girls": g310 as BookGuide,
+  "ragtime": g311 as BookGuide,
+  "rain-makes-applesauce": g312 as BookGuide,
+  "rainbow-boys": g313 as BookGuide,
+  "ramayana": g314 as BookGuide,
+  "random-family": g315 as BookGuide,
+  "rapunzel-grimm": g316 as BookGuide,
+  "rapunzel-zelinsky": g317 as BookGuide,
+  "ready-player-one": g318 as BookGuide,
+  "rebecca": g319 as BookGuide,
+  "red-harvest": g320 as BookGuide,
+  "religion-and-the-rise-of-capitalism": g321 as BookGuide,
+  "resilience": g322 as BookGuide,
+  "revolution-is-not-a-dinner-party": g323 as BookGuide,
+  "revolutionary-road": g324 as BookGuide,
+  "rhetoric": g325 as BookGuide,
+  "rifles-for-watie": g326 as BookGuide,
+  "rikki-tikki-tavi": g327 as BookGuide,
+  "rip-van-winkle": g328 as BookGuide,
+  "river-of-the-gods": g329 as BookGuide,
+  "road-to-wigan-pier": g330 as BookGuide,
+  "robin-hood": g331 as BookGuide,
+  "robinson-crusoe": g332 as BookGuide,
+  "roll-of-thunder-hear-my-cry": g333 as BookGuide,
+  "roller-skates": g334 as BookGuide,
+  "roman-honor": g335 as BookGuide,
+  "ronia-the-robbers-daughter": g336 as BookGuide,
+  "rumpelstiltskin": g337 as BookGuide,
+  "runaway": g338 as BookGuide,
+  "saint-george-and-the-dragon": g339 as BookGuide,
+  "salt-to-the-sea": g340 as BookGuide,
+  "salvage-the-bones": g341 as BookGuide,
+  "sam-bangs-moonshine": g342 as BookGuide,
+  "samuel-johnson": g343 as BookGuide,
+  "sandworm": g344 as BookGuide,
+  "santa-evita": g345 as BookGuide,
+  "sarah-plain-and-tall": g346 as BookGuide,
+  "saxon-math-series": g347 as BookGuide,
+  "say-hello": g348 as BookGuide,
+  "say-nothing": g349 as BookGuide,
+  "sayonara-mrs-kackleman": g350 as BookGuide,
+  "schindlers-list": g351 as BookGuide,
+  "science-and-civilisation-in-china": g352 as BookGuide,
+  "scoop": g353 as BookGuide,
+  "scythe": g354 as BookGuide,
+  "season-of-migration-to-the-north": g355 as BookGuide,
+  "second-treatise-of-government": g356 as BookGuide,
+  "secondhand-time": g357 as BookGuide,
+  "secret-of-the-andes": g358 as BookGuide,
+  "selected-essays-1917-1932": g359 as BookGuide,
+  "self-control-its-kingship-and-majesty": g360 as BookGuide,
+  "self-reliance-and-other-essays": g361 as BookGuide,
+  "sense-and-sensibility": g362 as BookGuide,
+  "sentimental-education": g363 as BookGuide,
+  "septology": g364 as BookGuide,
+  "shadow-and-act": g365 as BookGuide,
+  "shadow-of-a-bull": g366 as BookGuide,
+  "shadow": g367 as BookGuide,
+  "shakespeares-sonnets": g368 as BookGuide,
+  "shakuntala": g369 as BookGuide,
+  "shamanism-archaic-techniques-of-ecstasy": g370 as BookGuide,
+  "sharko-and-hippo": g371 as BookGuide,
+  "sharuko": g372 as BookGuide,
+  "she-a-history-of-adventure": g373 as BookGuide,
+  "shen-of-the-sea": g374 as BookGuide,
+  "shiloh": g375 as BookGuide,
+  "ship-breaker": g376 as BookGuide,
+  "shirley-and-jamila-save-their-summer": g377 as BookGuide,
+  "shirley-chisholm-is-a-verb": g378 as BookGuide,
+  "shogun": g379 as BookGuide,
+  "short-stories": g380 as BookGuide,
+  "show-me-a-sign": g381 as BookGuide,
+  "siddhartha": g382 as BookGuide,
+  "silent-spring": g383 as BookGuide,
+  "silver-sword": g384 as BookGuide,
+  "simon-vs-the-homo-sapiens-agenda": g385 as BookGuide,
+  "sing-unburied-sing": g386 as BookGuide,
+  "sister-carrie": g387 as BookGuide,
+  "six-easy-pieces": g388 as BookGuide,
+  "six-of-crows": g389 as BookGuide,
+  "skellig": g390 as BookGuide,
+  "skunk-and-badger": g391 as BookGuide,
+  "slaughterhouse-five": g392 as BookGuide,
+  "sleeping-beauty": g393 as BookGuide,
+  "slow-loris": g394 as BookGuide,
+  "small-things-like-these": g395 as BookGuide,
+  "smoky-night": g396 as BookGuide,
+  "smoky-the-cow-horse": g397 as BookGuide,
+  "snapdragon": g398 as BookGuide,
+  "snow-crash": g399 as BookGuide,
+  "snow-white-and-the-seven-dwarfs": g400 as BookGuide,
+  "snowflake-bentley": g401 as BookGuide,
+  "snuggle-puppy": g402 as BookGuide,
+  "so-much": g403 as BookGuide,
+  "so-you-want-to-be-president": g404 as BookGuide,
+  "sofia-valdez-future-prez": g405 as BookGuide,
+  "sometimes-a-great-notion": g406 as BookGuide,
+  "son-of-hamas": g407 as BookGuide,
+  "song-and-dance-man": g408 as BookGuide,
+  "song-of-the-swallows": g409 as BookGuide,
+  "sons-and-lovers": g410 as BookGuide,
+  "sophies-choice": g411 as BookGuide,
+  "sophies-world-sofies-verden": g412 as BookGuide,
+  "sounder": g413 as BookGuide,
+  "speak-memory": g414 as BookGuide,
+  "speak": g415 as BookGuide,
+  "spiritual-lives-of-the-great-composers": g416 as BookGuide,
+  "stalin-the-first-in-depth-biography-based-on-explosive-new-documents-from-russia": g417 as BookGuide,
+  "stamped-racism-antiracism-and-you": g418 as BookGuide,
+  "stargirl": g419 as BookGuide,
+  "starship-troopers": g420 as BookGuide,
+  "station-eleven": g421 as BookGuide,
+  "stay-true": g422 as BookGuide,
+  "stellaluna": g423 as BookGuide,
+  "steppenwolf": g424 as BookGuide,
+  "still-connected": g425 as BookGuide,
+  "stolen-focus": g426 as BookGuide,
+  "stories": g427 as BookGuide,
+  "strange-new-world": g428 as BookGuide,
+  "strawberry-girl": g429 as BookGuide,
+  "strega-nona": g430 as BookGuide,
+  "stuart-little": g431 as BookGuide,
+  "studies-in-iconology": g432 as BookGuide,
+  "summer-of-the-monkeys": g433 as BookGuide,
+  "summer-of-the-swans": g434 as BookGuide,
+  "swallows-and-amazons": g435 as BookGuide,
+  "swan-song": g436 as BookGuide,
+  "swiss-family-robinson": g437 as BookGuide,
+  "sylvester-and-the-magic-pebble": g438 as BookGuide,
+  "symbols-of-transformation": g439 as BookGuide,
+  "systemantics-how-systems-work-and-especially-how-they-fail": g440 as BookGuide,
+  "tales-from-silver-lands": g441 as BookGuide,
+  "tales-of-a-fourth-grade-nothing": g442 as BookGuide,
+  "tales-of-the-city": g443 as BookGuide,
+  "tales": g444 as BookGuide,
+  "talking-to-strangers": g445 as BookGuide,
+  "tall-story": g446 as BookGuide,
+  "tarzan-of-the-apes": g447 as BookGuide,
+  "ten-little-fingers-and-ten-little-toes": g448 as BookGuide,
+  "ten-reasons-were-wrong-about-the-world-and-why-things-are-better-than-you-think": g449 as BookGuide,
+  "tender-is-the-night": g450 as BookGuide,
+  "tenth-of-december": g451 as BookGuide,
+  "tess-of-the-durbervilles": g452 as BookGuide,
+  "that-which-is-seen-and-that-which-is-not-seen": g453 as BookGuide,
+  "the-7-habits-of-highly-effective-people": g454 as BookGuide,
+  "the-adventures-of-augie-march": g455 as BookGuide,
+  "the-adventures-of-pinocchio-le-avventure-di-pinocchio": g456 as BookGuide,
+  "the-alchemist-o-alquimista": g457 as BookGuide,
+  "the-art-of-war": g458 as BookGuide,
+  "the-autobiography-of-benjamin-franklin": g459 as BookGuide,
+  "the-autobiography-of-malcolm-x": g460 as BookGuide,
+  "the-bfg": g461 as BookGuide,
+  "the-bible": g462 as BookGuide,
+  "the-big-sleep": g463 as BookGuide,
+  "the-black-and-the-blue": g464 as BookGuide,
+  "the-bomber-mafia": g465 as BookGuide,
+  "the-book-thief": g466 as BookGuide,
+  "the-borrowers": g467 as BookGuide,
+  "the-boys-in-the-boat": g468 as BookGuide,
+  "the-bridge-of-san-luis-rey": g469 as BookGuide,
+  "the-brief-wondrous-life-of-oscar-wao": g470 as BookGuide,
+  "the-brothers-karamazov": g471 as BookGuide,
+  "the-call-of-the-wild": g472 as BookGuide,
+  "the-canterbury-tales": g473 as BookGuide,
+  "the-cat-in-the-hat": g474 as BookGuide,
+  "the-catcher-in-the-rye": g475 as BookGuide,
+  "the-clan-of-the-cave-bear": g476 as BookGuide,
+  "the-code-breaker": g477 as BookGuide,
+  "the-color-purple": g478 as BookGuide,
+  "the-communist-manifesto": g479 as BookGuide,
+  "the-consolations-of-philosophy": g480 as BookGuide,
+  "the-corrections": g481 as BookGuide,
+  "the-count-of-monte-cristo": g482 as BookGuide,
+  "the-crossover": g483 as BookGuide,
+  "the-da-vinci-code": g484 as BookGuide,
+  "the-day-of-the-locust": g485 as BookGuide,
+  "the-day-the-crayons-quit": g486 as BookGuide,
+  "the-death-of-the-heart": g487 as BookGuide,
+  "the-declaration-of-independence": g488 as BookGuide,
+  "the-deficit-myth": g489 as BookGuide,
+  "the-diary-of-anne-frank-het-achterhuis": g490 as BookGuide,
+  "the-divine-comedy-la-divina-commedia": g491 as BookGuide,
+  "the-education-of-henry-adams": g492 as BookGuide,
+  "the-enchanted-hour": g493 as BookGuide,
+  "the-fault-in-our-stars": g494 as BookGuide,
+  "the-federalist-papers": g495 as BookGuide,
+  "the-frog-and-toad-treasury": g496 as BookGuide,
+  "the-ginger-man": g497 as BookGuide,
+  "the-giver": g498 as BookGuide,
+  "the-giving-tree": g499 as BookGuide,
+  "the-glass-castle": g500 as BookGuide,
+  "the-godfather": g501 as BookGuide,
+  "the-golden-notebook": g502 as BookGuide,
+  "the-grapes-of-wrath": g503 as BookGuide,
+  "the-great-escape": g504 as BookGuide,
+  "the-gruffalo": g505 as BookGuide,
+  "the-gulag-archipelago-vol-1-vol-2-vol-3": g506 as BookGuide,
+  "the-heart-is-a-lonely-hunter": g507 as BookGuide,
+  "the-heart-of-the-matter": g508 as BookGuide,
+  "the-help": g509 as BookGuide,
+  "the-hitchhikers-guide-to-the-galaxy": g510 as BookGuide,
+  "the-hobbit": g511 as BookGuide,
+  "the-hound-of-the-baskervilles": g512 as BookGuide,
+  "the-hunger-games": g513 as BookGuide,
+  "the-idiot": g514 as BookGuide,
+  "the-iliad-and-the-odyssey": g515 as BookGuide,
+  "the-interpretation-of-dreams": g516 as BookGuide,
+  "the-killer-angels": g517 as BookGuide,
+  "the-last-of-the-mohicans": g518 as BookGuide,
+  "the-last-stand-of-fox-company": g519 as BookGuide,
+  "the-lion-the-witch-and-the-wardrobe": g520 as BookGuide,
+  "the-little-engine-that-could": g521 as BookGuide,
+  "the-little-prince": g522 as BookGuide,
+  "the-long-goodbye": g523 as BookGuide,
+  "the-looming-tower": g524 as BookGuide,
+  "the-lorax": g525 as BookGuide,
+  "the-lord-of-the-rings": g526 as BookGuide,
+  "the-lost-city-of-z": g527 as BookGuide,
+  "the-lovely-bones": g528 as BookGuide,
+  "the-magic-faraway-tree": g529 as BookGuide,
+  "the-magus": g530 as BookGuide,
+  "the-maltese-falcon": g531 as BookGuide,
+  "the-martian": g532 as BookGuide,
+  "the-master-and-margarita": g533 as BookGuide,
+  "the-meaning-of-relativity": g534 as BookGuide,
+  "the-mote-in-gods-eye": g535 as BookGuide,
+  "the-moviegoer": g536 as BookGuide,
+  "the-mysterious-case-of-rudolf-diesel": g537 as BookGuide,
+  "the-naked-and-the-dead": g538 as BookGuide,
+  "the-neverending-story-die-unendliche-geschichte": g539 as BookGuide,
+  "the-old-man-and-the-sea": g540 as BookGuide,
+  "the-open-society-and-its-enemies": g541 as BookGuide,
+  "the-original-torah": g542 as BookGuide,
+  "the-origins-and-history-of-consciousness": g543 as BookGuide,
+  "the-outsiders": g544 as BookGuide,
+  "the-overstory": g545 as BookGuide,
+  "the-owl-service": g546 as BookGuide,
+  "the-painted-bird": g547 as BookGuide,
+  "the-paper-bag-princess": g548 as BookGuide,
+  "the-paper-boat-a-refugee-story": g549 as BookGuide,
+  "the-passage-of-power": g550 as BookGuide,
+  "the-peloponnesian-war": g551 as BookGuide,
+  "the-phantom-tollbooth": g552 as BookGuide,
+  "the-picture-of-dorian-gray": g553 as BookGuide,
+  "the-pied-piper-of-hamelin": g554 as BookGuide,
+  "the-pilgrims-progress": g555 as BookGuide,
+  "the-pillars-of-the-earth": g556 as BookGuide,
+  "the-plague-la-peste": g557 as BookGuide,
+  "the-plot-against-america": g558 as BookGuide,
+  "the-poet-x": g559 as BookGuide,
+  "the-poky-little-puppy": g560 as BookGuide,
+  "the-polar-express": g561 as BookGuide,
+  "the-postman-always-rings-twice": g562 as BookGuide,
+  "the-postman-from-space": g563 as BookGuide,
+  "the-power-and-the-glory": g564 as BookGuide,
+  "the-power-broker": g565 as BookGuide,
+  "the-power-of-positive-thinking": g566 as BookGuide,
+  "the-present-crisis": g567 as BookGuide,
+  "the-prime-of-miss-jean-brodie": g568 as BookGuide,
+  "the-prince": g569 as BookGuide,
+  "the-princess-and-the-pea": g570 as BookGuide,
+  "the-princess-diaries": g571 as BookGuide,
+  "the-promise-of-american-life": g572 as BookGuide,
+  "the-proper-role-of-government": g573 as BookGuide,
+  "the-proper-study-of-mankind": g574 as BookGuide,
+  "the-prophet": g575 as BookGuide,
+  "the-purpose-driven-life": g576 as BookGuide,
+  "the-quran": g577 as BookGuide,
+  "the-ragged-trousered-philanthropists": g578 as BookGuide,
+  "the-rainbow": g579 as BookGuide,
+  "the-rape-of-nanking": g580 as BookGuide,
+  "the-rational-optimist-how-prosperity-evolves": g581 as BookGuide,
+  "the-real-anthony-fauci": g582 as BookGuide,
+  "the-real-benjamin-franklin": g583 as BookGuide,
+  "the-real-george-washington": g584 as BookGuide,
+  "the-real-mother-goose": g585 as BookGuide,
+  "the-real-thomas-jefferson": g586 as BookGuide,
+  "the-recognitions": g587 as BookGuide,
+  "the-red-and-the-black": g588 as BookGuide,
+  "the-red-balloon": g589 as BookGuide,
+  "the-republic-and-the-laws": g590 as BookGuide,
+  "the-republic": g591 as BookGuide,
+  "the-return": g592 as BookGuide,
+  "the-revolt-of-mamie-stover": g593 as BookGuide,
+  "the-right-stuff": g594 as BookGuide,
+  "the-righteous-mind": g595 as BookGuide,
+  "the-rights-of-man": g596 as BookGuide,
+  "the-rise-and-fall-of-the-third-reich": g597 as BookGuide,
+  "the-rise-of-statistical-thinking-1820-1900": g598 as BookGuide,
+  "the-rise-of-the-west": g599 as BookGuide,
+  "the-rise-of-theodore-roosevelt": g600 as BookGuide,
+  "the-river-of-doubt": g601 as BookGuide,
+  "the-road-not-taken": g602 as BookGuide,
+  "the-road": g603 as BookGuide,
+  "the-robe": g604 as BookGuide,
+  "the-rooster-crows": g605 as BookGuide,
+  "the-runaway-bunny": g606 as BookGuide,
+  "the-sackett-series": g607 as BookGuide,
+  "the-sacred-and-the-profane": g608 as BookGuide,
+  "the-savage-detectives": g609 as BookGuide,
+  "the-screwtape-letters": g610 as BookGuide,
+  "the-second-sex": g611 as BookGuide,
+  "the-second-shift": g612 as BookGuide,
+  "the-second-world-war": g613 as BookGuide,
+  "the-secret-agent": g614 as BookGuide,
+  "the-secret-diary-of-adrian-mole-aged-133-4": g615 as BookGuide,
+  "the-secret-garden": g616 as BookGuide,
+  "the-secret-history": g617 as BookGuide,
+  "the-secret": g618 as BookGuide,
+  "the-sellout": g619 as BookGuide,
+  "the-shack": g620 as BookGuide,
+  "the-shadow-of-the-wind-la-sombra-del-viento": g621 as BookGuide,
+  "the-sheep-pig": g622 as BookGuide,
+  "the-shell-seekers": g623 as BookGuide,
+  "the-sheltering-sky": g624 as BookGuide,
+  "the-sirens-of-titan": g625 as BookGuide,
+  "the-sisterhood-of-the-traveling-pants": g626 as BookGuide,
+  "the-skin-you-live-in": g627 as BookGuide,
+  "the-slave-dancer": g628 as BookGuide,
+  "the-snakehead": g629 as BookGuide,
+  "the-snowman": g630 as BookGuide,
+  "the-snowy-day": g631 as BookGuide,
+  "the-song-of-hiawatha": g632 as BookGuide,
+  "the-sot-weed-factor": g633 as BookGuide,
+  "the-souls-of-black-folk": g634 as BookGuide,
+  "the-sound-and-the-fury": g635 as BookGuide,
+  "the-sound-of-the-mountain": g636 as BookGuide,
+  "the-spirit-of-the-laws": g637 as BookGuide,
+  "the-sportswriter": g638 as BookGuide,
+  "the-spy-and-the-traitor": g639 as BookGuide,
+  "the-spy-who-came-in-from-the-cold": g640 as BookGuide,
+  "the-stand": g641 as BookGuide,
+  "the-stinky-cheese-man-and-other-fairly-stupid-tales": g642 as BookGuide,
+  "the-stone-angel": g643 as BookGuide,
+  "the-storm-whale": g644 as BookGuide,
+  "the-story-of-babar": g645 as BookGuide,
+  "the-story-of-civilization-11-volume-set": g646 as BookGuide,
+  "the-story-of-ferdinand": g647 as BookGuide,
+  "the-story-of-mankind": g648 as BookGuide,
+  "the-story-of-my-experiments-with-truth": g649 as BookGuide,
+  "the-story-of-the-lost-child": g650 as BookGuide,
+  "the-story-of-the-other-wise-man": g651 as BookGuide,
+  "the-story-of-tracy-beaker": g652 as BookGuide,
+  "the-story-of-william-tell": g653 as BookGuide,
+  "the-strange-career-of-jim-crow": g654 as BookGuide,
+  "the-strange-death-of-liberal-england": g655 as BookGuide,
+  "the-stranger": g656 as BookGuide,
+  "the-structure-of-scientific-revolutions": g657 as BookGuide,
+  "the-studs-lonigan-trilogy": g658 as BookGuide,
+  "the-sun-also-rises": g659 as BookGuide,
+  "the-sun-is-also-a-star": g660 as BookGuide,
+  "the-sweet-science": g661 as BookGuide,
+  "the-symbolic-life": g662 as BookGuide,
+  "the-sympathizer": g663 as BookGuide,
+  "the-tale-of-despereaux": g664 as BookGuide,
+  "the-tale-of-genji": g665 as BookGuide,
+  "the-tale-of-peter-rabbit": g666 as BookGuide,
+  "the-talk-conversations-about-race-love-truth": g667 as BookGuide,
+  "the-taming-of-chance": g668 as BookGuide,
+  "the-tao-of-physics": g669 as BookGuide,
+  "the-technology-trap": g670 as BookGuide,
+  "the-thin-red-line": g671 as BookGuide,
+  "the-thorn-birds": g672 as BookGuide,
+  "the-three-billy-goats-gruff": g673 as BookGuide,
+  "the-three-little-pigs": g674 as BookGuide,
+  "the-three-pigs": g675 as BookGuide,
+  "the-three-questions": g676 as BookGuide,
+  "the-tibetan-book-of-living-and-dying": g677 as BookGuide,
+  "the-tiger-who-came-to-tea": g678 as BookGuide,
+  "the-tin-drum": g679 as BookGuide,
+  "the-total-eclipse-of-nestor-lopez": g680 as BookGuide,
+  "the-total-woman": g681 as BookGuide,
+  "the-trial": g682 as BookGuide,
+  "the-true-story-of-the-three-little-pigs": g683 as BookGuide,
+  "the-trumpet-of-the-swan": g684 as BookGuide,
+  "the-trumpeter-of-krakow": g685 as BookGuide,
+  "the-twenty-one-balloons": g686 as BookGuide,
+  "the-twits": g687 as BookGuide,
+  "the-two-parent-privilege": g688 as BookGuide,
+  "the-ugly-duckling": g689 as BookGuide,
+  "the-undefeated": g690 as BookGuide,
+  "the-underground-railroad": g691 as BookGuide,
+  "the-undoing-project": g692 as BookGuide,
+  "the-varieties-of-religious-experience": g693 as BookGuide,
+  "the-vegetarian": g694 as BookGuide,
+  "the-velveteen-rabbit": g695 as BookGuide,
+  "the-very-hungry-caterpillar": g696 as BookGuide,
+  "the-view-from-saturday": g697 as BookGuide,
+  "the-virginian": g698 as BookGuide,
+  "the-voyages-of-doctor-dolittle": g699 as BookGuide,
+  "the-wager": g700 as BookGuide,
+  "the-wapshot-chronicle": g701 as BookGuide,
+  "the-war-against-boys": g702 as BookGuide,
+  "the-war-inevitable": g703 as BookGuide,
+  "the-warmth-of-other-suns": g704 as BookGuide,
+  "the-way-of-all-flesh": g705 as BookGuide,
+  "the-wealth-of-nations": g706 as BookGuide,
+  "the-weight-of-glory": g707 as BookGuide,
+  "the-weirdest-people-in-the-world": g708 as BookGuide,
+  "the-westing-game": g709 as BookGuide,
+  "the-wheel-of-surya": g710 as BookGuide,
+  "the-wheel-of-time": g711 as BookGuide,
+  "the-wheel-on-the-school": g712 as BookGuide,
+  "the-whipping-boy": g713 as BookGuide,
+  "the-white-stag": g714 as BookGuide,
+  "the-wide-wide-sea": g715 as BookGuide,
+  "the-will-to-power": g716 as BookGuide,
+  "the-wind-in-the-willows": g717 as BookGuide,
+  "the-wings-of-the-dove": g718 as BookGuide,
+  "the-witch-of-blackbird-pond": g719 as BookGuide,
+  "the-wolves-of-currumpaw": g720 as BookGuide,
+  "the-woman-in-white": g721 as BookGuide,
+  "the-womens-room": g722 as BookGuide,
+  "the-wonderful-wizard-of-oz": g723 as BookGuide,
+  "the-worlds-religions": g724 as BookGuide,
+  "the-year-of-magical-thinking": g725 as BookGuide,
+  "the-years": g726 as BookGuide,
+  "the-young-guard": g727 as BookGuide,
+  "their-eyes-were-watching-god": g728 as BookGuide,
+  "them": g729 as BookGuide,
+  "theodore-roosevelt-trilogy": g730 as BookGuide,
+  "they-were-strong-and-good": g731 as BookGuide,
+  "thimble-summer": g732 as BookGuide,
+  "things-fall-apart": g733 as BookGuide,
+  "this-boys-life": g734 as BookGuide,
+  "this-is-how-we-do-it": g735 as BookGuide,
+  "this-is-not-my-hat": g736 as BookGuide,
+  "this-is-our-house": g737 as BookGuide,
+  "this-present-darkness": g738 as BookGuide,
+  "thoughts-on-government": g739 as BookGuide,
+  "through-the-magic-mirror": g740 as BookGuide,
+  "thunder-boy-jr": g741 as BookGuide,
+  "thus-spoke-zarathustra": g742 as BookGuide,
+  "tikki-tikki-tembo": g743 as BookGuide,
+  "time-of-wonder": g744 as BookGuide,
+  "tip-of-the-spear": g745 as BookGuide,
+  "to-all-the-boys-ive-loved-before": g746 as BookGuide,
+  "to-the-lighthouse": g747 as BookGuide,
+  "tobacco-road": g748 as BookGuide,
+  "tolstoy": g749 as BookGuide,
+  "tom-sawyer": g750 as BookGuide,
+  "tom-thumb": g751 as BookGuide,
+  "tomorrow-and-tomorrow-and-tomorrow": g752 as BookGuide,
+  "tomorrow-ill-be-brave": g753 as BookGuide,
+  "totto-chan-the-little-girl-at-the-window": g754 as BookGuide,
+  "train-dreams": g755 as BookGuide,
+  "treasure-island": g756 as BookGuide,
+  "tree-of-smoke": g757 as BookGuide,
+  "tristram-shandy": g758 as BookGuide,
+  "triumph-of-the-city": g759 as BookGuide,
+  "tropic-of-cancer": g760 as BookGuide,
+  "trust": g761 as BookGuide,
+  "tuck-everlasting": g762 as BookGuide,
+  "tuesday": g763 as BookGuide,
+  "tuesdays-with-morrie": g764 as BookGuide,
+  "twas-the-night-before-christmas": g765 as BookGuide,
+  "twenty-thousand-leagues-under-the-sea": g766 as BookGuide,
+  "twilight": g767 as BookGuide,
+  "two-essays-on-analytical-psychology": g768 as BookGuide,
+  "two-new-sciences": g769 as BookGuide,
+  "tyrell": g770 as BookGuide,
+  "u-s-a": g771 as BookGuide,
+  "ubik": g772 as BookGuide,
+  "ultra-processed-people": g773 as BookGuide,
+  "ulysses": g774 as BookGuide,
+  "unbroken": g775 as BookGuide,
+  "uncle-bobbys-wedding": g776 as BookGuide,
+  "uncle-styopa": g777 as BookGuide,
+  "uncle-toms-cabin": g778 as BookGuide,
+  "undaunted-courage": g779 as BookGuide,
+  "under-pressure": g780 as BookGuide,
+  "under-the-moon-and-over-the-sea": g781 as BookGuide,
+  "under-the-net": g782 as BookGuide,
+  "under-the-volcano": g783 as BookGuide,
+  "up-a-road-slowly": g784 as BookGuide,
+  "up-from-slavery": g785 as BookGuide,
+  "utopia": g786 as BookGuide,
+  "valiant-ambition": g787 as BookGuide,
+  "valley-of-the-dolls": g788 as BookGuide,
+  "vanity-fair": g789 as BookGuide,
+  "varjak-paw": g790 as BookGuide,
+  "vermeer": g791 as BookGuide,
+  "veronica": g792 as BookGuide,
+  "vicky-angel": g793 as BookGuide,
+  "virgin-soil-upturned": g794 as BookGuide,
+  "walden": g795 as BookGuide,
+  "walk-two-moons": g796 as BookGuide,
+  "war-and-peace": g797 as BookGuide,
+  "watchers": g798 as BookGuide,
+  "watchmen": g799 as BookGuide,
+  "watercress": g800 as BookGuide,
+  "waterless-mountain": g801 as BookGuide,
+  "watership-down": g802 as BookGuide,
+  "ways-to-make-sunshine": g803 as BookGuide,
+  "wayward-lives-beautiful-experiments": g804 as BookGuide,
+  "we-are-not-free": g805 as BookGuide,
+  "we-are-okay": g806 as BookGuide,
+  "we-are-the-ants": g807 as BookGuide,
+  "we-are-the-ship": g808 as BookGuide,
+  "we-are-water-protectors": g809 as BookGuide,
+  "we-dream-of-space": g810 as BookGuide,
+  "we-the-animals": g811 as BookGuide,
+  "we-were-soldiers-once-and-young": g812 as BookGuide,
+  "weetzie-bat": g813 as BookGuide,
+  "were-different-were-the-same": g814 as BookGuide,
+  "were-going-on-a-bear-hunt": g815 as BookGuide,
+  "werewolf-club-rules": g816 as BookGuide,
+  "west-with-the-night": g817 as BookGuide,
+  "what-color-is-your-parachute": g818 as BookGuide,
+  "what-happened-to-you": g819 as BookGuide,
+  "what-sound-is-morning": g820 as BookGuide,
+  "what-to-expect-when-no-ones-expecting": g821 as BookGuide,
+  "what-to-expect-when-youre-expecting": g822 as BookGuide,
+  "when-dimple-met-rishi": g823 as BookGuide,
+  "when-mckinsey-comes-to-town": g824 as BookGuide,
+  "when-stars-are-scattered": g825 as BookGuide,
+  "when-the-moon-was-ours": g826 as BookGuide,
+  "when-the-sea-turned-to-silver": g827 as BookGuide,
+  "when-we-cease-to-understand-the-world": g828 as BookGuide,
+  "when-you-reach-me": g829 as BookGuide,
+  "when-you-trap-a-tiger": g830 as BookGuide,
+  "where-the-crawdads-sing": g831 as BookGuide,
+  "where-the-red-fern-grows": g832 as BookGuide,
+  "where-the-sidewalk-ends": g833 as BookGuide,
+  "where-the-wild-things-are": g834 as BookGuide,
+  "whistle-for-willie": g835 as BookGuide,
+  "white-fang": g836 as BookGuide,
+  "white-noise": g837 as BookGuide,
+  "white-snow-bright-snow": g838 as BookGuide,
+  "white-teeth": g839 as BookGuide,
+  "who-moved-my-cheese": g840 as BookGuide,
+  "why-mosquitoes-buzz-in-peoples-ears": g841 as BookGuide,
+  "why-we-cant-wait": g842 as BookGuide,
+  "why-we-sleep": g843 as BookGuide,
+  "wide-sargasso-sea": g844 as BookGuide,
+  "wild-at-heart": g845 as BookGuide,
+  "wild-swans": g846 as BookGuide,
+  "winesburg-ohio": g847 as BookGuide,
+  "wink": g848 as BookGuide,
+  "winnie-the-pooh": g849 as BookGuide,
+  "witches-of-brooklyn": g850 as BookGuide,
+  "with-the-fire-on-high": g851 as BookGuide,
+  "with-the-old-breed": g852 as BookGuide,
+  "woke-a-young-poets-call-to-justice": g853 as BookGuide,
+  "wolf-hall": g854 as BookGuide,
+  "wolf-in-the-snow": g855 as BookGuide,
+  "wolf-totem": g856 as BookGuide,
+  "women-in-love": g857 as BookGuide,
+  "wonder": g858 as BookGuide,
+  "words-with-power": g859 as BookGuide,
+  "working": g860 as BookGuide,
+  "would-you-rather": g861 as BookGuide,
+  "wrath-of-the-khans": g862 as BookGuide,
+  "wuthering-heights": g863 as BookGuide,
+  "yertle-the-turtle-and-other-stories": g864 as BookGuide,
+  "you-can-heal-your-life": g865 as BookGuide,
+  "you-matter": g866 as BookGuide,
+  "you-should-see-me-in-a-crown": g867 as BookGuide,
+  "young-fu-of-the-upper-yangtze": g868 as BookGuide,
+  "your-brain-on-porn": g869 as BookGuide,
+  "your-erroneous-zones": g870 as BookGuide,
+  "your-name-is-a-song": g871 as BookGuide,
+  "youre-a-bad-man-mr-gum": g872 as BookGuide,
+  "yuzu-the-pet-vet": g873 as BookGuide,
+  "zen-and-the-art-of-motorcycle-maintenance": g874 as BookGuide,
+  "zodiac": g875 as BookGuide,
+  "zorba-the-greek": g876 as BookGuide,
+  "zuleika-dobson": g877 as BookGuide,
 };

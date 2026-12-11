@@ -1,0 +1,85 @@
+{
+ "slug": "othello",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "William Shakespeare's tragedy follows Othello, a Moorish general in the Venetian army who has secretly married Desdemona. His trusted ensign, Iago, who resents him, poisons his mind with false proof that Desdemona is unfaithful, using a lost handkerchief, until Othello murders her.",
+ "whyNow": "It is a gripping tragedy about jealousy, race and manipulation.",
+ "setting": {
+  "place": "Venice and Cyprus",
+  "time": "The 1500s; first performed around 1604"
+ },
+ "themes": [
+  "Jealousy",
+  "Race",
+  "Trust",
+  "Manipulation"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read it with a film version.",
+  "notes": [
+   "Murder, suicide and racist language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why does Iago hate Othello?",
+    "How could Othello believe him?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Iago manipulate everyone?",
+    "How does race shape the play?",
+    "What does the handkerchief mean?",
+    "Is Othello a victim or to blame?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does jealousy start?",
+    "How do you teach kids to spot manipulation?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Act out the handkerchief scene."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Othello (editions)",
+   "url": "https://openlibrary.org/works/OL258850W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Othello (facts)",
+   "url": "https://www.wikidata.org/wiki/Q26833",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Othello, ebook #2267",
+   "url": "https://www.gutenberg.org/ebooks/2267",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

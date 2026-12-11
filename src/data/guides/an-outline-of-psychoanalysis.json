@@ -1,0 +1,85 @@
+{
+ "slug": "an-outline-of-psychoanalysis",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Sigmund Freud's last, unfinished work, written in exile in London in 1938, sums up his theory of the mind in short form. He explains the id, ego and superego, the instincts, the unconscious, dreams and the technique of psychoanalysis.",
+ "whyNow": "It is the most concise summary of Freud's thought, by Freud himself.",
+ "setting": {
+  "place": "London",
+  "time": "Written 1938; published 1940"
+ },
+ "themes": [
+  "The mind",
+  "The unconscious",
+  "Psychology",
+  "Instincts"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Frank discussion of sexuality."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which idea did you find most convincing?",
+    "What do you doubt?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are the id, ego and superego?",
+    "What are the instincts?",
+    "How does psychoanalysis work?",
+    "What has held up and what hasn't?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you understand your own motives?",
+    "How do you talk with kids about feelings?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write down a dream and reflect on it."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "An Outline of Psychoanalysis (editions)",
+   "url": "https://openlibrary.org/works/OL24845376W",
+   "by": "Open Library"
+  },
+  {
+   "label": "An Outline of Psychoanalysis (facts)",
+   "url": "https://www.wikidata.org/wiki/Q16002914",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "An outline of psychoanalysis.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=umn.31951000133268v",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

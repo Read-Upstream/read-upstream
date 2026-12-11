@@ -1,0 +1,86 @@
+{
+ "slug": "orientalism",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Edward Said, a Palestinian American literary scholar at Columbia, argues that Western scholars, writers and artists created a distorted picture of the 'Orient', the Middle East and Asia, as exotic, backward and irrational. He says this way of seeing served European empires.",
+ "whyNow": "It is one of the most influential books of the last fifty years. A club can debate it.",
+ "setting": {
+  "place": "Europe and the Middle East",
+  "time": "The 1700s to 1970s; published 1978"
+ },
+ "themes": [
+  "Empire",
+  "Culture",
+  "Knowledge",
+  "Power",
+  "Identity"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did Said change how you see Western writing?",
+    "What do critics say?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is Orientalism?",
+    "How does knowledge serve power?",
+    "Which writers does Said critique?",
+    "What did Bernard Lewis argue in reply?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you see other cultures?",
+    "How do you teach kids to question stereotypes?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look for stereotypes in a film about the Middle East."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Orientalism (editions)",
+   "url": "https://openlibrary.org/works/OL27405W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Orientalism (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1574967",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Orientalism /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044033366667",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

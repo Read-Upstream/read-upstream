@@ -1,0 +1,89 @@
+{
+ "slug": "the-overstory",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Richard Powers's novel follows nine Americans whose lives are changed by trees: an artist who inherits photos of a chestnut tree, a scientist who discovers that trees communicate, a wounded veteran and others. They come together to fight the logging of ancient forests, with dramatic consequences.",
+ "whyNow": "It is an epic novel about trees, nature and activism. A club can talk about how we see the natural world.",
+ "setting": {
+  "place": "Across America, especially the Pacific Northwest",
+  "time": "From the 1800s to today; published 2018"
+ },
+ "themes": [
+  "Nature",
+  "Trees",
+  "Activism",
+  "Time",
+  "Connection"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for older readers; it is long.",
+  "notes": [
+   "A death during protest and some sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which character's story moved you most?",
+    "Do you see trees differently now?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do trees connect the characters?",
+    "What does Patricia discover?",
+    "How far should activism go?",
+    "What does the overstory mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What tree do you remember from childhood?",
+    "How do you teach kids to love nature?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Plant a tree, or adopt one to watch."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Overstory (editions)",
+   "url": "https://openlibrary.org/works/OL19074847W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Overstory (facts)",
+   "url": "https://www.wikidata.org/wiki/Q56277009",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The overstory : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uiuc.99860600412205899",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for Fiction, 2019"
+ ]
+}

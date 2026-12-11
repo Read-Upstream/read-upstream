@@ -1,0 +1,85 @@
+{
+ "slug": "ordinary-men",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Christopher Browning, a historian, studies Reserve Police Battalion 101, a unit of middle-aged German policemen, mostly working-class men from Hamburg, who shot and deported tens of thousands of Jews in Poland in 1942 and 1943. He asks how ordinary men became mass killers, and why so few refused.",
+ "whyNow": "It is a chilling, essential book about how evil happens. A club can talk about conformity and conscience.",
+ "setting": {
+  "place": "Poland",
+  "time": "1942 to 1943; published 1992"
+ },
+ "themes": [
+  "Evil",
+  "Conformity",
+  "Conscience",
+  "The Holocaust"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Detailed descriptions of mass shootings."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did so few refuse?",
+    "What would you have done?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who were the men of Battalion 101?",
+    "What happened at Józefów?",
+    "Why did they obey?",
+    "What does Browning say about human nature?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you resist going along?",
+    "How do you teach kids conscience?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about someone who refused."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Ordinary Men (editions)",
+   "url": "https://openlibrary.org/works/OL85351W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Ordinary Men (facts)",
+   "url": "https://www.wikidata.org/wiki/Q65265644",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Ordinary men : Reserve Police Battalion 101 and the final solution in Poland /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015027308793",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

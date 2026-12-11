@@ -1,0 +1,74 @@
+{
+ "slug": "outside-in",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Deborah Underwood's picture book, illustrated by Cindy Derby, shows a girl spending more and more time indoors. But outside is always calling: it sends sunlight, rain and birdsong through the window, and it is part of everything inside, from our food to our pencils. Finally she goes out.",
+ "whyNow": "It is a lovely, gentle book about our connection to nature.",
+ "setting": {
+  "place": "A home and the outdoors",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Nature",
+  "Connection",
+  "Seasons",
+  "Wonder"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read it, then go outside together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How does outside come in?",
+    "What will you do outside today?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the girl stay inside?",
+    "How does nature call to her?",
+    "What in your house came from outside?",
+    "Why go out?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How much time do your kids spend outdoors?",
+    "What did you love outside as a kid?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Find five things inside that came from outside."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Outside In (editions)",
+   "url": "https://openlibrary.org/works/OL20728396W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

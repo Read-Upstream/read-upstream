@@ -1,0 +1,89 @@
+{
+ "slug": "out-of-the-dust",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Karen Hesse's novel in free verse is told by Billie Jo, a fourteen-year-old girl on a wheat farm in the Oklahoma Panhandle during the Dust Bowl. After an accident with a pail of kerosene burns her mother and her hands, she struggles with grief and with her silent father, but she still dreams of playing piano.",
+ "whyNow": "It is a heartbreaking, beautiful story about loss, forgiveness and endurance.",
+ "setting": {
+  "place": "The Oklahoma Panhandle",
+  "time": "1934 to 1935; published 1997"
+ },
+ "themes": [
+  "Grief",
+  "Forgiveness",
+  "Endurance",
+  "Family",
+  "Music"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it alongside your child; it is very sad.",
+  "notes": [
+   "A fatal fire, a baby's death and severe burns."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you feel for Billie Jo?",
+    "How did she forgive her father?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the Dust Bowl?",
+    "How does Billie Jo deal with her guilt?",
+    "Why does she run away?",
+    "What does it mean to come out of the dust?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids with guilt?",
+    "What hard times did your family survive?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look at Dust Bowl photographs."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Out of the Dust (editions)",
+   "url": "https://openlibrary.org/works/OL1847168W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Out of the Dust (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5476215",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Out of the dust : [a novel] /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000049499063",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1998"
+ ]
+}
