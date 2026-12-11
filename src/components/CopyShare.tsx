@@ -15,6 +15,7 @@ export function CopyShare({
   secondary = false,
   copyOnly = false,
   shareFirst = false,
+  asPhone = false,
 }: {
   url: string;
   text?: string;
@@ -30,9 +31,11 @@ export function CopyShare({
   copyOnly?: boolean;
   /** Share where the device can share, else Copy: never both side by side (Jordan, 10 Dec, for invite links). */
   shareFirst?: boolean;
+  /** Show the buttons a phone would get, whatever this device can do (the homepage demo phone). */
+  asPhone?: boolean;
 }) {
   const [copied, setCopied] = useState(false);
-  const canShare = typeof navigator !== "undefined" && typeof navigator.share === "function";
+  const canShare = asPhone || (typeof navigator !== "undefined" && typeof navigator.share === "function");
 
   async function copy() {
     try {
