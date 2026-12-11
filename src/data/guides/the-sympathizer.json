@@ -1,0 +1,89 @@
+{
+ "slug": "the-sympathizer",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Viet Thanh Nguyen's novel is the confession of a nameless communist spy, a man 'of two minds', who flees to Los Angeles with a South Vietnamese general after the fall of Saigon in 1975. He keeps reporting to his handlers, takes a job advising a Hollywood war film, and returns to Vietnam.",
+ "whyNow": "It is a darkly funny, powerful novel about the Vietnam War from a Vietnamese view.",
+ "setting": {
+  "place": "Saigon, Los Angeles and Vietnam",
+  "time": "1975 to 1980; published 2015"
+ },
+ "themes": [
+  "Loyalty",
+  "Identity",
+  "War",
+  "Betrayal",
+  "Memory"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Torture, sexual assault, murder and explicit sex."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of the narrator?",
+    "Which scene stayed with you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does being of two minds mean?",
+    "How does the book see America?",
+    "What is the film section saying about Hollywood?",
+    "What is the meaning of 'nothing'?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you hold two loyalties?",
+    "How does your family remember war?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Retell one scene from Bon's view."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Sympathizer (editions)",
+   "url": "https://openlibrary.org/works/OL17345497W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Sympathizer (facts)",
+   "url": "https://www.wikidata.org/wiki/Q21162257",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The sympathizer /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2794157z",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for Fiction, 2016"
+ ]
+}

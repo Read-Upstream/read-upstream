@@ -1,0 +1,79 @@
+{
+ "slug": "tenth-of-december",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "George Saunders's short stories mix comedy and heartbreak: a boy meets a man on a frozen pond, a dad buys his daughter lawn ornaments that are living women, and prisoners are tested with mood-altering drugs. Ordinary people struggle to be decent in strange situations.",
+ "whyNow": "It is a funny, moving, often weird collection about kindness. A club can take one story per meeting.",
+ "setting": {
+  "place": "America, sometimes in a near future",
+  "time": "The present; published 2013"
+ },
+ "themes": [
+  "Kindness",
+  "Class",
+  "Morality",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for older teens; some stories are dark.",
+  "notes": [
+   "Violence, suicide, abduction and language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which story stayed with you?",
+    "What did you think of 'The Semplica Girl Diaries'?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the boy learn in 'Tenth of December'?",
+    "How does Saunders use humor?",
+    "What do his characters want?",
+    "What does kindness cost?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you been kinder than you meant to be?",
+    "How do you teach kids decency?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a diary entry as a character from one story."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Tenth of December (editions)",
+   "url": "https://openlibrary.org/works/OL17695397W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Tenth of December (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7700894",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

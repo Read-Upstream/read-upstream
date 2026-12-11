@@ -1,0 +1,75 @@
+{
+ "slug": "tall-story",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Candy Gourlay's novel follows Andi, a girl in London who longs for her half-brother Bernardo to come from the Philippines. When he finally arrives, he is eight feet tall because of a medical condition, and back home his village believed he was a giant with magical powers.",
+ "whyNow": "It is a funny, warm story about family, belonging and myth.",
+ "setting": {
+  "place": "London and the Philippines",
+  "time": "The present; published 2010"
+ },
+ "themes": [
+  "Family",
+  "Belonging",
+  "Difference",
+  "Myth",
+  "Immigration"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it alongside your child.",
+  "notes": [
+   "A medical condition and family separation."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which narrator did you prefer?",
+    "What did you think of Bernardo?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do Andi and Bernardo see each other?",
+    "What did the village believe?",
+    "How does Bernardo fit in in London?",
+    "What is the tall story?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you welcome a new family member?",
+    "What myths did your family tell?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a legend about someone in your family."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Tall Story (editions)",
+   "url": "https://openlibrary.org/works/OL19635681W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

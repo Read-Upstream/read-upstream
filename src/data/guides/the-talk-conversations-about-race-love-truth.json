@@ -1,0 +1,69 @@
+{
+ "slug": "the-talk-conversations-about-race-love-truth",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Wade and Cheryl Willis Hudson gather stories, poems, letters and art by thirty diverse authors and illustrators for children. Each piece is about 'the talk', the conversation parents have with kids about race, safety, love and being true to themselves.",
+ "whyNow": "It is a gentle way to start hard conversations with kids.",
+ "setting": {
+  "place": "America",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Race",
+  "Love",
+  "Truth",
+  "Family",
+  "Safety"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 8",
+  "short": "8 and up",
+  "mode": "Read one piece together and talk.",
+  "notes": [
+   "Discussions of racism and police violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which piece spoke to you?",
+    "What talk has your family had?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is 'the talk'?",
+    "How do different families have it?",
+    "Which piece was hopeful?",
+    "What would you add?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What talk did your parents have with you?",
+    "How do you talk with kids about race?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a letter to a child you love."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

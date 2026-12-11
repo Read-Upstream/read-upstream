@@ -1,0 +1,78 @@
+{
+ "slug": "theodore-roosevelt-trilogy",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Edmund Morris's three volumes, The Rise of Theodore Roosevelt, Theodore Rex and Colonel Roosevelt, follow Roosevelt from his sickly New York childhood through his ranching in the Dakotas, the Rough Riders, his presidency and his post-presidential adventures, to his death in 1919.",
+ "whyNow": "It is one of the great American biographies, of a larger-than-life man. A club can take one volume at a time.",
+ "setting": {
+  "place": "New York, the Dakota Badlands, Cuba, Washington, Africa and the Amazon",
+  "time": "1858 to 1919; published 1979 to 2010"
+ },
+ "themes": [
+  "Leadership",
+  "Courage",
+  "Character",
+  "Power",
+  "Nature"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Start with The Rise for an older teen.",
+  "notes": [
+   "War violence and hunting."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about Roosevelt?",
+    "Which volume did you like best?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Roosevelt build himself up?",
+    "What did he do as president?",
+    "Why did he run again in 1912?",
+    "What did he believe about the strenuous life?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you build character in your kids?",
+    "What leader do you admire?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Try one strenuous thing this week."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Theodore Roosevelt Trilogy (editions)",
+   "url": "https://openlibrary.org/works/OL17472643W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for Biography, 1980 (The Rise of Theodore Roosevelt)"
+ ]
+}

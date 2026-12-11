@@ -1,0 +1,81 @@
+{
+ "slug": "them",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ben Sasse, then a U.S. senator from Nebraska, argues that Americans are lonely because they have lost the local ties of family, friends, work and place. He says political tribalism has filled the gap, and calls for rebuilding real community close to home.",
+ "whyNow": "It is a thoughtful book about loneliness and politics. A club can talk about where they belong.",
+ "setting": {
+  "place": "The United States",
+  "time": "Published 2018"
+ },
+ "themes": [
+  "Loneliness",
+  "Community",
+  "Politics",
+  "Place",
+  "Friendship"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Good for an older teen interested in politics.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Do you feel rooted where you live?",
+    "Did Sasse persuade you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why are Americans lonely?",
+    "How does tribalism fill the gap?",
+    "What does Sasse say about technology?",
+    "What does he propose?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who are your real friends nearby?",
+    "How do you help kids put down roots?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Invite a neighbor over."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Them (editions)",
+   "url": "https://openlibrary.org/works/OL19761477W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Them : why we hate each other--and how to heal /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2h98zh64",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

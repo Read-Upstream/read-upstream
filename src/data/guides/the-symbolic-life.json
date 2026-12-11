@@ -1,0 +1,79 @@
+{
+ "slug": "the-symbolic-life",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "This volume of Carl Jung's collected works gathers his shorter writings, including the Tavistock Lectures given in London in 1935, where he explains his ideas to doctors. It also has the talk 'The Symbolic Life', on how modern people have lost the rituals and symbols that gave life meaning.",
+ "whyNow": "It is a wide-ranging introduction to Jung in his own words. A club can talk about ritual and meaning.",
+ "setting": {
+  "place": "London and Zurich",
+  "time": "Writings from 1901 to 1961; collected 1976"
+ },
+ "themes": [
+  "Symbols",
+  "Ritual",
+  "Meaning",
+  "Psychology"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which essay stuck with you?",
+    "Do you agree we've lost symbolic life?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Jung mean by a symbolic life?",
+    "What did the Tavistock Lectures explain?",
+    "Why do rituals matter?",
+    "What has replaced them?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What rituals does your family keep?",
+    "How do you give kids a sense of meaning?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Start one family ritual."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Symbolic Life (editions)",
+   "url": "https://openlibrary.org/works/OL8050236W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Symbolic Life (facts)",
+   "url": "https://www.wikidata.org/wiki/Q17029200",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

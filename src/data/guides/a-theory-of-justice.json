@@ -1,0 +1,86 @@
+{
+ "slug": "a-theory-of-justice",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Rawls, a Harvard philosopher, asks what principles a just society would choose if people picked them from behind a 'veil of ignorance', not knowing their own place, wealth or talents. He argues they would choose equal basic liberties and allow inequalities only if they benefit the worst off.",
+ "whyNow": "It is the most influential work of political philosophy of the twentieth century. A club can try the thought experiment.",
+ "setting": {
+  "place": "The United States",
+  "time": "Published 1971"
+ },
+ "themes": [
+  "Justice",
+  "Fairness",
+  "Liberty",
+  "Equality",
+  "Philosophy"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Better for adults; try the veil of ignorance with your teen.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would you choose behind the veil?",
+    "Were you persuaded?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the original position?",
+    "What is the difference principle?",
+    "Why does liberty come first?",
+    "What do critics like Nozick say?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Is your family fair?",
+    "How do you teach kids about fairness?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Design rules for a game without knowing which player you'll be."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Theory of Justice (editions)",
+   "url": "https://openlibrary.org/works/OL30310W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Theory of Justice (facts)",
+   "url": "https://www.wikidata.org/wiki/Q300588",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A theory of justice.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015040529615",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

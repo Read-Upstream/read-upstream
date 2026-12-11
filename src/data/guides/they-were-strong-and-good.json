@@ -1,0 +1,82 @@
+{
+ "slug": "they-were-strong-and-good",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Robert Lawson's picture book tells the story of his own four grandparents: a Scottish sea captain, a Dutch girl in New York, a Southern soldier and a minister's daughter, and his parents, who met and made a home in America. It celebrates the ordinary people who built the country.",
+ "whyNow": "It is a heartfelt tribute to family history. A family can also talk about its dated portrayal of slavery and Native Americans.",
+ "setting": {
+  "place": "Scotland, the Netherlands, New York and the South",
+  "time": "The 1800s; published 1940"
+ },
+ "themes": [
+  "Family history",
+  "Heritage",
+  "America",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Aloud from 6",
+  "short": "6 and up",
+  "mode": "Read it, then talk about your own grandparents; discuss the dated parts.",
+  "notes": [
+   "Dated and offensive portrayals of enslaved people and Native Americans."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which grandparent's story did you like?",
+    "What would you say about your grandparents?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What made these people strong and good?",
+    "How does Lawson show America?",
+    "What does the book leave out or get wrong?",
+    "Why tell family stories?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you know about your grandparents?",
+    "How do you pass on family history?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw your family tree."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "They Were Strong and Good (editions)",
+   "url": "https://openlibrary.org/works/OL4234974W",
+   "by": "Open Library"
+  },
+  {
+   "label": "They Were Strong and Good (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7783791",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1941"
+ ]
+}
