@@ -1,0 +1,86 @@
+{
+ "slug": "the-trumpet-of-the-swan",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "E.B. White's novel follows Louis, a trumpeter swan born without a voice. To win Serena, the swan he loves, he learns to read and write, and his father steals a trumpet for him. Louis learns to play and works at camp and in Boston to pay back the debt.",
+ "whyNow": "It is a gentle, funny story about overcoming a disability, honor and love.",
+ "setting": {
+  "place": "Canada, Montana, Boston and Philadelphia",
+  "time": "Published 1970"
+ },
+ "themes": [
+  "Disability",
+  "Honor",
+  "Love",
+  "Music",
+  "Nature"
+ ],
+ "kids": {
+  "ages": "Alone from 8; aloud from 6",
+  "short": "6 and up",
+  "mode": "Read it aloud; play some trumpet music.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you like about Louis?",
+    "Which job was your favorite?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Louis overcome being mute?",
+    "Why must he pay back the trumpet?",
+    "What does Sam Beaver learn?",
+    "How does music help Louis?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids with challenges?",
+    "What debt have you worked to repay?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn a song on any instrument."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Trumpet of the Swan (editions)",
+   "url": "https://openlibrary.org/works/OL483407W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Trumpet of the Swan (facts)",
+   "url": "https://www.wikidata.org/wiki/Q854213",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The trumpet of the swan /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005095487",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

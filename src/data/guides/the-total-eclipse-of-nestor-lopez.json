@@ -1,0 +1,79 @@
+{
+ "slug": "the-total-eclipse-of-nestor-lopez",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Adrianna Cuevas's novel follows Nestor Lopez, a Cuban American boy who can talk to animals. He moves with his mother to his grandmother's home in Texas while his father is deployed, and when animals start disappearing, he discovers a shape-shifting tule vieja is stalking the town.",
+ "whyNow": "It is a funny, spooky adventure about family, courage and fitting in.",
+ "setting": {
+  "place": "Central Texas",
+  "time": "The present; published 2020"
+ },
+ "themes": [
+  "Family",
+  "Courage",
+  "Animals",
+  "Belonging"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Great for kids who love animals and mild scares.",
+  "notes": [
+   "A creepy monster and a deployed parent."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which animal friend did you like best?",
+    "Was the tule vieja scary?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Nestor keep his gift secret?",
+    "How does he deal with his dad being away?",
+    "How does he fit in at a new school?",
+    "What does the eclipse mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids when a parent is away?",
+    "What makes a new place feel like home?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would you ask an animal?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Total Eclipse of Nestor Lopez (editions)",
+   "url": "https://openlibrary.org/works/OL20850370W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Total Eclipse of Nestor Lopez (facts)",
+   "url": "https://www.wikidata.org/wiki/Q136403506",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

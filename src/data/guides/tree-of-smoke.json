@@ -1,0 +1,89 @@
+{
+ "slug": "tree-of-smoke",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Denis Johnson's novel follows William 'Skip' Sands, a young CIA officer in Vietnam, and his uncle, the legendary Colonel Francis Sands, who runs a secret psychological operation called Tree of Smoke. It also follows the Houston brothers, two American soldiers, as the war unravels them all.",
+ "whyNow": "It is a sprawling, haunting novel of the Vietnam War and its lies.",
+ "setting": {
+  "place": "Vietnam, the Philippines, Malaysia and Arizona",
+  "time": "1963 to 1983; published 2007"
+ },
+ "themes": [
+  "War",
+  "Deception",
+  "Faith",
+  "Loss",
+  "Madness"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "18 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Graphic war violence, sex, drug use and language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which character stayed with you?",
+    "What is the Tree of Smoke?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Skip follow his uncle?",
+    "How does the war damage the Houston brothers?",
+    "What does the book say about intelligence work?",
+    "How does faith appear?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you know of your family's war stories?",
+    "How do lies spread in war?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Interview a veteran you know."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Tree of Smoke (editions)",
+   "url": "https://openlibrary.org/works/OL545415W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Tree of Smoke (facts)",
+   "url": "https://www.wikidata.org/wiki/Q14639595",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Tree of smoke /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015070739217",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "National Book Award for Fiction, 2007"
+ ]
+}

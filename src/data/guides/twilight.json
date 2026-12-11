@@ -1,0 +1,79 @@
+{
+ "slug": "twilight",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Stephenie Meyer's novel follows seventeen-year-old Bella Swan, who moves to rainy Forks, Washington, to live with her father. She falls for Edward Cullen, a mysterious classmate who turns out to be a vampire, and their dangerous romance draws the attention of a hunting vampire.",
+ "whyNow": "It was a huge best seller that shaped a generation of young adult fiction. A club can talk about what makes a healthy romance.",
+ "setting": {
+  "place": "Forks, Washington",
+  "time": "The present; published 2005"
+ },
+ "themes": [
+  "Love",
+  "Danger",
+  "Desire",
+  "Belonging"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read it alongside your teen and talk about Edward's behavior.",
+  "notes": [
+   "Violence, peril and a controlling romance."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Were you Team Edward?",
+    "What did you think of Bella?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Bella drawn to Edward?",
+    "Is Edward's behavior romantic or controlling?",
+    "What do the Cullens want?",
+    "Why is the book so popular?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What makes a healthy relationship?",
+    "How do you talk with teens about romance?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Rewrite one scene with healthier choices."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Twilight (editions)",
+   "url": "https://openlibrary.org/works/OL5720023W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Twilight (facts)",
+   "url": "https://www.wikidata.org/wiki/Q44523",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

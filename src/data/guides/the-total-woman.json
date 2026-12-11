@@ -1,0 +1,80 @@
+{
+ "slug": "the-total-woman",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Marabel Morgan's best-selling guide, which grew out of her marriage classes in Florida, tells wives how to make their marriages happy by accepting, admiring and adapting to their husbands, and by surprising them, sometimes in costume.",
+ "whyNow": "It was a top-selling nonfiction book of 1974 and a lightning rod in debates over feminism. A club can talk about marriage then and now.",
+ "setting": {
+  "place": "Miami, Florida",
+  "time": "Published 1973"
+ },
+ "themes": [
+  "Marriage",
+  "Roles",
+  "Faith",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Frank talk about sex in marriage."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What advice still holds up?",
+    "What made you cringe?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Morgan mean by a total woman?",
+    "Why was the book so popular?",
+    "Why did feminists object?",
+    "What does it ask of husbands?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What makes your marriage work?",
+    "How have roles in marriage changed?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Do one surprise for your spouse this week."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Total Woman (editions)",
+   "url": "https://openlibrary.org/works/OL5477032W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The total woman.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000241888",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

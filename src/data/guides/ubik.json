@@ -1,0 +1,86 @@
+{
+ "slug": "ubik",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Philip K. Dick's novel is set in 1992, when psychics are used for corporate spying and the dead can be kept in 'half-life'. Joe Chip works for a firm that blocks psychics. After a bomb attack on a mission to the Moon, reality starts falling apart around him: objects decay into older versions, and messages from his dead boss appear everywhere.",
+ "whyNow": "It is a mind-bending science fiction classic about what is real. A club can try to work out what happened.",
+ "setting": {
+  "place": "New York, Zurich and the Moon",
+  "time": "1992; published 1969"
+ },
+ "themes": [
+  "Reality",
+  "Death",
+  "Time",
+  "Commerce",
+  "Faith"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it alongside your teen and compare theories.",
+  "notes": [
+   "Death, menace and some language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What do you think really happened?",
+    "What is Ubik?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does reality regress?",
+    "Who is alive and who is dead?",
+    "What are the ads for Ubik saying?",
+    "What does the last chapter mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you know what's real?",
+    "What would you ask a loved one in half-life?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write your own Ubik ad."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Ubik (editions)",
+   "url": "https://openlibrary.org/works/OL2172454W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Ubik (facts)",
+   "url": "https://www.wikidata.org/wiki/Q617357",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Ubik /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=ppt.ssfcbz201710000365",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

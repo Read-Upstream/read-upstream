@@ -1,0 +1,86 @@
+{
+ "slug": "tuesdays-with-morrie",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mitch Albom, a sportswriter, learns that his old college professor, Morrie Schwartz, is dying of ALS. He visits Morrie every Tuesday for fourteen weeks, and they talk about love, work, family, aging, forgiveness and death, as Morrie teaches his final lessons.",
+ "whyNow": "It is a much-loved memoir about what matters most in life. A club can talk about mentors and meaning.",
+ "setting": {
+  "place": "West Newton, Massachusetts",
+  "time": "1995; published 1997"
+ },
+ "themes": [
+  "Death",
+  "Love",
+  "Meaning",
+  "Mentors",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read it together; it's short.",
+  "notes": [
+   "A slow death from illness."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which lesson stayed with you?",
+    "Who is your Morrie?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Mitch stop visiting?",
+    "What does Morrie say about money?",
+    "How does Morrie face death?",
+    "What does Mitch learn?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you want to say before you die?",
+    "Which teacher changed your life?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit or call someone older this week."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Tuesdays with Morrie (editions)",
+   "url": "https://openlibrary.org/works/OL1822336W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Tuesdays with Morrie (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1154340",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Tuesdays with Morrie : an old man, a young man, and life's greatest lesson /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015047469914",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
