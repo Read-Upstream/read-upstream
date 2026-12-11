@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
+import { shareMeta } from "@/lib/share";
 import { chapterPrivate, getChapter } from "@/lib/db";
 import { currentPerson, membersOf, openProposals, roleIn } from "@/lib/members";
 import { isKidsClub, publicWhere, AUDIENCE_LABEL } from "@/lib/clubs";
@@ -15,7 +16,11 @@ export async function generateMetadata({ params }: PageProps<"/c/[slug]">): Prom
   const { slug } = await params;
   const c = await getChapter(slug).catch(() => null);
   return c
-    ? { title: c.name, description: `${c.name}: a book club for ${AUDIENCE_LABEL[c.audience].toLowerCase()}${publicWhere(c) ? `. ${publicWhere(c)}` : ""}.` }
+    ? shareMeta({
+        path: `/c/${c.slug}`,
+        title: c.name,
+        description: `${c.name}: a book club for ${AUDIENCE_LABEL[c.audience].toLowerCase()}${publicWhere(c) ? `. ${publicWhere(c)}` : ""}. ${c.about ? c.about.slice(0, 140) : "Free on Read Upstream."}`,
+      })
     : {};
 }
 

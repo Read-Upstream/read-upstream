@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { shareMeta } from "@/lib/share";
 import { MARATHONS, fmtHours, readingHours, type Marathon } from "@/lib/marathons";
 import { PLAYBOOK_LINE } from "@/data/marathon-content";
 import { SITE } from "@/lib/site";
@@ -16,11 +17,12 @@ import { daysUntil } from "@/lib/seasons";
 
 export const revalidate = 600;
 
-export const metadata: Metadata = {
+export const metadata: Metadata = shareMeta({
+  path: "/read-a-thons",
   title: "Read-a-thons",
   description:
     "Read a whole book aloud together in a day or a weekend. Free plans with done-by times, a pacing calculator and invites.",
-};
+});
 
 const SHELVES: Marathon["shelf"][] = ["Seasonal", "Scripture", "Classics", "Kids today"];
 

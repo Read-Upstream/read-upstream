@@ -1,3 +1,4 @@
+import { shareMeta } from "@/lib/share";
 import Link from "next/link";
 import { Suspense, type CSSProperties, type ReactNode } from "react";
 import { HeroCurrent } from "@/components/Mark";
@@ -44,6 +45,9 @@ import booksData from "@/data/books.json";
 
 /** Built ahead and served from Vercel's cache, refreshed at most once a minute, so a click lands at once. Club edits call revalidatePath("/"). */
 export const revalidate = 60;
+
+/** The layout's title and description; this adds the canonical address and the share card. */
+export const metadata = shareMeta({ path: "/" });
 
 type B = { id: number; t: string; a: string; c?: number; isbn?: string; l: string[]; k?: boolean; topic?: string };
 type L = { id: string; name: string; by: string; audience: string; url?: string | null };

@@ -1,13 +1,15 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { shareMeta } from "@/lib/share";
 import { CalendarIcon, KeyIcon, ListIcon, RecordIcon, ShareIcon, ShelfIcon } from "@/components/ClubIcons";
 import { CLUBS } from "@/data/club-reads";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = shareMeta({
+  path: "/bring",
   title: "Bring your book club",
   description:
     "Your club isn't the only one reading upstream. Join a network of book clubs led by parents, with free tools to run your club and read-a-thons. Free forever, no ads.",
-};
+});
 
 const REASONS = [
   {

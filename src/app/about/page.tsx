@@ -1,9 +1,14 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { shareMeta } from "@/lib/share";
 import { SITE } from "@/lib/site";
 import { Mark } from "@/components/Mark";
 
-export const metadata: Metadata = { title: "About", description: SITE.mission };
+export const metadata: Metadata = shareMeta({
+  path: "/about",
+  title: "About",
+  description: SITE.mission,
+});
 
 export default function About() {
   return (

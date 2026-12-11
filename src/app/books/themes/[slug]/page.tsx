@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { shareMeta } from "@/lib/share";
 import { notFound } from "next/navigation";
 import { BookGrid, BookTile } from "@/components/BookTile";
 import { Cover } from "@/components/Cover";
@@ -9,7 +10,9 @@ import { shelfBySlug } from "@/lib/themes";
 export async function generateMetadata({ params }: PageProps<"/books/themes/[slug]">): Promise<Metadata> {
   const { slug } = await params;
   const s = shelfBySlug(slug);
-  return s ? { title: `${s.name}: books for book clubs`, description: `${s.books.length} books on Read Upstream's lists about ${s.name.toLowerCase()}.` } : {};
+  return s
+    ? shareMeta({ path: `/books/themes/${slug}`, title: `${s.name}: books for book clubs`, description: `${s.books.length} books on Read Upstream's lists about ${s.name.toLowerCase()}.` })
+    : {};
 }
 
 export default async function ShelfPage({ params }: PageProps<"/books/themes/[slug]">) {

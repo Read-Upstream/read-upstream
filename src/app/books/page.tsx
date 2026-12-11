@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { shareMeta } from "@/lib/share";
 import { BookGrid, BookTile } from "@/components/BookTile";
 import { Cover } from "@/components/Cover";
 import { allGuides } from "@/data/book-guides";
@@ -9,10 +10,11 @@ import { clubCatalog } from "@/lib/club-books";
 /** Served from cache, refreshed at most once a minute. */
 export const revalidate = 60;
 
-export const metadata: Metadata = {
+export const metadata: Metadata = shareMeta({
+  path: "/books",
   title: "Books for book clubs",
   description: "A page for every book on the best-book lists: how many lists name it, how long and hard it is, discussion questions and what other clubs thought.",
-};
+});
 
 export default async function BooksPage() {
   const club = await clubCatalog().catch(() => ({ added: [] as Awaited<ReturnType<typeof clubCatalog>>["added"] }));

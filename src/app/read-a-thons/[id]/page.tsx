@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { shareMeta } from "@/lib/share";
 import { notFound } from "next/navigation";
 import { HARD, MARATHONS, getMarathon, suggestUrl } from "@/lib/marathons";
 import { Planner } from "./Planner";
@@ -14,10 +15,11 @@ export async function generateMetadata({ params }: PageProps<"/read-a-thons/[id]
   const { id } = await params;
   const m = getMarathon(id);
   if (!m) return {};
-  return {
+  return shareMeta({
+    path: `/read-a-thons/${m.id}`,
     title: `${m.title}: read-a-thon`,
     description: `Read ${m.title} aloud together, cover to cover. Chunks with done-by times, a pacing calculator and a printable wall chart. Free.`,
-  };
+  });
 }
 
 export default async function MarathonPage({ params }: PageProps<"/read-a-thons/[id]">) {
