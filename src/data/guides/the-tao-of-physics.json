@@ -1,0 +1,85 @@
+{
+ "slug": "the-tao-of-physics",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Fritjof Capra, a physicist, argues that modern physics, quantum theory and relativity, points to a view of the world similar to Eastern mysticism in Hinduism, Buddhism and Taoism, where everything is connected and always changing.",
+ "whyNow": "It was a big best seller linking science and spirituality. A club can debate whether the parallels hold up.",
+ "setting": {
+  "place": "Physics and Eastern traditions",
+  "time": "Published 1975"
+ },
+ "themes": [
+  "Physics",
+  "Mysticism",
+  "Unity",
+  "Science and faith"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Good for a teen who likes physics and big ideas.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did the parallels convince you?",
+    "What did you learn about physics?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Capra see in quantum physics?",
+    "How is the Tao like a field?",
+    "Do scientists agree with him?",
+    "Can science and mysticism meet?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your family see science and faith?",
+    "What wonders of nature amaze you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read a passage from the Tao Te Ching."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Tao of Physics (editions)",
+   "url": "https://openlibrary.org/works/OL16967617W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Tao of Physics (facts)",
+   "url": "https://www.wikidata.org/wiki/Q583328",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Tao of physics : an exploration of the parallels between modern physics and eastern mysticism /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002348475",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

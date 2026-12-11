@@ -1,0 +1,39 @@
+{
+ "summary": "John Gall, a pediatrician, wrote this witty book of rules about how big systems, such as governments, companies and schools, behave. Among his ideas: systems tend to fail in unexpected ways, and a complex system that works always grows out of a simple system that worked.",
+ "whyNow": "It is a funny, wise book about why big plans go wrong. A club can test its rules against their own workplaces.",
+ "setting": [
+  "Any system",
+  "Published 1975"
+ ],
+ "themes": [
+  "Systems",
+  "Failure",
+  "Organizations",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Good for a teen who likes engineering or business.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "open": [
+  "Which rule rang true for you?",
+  "What system fails you?"
+ ],
+ "big": [
+  "Why do systems fail in strange ways?",
+  "What is Gall's law?",
+  "Why do systems grow?",
+  "How should we design systems?"
+ ],
+ "home": [
+  "What system runs your household?",
+  "How do you fix a broken system at work?"
+ ],
+ "last": [
+  "Simplify one family routine."
+ ]
+}

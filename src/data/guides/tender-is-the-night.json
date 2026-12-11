@@ -1,0 +1,86 @@
+{
+ "slug": "tender-is-the-night",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "F. Scott Fitzgerald's novel follows Dick Diver, a brilliant young psychiatrist who marries his wealthy patient, Nicole. On the French Riviera in the 1920s they seem the perfect couple, but as Nicole recovers, Dick declines into drink and failure.",
+ "whyNow": "It is Fitzgerald's most personal novel, drawn from his marriage to Zelda. A club can talk about marriage and decline.",
+ "setting": {
+  "place": "The French Riviera, Paris and Switzerland",
+  "time": "The 1920s; published 1934"
+ },
+ "themes": [
+  "Marriage",
+  "Wealth",
+  "Decline",
+  "Mental illness",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for older readers.",
+  "notes": [
+   "Incest, alcoholism, mental illness and a killing."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you feel for Dick?",
+    "What did you think of Nicole?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Dick decline?",
+    "What does Rosemary represent?",
+    "How does money shape the Divers?",
+    "How is it like Fitzgerald's life?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What strains a marriage most?",
+    "How does money change people?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read a Keats poem the title comes from."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Tender Is the Night (editions)",
+   "url": "https://openlibrary.org/works/OL468485W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Tender Is the Night (facts)",
+   "url": "https://www.wikidata.org/wiki/Q247372",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Tender is the night.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000682883",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

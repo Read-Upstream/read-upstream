@@ -1,0 +1,80 @@
+{
+ "slug": "systemantics-how-systems-work-and-especially-how-they-fail",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Gall, a pediatrician, wrote this witty book of rules about how big systems, such as governments, companies and schools, behave. Among his ideas: systems tend to fail in unexpected ways, and a complex system that works always grows out of a simple system that worked.",
+ "whyNow": "It is a funny, wise book about why big plans go wrong. A club can test its rules against their own workplaces.",
+ "setting": {
+  "place": "Any system",
+  "time": "Published 1975"
+ },
+ "themes": [
+  "Systems",
+  "Failure",
+  "Organizations",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Good for a teen who likes engineering or business.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which rule rang true for you?",
+    "What system fails you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do systems fail in strange ways?",
+    "What is Gall's law?",
+    "Why do systems grow?",
+    "How should we design systems?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What system runs your household?",
+    "How do you fix a broken system at work?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Simplify one family routine."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Systemantics: How Systems Work and Especially How They Fail (facts)",
+   "url": "https://www.wikidata.org/wiki/Q12355187",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Systemantics : how systems work and especially how they fail /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015039850139",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "slug": "a-swiftly-tilting-planet",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Madeleine L'Engle's third Time Quintet novel follows Charles Wallace Murry, now fifteen. When a South American dictator threatens nuclear war, Charles Wallace travels through time with a unicorn named Gaudior, going 'within' people across history to change a single moment and save the world.",
+ "whyNow": "It is a rich fantasy about history, family and how small choices matter.",
+ "setting": {
+  "place": "Connecticut, Patagonia, Wales and Vespugia",
+  "time": "Across centuries; published 1978"
+ },
+ "themes": [
+  "Time",
+  "Good and evil",
+  "Family",
+  "Choices",
+  "Faith"
+ ],
+ "kids": {
+  "ages": "Alone from 11",
+  "short": "11 and up",
+  "mode": "Read A Wrinkle in Time first.",
+  "notes": [
+   "The threat of nuclear war and some violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which time did you like visiting?",
+    "What did you think of Gaudior?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Charles Wallace go within people?",
+    "How do the families connect?",
+    "What is St. Patrick's Rune?",
+    "How does one choice change history?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What choices in your family's history shaped you?",
+    "How do you talk with kids about fear of war?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn the Rune by heart."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Swiftly Tilting Planet (editions)",
+   "url": "https://openlibrary.org/works/OL41492W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Swiftly Tilting Planet (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4659923",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

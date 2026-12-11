@@ -1,0 +1,85 @@
+{
+ "slug": "the-sweet-science",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "A.J. Liebling's essays, first written for The New Yorker, describe boxing in the 1950s, especially the fights of Rocky Marciano, Sugar Ray Robinson and Archie Moore. He writes about the fighters, the trainers and the crowds with wit and love.",
+ "whyNow": "It is often called the best sports book ever written. A club can talk about why we watch fighters.",
+ "setting": {
+  "place": "New York and boxing arenas",
+  "time": "The 1950s; published 1956"
+ },
+ "themes": [
+  "Boxing",
+  "Craft",
+  "Courage",
+  "Writing"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Good for a teen who loves sports.",
+  "notes": [
+   "Boxing violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which fight did you enjoy reading about?",
+    "What do you think of boxing?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Liebling call boxing a science?",
+    "What makes a great fighter?",
+    "How does Liebling use humor?",
+    "Is boxing worth the harm?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What sport do you love watching?",
+    "How do you talk with kids about violent sports?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Watch one classic fight together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Sweet Science (editions)",
+   "url": "https://openlibrary.org/works/OL464654W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Sweet Science (facts)",
+   "url": "https://www.wikidata.org/wiki/Q62992113",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The sweet science.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106009584282",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "that-which-is-seen-and-that-which-is-not-seen",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Frédéric Bastiat's essay argues that a good economist looks beyond the obvious effects of a policy to the hidden ones. In his famous parable of the broken window, a boy breaks a shop window and the town says it helps the glazier, but no one sees the shoes the shopkeeper can no longer buy.",
+ "whyNow": "It is a short, clear classic of economics. A family can practice spotting hidden costs.",
+ "setting": {
+  "place": "France",
+  "time": "Published 1850"
+ },
+ "themes": [
+  "Economics",
+  "Hidden costs",
+  "Government",
+  "Thinking"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read the broken window parable together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did the broken window teach you?",
+    "What hidden costs do you see?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the broken window fallacy?",
+    "How do taxes have unseen costs?",
+    "Why do we only see one side?",
+    "Where might Bastiat be wrong?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What hidden costs do your family's choices have?",
+    "How do you teach kids about money?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Pick a policy and list what is seen and unseen."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "That Which Is Seen and That Which Is Not Seen (editions)",
+   "url": "https://openlibrary.org/works/OL8722593W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
