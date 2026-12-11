@@ -1,0 +1,74 @@
+{
+ "slug": "rain-makes-applesauce",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Julian Scheer's picture book, illustrated by Marvin Bileck, is full of silly sayings, like 'stars are made of lemon juice' and 'rain makes applesauce', with a child insisting, 'Oh, you're just talking silly talk.' The detailed drawings hide many small surprises.",
+ "whyNow": "It is a playful book about nonsense and imagination.",
+ "setting": {
+  "place": "A dreamlike world",
+  "time": "Published 1964"
+ },
+ "themes": [
+  "Nonsense",
+  "Imagination",
+  "Play",
+  "Language"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Make up your own silly talk.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What silly thing would you say?",
+    "What did you find in the pictures?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is silly talk fun?",
+    "What do the pictures hide?",
+    "Which saying is your favorite?",
+    "Is any of it true?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What nonsense did you love as a kid?",
+    "How do you play with words with your kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make up a silly saying and draw it."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Rain Makes Applesauce (editions)",
+   "url": "https://openlibrary.org/works/OL6209552W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "the-republic-and-the-laws",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Marcus Tullius Cicero, the Roman statesman, wrote these dialogues on government. In The Republic, he argues that the best state mixes monarchy, aristocracy and democracy, as Rome once did, and ends with Scipio's Dream of the heavens. In The Laws, he describes natural law, a true law of right reason that applies to all.",
+ "whyNow": "They shaped the ideas of the American Founders. A club can talk about natural law and the mixed constitution.",
+ "setting": {
+  "place": "Rome",
+  "time": "Written 54 to 51 BC"
+ },
+ "themes": [
+  "Government",
+  "Natural law",
+  "Justice",
+  "Rome"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Read Scipio's Dream together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which idea do you see in our Constitution?",
+    "What did you think of Scipio's Dream?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is a mixed constitution?",
+    "What is natural law?",
+    "Why did Cicero fear the end of the Republic?",
+    "How did he shape the Founders?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What law is written on the heart?",
+    "How do you teach kids about justice?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare Cicero's mixed government with our three branches."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Republic and The Laws (editions)",
+   "url": "https://openlibrary.org/works/OL3100978W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "slug": "the-return",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Hisham Matar's memoir tells of his return to Libya in 2012, after the fall of Gaddafi, to learn the fate of his father, Jaballa Matar, a dissident who was kidnapped in 1990 and disappeared into Abu Salim prison. Matar pieces together his family's history and his grief.",
+ "whyNow": "It is a beautiful, heartbreaking memoir about fathers, sons and a country.",
+ "setting": {
+  "place": "Libya, Egypt and London",
+  "time": "1990 to 2012; published 2016"
+ },
+ "themes": [
+  "Fathers and sons",
+  "Grief",
+  "Exile",
+  "Tyranny",
+  "Hope"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with an older teen.",
+  "notes": [
+   "Imprisonment, torture and a massacre."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you feel for Matar?",
+    "Did he find his answer?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did his father disappear?",
+    "What does return mean to Matar?",
+    "How does art comfort him?",
+    "How does hope hurt?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you want to know about your parents?",
+    "How do you live with not knowing?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a letter to a parent."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Return (editions)",
+   "url": "https://openlibrary.org/works/OL19635270W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Return (facts)",
+   "url": "https://www.wikidata.org/wiki/Q39069946",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for Biography, 2017"
+ ]
+}

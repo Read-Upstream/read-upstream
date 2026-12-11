@@ -1,0 +1,86 @@
+{
+ "slug": "rainbow-boys",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Alex Sanchez's novel follows three high school seniors: Jason, a jock with a girlfriend who is struggling with his attraction to boys; Kyle, a shy swimmer who has a crush on Jason; and Nelson, Kyle's openly gay best friend. Each faces bullying, family pressure and first love.",
+ "whyNow": "It is an early, honest young adult novel about gay teens. A family can talk about friendship and acceptance.",
+ "setting": {
+  "place": "An American high school",
+  "time": "The present; published 2001"
+ },
+ "themes": [
+  "Identity",
+  "Friendship",
+  "Love",
+  "Bullying",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Families may wish to read it first.",
+  "notes": [
+   "Sexual content, bullying, an HIV scare and language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which boy did you relate to most?",
+    "What did you think of the parents?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Jason hide?",
+    "How does Nelson cope with bullying?",
+    "How do the families respond?",
+    "What does friendship mean here?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you want your kids to talk with you?",
+    "How do you respond to bullying?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a letter of support to a friend."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Rainbow Boys (editions)",
+   "url": "https://openlibrary.org/works/OL5720758W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Rainbow Boys (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7284589",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Rainbow boys /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=txu.059173016343984",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "slug": "the-real-mother-goose",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Blanche Fisher Wright's illustrated collection gathers hundreds of traditional nursery rhymes, from 'Humpty Dumpty' and 'Little Miss Muffet' to 'Hey Diddle Diddle', with her bright, classic pictures on a checkered cover.",
+ "whyNow": "It is one of the best-loved collections of nursery rhymes.",
+ "setting": {
+  "place": "The nursery",
+  "time": "Published 1916"
+ },
+ "themes": [
+  "Rhymes",
+  "Play",
+  "Tradition",
+  "Childhood"
+ ],
+ "kids": {
+  "ages": "Aloud from 0",
+  "short": "0 and up",
+  "mode": "Read a few rhymes every night.",
+  "notes": [
+   "A few old rhymes are violent or dated."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which rhyme is your favorite?",
+    "Can you say one by heart?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do rhymes stick in our heads?",
+    "What do the pictures add?",
+    "Which rhymes are silly?",
+    "Which are a bit scary?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What rhymes do you remember from childhood?",
+    "How do you pass them on?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn three new rhymes."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Real Mother Goose (editions)",
+   "url": "https://openlibrary.org/works/OL269660W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Real Mother Goose, ebook #10607",
+   "url": "https://www.gutenberg.org/ebooks/10607",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
