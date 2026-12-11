@@ -1,0 +1,79 @@
+{
+ "slug": "pete-the-cat-series",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Pete the Cat, a cool blue cat created by artist James Dean, stars in a long series of picture books and early readers. Pete goes to school, rocks his buttons, bakes cupcakes and saves Christmas, always keeping a laid-back, positive attitude.",
+ "whyNow": "The series is a favorite for new readers and teaches calm optimism.",
+ "setting": {
+  "place": "Pete's world",
+  "time": "Published 2008 to today"
+ },
+ "themes": [
+  "Optimism",
+  "Friendship",
+  "School",
+  "Music"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Pick a favorite Pete book and read it together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which Pete book is your favorite?",
+    "What makes Pete cool?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Pete handle problems?",
+    "What songs does Pete sing?",
+    "Who are Pete's friends?",
+    "What does Pete teach?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you model a calm attitude?",
+    "How do you help kids learn to read?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write your own Pete the Cat adventure."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Pete the Cat (series) (editions)",
+   "url": "https://openlibrary.org/works/OL26419035W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Pete the Cat (series) (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7172364",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

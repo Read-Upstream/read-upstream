@@ -1,0 +1,74 @@
+{
+ "slug": "princess-smartypants",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Babette Cole's picture book follows Princess Smartypants, who doesn't want to get married and would rather live with her pets. To get rid of her suitors, she sets them impossible tasks, until Prince Swashbuckle completes them all, and she finds a clever way out.",
+ "whyNow": "It is a funny, cheeky twist on the fairy tale.",
+ "setting": {
+  "place": "A castle",
+  "time": "Published 1986"
+ },
+ "themes": [
+  "Independence",
+  "Humor",
+  "Fairy tales",
+  "Cleverness"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read it after a classic fairy tale and compare.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What task would you set?",
+    "What did you think of the ending?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why doesn't the princess want to marry?",
+    "What are the tasks?",
+    "How does she get rid of Swashbuckle?",
+    "How is it different from other fairy tales?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you want your kids to know about choices?",
+    "Which fairy tale twists do you like?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Invent an impossible task."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Princess Smartypants (editions)",
+   "url": "https://openlibrary.org/works/OL1640754W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

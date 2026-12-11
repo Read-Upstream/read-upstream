@@ -1,0 +1,80 @@
+{
+ "slug": "philosophy-and-civilization",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Dewey, the American philosopher of pragmatism and education, gathers essays on how philosophy relates to culture, science and everyday life. He argues that philosophy should help people solve real problems and that ideas are tools tested by their consequences.",
+ "whyNow": "It is a good introduction to American pragmatism. A club can talk about what ideas are for.",
+ "setting": {
+  "place": "The United States",
+  "time": "Published 1931"
+ },
+ "themes": [
+  "Pragmatism",
+  "Philosophy",
+  "Science",
+  "Democracy"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is philosophy for?",
+    "Did Dewey persuade you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Dewey mean by pragmatism?",
+    "How does philosophy relate to civilization?",
+    "How should we test ideas?",
+    "What did he think about democracy?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What ideas have proven useful in your life?",
+    "How do you teach kids to think?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Test one family idea by its results."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Philosophy and Civilization (editions)",
+   "url": "https://openlibrary.org/works/OL111340W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Philosophy and civilization /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015003848788",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

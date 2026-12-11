@@ -1,0 +1,68 @@
+{
+ "slug": "the-paper-boat-a-refugee-story",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Thao Lam's wordless picture book tells of a Vietnamese family's escape by boat after the fall of Saigon in 1975, told alongside a parallel story of ants, which the mother once saved, who make their own journey on a paper boat. It is based on the author's own family.",
+ "whyNow": "It is a powerful, gentle book about refugees and kindness.",
+ "setting": {
+  "place": "Vietnam and the sea",
+  "time": "1975; published 2020"
+ },
+ "themes": [
+  "Refugees",
+  "Courage",
+  "Kindness",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Aloud from 5",
+  "short": "5 and up",
+  "mode": "Tell the story together from the pictures.",
+  "notes": [
+   "Danger at sea and loss."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did the ants and the family connect?",
+    "What did the paper boat mean?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did the family flee?",
+    "How do the ants help?",
+    "What does the mother's kindness bring?",
+    "What happens at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Does your family have a story of leaving home?",
+    "How do you talk with kids about refugees?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Fold a paper boat together."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

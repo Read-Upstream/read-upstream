@@ -1,0 +1,74 @@
+{
+ "slug": "plutarch-ten-famous-lives",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "This volume gathers ten of Plutarch's Parallel Lives, biographies of great Greeks and Romans, in the Dryden translation. Plutarch tells of their deeds, but mostly of their character, their virtues and vices, as models for readers.",
+ "whyNow": "Plutarch shaped how Shakespeare and the American Founders saw greatness. A family can read one life at a time.",
+ "setting": {
+  "place": "Ancient Greece and Rome",
+  "time": "Written around AD 100"
+ },
+ "themes": [
+  "Character",
+  "Leadership",
+  "Virtue",
+  "Ambition"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read one life aloud together.",
+  "notes": [
+   "War violence and political murder."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Whose life impressed you most?",
+    "Whose character would you copy?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Plutarch care more about character than battles?",
+    "What makes each life a lesson?",
+    "How do virtues and vices mix?",
+    "Why pair a Greek and a Roman?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Whose life do you want your kids to study?",
+    "What virtues do you most admire?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a short life of a family member."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [
+  {
+   "label": "Plutarch : the lives of the noble Grecians and Romans /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x002757219",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

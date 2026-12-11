@@ -1,0 +1,74 @@
+{
+ "slug": "paul-reveres-ride",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Henry Wadsworth Longfellow's poem tells how Paul Revere, on April 18, 1775, waited for a signal from the Old North Church in Boston, 'One if by land, and two if by sea', then rode through the night to warn the countryside that British troops were coming.",
+ "whyNow": "It is the poem that made Paul Revere a legend. A family can read it aloud and learn what really happened.",
+ "setting": {
+  "place": "Boston, Charlestown, Lexington and Concord",
+  "time": "April 18 and 19, 1775; published 1861"
+ },
+ "themes": [
+  "Courage",
+  "Liberty",
+  "Revolution",
+  "Legend"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 6",
+  "short": "6 and up",
+  "mode": "Read it aloud; the rhythm sounds like a galloping horse.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was the signal?",
+    "What would you have done that night?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Revere need the lantern signal?",
+    "What does the poem leave out?",
+    "Who else rode that night?",
+    "Why did Longfellow write it in 1860?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who are the unsung heroes in your family?",
+    "How do you teach kids about the Revolution?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn the first verse by heart."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Paul Revere’s Ride (editions)",
+   "url": "https://openlibrary.org/works/OL495835W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

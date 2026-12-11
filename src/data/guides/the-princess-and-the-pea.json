@@ -1,0 +1,85 @@
+{
+ "slug": "the-princess-and-the-pea",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Hans Christian Andersen's short fairy tale tells of a prince who wants to marry a real princess. On a stormy night, a soaking girl arrives at the castle claiming to be one. The queen tests her by putting a pea under twenty mattresses, and she can't sleep a wink.",
+ "whyNow": "It is a short, funny classic. A family can talk about what makes someone 'real'.",
+ "setting": {
+  "place": "A castle",
+  "time": "Published 1835"
+ },
+ "themes": [
+  "Humor",
+  "Royalty",
+  "Tests",
+  "Fairy tales"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Try a pea under a couch cushion.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Could you feel a pea under the mattresses?",
+    "Was it a fair test?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the prince want a real princess?",
+    "Why does the queen use a pea?",
+    "Is being sensitive a good thing?",
+    "Is the story serious or silly?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What tests do people use to judge others?",
+    "How do you teach kids not to be fussy?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Stack pillows and test the pea."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Princess and the Pea (editions)",
+   "url": "https://openlibrary.org/works/OL29239529W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Princess and the Pea (facts)",
+   "url": "https://www.wikidata.org/wiki/Q11861",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The princess and the pea /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000018523539",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "paradise-regained",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Milton's short epic, a sequel to Paradise Lost, tells of Satan tempting Jesus in the wilderness. Satan offers food, wealth, power, glory and learning, and Jesus refuses each one, regaining for humanity the paradise Adam lost.",
+ "whyNow": "It is a quieter, thoughtful companion to Paradise Lost. A club can talk about temptation and patience.",
+ "setting": {
+  "place": "The wilderness of Judea",
+  "time": "The time of Jesus; published 1671"
+ },
+ "themes": [
+  "Temptation",
+  "Faith",
+  "Patience",
+  "Obedience"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Read it with the Gospel temptation story.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which temptation was the strongest?",
+    "How is Jesus different from Adam?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Satan offer?",
+    "Why does Jesus refuse?",
+    "Why does Milton focus on the temptation, not the cross?",
+    "What does it mean to regain paradise?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What tempts you most?",
+    "How do you teach kids to resist temptation?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Matthew 4 together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Paradise Regained (editions)",
+   "url": "https://openlibrary.org/works/OL810987W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Paradise Regained (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2307419",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Paradise Regained, ebook #58",
+   "url": "https://www.gutenberg.org/ebooks/58",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

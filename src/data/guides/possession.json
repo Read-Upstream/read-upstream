@@ -1,0 +1,89 @@
+{
+ "slug": "possession",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "A.S. Byatt's novel follows two modern scholars, Roland Michell and Maud Bailey, who discover that two Victorian poets, Randolph Henry Ash and Christabel LaMotte, had a secret love affair. As they track the letters and poems, they fall in love themselves, while rival scholars race to find the truth.",
+ "whyNow": "It is a rich literary mystery and romance. A club can talk about how the past possesses us.",
+ "setting": {
+  "place": "London, Lincolnshire, Yorkshire and Brittany",
+  "time": "The 1980s and the 1850s; published 1990"
+ },
+ "themes": [
+  "Love",
+  "The past",
+  "Scholarship",
+  "Secrets",
+  "Poetry"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults; the invented poems are part of the fun.",
+  "notes": [
+   "Sexual content and a lost child."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which love story did you prefer?",
+    "What did you think of the poems?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does possession mean here?",
+    "Why do the scholars want the letters?",
+    "How do the two couples mirror each other?",
+    "What does the postscript reveal?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What family letters do you treasure?",
+    "How does the past shape your love?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a letter in Victorian style."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Possession (editions)",
+   "url": "https://openlibrary.org/works/OL115647W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Possession (facts)",
+   "url": "https://www.wikidata.org/wiki/Q428581",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Possession : a romance /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015066051494",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Booker Prize, 1990"
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "rabbit-run",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Updike's novel follows Harry 'Rabbit' Angstrom, a twenty-six-year-old former high school basketball star in Pennsylvania who sells kitchen gadgets. Feeling trapped by his pregnant wife Janice and ordinary life, he runs away, and his restlessness leads to tragedy.",
+ "whyNow": "It is a classic, unsettling novel about restlessness and responsibility.",
+ "setting": {
+  "place": "Brewer, a small city in Pennsylvania",
+  "time": "1959; published 1960"
+ },
+ "themes": [
+  "Responsibility",
+  "Freedom",
+  "Marriage",
+  "Faith",
+  "Guilt"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Explicit sex, alcoholism and a baby's death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you understand why Rabbit ran?",
+    "Who was to blame for the tragedy?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is Rabbit running from?",
+    "What does Eccles, the minister, try to do?",
+    "How does Janice fall apart?",
+    "Is Rabbit free?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you wanted to run?",
+    "What keeps families together?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a letter from Janice to Rabbit."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Rabbit, Run (editions)",
+   "url": "https://openlibrary.org/works/OL463752W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Rabbit, Run (facts)",
+   "url": "https://www.wikidata.org/wiki/Q178791",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Rabbit, run /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000050221356",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -48,3 +48,19 @@ export function topTags(titles: (string | null | undefined)[], n = 3): Tag[] {
   });
   return [...seen.values()].sort((a, b) => b.count - a.count || a.first - b.first).slice(0, n).map((s) => s.tag);
 }
+
+/**
+ * The genres (codes from ./genres) that come up most across a set of books, each book counted once per genre
+ * its tags fall under. Ties go to the more recent book, so titles are expected newest first.
+ */
+export function topGenres(titles: (string | null | undefined)[], n = 3): string[] {
+  const seen = new Map<string, { count: number; first: number }>();
+  titles.forEach((t, i) => {
+    for (const g of new Set(tagsForTitle(t).map((tag) => tag.genre))) {
+      const s = seen.get(g);
+      if (s) s.count++;
+      else seen.set(g, { count: 1, first: i });
+    }
+  });
+  return [...seen.entries()].sort(([, a], [, b]) => b.count - a.count || a.first - b.first).slice(0, n).map(([g]) => g);
+}

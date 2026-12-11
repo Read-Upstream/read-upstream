@@ -1,0 +1,74 @@
+{
+ "slug": "the-proper-role-of-government",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ezra Taft Benson, who served as U.S. Secretary of Agriculture and later as president of the Church of Jesus Christ of Latter-day Saints, wrote this short essay. He argues that government has only the powers individuals have to give it, mainly to protect life, liberty and property, and that it should not take from some to give to others.",
+ "whyNow": "It is a short, clear statement of limited-government principles. A club can debate it.",
+ "setting": {
+  "place": "The United States",
+  "time": "Published 1968"
+ },
+ "themes": [
+  "Government",
+  "Liberty",
+  "Property",
+  "Rights"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read it in one sitting and discuss.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did Benson persuade you?",
+    "Where would you draw the line?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Where does government get its power?",
+    "Why does Benson oppose redistribution?",
+    "What role does God play in rights?",
+    "What would critics say?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What should government do for families?",
+    "How do you teach kids civics?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "List what you think government should and shouldn't do."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Proper Role of Government (editions)",
+   "url": "https://openlibrary.org/works/OL45460276W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

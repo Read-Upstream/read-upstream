@@ -1,0 +1,85 @@
+{
+ "slug": "patriotic-gore",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Edmund Wilson, a leading American critic, studies the writing of the Civil War era: the speeches of Lincoln, the memoirs of Grant and Sherman, Harriet Beecher Stowe, the diary of Mary Chesnut, and the letters of Oliver Wendell Holmes. He shows how the war shaped American literature and thought.",
+ "whyNow": "It is a classic of literary history. A club can read it alongside the writings it discusses.",
+ "setting": {
+  "place": "North and South",
+  "time": "The Civil War era; published 1962"
+ },
+ "themes": [
+  "War",
+  "Literature",
+  "History",
+  "Memory"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults who love history and books.",
+  "notes": [
+   "Discussion of war and slavery."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which writer interested you most?",
+    "What did you think of Wilson's view of war?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Wilson read Lincoln?",
+    "Why does he admire Grant's memoirs?",
+    "What does Mary Chesnut's diary show?",
+    "Why is his introduction so controversial?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What Civil War writing have you read?",
+    "How do you teach kids about the war?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read a chapter of Grant's memoirs."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Patriotic Gore (editions)",
+   "url": "https://openlibrary.org/works/OL1904328W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Patriotic Gore (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7148046",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Patriotic gore; studies in the literature of the American Civil War.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015004830769",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

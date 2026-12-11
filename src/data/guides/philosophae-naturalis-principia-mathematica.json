@@ -1,0 +1,68 @@
+{
+ "slug": "philosophae-naturalis-principia-mathematica",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Isaac Newton's Principia, written in Latin, sets out his three laws of motion and his law of universal gravitation. Using geometry, he shows that the same force that makes an apple fall keeps the Moon in orbit and the planets moving around the Sun.",
+ "whyNow": "It is one of the most important scientific books ever written. A family can try his laws at home.",
+ "setting": {
+  "place": "Cambridge, England",
+  "time": "Published 1687"
+ },
+ "themes": [
+  "Science",
+  "Motion",
+  "Gravity",
+  "Reason"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read a modern guide alongside it and test the laws of motion.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which law surprised you?",
+    "How did Newton connect the apple and the Moon?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are the three laws of motion?",
+    "What is universal gravitation?",
+    "Why did Newton use geometry?",
+    "How did the Principia change the world?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What scientific discovery amazes you?",
+    "How do you encourage kids to ask why?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Roll a ball and test the first law."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "paradise-lost",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Milton's epic poem retells the fall of humanity: Satan's rebellion and expulsion from heaven, his journey to Eden, and his temptation of Adam and Eve, who eat the forbidden fruit and are cast out of paradise. Milton aims to 'justify the ways of God to men.'",
+ "whyNow": "It is one of the greatest poems in English. A club can read it book by book.",
+ "setting": {
+  "place": "Heaven, Hell and Eden",
+  "time": "The beginning of the world; published 1667"
+ },
+ "themes": [
+  "Rebellion",
+  "Freedom",
+  "Sin",
+  "Love",
+  "Grace"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read Books 1, 4 and 9 with a teen.",
+  "notes": [
+   "War in heaven and some sensuality."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did Satan seem heroic to you?",
+    "What did you think of Eve?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Satan rebel?",
+    "Why do Adam and Eve fall?",
+    "Does Milton justify God's ways?",
+    "What hope is there at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Why do we rebel?",
+    "How do you talk with kids about sin and grace?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Memorize the first lines."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Paradise Lost (editions)",
+   "url": "https://openlibrary.org/works/OL810991W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Paradise Lost (facts)",
+   "url": "https://www.wikidata.org/wiki/Q28754",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Paradise Lost, ebook #20",
+   "url": "https://www.gutenberg.org/ebooks/20",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

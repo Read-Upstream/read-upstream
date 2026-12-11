@@ -36,7 +36,8 @@ import { ClubsMap } from "@/components/ClubsMap";
 import { listedMarathonEvents, pendingLabel } from "@/lib/marathon-events";
 import { dateLabel } from "@/lib/marathon-event-types";
 import { AUDIENCE_LABEL } from "@/lib/clubs";
-import { topTags } from "@/lib/tags";
+import { topGenres } from "@/lib/tags";
+import { GenreTags } from "@/components/GenreIcons";
 import { monthLabel } from "@/lib/history";
 import { STEPS, FORMAT } from "@/lib/content";
 import { BOOK, SOURCES, LEAD_QUOTE, STATS, BOOK_QUOTE, COGNITION_QUOTE, type SourceKey } from "@/data/new-dark-ages";
@@ -570,7 +571,7 @@ export default async function Home() {
                   <ul className="mt-2">
                     {shownClubs.map(({ c, start }) => {
                       const upcoming = stats.upcoming.some((u) => u.c === c);
-                      const focus = topTags([...c.meetings].reverse().map((m) => m.book_title)).map((t) => t.label);
+                      const focus = topGenres([...c.meetings].reverse().map((m) => m.book_title));
                       const where = c.online ? "Virtual" : stats.placeOf(c) || "Somewhere new";
                       const when = upcoming ? `Starting ${monthLabel(start!)}` : `Since ${monthLabel(start!)}`;
                       return (
@@ -579,7 +580,7 @@ export default async function Home() {
                           <div className="min-w-0 flex-1">
                             <Link href={`/c/${c.slug}`} className="serif text-subheading leading-tight hover:underline">{c.name}</Link>
                             <p className="text-sm text-fg-muted">{AUDIENCE_LABEL[c.audience]} · {where} · {when}</p>
-                            {focus.length > 0 && <p className="text-sm text-fg-muted">Mostly reads {focus.join(", ")}</p>}
+                            <GenreTags codes={focus} label="Mostly reads:" className="mt-1" />
                           </div>
                           {upcoming && c.open_signup && (
                             <Link href={`/c/${c.slug}`} className="btn-secondary btn-sm shrink-0 whitespace-nowrap">Sign up</Link>

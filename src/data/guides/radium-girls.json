@@ -1,0 +1,75 @@
+{
+ "slug": "radium-girls",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Kate Moore tells the true story of young women who painted watch dials with glowing radium paint in factories in New Jersey and Illinois in the 1910s and 1920s. Told to point their brushes with their lips, they swallowed radium and fell terribly ill, and their legal fight changed workers' rights in America.",
+ "whyNow": "It is a gripping, moving story of courage and justice. A club can talk about workers' safety and corporate responsibility.",
+ "setting": {
+  "place": "Orange, New Jersey, and Ottawa, Illinois",
+  "time": "1917 to 1938; published 2017"
+ },
+ "themes": [
+  "Justice",
+  "Courage",
+  "Work",
+  "Science",
+  "Women"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read it with a teen interested in science or law.",
+  "notes": [
+   "Graphic descriptions of illness and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which woman's story moved you most?",
+    "What made you angriest?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why were the women told radium was safe?",
+    "How did the companies respond?",
+    "How did the women fight back?",
+    "What changed because of them?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What risks do workers face today?",
+    "How do you teach kids to stand up for others?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up workplace safety laws."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Radium Girls (editions)",
+   "url": "https://openlibrary.org/works/OL28853008W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

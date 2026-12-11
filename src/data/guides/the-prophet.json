@@ -1,0 +1,86 @@
+{
+ "slug": "the-prophet",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Kahlil Gibran's book of poetic essays follows the prophet Almustafa, who is about to sail home after twelve years in a foreign city. The people ask him about love, marriage, children, work, joy and sorrow, death and more, and he answers in short, lyrical sermons.",
+ "whyNow": "It is one of the best-selling poetry books ever, read at weddings and funerals. A family can read one sermon at a time.",
+ "setting": {
+  "place": "The city of Orphalese",
+  "time": "Published 1923"
+ },
+ "themes": [
+  "Love",
+  "Marriage",
+  "Children",
+  "Work",
+  "Death"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read the passage 'On Children' together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which sermon spoke to you?",
+    "Do you agree about children?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Almustafa say about love?",
+    "What does he say about marriage?",
+    "What does 'your children are not your children' mean?",
+    "How does he see death?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you say on love or work?",
+    "How do you let your children go?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write your own short sermon on a topic."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Prophet (editions)",
+   "url": "https://openlibrary.org/works/OL318900W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Prophet (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1196302",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Prophet, ebook #58585",
+   "url": "https://www.gutenberg.org/ebooks/58585",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -8,6 +8,7 @@ import { Stars } from "@/components/Stars";
 import { RsvpSummary } from "@/components/RsvpSummary";
 import { SITE } from "@/lib/site";
 import { Starter } from "./Starter";
+import { GenreIcon } from "@/components/GenreIcons";
 
 const pct = (x: number) => `${Math.round(x * 100)}%`;
 const one = (x: number) => (Math.round(x * 10) / 10).toFixed(1);
@@ -315,7 +316,7 @@ function Reading({ d, idp }: { d: Dashboard; idp: string }) {
               const share = d.tagged ? g.books / d.tagged : 0;
               return (
                 <li key={g.code} className="grid grid-cols-[minmax(0,12rem)_1fr_2.5rem] items-center gap-3 text-sm">
-                  <span className="truncate" title={g.label}>{g.label}</span>
+                  <span className="flex min-w-0 items-center gap-1.5" title={g.label}><GenreIcon code={g.code} className="size-4 shrink-0" /><span className="truncate">{g.label}</span></span>
                   <span className="relative h-2.5 rounded-full bg-line">
                     <span className="absolute inset-y-0 left-0 rounded-full bg-fg" style={{ width: `${(g.books / maxG) * 100}%` }} />
                     {g.target != null && (

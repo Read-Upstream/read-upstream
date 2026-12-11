@@ -1,0 +1,86 @@
+{
+ "slug": "the-plague-la-peste",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Albert Camus's novel tells of a plague that strikes the Algerian city of Oran in the 1940s. The city is sealed off, and Dr. Bernard Rieux, along with a handful of others, fights the disease, not out of hope or faith but out of simple decency.",
+ "whyNow": "It is a great novel about suffering and solidarity, read widely during the COVID pandemic.",
+ "setting": {
+  "place": "Oran, Algeria",
+  "time": "The 1940s; published 1947"
+ },
+ "themes": [
+  "Suffering",
+  "Solidarity",
+  "Decency",
+  "Faith",
+  "Meaning"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it alongside your teen and compare with the pandemic.",
+  "notes": [
+   "Many deaths, including a child's painful death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which character did you admire most?",
+    "How did it compare with the pandemic?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Rieux keep fighting?",
+    "How does Father Paneloux change?",
+    "What does Tarrou want?",
+    "What is the plague a picture of?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did your family learn in the pandemic?",
+    "How do you do good without knowing why?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write about someone who helped others during the pandemic."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Plague (La Peste) (editions)",
+   "url": "https://openlibrary.org/works/OL1230715W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Plague (La Peste) (facts)",
+   "url": "https://www.wikidata.org/wiki/Q320372",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The plague /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015008098132",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

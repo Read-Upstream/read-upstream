@@ -1,0 +1,85 @@
+{
+ "slug": "the-poet-x",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Elizabeth Acevedo's novel in verse follows Xiomara Batista, a fifteen-year-old Dominican American girl in Harlem with a strict, devout mother. She pours her feelings into a notebook of poems and secretly joins a slam poetry club, as she questions her faith and falls for a boy.",
+ "whyNow": "It is a powerful novel in verse about finding your voice.",
+ "setting": {
+  "place": "Harlem, New York",
+  "time": "The present; published 2018"
+ },
+ "themes": [
+  "Voice",
+  "Faith",
+  "Family",
+  "Poetry",
+  "Identity"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read some of it aloud together.",
+  "notes": [
+   "Harassment, some sexual content and a mother's harsh punishment."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which poem stayed with you?",
+    "What did you think of Xiomara's mother?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Xiomara hide her poems?",
+    "How does she question her faith?",
+    "What does slam poetry give her?",
+    "How does her mother change?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How can your kids share hard feelings with you?",
+    "How do you handle a teen's doubts?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a poem about something you can't say."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Poet X (editions)",
+   "url": "https://openlibrary.org/works/OL19734273W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Poet X (facts)",
+   "url": "https://www.wikidata.org/wiki/Q63870660",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "National Book Award for Young People's Literature, 2018",
+  "Michael L. Printz Award, 2019",
+  "Carnegie Medal, 2019"
+ ]
+}
