@@ -1,0 +1,81 @@
+{
+ "slug": "harry-potter-and-the-prisoner-of-azkaban",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "In the third Harry Potter book, Harry learns that Sirius Black, a convicted murderer said to have betrayed his parents to Voldemort, has escaped from the wizard prison Azkaban and is thought to be hunting him. Guarded by the soul-sucking Dementors, Harry learns a powerful charm from his new teacher, Remus Lupin, and uncovers the truth about the night his parents died.",
+ "whyNow": "Many readers think it the best of the series, with twists about loyalty and justice. A family can talk about fear, friendship and second chances.",
+ "setting": {
+  "place": "Hogwarts and Hogsmeade, Scotland",
+  "time": "Harry's third year; published 1999"
+ },
+ "themes": [
+  "Fear",
+  "Loyalty and betrayal",
+  "Justice",
+  "Friendship",
+  "Time"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 8",
+  "short": "8 and up",
+  "mode": "A great family read-aloud.",
+  "notes": [
+   "The Dementors are frightening.",
+   "A werewolf transformation."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you most about Sirius?",
+    "What would your Patronus be?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What do the Dementors stand for?",
+    "Why is Lupin such a good teacher?",
+    "Was it right to spare Pettigrew?",
+    "How do Harry and Hermione use time?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What is your biggest fear, and how do you face it?",
+    "How do you teach kids not to judge too fast?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Who is the real villain of this book?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Harry Potter and the Prisoner of Azkaban (editions)",
+   "url": "https://openlibrary.org/works/OL82536W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Harry Potter and the Prisoner of Azkaban (facts)",
+   "url": "https://www.wikidata.org/wiki/Q47598",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

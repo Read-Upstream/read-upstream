@@ -1,0 +1,86 @@
+{
+ "slug": "a-handful-of-dust",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Evelyn Waugh's dark comic novel follows Tony Last, a decent, old-fashioned English country gentleman devoted to his Gothic house, Hetton. His bored wife Brenda begins an affair with a dull young socialite, and after a family tragedy, Tony's world falls apart, sending him on a disastrous expedition to the Brazilian jungle.",
+ "whyNow": "It is a brilliant, bitter satire of 1930s high society. A club can talk about marriage, values and what we cling to.",
+ "setting": {
+  "place": "Hetton Abbey, London and the Brazilian jungle",
+  "time": "The early 1930s; published 1934"
+ },
+ "themes": [
+  "Marriage and betrayal",
+  "Values",
+  "Society",
+  "Loss",
+  "Satire"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "Adultery and the death of a child."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did the ending strike you?",
+    "What did you think of Brenda?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Brenda leave Tony?",
+    "What does Hetton mean to Tony?",
+    "How does Waugh mock high society?",
+    "What does the title mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you hold onto that others find old-fashioned?",
+    "How do you protect your marriage from boredom?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is Tony a tragic figure or a comic one?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Handful of Dust (editions)",
+   "url": "https://openlibrary.org/works/OL5721423W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Handful of Dust (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4004281",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A handful of dust,",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.c049754273",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

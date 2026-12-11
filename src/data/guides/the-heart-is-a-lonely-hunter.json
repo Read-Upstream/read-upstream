@@ -1,0 +1,86 @@
+{
+ "slug": "the-heart-is-a-lonely-hunter",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Carson McCullers's first novel, published when she was twenty-three, is set in a mill town in Georgia in the 1930s. A deaf man, John Singer, becomes the confidant of four lonely people: Mick, a teenage girl who dreams of music; a drunken radical; a Black doctor fighting for his people; and a café owner. Each believes Singer understands them.",
+ "whyNow": "It is a tender, sad novel about loneliness and longing. A club can talk about connection and what we project onto others.",
+ "setting": {
+  "place": "A mill town in Georgia",
+  "time": "1938 to 1939; published 1940"
+ },
+ "themes": [
+  "Loneliness",
+  "Connection",
+  "Dreams",
+  "Race",
+  "Poverty"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "An older teen could read it with a parent.",
+  "notes": [
+   "A suicide and racist violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which of Singer's visitors moved you most?",
+    "What did you think of Mick?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does everyone talk to Singer?",
+    "Does Singer understand them?",
+    "How does the book show race and class in the South?",
+    "What happens to Mick's dreams?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who listens to you, and whom do you listen to?",
+    "How do you help a lonely teen?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What is the heart hunting for?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Heart Is a Lonely Hunter (editions)",
+   "url": "https://openlibrary.org/works/OL11081469W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Heart Is a Lonely Hunter (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1645466",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The heart is a lonely hunter /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015001506545",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

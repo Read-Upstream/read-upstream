@@ -1,0 +1,85 @@
+{
+ "slug": "james-and-the-giant-peach",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Roald Dahl's story follows James Henry Trotter, an orphan living with his cruel aunts Sponge and Spiker. When a mysterious man gives him magic crystals, a giant peach grows in the garden, and James climbs inside to find huge, talking insects. Together they roll the peach into the sea and travel across the ocean to New York.",
+ "whyNow": "It is a funny, wild adventure for reading aloud, with Dahl's mix of cruelty and joy.",
+ "setting": {
+  "place": "The south of England, the Atlantic Ocean and New York City",
+  "time": "Published 1961"
+ },
+ "themes": [
+  "Friendship",
+  "Escape",
+  "Courage",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Alone from 8; aloud from 6",
+  "short": "6 and up",
+  "mode": "A great family read-aloud.",
+  "notes": [
+   "The aunts are cruel and get flattened by the peach; James's parents are eaten by a rhinoceros at the start."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which insect would you want as a friend?",
+    "What was the most exciting part of the trip?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why are the aunts so cruel?",
+    "How does James become a leader?",
+    "What do the insects teach James?",
+    "Is the ending happy?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What adventure would you have in a giant peach?",
+    "How do you help kids find friends?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Where would your peach land?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "James and the Giant Peach (editions)",
+   "url": "https://openlibrary.org/works/OL45809W",
+   "by": "Open Library"
+  },
+  {
+   "label": "James and the Giant Peach (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1426258",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "James and the giant peach : a children's story /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015002824796",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

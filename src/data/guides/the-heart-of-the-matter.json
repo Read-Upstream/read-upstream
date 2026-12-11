@@ -1,0 +1,86 @@
+{
+ "slug": "the-heart-of-the-matter",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Graham Greene's novel follows Major Henry Scobie, a deputy police commissioner in a British colony in West Africa during World War II, an honest, pitying Catholic man. Out of pity for his unhappy wife and for a young widow he falls in love with, he slides into debt, adultery and lies that put his soul, as he believes, at stake.",
+ "whyNow": "It is a powerful novel about pity, faith and conscience. A club can talk about duty, sin and mercy.",
+ "setting": {
+  "place": "Freetown, Sierra Leone",
+  "time": "During World War II; published 1948"
+ },
+ "themes": [
+  "Pity",
+  "Faith",
+  "Sin and mercy",
+  "Duty",
+  "Despair"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "Adultery and a suicide."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you make of Scobie?",
+    "Was pity his virtue or his flaw?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Scobie feel responsible for everyone's happiness?",
+    "How does his faith shape his choices?",
+    "Is Scobie damned, in the book's view?",
+    "What does Father Rank say at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has pity led you astray?",
+    "How do you teach kids about conscience?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What is the heart of the matter?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Heart of the Matter (editions)",
+   "url": "https://openlibrary.org/works/OL20999231W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Heart of the Matter (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1168936",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The heart of the matter.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000618481",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
