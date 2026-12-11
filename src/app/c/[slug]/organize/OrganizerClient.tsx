@@ -3,6 +3,7 @@
 import { EditActions, Fact, SavedFacts } from "@/components/Saved";
 import { useEffect, useMemo, useState, useSyncExternalStore, useTransition } from "react";
 import Link from "next/link";
+import { Breadcrumbs, clubRoot } from "@/components/Breadcrumbs";
 import QRCode from "qrcode";
 import {
   deleteMeetingAction,
@@ -616,6 +617,7 @@ function Dashboard({ auth, view, setView }: { auth: Auth; view: OrganizerView; s
 
   return (
     <div className="page py-8 sm:py-12">
+      <Breadcrumbs items={[clubRoot(true), { label: c.name, href: `/c/${c.slug}` }, { label: "Edit club" }]} className="mb-6" />
       <p className="eyebrow">Edit club</p>
       <div className="mt-1 flex flex-wrap items-end justify-between gap-3">
         <h1 className="text-title">{c.name}</h1>

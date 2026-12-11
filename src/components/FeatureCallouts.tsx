@@ -35,7 +35,7 @@ export function FeatureCallouts({ items, more, moreLabel = "Other features" }: {
           <ul className="mt-2 grid gap-x-6 gap-y-1.5 sm:grid-cols-2">
             {more.map((m) => (
               <li key={m} className="flex gap-2 text-sm">
-                <FishBullet size={16} className="mt-0.5 shrink-0" />
+                <FishBullet size={16} className="h-lh shrink-0" />
                 <span>{m}</span>
               </li>
             ))}

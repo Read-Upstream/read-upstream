@@ -16,7 +16,7 @@ function Bullets({ items }: { items: React.ReactNode[] }) {
     <ul className="mt-3 space-y-2">
       {items.map((x, i) => (
         <li key={i} className="flex gap-3">
-          <FishBullet size={18} className="mt-2 shrink-0" />
+          <FishBullet size={18} className="h-lh shrink-0" />
           <span>{x}</span>
         </li>
       ))}

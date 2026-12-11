@@ -1,4 +1,4 @@
-import { type DayResult, HARD, fmtDuration, fmtRange, fmtTime } from "@/lib/marathons";
+import { type DayResult, FASTEST_TESTED_WPM, HARD, fmtDuration, fmtRange, fmtTime, paceWarning } from "@/lib/marathons";
 import type { TimeFormat } from "@/lib/marathon-event-types";
 
 /**
@@ -50,5 +50,21 @@ export function ReadingSchedule({ days, tf, headingLevel = "p" }: { days: DayRes
         </div>
       ))}
     </div>
+  );
+}
+
+/**
+ * A note on any schedule whose overall pace is 80% or more of the fastest pace tested aloud (PACE_WARNING_WPM).
+ * Nothing changes the organizer's hours; this only says what they mean.
+ */
+export function PaceWarning({ wpm, className = "" }: { wpm: number; className?: string }) {
+  if (!paceWarning(wpm)) return null;
+  const n = Math.round(wpm);
+  return (
+    <p role="note" className={`rounded-md border-l-4 border-accent bg-surface p-3 text-sm ${className}`}>
+      <strong>Fast pace: about {n} words a minute.</strong> That&rsquo;s {Math.round((wpm / FASTEST_TESTED_WPM) * 100)}% of the
+      fastest we&rsquo;ve timed anyone reading aloud ({Math.round(FASTEST_TESTED_WPM)} words a minute), which is hard for a
+      group to keep up for hours. More time slows it down.
+    </p>
   );
 }

@@ -371,6 +371,7 @@ export default async function Home() {
   // Up to 5 clubs, longest-standing first; past that, /clubs lists them all. As many read-a-thons as clubs.
   const shownClubs = stats.all.slice(0, 5);
   const shownMarathons = marathons.slice(0, Math.max(shownClubs.length, 1));
+  const quoteBook = bookByTitle(BOOK.title);
   const lists = booksData.lists as L[];
   const books = booksData.books as B[];
   const aud = new Map(lists.map((l) => [l.id, l.audience]));
@@ -485,9 +486,10 @@ export default async function Home() {
           <QuoteCarousel
             label={`Quotes from ${BOOK.title}`}
             cover={
-              <a href={BOOK.url} aria-label={`${BOOK.title} by ${BOOK.author}`}>
+              // The cover opens the book's own Read Upstream page, not the publisher's (Jordan, 11 Dec).
+              <Link href={quoteBook ? bookHref(quoteBook) : BOOK.url} aria-label={`${BOOK.title} by ${BOOK.author}`}>
                 <Cover src={bookCover(BOOK.title, BOOK.cover)} title={BOOK.title} author={BOOK.author} className="w-28 shadow-md sm:w-36" />
-              </a>
+              </Link>
             }
             slides={[
               {
@@ -614,7 +616,7 @@ export default async function Home() {
                             <span className="serif text-lg leading-tight">{m.title}</span>
                           )}
                           <p className="text-sm text-fg-muted">{m.group} · {m.town}</p>
-                          <p className="text-sm text-fg-muted">{m.monthOnly ? dateLabel(m.startDate, 1, true) : marathonDates(m.startDate, m.days)}</p>
+                          <p className="text-sm text-fg-muted">{m.datePending ? pendingLabel(m.dateOptions, m.days) : m.monthOnly ? dateLabel(m.startDate, 1, true) : marathonDates(m.startDate, m.days)}</p>
                         </li>
                       ))}
                     </ul>

@@ -15,12 +15,12 @@ import {
   schedule,
   toInputTime,
 } from "@/lib/marathons";
-import { ReadingSchedule } from "@/components/ReadingSchedule";
+import { PaceWarning, ReadingSchedule } from "@/components/ReadingSchedule";
 
 export function Planner({ m }: { m: Marathon }) {
   const [presetId, setPresetId] = useState(m.presets[0]?.id ?? "");
   const [plan, setPlan] = useState<Plan>(() => planFromPreset(m.presets[0]));
-  const { days, night } = useMemo(() => schedule(m, plan), [m, plan]);
+  const { days, cuts, wpm } = useMemo(() => schedule(m, plan), [m, plan]);
   const two = plan.days.length > 1;
   const [tf, setTf] = useState<"12h" | "24h">("12h");
   const set = (p: Partial<Plan>) => setPlan((x) => ({ ...x, ...p }));
@@ -95,7 +95,7 @@ export function Planner({ m }: { m: Marathon }) {
           ))}
         </div>
 
-        {two && (
+        {plan.days.length === 2 && (
           <div className="mt-4 max-w-xl">
             <label className="label" htmlFor="night">Stop for the night after</label>
             <select
@@ -104,7 +104,7 @@ export function Planner({ m }: { m: Marathon }) {
               value={plan.nightAfter ?? "auto"}
               onChange={(e) => set({ nightAfter: e.target.value === "auto" ? null : Number(e.target.value) })}
             >
-              <option value="auto">Choose for me (even pace both days): {m.chunks[autoNight(m, plan) - 1].label}</option>
+              <option value="auto">Where day 1’s time runs out: {m.chunks[autoNight(m, plan) - 1].label}</option>
               {m.chunks.slice(0, -1).map((c) => (
                 <option key={c.n} value={c.n}>{c.label}</option>
               ))}
@@ -206,6 +206,12 @@ export function Planner({ m }: { m: Marathon }) {
         <p className="hidden print:block serif text-headline">{m.title}: read-a-thon</p>
 
         <div className="mt-4 space-y-3 print:hidden">
+          {plan.mode === "fit" && days.length > 1 && (
+            <p className="font-semibold">
+              Overall: about {Math.round(wpm)} words a minute, the same pace for every chunk.
+            </p>
+          )}
+          <PaceWarning wpm={wpm} />
           {days.map((d, i) => {
             const v = paceVerdict(d.wpm);
             return (
@@ -239,7 +245,7 @@ export function Planner({ m }: { m: Marathon }) {
         </div>
         {two && (
           <p className="mt-3 text-sm text-fg-muted print:hidden">
-            Overnight stop after {m.chunks[night - 1].label}.
+            Overnight {cuts.length > 1 ? "stops" : "stop"} after {cuts.map((c) => m.chunks[c - 1].label).join(" and ")}.
           </p>
         )}
       </section>

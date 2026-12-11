@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { Breadcrumbs, meetingCrumb } from "@/components/Breadcrumbs";
 import { useCallback, useEffect, useRef, useState } from "react";
 import QRCode from "qrcode";
 import { getRecord, saveNote, saveRating, type RecordSnapshot } from "@/app/actions";
@@ -183,6 +184,12 @@ export function RecordClient({
 
   return (
     <div className="page page-form pb-16 pt-6">
+      {!demo && (
+        <Breadcrumbs
+          items={[{ label: chapterName || "Club", href: `/c/${refInfo.slug}` }, meetingCrumb(refInfo.slug, m), { label: "Record" }]}
+          className="mb-4"
+        />
+      )}
       <p className="eyebrow">{chapterName} · Meeting record</p>
       <div className="mt-3">
         <MeetingHeader m={m} time={meetingTime} />

@@ -76,7 +76,7 @@ export function MembersGet({ headingId = "members" }: { headingId?: string }) {
       <ul className="mt-6 grid gap-x-10 gap-y-5 md:grid-cols-2">
         {MEMBERS.map(([title, body]) => (
           <li key={title} className="flex gap-3">
-            <FishBullet size={20} className="mt-1 shrink-0" />
+            <FishBullet size={20} className="h-lh shrink-0" />
             <span>
               <span className="block font-semibold">{title}</span>
               <span className="block text-fg-muted">{body}</span>
@@ -117,7 +117,7 @@ export function ClubBenefits({ kind }: { kind: "new" | "existing" }) {
         <ul className="mt-2 grid gap-x-6 gap-y-1.5 sm:grid-cols-2">
           {ALSO[kind].map((m) => (
             <li key={m} className="flex gap-2 text-sm">
-              <FishBullet size={16} className="mt-0.5 shrink-0" />
+              <FishBullet size={16} className="h-lh shrink-0" />
               <span>{m}</span>
             </li>
           ))}

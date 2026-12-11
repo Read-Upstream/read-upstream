@@ -20,7 +20,8 @@ export function OptionCards<T extends string>({
 }: {
   name: string;
   options: readonly (readonly [T, string, string])[];
-  value: T;
+  /** null: nothing chosen yet. */
+  value: T | null;
   onChange: (v: T) => void;
   cols?: 1 | 2 | 3;
 }) {

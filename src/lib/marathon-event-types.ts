@@ -36,7 +36,7 @@ export type EventDetails = {
   note: string;
   /** How times show on the invite: "5:00 PM" (12h, default) or "17:00" (24h). */
   timeFormat?: TimeFormat;
-  /** The day isn't settled yet: everywhere shows only the month ("January 2027"). */
+  /** Old invites only (before 11 Dec 2026): show only the month. New ones set the date or propose options instead. */
   monthOnly?: boolean;
 };
 
@@ -112,5 +112,8 @@ export function nextDay(iso: string) {
 export function dateLabel(iso: string, days: number, monthOnly = false) {
   if (monthOnly) return fmtDate(iso, { month: "long", year: "numeric" });
   if (days < 2) return fmtDate(iso, { weekday: "long", month: "long", day: "numeric", year: "numeric" });
-  return `${fmtDate(iso)} and ${fmtDate(nextDay(iso), { weekday: "long", month: "long", day: "numeric", year: "numeric" })}`;
+  let last = iso;
+  for (let i = 1; i < days; i++) last = nextDay(last);
+  const end = fmtDate(last, { weekday: "long", month: "long", day: "numeric", year: "numeric" });
+  return days === 2 ? `${fmtDate(iso)} and ${end}` : `${fmtDate(iso)} to ${end}`;
 }

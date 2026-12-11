@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Breadcrumbs, clubRoot } from "@/components/Breadcrumbs";
 import { IconEdit } from "@/components/Icons";
 import { notFound, redirect } from "next/navigation";
 import { organizerAccess } from "@/lib/organizer";
@@ -39,6 +40,7 @@ export default async function DashboardPage({ params, searchParams }: PageProps<
 
   return (
     <div className="page py-10">
+      <Breadcrumbs items={[clubRoot(true), { label: c.name, href: `/c/${slug}` }, { label: "Dashboard" }]} className="mb-6" />
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div className="min-w-0">
           <p className="eyebrow">Organizer dashboard</p>

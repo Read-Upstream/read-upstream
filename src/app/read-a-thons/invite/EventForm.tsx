@@ -3,7 +3,8 @@
 import { useMemo, useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import { createMarathonEvent, saveMarathonEvent, type EventFormState } from "@/app/marathon-actions";
-import { MARATHONS } from "@/lib/marathons";
+import { MARATHONS, readingPlan } from "@/lib/marathons";
+import { PaceWarning } from "@/components/ReadingSchedule";
 import { MIN_PAGES, OWN_BOOK_ID, bookMarathon } from "@/lib/book-marathon";
 import { BookChoice, type Choice } from "./BookChoice";
 import { SAMPLE_RULES, type EventDetails, type EventPrivate, type Visibility } from "@/lib/marathon-event-types";
@@ -13,6 +14,13 @@ import type { Audience } from "@/lib/types";
 
 // No field starts filled in with made-up answers: an empty field with an "e.g." example (Jordan, 10 Dec).
 // Private group is the default: a read-a-thon is usually for one ward, troop or co-op (Jordan, 10 Dec).
+/** Set the date, or let families weigh in on a few (Jordan, 11 Dec). Replaces "Show only the month". */
+export const DATE_MODES = [
+  ["set", "Set the date and time", "You've decided. The invite shows the exact date, and families just say if they're coming."],
+  ["propose", "Propose date options", "Families say which dates work, and you pick the winner. Until then, listings on the site show only the month."],
+] as const;
+export type DateMode = (typeof DATE_MODES)[number][0];
+
 export const VISIBILITY = [
   ["private", "Private group", "The map shows a dot in your town marked \u201cPrivate group\u201d, with no name or link. Only people you send the link to can see it."],
   ["listed", "Anyone", "Listed under Coming up on the Read-a-thons page and as a dot on the map. Families can reply."],
@@ -37,7 +45,7 @@ export function EventForm({
   onSaved,
 }: {
   initialBook?: string;
-  edit?: { slug: string; orgKey: string; details: EventDetails; priv: EventPrivate; visibility?: Visibility };
+  edit?: { slug: string; orgKey: string; details: EventDetails; priv: EventPrivate; visibility?: Visibility; finalDate?: string | null };
   /** Covers of the popular read-a-thon books, by id, for the book chooser. */
   covers?: Record<string, string | null>;
   onSaved?: () => void;
@@ -72,6 +80,9 @@ export function EventForm({
   const [overnight, setOvernight] = useState(d ? d.overnight : false);
   const [audience, setAudience] = useState<Audience | null>(d?.audienceKind ?? null);
   const [visibility, setVisibility] = useState<Visibility>(filled?.visibility ?? "private");
+  // An invite with one date that's already set was set outright; anything else is still (or was) a choice of dates.
+  const [dateMode, setDateMode] = useState<DateMode | null>(d ? (filled?.finalDate && d.dates.length === 1 ? "set" : "propose") : null);
+  const [setDate, setSetDate] = useState(filled?.finalDate ?? "");
   const [dates, setDates] = useState<string[]>(d?.dates.length ? [...d.dates, ...Array(Math.max(0, 3 - d.dates.length)).fill("")] : ["", "", ""]);
   const [state, setState] = useState<EventFormState>({ status: "idle", message: "" });
   const [pending, startTransition] = useTransition();
@@ -79,6 +90,17 @@ export function EventForm({
   const err = state.status === "error" ? state : null;
   const e = (f: string) => (err?.field === f ? err.message : undefined);
   const days = !m || !preset ? [] : d && d.presetId === preset.id && d.marathonId === m.id && d.book?.title === (m.id === OWN_BOOK_ID ? m.title : undefined) ? d.days : preset.days;
+
+  // The times as typed, so the pace below follows them. Keyed by book and format, which reset the fields.
+  const gridKey = m && preset ? `${m.id}-${m.words}-${preset.id}` : "";
+  const [typed, setTyped] = useState<Record<string, string>>({});
+  const setTime = (i: number, k: "start" | "end", v: string) => setTyped((t) => ({ ...t, [`${gridKey}:${i}:${k}`]: v }));
+  const liveDays = days.map((day, i) => ({
+    ...day,
+    start: typed[`${gridKey}:${i}:start`] || day.start,
+    end: typed[`${gridKey}:${i}:end`] || day.end,
+  }));
+  const pace = m && preset && liveDays.length ? readingPlan(m, liveDays).wpm : null;
 
   function chooseBook(c: Choice | null) {
     // A different book starts on its best-fitting format; editing the page count keeps the chosen one if it still fits.
@@ -127,23 +149,31 @@ export function EventForm({
           </select>
         </Field>
         <div className="grid gap-4 @xl:grid-cols-2" key={`${m.id}-${m.words}-${preset.id}`}>
-          {days.map((day, i) => (
+          {liveDays.map((day, i) => (
             <fieldset key={i} className="inset">
               <legend className="px-1 text-sm font-semibold">{days.length > 1 ? `Day ${i + 1}` : "The day"}</legend>
               <input type="hidden" name={`day${i}label`} defaultValue={day.label} />
               <div className="grid grid-cols-2 gap-2">
                 <div>
                   <label className="label" htmlFor={`d${i}s`}>Start</label>
-                  <input id={`d${i}s`} name={`day${i}start`} type="time" className="field" defaultValue={day.start} />
+                  <input id={`d${i}s`} name={`day${i}start`} type="time" className="field" defaultValue={day.start} onChange={(x) => setTime(i, "start", x.target.value)} />
                 </div>
                 <div>
                   <label className="label" htmlFor={`d${i}e`}>End</label>
-                  <input id={`d${i}e`} name={`day${i}end`} type="time" className="field" defaultValue={day.end === "24:00" ? "00:00" : day.end} />
+                  <input id={`d${i}e`} name={`day${i}end`} type="time" className="field" defaultValue={day.end === "24:00" ? "00:00" : day.end} onChange={(x) => setTime(i, "end", x.target.value)} />
                 </div>
               </div>
             </fieldset>
           ))}
         </div>
+        {pace !== null && (
+          <>
+            <p className="text-sm text-fg-muted">
+              Every chunk is read at about {Math.round(pace)} words a minute, with lunch, dinner and short breaks at their usual times.
+            </p>
+            <PaceWarning wpm={pace} />
+          </>
+        )}
         <fieldset>
           <legend className="label">Show times as</legend>
           <div className="mt-1 flex flex-wrap gap-x-6 gap-y-2">
@@ -185,30 +215,39 @@ export function EventForm({
         <Field id="f-host" label="Organizer's first name" hint={"A person, not the group: the invite says \u201cOrganized by\u201d this name, and families reply to them."} err={e("host")}>
           <input id="f-host" name="host" className="field" defaultValue={d?.host} autoComplete="given-name" maxLength={40} placeholder="e.g. Sarah" required />
         </Field>
-        <div id="f-dates">
-          <p className="label">Date options</p>
-          <p className="mb-2 text-sm text-fg-muted">
-            {days.length > 1 ? "Pick the first day of each option; it runs into the next day." : "Families say which dates work, and you pick the winner."}
-          </p>
-          <div className="grid gap-2 @xl:grid-cols-3">
-            {dates.map((x, i) => (
-              <input
-                key={i}
-                aria-label={`Date option ${i + 1}`}
-                type="date"
-                name="date"
-                className="field"
-                value={x}
-                onChange={(ev) => setDates((ds) => ds.map((y, j) => (j === i ? ev.target.value : y)))}
-              />
-            ))}
+        <fieldset id="f-dates">
+          <legend className="label">The date</legend>
+          <div className="mt-1">
+            <OptionCards name="dateMode" options={DATE_MODES} value={dateMode} onChange={setDateMode} cols={2} />
           </div>
+          {dateMode === "set" && (
+            <Field id="f-date" label={days.length > 1 ? "First day" : "Date"} hint={days.length > 1 ? `It runs ${days.length} days from here, at the times above.` : "At the times above."}>
+              <input id="f-date" type="date" name="date" className="field mt-1 @xl:w-60" value={setDate} onChange={(ev) => setSetDate(ev.target.value)} />
+            </Field>
+          )}
+          {dateMode === "propose" && (
+            <div className="mt-4">
+              <p className="label">Date options</p>
+              <p className="mb-2 text-sm text-fg-muted">
+                {days.length > 1 ? "Two or three options. Pick the first day of each; it runs into the next day." : "Two or three options."}
+              </p>
+              <div className="grid gap-2 @xl:grid-cols-3">
+                {dates.map((x, i) => (
+                  <input
+                    key={i}
+                    aria-label={`Date option ${i + 1}`}
+                    type="date"
+                    name="date"
+                    className="field"
+                    value={x}
+                    onChange={(ev) => setDates((ds) => ds.map((y, j) => (j === i ? ev.target.value : y)))}
+                  />
+                ))}
+              </div>
+            </div>
+          )}
           {e("dates") && <p role="alert" className="mt-1 font-semibold">{e("dates")}</p>}
-          <label className="mt-3 flex cursor-pointer items-center gap-2">
-            <input type="checkbox" name="monthOnly" value="yes" defaultChecked={d?.monthOnly} className="check" />
-            The day isn&rsquo;t settled yet. Show only the month.
-          </label>
-        </div>
+        </fieldset>
         <Field id="f-replyBy" label="Reply by (optional)">
           <input id="f-replyBy" name="replyBy" type="date" className="field @xl:w-60" defaultValue={d?.replyBy} />
         </Field>
@@ -222,7 +261,11 @@ export function EventForm({
         <Field id="f-town" label="City" hint="City and state. Puts your dot on the map in the right town." err={e("town")}>
           <input id="f-town" name="town" className="field" defaultValue={d?.town} autoComplete="address-level2" maxLength={80} required />
         </Field>
-        <Field id="f-address" label="Street address (optional)" hint="Kept private until you set the final date. Then it shows on the invite.">
+        <Field id="f-address" label="Street address (optional)" hint={
+            dateMode === "propose"
+              ? "Shows on the invite once you pick the date. Until then the invite says only the city, so a home address isn't passed around for a day that may not happen."
+              : "Shows on the invite."
+          }>
           <input id="f-address" name="address" className="field" defaultValue={filled?.priv.address} autoComplete="street-address" />
         </Field>
         <fieldset>
