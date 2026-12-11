@@ -1,0 +1,83 @@
+{
+ "slug": "walk-two-moons",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Sharon Creech's novel follows thirteen-year-old Salamanca Tree Hiddle on a road trip from Ohio to Idaho with her grandparents, searching for her mother, who left home. Along the way, Sal tells the story of her friend Phoebe, whose mother has also disappeared.",
+ "whyNow": "It is a funny, moving story about grief, mothers and not judging until you walk in someone's moccasins.",
+ "setting": {
+  "place": "Ohio to Lewiston, Idaho",
+  "time": "The present; published 1994"
+ },
+ "themes": [
+  "Grief",
+  "Mothers",
+  "Friendship",
+  "Journeys",
+  "Empathy"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it alongside your child; the ending is emotional.",
+  "notes": [
+   "A parent's death is revealed."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Gram and Gramps?",
+    "Did the ending surprise you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Sal's mother leave?",
+    "How is Phoebe's story like Sal's?",
+    "What do the mysterious messages mean?",
+    "What does 'walk two moons' mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids with grief?",
+    "When have you misjudged someone?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write your own mysterious message."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Walk Two Moons (editions)",
+   "url": "https://openlibrary.org/works/OL14937700W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Walk Two Moons (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7962056",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1995"
+ ]
+}

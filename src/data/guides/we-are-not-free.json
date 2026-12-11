@@ -1,0 +1,75 @@
+{
+ "slug": "we-are-not-free",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Traci Chee's novel follows fourteen young Japanese Americans from San Francisco's Japantown who are forced into incarceration camps during the Second World War. Each chapter is told by a different friend, as they face the camps, a loyalty questionnaire, the army and the war.",
+ "whyNow": "It is a powerful, many-voiced story of a shameful chapter in American history.",
+ "setting": {
+  "place": "San Francisco and incarceration camps in the West",
+  "time": "1942 to 1945; published 2020"
+ },
+ "themes": [
+  "Injustice",
+  "Friendship",
+  "Loyalty",
+  "Identity",
+  "War"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read it with a history of the camps.",
+  "notes": [
+   "Racism, violence, war deaths and language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which friend's chapter stayed with you?",
+    "What did you learn about the camps?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why were Japanese Americans incarcerated?",
+    "How does the loyalty questionnaire divide them?",
+    "Why do some fight for America?",
+    "What does freedom mean here?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach kids about injustice in our history?",
+    "What would you do if your country turned on you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a letter from one of the friends."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "We Are Not Free (editions)",
+   "url": "https://openlibrary.org/works/OL20756742W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
