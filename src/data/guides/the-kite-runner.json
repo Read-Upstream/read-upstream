@@ -1,0 +1,85 @@
+{
+ "slug": "the-kite-runner",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Khaled Hosseini's novel follows Amir, a wealthy boy in Kabul in the 1970s, and his loyal friend Hassan, the son of his father's servant. Amir fails Hassan in a terrible moment, then flees to America after the Soviet invasion. Years later he returns to a Taliban-ruled Afghanistan to atone.",
+ "whyNow": "It is a powerful, emotional novel about guilt, friendship and redemption.",
+ "setting": {
+  "place": "Kabul and California",
+  "time": "The 1970s to 2000s; published 2003"
+ },
+ "themes": [
+  "Guilt",
+  "Redemption",
+  "Friendship",
+  "Fathers and sons"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with your teen.",
+  "notes": [
+   "Sexual assault of a child, violence and a suicide attempt."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Could Amir be forgiven?",
+    "What did Hassan mean to him?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why doesn't Amir help Hassan?",
+    "What is Baba's secret?",
+    "What does Amir find in Kabul?",
+    "What does 'For you, a thousand times over' mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do we atone for wrongs?",
+    "What do you know about Afghanistan?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Fly a kite together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Kite Runner (editions)",
+   "url": "https://openlibrary.org/works/OL16049475W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Kite Runner (facts)",
+   "url": "https://www.wikidata.org/wiki/Q637839",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The kite runner /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015056309209",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

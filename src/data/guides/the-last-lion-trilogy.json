@@ -1,0 +1,68 @@
+{
+ "slug": "the-last-lion-trilogy",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "William Manchester's three-volume biography of Winston Churchill covers his Victorian childhood, his adventurous early career and his political exile in the 1930s, then his leadership of Britain through the Second World War. Paul Reid completed the final volume after Manchester's death.",
+ "whyNow": "It is a grand, gripping portrait of a great and flawed leader.",
+ "setting": {
+  "place": "Britain and the world",
+  "time": "1874 to 1965; published 1983 to 2012"
+ },
+ "themes": [
+  "Leadership",
+  "Courage",
+  "War",
+  "Character"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Better for older teens and adults.",
+  "notes": [
+   "War violence and Churchill's imperial views."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What made Churchill great?",
+    "Where was he wrong?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did his childhood shape him?",
+    "Why was he in the wilderness in the 1930s?",
+    "How did he rally Britain in 1940?",
+    "What about his views on empire?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who do you think of as a great leader?",
+    "How do you teach kids about flawed heroes?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Listen to a Churchill wartime speech."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

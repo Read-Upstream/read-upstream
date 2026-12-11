@@ -1,0 +1,86 @@
+{
+ "slug": "king-lear",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Shakespeare's tragedy follows aging King Lear, who divides Britain between his daughters according to how much they say they love him. He banishes honest Cordelia, is betrayed by Goneril and Regan, and goes mad on a stormy heath, while the Earl of Gloucester is betrayed by his son Edmund.",
+ "whyNow": "It is one of Shakespeare's greatest tragedies, about pride, family and suffering.",
+ "setting": {
+  "place": "Ancient Britain",
+  "time": "Written around 1606"
+ },
+ "themes": [
+  "Pride",
+  "Family",
+  "Madness",
+  "Loyalty",
+  "Justice"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Watch a performance together.",
+  "notes": [
+   "Violence, blinding and deaths."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did Lear test his daughters?",
+    "Who's the real fool?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why won't Cordelia flatter him?",
+    "What does the storm mean?",
+    "How are Lear and Gloucester alike?",
+    "Is there any hope at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do families handle aging parents?",
+    "When is honesty hard?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the storm scene aloud."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "King Lear (editions)",
+   "url": "https://openlibrary.org/works/OL259026W",
+   "by": "Open Library"
+  },
+  {
+   "label": "King Lear (facts)",
+   "url": "https://www.wikidata.org/wiki/Q181598",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "King Lear, ebook #1128",
+   "url": "https://www.gutenberg.org/ebooks/1128",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

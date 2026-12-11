@@ -1,0 +1,74 @@
+{
+ "slug": "karma-khullars-mustache",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Kristi Wientge's novel follows Karma Khullar, an eleven-year-old Sikh Punjabi American girl in Ohio starting middle school. She has seventeen dark hairs on her upper lip, and as classmates tease her and her friendships shift, she struggles with her body, her family and who she is.",
+ "whyNow": "It is a funny, honest book about body image and growing up.",
+ "setting": {
+  "place": "Ohio",
+  "time": "Published 2017"
+ },
+ "themes": [
+  "Body image",
+  "Friendship",
+  "Identity",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Teasing about her body."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would you tell Karma?",
+    "Was Sara a good friend?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the mustache bother Karma?",
+    "How does her family react?",
+    "What does her faith say about hair?",
+    "How does she change?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about bodies?",
+    "What did you worry about in middle school?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a kind note to someone."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Karma Khullar's Mustache (editions)",
+   "url": "https://openlibrary.org/works/OL19713929W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

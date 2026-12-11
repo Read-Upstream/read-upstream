@@ -1,0 +1,85 @@
+{
+ "slug": "katherine",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Anya Seton's historical novel tells the true story of Katherine Swynford, a convent-raised girl of modest birth in 14th-century England, and her long love affair with John of Gaunt, the powerful Duke of Lancaster, through plague, revolt and scandal.",
+ "whyNow": "It is a romantic, richly detailed historical novel.",
+ "setting": {
+  "place": "Medieval England",
+  "time": "The 1360s to 1390s; published 1954"
+ },
+ "themes": [
+  "Love",
+  "Faith",
+  "Power",
+  "Sin and redemption"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "Adultery, plague and violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did Katherine deserve happiness?",
+    "What did John see in her?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Katherine's marriage begin?",
+    "What is the Peasants' Revolt?",
+    "How does faith shape her?",
+    "How does history remember her?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What makes a love story last?",
+    "How do you read historical fiction?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up Katherine Swynford's descendants."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Katherine (editions)",
+   "url": "https://openlibrary.org/works/OL17106400W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Katherine (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6376282",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Katherine.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046853498",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

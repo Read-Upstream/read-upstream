@@ -1,0 +1,85 @@
+{
+ "slug": "king-solomons-mines",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "H. Rider Haggard's adventure novel follows big-game hunter Allan Quatermain, who guides Sir Henry Curtis and Captain Good into an uncharted part of Africa to find Sir Henry's lost brother and the legendary diamond mines of King Solomon.",
+ "whyNow": "It is the classic adventure that started the lost-world genre. It reflects Victorian colonial attitudes.",
+ "setting": {
+  "place": "Southern Africa",
+  "time": "The 1880s; published 1885"
+ },
+ "themes": [
+  "Adventure",
+  "Treasure",
+  "Loyalty",
+  "Colonialism"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Read it together and talk about the colonial outlook.",
+  "notes": [
+   "Violence, battles and colonial stereotypes."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which part was most thrilling?",
+    "How is Africa portrayed?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who is Umbopa?",
+    "What is Gagool?",
+    "How do they escape the mines?",
+    "What does the book show about empire?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which adventures did you love?",
+    "How do you read old books with outdated views?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Trace their route on a map."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "King Solomon's Mines (editions)",
+   "url": "https://openlibrary.org/works/OL17449W",
+   "by": "Open Library"
+  },
+  {
+   "label": "King Solomon's Mines (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1137494",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "King Solomon's Mines, ebook #2166",
+   "url": "https://www.gutenberg.org/ebooks/2166",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
