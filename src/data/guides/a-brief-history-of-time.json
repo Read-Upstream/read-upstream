@@ -1,0 +1,85 @@
+{
+ "slug": "a-brief-history-of-time",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Stephen Hawking's popular science book explains, with almost no equations, the big questions of cosmology: how the universe began in the Big Bang, what black holes are, what time is and whether there is a theory that unites physics.",
+ "whyNow": "It brought the frontiers of physics to millions of readers.",
+ "setting": {
+  "place": "The universe",
+  "time": "Published 1988"
+ },
+ "themes": [
+  "Science",
+  "Time",
+  "Origins",
+  "Wonder"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Fine for curious teens.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you most?",
+    "Did the universe have a beginning?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is a black hole?",
+    "Why does time have a direction?",
+    "What is the uncertainty principle?",
+    "What does 'the mind of God' mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you answer kids' big questions?",
+    "What makes you feel wonder?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Go stargazing and talk about how far the light traveled."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Brief History of Time (editions)",
+   "url": "https://openlibrary.org/works/OL1892624W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Brief History of Time (facts)",
+   "url": "https://www.wikidata.org/wiki/Q471726",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A brief history of time : from the big bang to black holes /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015000121633",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

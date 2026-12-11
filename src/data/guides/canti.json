@@ -1,0 +1,85 @@
+{
+ "slug": "canti",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "The Canti is the collected poetry of Giacomo Leopardi, Italy's great Romantic poet. In lyrics such as 'The Infinite' and 'To Silvia,' he looks at the hills, the moon and lost youth, and sets nature's beauty against a deep, clear-eyed sense of human suffering.",
+ "whyNow": "It is one of the summits of Italian poetry and a frank meditation on hope and despair.",
+ "setting": {
+  "place": "Recanati and Italy",
+  "time": "Written 1818 to 1837; published 1835"
+ },
+ "themes": [
+  "Nature",
+  "Loss",
+  "Youth",
+  "Meaning"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Read with an adult.",
+  "notes": [
+   "Deep pessimism and thoughts of death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which poem moved you most?",
+    "Is Leopardi a pessimist or a realist?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What happens in 'The Infinite'?",
+    "Who was Silvia?",
+    "How does he see nature?",
+    "What hope remains in the late poems?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you face hard truths with hope?",
+    "What landscape makes you think about infinity?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read 'The Infinite' aloud in Italian and English."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Canti (editions)",
+   "url": "https://openlibrary.org/works/OL15102116W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Canti (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3655711",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "I Canti, ebook #55236",
+   "url": "https://www.gutenberg.org/ebooks/55236",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

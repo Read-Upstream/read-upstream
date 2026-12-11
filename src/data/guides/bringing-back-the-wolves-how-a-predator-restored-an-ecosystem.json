@@ -1,0 +1,68 @@
+{
+ "slug": "bringing-back-the-wolves-how-a-predator-restored-an-ecosystem",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jude Isabella's illustrated nonfiction tells how wolves were wiped out of Yellowstone National Park and then brought back in 1995. It shows how the return of a top predator rippled through the park, changing elk, trees, beavers, birds and even rivers.",
+ "whyNow": "It is a clear, beautiful introduction to how ecosystems work.",
+ "setting": {
+  "place": "Yellowstone National Park",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Nature",
+  "Balance",
+  "Science",
+  "Conservation"
+ ],
+ "kids": {
+  "ages": "Alone from 8",
+  "short": "8 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Predators hunting prey."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did wolves change the rivers?",
+    "Should wolves be brought back elsewhere?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why were wolves removed?",
+    "What is a trophic cascade?",
+    "What happened to the elk?",
+    "Who disagrees about wolves?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach kids that everything is connected?",
+    "What wild places do you love?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw a food web for your local park."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "slug": "a-bright-shining-lie",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Neil Sheehan's history of the Vietnam War is built around John Paul Vann, an American officer who saw early that the war was going badly and spoke out, then returned as a civilian and became one of its most powerful figures before he died in 1972.",
+ "whyNow": "It is one of the defining books on how and why America lost in Vietnam.",
+ "setting": {
+  "place": "Vietnam and Washington",
+  "time": "1962 to 1972; published 1988"
+ },
+ "themes": [
+  "War",
+  "Truth",
+  "Ambition",
+  "Self-deception"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "War violence and Vann's sexual misconduct."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was the 'bright shining lie'?",
+    "Was Vann a hero?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What happened at Ap Bac?",
+    "Why did officials ignore bad news?",
+    "What was Vann hiding about himself?",
+    "Why did Sheehan focus on one man?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you face bad news?",
+    "What does honesty in leadership look like?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Talk with a veteran or watch an oral history."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Bright Shining Lie (editions)",
+   "url": "https://openlibrary.org/works/OL3063447W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Bright Shining Lie (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4172545",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A bright shining lie : John Paul Vann and America in Vietnam /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015035315897",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "National Book Award for Nonfiction, 1988",
+  "Pulitzer Prize for General Nonfiction, 1989"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "bug-boys",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Laura Knetzger's graphic novel follows Rhino-B and Stag-B, two young beetle best friends who explore the bug world around Bug Town. In short stories they meet ants, look for adventure and learn about friendship, feelings and growing up.",
+ "whyNow": "It is a gentle, thoughtful comic for new readers.",
+ "setting": {
+  "place": "Bug Town and the woods around it",
+  "time": "A modern graphic novel"
+ },
+ "themes": [
+  "Friendship",
+  "Curiosity",
+  "Nature",
+  "Feelings"
+ ],
+ "kids": {
+  "ages": "Alone from 6",
+  "short": "6 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which Bug Boy are you most like?",
+    "Which adventure was best?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What do Rhino-B and Stag-B argue about?",
+    "What do they learn from other bugs?",
+    "How do they make up?",
+    "What makes a good best friend?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids handle friend fights?",
+    "What did you explore as a child?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Go on a bug hunt and draw what you find."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Bug Boys (editions)",
+   "url": "https://openlibrary.org/works/OL21344009W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

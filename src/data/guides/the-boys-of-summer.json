@@ -1,0 +1,85 @@
+{
+ "slug": "the-boys-of-summer",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Roger Kahn's memoir recalls growing up near Brooklyn's Ebbets Field and covering the Brooklyn Dodgers of the early 1950s as a young reporter, the team of Jackie Robinson, Pee Wee Reese and Duke Snider. Twenty years later he visits the players to see what time and life have done to them.",
+ "whyNow": "It is a classic of sports writing about youth, aging and fathers and sons.",
+ "setting": {
+  "place": "Brooklyn and across America",
+  "time": "1952 to 1953 and the early 1970s; published 1972"
+ },
+ "themes": [
+  "Baseball",
+  "Aging",
+  "Race",
+  "Fathers and sons"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "Racism faced by Black players."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which player's story moved you most?",
+    "What does the title mean?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did Jackie Robinson endure?",
+    "How did Brooklyn love its team?",
+    "What happened to the players later?",
+    "How does Kahn write about his father?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What team did your family love?",
+    "How do you face growing older?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Watch an old game together, or go to a ballgame."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Boys of Summer (editions)",
+   "url": "https://openlibrary.org/works/OL15128791W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Boys of Summer (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3520088",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The boys of summer.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106015268821",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "buddenbrooks",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Thomas Mann's first novel follows four generations of a wealthy merchant family in the north German city of Lübeck in the nineteenth century. As the business weakens, the family's members turn from trade toward art, illness and doubt, until the line ends with young Hanno.",
+ "whyNow": "It is a great family saga about decline and change.",
+ "setting": {
+  "place": "Lübeck, Germany",
+  "time": "1835 to 1877; published 1901"
+ },
+ "themes": [
+  "Family",
+  "Decline",
+  "Duty",
+  "Art"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why does the family decline?",
+    "Who is the saddest character?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Tony sacrifice?",
+    "Why is Thomas so tired?",
+    "What does music mean to Hanno?",
+    "Is decline inevitable?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does your family pass down?",
+    "How do you balance duty and dreams?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw your family tree for four generations."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Buddenbrooks (editions)",
+   "url": "https://openlibrary.org/works/OL14867081W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Buddenbrooks (facts)",
+   "url": "https://www.wikidata.org/wiki/Q326909",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Buddenbrooks, volume 1 of 2, ebook #72961",
+   "url": "https://www.gutenberg.org/ebooks/72961",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

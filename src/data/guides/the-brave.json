@@ -1,0 +1,74 @@
+{
+ "slug": "the-brave",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "James Bird's novel follows Collin, a boy who has to count the letters in every word people say to him. Expelled and bullied, he is sent to live with the Ojibwe mother he has never met on a reservation in Minnesota, where he befriends Orenda, a girl who believes she is turning into a butterfly.",
+ "whyNow": "It is a moving story about belonging, difference and family.",
+ "setting": {
+  "place": "Minnesota",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Belonging",
+  "Identity",
+  "Grief",
+  "Friendship"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read with a parent.",
+  "notes": [
+   "Bullying and a friend's terminal illness."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How does Collin's counting help him?",
+    "What does Orenda teach him?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Collin go to Minnesota?",
+    "What does his mother give him?",
+    "What does it mean to be brave?",
+    "How does the book end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids who are different?",
+    "What makes a place home?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn some Ojibwe words for animals."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Brave (editions)",
+   "url": "https://openlibrary.org/works/OL20842860W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

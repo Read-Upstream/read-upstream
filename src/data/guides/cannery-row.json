@@ -1,0 +1,85 @@
+{
+ "slug": "cannery-row",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Steinbeck's short novel follows the down-and-out residents of a street of sardine canneries in Monterey, California. Mack and the boys plan a party to thank Doc, the kind marine biologist, and their efforts go comically and touchingly wrong.",
+ "whyNow": "It is a warm, funny portrait of community among people others look down on.",
+ "setting": {
+  "place": "Monterey, California",
+  "time": "The 1930s; published 1945"
+ },
+ "themes": [
+  "Community",
+  "Kindness",
+  "Poverty",
+  "Joy"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "Drinking, a brothel setting and a suicide."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who is the heart of Cannery Row?",
+    "Why does the first party fail?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do people love Doc?",
+    "What makes Mack likable?",
+    "What is the tide pool chapter about?",
+    "Does the book judge its people?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who in your neighborhood holds it together?",
+    "How do you show thanks?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit a tide pool or aquarium and look closely."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Cannery Row (editions)",
+   "url": "https://openlibrary.org/works/OL23199W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Cannery Row (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1216542",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Cannery row /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002347311",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

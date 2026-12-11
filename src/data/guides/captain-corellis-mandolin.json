@@ -1,0 +1,85 @@
+{
+ "slug": "captain-corellis-mandolin",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Louis de Bernières's novel is set on the Greek island of Cephalonia during the Second World War. Pelagia, the doctor's daughter, falls in love with Antonio Corelli, a music-loving Italian officer in the occupying army, while war, betrayal and massacre close in on the island.",
+ "whyNow": "It is a funny, tender and then devastating love story about what war does to ordinary people.",
+ "setting": {
+  "place": "Cephalonia, Greece",
+  "time": "The Second World War and after; published 1994"
+ },
+ "themes": [
+  "Love",
+  "War",
+  "Music",
+  "Loyalty"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "War violence, a massacre and some sex."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did the ending satisfy you?",
+    "Which character changed you most?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Corelli love music so much?",
+    "How does the island feel about the occupiers?",
+    "What does Dr Iannis teach Pelagia?",
+    "What does the massacre change?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Can you love someone from the 'enemy' side?",
+    "What does a community owe its neighbors in war?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Listen to some mandolin music while you discuss."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Captain Corelli’s Mandolin (editions)",
+   "url": "https://openlibrary.org/works/OL7920331W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Captain Corelli’s Mandolin (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1777087",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Captain Corelli's mandolin /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015055116191",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

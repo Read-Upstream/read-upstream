@@ -1,0 +1,68 @@
+{
+ "slug": "the-boy-scout-handbook-1st-ed",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "The first official handbook of the Boy Scouts of America, first issued in 1910 and 1911, taught boys woodcraft, camping, first aid, signaling, nature study and the Scout Oath and Law. Drawn from Robert Baden-Powell's British scouting and Ernest Thompson Seton's woodcraft, it shaped generations of boyhood.",
+ "whyNow": "It is a practical guide to outdoor skills and good character, and a window on its era.",
+ "setting": {
+  "place": "The United States",
+  "time": "First issued 1910; official edition 1911"
+ },
+ "themes": [
+  "Character",
+  "Nature",
+  "Skills",
+  "Service"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Some dated attitudes of its time."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which skill would you learn first?",
+    "Which Scout Law matters most?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the Scout Oath?",
+    "What skills does it teach?",
+    "What has changed since 1911?",
+    "Why do a good turn daily?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What skills should every child learn?",
+    "How do you teach character?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn one knot from the handbook together."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
