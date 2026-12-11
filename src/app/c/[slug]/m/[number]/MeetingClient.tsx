@@ -7,6 +7,8 @@ import { addQuestion, changeQuestion, rsvp, saveAttendance, saveMeetingDetails, 
 import { Stars } from "@/components/Stars";
 import type { Answer, Guest, Question, Review, Rsvp, Shown } from "@/lib/meetings";
 import { ReviewQuote } from "@/components/ReviewQuote";
+import { ShareReview } from "@/components/ShareReview";
+import type { StoreLink } from "@/lib/store-links";
 import { AddressInput, type AddressValue } from "@/components/AddressInput";
 
 type Count = { yes: number; people: number; maybe: number; no: number };
@@ -23,6 +25,8 @@ type Props = {
   myId: string;
   myName: string;
   clubName: string;
+  /** Where to share your review: the book's page on Goodreads, Amazon and the rest. Empty with no book. */
+  shareLinks: StoreLink[];
   canRun: boolean;
   isOrganizer: boolean;
   forFamilies: boolean;
@@ -310,7 +314,7 @@ const SHOWN: [Shown, string][] = [
   ["members", "Only my club"],
 ];
 
-function ReviewCard({ slug, number, myId, myName, clubName, reviews }: Props) {
+function ReviewCard({ slug, number, myId, myName, clubName, reviews, shareLinks }: Props) {
   const mine = reviews.find((r) => r.person_id === myId);
   const [finished, setFinished] = useState<boolean | null>(mine ? mine.finished : null);
   const [stars, setStars] = useState<number | null>(mine?.stars ?? null);
@@ -340,6 +344,11 @@ function ReviewCard({ slug, number, myId, myName, clubName, reviews }: Props) {
               <div className="mt-2 rounded-lg border border-line bg-page p-4">
                 <ReviewQuote r={{ text: text.trim(), by: shown === "anonymous" ? null : myName, club: clubName, stars }} />
               </div>
+              {shareLinks.length > 0 && (
+                <div className="mt-3">
+                  <ShareReview links={shareLinks} review={text.trim()} stars={stars} />
+                </div>
+              )}
               <fieldset className="mt-4">
                 <legend className="label">Who sees it</legend>
                 <div className="mt-2 flex flex-wrap gap-2">

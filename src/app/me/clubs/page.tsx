@@ -6,7 +6,10 @@ import { AudienceIcon } from "@/components/ClubIcons";
 import { EventRow } from "@/components/EventRow";
 import { Cover } from "@/components/Cover";
 import { getChapter } from "@/lib/db";
-import { detailsFor, myRsvps, type Answer, type MeetingDetails } from "@/lib/meetings";
+import { detailsFor, historyOf, myRsvps, type Answer, type MeetingDetails } from "@/lib/meetings";
+import { Stars } from "@/components/Stars";
+import { ShareReview } from "@/components/ShareReview";
+import { storeLinksForTitle } from "@/lib/store-links";
 import { meetingDateLabel } from "@/lib/history";
 import { todayISO } from "@/lib/dates";
 import { byRole, pickClub, requireAccount } from "../account";
@@ -18,7 +21,9 @@ export const metadata: Metadata = { title: "Book Club · My Account", robots: { 
 
 /**
  * My Account › Book Club: one of your clubs at a time, picked with the club toggle. The club's row (with
- * Edit club for its organizers; Jordan, 11 Dec), its next meeting, and the books it has read.
+ * Edit club for its organizers; Jordan, 11 Dec), its next meeting, and the books it has read, each with your
+ * own stars and review and the links to share it (Jordan, 11 Dec: your reviews live with the club, the meeting
+ * and the book, not on Events).
  */
 export default async function BookClubTab({ searchParams }: PageProps<"/me/clubs">) {
   const { me, clubs } = await requireAccount("/me/clubs");
@@ -45,9 +50,10 @@ export default async function BookClubTab({ searchParams }: PageProps<"/me/clubs
   const today = todayISO();
   const next = c?.meetings.find((m) => m.date >= today) ?? null;
   const past = (c?.meetings ?? []).filter((m) => m.date < today).reverse();
-  const [details, answers]: [Record<string, MeetingDetails>, Record<string, Answer>] = next
-    ? await Promise.all([detailsFor([next.id]), myRsvps(me.id, [next.id])])
-    : [{}, {}];
+  const [[details, answers], history]: [[Record<string, MeetingDetails>, Record<string, Answer>], Awaited<ReturnType<typeof historyOf>>] = await Promise.all([
+    next ? Promise.all([detailsFor([next.id]), myRsvps(me.id, [next.id])]) : Promise.resolve([{}, {}] as [Record<string, MeetingDetails>, Record<string, Answer>]),
+    historyOf(me.id),
+  ]);
 
   return (
     <div className="page py-8">
@@ -87,23 +93,38 @@ export default async function BookClubTab({ searchParams }: PageProps<"/me/clubs
         <section className="mt-10" aria-labelledby="club-read">
           <h2 id="club-read" className="text-heading">Books the club has read</h2>
           <ul className="mt-3 divide-y divide-line">
-            {past.map((m) => (
-              <li key={m.id} className="py-3">
-                <Link href={`/c/${club.slug}/m/${m.number}`} className="flex items-center gap-4 no-underline">
-                  <Cover src={m.book_cover_url} title={m.book_title ?? "Untitled"} author={m.book_author} className="w-10 shrink-0" />
-                  <span className="min-w-0 flex-1">
-                    <span className="serif block text-lg leading-tight text-fg">{m.book_title ?? `No. ${m.number}`}</span>
-                    <span className="block text-sm text-fg-muted">
-                      {[m.book_author, meetingDateLabel(m, { weekday: false })].filter(Boolean).join(" · ")}
+            {past.map((m) => {
+              const h = history[m.id];
+              return (
+                <li key={m.id} className="py-3">
+                  <Link href={`/c/${club.slug}/m/${m.number}`} className="flex items-center gap-4 no-underline">
+                    <Cover src={m.book_cover_url} title={m.book_title ?? "Untitled"} author={m.book_author} className="w-10 shrink-0" />
+                    <span className="min-w-0 flex-1">
+                      <span className="serif block text-lg leading-tight text-fg">{m.book_title ?? `No. ${m.number}`}</span>
+                      <span className="block text-sm text-fg-muted">
+                        {[m.book_author, meetingDateLabel(m, { weekday: false }), h?.attended ? "you came" : null].filter(Boolean).join(" · ")}
+                      </span>
                     </span>
-                  </span>
-                </Link>
-              </li>
-            ))}
+                    {h?.stars ? (
+                      <Stars value={h.stars} size={14} label={`You gave it ${h.stars} out of 5`} />
+                    ) : h?.finished === false ? (
+                      <span className="text-xs text-fg-muted">Didn&rsquo;t finish</span>
+                    ) : null}
+                  </Link>
+                  {h?.review && m.book_title ? (
+                    <div className="mt-2 space-y-1 pl-14">
+                      <p className="max-w-reading text-fg">&ldquo;{h.review}&rdquo;</p>
+                      <ShareReview links={storeLinksForTitle(m.book_title, m.book_author)} review={h.review} stars={h.stars} />
+                    </div>
+                  ) : (!h || h.finished === null) && !m.imported && m.book_title ? (
+                    <p className="mt-1 pl-14 text-sm">
+                      <Link href={`/c/${club.slug}/m/${m.number}#review`} className="link">Add your take</Link>
+                    </p>
+                  ) : null}
+                </li>
+              );
+            })}
           </ul>
-          <p className="mt-3 text-sm text-fg-muted">
-            Your own reviews are under <Link href="/me/events#past-events" className="link">Events › Past events</Link>.
-          </p>
         </section>
       )}
     </div>

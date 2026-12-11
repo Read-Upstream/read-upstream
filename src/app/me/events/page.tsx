@@ -3,25 +3,27 @@ import type { Metadata } from "next";
 import { OPEN_CLUBS } from "@/lib/site";
 import { publicClub } from "@/lib/clubs";
 import { eventMarathon } from "@/lib/book-marathon";
-import { meetingDateLabel } from "@/lib/history";
 import { EventRow } from "@/components/EventRow";
-import { ShareReview } from "../ShareReview";
-import { storeLinksForTitle } from "@/lib/store-links";
 import { detailsFor, historyOf, myRsvps } from "@/lib/meetings";
 import { dashboardFor } from "@/lib/dashboard";
 import { getChapter, organizerViewFor } from "@/lib/db";
-import { Stars } from "@/components/Stars";
 import { addDays, todayISO } from "@/lib/dates";
 import { Cover } from "@/components/Cover";
 import { marathonCover, marathonsOrganizedBy, replyCountsFor } from "@/lib/marathon-events";
 import { dateLabel, eventTitle } from "@/lib/marathon-event-types";
 import { requireAccount } from "../account";
 import { MeetingRow } from "../rows";
+import { PastList, UpcomingList, type PastItem } from "../EventLists";
+import type { Answer } from "@/lib/meetings";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Events · My Account", robots: { index: false } };
 
-/** My Account › Events: what's coming up (club meetings and read-a-thons), then Past events with your reviews. */
+/**
+ * My Account › Events: Coming up (club meetings and read-a-thons, soonest first, six at a time), then every
+ * Past event, latest first, with search and filters. Past events use the same row as upcoming ones; your
+ * reviews live on the Book Club tab, the meeting page and the book's page (Jordan, 11 Dec).
+ */
 export default async function EventsTab() {
   const { me, clubs } = await requireAccount("/me/events");
   const [marathons, replies] = await Promise.all([marathonsOrganizedBy(me.id), replyCountsFor(me.id)]);
@@ -29,8 +31,8 @@ export default async function EventsTab() {
   const nexts = await Promise.all(
     clubs.map(async (club) => {
       const c = await getChapter(club.slug);
-      const m = c?.meetings.find((x) => x.date >= today) ?? null;
-      return { club, c, m };
+      const ms = (c?.meetings ?? []).filter((x) => x.date >= today);
+      return { club, c, ms };
     }),
   );
   // Clubs open to every account (OPEN_CLUBS): their next meeting shows here as an invitation,
@@ -52,16 +54,24 @@ export default async function EventsTab() {
       return book ? marathonCover(book).catch(() => null) : Promise.resolve(null);
     }),
   );
-  const ids = [...nexts, ...invites].flatMap((x) => (x.m ? [x.m.id] : []));
-  const [details, answers, history] = await Promise.all([detailsFor(ids), myRsvps(me.id, ids), historyOf(me.id)]);
-  const read = nexts
-    .flatMap(({ club, c }) => (c?.meetings ?? []).filter((m) => m.date <= today && history[m.id]).map((m) => ({ club, m, h: history[m.id] })))
+  // Every past meeting of your clubs (not books pasted in from a club's old list), latest first.
+  const pastMeetings = nexts
+    .flatMap(({ club, c }) => (c?.meetings ?? []).filter((m) => m.date < today && !m.imported).map((m) => ({ club, c, m })))
     .sort((a, b) => b.m.date.localeCompare(a.m.date));
-  const cameCount = read.filter((x) => x.h.attended).length;
-  const finishedCount = read.filter((x) => x.h.finished).length;
-  const upcoming = [...nexts.filter((x) => x.m).map((x) => ({ ...x, invited: false })), ...invites]
-    .filter((x) => !(x.invited && answers[x.m!.id] === "no"))
-    .sort((a, b) => a.m!.date.localeCompare(b.m!.date));
+  const comingMeetings = nexts.flatMap(({ club, c, ms }) => ms.map((m) => ({ club, c, m, invited: false })));
+  const ids = [...comingMeetings, ...invites].map((x) => x.m.id);
+  const pastIds = pastMeetings.map((x) => x.m.id);
+  const [details, answers, pastAnswers, history] = await Promise.all([
+    detailsFor(ids),
+    myRsvps(me.id, ids),
+    myRsvps(me.id, pastIds),
+    historyOf(me.id),
+  ]);
+  const cameCount = pastMeetings.filter((x) => history[x.m.id]?.attended).length;
+  const finishedCount = pastMeetings.filter((x) => history[x.m.id]?.finished).length;
+  const upcoming = [...comingMeetings, ...invites]
+    .filter((x) => !(x.invited && answers[x.m.id] === "no"))
+    .sort((a, b) => a.m.date.localeCompare(b.m.date));
 
   const roles = new Map(clubs.map((c) => [c.slug, c.role]));
   // A meeting you organize shows its RSVPs and what it still needs, from that club's dashboard.
@@ -83,18 +93,18 @@ export default async function EventsTab() {
     const organizer = roles.get(club.slug) === "organizer";
     const dn = organizer ? dashOf.get(club.slug) : null;
     return {
-      key: `m-${m!.id}`,
-      when: m!.date,
+      key: `m-${m.id}`,
+      when: m.date,
       row: (
         <MeetingRow
           club={club}
           c={c ?? null}
-          m={m!}
-          d={invited ? undefined : details[m!.id]}
-          answer={answers[m!.id]}
+          m={m}
+          d={invited ? undefined : details[m.id]}
+          answer={answers[m.id]}
           invited={invited}
           organizer={organizer}
-          next={dn && dn.number === m!.number ? dn : null}
+          next={dn && dn.number === m.number ? dn : null}
           dashboard={`/me/dashboard?club=${encodeURIComponent(club.slug)}`}
         />
       ),
@@ -106,8 +116,10 @@ export default async function EventsTab() {
     const past = Boolean(last && last < today);
     return {
       key: `r-${m.slug}`,
-      when: first ?? "9999",
+      when: (past ? last : first) ?? "9999",
       past,
+      text: [m.title, eventMarathon(m)?.tradition, m.group, m.town].filter(Boolean).join(" "),
+      club: m.group ?? "",
       row: (
         <EventRow
           href={`/read-a-thons/e/${m.slug}`}
@@ -137,7 +149,43 @@ export default async function EventsTab() {
     };
   });
   const coming = [...meetingRows, ...marathonRows.filter((r) => !r.past)].sort((a, b) => a.when.localeCompare(b.when));
-  const pastMarathons = marathonRows.filter((r) => r.past).sort((a, b) => b.when.localeCompare(a.when));
+
+  // Past events: club meetings and read-a-thons you ran, latest first, in the same row as Coming up.
+  const pastMeetingItems: (PastItem & { when: string })[] = pastMeetings.map(({ club, c, m }) => {
+    const h = history[m.id];
+    const organizer = roles.get(club.slug) === "organizer";
+    return {
+      key: `m-${m.id}`,
+      when: m.date,
+      text: [m.book_title, m.book_author, club.name, c?.place, c?.town].filter(Boolean).join(" "),
+      club: club.name,
+      kind: "meeting",
+      year: m.date.slice(0, 4),
+      row: (
+        <MeetingRow
+          club={club}
+          c={c ?? null}
+          m={m}
+          status={pastStatus(h?.attended ?? false, pastAnswers[m.id])}
+          more={
+            !h?.attended && organizer ? (
+              <p className="relative z-10 text-sm text-fg-muted">
+                Were you there? <Link href={`/c/${club.slug}/m/${m.number}#came`} className="link">Mark who came</Link>
+              </p>
+            ) : undefined
+          }
+        />
+      ),
+    };
+  });
+  const past: PastItem[] = [
+    ...pastMeetingItems,
+    ...marathonRows
+      .filter((r) => r.past)
+      .map((r) => ({ key: r.key, when: r.when, row: r.row, text: r.text, club: r.club, kind: "readathon" as const, year: r.when.slice(0, 4) })),
+  ]
+    .sort((a, b) => b.when.localeCompare(a.when))
+    .map(({ key, row, text, club, kind, year }) => ({ key, row, text, club, kind, year }));
 
   return (
     <div className="page py-8">
@@ -150,11 +198,7 @@ export default async function EventsTab() {
       <section className="mt-6" aria-labelledby="coming-up">
         <h2 id="coming-up" className="text-heading">Coming up</h2>
         {coming.length > 0 ? (
-          <ul className="mt-3 space-y-3">
-            {coming.map((x) => (
-              <li key={x.key}>{x.row}</li>
-            ))}
-          </ul>
+          <UpcomingList items={coming.map(({ key, row }) => ({ key, row }))} />
         ) : (
           <p className="card mt-3 p-5 text-fg-muted">
             Nothing on the calendar yet. When your club sets its next meeting, it shows up here.
@@ -162,59 +206,27 @@ export default async function EventsTab() {
         )}
       </section>
 
-      {/* Past events, with what you thought of each book, at the bottom (Jordan, 11 Dec). */}
-      {(read.length > 0 || pastMarathons.length > 0) && (
+      {past.length > 0 && (
         <section className="mt-12" aria-labelledby="past-events">
           <h2 id="past-events" className="text-heading">Past events</h2>
-          {read.length > 0 && (
-            <>
-              <p className="mt-1 text-fg-muted">
-                {cameCount} {cameCount === 1 ? "meeting" : "meetings"} attended · {finishedCount} {finishedCount === 1 ? "book" : "books"} finished
-              </p>
-              <ul className="mt-4 divide-y divide-line">
-                {read.map(({ club, m, h }) => (
-                  <li key={m.id} className="py-3">
-                    <Link href={`/c/${club.slug}/m/${m.number}`} className="flex items-center gap-4 no-underline">
-                      <Cover src={m.book_cover_url} title={m.book_title ?? "Untitled"} author={m.book_author} className="w-10 shrink-0" />
-                      <span className="min-w-0 flex-1">
-                        <span className="serif block text-lg leading-tight text-fg">{m.book_title ?? `No. ${m.number}`}</span>
-                        <span className="block text-sm text-fg-muted">
-                          {club.name}
-                          {meetingDateLabel(m, { weekday: false }) ? ` · ${meetingDateLabel(m, { weekday: false })}` : ""}
-                          {h.attended ? " · came" : ""}
-                        </span>
-                      </span>
-                      {h.stars ? <Stars value={h.stars} size={14} /> : h.finished === false ? <span className="text-xs text-fg-muted">Didn&rsquo;t finish</span> : null}
-                    </Link>
-                    {!h.attended && roles.get(club.slug) === "organizer" && (
-                      <p className="mt-1 pl-14 text-sm text-fg-muted">
-                        Were you there?{" "}
-                        <Link href={`/c/${club.slug}/m/${m.number}#came`} className="link">Mark who came</Link> and it counts as a meeting attended.
-                      </p>
-                    )}
-                    {(h.review || h.stars) && m.book_title && (
-                      <div className="mt-2 space-y-1 pl-14">
-                        {h.review && <p className="max-w-reading text-fg">&ldquo;{h.review}&rdquo;</p>}
-                        <ShareReview links={storeLinksForTitle(m.book_title, m.book_author)} review={h.review} stars={h.stars} />
-                      </div>
-                    )}
-                  </li>
-                ))}
-              </ul>
-            </>
+          {pastMeetings.length > 0 && (
+            <p className="mt-1 text-fg-muted">
+              {cameCount} {cameCount === 1 ? "meeting" : "meetings"} attended · {finishedCount} {finishedCount === 1 ? "book" : "books"} finished ·{" "}
+              <Link href="/me/clubs" className="link">Your reviews</Link>
+            </p>
           )}
-          {pastMarathons.length > 0 && (
-            <>
-              <h3 className={`text-subheading ${read.length ? "mt-8" : "mt-3"}`}>Read-a-thons you ran</h3>
-              <ul className="mt-3 space-y-3">
-                {pastMarathons.map((x) => (
-                  <li key={x.key}>{x.row}</li>
-                ))}
-              </ul>
-            </>
-          )}
+          <PastList items={past} />
         </section>
       )}
     </div>
   );
+}
+
+/** A past meeting's status line: whether you came, or failing that what you said you'd do. */
+function pastStatus(attended: boolean, answer: Answer | undefined) {
+  if (attended) return "You came";
+  if (answer === "yes") return "You said you'd come";
+  if (answer === "maybe") return "You said maybe";
+  if (answer === "no") return "You couldn't make it";
+  return "You didn't reply";
 }
