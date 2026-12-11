@@ -1,0 +1,74 @@
+{
+ "slug": "marisol-mcdonald-doesnt-match",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Monica Brown's bilingual picture book, illustrated by Sara Palacios, follows Marisol McDonald, a Peruvian-Scottish-American girl with brown skin and red hair who loves mismatched clothes and peanut butter and jelly burritos. When other kids tell her she doesn't match, she tries to, and feels miserable.",
+ "whyNow": "It is a joyful book about being proud of who you are.",
+ "setting": {
+  "place": "An American neighborhood and school",
+  "time": "Published 2011"
+ },
+ "themes": [
+  "Identity",
+  "Being yourself",
+  "Heritage",
+  "Creativity"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read it in English and Spanish.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What mismatched outfit would you wear?",
+    "Why did Marisol try to match?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How is Marisol different?",
+    "Why does she feel bad matching?",
+    "Who helps her?",
+    "What does she decide?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids be themselves?",
+    "What mixes are in your family?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Wear something mismatched for a day."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Marisol McDonald Doesn’t Match (editions)",
+   "url": "https://openlibrary.org/works/OL15941521W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

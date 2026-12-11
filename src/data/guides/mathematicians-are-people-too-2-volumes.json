@@ -1,0 +1,80 @@
+{
+ "slug": "mathematicians-are-people-too-2-volumes",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Luetta and Wilbert Reimer tell short, lively stories from the lives of great mathematicians, such as Archimedes, Pythagoras, Galileo, Pascal, Newton, Sophie Germain and Gauss, showing the people behind the discoveries and the problems they loved.",
+ "whyNow": "It is a friendly way to bring math history to life for kids.",
+ "setting": {
+  "place": "From ancient Greece to modern Europe",
+  "time": "Published 1990 and 1995"
+ },
+ "themes": [
+  "Mathematics",
+  "Curiosity",
+  "Persistence",
+  "History"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 8",
+  "short": "8 and up",
+  "mode": "Read one story before a math lesson.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which mathematician did you like most?",
+    "Which discovery amazed you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Archimedes have his 'Eureka' moment?",
+    "What obstacles did Sophie Germain face?",
+    "How did young Gauss add the numbers to 100?",
+    "What do mathematicians have in common?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What math do you use every day?",
+    "How do you help kids who think they're 'bad at math'?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Try Gauss's trick for adding 1 to 100."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Mathematicians Are People, Too (2 Volumes) (editions)",
+   "url": "https://openlibrary.org/works/OL3854888W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Mathematicians are people, too :  stories from the lives of great mathematicians /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000032800135",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

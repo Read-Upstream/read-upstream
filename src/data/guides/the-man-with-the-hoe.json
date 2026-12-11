@@ -1,0 +1,85 @@
+{
+ "slug": "the-man-with-the-hoe",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Edwin Markham's poem, inspired by Jean-François Millet's painting of a bent farm laborer, protests the crushing of working people. 'Bowed by the weight of centuries he leans / Upon his hoe and gazes on the ground.' It asks the rulers of the world what they will answer for him.",
+ "whyNow": "It was one of the most famous American poems of its day. A family can read it with the painting.",
+ "setting": {
+  "place": "Inspired by a French painting",
+  "time": "Published 1899"
+ },
+ "themes": [
+  "Work",
+  "Dignity",
+  "Injustice",
+  "Poetry"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Look at Millet's painting while reading.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did the painting show you?",
+    "What is Markham angry about?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who has bowed the man down?",
+    "What questions does the poem ask?",
+    "Is it a protest or a prayer?",
+    "How does it compare with the painting?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What hard work did your ancestors do?",
+    "How do you teach kids to respect workers?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare the poem and the painting side by side."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Man with the Hoe (editions)",
+   "url": "https://openlibrary.org/works/OL1522092W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Man with the Hoe (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7749999",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The man with the hoe, and other poems, ebook #67012",
+   "url": "https://www.gutenberg.org/ebooks/67012",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

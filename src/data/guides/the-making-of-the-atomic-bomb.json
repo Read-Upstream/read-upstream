@@ -1,0 +1,88 @@
+{
+ "slug": "the-making-of-the-atomic-bomb",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Richard Rhodes tells the history of the atomic bomb, from the discoveries of physics in the early 1900s through the Manhattan Project at Los Alamos to the bombings of Hiroshima and Nagasaki in 1945. He brings alive the scientists, including Szilard, Bohr, Fermi and Oppenheimer.",
+ "whyNow": "It is the classic history of the bomb. A club can talk about science, war and responsibility.",
+ "setting": {
+  "place": "Europe, Los Alamos and Japan",
+  "time": "1900 to 1945; published 1986"
+ },
+ "themes": [
+  "Science",
+  "War",
+  "Responsibility",
+  "Power"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with a teen interested in science or history.",
+  "notes": [
+   "Descriptions of the bombings and their victims."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which scientist interested you most?",
+    "Was dropping the bomb right?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did physics lead to the bomb?",
+    "Why did Szilard push for it, then oppose its use?",
+    "What happened at Los Alamos?",
+    "What did Hiroshima mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What responsibility do scientists have?",
+    "How do you talk with kids about nuclear weapons?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Watch a documentary about the Trinity test."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Making of the Atomic Bomb (editions)",
+   "url": "https://openlibrary.org/works/OL2617750W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Making of the Atomic Bomb (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7749726",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The making of the atomic bomb /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015000001181",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for General Nonfiction, 1988"
+ ]
+}

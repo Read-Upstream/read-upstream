@@ -1,0 +1,88 @@
+{
+ "slug": "may-i-bring-a-friend",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Beatrice Schenk de Regniers's rhyming picture book, illustrated by Beni Montresor, follows a boy invited to tea by the King and Queen. Each day he asks, 'May I bring a friend?' and brings a giraffe, a hippo, monkeys, an elephant, a lion and a seal. The royal couple welcome them all, and then visit the friends at the zoo.",
+ "whyNow": "It is a gracious, funny book about hospitality and friendship.",
+ "setting": {
+  "place": "A royal palace and the zoo",
+  "time": "Published 1964"
+ },
+ "themes": [
+  "Hospitality",
+  "Friendship",
+  "Manners",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read the rhymes aloud and guess who comes next.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which friend was the funniest guest?",
+    "Who would you bring?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do the King and Queen always say yes?",
+    "Which day is the messiest?",
+    "Where do they go at the end?",
+    "What makes a good host?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your family welcome guests?",
+    "How do you teach kids manners?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Host a tea party for stuffed animals."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "May I Bring a Friend? (editions)",
+   "url": "https://openlibrary.org/works/OL15831983W",
+   "by": "Open Library"
+  },
+  {
+   "label": "May I Bring a Friend? (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6796519",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "May I bring a friend? /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005516789",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1965"
+ ]
+}
