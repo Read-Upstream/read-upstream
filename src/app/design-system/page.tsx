@@ -17,6 +17,8 @@ import { IconLists, IconGoRound, IconChapter, IconRecord, IconInvite, IconRate, 
 import { CalendarIcon, ShareIcon, PinIcon, KeyIcon, FishBullet } from "@/components/ClubIcons";
 import { SITE } from "@/lib/site";
 import { PageTitle } from "@/components/PageTitle";
+import { GenreTag } from "@/components/GenreIcons";
+import { GENRES } from "@/lib/genres";
 
 /** One real book for each cover frame (ids from src/data/books.json). */
 const COVER_SHAPES: [string, number, CoverShape][] = [
@@ -775,6 +777,9 @@ export default function DesignSystem() {
               <KeyIcon />
               <FishBullet />
             </div>
+            <div className="mt-4 flex flex-wrap items-center gap-2">
+              {GENRES.map((g) => <GenreTag key={g.code} code={g.code} />)}
+            </div>
             <CurrentDivider className="mt-4" />
             <div className="mt-4 flex flex-wrap items-start gap-4">
               {COVER_SHAPES.map(([label, id, shape]) => {
@@ -793,6 +798,10 @@ export default function DesignSystem() {
             </div>
           </BothThemes>
           <ul className="mt-6 max-w-2xl list-fish space-y-1 text-sm text-fg-muted">
+            <li>
+              Every genre has its own icon. Wherever a genre is named, show it as <Code>&lt;GenreTag&gt;</Code> (icon and name, from{" "}
+              <Code>src/components/GenreIcons.tsx</Code>), or <Code>&lt;GenreIcon&gt;</Code> beside a label that already names it.
+            </li>
             <li>Book covers are the main imagery. No stock photos of people.</li>
             <li>
               <Code>&lt;Cover&gt;</Code> has three frames: <strong>portrait</strong> (2:3, most books), <strong>square</strong> (many picture
