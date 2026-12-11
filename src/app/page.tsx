@@ -46,8 +46,11 @@ import booksData from "@/data/books.json";
 /** Built ahead and served from Vercel's cache, refreshed at most once a minute, so a click lands at once. Club edits call revalidatePath("/"). */
 export const revalidate = 60;
 
-/** The layout's title and description; this adds the canonical address and the share card. */
-export const metadata = shareMeta({ path: "/" });
+/** The layout's title; what a shared homepage link says under its picture (Jordan, 11 Dec: about starting and running a club). */
+export const metadata = shareMeta({
+  path: "/",
+  description: "Start a book club and run it in minutes: a page for your club, trusted book lists, RSVPs, reminders and a record of every book you read. Free forever.",
+});
 
 type B = { id: number; t: string; a: string; c?: number; isbn?: string; l: string[]; k?: boolean; topic?: string };
 type L = { id: string; name: string; by: string; audience: string; url?: string | null };

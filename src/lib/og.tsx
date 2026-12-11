@@ -98,7 +98,7 @@ function CurrentSvg() {
 
 export type OgCard = {
   /** Small salmon line above the title: "Book club", "Read-a-thon", "For book clubs". */
-  eyebrow: string;
+  eyebrow?: string | null;
   title: string;
   /** A line under the title: the author, the city, what the page is for. */
   subtitle?: string | null;
@@ -111,7 +111,7 @@ export type OgCard = {
 function titleSize(t: string, wide: boolean) {
   const n = t.length;
   if (wide) return n > 70 ? 56 : n > 45 ? 66 : n > 28 ? 78 : 92;
-  return n > 60 ? 48 : n > 40 ? 56 : n > 24 ? 64 : 76;
+  return n > 60 ? 48 : n > 45 ? 56 : n > 24 ? 66 : 76;
 }
 
 function clip(s: string, n: number) {
@@ -143,18 +143,20 @@ export async function ogImage(card: OgCard) {
             flexDirection: "column",
             justifyContent: "space-between",
             padding: "64px 72px 56px",
-            width: wide ? 1200 : 760,
+            width: wide ? 1200 : covers.length > 1 ? 700 : 760,
             height: 630,
           }}
         >
           <div style={{ display: "flex", flexDirection: "column" }}>
-            <div style={{ display: "flex", fontSize: 26, fontWeight: 600, letterSpacing: 3, textTransform: "uppercase", color: BRAND.salmon }}>
-              {clip(card.eyebrow, 48)}
-            </div>
+            {card.eyebrow ? (
+              <div style={{ display: "flex", fontSize: 26, fontWeight: 600, letterSpacing: 3, textTransform: "uppercase", color: BRAND.salmon }}>
+                {clip(card.eyebrow, 48)}
+              </div>
+            ) : null}
             <div
               style={{
                 display: "flex",
-                marginTop: 22,
+                marginTop: card.eyebrow ? 22 : 0,
                 fontFamily: "Newsreader",
                 fontWeight: 500,
                 fontSize: titleSize(title, wide),
@@ -193,10 +195,10 @@ export async function ogImage(card: OgCard) {
         {covers.length > 1
           ? covers.map((src, i) => {
               const n = covers.length;
-              const w = 250;
-              const h = 375;
-              const x = 1200 - 80 - w - (n - 1 - i) * 120;
-              const y = 120 - i * 18 + (n === 2 ? 20 : 0);
+              const w = 236;
+              const h = 354;
+              const x = 1200 - 64 - w - (n - 1 - i) * 92;
+              const y = 130 - i * 22 + (n === 2 ? 20 : 0);
               return (
                 <div key={i} style={{ display: "flex", position: "absolute", left: x, top: y, width: w, height: h }}>
                   <img
