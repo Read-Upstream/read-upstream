@@ -1,0 +1,80 @@
+{
+ "slug": "florence-nightingale",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Cecil Woodham-Smith's biography tells the life of Florence Nightingale, who defied her wealthy family to become a nurse, transformed the filthy British army hospital at Scutari during the Crimean War and spent the rest of her long life reforming hospitals and public health with statistics and fierce will.",
+ "whyNow": "It is a classic biography of a determined reformer.",
+ "setting": {
+  "place": "England and Scutari, Turkey",
+  "time": "1820 to 1910; published 1950"
+ },
+ "themes": [
+  "Courage",
+  "Reform",
+  "Service",
+  "Science"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read it with a teen.",
+  "notes": [
+   "War wounds, disease and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Florence give up?",
+    "Was she a saint or a tyrant?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did her family resist?",
+    "What did she find at Scutari?",
+    "How did she use statistics?",
+    "What did she change afterward?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you give up for your calling?",
+    "Who are the nurses in your family's life?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look at Nightingale's 'rose diagram.'"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Florence Nightingale (editions)",
+   "url": "https://openlibrary.org/works/OL273138W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Florence Nightingale, 1820-1910 /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002332784",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "flora-ulysses",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Kate DiCamillo's illustrated novel follows Flora Belle Buckman, a cynical ten-year-old comic book fan, who rescues a squirrel sucked up by a vacuum cleaner. The squirrel, whom she names Ulysses, wakes with superpowers: he can fly and type poetry. Flora must protect him from her mother.",
+ "whyNow": "It is a funny, warm Newbery winner about hope and family.",
+ "setting": {
+  "place": "A suburb",
+  "time": "Published 2013"
+ },
+ "themes": [
+  "Hope",
+  "Family",
+  "Friendship",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Alone from 8",
+  "short": "8 and up",
+  "mode": "Read it aloud together.",
+  "notes": [
+   "Parents' divorce and a threat to the squirrel."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which of Ulysses's poems did you like?",
+    "Why is Flora so cynical?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Ulysses get his powers?",
+    "Why does Flora's mother dislike him?",
+    "Who is William Spiver?",
+    "What does Flora learn about her mother?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do kids cope with divorce?",
+    "What gives you hope?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a poem as Ulysses."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Flora & Ulysses (editions)",
+   "url": "https://openlibrary.org/works/OL16811465W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Flora & Ulysses (facts)",
+   "url": "https://www.wikidata.org/wiki/Q17046136",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 2014"
+ ]
+}

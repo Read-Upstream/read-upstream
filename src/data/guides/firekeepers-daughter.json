@@ -1,0 +1,83 @@
+{
+ "slug": "firekeepers-daughter",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Angeline Boulley's thriller follows Daunis Fontaine, an eighteen-year-old biracial Ojibwe hockey player in Michigan's Upper Peninsula. After she witnesses a murder, she reluctantly joins an FBI investigation into a deadly new drug spreading through her community, going undercover while protecting her family and her people.",
+ "whyNow": "It is an award-winning thriller about identity, community and justice.",
+ "setting": {
+  "place": "Sault Ste. Marie, Michigan, and Sugar Island",
+  "time": "Published 2021"
+ },
+ "themes": [
+  "Identity",
+  "Community",
+  "Justice",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read it with your teen.",
+  "notes": [
+   "Drug use, murder, sexual assault and violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who could Daunis trust?",
+    "Was the FBI good for her community?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Daunis join the investigation?",
+    "What does her Ojibwe heritage mean to her?",
+    "Who is Jamie really?",
+    "What does the ending reveal?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do communities protect their own?",
+    "What does your heritage mean to you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn some Ojibwe words from the book."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Firekeeper’s Daughter (editions)",
+   "url": "https://openlibrary.org/works/OL20805905W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Firekeeper’s Daughter (facts)",
+   "url": "https://www.wikidata.org/wiki/Q110264260",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Michael L. Printz Award, 2022",
+  "William C. Morris Award, 2022"
+ ]
+}

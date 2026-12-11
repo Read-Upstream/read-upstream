@@ -1,0 +1,85 @@
+{
+ "slug": "the-forge-and-the-crucible",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mircea Eliade, a historian of religion, explores the myths and rituals of early metalworkers and alchemists. He argues that ancient smiths and alchemists saw their work as sacred, speeding up nature's own processes, and that this outlook shaped later ideas of science and time.",
+ "whyNow": "It is a fascinating study of myth, metallurgy and alchemy.",
+ "setting": {
+  "place": "Ancient cultures",
+  "time": "Published 1956"
+ },
+ "themes": [
+  "Myth",
+  "Alchemy",
+  "Work",
+  "The sacred"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did smiths mean to early peoples?",
+    "Is science a kind of alchemy?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why were smiths feared and honored?",
+    "What did alchemists want?",
+    "How do myths of Earth as mother appear?",
+    "How does Eliade connect alchemy and modernity?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What work feels sacred to you?",
+    "How do you teach kids about old beliefs?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit a blacksmith or forge demonstration."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Forge and the Crucible (editions)",
+   "url": "https://openlibrary.org/works/OL748567W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Forge and the Crucible (facts)",
+   "url": "https://www.wikidata.org/wiki/Q24962848",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The forge and the crucible.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106014703299",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

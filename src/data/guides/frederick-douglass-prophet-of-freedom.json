@@ -1,0 +1,82 @@
+{
+ "slug": "frederick-douglass-prophet-of-freedom",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "David W. Blight's biography tells the life of Frederick Douglass, from his birth into slavery in Maryland and his escape in 1838 to his work as an abolitionist orator, writer and editor, his complicated relationships with Lincoln and his family, and his long public life after the Civil War.",
+ "whyNow": "It is a Pulitzer-winning, definitive life of Douglass.",
+ "setting": {
+  "place": "Maryland, Massachusetts, Rochester and Washington",
+  "time": "1818 to 1895; published 2018"
+ },
+ "themes": [
+  "Freedom",
+  "Slavery",
+  "Language",
+  "Leadership"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with older teens.",
+  "notes": [
+   "Slavery's violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about Douglass?",
+    "How did words free him?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Douglass learn to read?",
+    "Why did he break with Garrison?",
+    "How did he see Lincoln?",
+    "What did he fight for after the war?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does freedom mean to you?",
+    "Which speech of his would you read aloud?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read 'What to the Slave Is the Fourth of July?'"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Frederick Douglass: Prophet of Freedom (editions)",
+   "url": "https://openlibrary.org/works/OL18143931W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Frederick Douglass: Prophet of Freedom (facts)",
+   "url": "https://www.wikidata.org/wiki/Q84458794",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for History, 2019"
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "the-first-circle",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Aleksandr Solzhenitsyn's novel is set over a few days in 1949 at a sharashka, a special prison near Moscow where scientists and engineers work on secret projects for Stalin's police. The prisoners, better fed than in the camps, debate freedom and conscience, and each must decide whether to collaborate.",
+ "whyNow": "It is a great novel about conscience under tyranny.",
+ "setting": {
+  "place": "A special prison near Moscow",
+  "time": "1949; published 1968"
+ },
+ "themes": [
+  "Conscience",
+  "Freedom",
+  "Tyranny",
+  "Truth"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Imprisonment and political terror."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who kept his conscience?",
+    "What is the first circle?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is the sharashka the 'first circle'?",
+    "What does Nerzhin choose?",
+    "What is Innokenty's crime?",
+    "How is Stalin portrayed?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you chosen conscience over comfort?",
+    "How do you teach kids about tyranny?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Dante's description of the first circle of Hell."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The First Circle (editions)",
+   "url": "https://openlibrary.org/works/OL35435695W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The First Circle (facts)",
+   "url": "https://www.wikidata.org/wiki/Q599585",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The first circle",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002327834",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
