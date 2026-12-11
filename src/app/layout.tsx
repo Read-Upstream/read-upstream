@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter, Newsreader } from "next/font/google";
 import "./globals.css";
 import { Header, Footer } from "@/components/Chrome";
+import { ScrollToTop } from "@/components/ScrollToTop";
 import { SessionBanner } from "@/components/SessionBanner";
 import { Feedback } from "@/components/Feedback";
 import { SITE } from "@/lib/site";
@@ -46,6 +47,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main id="main" className="flex-1">{children}</main>
         <Footer />
         <Feedback />
+        <ScrollToTop />
       </body>
     </html>
   );
