@@ -1595,6 +1595,28 @@
    "uc1.b000545245"
   ]
  },
+ "essays-of-michel-de-montaigne": {
+  "htid": "chi.37904775",
+  "how": "title",
+  "matched": "The essays of Michel de Montaigne, translated by Charles Cotton. Edited, with some account of the life of the author, an",
+  "year": 1892,
+  "alternates": [
+   "hvd.hwnnqh",
+   "hvd.hwnnps",
+   "uva.x000026438"
+  ]
+ },
+ "essays-of-ralph-waldo-emerson": {
+  "htid": "uva.x000305203",
+  "how": "title",
+  "matched": "Essays of Ralph Waldo Emerson,",
+  "year": 1941,
+  "alternates": [
+   "ufl.31262001308013",
+   "pst.000028897354",
+   "inu.30000117261390"
+  ]
+ },
  "etiquette": {
   "gutenberg": 14314,
   "how": "title",
@@ -4746,6 +4768,11 @@
   "gutenberg": 19322,
   "how": "title",
   "matched": "The Antichrist"
+ },
+ "the-arabian-nights": {
+  "gutenberg": 44105,
+  "how": "title",
+  "matched": "The Arabian Nights, Volume 3 (of 4)"
  },
  "the-arrival": {
   "htid": "ucbk.ark:/28722/h2pk07834",
