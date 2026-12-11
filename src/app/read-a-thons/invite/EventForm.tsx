@@ -261,7 +261,11 @@ export function EventForm({
         <Field id="f-town" label="City" hint="City and state. Puts your dot on the map in the right town." err={e("town")}>
           <input id="f-town" name="town" className="field" defaultValue={d?.town} autoComplete="address-level2" maxLength={80} required />
         </Field>
-        <Field id="f-address" label="Street address (optional)" hint="Kept private until you set the final date. Then it shows on the invite.">
+        <Field id="f-address" label="Street address (optional)" hint={
+            dateMode === "propose"
+              ? "Shows on the invite once you pick the date. Until then the invite says only the city, so a home address isn't passed around for a day that may not happen."
+              : "Shows on the invite."
+          }>
           <input id="f-address" name="address" className="field" defaultValue={filled?.priv.address} autoComplete="street-address" />
         </Field>
         <fieldset>
