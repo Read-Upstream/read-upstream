@@ -26,23 +26,16 @@ export function Footer() {
         <Mark size={48} onInk />
         <div className="space-y-2 text-sm leading-relaxed">
           <p className="serif text-lg text-on-band">Read Upstream</p>
-          <p>{SITE.mission}</p>
           <p>
-            A free program of the {SITE.foundation}. Supported by{" "}
-            <a href={SITE.supporters[0].url} className="text-on-band underline">{SITE.supporters[0].name}</a>.
+            Read Upstream is{" "}
+            <a href={SITE.repo} className="text-on-band underline">open source</a>: anyone can read its code and use its
+            book data, and{" "}
+            <Link href="/developers" className="text-on-band underline">developers can build on it</Link>. See{" "}
+            <Link href="/clubs" className="text-on-band underline">the book club network</Link>.
           </p>
           <p>
-            No ads, no affiliate links.{" "}
-            <a href={SITE.repo} className="text-on-band underline">Open source</a>: code under Apache-2.0, content under CC BY 4.0.
-          </p>
-          <p className="flex flex-wrap gap-x-4 gap-y-1">
-            <Link href="/start" className="text-on-band underline">Start a book club</Link>
-            <Link href="/bring" className="text-on-band underline">Bring your club</Link>
-            <Link href="/clubs" className="text-on-band underline">Book clubs</Link>
-            <Link href="/books" className="text-on-band underline">Books</Link>
-            <Link href="/lists" className="text-on-band underline">Book lists</Link>
-            <Link href="/read-a-thons" className="text-on-band underline">Read-a-thons</Link>
-            <Link href="/developers" className="text-on-band underline">Developers</Link>
+            A free program of the {SITE.foundation}, supported by{" "}
+            <a href={SITE.supporters[0].url} className="text-on-band underline">{SITE.supporters[0].name}</a>. No ads.{" "}
             <Link href="/privacy" className="text-on-band underline">Privacy</Link>
           </p>
         </div>
