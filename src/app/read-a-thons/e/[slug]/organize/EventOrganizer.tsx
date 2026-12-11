@@ -11,7 +11,7 @@ import { deleteMarathonEvent, deleteReply, getOrganizerEvent, setFinalDate } fro
 import { EventForm, VISIBILITY } from "@/app/read-a-thons/invite/EventForm";
 import { Fact, SavedFacts } from "@/components/Saved";
 import type { OrganizerEvent } from "@/lib/marathon-events";
-import { HELPS, chaperonesStillNeeded, dateLabel, type Response } from "@/lib/marathon-event-types";
+import { HELPS, chaperonesStillNeeded, dateLabel, eventTitle, type Response } from "@/lib/marathon-event-types";
 import { QR_COLORS } from "@/design/brand";
 
 function going(r: Response, date: string | null) {
@@ -56,7 +56,7 @@ export function EventOrganizer({
   const orgUrl = `${origin}/read-a-thons/e/${slug}/organize?k=${encodeURIComponent(orgKey)}`;
   // No date picked yet: ask families outright to choose the date that works best (Jordan, 10 Dec). A date picked but
   // only its month shown: say the day isn't set yet. A set day: say it.
-  const message = `You're invited: ${bookTitle}, read aloud, cover to cover, with ${d.group}. ${
+  const message = `You're invited: ${eventTitle(bookTitle)}, with ${d.group}. ${
     !ev.finalDate
       ? `Please choose the date that works best for your family here`
       : d.monthOnly
@@ -104,7 +104,7 @@ export function EventOrganizer({
   if (editing)
     return (
       <div className="page py-10">
-        <Breadcrumbs items={[eventsRoot, { label: `${d.group}: ${bookTitle}`, href: `/read-a-thons/e/${slug}` }, { label: "Edit the invite" }]} />
+        <Breadcrumbs items={[eventsRoot, { label: eventTitle(bookTitle), href: `/read-a-thons/e/${slug}` }, { label: "Edit the invite" }]} />
         <button type="button" className="link mt-3 text-sm" onClick={() => setEditing(false)}>Back to organizer tools</button>
         <h1 className="mt-3 text-title">Edit the invite</h1>
         <div className="mt-6">
@@ -123,9 +123,9 @@ export function EventOrganizer({
 
   return (
     <div className="@container page py-10">
-      <Breadcrumbs items={[eventsRoot, { label: `${d.group}: ${bookTitle}`, href: `/read-a-thons/e/${slug}` }, { label: "Organizer tools" }]} className="mb-6" />
+      <Breadcrumbs items={[eventsRoot, { label: eventTitle(bookTitle), href: `/read-a-thons/e/${slug}` }, { label: "Organizer tools" }]} className="mb-6" />
       <p className="eyebrow">Read-a-thon organizer · private</p>
-      <h1 className="mt-2 text-title">{d.group}: {bookTitle}</h1>
+      <h1 className="mt-2 text-title">{eventTitle(bookTitle)}</h1>
       <div className="mt-4 flex flex-wrap gap-3">
         <button type="button" className="btn-secondary" onClick={() => setEditing(true)}>Edit the invite</button>
         <Link href={`/read-a-thons/e/${slug}`} className="btn-quiet">See the invite as families will</Link>
@@ -158,7 +158,7 @@ export function EventOrganizer({
             <CopyShare url={orgUrl} copyLabel="Copy organizer link" shareLabel="Save it" title="My read-a-thon organizer link" />
             <a
               className="btn-secondary"
-              href={`mailto:${encodeURIComponent(ev.priv.email)}?subject=${encodeURIComponent(`Organizer link: ${d.group} ${bookTitle} read-a-thon`)}&body=${encodeURIComponent(orgUrl)}`}
+              href={`mailto:${encodeURIComponent(ev.priv.email)}?subject=${encodeURIComponent(`Organizer link: ${eventTitle(bookTitle)} (${d.group})`)}&body=${encodeURIComponent(orgUrl)}`}
             >
               Email it to myself
             </a>
@@ -173,7 +173,7 @@ export function EventOrganizer({
           <p className="mt-3 break-all font-semibold">
             <Link href={`/read-a-thons/e/${slug}`} className="underline">{inviteUrl}</Link>
           </p>
-          <CopyShare url={inviteUrl} text={message} title={`${bookTitle} read-a-thon`} className="mt-3" />
+          <CopyShare url={inviteUrl} text={message} title={eventTitle(bookTitle)} className="mt-3" />
           <p className="label mt-5">A message you can paste</p>
           <p className="inset text-sm">{message}</p>
           <div className="mt-4 flex flex-wrap gap-4 text-sm font-semibold">

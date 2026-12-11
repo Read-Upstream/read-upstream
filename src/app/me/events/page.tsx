@@ -14,7 +14,7 @@ import { Stars } from "@/components/Stars";
 import { addDays, todayISO } from "@/lib/dates";
 import { Cover } from "@/components/Cover";
 import { marathonCover, marathonsOrganizedBy, replyCountsFor } from "@/lib/marathon-events";
-import { dateLabel } from "@/lib/marathon-event-types";
+import { dateLabel, eventTitle } from "@/lib/marathon-event-types";
 import { requireAccount } from "../account";
 import { MeetingRow } from "../rows";
 
@@ -119,7 +119,7 @@ export default async function EventsTab() {
                 ? `Choosing between ${m.dates.length} ${m.dates.length === 1 ? "date" : "dates"}`
                 : "No date yet"
           }`}
-          title={m.title}
+          title={eventTitle(m.title)}
           sub={[m.group, m.town].filter(Boolean).join(" · ")}
           status={past ? "You organized it" : "You're organizing"}
           manage={{ href: `/read-a-thons/e/${m.slug}/organize` }}

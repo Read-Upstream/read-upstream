@@ -34,6 +34,8 @@ export type EventDetails = {
   formsUrl: string; // organizer's own permission/medical form
   replyBy: string; // ISO date or ""
   note: string;
+  /** The help the reply form asks for, if any (Jordan, 11 Dec: off unless the organizer opts in). Chaperones have their own sign-up. */
+  askHelp?: Help[];
   /** How times show on the invite: "5:00 PM" (12h, default) or "17:00" (24h). */
   timeFormat?: TimeFormat;
   /** Old invites only (before 11 Dec 2026): show only the month. New ones set the date or propose options instead. */
@@ -76,6 +78,8 @@ export const HELPS = [
   ["setup", "Set up or clean up"],
 ] as const;
 export type Help = (typeof HELPS)[number][0];
+/** The help an organizer can choose to ask families for on the reply form. */
+export const ASKABLE_HELPS = HELPS.filter(([id]) => id !== "chaperone" && id !== "overnight");
 
 export type Response = {
   id: string;
@@ -116,4 +120,24 @@ export function dateLabel(iso: string, days: number, monthOnly = false) {
   for (let i = 1; i < days; i++) last = nextDay(last);
   const end = fmtDate(last, { weekday: "long", month: "long", day: "numeric", year: "numeric" });
   return days === 2 ? `${fmtDate(iso)} and ${end}` : `${fmtDate(iso)} to ${end}`;
+}
+
+/** What every read-a-thon is called (Jordan, 11 Dec): "The Book of Mormon Read-a-thon". */
+export function eventTitle(bookTitle: string) {
+  return `${bookTitle} Read-a-thon`;
+}
+
+/**
+ * The day names on an invite: "Day 1", "Day 2" while the date is still being picked, then the real weekdays from the
+ * set date ("Friday", "Saturday"). A one-day read-a-thon keeps "The day" until then.
+ */
+export function dayLabels(n: number, finalDate: string | null) {
+  return Array.from({ length: n }, (_, i) => {
+    if (finalDate) {
+      let x = finalDate;
+      for (let k = 0; k < i; k++) x = nextDay(x);
+      return fmtDate(x, { weekday: "long" });
+    }
+    return n === 1 ? "The day" : `Day ${i + 1}`;
+  });
 }

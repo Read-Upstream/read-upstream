@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { fmtHours, readingHours, fmtTime, parseTime, readingPlan, type Marathon } from "@/lib/marathons";
 import { PaceWarning, ReadingSchedule } from "@/components/ReadingSchedule";
-import { chaperonesStillNeeded, dateLabel, fmtDate, type PublicEvent } from "@/lib/marathon-event-types";
+import { chaperonesStillNeeded, dateLabel, dayLabels, eventTitle, fmtDate, type PublicEvent } from "@/lib/marathon-event-types";
 import { Mark } from "@/components/Mark";
 import { Cover } from "@/components/Cover";
 import { ReplyForm } from "./ReplyForm";
@@ -29,7 +29,16 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
   const chaperoneSignup = d.overnight || Boolean(d.chaperonesNeeded);
   const moreLine = stillNeeded > 0 ? `We need ${stillNeeded} more chaperone${stillNeeded === 1 ? "" : "s"}.` : null;
   // The organizer's own hours, with meals and breaks at their times of day and one pace throughout.
-  const plan = readingPlan(m, d.days);
+  // Day 1, Day 2 until the date is picked; then the real days of the week (Jordan, 11 Dec).
+  const labels = dayLabels(d.days.length, ev.finalDate);
+  const days = d.days.map((day, i) => ({ ...day, label: labels[i] ?? day.label }));
+  const plan = readingPlan(m, days);
+  const paces = plan.days.map((x) => Math.round(x.wpm));
+  // Each day fills its own hours, so the paces differ a little when whole chunks don't split evenly.
+  const paceLine =
+    new Set(paces).size <= 1
+      ? `Read at about ${paces[0]} words a minute all the way through.`
+      : `Read at about ${paces.map((p, i) => (i === 0 ? `${p} words a minute on ${labels[i]}` : `${p} on ${labels[i]}`)).join(" and ")}, so each day fills its hours.`;
   const hours = Math.round(
     d.days.reduce((a, day) => {
       let e = parseTime(day.end);
@@ -47,7 +56,7 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
           <Cover src={cover} title={m.title} author={m.shelf === "Scripture" ? null : m.tradition} className="w-20 shrink-0 shadow-md ring-1 ring-on-band/30 @xl:w-28" />
           <div className="min-w-0">
             <p className="eyebrow text-on-band/80!">You&rsquo;re invited · {d.group}</p>
-            <h1 className="mt-2 text-heading text-on-band @xl:text-headline">{m.title}, read aloud, cover to cover</h1>
+            <h1 className="mt-2 text-heading text-on-band @xl:text-headline">{eventTitle(m.title)}</h1>
             {d.audience && <p className="mt-2 text-on-band/90 @xl:text-lg">{d.audience}</p>}
           </div>
         </div>
@@ -85,7 +94,7 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
 
       <dl className="mt-8">
         <Item label="When">
-          {d.days.map((day, i) => (
+          {days.map((day, i) => (
             <span key={i} className="block">
               {two ? `${day.label}: ` : ""}
               {fmtTime(parseTime(day.start), d.timeFormat)} to {fmtTime(parseTime(day.end), d.timeFormat)}
@@ -101,9 +110,6 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
           <Item label="Chaperones">
             {d.chaperones.join("\n")}
             {moreLine && <span className="mt-1 block font-semibold">{moreLine}</span>}
-            {chaperoneSignup && (
-              <a href="#chaperone" className="btn-secondary btn-sm mt-3">Sign up to chaperone</a>
-            )}
           </Item>
         )}
         {d.food && <Item label="Food">{d.food}</Item>}
@@ -121,7 +127,7 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
         <h2 id="schedule-h" className="scroll-mt-6 text-heading">Reading schedule</h2>
         <p className="mt-1 text-fg-muted">
           {m.chunks.length} chunks, each with a time to be done by, so everyone knows what&rsquo;s being read when. Breaks show when they start and end.
-          {" "}Read at about {Math.round(plan.wpm)} words a minute all the way through.
+          {" "}{paceLine}
           {two && <> Overnight {plan.cuts.length > 1 ? "stops" : "stop"} after {plan.cuts.map((c) => m.chunks[c - 1].label).join(" and ")}.</>}
         </p>
         <div className="mt-4">
@@ -155,7 +161,7 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
         <h2 id="reply-h" className="text-headline">Reply</h2>
         <p className="mt-1 text-fg-muted">Takes a minute. Only {d.host} sees your contact details.</p>
         <div className="mt-5">
-          <ReplyForm slug={ev.slug} dates={ev.finalDate ? [ev.finalDate] : d.dates} days={d.days.length} final={Boolean(ev.finalDate)} host={d.host} />
+          <ReplyForm slug={ev.slug} dates={ev.finalDate ? [ev.finalDate] : d.dates} days={d.days.length} final={Boolean(ev.finalDate)} host={d.host} askHelp={d.askHelp} />
         </div>
       </section>
 
