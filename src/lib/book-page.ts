@@ -4,6 +4,7 @@ import { guideFor } from "@/data/book-guides";
 import { CLUB_READS, CLUBS } from "@/data/club-reads";
 import { MARATHONS } from "@/lib/marathons";
 import { publicReviewsFor } from "@/lib/meetings";
+import { todayISO } from "@/lib/dates";
 import { getChapters } from "@/lib/db";
 import { enrichmentFor } from "@/lib/book-enrichment";
 import { amazonPage } from "@/lib/store-links";
@@ -27,19 +28,29 @@ export type ClubRecord = {
   rating: number | null;
   ratedBy?: number;
   questions: string[];
-  /** Members' takes they chose to show to everyone. */
-  quotes?: { text: string; by: string | null; stars: number | null }[];
   meetingId?: string;
 };
+
+/** One member's review or star rating that they chose to show everyone. `by` is a first name, or null if they chose no name. */
+export type BookReview = { club: string; clubHref?: string; by: string | null; stars: number | null; text: string | null; at: string };
+
+/** How many reviews the book page shows before linking to /books/[slug]/reviews. That page exists only past this. */
+export const REVIEWS_ON_BOOK_PAGE = 6;
+
+const firstName = (name: string | null) => name?.trim().split(/\s+/)[0] || null;
 
 /** Clubs on Read Upstream that have read this book: live meeting records plus imported club histories. */
 export async function clubRecordsFor(b: Book): Promise<ClubRecord[]> {
   const key = titleKey(b.t);
   const out: ClubRecord[] = [];
   const chapters = await getChapters().catch(() => []);
+  const today = todayISO();
+  const thisYear = Number(today.slice(0, 4));
   for (const c of chapters) {
     for (const m of c.meetings) {
       if (!m.book_title || titleKey(m.book_title) !== key) continue;
+      // Only meetings that have happened (or are today). A club's planned meetings aren't what clubs thought.
+      if (m.date > today) continue;
       out.push({
         club: c.name,
         place: c.virtual ? "Virtual" : c.town ?? c.place ?? undefined,
@@ -54,14 +65,22 @@ export async function clubRecordsFor(b: Book): Promise<ClubRecord[]> {
     }
   }
   for (const r of CLUB_READS) {
-    if (titleKey(r.t) !== key) continue;
+    if (titleKey(r.t) !== key || r.year > thisYear) continue;
     if (out.some((o) => o.club === r.club && o.year === r.year)) continue;
     const club = CLUBS.find((c) => c.name === r.club);
     out.push({ club: r.club, place: club?.place, year: r.year, rating: r.rating ?? null, questions: [] });
   }
-  const quotes = await publicReviewsFor(out.flatMap((o) => (o.meetingId ? [o.meetingId] : []))).catch(() => ({}) as Record<string, never>);
-  for (const o of out) if (o.meetingId) o.quotes = quotes[o.meetingId] ?? [];
   return out.sort((a, b) => b.year - a.year);
+}
+
+/** Every review and star rating members chose to show everyone for this book, newest first. */
+export async function bookReviewsFor(clubs: ClubRecord[]): Promise<BookReview[]> {
+  const ids = clubs.flatMap((o) => (o.meetingId ? [o.meetingId] : []));
+  const takes = await publicReviewsFor(ids).catch(() => ({}) as Awaited<ReturnType<typeof publicReviewsFor>>);
+  const clubHref = (href?: string) => href?.replace(/\/m\/\d+$/, "");
+  return clubs
+    .flatMap((o) => (o.meetingId ? (takes[o.meetingId] ?? []).map((t) => ({ club: o.club, clubHref: clubHref(o.href), by: firstName(t.by), stars: t.stars, text: t.text, at: t.at })) : []))
+    .sort((a, b) => b.at.localeCompare(a.at));
 }
 
 export function analysisFor(slug: string) {
@@ -126,7 +145,8 @@ export function bookPageData(b: Book) {
 export async function bookContext(b: Book) {
   const d = bookPageData(b);
   const clubs = await clubRecordsFor(b);
+  const reviews = await bookReviewsFor(clubs);
   const copies = copiesFor(b, d.analysis?.source.name === "Project Gutenberg" ? d.analysis.source.url : undefined);
-  return { b, ...d, clubs, copies };
+  return { b, ...d, clubs, reviews, copies };
 }
 export type BookContext = Awaited<ReturnType<typeof bookContext>>;

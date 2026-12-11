@@ -3,7 +3,6 @@ import type { Take } from "@/lib/meetings";
 import Link from "next/link";
 import { Breadcrumbs, clubRoot } from "@/components/Breadcrumbs";
 import { ClubSignup } from "./ClubSignup";
-import { RecordOpener } from "./RecordOpener";
 import { isUndated, todayISO } from "@/lib/dates";
 import { MeetingHeader, MeetingRecord } from "@/components/MeetingCard";
 import { CalendarButtons } from "@/components/CalendarButtons";
@@ -207,7 +206,12 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
         </section>
       )}
 
-      {recordable && <RecordOpener member={Boolean(role)} slug={c.slug} number={recordable.number} label={today_ ? "Fill in today’s record" : `Fill in the record for No. ${recordable.number}`} />}
+      {/* Members fill in the record on the meeting page, signed in. Visitors aren't asked for anything. */}
+      {recordable && role && (
+        <Link href={`/c/${c.slug}/m/${recordable.number}#record`} className="btn-primary mt-4 w-full">
+          {today_ ? "Fill in today’s record" : `Fill in the record for No. ${recordable.number}`}
+        </Link>
+      )}
 
       {!next && c.meetings.length === 0 && (
         <section className="card mt-8 p-5">

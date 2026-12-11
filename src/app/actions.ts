@@ -3,7 +3,7 @@
 import { headers } from "next/headers";
 import { revalidatePath } from "next/cache";
 import { createHash } from "crypto";
-import { addInterest, authorize, myRating, rawChapter, setRating, updateNotes, type NoteUpdate } from "@/lib/db";
+import { addInterest, meetingInClub, rawChapter, updateNotes, type NoteUpdate } from "@/lib/db";
 import { lookupBook } from "@/lib/covers";
 import { currentPerson, roleIn } from "@/lib/members";
 import { isValidISODate } from "@/lib/dates";
@@ -52,18 +52,15 @@ export async function joinInterest(_prev: InterestState, form: FormData): Promis
 
 // ---------- Meeting record ----------
 
-type Ref = { slug: string; number: number; key: string };
+type Ref = { slug: string; number: number };
 
-/** Signed-in members and organizers of the club don't need the record code. */
-async function isClubMember(slug: string) {
-  const me = await currentPerson();
-  if (!me) return false;
-  const c = await rawChapter(slug);
-  return Boolean(c && (await roleIn(c.id, me.id)));
-}
-
+/** The record is for signed-in members and organizers of the club. Nobody types a code. */
 async function access(ref: Ref) {
-  return (await authorize(ref.slug, ref.number, ref.key)) ?? ((await isClubMember(ref.slug)) ? authorize(ref.slug, ref.number, "", true) : null);
+  const me = await currentPerson();
+  if (!me) return null;
+  const c = await rawChapter(ref.slug);
+  if (!c || !(await roleIn(c.id, me.id))) return null;
+  return meetingInClub(ref.slug, ref.number);
 }
 
 function cleanList(v: unknown, max: number, len: number): string[] {
@@ -74,27 +71,15 @@ function cleanList(v: unknown, max: number, len: number): string[] {
 export type RecordSnapshot = {
   meeting: Meeting;
   next: Meeting | null;
-  myRating: { finished: boolean; stars: number | null } | null;
 };
 
-export async function getRecord(ref: Ref, deviceId: string): Promise<RecordSnapshot | null> {
+export async function getRecord(ref: Ref): Promise<RecordSnapshot | null> {
   const auth = await access(ref);
   if (!auth) return null;
   return {
     meeting: auth.meeting,
     next: auth.chapter.meetings.find((m) => m.number === ref.number + 1) ?? null,
-    myRating: deviceId ? await myRating(auth.meeting.id, deviceId.slice(0, 64)) : null,
   };
-}
-
-export async function saveRating(ref: Ref, deviceId: string, finished: boolean, stars: number | null) {
-  const auth = await access(ref);
-  if (!auth) return { ok: false as const, error: "That record code didn't work." };
-  if (!deviceId || deviceId.length > 64) return { ok: false as const, error: "Bad device." };
-  const s = finished && stars ? Math.max(1, Math.min(5, Math.round(stars))) : null;
-  await setRating(auth.meeting.id, deviceId, Boolean(finished), s);
-  revalidatePath(`/c/${ref.slug}`);
-  return { ok: true as const, snapshot: await getRecord(ref, deviceId) };
 }
 
 type NoteInput =
@@ -109,7 +94,7 @@ const titles = new Map(
 
 export async function saveNote(ref: Ref, input: NoteInput) {
   const auth = await access(ref);
-  if (!auth) return { ok: false as const, error: "That record code didn't work." };
+  if (!auth) return { ok: false as const, error: "Sign in as a member of this club to fill in the record." };
   let u: NoteUpdate;
   switch (input.field) {
     case "questions":
@@ -152,10 +137,7 @@ export async function saveNote(ref: Ref, input: NoteInput) {
   }
   await updateNotes(auth.chapter, auth.meeting, u);
   revalidatePath(`/c/${ref.slug}`);
+  revalidatePath(`/c/${ref.slug}/m/${ref.number}`);
   revalidatePath("/");
   return { ok: true as const };
-}
-
-export async function checkKey(slug: string, number: number, key: string) {
-  return Boolean(await authorize(slug, number, key));
 }

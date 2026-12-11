@@ -1,31 +1,12 @@
 "use client";
 
-import Link from "next/link";
-import { Breadcrumbs, meetingCrumb } from "@/components/Breadcrumbs";
-import { useCallback, useEffect, useRef, useState } from "react";
-import QRCode from "qrcode";
-import { getRecord, saveNote, saveRating, type RecordSnapshot } from "@/app/actions";
+import { useEffect, useRef, useState } from "react";
+import { getRecord, saveNote, type RecordSnapshot } from "@/app/actions";
 import { Stars } from "@/components/Stars";
-import { MeetingHeader } from "@/components/MeetingCard";
 import { addDays, formatDate, isUndated } from "@/lib/dates";
-import { QR_COLORS } from "@/design/brand";
 
-type Ref = { slug: string; number: number; key: string };
 type Field = "questions" | "who_should_read" | "books_mentioned" | "next_book";
 type SaveState = "idle" | "saving" | "saved" | "error";
-
-function deviceId() {
-  try {
-    let id = localStorage.getItem("ru-device");
-    if (!id) {
-      id = crypto.randomUUID();
-      localStorage.setItem("ru-device", id);
-    }
-    return id;
-  } catch {
-    return "nostorage-" + Math.random().toString(36).slice(2);
-  }
-}
 
 function padQuestions(q: string[]) {
   const out = [...q];
@@ -33,16 +14,20 @@ function padQuestions(q: string[]) {
   return out;
 }
 
+/**
+ * The meeting record, filled in together by signed-in members on the meeting page.
+ * Stars and reviews are each member's own, in "Your take on the book" above; this is the shared part.
+ */
 export function RecordClient({
-  refInfo,
-  chapterName,
+  slug,
+  number,
   meetingTime,
   initial,
   demo = false,
   titles = [],
 }: {
-  refInfo: Ref;
-  chapterName: string;
+  slug: string;
+  number: number;
   meetingTime: string | null;
   initial: RecordSnapshot;
   /** The homepage's demo phone: shows `initial` as it is, never polls the server or saves. */
@@ -51,10 +36,7 @@ export function RecordClient({
   titles?: string[];
 }) {
   const [snap, setSnap] = useState(initial);
-  const device = useRef("");
-  const [finished, setFinished] = useState<boolean | null>(initial.myRating?.finished ?? null);
-  const [stars, setStars] = useState<number | null>(initial.myRating?.stars ?? null);
-  const [ratingState, setRatingState] = useState<SaveState>("idle");
+  const ref = { slug, number };
 
   const notes = initial.meeting.notes;
   // No date filled in for them: many clubs decide the next date together at the end of the meeting.
@@ -72,14 +54,13 @@ export function RecordClient({
     next_book: "idle",
   });
   const [error, setError] = useState("");
-  const [qr, setQr] = useState<string | null>(null);
 
   // Fields with unsaved local edits are never overwritten by polling.
   const dirty = useRef<Record<Field, boolean>>({ questions: false, who_should_read: false, books_mentioned: false, next_book: false });
   const timers = useRef<Partial<Record<Field, ReturnType<typeof setTimeout>>>>({});
   const versions = useRef<Record<Field, number>>({ questions: 0, who_should_read: 0, books_mentioned: 0, next_book: 0 });
 
-  const applySnapshot = useCallback((s: RecordSnapshot) => {
+  function applySnapshot(s: RecordSnapshot) {
     setSnap(s);
     const n = s.meeting.notes;
     if (!dirty.current.questions) setQuestions(padQuestions(n?.questions ?? []));
@@ -89,23 +70,15 @@ export function RecordClient({
       setNextTitle(n?.next_book_title ?? "");
       setNextDate(n?.next_date ?? defaultDate);
     }
-  }, [defaultDate]);
+  }
 
   useEffect(() => {
     if (demo) return;
-    const id = deviceId();
-    device.current = id;
     let alive = true;
     const poll = async () => {
-      const s = await getRecord(refInfo, id).catch(() => null);
-      if (!alive || !s) return;
-      applySnapshot(s);
-      if (s.myRating) {
-        setFinished((f) => (f === null ? s.myRating!.finished : f));
-        setStars((v) => (v === null ? s.myRating!.stars : v));
-      }
+      const s = await getRecord({ slug, number }).catch(() => null);
+      if (alive && s) applySnapshot(s);
     };
-    poll();
     const t = setInterval(() => {
       if (document.visibilityState === "visible") poll();
     }, 5000);
@@ -113,51 +86,20 @@ export function RecordClient({
       alive = false;
       clearInterval(t);
     };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [refInfo.slug, refInfo.number, refInfo.key, applySnapshot, demo]);
-
-  useEffect(() => {
-    // The demo has no record code, so its QR code opens the club page instead.
-    const url = demo
-      ? `${window.location.origin}/c/${refInfo.slug}`
-      : `${window.location.origin}/c/${refInfo.slug}/m/${refInfo.number}/record?k=${encodeURIComponent(refInfo.key)}`;
-    QRCode.toDataURL(url, { margin: 1, width: 280, color: QR_COLORS })
-      .then(setQr)
-      .catch(() => setQr(null));
-  }, [refInfo.slug, refInfo.number, refInfo.key, demo]);
-
-  // Guests scanning the QR code need the club's record code in the link, even when a member opened it without one.
-  function shareUrl() {
-    return `${window.location.origin}/c/${refInfo.slug}/m/${refInfo.number}/record?k=${encodeURIComponent(refInfo.key)}`;
-  }
-
-  async function rate(f: boolean, s: number | null) {
-    setFinished(f);
-    setStars(s);
-    if (f && !s) return; // wait for a star
-    if (demo) return;
-    setRatingState("saving");
-    const r = await saveRating(refInfo, device.current || deviceId(), f, s).catch(() => null);
-    if (r?.ok && r.snapshot) {
-      setRatingState("saved");
-      applySnapshot(r.snapshot);
-    } else {
-      setRatingState("error");
-    }
-  }
+  }, [slug, number, demo]);
 
   async function persist(field: Field, value: unknown) {
     if (demo) return;
     const version = versions.current[field];
     setSaveStates((s) => ({ ...s, [field]: "saving" }));
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    const r = await saveNote(refInfo, { field, value } as any).catch(() => null);
+    const r = await saveNote(ref, { field, value } as any).catch(() => null);
     if (r?.ok) {
       // Only accept the server's copy again if nothing was typed while saving.
       if (versions.current[field] === version) dirty.current[field] = false;
       setSaveStates((s) => ({ ...s, [field]: "saved" }));
       setError("");
-      const fresh = await getRecord(refInfo, device.current).catch(() => null);
+      const fresh = await getRecord(ref).catch(() => null);
       if (fresh) applySnapshot(fresh);
     } else {
       setSaveStates((s) => ({ ...s, [field]: "error" }));
@@ -183,93 +125,25 @@ export function RecordClient({
   const m = snap.meeting;
 
   return (
-    <div className="page page-form pb-16 pt-6">
-      {!demo && (
-        <Breadcrumbs
-          items={[{ label: chapterName || "Club", href: `/c/${refInfo.slug}` }, meetingCrumb(refInfo.slug, m), { label: "Record" }]}
-          className="mb-4"
-        />
-      )}
-      <p className="eyebrow">{chapterName} · Meeting record</p>
-      <div className="mt-3">
-        <MeetingHeader m={m} time={meetingTime} />
+    <div className="mt-3 space-y-6">
+      <div className="card p-5" aria-live="polite">
+        <p className="font-semibold">
+          So far: {r.finished_count} of {r.members_rated} finished
+        </p>
+        {r.avg_stars ? (
+          <p className="mt-1 flex items-center gap-2">
+            <Stars value={r.avg_stars} /> <span className="text-sm text-fg-muted">average among those who finished</span>
+          </p>
+        ) : (
+          <p className="mt-1 text-sm text-fg-muted">The average shows once at least 3 people have finished. Add your stars under &ldquo;Your take on the book&rdquo;.</p>
+        )}
       </div>
 
-      {/* 1. Each phone rates, anonymously */}
-      <section className="card mt-6 p-5" aria-labelledby="yours">
-        <h2 id="yours" className="text-heading">Your rating</h2>
-        <p className="mt-1 text-sm text-fg-muted">Just you, on this phone. Never tied to your name.</p>
-        <fieldset className="mt-4">
-          <legend className="label">Did you finish it?</legend>
-          <div className="grid grid-cols-2 gap-2">
-            {[
-              [true, "Yes"],
-              [false, "Not yet"],
-            ].map(([v, l]) => (
-              <button
-                key={String(v)}
-                type="button"
-                aria-pressed={finished === v}
-                onClick={() => rate(v as boolean, v ? stars : null)}
-                className="chip min-h-12"
-              >
-                {l as string}
-              </button>
-            ))}
-          </div>
-        </fieldset>
-        {finished && (
-          <fieldset className="mt-4">
-            <legend className="label">Your stars</legend>
-            <div className="flex justify-between gap-1" role="radiogroup" aria-label="Stars, 1 to 5">
-              {[1, 2, 3, 4, 5].map((n) => (
-                <button
-                  key={n}
-                  type="button"
-                  role="radio"
-                  aria-checked={stars === n}
-                  aria-label={`${n} star${n > 1 ? "s" : ""}`}
-                  onClick={() => rate(true, n)}
-                  className="flex size-14 items-center justify-center rounded-md hover:bg-page"
-                >
-                  <svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true">
-                    <path
-                      d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"
-                      fill={stars && n <= stars ? "var(--accent)" : "none"}
-                      stroke={stars && n <= stars ? "var(--accent-deep)" : "var(--line-strong)"}
-                      strokeWidth="1.5"
-                      strokeLinejoin="round"
-                    />
-                  </svg>
-                </button>
-              ))}
-            </div>
-          </fieldset>
-        )}
-        <p className="mt-3 min-h-6 text-sm" aria-live="polite">
-          {ratingState === "saving" && "Saving…"}
-          {ratingState === "saved" && "Saved. Tap again to change it."}
-          {ratingState === "error" && <strong>Couldn&rsquo;t save. Try again.</strong>}
-        </p>
-        <div className="mt-2 rounded-md bg-page p-3" aria-live="polite">
-          <p className="font-semibold">
-            So far: {r.finished_count} of {r.members_rated} finished
-          </p>
-          {r.avg_stars ? (
-            <p className="mt-1 flex items-center gap-2">
-              <Stars value={r.avg_stars} /> <span className="text-sm text-fg-muted">average among those who finished</span>
-            </p>
-          ) : (
-            <p className="mt-1 text-sm text-fg-muted">The average shows once at least 3 people have finished.</p>
-          )}
-        </div>
-      </section>
-
-      {/* 2. Shared fields, anyone can edit */}
-      <section className="card mt-6 space-y-6 p-5" aria-labelledby="together">
+      {/* Shared fields: any member can edit */}
+      <section className="card space-y-6 p-5" aria-labelledby="together">
         <div>
-          <h2 id="together" className="text-heading">Together</h2>
-          <p className="mt-1 text-sm text-fg-muted">Anyone can fill these in. Changes save as you type and show on everyone&rsquo;s phone.</p>
+          <h3 id="together" className="text-subheading">Together</h3>
+          <p className="mt-1 text-sm text-fg-muted">Any member can fill these in. Changes save as you type and show on everyone&rsquo;s phone.</p>
         </div>
 
         <fieldset>
@@ -393,27 +267,6 @@ export function RecordClient({
 
         {error && <p role="alert" className="font-semibold">{error}</p>}
       </section>
-
-      <section className="card mt-6 p-5" aria-labelledby="share">
-        <h2 id="share" className="text-subheading">Everyone on the same record</h2>
-        <p className="mt-1 text-sm text-fg-muted">Have everyone scan this, or share the link.</p>
-        {qr && <img src={qr} alt="QR code for this record" className="mx-auto mt-4 size-56 rounded-md" />}
-        <button
-          type="button"
-          onClick={async () => {
-            const url = shareUrl();
-            if (navigator.share) await navigator.share({ title: "Meeting record", url }).catch(() => {});
-            else await navigator.clipboard?.writeText(url);
-          }}
-          className="btn-secondary mt-4 w-full"
-        >
-          Share the link
-        </button>
-      </section>
-
-      <Link href={`/c/${refInfo.slug}`} className="btn-secondary mt-6 w-full">
-        Done: see the club page
-      </Link>
     </div>
   );
 }

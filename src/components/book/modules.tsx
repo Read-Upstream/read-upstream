@@ -4,7 +4,6 @@
  * so feedback on a module applies to every page that uses it.
  */
 import Link from "next/link";
-import { ReviewQuote } from "@/components/ReviewQuote";
 import { BookGrid, BookTile } from "@/components/BookTile";
 import { Cover } from "@/components/Cover";
 import { Stars } from "@/components/Stars";
@@ -16,7 +15,8 @@ import { bookMap } from "@/lib/book-map";
 import { shelvesFor } from "@/lib/themes";
 import { LAND_PATH } from "@/data/world-land";
 import { BOOKS, bookHref, readWithKids, coverFor, LIST_COUNT_HISTOGRAM, LIST_SHORT, LISTS, yearLabel } from "@/lib/books";
-import { difficultyRows, type BookContext, type CopyKind } from "@/lib/book-page";
+import { difficultyRows, REVIEWS_ON_BOOK_PAGE, type BookContext, type CopyKind } from "@/lib/book-page";
+import { ReviewList } from "@/components/book/BookReviews";
 import { SITE } from "@/lib/site";
 import { foundationTopic, summaryFor } from "@/lib/book-summaries";
 import { ProposeButton } from "@/components/book/ProposeButton";
@@ -679,17 +679,19 @@ export function PresenceModule({ ctx }: ModuleProps) {
 
 export function ClubsModule({ ctx }: ModuleProps) {
   const clubs = ctx.clubs;
+  const reviews = ctx.reviews ?? [];
   const rated = clubs.filter((c) => c.rating !== null);
   const avg = rated.length ? rated.reduce((s, c) => s + (c.rating ?? 0), 0) / rated.length : null;
   if (!clubs.length) {
     return (
       <div className="card p-5">
         <p>No club on Read Upstream has read this one yet.</p>
-        <p className="mt-1 text-fg-muted">When a club does, its rating and questions show up here for every club deciding after it.</p>
+        <p className="mt-1 text-fg-muted">When a club does, its members&rsquo; reviews and ratings show up here for every club deciding after it.</p>
         <Link href="/start" className="mt-4 btn-secondary btn-sm">Start a club</Link>
       </div>
     );
   }
+  const names = Array.from(new Set(clubs.map((c) => c.club)));
   return (
     <>
       {avg !== null && (
@@ -698,27 +700,20 @@ export function ClubsModule({ ctx }: ModuleProps) {
           <span>{avg.toFixed(1)} average from {rated.length} {rated.length === 1 ? "club" : "clubs"}</span>
         </p>
       )}
-      <ul className="mt-4 divide-y divide-line border-y border-line">
-        {clubs.map((c, i) => (
-          <li key={i} className="flex flex-wrap items-baseline justify-between gap-3 py-3">
-            <span>
-              {c.href ? <Link href={c.href} className="link">{c.club}</Link> : <span className="font-semibold">{c.club}</span>}
-              {c.place && <span className="text-fg-muted"> · {c.place}</span>}
-              <span className="text-fg-muted"> · {c.year}</span>
-            </span>
-            {c.rating !== null && <Stars value={Math.round(c.rating)} size={16} label={`${c.rating} out of 5`} />}
-            {c.quotes && c.quotes.length > 0 && (
-              <ul className="w-full space-y-4 pt-1">
-                {c.quotes.map((q, j) => (
-                  <li key={j}>
-                    <ReviewQuote r={{ ...q, club: c.club }} />
-                  </li>
-                ))}
-              </ul>
-            )}
-          </li>
-        ))}
-      </ul>
+      {reviews.length > 0 ? (
+        <div className="mt-4">
+          <ReviewList reviews={reviews.slice(0, REVIEWS_ON_BOOK_PAGE)} />
+          {reviews.length > REVIEWS_ON_BOOK_PAGE && (
+            <Link href={`${bookHref(ctx.b)}/reviews`} className="btn-secondary mt-4">
+              See all {reviews.length} reviews and ratings
+            </Link>
+          )}
+        </div>
+      ) : (
+        <p className="mt-3 text-fg-muted">
+          Read by {names.join(", ")}. No member has shared a review or rating for everyone yet.
+        </p>
+      )}
     </>
   );
 }

@@ -334,11 +334,13 @@ export async function reviewsFor(meetingId: string): Promise<Review[]> {
     .map((r) => ({ ...r, shown: r.shown ?? "members", name: l.people?.find((p) => p.id === r.person_id)?.name ?? "Member" }));
 }
 
-/** Reviews members chose to show to everyone, by meeting. The name only when they chose it. */
-export async function publicReviewsFor(meetingIds: string[]): Promise<Record<string, { text: string; by: string | null; stars: number | null }[]>> {
-  const out: Record<string, { text: string; by: string | null; stars: number | null }[]> = {};
+export type PublicTake = { text: string | null; by: string | null; stars: number | null; at: string };
+/** Reviews and star ratings members chose to show to everyone, by meeting. The name only when they chose it.
+ *  A take with stars and no words is included (text null); callers that quote words filter on text. */
+export async function publicReviewsFor(meetingIds: string[]): Promise<Record<string, PublicTake[]>> {
+  const out: Record<string, PublicTake[]> = {};
   if (!meetingIds.length) return out;
-  type R = { meeting_id: string; review: string | null; stars: number | null; shown: Shown | null; name: string | null };
+  type R = { meeting_id: string; review: string | null; stars: number | null; shown: Shown | null; name: string | null; updated_at: string };
   let rows: R[] = [];
   const db = serviceClient();
   if (db) {
@@ -361,8 +363,9 @@ export async function publicReviewsFor(meetingIds: string[]): Promise<Record<str
       .map((r) => ({ ...r, shown: r.shown ?? null, name: l.people?.find((p) => p.id === r.person_id)?.name ?? null }));
   }
   for (const r of rows) {
-    if (!r.review) continue;
-    (out[r.meeting_id] ??= []).push({ text: r.review, by: r.shown === "name" ? r.name : null, stars: r.stars });
+    const text = r.review?.trim() || null;
+    if (!text && !r.stars) continue;
+    (out[r.meeting_id] ??= []).push({ text, by: r.shown === "name" ? r.name : null, stars: r.stars, at: r.updated_at });
   }
   return out;
 }

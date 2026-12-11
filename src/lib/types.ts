@@ -61,12 +61,6 @@ export type Meeting = {
 
 export type ChapterWithMeetings = Chapter & { meetings: Meeting[] };
 
-export type RecordState = {
-  meeting: Meeting;
-  chapter: Chapter;
-  myRating: { finished: boolean; stars: number | null } | null;
-};
-
 export const NOTE_FIELDS = [
   "questions",
   "who_should_read",

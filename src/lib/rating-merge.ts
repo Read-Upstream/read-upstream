@@ -10,6 +10,9 @@
  * people who came and haven't left their own review: at most (came − those who came and reviewed) of
  * them count, the newest first. Reviews always count, once per person. With no attendance marked, every
  * anonymous rating counts, as before.
+ *
+ * Since 11 Dec 2026 there is no record page or record code, so no new anonymous ratings arrive: members
+ * rate signed in on the meeting page. The older anonymous ones still count, merged as above.
  */
 
 export type AnonRating = { meeting_id: string; finished: boolean; stars: number | null; updated_at?: string };

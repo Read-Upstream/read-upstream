@@ -14,10 +14,15 @@ import { VideoIcon } from "@/components/ClubIcons";
 import { PlaceLines } from "@/components/PlaceLines";
 import { CalendarButtons } from "@/components/CalendarButtons";
 import { ReviewQuote } from "@/components/ReviewQuote";
-import { RecordOpener } from "../../RecordOpener";
+import { RecordClient } from "./RecordClient";
 import { MeetingClient } from "./MeetingClient";
 import { OpenRsvp } from "./OpenRsvp";
 import { OPEN_CLUBS } from "@/lib/site";
+
+import booksData from "@/data/books.json";
+
+/** Suggestions for the record's "next book" field. Kept on the server; only the titles go to the form. */
+const TITLES = Array.from(new Set((booksData.books as { t: string }[]).map((b) => b.t))).sort();
 
 export const dynamic = "force-dynamic";
 
@@ -79,7 +84,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
       : null;
   // A club open to every account: anyone signed in can answer, and yes or maybe joins them.
   const open = !role && OPEN_CLUBS.includes(c.slug) ? { mine: me ? (await myRsvps(me.id, [m.id]))[m.id] ?? null : null } : null;
-  const publicReviews = member ? [] : (await publicReviewsFor([m.id]))[m.id] ?? [];
+  const publicReviews = member ? [] : ((await publicReviewsFor([m.id]))[m.id] ?? []).flatMap((r) => (r.text ? [{ ...r, text: r.text }] : []));
   const host = member?.members.find((x) => x.id === details.host_id) ?? null;
   const address = member && !c.virtual ? member.ownAddress || member.clubAddress : "";
   // Online clubs: the call link is for members only.
@@ -194,10 +199,14 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
       {(past || meetsToday) && !m.imported && (
         <section className="mt-8" aria-labelledby="record">
           <h2 id="record" className="text-heading">The record</h2>
-          <div className="card mt-3 p-5">
-            <MeetingRecord m={m} />
-          </div>
-          <RecordOpener member={Boolean(role)} slug={c.slug} number={m.number} label={isToday ? "Fill in today’s record" : "Fill in the record"} />
+          {member ? (
+            // Members fill in the record right here, signed in. No codes, no separate page.
+            <RecordClient slug={c.slug} number={m.number} initial={{ meeting: m, next: next ?? null }} meetingTime={time} titles={TITLES} />
+          ) : (
+            <div className="card mt-3 p-5">
+              <MeetingRecord m={m} />
+            </div>
+          )}
         </section>
       )}
 
