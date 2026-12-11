@@ -112,5 +112,8 @@ export function nextDay(iso: string) {
 export function dateLabel(iso: string, days: number, monthOnly = false) {
   if (monthOnly) return fmtDate(iso, { month: "long", year: "numeric" });
   if (days < 2) return fmtDate(iso, { weekday: "long", month: "long", day: "numeric", year: "numeric" });
-  return `${fmtDate(iso)} and ${fmtDate(nextDay(iso), { weekday: "long", month: "long", day: "numeric", year: "numeric" })}`;
+  let last = iso;
+  for (let i = 1; i < days; i++) last = nextDay(last);
+  const end = fmtDate(last, { weekday: "long", month: "long", day: "numeric", year: "numeric" });
+  return days === 2 ? `${fmtDate(iso)} and ${end}` : `${fmtDate(iso)} to ${end}`;
 }

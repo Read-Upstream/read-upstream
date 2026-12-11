@@ -8,10 +8,6 @@
    "tradition": "Christian",
    "about": "Matthew, Mark, Luke and John, read straight through: the life of Jesus told four times by four witnesses. About nine hours of reading, so it fits one long day.",
    "edition": "Word counts from the King James Version. Any translation works; counts differ by a few percent.",
-   "finish": {
-    "passage": "John 20:30–31 and 21:24–25",
-    "note": "John's own closing words say why the book was written. Read them slowly, then let each person share the moment from the four tellings that stayed with them."
-   },
    "contributors": [],
    "presets": [
     {
@@ -100,12 +96,11 @@
        "minutes": 45
       },
       {
-       "after": 20,
+       "after": 19,
        "label": "Activity",
        "minutes": 20
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-1",
@@ -123,8 +118,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -147,8 +141,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "verse",
@@ -371,10 +364,6 @@
    "tradition": "Christian",
    "about": "All twenty-seven books, from Matthew to Revelation: four Gospels, the story of the first churches, twenty-one letters and a closing vision. About nineteen hours of reading, so it's a weekend lock-in.",
    "edition": "Word counts from the King James Version. Any translation works; counts differ by a few percent.",
-   "finish": {
-    "passage": "Revelation 22:20–21",
-    "note": "The New Testament ends with a two-verse blessing. Read it together, then let each person share the book or line from the weekend they'll carry home."
-   },
    "contributors": [],
    "presets": [
     {
@@ -454,12 +443,11 @@
        "minutes": 45
       },
       {
-       "after": 22,
+       "after": 21,
        "label": "Dinner",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-1",
@@ -477,8 +465,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -501,8 +488,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "verse",
@@ -887,10 +873,6 @@
    "tradition": "Bible",
    "about": "The shortest Gospel, told at a run. About an hour and a half aloud: one evening, start to finish.",
    "edition": "Word counts from the King James Version. Any translation works; counts differ by a few percent.",
-   "finish": {
-    "passage": "Mark 16",
-    "note": "The women run from the empty tomb. Sit in silence for a minute, then go around: what surprised you?"
-   },
    "contributors": [],
    "presets": [
     {
@@ -922,8 +904,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -946,8 +927,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "verse",
@@ -1048,10 +1028,6 @@
    "tradition": "Bible",
    "about": "All 150 Psalms: praise, lament and the songs of ascent. About four and a half hours aloud: one afternoon.",
    "edition": "Word counts from the King James Version. Any translation works; counts differ by a few percent.",
-   "finish": {
-    "passage": "Psalm 150",
-    "note": "“Let every thing that hath breath praise the Lord.” Read it together, all at once."
-   },
    "contributors": [],
    "presets": [
     {
@@ -1066,12 +1042,11 @@
      ],
      "breaks": [
       {
-       "after": 4,
+       "after": 3,
        "label": "Snack",
        "minutes": 15
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-1",
@@ -1089,8 +1064,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -1113,8 +1087,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "verse",
@@ -1206,10 +1179,6 @@
    "tradition": "Jewish and Christian",
    "about": "Creation, Noah, Abraham, Jacob and Joseph: the Bible's great family saga, mostly story. About four hours aloud, so it fits one day, even with young kids.",
    "edition": "Word counts from the King James Version. Any translation works.",
-   "finish": {
-    "passage": "Genesis 50:19–21",
-    "note": "Joseph forgives his brothers: “ye thought evil against me; but God meant it unto good.” Read it slowly, then go around: which story will you tell someone this week?"
-   },
    "contributors": [],
    "presets": [
     {
@@ -1237,25 +1206,6 @@
      "finishMinutes": 20
     },
     {
-     "id": "evening",
-     "name": "One evening",
-     "days": [
-      {
-       "label": "Evening",
-       "start": "18:00",
-       "end": "21:30"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 5,
-       "label": "Hot cocoa",
-       "minutes": 15
-      }
-     ],
-     "finishMinutes": 15
-    },
-    {
      "id": "afternoon",
      "name": "One afternoon",
      "days": [
@@ -1271,8 +1221,7 @@
        "label": "Snack",
        "minutes": 15
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-1",
@@ -1290,8 +1239,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -1314,8 +1262,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "verse",
@@ -1416,58 +1363,63 @@
    "title": "The Book of Mormon",
    "shelf": "Scripture",
    "tradition": "Latter-day Saint",
-   "about": "Fifteen books, from Lehi leaving Jerusalem to Moroni's farewell: fast war chapters, slow Isaiah poetry. A weekend lock-in.",
+   "about": "Fifteen books, from Lehi leaving Jerusalem to Moroni's farewell: fast war chapters, slow Isaiah poetry. About 28 hours of reading aloud, so plan on three days.",
    "edition": "Word counts from the 1981 text. Any edition works; counts differ by a few percent.",
-   "finish": {
-    "passage": "Moroni 10:3–5",
-    "note": "Many groups end by reading Moroni's promise aloud together, then sharing a favorite verse or a short testimony before the last word."
-   },
    "contributors": [],
    "presets": [
     {
-     "id": "weekend",
-     "name": "Weekend read-a-thon",
+     "id": "thu-sat",
+     "name": "Thursday night to Saturday",
      "days": [
       {
+       "label": "Thursday",
+       "start": "18:00",
+       "end": "22:00"
+      },
+      {
        "label": "Friday",
-       "start": "17:00",
-       "end": "24:00"
+       "start": "07:00",
+       "end": "22:00"
       },
       {
        "label": "Saturday",
        "start": "07:00",
-       "end": "20:00"
+       "end": "21:00"
       }
      ],
-     "nightAfter": 9,
      "breaks": [
       {
        "after": 2,
-       "label": "Dinner",
-       "minutes": 45
-      },
-      {
-       "after": 4,
-       "label": "Stretch",
+       "label": "Snack",
        "minutes": 15
       },
       {
        "after": 9,
-       "label": "Wind down",
-       "minutes": 15
-      },
-      {
-       "after": 12,
-       "label": "Speed hike",
-       "minutes": 30
-      },
-      {
-       "after": 15,
        "label": "Lunch",
        "minutes": 45
       },
       {
+       "after": 11,
+       "label": "Activity",
+       "minutes": 30
+      },
+      {
+       "after": 14,
+       "label": "Dinner",
+       "minutes": 45
+      },
+      {
+       "after": 16,
+       "label": "Speed hike",
+       "minutes": 30
+      },
+      {
        "after": 18,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 20,
        "label": "Activity",
        "minutes": 30
       },
@@ -1476,8 +1428,7 @@
        "label": "Dinner",
        "minutes": 40
       }
-     ],
-     "finishMinutes": 30
+     ]
     },
     {
      "id": "two-long-days",
@@ -1501,12 +1452,11 @@
        "minutes": 45
       },
       {
-       "after": 12,
+       "after": 11,
        "label": "Dinner",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-1",
@@ -1524,8 +1474,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -1548,8 +1497,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "verse",
@@ -1796,10 +1744,6 @@
    "tradition": "Herman Melville",
    "about": "Ishmael, Ahab and the white whale. The classic read-a-thon book: about 21 hours aloud over two long days, as at the New Bedford Whaling Museum each January.",
    "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
-   "finish": {
-    "passage": "The Epilogue",
-    "note": "Ishmael floats on Queequeg's coffin. Then go around: who was right, Ahab or Starbuck?"
-   },
    "contributors": [],
    "presets": [
     {
@@ -1842,40 +1786,6 @@
      "finishMinutes": 20
     },
     {
-     "id": "weekend",
-     "name": "Weekend read-a-thon",
-     "days": [
-      {
-       "label": "Friday",
-       "start": "17:00",
-       "end": "24:00"
-      },
-      {
-       "label": "Saturday",
-       "start": "07:00",
-       "end": "20:00"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 1,
-       "label": "Dinner",
-       "minutes": 45
-      },
-      {
-       "after": 9,
-       "label": "Lunch",
-       "minutes": 45
-      },
-      {
-       "after": 11,
-       "label": "Activity",
-       "minutes": 20
-      }
-     ],
-     "finishMinutes": 20
-    },
-    {
      "id": "two-days",
      "name": "Two full days",
      "days": [
@@ -1901,8 +1811,7 @@
        "label": "Dinner",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-1",
@@ -1920,8 +1829,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -1944,8 +1852,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "part",
@@ -2092,10 +1999,6 @@
    "tradition": "Homer",
    "about": "The first great adventure story: a man trying to get home, a son looking for him, a wife holding out. About fourteen hours aloud: a weekend lock-in.",
    "edition": "Word counts from the Butcher and Lang prose translation (Project Gutenberg). Any translation works; Fagles, Lattimore and Wilson run longer or shorter.",
-   "finish": {
-    "passage": "The last paragraph of Book XXIV",
-    "note": "Athena makes peace in Ithaca. Then go around: which island would you have stayed on, and why did Odysseus keep going?"
-   },
    "contributors": [],
    "presets": [
     {
@@ -2138,69 +2041,6 @@
      "finishMinutes": 30
     },
     {
-     "id": "long-day",
-     "name": "One long day",
-     "days": [
-      {
-       "label": "Saturday",
-       "start": "07:30",
-       "end": "21:30"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 3,
-       "label": "Activity",
-       "minutes": 20
-      },
-      {
-       "after": 5,
-       "label": "Lunch",
-       "minutes": 45
-      },
-      {
-       "after": 8,
-       "label": "Activity",
-       "minutes": 20
-      },
-      {
-       "after": 11,
-       "label": "Dinner",
-       "minutes": 45
-      }
-     ],
-     "finishMinutes": 20
-    },
-    {
-     "id": "fri-sat",
-     "name": "Friday night and Saturday",
-     "days": [
-      {
-       "label": "Friday",
-       "start": "18:00",
-       "end": "21:30"
-      },
-      {
-       "label": "Saturday",
-       "start": "08:30",
-       "end": "18:00"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 8,
-       "label": "Lunch",
-       "minutes": 45
-      },
-      {
-       "after": 11,
-       "label": "Activity",
-       "minutes": 20
-      }
-     ],
-     "finishMinutes": 20
-    },
-    {
      "id": "own-1",
      "name": "Your own times: one day",
      "days": [
@@ -2216,8 +2056,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -2240,8 +2079,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "paragraph",
@@ -2371,10 +2209,6 @@
    "tradition": "John Milton",
    "about": "Milton's epic of the Fall, in blank verse made to be heard. About eight hours aloud: one long day, as colleges do it.",
    "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
-   "finish": {
-    "passage": "The last lines of Book XII",
-    "note": "Adam and Eve walk out “hand in hand with wandering steps and slow.” Read the last four lines together."
-   },
    "contributors": [],
    "presets": [
     {
@@ -2399,36 +2233,11 @@
        "minutes": 45
       },
       {
-       "after": 11,
+       "after": 10,
        "label": "Activity",
        "minutes": 20
       }
-     ],
-     "finishMinutes": 20
-    },
-    {
-     "id": "two-evenings",
-     "name": "Two evenings",
-     "days": [
-      {
-       "label": "Evening 1",
-       "start": "18:00",
-       "end": "21:30"
-      },
-      {
-       "label": "Evening 2",
-       "start": "18:00",
-       "end": "21:30"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 3,
-       "label": "Snack",
-       "minutes": 15
-      }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-1",
@@ -2446,8 +2255,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -2470,8 +2278,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "part",
@@ -2600,10 +2407,6 @@
    "tradition": "William Shakespeare",
    "about": "Shakespeare's longest play, read in parts. About three and a quarter hours aloud: one evening, a reader for each role.",
    "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
-   "finish": {
-    "passage": "The last scene of Act 5",
-    "note": "Fortinbras orders the soldiers to shoot. Then go around: was Hamlet mad?"
-   },
    "contributors": [],
    "presets": [
     {
@@ -2618,31 +2421,11 @@
      ],
      "breaks": [
       {
-       "after": 3,
+       "after": 2,
        "label": "Hot cocoa",
        "minutes": 15
       }
-     ],
-     "finishMinutes": 15
-    },
-    {
-     "id": "morning",
-     "name": "One morning",
-     "days": [
-      {
-       "label": "Morning",
-       "start": "08:30",
-       "end": "11:30"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 3,
-       "label": "Snack",
-       "minutes": 15
-      }
-     ],
-     "finishMinutes": 15
+     ]
     },
     {
      "id": "own-1",
@@ -2660,8 +2443,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -2684,8 +2466,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "part",
@@ -2751,10 +2532,6 @@
    "tradition": "J. R. R. Tolkien",
    "about": "Bilbo, thirteen dwarves, a wizard and a dragon. About ten hours aloud: one long day or a Friday night and Saturday.",
    "edition": "Still in copyright, so word counts are estimates from the published book. Bring your own copies; time your group on this page to tune the plan.",
-   "finish": {
-    "passage": "The last lines of the book",
-    "note": "Gandalf reminds Bilbo he's “only quite a little fellow in a wide world after all.” Then go around: what's your Lonely Mountain?"
-   },
    "contributors": [],
    "presets": [
     {
@@ -2821,35 +2598,6 @@
      "finishMinutes": 20
     },
     {
-     "id": "day-std",
-     "name": "One day",
-     "days": [
-      {
-       "label": "Saturday",
-       "start": "08:30",
-       "end": "18:00"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 3,
-       "label": "Activity",
-       "minutes": 20
-      },
-      {
-       "after": 6,
-       "label": "Lunch",
-       "minutes": 45
-      },
-      {
-       "after": 10,
-       "label": "Activity",
-       "minutes": 20
-      }
-     ],
-     "finishMinutes": 20
-    },
-    {
      "id": "own-1",
      "name": "Your own times: one day",
      "days": [
@@ -2865,8 +2613,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -2889,8 +2636,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "part",
@@ -3011,10 +2757,6 @@
    "tradition": "Robert Louis Stevenson",
    "about": "Pirates, a map and Long John Silver, told by a boy. About seven hours aloud: one great Saturday.",
    "edition": "Word counts from the Project Gutenberg text. Any edition works.",
-   "finish": {
-    "passage": "The last two paragraphs",
-    "note": "Jim's last words about the island and “Pieces of eight!” Then go around: was Long John Silver a villain?"
-   },
    "contributors": [],
    "presets": [
     {
@@ -3067,8 +2809,7 @@
        "label": "Snack",
        "minutes": 15
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-1",
@@ -3086,8 +2827,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -3110,8 +2850,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "paragraph",
@@ -3230,10 +2969,6 @@
    "tradition": "Jonathan Haidt",
    "about": "Why phones and social media rewired childhood, and what families can do about it. A Friday night and Saturday for parents and teens, reading it together.",
    "edition": "Still in copyright, so word counts are estimates from the published book. Bring your own copies; time your group on this page to tune the plan.",
-   "finish": {
-    "passage": "Your own words",
-    "note": "Go around twice: one thing that surprised you, then one change your family will make this month. Write the changes down and put them on the fridge."
-   },
    "contributors": [],
    "presets": [
     {
@@ -3282,7 +3017,7 @@
        "minutes": 20
       },
       {
-       "after": 6,
+       "after": 5,
        "label": "Lunch",
        "minutes": 45
       },
@@ -3291,8 +3026,7 @@
        "label": "Activity",
        "minutes": 20
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-1",
@@ -3310,8 +3044,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -3334,8 +3067,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "part",
@@ -3456,10 +3188,6 @@
    "tradition": "David Yeager",
    "about": "How to motivate young people by respecting them: the mentor mindset. About eleven and a half hours aloud: a Friday night and Saturday for parents, coaches and teachers.",
    "edition": "Still in copyright, so word counts are estimates and the plan cuts it into equal sections by length: mark where each section starts in your copy. Bring your own copies; time your group on this page to tune the plan.",
-   "finish": {
-    "passage": "The last chapter",
-    "note": "Then go around: one thing you'll stop doing, and one you'll start."
-   },
    "contributors": [],
    "presets": [
     {
@@ -3493,8 +3221,7 @@
        "label": "Dinner",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "fri-sat",
@@ -3522,8 +3249,7 @@
        "label": "Activity",
        "minutes": 20
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-1",
@@ -3541,8 +3267,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -3565,8 +3290,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "part",
@@ -3676,10 +3400,6 @@
    "tradition": "James Marriott",
    "about": "Why the collapse of reading is a civilizational turn, and what to do about it. About nine hours aloud: one long day.",
    "edition": "Still in copyright, so word counts are estimates and the plan cuts it into equal sections by length: mark where each section starts in your copy. Bring your own copies; time your group on this page to tune the plan.",
-   "finish": {
-    "passage": "The last chapter",
-    "note": "Then go around: what will your house read next?"
-   },
    "contributors": [],
    "presets": [
     {
@@ -3708,8 +3428,7 @@
        "label": "Activity",
        "minutes": 20
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-1",
@@ -3727,8 +3446,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -3751,8 +3469,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "part",
@@ -3843,10 +3560,6 @@
    "tradition": "Leonard Sax",
    "about": "Five factors behind unmotivated boys and underachieving young men. About seven and a half hours aloud: a Friday night and Saturday for parents of sons.",
    "edition": "Still in copyright, so word counts are estimates and the plan cuts it into equal sections by length: mark where each section starts in your copy. Bring your own copies; time your group on this page to tune the plan.",
-   "finish": {
-    "passage": "The last chapter",
-    "note": "Then go around: one change for the boys in your life."
-   },
    "contributors": [],
    "presets": [
     {
@@ -3875,32 +3588,7 @@
        "label": "Activity",
        "minutes": 20
       }
-     ],
-     "finishMinutes": 20
-    },
-    {
-     "id": "two-evenings",
-     "name": "Two evenings",
-     "days": [
-      {
-       "label": "Evening 1",
-       "start": "18:00",
-       "end": "21:30"
-      },
-      {
-       "label": "Evening 2",
-       "start": "18:00",
-       "end": "21:30"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 2,
-       "label": "Snack",
-       "minutes": 15
-      }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-1",
@@ -3918,8 +3606,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -3942,8 +3629,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "part",
@@ -4034,10 +3720,6 @@
    "tradition": "Leonard Sax",
    "about": "Four factors behind the crisis among girls, and how parents can help. About seven and a half hours aloud: a Friday night and Saturday for parents of daughters.",
    "edition": "Still in copyright, so word counts are estimates and the plan cuts it into equal sections by length: mark where each section starts in your copy. Bring your own copies; time your group on this page to tune the plan.",
-   "finish": {
-    "passage": "The last chapter",
-    "note": "Then go around: one change for the girls in your life."
-   },
    "contributors": [],
    "presets": [
     {
@@ -4066,32 +3748,7 @@
        "label": "Activity",
        "minutes": 20
       }
-     ],
-     "finishMinutes": 20
-    },
-    {
-     "id": "two-evenings",
-     "name": "Two evenings",
-     "days": [
-      {
-       "label": "Evening 1",
-       "start": "18:00",
-       "end": "21:30"
-      },
-      {
-       "label": "Evening 2",
-       "start": "18:00",
-       "end": "21:30"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 2,
-       "label": "Snack",
-       "minutes": 15
-      }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-1",
@@ -4109,8 +3766,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -4133,8 +3789,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "part",
@@ -4225,10 +3880,6 @@
    "tradition": "Neil Postman",
    "about": "Postman's 1985 warning that a culture of entertainment crowds out serious thought. About five hours aloud: one afternoon.",
    "edition": "Still in copyright, so word counts are estimates. Bring your own copies; time your group on this page to tune the plan.",
-   "finish": {
-    "passage": "The last chapter",
-    "note": "Then go around: where does entertainment crowd out thinking in your house?"
-   },
    "contributors": [],
    "presets": [
     {
@@ -4247,8 +3898,7 @@
        "label": "Snack",
        "minutes": 15
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-1",
@@ -4266,8 +3916,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -4290,8 +3939,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "part",
@@ -4357,10 +4005,6 @@
    "tradition": "Charles Dickens",
    "about": "Five staves, four ghosts, one changed man. About three hours aloud: one December evening with cocoa.",
    "edition": "Word counts from the Project Gutenberg text. Any edition works.",
-   "finish": {
-    "passage": "The last paragraph of Stave V",
-    "note": "“God bless Us, Every One!” Let the youngest reader say the last line, then go around: who would you send a turkey to?"
-   },
    "contributors": [],
    "presets": [
     {
@@ -4394,12 +4038,11 @@
      ],
      "breaks": [
       {
-       "after": 3,
+       "after": 2,
        "label": "Snack",
        "minutes": 15
       }
-     ],
-     "finishMinutes": 15
+     ]
     },
     {
      "id": "own-1",
@@ -4417,8 +4060,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -4441,8 +4083,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "paragraph",
@@ -4509,10 +4150,6 @@
    "tradition": "Frances Hodgson Burnett",
    "about": "A lonely girl, a locked garden and a boy who learns to walk. About eight hours aloud: one spring Saturday, with breaks outside.",
    "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
-   "finish": {
-    "passage": "The last chapter, “In the Garden”",
-    "note": "Colin walks out of the garden in front of everyone. Then go around: what's growing in your garden this year?"
-   },
    "contributors": [],
    "presets": [
     {
@@ -4560,8 +4197,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -4584,8 +4220,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "part",
@@ -4688,10 +4323,6 @@
    "tradition": "Mark Twain",
    "about": "A whitewashed fence, a cave and buried treasure on the Mississippi. About seven and a half hours aloud: one long summer day.",
    "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
-   "finish": {
-    "passage": "The Conclusion",
-    "note": "Twain stops “where he best can.” Then go around: what would your band of robbers be called?"
-   },
    "contributors": [],
    "presets": [
     {
@@ -4724,30 +4355,6 @@
      "finishMinutes": 20
     },
     {
-     "id": "two-evenings",
-     "name": "Two evenings",
-     "days": [
-      {
-       "label": "Evening 1",
-       "start": "18:00",
-       "end": "21:30"
-      },
-      {
-       "label": "Evening 2",
-       "start": "18:00",
-       "end": "21:30"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 3,
-       "label": "Snack",
-       "minutes": 15
-      }
-     ],
-     "finishMinutes": 20
-    },
-    {
      "id": "own-1",
      "name": "Your own times: one day",
      "days": [
@@ -4763,8 +4370,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -4787,8 +4393,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "part",
@@ -4901,10 +4506,6 @@
    "tradition": "Mary Shelley",
    "about": "A scientist, his creature and the cost of playing God. About eight hours aloud: one October Saturday, finishing after dark.",
    "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
-   "finish": {
-    "passage": "The last lines of Walton's final letter",
-    "note": "The creature is “borne away by the waves and lost in darkness and distance.” Then go around: who was the real monster?"
-   },
    "contributors": [],
    "presets": [
     {
@@ -4937,30 +4538,6 @@
      "finishMinutes": 20
     },
     {
-     "id": "two-evenings",
-     "name": "Two evenings",
-     "days": [
-      {
-       "label": "Evening 1",
-       "start": "18:00",
-       "end": "21:30"
-      },
-      {
-       "label": "Evening 2",
-       "start": "18:00",
-       "end": "21:30"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 3,
-       "label": "Snack",
-       "minutes": 15
-      }
-     ],
-     "finishMinutes": 20
-    },
-    {
      "id": "own-1",
      "name": "Your own times: one day",
      "days": [
@@ -4976,8 +4553,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -5000,8 +4576,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "part",
@@ -5123,10 +4698,6 @@
    "tradition": "Charles Dickens",
    "about": "Dickens's New Year story: a poor porter, the bells of the old church and a vision of the year to come. About three and a quarter hours aloud: finish as the year turns.",
    "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
-   "finish": {
-    "passage": "The end of the Fourth Quarter",
-    "note": "Trotty wakes to the New Year bells. Time the last page for midnight, then go around: what will you ring in?"
-   },
    "contributors": [],
    "presets": [
     {
@@ -5164,27 +4735,7 @@
        "label": "Hot cocoa",
        "minutes": 15
       }
-     ],
-     "finishMinutes": 15
-    },
-    {
-     "id": "morning",
-     "name": "One morning",
-     "days": [
-      {
-       "label": "Morning",
-       "start": "08:30",
-       "end": "11:30"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 2,
-       "label": "Snack",
-       "minutes": 15
-      }
-     ],
-     "finishMinutes": 15
+     ]
     },
     {
      "id": "own-1",
@@ -5202,8 +4753,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -5226,8 +4776,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "part",
@@ -5285,10 +4834,6 @@
    "tradition": "Jane Austen",
    "about": "Elizabeth Bennet, Mr. Darcy and the most famous first line in English. About twelve and a half hours aloud: a February weekend.",
    "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
-   "finish": {
-    "passage": "The last chapter",
-    "note": "Darcy and Elizabeth at Pemberley. Then go around: first impressions you got wrong."
-   },
    "contributors": [],
    "presets": [
     {
@@ -5322,8 +4867,7 @@
        "label": "Dinner",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "fri-sat",
@@ -5342,7 +4886,7 @@
      ],
      "breaks": [
       {
-       "after": 7,
+       "after": 6,
        "label": "Lunch",
        "minutes": 45
       },
@@ -5351,8 +4895,7 @@
        "label": "Activity",
        "minutes": 20
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-1",
@@ -5370,8 +4913,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -5394,8 +4936,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "part",
@@ -5507,10 +5048,6 @@
    "tradition": "Frederick Douglass",
    "about": "Douglass's own account of slavery, learning to read in secret, and his escape. About four hours aloud: one February afternoon.",
    "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
-   "finish": {
-    "passage": "The Appendix",
-    "note": "Douglass signs his name. Then go around: what did reading cost him, and what did it give him?"
-   },
    "contributors": [],
    "presets": [
     {
@@ -5529,8 +5066,7 @@
        "label": "Snack",
        "minutes": 15
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-1",
@@ -5548,8 +5084,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -5572,8 +5107,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "part",
@@ -5641,10 +5175,6 @@
    "tradition": "Thomas Paine",
    "about": "The pamphlet that argued the colonies into independence. About two and a quarter hours aloud: a Fourth of July morning before the parade.",
    "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
-   "finish": {
-    "passage": "The last paragraph of the Appendix",
-    "note": "Then read the Declaration's second paragraph together, and go around: what would you argue for?"
-   },
    "contributors": [],
    "presets": [
     {
@@ -5663,8 +5193,7 @@
        "label": "Snack",
        "minutes": 15
       }
-     ],
-     "finishMinutes": 15
+     ]
     },
     {
      "id": "own-1",
@@ -5682,8 +5211,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -5706,8 +5234,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "part",
@@ -5773,10 +5300,6 @@
    "tradition": "Stephen Crane",
    "about": "A young Union soldier's first battle, from the inside. About five hours aloud: Veterans Day, with a veteran invited to finish it.",
    "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
-   "finish": {
-    "passage": "The last chapter",
-    "note": "Henry walks away from the battle changed. Then ask your veteran guest what Crane got right."
-   },
    "contributors": [],
    "presets": [
     {
@@ -5791,12 +5314,11 @@
      ],
      "breaks": [
       {
-       "after": 5,
+       "after": 4,
        "label": "Snack",
        "minutes": 15
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-1",
@@ -5814,8 +5336,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -5838,8 +5359,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "part",
@@ -5932,10 +5452,6 @@
    "tradition": "Louisa May Alcott",
    "about": "Meg, Jo, Beth and Amy grow up through war, poverty and holidays. About nineteen hours aloud: the long Thanksgiving weekend.",
    "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
-   "finish": {
-    "passage": "The last chapter, “Harvest Time”",
-    "note": "Marmee's family gathered at Plumfield. Then go around: what are you thankful for this year?"
-   },
    "contributors": [],
    "presets": [
     {
@@ -5965,12 +5481,11 @@
        "minutes": 45
       },
       {
-       "after": 11,
+       "after": 10,
        "label": "Activity",
        "minutes": 20
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "two-days",
@@ -5998,8 +5513,7 @@
        "label": "Dinner",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-1",
@@ -6017,8 +5531,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     },
     {
      "id": "own-2",
@@ -6041,8 +5554,7 @@
        "label": "Lunch",
        "minutes": 45
       }
-     ],
-     "finishMinutes": 20
+     ]
     }
    ],
    "unit": "part",

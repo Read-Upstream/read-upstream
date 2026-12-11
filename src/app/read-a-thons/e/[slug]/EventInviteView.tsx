@@ -71,7 +71,7 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
           )}
           <p className="mt-4 text-fg-muted">
             {m.estimated ? "About " : ""}{m.words.toLocaleString()} words, one voice at a time, everyone takes a turn. About {hours} hours together
-            {two ? " over two days" : ""}, with meals and breaks. Organized by {d.host}.
+            {two ? ` over ${d.days.length === 2 ? "two" : d.days.length} days` : ""}, with meals and breaks. Organized by {d.host}.
           </p>
           <a href="#reply" className="btn-primary mt-5">{ev.finalDate ? "Say you're coming" : "Reply"}</a>
         </div>
@@ -122,7 +122,7 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
         <h2 id="schedule-h" className="scroll-mt-6 text-heading">Reading schedule</h2>
         <p className="mt-1 text-fg-muted">
           {m.chunks.length} chunks, each with a time to be done by, so everyone knows what&rsquo;s being read when. Breaks show when they start and end.
-          {two && <> Overnight stop after {m.chunks[plan.night - 1].label}.</>}
+          {two && <> Overnight {plan.cuts.length > 1 ? "stops" : "stop"} after {plan.cuts.map((c) => m.chunks[c - 1].label).join(" and ")}.</>}
         </p>
         <div className="mt-4">
           <ReadingSchedule days={plan.days} tf={d.timeFormat ?? "12h"} headingLevel="h3" />

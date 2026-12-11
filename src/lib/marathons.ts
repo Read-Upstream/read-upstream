@@ -58,7 +58,9 @@ export function suggestUrl(title: string) {
 /** Groups reading aloud with handoffs between readers usually land here. */
 export const STEADY_WPM = 160;
 export const TYPICAL_LOW = 150;
-export const TYPICAL_HIGH = 180;
+/** Above this a plan is too fast to keep up for hours, by teens taking turns (Jordan's test, 11 Dec: about 196
+ *  words a minute, reading as fast as he could, was beyond what his young men could follow). */
+export const TYPICAL_HIGH = 175;
 /** Chunks at or above this difficulty go to strong readers. */
 export const HARD = 4;
 
@@ -156,9 +158,33 @@ function span(d: DaySpec) {
   return { s, e };
 }
 
-function dayChunks(m: Marathon, plan: Plan, night: number, i: number) {
-  if (plan.days.length === 1) return m.chunks;
-  return i === 0 ? m.chunks.slice(0, night) : m.chunks.slice(night);
+/** The last chunk of each day but the last: [night] for two days; for three or more, split by each day's share of time. */
+function cutsFor(m: Marathon, plan: Plan, night: number) {
+  const n = plan.days.length;
+  if (n === 1) return [];
+  if (n === 2) return [night];
+  const spans = plan.days.map((d) => span(d).e - span(d).s);
+  const total = spans.reduce((a, b) => a + b, 0);
+  const words = m.chunks.reduce((a, c) => a + c.words, 0);
+  const cuts: number[] = [];
+  let acc = 0;
+  let w = 0;
+  let k = 0;
+  for (let i = 0; i < n - 1; i++) {
+    acc += spans[i];
+    const target = (words * acc) / total;
+    // Leave at least one chunk for each remaining day.
+    while (k < m.chunks.length - (n - 1 - i) && Math.abs(w + m.chunks[k].words - target) < Math.abs(w - target)) w += m.chunks[k++].words;
+    cuts.push(Math.max(k, (cuts[cuts.length - 1] ?? 0) + 1));
+    k = cuts[cuts.length - 1];
+  }
+  return cuts;
+}
+
+function dayChunks(m: Marathon, cuts: number[], i: number) {
+  const from = i === 0 ? 0 : cuts[i - 1];
+  const to = i < cuts.length ? cuts[i] : m.chunks.length;
+  return m.chunks.slice(from, to);
 }
 
 function breakMinutes(plan: Plan, chunks: Chunk[]) {
@@ -172,7 +198,7 @@ export function autoNight(m: Marathon, plan: Plan) {
   let bestGap = Infinity;
   for (let k = 1; k < m.chunks.length; k++) {
     const paces = [0, 1].map((i) => {
-      const cs = dayChunks(m, plan, k, i);
+      const cs = dayChunks(m, [k], i);
       const { s, e } = span(plan.days[i]);
       const avail = e - s - breakMinutes(plan, cs);
       return avail > 0 ? cs.reduce((a, c) => a + c.words, 0) / avail : Infinity;
@@ -187,12 +213,13 @@ export function autoNight(m: Marathon, plan: Plan) {
 }
 
 export function schedule(m: Marathon, plan: Plan) {
-  const two = plan.days.length > 1;
+  const two = plan.days.length === 2;
   const night = two ? (plan.nightAfter ?? autoNight(m, plan)) : m.chunks.length;
-  const replanDay = plan.replan ? (two && plan.replan.chunk > night ? 1 : 0) : -1;
+  const cuts = cutsFor(m, plan, night);
+  const replanDay = plan.replan ? cuts.filter((c) => plan.replan!.chunk > c).length : -1;
 
   const days: DayResult[] = plan.days.map((d, i) => {
-    const cs = dayChunks(m, plan, night, i);
+    const cs = dayChunks(m, cuts, i);
     const { s, e } = span(d);
     let start = s;
     let done = (c: Chunk) => replanDay > i || (replanDay === i && c.n < plan.replan!.chunk);
@@ -226,11 +253,11 @@ export function schedule(m: Marathon, plan: Plan) {
     return { label: d.label, start, end: e, rows, words, readingMinutes, wpm, finishAt: t, overrun: t - e };
   });
 
-  return { days, night };
+  return { days, night, cuts };
 }
 
 export function paceVerdict(wpm: number) {
-  if (wpm > 200) return "fast" as const;
+  if (wpm > TYPICAL_HIGH) return "fast" as const;
   if (wpm < 125) return "slow" as const;
   return "ok" as const;
 }

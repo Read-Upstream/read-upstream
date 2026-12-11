@@ -54,7 +54,9 @@ FORMATS = [
     ("two-long-days", "Two long days", [("Day 1", "07:00", "22:30"), ("Day 2", "07:00", "22:30")], [("Lunch", "12:30", 45), ("Dinner", "18:00", 45), ("Lunch", "12:30", 45), ("Dinner", "18:00", 45)]),
     ("two-days", "Two full days", [("Day 1", "08:00", "20:00"), ("Day 2", "08:00", "20:00")], [("Lunch", "12:30", 45), ("Dinner", "17:30", 45), ("Lunch", "12:30", 45), ("Dinner", "17:30", 45)]),
 ]
-WPM_LOW, WPM_HIGH, WPM_STEADY = 130, 215, 160
+# 175 at most: reading as fast as he could, Jordan managed about 196 words a minute, beyond what
+# his young men could follow (11 Dec). Keep in step with WPM_HIGH in src/lib/book-marathon.ts.
+WPM_LOW, WPM_HIGH, WPM_STEADY = 130, 175, 160
 
 
 def mins(t):
@@ -72,8 +74,7 @@ def standard_formats(chunks, own):
         if name in names:
             continue
         span = sum((mins(e) if mins(e) > mins(s) else mins(e) + 1440) - mins(s) for _, s, e in days)
-        finish = 15 if len(days) == 1 and span < 300 else 20
-        avail = span - sum(m for *_, m in meals) - finish
+        avail = span - sum(m for *_, m in meals)
         wpm = words / max(1, avail)
         if not WPM_LOW <= wpm <= WPM_HIGH:
             continue
@@ -108,14 +109,13 @@ def standard_formats(chunks, own):
             "id": fid2, "name": name,
             "days": [{"label": l, "start": s, "end": e} for l, s, e in days],
             "breaks": sorted(breaks, key=lambda b: b["after"]),
-            "finishMinutes": finish,
         })
     # Always offer your own times, one day or two; the planner fits the pace.
     for fid, name, days, mid in (("own-1", "Your own times: one day", [("The day", "09:00", "17:00")], 0.5),
                                  ("own-2", "Your own times: two days", [("Day 1", "09:00", "17:00"), ("Day 2", "09:00", "17:00")], 0.25)):
         k = max(1, min(len(chunks) - 1, round(len(chunks) * mid)))
         out.append({"id": fid, "name": name, "days": [{"label": l, "start": a, "end": b} for l, a, b in days],
-                    "breaks": [{"after": k, "label": "Lunch", "minutes": 45}] if len(chunks) > 1 else [], "finishMinutes": 20})
+                    "breaks": [{"after": k, "label": "Lunch", "minutes": 45}] if len(chunks) > 1 else []})
     return out
 
 
@@ -161,7 +161,7 @@ def build_one(mid):
             if not 1 <= br["after"] <= len(chunks):
                 sys.exit(f"{mid}: preset {p['id']}: break after chunk {br['after']} doesn't exist")
     spec["presets"] = spec.get("presets", []) + standard_formats(chunks, spec.get("presets", []))
-    meta = {k: spec[k] for k in ("id", "title", "shelf", "season", "tradition", "about", "edition", "finish", "contributors", "presets") if k in spec}
+    meta = {k: spec[k] for k in ("id", "title", "shelf", "season", "tradition", "about", "edition", "contributors", "presets") if k in spec}
     meta["unit"] = text.get("unit", "verse")
     meta["estimated"] = bool(text.get("estimated"))
     meta["textName"] = text["name"]

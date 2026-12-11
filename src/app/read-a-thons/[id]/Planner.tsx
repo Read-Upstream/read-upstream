@@ -20,7 +20,7 @@ import { ReadingSchedule } from "@/components/ReadingSchedule";
 export function Planner({ m }: { m: Marathon }) {
   const [presetId, setPresetId] = useState(m.presets[0]?.id ?? "");
   const [plan, setPlan] = useState<Plan>(() => planFromPreset(m.presets[0]));
-  const { days, night } = useMemo(() => schedule(m, plan), [m, plan]);
+  const { days, cuts } = useMemo(() => schedule(m, plan), [m, plan]);
   const two = plan.days.length > 1;
   const [tf, setTf] = useState<"12h" | "24h">("12h");
   const set = (p: Partial<Plan>) => setPlan((x) => ({ ...x, ...p }));
@@ -95,7 +95,7 @@ export function Planner({ m }: { m: Marathon }) {
           ))}
         </div>
 
-        {two && (
+        {plan.days.length === 2 && (
           <div className="mt-4 max-w-xl">
             <label className="label" htmlFor="night">Stop for the night after</label>
             <select
@@ -239,7 +239,7 @@ export function Planner({ m }: { m: Marathon }) {
         </div>
         {two && (
           <p className="mt-3 text-sm text-fg-muted print:hidden">
-            Overnight stop after {m.chunks[night - 1].label}.
+            Overnight {cuts.length > 1 ? "stops" : "stop"} after {cuts.map((c) => m.chunks[c - 1].label).join(" and ")}.
           </p>
         )}
       </section>
