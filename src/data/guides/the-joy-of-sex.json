@@ -1,0 +1,85 @@
+{
+ "slug": "the-joy-of-sex",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Alex Comfort's illustrated guide for adults, written as a cookbook, presents sex in a relaxed, frank way, covering technique, health and relationships. It was a huge bestseller in the 1970s and helped change public attitudes.",
+ "whyNow": "It is a famous, frank adult guide from the sexual revolution.",
+ "setting": {
+  "place": "The 1970s",
+  "time": "Published 1972"
+ },
+ "themes": [
+  "Sexuality",
+  "Relationships",
+  "Health",
+  "Openness"
+ ],
+ "kids": {
+  "ages": "Not for kids",
+  "short": "Adults",
+  "mode": "Adults only.",
+  "notes": [
+   "Explicit sexual content and illustrations."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How has the book aged?",
+    "Why was it so popular?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did it change about attitudes?",
+    "What did later editions update?",
+    "How does the cookbook format work?",
+    "What does it say about intimacy?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk to kids about sex at different ages?",
+    "How have attitudes changed since your parents' time?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Discuss how culture talks about sex today."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Joy of Sex (editions)",
+   "url": "https://openlibrary.org/works/OL1174239W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Joy of Sex (facts)",
+   "url": "https://www.wikidata.org/wiki/Q83585",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The joy of sex : a Cordon Bleu guide to lovemaking /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015058864961",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

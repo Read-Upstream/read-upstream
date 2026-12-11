@@ -1,0 +1,85 @@
+{
+ "slug": "jurassic-park",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Michael Crichton's thriller follows a team of scientists invited to a remote island near Costa Rica, where billionaire John Hammond has cloned dinosaurs from ancient DNA for a theme park. When the power fails, the dinosaurs escape, and mathematician Ian Malcolm's warnings about chaos come true.",
+ "whyNow": "It is a gripping thriller about science, hubris and nature.",
+ "setting": {
+  "place": "Isla Nublar, off Costa Rica",
+  "time": "Published 1990"
+ },
+ "themes": [
+  "Science",
+  "Hubris",
+  "Nature",
+  "Survival"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Fine for teens who like thrillers.",
+  "notes": [
+   "Graphic dinosaur attacks and deaths."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Should they have cloned dinosaurs?",
+    "Who was right, Hammond or Malcolm?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do they clone dinosaurs?",
+    "Why does the park fail?",
+    "What is chaos theory?",
+    "How do the dinosaurs breed?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where should science stop?",
+    "Which dinosaurs did you love as a kid?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit a natural history museum."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Jurassic Park (editions)",
+   "url": "https://openlibrary.org/works/OL46881W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Jurassic Park (facts)",
+   "url": "https://www.wikidata.org/wiki/Q756866",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Jurassic Park : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015035321051",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

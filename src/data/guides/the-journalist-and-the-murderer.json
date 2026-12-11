@@ -1,0 +1,85 @@
+{
+ "slug": "the-journalist-and-the-murderer",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Janet Malcolm's book examines the relationship between writer Joe McGinniss and Jeffrey MacDonald, a former Green Beret convicted of murdering his family. McGinniss befriended MacDonald for a book, then wrote that he was guilty, and MacDonald sued. Malcolm argues that every journalist betrays their subjects.",
+ "whyNow": "It is a sharp, famous study of journalism's ethics.",
+ "setting": {
+  "place": "The United States",
+  "time": "Published 1990"
+ },
+ "themes": [
+  "Journalism",
+  "Betrayal",
+  "Ethics",
+  "Truth"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Discussion of murders of a mother and children."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Is Malcolm right about journalists?",
+    "Did McGinniss betray MacDonald?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did McGinniss promise?",
+    "Why did MacDonald sue?",
+    "What is Malcolm's famous claim?",
+    "Does she betray her subjects too?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you decide what to trust in the news?",
+    "When is it right to break a confidence?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the book's famous first line together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Journalist and the Murderer (editions)",
+   "url": "https://openlibrary.org/works/OL9429919W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Journalist and the Murderer (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5392238",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The journalist and the murderer /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015017740039",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

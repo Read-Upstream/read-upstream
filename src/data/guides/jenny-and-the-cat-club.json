@@ -1,0 +1,74 @@
+{
+ "slug": "jenny-and-the-cat-club",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Esther Averill's stories follow Jenny Linsky, a shy little black cat in Greenwich Village who wears a red scarf. She longs to join the Cat Club of neighborhood cats and finally finds her talent, ice skating, and her courage.",
+ "whyNow": "It is a gentle classic for shy kids.",
+ "setting": {
+  "place": "Greenwich Village, New York",
+  "time": "Published from 1944"
+ },
+ "themes": [
+  "Shyness",
+  "Friendship",
+  "Courage",
+  "Belonging"
+ ],
+ "kids": {
+  "ages": "Aloud from 4; alone from 7",
+  "short": "4 and up",
+  "mode": "Read a story a night.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Jenny find her talent?",
+    "Which cat was your favorite?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Jenny shy?",
+    "What does Captain Tinker give her?",
+    "How do the cats welcome her?",
+    "What's your talent?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help a shy child?",
+    "What clubs did you join?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Knit or draw a red scarf."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Jenny and the Cat Club (editions)",
+   "url": "https://openlibrary.org/works/OL4304084W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

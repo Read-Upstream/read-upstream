@@ -1,0 +1,82 @@
+{
+ "slug": "julie-of-the-wolves",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jean Craighead George's novel follows Miyax, an Inupiat girl in Alaska whose English name is Julie. Fleeing an arranged marriage, she is lost on the tundra and survives by earning the trust of a wolf pack, learning their language while her world changes.",
+ "whyNow": "It is a Newbery winner about survival, nature and identity.",
+ "setting": {
+  "place": "The Alaskan tundra",
+  "time": "Published 1972"
+ },
+ "themes": [
+  "Survival",
+  "Nature",
+  "Identity",
+  "Change"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it together.",
+  "notes": [
+   "An attempted sexual assault, a wolf's death and hunting."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Miyax talk to the wolves?",
+    "What did you think of the ending?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does she run away?",
+    "How does she win the pack's trust?",
+    "What happens to Amaroq?",
+    "Why does she choose as she does?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do traditions change over time?",
+    "What would you do to survive?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn how wolves communicate."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Julie of the Wolves (editions)",
+   "url": "https://openlibrary.org/works/OL111833W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Julie of the Wolves (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1712217",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1973"
+ ]
+}

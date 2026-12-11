@@ -1,0 +1,80 @@
+{
+ "slug": "julius-caesar",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Shakespeare's tragedy follows the conspiracy to kill Julius Caesar in 44 BC. Brutus, Caesar's friend, joins Cassius and the conspirators out of fear for the Republic. After the assassination, Mark Antony turns the crowd with his funeral speech, and civil war follows.",
+ "whyNow": "It is a gripping play about power, honor and persuasion.",
+ "setting": {
+  "place": "Ancient Rome",
+  "time": "44 BC; written around 1599"
+ },
+ "themes": [
+  "Power",
+  "Honor",
+  "Betrayal",
+  "Persuasion"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Read it aloud in parts.",
+  "notes": [
+   "Assassination, suicide and battle."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Brutus right?",
+    "How did Antony turn the crowd?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Cassius want Caesar dead?",
+    "Why does Brutus join?",
+    "How does Antony's speech work?",
+    "Who is the tragic hero?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When is it right to oppose a leader?",
+    "How do speeches persuade you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Perform Antony's speech."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Julius Caesar (editions)",
+   "url": "https://openlibrary.org/works/OL362702W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Julius Caesar, ebook #1120",
+   "url": "https://www.gutenberg.org/ebooks/1120",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

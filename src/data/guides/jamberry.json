@@ -1,0 +1,74 @@
+{
+ "slug": "jamberry",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Bruce Degen's rhyming picture book follows a boy and a big bear on a berry-picking romp, through blueberries, strawberries and raspberries, in boats, on trains and on a jam-filled adventure.",
+ "whyNow": "It is a bouncy, delicious read-aloud.",
+ "setting": {
+  "place": "A berry-filled countryside",
+  "time": "Published 1983"
+ },
+ "themes": [
+  "Rhythm",
+  "Fun",
+  "Nature",
+  "Friendship"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Read it aloud and bounce to the rhymes.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which berry was your favorite?",
+    "What rhymed best?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Where do they go?",
+    "How many berries can you count?",
+    "What's the funniest picture?",
+    "How do you say the rhymes?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What foods did you pick as a kid?",
+    "How do you make reading fun?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Go berry picking or make jam."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Jamberry (editions)",
+   "url": "https://openlibrary.org/works/OL1997026W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

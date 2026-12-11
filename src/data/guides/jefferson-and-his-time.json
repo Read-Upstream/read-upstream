@@ -1,0 +1,88 @@
+{
+ "slug": "jefferson-and-his-time",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Dumas Malone's six-volume biography of Thomas Jefferson, published over more than thirty years, follows Jefferson from his Virginia youth through the Revolution, his time in Paris, his presidency and his final years at Monticello.",
+ "whyNow": "It is the monumental, classic life of Jefferson.",
+ "setting": {
+  "place": "Virginia, Paris and Washington",
+  "time": "1743 to 1826; published 1948 to 1981"
+ },
+ "themes": [
+  "Leadership",
+  "Liberty",
+  "Politics",
+  "Contradiction"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Jefferson's slaveholding."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about Jefferson?",
+    "How does Malone handle his contradictions?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Virginia shape him?",
+    "What did Paris teach him?",
+    "What was his presidency's legacy?",
+    "How has scholarship changed since Malone?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which founder would you study?",
+    "How do you read biographies of flawed people?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit or look at Monticello's website."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Jefferson and His Time (editions)",
+   "url": "https://openlibrary.org/works/OL13217010W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Jefferson and His Time (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6175711",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Jefferson and his time.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106007689505",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for History, 1975"
+ ]
+}
