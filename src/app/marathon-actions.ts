@@ -162,8 +162,11 @@ export async function saveMarathonEvent(slug: string, key: string, form: FormDat
   if ("field" in p) return { status: "error", ...p };
   const before = await organizerEvent(slug, key);
   if (!before) return { status: "error", message: "That organizer link didn't work." };
-  // Proposing keeps a date already picked from the options, if it's still one of them.
-  const finalDate = p.setDate ?? (before.finalDate && p.details.dates.includes(before.finalDate) ? before.finalDate : null);
+  // Proposing keeps a date already picked from the options, if it's still one of them. A date that was set
+  // outright (one date, no options) is not a pick: switching to "propose" reopens it, so the invite and the
+  // homepage listing say "Date to be picked" instead of the old date (Jordan, 11 Dec).
+  const wasPicked = Boolean(before.finalDate) && before.details.dates.length > 1;
+  const finalDate = p.setDate ?? (wasPicked && p.details.dates.includes(before.finalDate!) ? before.finalDate : null);
   const ok = await updateEvent(slug, key, { details: p.details, priv: p.priv, finalDate, where: await whereOf(form, p.details.town) });
   if (ok) refreshListings();
   return ok ? { status: "ok", slug, key } : { status: "error", message: "That organizer link didn't work." };

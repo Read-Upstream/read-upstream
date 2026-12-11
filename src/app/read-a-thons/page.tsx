@@ -119,7 +119,7 @@ export default async function MarathonsPage() {
           <ul className="mt-2 grid gap-x-6 gap-y-1.5 sm:grid-cols-2">
             {OTHER.map((x) => (
               <li key={x} className="flex gap-2 text-sm">
-                <FishBullet size={16} className="mt-0.5 shrink-0" />
+                <FishBullet size={16} className="h-lh shrink-0" />
                 <span>{x}</span>
               </li>
             ))}

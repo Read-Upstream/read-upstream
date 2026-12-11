@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import type { Metadata } from "next";
 import { shareMeta } from "@/lib/share";
 import { notFound } from "next/navigation";
@@ -21,7 +21,7 @@ export default async function ShelfPage({ params }: PageProps<"/books/themes/[sl
   if (!s) notFound();
   return (
     <div className="page py-10">
-      <p className="eyebrow"><Link href="/books" className="hover:underline">Books</Link> · <Link href="/books/themes" className="hover:underline">Themes</Link></p>
+      <Breadcrumbs items={[{ label: "Books", href: "/books" }, { label: "Themes", href: "/books/themes" }, { label: s.name }]} />
       <h1 className="mt-2 serif text-title">{s.name}</h1>
       <p className="mt-3 text-lg">{s.books.length} books on our lists, most-listed first.{s.kind === "genre" ? " Genre from Wikidata." : ""}</p>
       <BookGrid className="mt-8">

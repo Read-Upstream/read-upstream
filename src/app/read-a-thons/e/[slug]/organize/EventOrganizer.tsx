@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { useEffect, useMemo, useState, useSyncExternalStore, useTransition } from "react";
 import QRCode from "qrcode";
 import { useRouter } from "next/navigation";
@@ -103,7 +104,8 @@ export function EventOrganizer({
   if (editing)
     return (
       <div className="page py-10">
-        <button type="button" className="link text-sm" onClick={() => setEditing(false)}>Back to organizer tools</button>
+        <Breadcrumbs items={[{ label: "My Events", href: "/me" }, { label: `${d.group}: ${bookTitle}`, href: `/read-a-thons/e/${slug}` }, { label: "Edit the invite" }]} />
+        <button type="button" className="link mt-3 text-sm" onClick={() => setEditing(false)}>Back to organizer tools</button>
         <h1 className="mt-3 text-title">Edit the invite</h1>
         <div className="mt-6">
           <EventForm
@@ -121,6 +123,7 @@ export function EventOrganizer({
 
   return (
     <div className="@container page py-10">
+      <Breadcrumbs items={[{ label: "My Events", href: "/me" }, { label: `${d.group}: ${bookTitle}`, href: `/read-a-thons/e/${slug}` }, { label: "Organizer tools" }]} className="mb-6" />
       <p className="eyebrow">Read-a-thon organizer · private</p>
       <h1 className="mt-2 text-title">{d.group}: {bookTitle}</h1>
       <div className="mt-4 flex flex-wrap gap-3">

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { bookBySlug, bookHref, readWithKids } from "@/lib/books";
@@ -20,7 +20,7 @@ export default async function VocabularySheet({ params }: PageProps<"/books/[slu
   const words = [...an.vocabulary.words_to_know].slice(0, 24).sort((x, y) => x.w.localeCompare(y.w));
   return (
     <div className="page py-10 print:max-w-none print:p-0">
-      <p className="eyebrow print:hidden"><Link href={bookHref(b)} className="hover:underline">{b.t}</Link> · Words to know</p>
+      <Breadcrumbs items={[{ label: "Books", href: "/books" }, { label: b.t, href: bookHref(b) }, { label: "Words to know" }]} className="print:hidden" />
       <div className="mt-2 flex flex-wrap items-end justify-between gap-4">
         <div>
           <h1 className="serif text-title print:text-headline">Words to know</h1>
