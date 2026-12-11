@@ -1,0 +1,80 @@
+{
+ "slug": "vermeer",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Lawrence Gowing, a British painter and art historian, studies the Dutch painter Johannes Vermeer of Delft. He looks closely at how Vermeer paints light and space and the quiet figures in his rooms, and argues that Vermeer saw the world with unusual detachment.",
+ "whyNow": "It is a classic, closely observed study of one of the greatest painters. A club can look at the paintings together.",
+ "setting": {
+  "place": "Delft, the Netherlands",
+  "time": "The 1600s; published 1952"
+ },
+ "themes": [
+  "Art",
+  "Light",
+  "Seeing",
+  "Stillness"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Look at Vermeer's paintings online as you read.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which Vermeer painting do you love?",
+    "What did Gowing help you see?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Vermeer paint light?",
+    "What is the mood of his rooms?",
+    "What does Gowing mean by detachment?",
+    "Why are there so few Vermeers?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you notice when you look slowly?",
+    "How do you teach kids to look at art?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Sit by a window and sketch the light."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Vermeer (editions)",
+   "url": "https://openlibrary.org/works/OL2677697W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Vermeer.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076006122993",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "vicky-angel",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jacqueline Wilson's novel follows Jade, whose bold best friend Vicky is killed by a car outside school. Vicky comes back as a ghost, or an angel, who only Jade can see, and her constant company stops Jade from making new friends and moving on.",
+ "whyNow": "It is an honest, moving story about grief and friendship for younger readers.",
+ "setting": {
+  "place": "England",
+  "time": "The present; published 2000"
+ },
+ "themes": [
+  "Grief",
+  "Friendship",
+  "Letting go",
+  "Guilt"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it alongside your child; talk about grief.",
+  "notes": [
+   "A child's death in a road accident."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Do you think Vicky was really there?",
+    "How did Jade change?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Vicky stay?",
+    "Why does Jade feel guilty?",
+    "Who helps Jade most?",
+    "Why must she let Vicky go?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help a child grieve?",
+    "What friend would you miss most?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a goodbye letter to someone you miss."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Vicky Angel (editions)",
+   "url": "https://openlibrary.org/works/OL25069529W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Vicky Angel (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7925497",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Vicky angel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000050223220",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
