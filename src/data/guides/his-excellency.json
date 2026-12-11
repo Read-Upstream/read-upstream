@@ -1,0 +1,69 @@
+{
+ "slug": "his-excellency",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Joseph J. Ellis, a historian of the founding, writes a short life of George Washington, from his ambitions as a young Virginia surveyor and soldier to his leadership in the Revolution, his two terms as the first president and his decision to step down. Ellis tries to see the man behind the marble.",
+ "whyNow": "It is the best short biography of Washington. A club can talk about what made him great, what we forget about him, and why he gave up power.",
+ "setting": {
+  "place": "Virginia, the colonies and the new United States",
+  "time": "1732 to 1799; published 2004"
+ },
+ "themes": [
+  "Leadership",
+  "Character",
+  "Ambition",
+  "Power",
+  "The founding"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A good read for a teen studying American history.",
+  "notes": [
+   "Discussion of slavery at Mount Vernon."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about Washington?",
+    "What made him come alive as a person?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Ellis says Washington's greatest act was giving up power. Why?",
+    "How did his ambition serve and threaten the country?",
+    "How does Ellis handle Washington and slavery?",
+    "What was his greatest strength? His greatest flaw?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you had to give something up for the good of others?",
+    "What do you want your kids to know about Washington?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Why does Washington still matter?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

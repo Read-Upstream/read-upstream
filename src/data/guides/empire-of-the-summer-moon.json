@@ -1,0 +1,69 @@
+{
+ "slug": "empire-of-the-summer-moon",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "S. C. Gwynne tells the history of the Comanche, the most powerful tribe on the southern plains, through the story of Quanah Parker, the son of a Comanche chief and Cynthia Ann Parker, a white girl captured as a child in 1836 who grew up Comanche. Quanah became the last great Comanche war chief and later a leader in the reservation era.",
+ "whyNow": "It is a gripping, violent history of the American frontier from both sides. A club can talk about war, culture, identity and how the West was really won and lost.",
+ "setting": {
+  "place": "Texas and the southern Great Plains",
+  "time": "1836 to 1911; published 2010"
+ },
+ "themes": [
+  "Identity",
+  "War on the frontier",
+  "Culture clash",
+  "Survival",
+  "Leadership"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult book, not for kids.",
+  "notes": [
+   "Very graphic accounts of raids, torture and killing."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you know about the Comanche before?",
+    "Whose story moved you most?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Gwynne portray the Comanche? Is it fair?",
+    "Cynthia Ann Parker was 'rescued' against her will. What did you make of her story?",
+    "How did Quanah adapt to the end of the old ways?",
+    "What did the book change about how you see the West?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does belonging to a people mean to you?",
+    "How do you teach kids hard history?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Who 'won' the West, and at what cost?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "slug": "about-face",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Colonel David Hackworth, one of the most decorated soldiers in American history, tells of his life in the Army, from enlisting as a teenager after World War II through Korea to Vietnam, where he commanded troops in heavy fighting. He grew sharply critical of how the generals ran the Vietnam War and spoke out publicly in 1971, ending his career. Julie Sherman co-wrote it.",
+ "whyNow": "It is a blunt soldier's memoir and a harsh critique of military leadership. A club can talk about courage, honesty and when loyalty to an institution means speaking against it.",
+ "setting": {
+  "place": "Italy, Korea, Vietnam and the United States",
+  "time": "1945 to 1971; published 1989"
+ },
+ "themes": [
+  "Leadership",
+  "Courage",
+  "Honesty",
+  "War",
+  "Loyalty and dissent"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Long and adult; best for an older teen interested in the military.",
+  "notes": [
+   "Graphic combat.",
+   "Very strong language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you make of Hackworth as a man?",
+    "Which part of his career gripped you most?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What made Hackworth a good combat leader?",
+    "Was he right about the Vietnam War? Was he right to speak out?",
+    "What does the book say about the Army as an institution?",
+    "How did Korea and Vietnam differ in his telling?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you had to speak up against your own side?",
+    "What do you teach your kids about honesty with authority?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would Hackworth say about our wars since?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

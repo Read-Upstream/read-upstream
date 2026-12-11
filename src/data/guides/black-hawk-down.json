@@ -1,0 +1,70 @@
+{
+ "slug": "black-hawk-down",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mark Bowden, a reporter, tells the story of the battle of Mogadishu in October 1993, when a raid by American special forces to capture lieutenants of a Somali warlord turned into an overnight fight after two Black Hawk helicopters were shot down. Eighteen Americans and many Somalis died. Bowden draws on interviews with soldiers on both sides.",
+ "whyNow": "It is one of the most vivid accounts of modern combat ever written. A club can talk about courage under fire, the limits of military power, and how the battle shaped American foreign policy.",
+ "setting": {
+  "place": "Mogadishu, Somalia",
+  "time": "October 3 and 4, 1993; published 1999"
+ },
+ "themes": [
+  "Courage",
+  "Brotherhood",
+  "Chaos of war",
+  "Foreign intervention",
+  "Leaving no one behind"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Graphic and intense; for older teens only, ideally with a parent.",
+  "notes": [
+   "Very graphic wounds and deaths.",
+   "Very strong language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Had you seen the film? How did the book compare?",
+    "Which soldier's story stayed with you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did a short raid turn into a long battle?",
+    "How does Bowden treat the Somali side?",
+    "What did the battle change about how America uses force abroad?",
+    "What does 'leave no man behind' cost, and is it worth it?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you remember the news of the 1990s?",
+    "How do you talk about soldiers' sacrifice with your kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What is the lesson of Mogadishu?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

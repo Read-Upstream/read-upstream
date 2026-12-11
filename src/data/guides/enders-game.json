@@ -1,0 +1,74 @@
+{
+ "slug": "enders-game",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "In a future where Earth has barely survived an alien invasion, the military takes gifted children to train them as commanders. Six-year-old Andrew 'Ender' Wiggin is sent to Battle School in orbit, where he is isolated, pushed and manipulated through war games, because the adults believe he may be the commander who can save humanity.",
+ "whyNow": "It is one of the most loved science fiction novels ever, and a sharp look at how adults use children and what makes a leader. A club with teens can read it together.",
+ "setting": {
+  "place": "Earth and Battle School, a space station in orbit",
+  "time": "The future; published 1985"
+ },
+ "themes": [
+  "Leadership",
+  "Manipulation",
+  "Empathy and violence",
+  "Childhood",
+  "Games and war"
+ ],
+ "kids": {
+  "ages": "Alone from 12",
+  "short": "12 and up",
+  "mode": "A great book for a parent and preteen or teen to read separately and discuss.",
+  "notes": [
+   "Fights between children, two of them deadly.",
+   "Some crude language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of the ending?",
+    "Was Ender a hero?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do the adults use Ender? Were they justified?",
+    "Ender says to beat an enemy you must understand and even love them. What does that mean?",
+    "What does the book say about games and real war?",
+    "How do Peter and Valentine reflect parts of Ender?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How much should we push gifted kids?",
+    "When have you been used by someone for a goal you didn't choose?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Who is the real enemy in Ender's Game?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Nebula Award for Best Novel, 1985",
+  "Hugo Award for Best Novel, 1986"
+ ]
+}
