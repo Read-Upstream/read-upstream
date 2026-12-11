@@ -1,0 +1,86 @@
+{
+ "slug": "religion-and-the-rise-of-capitalism",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "R.H. Tawney, a British economic historian, traces how Christian teaching on money, trade and lending changed from the Middle Ages to the 1700s. He shows how the church's moral limits on economic life gave way, especially after the Reformation, as business came to be seen as separate from religion.",
+ "whyNow": "It is a classic study of faith and economics. A club can talk about how faith should shape money.",
+ "setting": {
+  "place": "England and Europe",
+  "time": "The Middle Ages to the 1700s; published 1926"
+ },
+ "themes": [
+  "Religion",
+  "Money",
+  "Capitalism",
+  "Ethics",
+  "History"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Should faith shape business?",
+    "Did Tawney persuade you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did the medieval church teach about lending?",
+    "How did the Reformation change attitudes?",
+    "How does Tawney differ from Weber?",
+    "What was lost?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your faith shape your money?",
+    "How do you teach kids about generosity?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look at your budget through your values."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Religion and the Rise of Capitalism (editions)",
+   "url": "https://openlibrary.org/works/OL1837214W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Religion and the Rise of Capitalism (facts)",
+   "url": "https://www.wikidata.org/wiki/Q42194971",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Religion and the rise of capitalism, ebook #71223",
+   "url": "https://www.gutenberg.org/ebooks/71223",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

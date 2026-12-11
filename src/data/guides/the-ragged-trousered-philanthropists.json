@@ -1,0 +1,86 @@
+{
+ "slug": "the-ragged-trousered-philanthropists",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Robert Tressell, a house painter, wrote this novel about a group of painters and decorators in the English town of Mugsborough. Frank Owen, a socialist worker, tries to show his fellow workers how their bosses exploit them, but most of them accept their lot, giving away their labor like 'philanthropists'.",
+ "whyNow": "It is a classic of working-class literature. A club can talk about work, fairness and why people accept injustice.",
+ "setting": {
+  "place": "Mugsborough, a town modeled on Hastings, England",
+  "time": "1906 to 1907; published 1914"
+ },
+ "themes": [
+  "Work",
+  "Poverty",
+  "Class",
+  "Exploitation",
+  "Socialism"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Poverty, illness, child hunger and suicide."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did Owen persuade you?",
+    "Why do the workers accept their lot?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the 'Great Money Trick'?",
+    "Why are they called philanthropists?",
+    "How does poverty affect families?",
+    "What is Tressell's solution?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does fair work look like?",
+    "How do you teach kids about wages?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn what a house painter earned in 1906."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Ragged-Trousered Philanthropists (editions)",
+   "url": "https://openlibrary.org/works/OL5723730W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Ragged-Trousered Philanthropists (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7759270",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Ragged Trousered Philanthropists, ebook #3608",
+   "url": "https://www.gutenberg.org/ebooks/3608",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

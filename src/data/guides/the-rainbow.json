@@ -1,0 +1,86 @@
+{
+ "slug": "the-rainbow",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "D.H. Lawrence's novel follows three generations of the Brangwen family, farmers in Nottinghamshire, from the 1840s to the early 1900s. It ends with Ursula Brangwen, who seeks education, independence and love as a teacher, and is left with a vision of a rainbow.",
+ "whyNow": "It was banned in Britain for indecency in 1915. A club can talk about marriage, independence and change.",
+ "setting": {
+  "place": "Nottinghamshire and Derbyshire, England",
+  "time": "1840 to 1905; published 1915"
+ },
+ "themes": [
+  "Marriage",
+  "Independence",
+  "Women",
+  "Family",
+  "Change"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Sexual content, including a same-sex relationship."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which generation interested you most?",
+    "What does the rainbow mean?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do the marriages differ?",
+    "What does Ursula want?",
+    "Why was the book banned?",
+    "How does industry change the land?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How has marriage changed in your family?",
+    "What independence do you want for your daughters?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw your family across three generations."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Rainbow (editions)",
+   "url": "https://openlibrary.org/works/OL81293W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Rainbow (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3288936",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Rainbow, ebook #28948",
+   "url": "https://www.gutenberg.org/ebooks/28948",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "slug": "rifles-for-watie",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Harold Keith's novel follows Jeff Bussey, a sixteen-year-old Kansas farm boy who joins the Union army in the Civil War. Fighting in the West, he becomes a scout and spy behind Confederate lines with Stand Watie's Cherokee cavalry, and learns that the enemy are people much like him.",
+ "whyNow": "It is a vivid story of the Civil War in the West and of growing up.",
+ "setting": {
+  "place": "Kansas, Missouri, Arkansas and Indian Territory",
+  "time": "1861 to 1865; published 1957"
+ },
+ "themes": [
+  "War",
+  "Courage",
+  "Growing up",
+  "Enemies",
+  "Loyalty"
+ ],
+ "kids": {
+  "ages": "Alone from 11",
+  "short": "11 and up",
+  "mode": "Read it with a map of the Civil War in the West.",
+  "notes": [
+   "Battle violence and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Jeff learn about the enemy?",
+    "Which battle scene stayed with you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Jeff join the army?",
+    "How does he become a spy?",
+    "What does he learn among the Confederates?",
+    "Who was Stand Watie?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you learned your enemy was like you?",
+    "How do you talk with kids about war?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up Stand Watie."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Rifles for Watie (editions)",
+   "url": "https://openlibrary.org/works/OL2161382W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Rifles for Watie (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7333277",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Rifles for Watie.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000029362912",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1958"
+ ]
+}

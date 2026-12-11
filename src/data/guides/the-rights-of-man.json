@@ -1,0 +1,81 @@
+{
+ "slug": "the-rights-of-man",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Thomas Paine wrote this defense of the French Revolution in reply to Edmund Burke. He argues that every generation has the right to govern itself, that rights come from nature, not from kings, and that hereditary monarchy is absurd. The second part proposes public pensions, education and help for the poor.",
+ "whyNow": "It is a fiery classic of democratic thought. A club can read it alongside Burke.",
+ "setting": {
+  "place": "England and France",
+  "time": "Published 1791 and 1792"
+ },
+ "themes": [
+  "Rights",
+  "Revolution",
+  "Democracy",
+  "Liberty",
+  "Equality"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it alongside Burke's Reflections for a great debate.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Were you persuaded by Paine or Burke?",
+    "Which idea seems modern?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Paine reject hereditary rule?",
+    "Where do rights come from?",
+    "What does he propose for the poor?",
+    "Why was he charged with sedition?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What rights do you think are natural?",
+    "How do you teach kids about liberty?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a short reply to Paine as Burke."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Rights of Man (editions)",
+   "url": "https://openlibrary.org/works/OL43329990W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Rights of man:",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=osu.32435010970366",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

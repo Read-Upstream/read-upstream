@@ -1,0 +1,86 @@
+{
+ "slug": "the-revolt-of-mamie-stover",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "William Bradford Huie's novel is narrated by Jim Blair, a writer who meets Mamie Stover, a beautiful Mississippi woman who has been run out of Hollywood. In Honolulu during the Second World War, she becomes a prostitute and turns her work into a highly profitable business, rebelling against the men who used her.",
+ "whyNow": "It was a best seller about sex, money and power. A club can talk about exploitation and independence.",
+ "setting": {
+  "place": "Hollywood and Honolulu",
+  "time": "The late 1930s and Second World War; published 1951"
+ },
+ "themes": [
+  "Exploitation",
+  "Money",
+  "Power",
+  "Women",
+  "War"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "18 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Prostitution, sexual content and violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you sympathize with Mamie?",
+    "What did you think of Jim?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is Mamie revolting against?",
+    "How does war create her business?",
+    "Is she free or still exploited?",
+    "How does Jim see her?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does independence cost?",
+    "How has the treatment of women changed?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare the book with the 1956 film."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Revolt of Mamie Stover (editions)",
+   "url": "https://openlibrary.org/works/OL2668631W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Revolt of Mamie Stover (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7760565",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The revolt of Mamie Stover /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=osu.32435069208767",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
