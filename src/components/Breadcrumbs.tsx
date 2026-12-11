@@ -37,11 +37,11 @@ export function Breadcrumbs({ items, className = "" }: { items: Crumb[]; classNa
   );
 }
 
-/** The first crumb for a club's pages: My Account for someone in the club (its Book Club tab), else all book clubs. */
+/** The first crumb for a club's pages: My Account for someone in the club (its My Book Clubs tab), else all book clubs. */
 export function clubRoot(inClub: boolean, slug?: string): Crumb {
   return inClub
     ? { label: "My Account", href: slug ? `/me/clubs?club=${encodeURIComponent(slug)}` : "/me/clubs" }
-    : { label: "Book clubs", href: "/clubs" };
+    : { label: "Book Clubs", href: "/clubs" };
 }
 
 /** The first crumb for a read-a-thon you organize: My Account's Events tab. */

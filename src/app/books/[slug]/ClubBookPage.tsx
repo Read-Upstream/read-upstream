@@ -7,6 +7,7 @@ import { bookReviewsFor, clubRecordsFor, copiesFor, type BookContext } from "@/l
 import { clubBookRow, type ClubBook } from "@/lib/club-books";
 import { isPublicDomain, yearLabel } from "@/lib/books";
 import { genreLabel } from "@/lib/genres";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 
 /** The page for a book a club added that isn't on any best-book list yet. */
 export async function ClubBookPage({ c }: { c: ClubBook }) {
@@ -24,9 +25,7 @@ export async function ClubBookPage({ c }: { c: ClubBook }) {
   return (
     <div className="page py-10">
       <FeedbackBook slug={c.slug} title={c.t} />
-      <p className="eyebrow">
-        <Link href="/books" className="hover:underline">Books</Link> · Added by a club
-      </p>
+      <Breadcrumbs items={[{ label: "Books", href: "/books" }, { label: c.t }]} />
       <div className="mt-4 flex flex-col gap-6 sm:flex-row sm:items-start">
         <Cover src={c.cover?.replace("-M.jpg", "-L.jpg")} title={c.t} author={c.a} className="w-36 shrink-0 sm:w-44" />
         <div className="min-w-0">

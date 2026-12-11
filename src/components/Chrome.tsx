@@ -2,9 +2,10 @@ import Link from "next/link";
 import { Mark } from "./Mark";
 import { AccountLink } from "./AccountLink";
 import { ThemeToggle } from "./ThemeToggle";
-import { NavLink } from "./NavLink";
+import { SectionLink } from "./NavLink";
 import { MobileMenu } from "./MobileMenu";
 import { SITE } from "@/lib/site";
+import { SECTIONS } from "./sections";
 
 export function Header() {
   return (
@@ -14,10 +15,13 @@ export function Header() {
           <Mark size={36} className="size-8 sm:size-9" />
           <span className="serif text-lg whitespace-nowrap text-fg sm:text-subheading">Read Upstream</span>
         </Link>
-        {/* Books is the page link; Lists sits in its sub-menu (SubNav, Jordan 11 Dec). Read-a-thons are reached from
-            the homepage hero, My Account and the footer. Phones get a menu button instead (Jordan, 11 Dec): MobileMenu. */}
+        {/* One link per section; each section's pages sit in its sub-menu (SubNav): Books (Books, Lists, Read-a-thons)
+            and Clubs (Book Clubs, Start a Book Club, Bring Your Book Club; Jordan, 11 Dec). Phones get a menu
+            button instead (Jordan, 11 Dec): MobileMenu. */}
         <nav className="hidden flex-wrap items-center gap-4 text-sm font-semibold whitespace-nowrap sm:flex">
-          <NavLink href="/books" also={["/lists"]}>Books</NavLink>
+          {SECTIONS.map((s) => (
+            <SectionLink key={s.section} section={s.section} href={s.href}>{s.label}</SectionLink>
+          ))}
           <AccountLink />
           <ThemeToggle className="-mr-2" />
         </nav>

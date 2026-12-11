@@ -22,7 +22,7 @@ export const metadata: Metadata = { title: "Events · My Account", robots: { ind
 /**
  * My Account › Events: Coming up (club meetings and read-a-thons, soonest first, six at a time), then every
  * Past event, latest first, with search and filters. Past events use the same row as upcoming ones; your
- * reviews live on the Book Club tab, the meeting page and the book's page (Jordan, 11 Dec).
+ * reviews live on the My Book Clubs tab, the meeting page and the book's page (Jordan, 11 Dec).
  */
 export default async function EventsTab() {
   const { me, clubs } = await requireAccount("/me/events");

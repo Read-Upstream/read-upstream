@@ -1,4 +1,3 @@
-import Link from "next/link";
 import type { Metadata } from "next";
 import { cookies } from "next/headers";
 import { notFound } from "next/navigation";
@@ -8,6 +7,7 @@ import { CompareTable } from "@/components/book/Compare";
 import { CopyShare } from "@/components/CopyShare";
 import { SITE } from "@/lib/site";
 import { vote } from "../actions";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 
 export const dynamic = "force-dynamic";
 
@@ -29,7 +29,7 @@ export default async function PollPage({ params, searchParams }: PageProps<"/boo
   const lead = Math.max(...Object.values(p.counts));
   return (
     <div className="page py-10">
-      <p className="eyebrow"><Link href="/books/choose" className="hover:underline">Help us choose</Link> · Vote</p>
+      <Breadcrumbs items={[{ label: "Books", href: "/books" }, { label: "Help us choose", href: "/books/choose" }, { label: "Vote" }]} />
       <h1 className="mt-2 serif text-title">{p.poll.title ?? "Which book should we read?"}</h1>
       {sp.new && (
         <div className="mt-4 card p-5">

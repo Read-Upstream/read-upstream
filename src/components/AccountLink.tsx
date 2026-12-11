@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useSyncExternalStore, useTransition } from "react";
 import { signOut } from "@/app/member-actions";
-import { NavLink } from "./NavLink";
+import { SectionLink } from "./NavLink";
 
 const subscribe = () => () => {};
 
@@ -43,7 +43,7 @@ export function AccountLink() {
     );
   return (
     <>
-      <NavLink href="/me">My Account</NavLink>
+      <SectionLink section="account" href="/me">My Account</SectionLink>
       <button type="button" disabled={pending} onClick={out} className="font-semibold text-fg hover:underline">
         {pending ? "Signing out…" : "Sign out"}
       </button>

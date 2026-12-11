@@ -4,6 +4,7 @@ import { Cover } from "@/components/Cover";
 import { bookById, bookHref } from "@/lib/books";
 import { MARATHONS } from "@/lib/marathons";
 import { creditedCovers } from "@/lib/covers";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 
 export const metadata: Metadata = {
   title: "Cover picture credits",
@@ -19,7 +20,7 @@ export default function CoverCreditsPage() {
   });
   return (
     <div className="page page-reading py-10">
-      <p className="eyebrow"><Link href="/books" className="hover:underline">Books</Link></p>
+      <Breadcrumbs items={[{ label: "Books", href: "/books" }, { label: "Cover picture credits" }]} />
       <h1 className="mt-2 serif text-title">Cover picture credits</h1>
       <p className="mt-3 text-lg">
         Most covers come from Open Library, Google Books, the Internet Archive and the Library of Congress. When none of

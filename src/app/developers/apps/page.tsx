@@ -1,9 +1,9 @@
-import Link from "next/link";
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { appsOwnedBy } from "@/lib/api";
 import { currentPerson } from "@/lib/members";
 import { AppEditor, NewApp } from "./AppForms";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Your apps", robots: { index: false } };
@@ -14,7 +14,7 @@ export default async function Apps() {
   const apps = await appsOwnedBy(me.id);
   return (
     <div className="page page-reading py-10">
-      <Link href="/developers" className="link text-sm">‹ Developers</Link>
+      <Breadcrumbs items={[{ label: "Developers", href: "/developers" }, { label: "Your apps" }]} />
       <h1 className="mt-4 text-title">Your apps</h1>
       <p className="mt-3 text-lg">
         Register an app to get a client ID and secret. Members approve it on Read Upstream before it sees anything of theirs.
