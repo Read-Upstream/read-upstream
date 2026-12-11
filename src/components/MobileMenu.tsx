@@ -6,12 +6,13 @@ import { useEffect, useId, useState } from "react";
 import { accountMenu } from "@/app/member-actions";
 import { useSignedIn, useSignOut } from "./AccountLink";
 import { NavLink } from "./NavLink";
+import { BOOKS_TABS } from "./SubNav";
 import { ThemeToggle } from "./ThemeToggle";
 
 type Who = { name: string; organizer: boolean } | null;
 
 /**
- * Phones: the header's links fold into a menu button (Jordan, 11 Dec). The menu holds Books and Lists, My Account
+ * Phones: the header's links fold into a menu button (Jordan, 11 Dec). The menu holds Books with its tabs, My Account
  * with its tabs (Dashboard only for organizers), Sign in or Sign out, and the light/dark switch. Who is signed
  * in, and whether they organize, is asked for the first time the menu opens, so pages stay cacheable.
  */
@@ -57,8 +58,14 @@ export function MobileMenu() {
         <div id={id} className="absolute inset-x-0 top-full z-40 border-b border-line bg-page shadow-md">
           <nav aria-label="Menu" className="page py-3 text-base font-semibold" onClick={(e) => (e.target as HTMLElement).closest("a") && close()}>
             <ul>
-              <li><NavLink href="/books" className="flex min-h-11 items-center">Books</NavLink></li>
-              <li><NavLink href="/lists" className="flex min-h-11 items-center">Lists</NavLink></li>
+              <li>
+                <NavLink href="/books" also={["/lists"]} className="flex min-h-11 items-center">Books</NavLink>
+                <ul className="border-l border-line pl-4">
+                  {BOOKS_TABS.map((t) => (
+                    <li key={t.href}><NavLink href={t.href} exact className="flex min-h-11 items-center font-normal">{t.label}</NavLink></li>
+                  ))}
+                </ul>
+              </li>
               {signedIn ? (
                 <li className="mt-2 border-t border-line pt-2">
                   <NavLink href="/me" className="flex min-h-11 items-center">My Account</NavLink>

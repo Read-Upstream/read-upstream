@@ -14,11 +14,10 @@ export function Header() {
           <Mark size={36} className="size-8 sm:size-9" />
           <span className="serif text-lg whitespace-nowrap text-fg sm:text-subheading">Read Upstream</span>
         </Link>
-        {/* Books and Lists are the page links (Jordan, 11 Dec); read-a-thons are reached from the homepage hero,
-            My Account and the footer. Phones get a menu button instead (Jordan, 11 Dec): MobileMenu. */}
+        {/* Books is the page link; Lists sits in its sub-menu (SubNav, Jordan 11 Dec). Read-a-thons are reached from
+            the homepage hero, My Account and the footer. Phones get a menu button instead (Jordan, 11 Dec): MobileMenu. */}
         <nav className="hidden flex-wrap items-center gap-4 text-sm font-semibold whitespace-nowrap sm:flex">
-          <NavLink href="/books">Books</NavLink>
-          <NavLink href="/lists">Lists</NavLink>
+          <NavLink href="/books" also={["/lists"]}>Books</NavLink>
           <AccountLink />
           <ThemeToggle className="-mr-2" />
         </nav>
