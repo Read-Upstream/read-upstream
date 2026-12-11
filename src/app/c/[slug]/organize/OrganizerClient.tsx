@@ -14,6 +14,7 @@ import {
   saveDetails,
   saveMeetingAction,
   addPastMeetingAction,
+  removePastBookAction,
   setRole,
   setWhoCanInvite,
   setInvitePrompt,
@@ -23,6 +24,7 @@ import {
   type DetailsInput,
 } from "@/app/club-actions";
 import { InvitePanel, ProposalList } from "../MemberArea";
+import { PastBooksImport } from "./PastBooksImport";
 import type { OrganizerData as OrganizerView } from "@/lib/organizer";
 import type { Meeting } from "@/lib/types";
 import {
@@ -664,7 +666,7 @@ function Dashboard({ auth, view, setView }: { auth: Auth; view: OrganizerView; s
       </div>
 
       <Meetings auth={auth} view={view} setView={setView} />
-      <PastBooks auth={auth} view={view} setView={setView} />
+      <PastBooksImport auth={auth} view={view} setView={setView} />
       <p className="mt-4 text-sm text-fg-muted">
         <a href={`/c/${c.slug}/download`} className="link">Download your club&rsquo;s record</a>: every
         meeting, rating and question, as a spreadsheet file. It&rsquo;s yours to keep.
@@ -755,6 +757,9 @@ function Meetings({ auth, view, setView }: { auth: Auth; view: OrganizerView; se
                     <Link href={`/c/${c.slug}/m/${m.number}#came`} className="link text-sm">Who came</Link>
                   )}
                 </div>
+                {m.imported && !m.notes && !m.results.members_rated && (
+                  <RemovePastBook auth={auth} setView={setView} number={m.number} />
+                )}
                 <button type="button" onClick={() => setEditing(m.number)} className="btn-secondary btn-sm">
                   Edit
                 </button>
@@ -795,6 +800,27 @@ function Meetings({ auth, view, setView }: { auth: Auth; view: OrganizerView; se
         </button>
       )}
     </section>
+  );
+}
+
+/** Takes a book from the reading history back off, after a second tap. Later meetings move down a number. */
+function RemovePastBook({ auth, setView, number }: { auth: Auth; setView: (v: OrganizerView) => void; number: number }) {
+  const [sure, setSure] = useState(false);
+  const act = useAction(auth, setView);
+  if (!sure)
+    return (
+      <button type="button" onClick={() => setSure(true)} className="btn-quiet btn-sm">
+        Remove
+      </button>
+    );
+  return (
+    <span className="flex items-center gap-2 text-sm">
+      {act.error ? <span role="alert">{act.error}</span> : <span>Remove?</span>}
+      <button type="button" disabled={act.pending} onClick={() => act.run(() => removePastBookAction(auth, number))} className="btn-secondary btn-sm">
+        {act.pending ? "Removing…" : "Yes"}
+      </button>
+      <button type="button" onClick={() => setSure(false)} className="btn-quiet btn-sm">No</button>
+    </span>
   );
 }
 
@@ -1475,53 +1501,6 @@ function HistoryStep({
         No list handy? Skip this. You can paste it later from Edit club, or add meetings one at a time.
       </p>
     </>
-  );
-}
-
-function PastBooks({ auth, view, setView }: { auth: Auth; view: OrganizerView; setView: (v: OrganizerView) => void }) {
-  const [open, setOpen] = useState(false);
-  const [draft, setDraft] = useState<HistoryDraft>({ text: "", newestFirst: false, total: "" });
-  const act = useAction(auth, setView);
-  const today = todayISO();
-  const c = view.chapter;
-  // Only while every past meeting came from a paste (or there are none yet).
-  if (c.meetings.some((m) => m.date < today && !m.imported)) return null;
-  if (c.meetings.some((m) => m.imported && (m.results.members_rated > 0 || m.notes))) return null;
-  return (
-    <section className="mt-10" aria-labelledby="pastbooks">
-      <div className="flex items-center gap-2">
-        <ShelfIcon size={28} />
-        <h2 id="pastbooks" className="text-heading">Books you read before you came here</h2>
-      </div>
-      {open ? (
-        <div className="card mt-4 space-y-5 p-5">
-          <HistoryStep view={view} draft={draft} setDraft={setDraft} />
-          {act.error && <p role="alert" className="font-semibold">{act.error}</p>}
-          <div className="flex flex-wrap gap-2">
-            <button
-              type="button"
-              disabled={act.pending || !draft.text.trim()}
-              onClick={() =>
-                act.run(
-                  () => importHistoryAction(auth, { text: draft.text, newestFirst: draft.newestFirst, total: draft.total ? Number(draft.total) : null }),
-                  () => setOpen(false),
-                )
-              }
-              className="btn-primary"
-            >
-              {act.pending ? "Saving and finding covers…" : "Save these books"}
-            </button>
-            <button type="button" onClick={() => setOpen(false)} className="btn-secondary">Cancel</button>
-          </div>
-        </div>
-      ) : (
-        <div className="mt-3">
-          <p className="text-fg-muted">Paste your old list from a spreadsheet or notes, and your page shows everything you&rsquo;ve read together.</p>
-          <button type="button" onClick={() => setOpen(true)} className="btn-secondary mt-3">Paste in past books</button>
-          {act.saved && <p role="status" className="mt-2 text-fg-muted">Saved.</p>}
-        </div>
-      )}
-    </section>
   );
 }
 

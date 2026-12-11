@@ -6,8 +6,11 @@ import { autoAnnounce } from "@/lib/club-email";
 import { headers } from "next/headers";
 import { createHash } from "crypto";
 import { randomBytes } from "crypto";
-import { createClub, placeHistory, rawChapter, removeMeeting, saveMeeting, updateClub, type ChapterPatch, type NewMeeting } from "@/lib/db";
+import { cancelMeetingRow, createClub, placeHistory, rawChapter, removeMeeting, saveMeeting, updateClub, type ChapterPatch, type NewMeeting } from "@/lib/db";
 import { MAX_HISTORY_ROWS, parseHistory, placeDates } from "@/lib/history";
+import { matchBook, readPaste, type PastBookRow } from "@/lib/past-books";
+import { planPastBooks } from "@/lib/past-books-plan";
+import { bookByTitle, titleKey } from "@/lib/books";
 import { organizerAccess, withExtras, type OrganizerData } from "@/lib/organizer";
 import { cleanMix } from "@/lib/tag-list";
 import { addMember, currentPerson, getProposal, removeMember, setProposalStatus } from "@/lib/members";
@@ -24,7 +27,7 @@ import {
   scheduleText,
   suggestName,
 } from "@/lib/clubs";
-import { lookupBook } from "@/lib/covers";
+import { catalogCover, lookupBook } from "@/lib/covers";
 import { cleanVideoUrl, isTimeZone } from "@/lib/where";
 import { addSignup } from "@/lib/signups";
 import { UNDATED, addDays, isUndated, isValidISODate, todayISO } from "@/lib/dates";
@@ -427,6 +430,92 @@ export async function importHistoryAction(a: Auth, input: HistoryInput): Promise
     rows,
     move: upcoming.map((m, i) => ({ from: m.number, to: after + i })),
   });
+  return refreshed(a);
+}
+
+// ---------- Reading history: paste, check, save (Jordan, 11 Dec) ----------
+
+export type PastBooksPreview = { ok: true; rows: PastBookRow[]; ai: boolean } | { ok: false; error: string };
+
+/**
+ * Reads a pasted list of past books (with Claude when it is set up), matches each title to a book, and hands the
+ * rows back for the organizer to check. Nothing is saved yet.
+ */
+export async function previewPastBooksAction(a: Auth, text: string): Promise<PastBooksPreview> {
+  const v = await organizerAccess(a.slug, a.key);
+  if (!v) return NO_ACCESS;
+  const paste = String(text ?? "").slice(0, 60000);
+  if (!paste.trim()) return { ok: false, error: "Paste your list first." };
+  const { rows, ai } = await readPaste(paste);
+  if (!rows.length) return { ok: false, error: "We couldn't find any books in that. Put one book per line and try again." };
+  const have = new Set(v.chapter.meetings.filter((m) => m.book_title).map((m) => titleKey(m.book_title!)));
+  const matched = await mapLimit(rows, 6, (r) => matchBook(r.title, r.author));
+  const seen = new Set<string>();
+  return {
+    ok: true,
+    ai,
+    rows: rows.map((r, i) => {
+      const k = titleKey(matched[i].title);
+      const already = have.has(k) || seen.has(k);
+      seen.add(k);
+      return { ...matched[i], month: r.month, year: r.year, already };
+    }),
+  };
+}
+
+export type PastBookSave = { title: string; author: string | null; cover: string | null; month: number; year: number };
+
+const COVER_HOSTS = /^https:\/\/(covers\.openlibrary\.org|books\.google\.com|books\.googleusercontent\.com|[a-z0-9-]+\.supabase\.co)\//;
+
+/**
+ * Saves the checked books as past meetings, each in the month the club read it. They go in by date among the
+ * meetings already here, and every meeting is numbered again in date order.
+ */
+export async function savePastBooksAction(a: Auth, input: PastBookSave[]): Promise<Result> {
+  const v = await organizerAccess(a.slug, a.key);
+  if (!v) return NO_ACCESS;
+  const list = (Array.isArray(input) ? input : []).slice(0, MAX_HISTORY_ROWS);
+  if (!list.length) return { ok: false, error: "Tick at least one book." };
+  const books = list.map((b) => ({
+    title: clean(b.title, 200),
+    author: clean(b.author, 120) || null,
+    cover: typeof b.cover === "string" && COVER_HOSTS.test(b.cover) ? b.cover.slice(0, 500) : null,
+    month: Math.round(Number(b.month)),
+    year: Math.round(Number(b.year)),
+  }));
+  if (books.some((b) => !b.title)) return { ok: false, error: "Every book needs a title." };
+  const ms = v.chapter.meetings;
+  const plan = planPastBooks(ms, books, todayISO());
+  if (!plan.ok) return plan;
+  const rows: NewMeeting[] = books.map((b, i) => {
+    const known = bookByTitle(b.title);
+    return {
+      number: plan.numbers[i],
+      date: plan.dates[i],
+      date_precision: "month",
+      club_rating: null,
+      imported: true,
+      book_title: b.title,
+      book_author: b.author ?? known?.a ?? null,
+      book_cover_url: b.cover ?? (known ? catalogCover(known) : null),
+    };
+  });
+  await placeHistory(v.chapter.id, { remove: [], rows, move: plan.move });
+  // A club that read books before the month it said it started actually started then.
+  const earliest = [...plan.dates].sort()[0].slice(0, 8) + "01";
+  if (!v.chapter.founded || earliest < v.chapter.founded) await updateClub(v.chapter.id, { founded: earliest });
+  return refreshed(a);
+}
+
+/** Takes a book from the reading history back off, as long as nobody has recorded anything on it. */
+export async function removePastBookAction(a: Auth, number: number): Promise<Result> {
+  const v = await organizerAccess(a.slug, a.key);
+  if (!v) return NO_ACCESS;
+  const m = v.chapter.meetings.find((x) => x.number === number);
+  if (!m) return refreshed(a);
+  if (!m.imported || m.notes || m.results.members_rated > 0) return { ok: false, error: "This meeting has a record, so it stays." };
+  const later = v.chapter.meetings.filter((x) => x.number > number).map((x) => x.number);
+  await cancelMeetingRow(v.chapter.id, number, later);
   return refreshed(a);
 }
 

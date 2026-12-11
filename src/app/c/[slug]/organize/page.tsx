@@ -6,6 +6,8 @@ import { OrganizerGate } from "./OrganizerGate";
 import { OrganizerClient } from "./OrganizerClient";
 
 export const dynamic = "force-dynamic";
+// Reading a long pasted history and matching every title can take most of a minute.
+export const maxDuration = 120;
 export const metadata: Metadata = {
   title: "Edit club",
   robots: { index: false, follow: false },
