@@ -1,0 +1,70 @@
+{
+ "slug": "1929",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Andrew Ross Sorkin, the financial journalist behind Too Big to Fail, tells the story of the 1929 stock market crash through the bankers, brokers, politicians and ordinary investors who lived it. He follows the borrowed-money boom of the late 1920s, the panic of October, and the failed efforts to stop the fall, and shows how the crash fed the Great Depression.",
+ "whyNow": "Every generation thinks its boom is different. Sorkin's portrait of easy credit, celebrity financiers and regulators who looked away gives a club a sharp way to talk about markets, risk and human nature today.",
+ "setting": {
+  "place": "New York, Washington and Wall Street",
+  "time": "The late 1920s and early 1930s; published 2025"
+ },
+ "themes": [
+  "Speculation and greed",
+  "Easy credit",
+  "Regulation",
+  "Panic",
+  "Power and responsibility",
+  "The Great Depression"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "A grown-up history; a teen who follows the markets could read it alongside a parent.",
+  "notes": [
+   "No graphic content; the pain is financial and personal."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you know how the crash actually happened before you read this?",
+    "Which figure in the book did you find most fascinating?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who, if anyone, should carry the blame for the crash?",
+    "Buying stocks on borrowed money drove the boom. Where do you see the same pattern today?",
+    "Could the government have stopped the panic? Should it have tried?",
+    "Sorkin writes about the people more than the numbers. Did that help you understand the economics?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Have you ever been caught up in a craze, financial or otherwise?",
+    "What would you teach your kids about money and risk from this story?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Could it happen again? What would the warning signs be?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

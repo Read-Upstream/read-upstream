@@ -1,0 +1,69 @@
+{
+ "slug": "the-mysterious-case-of-rudolf-diesel",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Douglas Brunt tells the story of Rudolf Diesel, the inventor of the diesel engine, who vanished from a steamship crossing the English Channel in 1913, on the eve of World War I. Brunt describes Diesel's life and invention, the oil and coal interests of the day and the arms race, and weighs the theories about what happened to him.",
+ "whyNow": "It is a true mystery wrapped in a history of the machine that changed the world. A club gets a real case to argue over, and questions about invention, money and power.",
+ "setting": {
+  "place": "Germany, France, Britain and the English Channel",
+  "time": "The 1850s to 1913; published 2023"
+ },
+ "themes": [
+  "Invention",
+  "Mystery",
+  "Industry and power",
+  "The road to World War I",
+  "Ambition"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A good read for a teen who likes engines, history or mysteries.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you know about Rudolf Diesel before?",
+    "What do you think happened to him?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Which theory about his disappearance does the book make most convincing?",
+    "Why did Diesel's engine threaten powerful interests?",
+    "How was his invention tied to the coming war?",
+    "Does Brunt's case persuade you, or is it speculation?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What invention changed your family's life?",
+    "How do you encourage kids to invent and tinker?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "If you could ask Diesel one question, what would it be?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

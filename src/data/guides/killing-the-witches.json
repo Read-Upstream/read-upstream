@@ -1,0 +1,69 @@
+{
+ "slug": "killing-the-witches",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Bill O'Reilly and Martin Dugard tell the story of the Salem witch trials of 1692, when accusations among a group of girls in Massachusetts led to the hanging of nineteen people, and trace the trials' roots in Puritan belief and their legacy in American life.",
+ "whyNow": "Salem is the classic American story of fear turning into mass accusation. A club can talk about how communities turn on their own, and where we see the same pattern today.",
+ "setting": {
+  "place": "Salem and Massachusetts Bay Colony",
+  "time": "1692, with its background and aftermath; published 2022"
+ },
+ "themes": [
+  "Fear and hysteria",
+  "Justice",
+  "Religion",
+  "Community",
+  "Accusation"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Good paired with a school reading of The Crucible.",
+  "notes": [
+   "Executions and harsh punishments."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think you knew about Salem before reading?",
+    "Which victim's story moved you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did the accusations spread so fast?",
+    "Why did the authorities believe the accusers?",
+    "What finally stopped the trials?",
+    "Where do you see 'witch hunts' today?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Have you seen a group turn on someone unfairly?",
+    "How do you teach your kids to stand up when a crowd is wrong?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Could a Salem happen again? Where?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "slug": "schindlers-list",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Thomas Keneally tells the true story of Oskar Schindler, a German businessman, Nazi Party member and bon vivant, who came to occupied Krakow to make money from a factory and ended up saving about 1,200 Jews from the Holocaust by employing and protecting them. Keneally wrote it as a novel, based on interviews with survivors. It was published in Britain as Schindler's Ark.",
+ "whyNow": "It is one of the great stories of rescue in the middle of horror, and the basis of Steven Spielberg's film. A club can talk about how an unlikely man becomes good, and what each of us would do.",
+ "setting": {
+  "place": "Krakow and the Plaszow camp, Poland, and Brunnlitz, Czechoslovakia",
+  "time": "1939 to 1945; published 1982"
+ },
+ "themes": [
+  "Rescue and moral courage",
+  "Evil",
+  "Unlikely heroes",
+  "Survival",
+  "Memory"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Best read by an older teen with a parent, perhaps before watching the film together.",
+  "notes": [
+   "Brutal violence and killing.",
+   "Sexual references."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Had you seen the film? How did the book compare?",
+    "What did you make of Schindler at the start?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Schindler change? Did the book answer that for you?",
+    "Amon Goeth and Schindler had much in common. What set them apart?",
+    "Keneally calls it a novel though it's true. Does that matter?",
+    "What does the story say about ordinary people under evil regimes?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would it have taken for you to act as Schindler did?",
+    "How do you teach your kids about the Holocaust?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What is the one thing you'll remember from this book?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Booker Prize, 1982 (as Schindler's Ark)"
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "slug": "chaos",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Tom O'Neill, a journalist, set out in 1999 to write a magazine piece on the Manson murders and spent twenty years on it instead. He questions the official story of how Charles Manson got his followers to kill in 1969, and follows leads to the Los Angeles police and prosecutors, the CIA's mind-control research and the drug culture of the 1960s, while admitting what he could not prove.",
+ "whyNow": "It is a gripping, unsettling book about how official stories get made and how far a reporter can chase the truth. A club gets plenty to argue about: what counts as evidence, and when suspicion becomes conspiracy thinking.",
+ "setting": {
+  "place": "Los Angeles and San Francisco",
+  "time": "The 1960s, and O'Neill's search from 1999; published 2019"
+ },
+ "themes": [
+  "Truth and official stories",
+  "Obsession",
+  "Government secrecy",
+  "Crime and justice",
+  "The 1960s",
+  "Evidence"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult book, best kept for grown-ups.",
+  "notes": [
+   "Detailed accounts of brutal murders.",
+   "Drug use and sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you believe about the Manson murders before reading this?",
+    "Did the book convince you, unsettle you, or both?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "O'Neill admits he can't prove his biggest theory. Does that make the book more or less trustworthy?",
+    "Where is the line between healthy suspicion and conspiracy thinking?",
+    "What did the book suggest about how prosecutors and police shape a story?",
+    "Why did O'Neill keep going for twenty years? Was it worth it?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you decide what to believe when experts disagree?",
+    "What do you teach your kids about questioning authority?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What one question from this book would you still like answered?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

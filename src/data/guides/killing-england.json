@@ -1,0 +1,69 @@
+{
+ "slug": "killing-england",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Bill O'Reilly and Martin Dugard tell the story of the American Revolution through its main figures, including George Washington, Benjamin Franklin and King George III, and its key battles, from the early fighting to the victory at Yorktown in 1781.",
+ "whyNow": "It is a brisk, readable telling of the founding war, with plenty of drama. A club can talk about what made the Revolution succeed and what kind of men led it.",
+ "setting": {
+  "place": "America, Britain and France",
+  "time": "1776 to 1783; published 2017"
+ },
+ "themes": [
+  "Revolution",
+  "Leadership",
+  "Courage",
+  "Liberty",
+  "War"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "A teen studying American history could read it alongside a parent.",
+  "notes": [
+   "Battle violence, sometimes graphic."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which part of the Revolution was new to you?",
+    "Which figure came most alive?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did the Americans win against a much greater power?",
+    "How does the book portray George Washington as a leader?",
+    "What did France's help mean for the war's outcome?",
+    "Does the 'Killing' series format help or hurt the history?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Would you have been a patriot or a loyalist? Be honest.",
+    "How do you teach your kids about the founding?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What one lesson from the Revolution matters most today?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

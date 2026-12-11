@@ -1,0 +1,71 @@
+{
+ "slug": "hillbilly-elegy",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "J. D. Vance tells of growing up poor in Middletown, Ohio, with family roots in the hills of eastern Kentucky, raised largely by his fierce, foul-mouthed grandparents while his mother struggled with addiction. He writes of how he escaped through the Marines, Ohio State and Yale Law School, and what he thinks has gone wrong for the white working class of Appalachia and the Rust Belt.",
+ "whyNow": "It became a bestseller explaining a part of America many readers didn't know, and its author is now Vice President, which makes it more argued about than ever. A club can talk about family, culture, personal responsibility and opportunity.",
+ "setting": {
+  "place": "Middletown, Ohio, and Jackson, Kentucky",
+  "time": "The 1980s to the 2010s; published 2016"
+ },
+ "themes": [
+  "Family",
+  "Class",
+  "Addiction",
+  "Personal responsibility",
+  "Opportunity",
+  "Culture"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "A good book for a parent and older teen to read and talk over.",
+  "notes": [
+   "Frequent strong language.",
+   "Family violence and drug addiction."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What scene from Vance's childhood stayed with you?",
+    "What did you think of Mamaw?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Vance blames both culture and economics for the struggles he describes. Which does he stress, and do you agree?",
+    "What made the difference for him? Could it be repeated for others?",
+    "Some readers from Appalachia say the book misrepresents them. What do you think?",
+    "How does knowing where Vance went later change how you read it?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who was the Mamaw or Papaw in your life?",
+    "What do you want to pass on to your kids about hard work and family loyalty?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What does this book ask of people who grew up with more?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
