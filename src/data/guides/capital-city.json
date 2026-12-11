@@ -1,0 +1,80 @@
+{
+ "slug": "capital-city",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Samuel Stein, an urban planner, argues that real estate has become a dominant force in city politics and economics, creating what he calls the 'real estate state.' He shows how planning shapes gentrification and rising rents, pushing out working families.",
+ "whyNow": "It is a sharp critique of how cities are planned and for whom.",
+ "setting": {
+  "place": "New York and global cities",
+  "time": "Published 2019"
+ },
+ "themes": [
+  "Cities",
+  "Housing",
+  "Power",
+  "Fairness"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who are cities built for?",
+    "Is gentrification good or bad?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the real estate state?",
+    "How do planners shape rents?",
+    "What happens to displaced families?",
+    "What alternatives does Stein offer?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Has your neighborhood changed?",
+    "Where will your kids be able to live?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up rent changes in your city over 20 years."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Capital City (editions)",
+   "url": "https://openlibrary.org/works/OL21621849W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Capital city : gentrification and the real estate state /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2gm8233b",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

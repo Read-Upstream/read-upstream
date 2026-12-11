@@ -1,0 +1,74 @@
+{
+ "slug": "unlocked",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Pete Etchells, a psychologist, examines the science of screen time and argues that the evidence for screens causing widespread harm to children is weaker than many headlines claim. He urges parents to think about how screens are used rather than simply how long.",
+ "whyNow": "It gives parents a calmer, evidence-based look at screens.",
+ "setting": {
+  "place": "Modern family life",
+  "time": "Published 2024"
+ },
+ "themes": [
+  "Screens",
+  "Evidence",
+  "Parenting",
+  "Balance"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "16 and up",
+  "mode": "For parents.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Has the book changed your view of screens?",
+    "What matters more than hours?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is the research so mixed?",
+    "What does Etchells say about moral panics?",
+    "Which uses of screens are healthy?",
+    "What does he recommend?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What screen rules work in your home?",
+    "How do you model screen use?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make a family screen plan together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Unlocked (editions)",
+   "url": "https://openlibrary.org/works/OL37575078W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

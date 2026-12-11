@@ -1,0 +1,68 @@
+{
+ "slug": "the-theft-of-a-decade",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Joseph Sternberg, a Wall Street Journal columnist, argues that millennials, the generation born in the 1980s and 1990s, were hit hard by the 2008 financial crisis and by policies on housing, education, pensions and jobs that served older generations at their expense.",
+ "whyNow": "It explains why young families have struggled to build security.",
+ "setting": {
+  "place": "The United States and Europe",
+  "time": "Published 2019"
+ },
+ "themes": [
+  "Generations",
+  "Economics",
+  "Fairness",
+  "Opportunity"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was a decade stolen?",
+    "Who is to blame?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did 2008 do to young workers?",
+    "Why are houses so expensive?",
+    "What about student debt?",
+    "What reforms does Sternberg want?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do generations in your family compare economically?",
+    "What do you want for your kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare your first home or job with your parents'."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

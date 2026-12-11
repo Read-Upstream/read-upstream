@@ -1,0 +1,74 @@
+{
+ "slug": "8-billion-and-counting",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jennifer Sciubba, a demographer, explains how births, deaths and migration shape the world's politics and economy. She shows how aging societies, youthful ones and migrant flows create different challenges, and argues that population is not destiny but a force we can understand.",
+ "whyNow": "It is a clear introduction to how population shapes our world.",
+ "setting": {
+  "place": "The world",
+  "time": "Published 2022"
+ },
+ "themes": [
+  "Population",
+  "Migration",
+  "Aging",
+  "Politics"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about population?",
+    "Is population destiny?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What happens in aging societies?",
+    "What about youthful ones?",
+    "How does migration change countries?",
+    "What should governments do?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How has your family moved across generations?",
+    "How do you talk with kids about population?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up your country's population pyramid."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "8 Billion and Counting (editions)",
+   "url": "https://openlibrary.org/works/OL25334425W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

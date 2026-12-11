@@ -1,0 +1,80 @@
+{
+ "slug": "our-kids",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Robert Putnam starts in his hometown of Port Clinton, Ohio, where in the 1950s children of all classes had similar chances. He shows how a growing gap in family stability, parenting, schools and community now separates the futures of rich and poor American children.",
+ "whyNow": "It is a moving, data-rich look at the opportunity gap.",
+ "setting": {
+  "place": "Port Clinton, Ohio, and across America",
+  "time": "Published 2015"
+ },
+ "themes": [
+  "Opportunity",
+  "Family",
+  "Class",
+  "Community"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Hard stories of poverty and neglect."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Whose story moved you most?",
+    "What closes the gap?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How was Port Clinton different in the 1950s?",
+    "What role does family structure play?",
+    "What about schools?",
+    "What does Putnam propose?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What advantages does your family pass on?",
+    "How can you help other kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Volunteer with a local youth program."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Our Kids (editions)",
+   "url": "https://openlibrary.org/works/OL17094211W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Our kids : the American Dream in crisis /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h29z90f6q",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
