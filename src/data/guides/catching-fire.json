@@ -1,0 +1,79 @@
+{
+ "slug": "catching-fire",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Suzanne Collins's second Hunger Games novel follows Katniss Everdeen after she and Peeta survived the Games. On their victory tour, signs of rebellion spread through the districts, and President Snow forces them back into the arena for the 75th Games, the Quarter Quell.",
+ "whyNow": "It is a gripping sequel about rebellion and survival.",
+ "setting": {
+  "place": "Panem",
+  "time": "Published 2009"
+ },
+ "themes": [
+  "Rebellion",
+  "Survival",
+  "Love",
+  "Power"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Read The Hunger Games first.",
+  "notes": [
+   "Violence and deaths."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why does Snow fear Katniss?",
+    "Who are the allies?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What happens on the victory tour?",
+    "What is the Quarter Quell?",
+    "Who is Finnick?",
+    "What happens at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When is rebellion right?",
+    "How do you talk about violent books with kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Mockingjay next."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Catching Fire (editions)",
+   "url": "https://openlibrary.org/works/OL5735360W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Catching Fire (facts)",
+   "url": "https://www.wikidata.org/wiki/Q837140",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

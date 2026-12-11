@@ -1,0 +1,79 @@
+{
+ "slug": "children-of-blood-and-bone",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Tomi Adeyemi's fantasy, inspired by West African mythology, follows Zélie Adebola in the kingdom of Orïsha, where the king killed the maji and stripped magic away. When Zélie meets the runaway Princess Amari, who has stolen a scroll that can restore magic, they set out together, hunted by Amari's brother Inan.",
+ "whyNow": "It is a bestselling, action-packed fantasy about oppression and power.",
+ "setting": {
+  "place": "The kingdom of Orïsha",
+  "time": "Published 2018"
+ },
+ "themes": [
+  "Oppression",
+  "Magic",
+  "Family",
+  "Revenge"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Fine for teens.",
+  "notes": [
+   "Violence, death and torture."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Inan good or bad?",
+    "Should magic return?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did the king destroy magic?",
+    "How do Zélie and Amari team up?",
+    "What is the sacred ritual?",
+    "What does the ending set up?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with teens about oppression?",
+    "What heritage do you want to reclaim?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about Yoruba orishas."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Children of Blood and Bone (editions)",
+   "url": "https://openlibrary.org/works/OL19659793W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Children of Blood and Bone (facts)",
+   "url": "https://www.wikidata.org/wiki/Q53152820",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

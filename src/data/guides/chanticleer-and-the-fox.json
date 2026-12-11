@@ -1,0 +1,82 @@
+{
+ "slug": "chanticleer-and-the-fox",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Barbara Cooney adapted and illustrated Chaucer's 'Nun's Priest's Tale.' Chanticleer, a proud rooster with a wonderful crow, lives on a poor widow's farm. A sly fox flatters him into closing his eyes to sing, grabs him and runs off, until Chanticleer outwits him.",
+ "whyNow": "It is a Caldecott winner, a beautiful retelling of Chaucer.",
+ "setting": {
+  "place": "A medieval English farm",
+  "time": "Published 1958"
+ },
+ "themes": [
+  "Pride",
+  "Flattery",
+  "Cleverness",
+  "Fables"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read it aloud.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Chanticleer escape?",
+    "Why did he fall for the flattery?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Chanticleer dream?",
+    "How does the fox trick him?",
+    "How does he trick the fox back?",
+    "What's the moral?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has flattery fooled you?",
+    "How do you teach kids to spot tricks?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read a bit of Chaucer aloud."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Chanticleer and the Fox (editions)",
+   "url": "https://openlibrary.org/works/OL3244575W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Chanticleer and the Fox (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5072668",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1959"
+ ]
+}

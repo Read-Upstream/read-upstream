@@ -1,0 +1,79 @@
+{
+ "slug": "the-city-of-god",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Augustine of Hippo wrote this vast work after the sack of Rome in 410, when pagans blamed Christianity. He contrasts two cities, the earthly city built on love of self and the city of God built on love of God, and traces their history from creation to the end of time.",
+ "whyNow": "It is one of the most influential works of Christian thought.",
+ "setting": {
+  "place": "Hippo, North Africa",
+  "time": "Written 413 to 426"
+ },
+ "themes": [
+  "Faith",
+  "History",
+  "Politics",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Read selected books with a guide.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What are the two cities?",
+    "How should Christians relate to politics?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Rome fall, according to Augustine?",
+    "What does he say about pagan gods?",
+    "How does he see history?",
+    "What is peace?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which city do you serve?",
+    "How does faith shape your citizenship?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Book 19 on peace."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The City of God (editions)",
+   "url": "https://openlibrary.org/works/OL10726929W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The City of God (facts)",
+   "url": "https://www.wikidata.org/wiki/Q212318",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

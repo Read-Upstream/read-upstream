@@ -1,0 +1,88 @@
+{
+ "slug": "carry-on-mr-bowditch",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jean Lee Latham's novel tells the true story of Nathaniel Bowditch of Salem, Massachusetts, who was indentured as a boy and had to leave school, but taught himself mathematics, astronomy and languages. He went to sea and wrote The New American Practical Navigator, still used today.",
+ "whyNow": "It is a Newbery winner about self-education and perseverance.",
+ "setting": {
+  "place": "Salem and the high seas",
+  "time": "1773 to 1838; published 1955"
+ },
+ "themes": [
+  "Self-education",
+  "Perseverance",
+  "Science",
+  "Sea"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Read it aloud together.",
+  "notes": [
+   "Deaths of family members."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Nat teach himself?",
+    "What does 'sailing by ash breeze' mean?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why must Nat leave school?",
+    "How does he learn Latin?",
+    "What mistakes did he find in the navigation books?",
+    "How did his book save lives?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How have you taught yourself something?",
+    "How do you encourage curiosity?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn to find the North Star."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Carry On, Mr. Bowditch (editions)",
+   "url": "https://openlibrary.org/works/OL1153387W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Carry On, Mr. Bowditch (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5046783",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Carry on, Mr. Bowditch /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000044243555",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1956"
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "cinderella",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Charles Perrault's 1697 fairy tale tells of a kind young woman forced into servitude by her stepmother and stepsisters. With the help of her fairy godmother, a pumpkin coach and glass slippers, she attends the prince's ball, and the slipper she leaves behind leads him to her.",
+ "whyNow": "It is the classic version of the most famous fairy tale.",
+ "setting": {
+  "place": "A kingdom in old France",
+  "time": "Published 1697"
+ },
+ "themes": [
+  "Kindness",
+  "Hope",
+  "Forgiveness",
+  "Fairy tales"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read it aloud.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What made Cinderella good?",
+    "Was the fairy godmother fair?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Cinderella mistreated?",
+    "What does she get to go to the ball?",
+    "Why must she leave by midnight?",
+    "How does Perrault end it?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which fairy tales did you love?",
+    "What does Cinderella teach about kindness?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare with the Grimms' Aschenputtel."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Cinderella (editions)",
+   "url": "https://openlibrary.org/works/OL23868W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Cinderella (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2944224",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Cinderella, or, The little glass slipper /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002154055",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

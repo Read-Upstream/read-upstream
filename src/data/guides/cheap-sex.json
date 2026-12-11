@@ -1,0 +1,74 @@
+{
+ "slug": "cheap-sex",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mark Regnerus, a sociologist, argues that the Pill, pornography and online dating have made sex 'cheap,' easy to get, and that this has changed relationships, delayed marriage and especially harmed men's motivation to commit.",
+ "whyNow": "It is a provocative sociological look at modern relationships.",
+ "setting": {
+  "place": "The United States",
+  "time": "Published 2017"
+ },
+ "themes": [
+  "Sexuality",
+  "Marriage",
+  "Technology",
+  "Society"
+ ],
+ "kids": {
+  "ages": "Not for kids",
+  "short": "Adults",
+  "mode": "For adults.",
+  "notes": [
+   "Frank discussion of sexual behavior and pornography."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did his argument convince you?",
+    "What would critics say?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does 'cheap sex' mean?",
+    "How does the Pill figure in?",
+    "How has online dating changed things?",
+    "What does he predict for marriage?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with teens about relationships?",
+    "How have dating norms changed?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Discuss the book with your partner."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Cheap Sex (editions)",
+   "url": "https://openlibrary.org/works/OL17782704W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

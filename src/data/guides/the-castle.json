@@ -1,0 +1,85 @@
+{
+ "slug": "the-castle",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Franz Kafka's unfinished novel follows K., a land surveyor who arrives in a snowy village below a castle, claiming he was summoned to work. He spends the rest of the book trying, and failing, to reach the castle's mysterious authorities through endless officials and confusions.",
+ "whyNow": "It is a haunting classic about bureaucracy and belonging.",
+ "setting": {
+  "place": "A village below a castle",
+  "time": "Published 1926"
+ },
+ "themes": [
+  "Bureaucracy",
+  "Belonging",
+  "Power",
+  "Absurdity"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Some sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why can't K. reach the castle?",
+    "Was he ever summoned?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who is Klamm?",
+    "What does Frieda want?",
+    "What does Olga's story reveal?",
+    "Why is the novel unfinished?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you felt stuck in red tape?",
+    "How do you belong in a new place?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about Kafka's life in Prague."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Castle (editions)",
+   "url": "https://openlibrary.org/works/OL498434W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Castle (facts)",
+   "url": "https://www.wikidata.org/wiki/Q682733",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The castle,",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=inu.30000005026392",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

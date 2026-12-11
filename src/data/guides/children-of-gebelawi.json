@@ -1,0 +1,85 @@
+{
+ "slug": "children-of-gebelawi",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Naguib Mahfouz's allegorical novel, also called Children of the Alley, follows generations living in a Cairo alley under the shadow of their great ancestor Gebelawi, who withdrew to his mansion. Successive heroes, echoing Moses, Jesus and Muhammad, try to bring justice, and a magician finally enters the mansion.",
+ "whyNow": "It is a bold, once-banned allegory of religious history.",
+ "setting": {
+  "place": "A Cairo alley",
+  "time": "Published 1959"
+ },
+ "themes": [
+  "Religion",
+  "Justice",
+  "Power",
+  "Science"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Violence and religious controversy."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who does each hero represent?",
+    "Why was the book banned?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who is Gebelawi?",
+    "What do the strongmen do?",
+    "What does Arafa the magician mean?",
+    "How does the book end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you read religious allegory?",
+    "What does justice require?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about the reaction to the book in Egypt."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Children of Gebelawi (editions)",
+   "url": "https://openlibrary.org/works/OL1599698W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Children of Gebelawi (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2275911",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Children of Gebelawi /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106011943203",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

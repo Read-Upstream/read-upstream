@@ -1,0 +1,83 @@
+{
+ "slug": "citizen",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Claudia Rankine's book-length poem, with images and prose, records the everyday racism Black Americans face: small insults at work, in shops and on the tennis court, through to the killings of Trayvon Martin and others. It speaks often in the second person, 'you.'",
+ "whyNow": "It is a powerful, award-winning book about race in America.",
+ "setting": {
+  "place": "The United States",
+  "time": "Published 2014"
+ },
+ "themes": [
+  "Race",
+  "Citizenship",
+  "Invisibility",
+  "Grief"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with older teens.",
+  "notes": [
+   "Racism and discussion of police killings."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why 'you'?",
+    "Which moment stayed with you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are microaggressions?",
+    "What does the Serena Williams section show?",
+    "How do images work in the book?",
+    "What does 'citizen' mean here?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about everyday racism?",
+    "When have you seen it?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read one section aloud and discuss."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Citizen (editions)",
+   "url": "https://openlibrary.org/works/OL17062866W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Citizen : an American lyric /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.31822041280561",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "National Book Critics Circle Award for Poetry, 2014"
+ ]
+}

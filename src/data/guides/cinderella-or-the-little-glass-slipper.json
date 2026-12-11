@@ -1,0 +1,82 @@
+{
+ "slug": "cinderella-or-the-little-glass-slipper",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Marcia Brown's picture book translates and illustrates Charles Perrault's version of Cinderella, in which a kind girl mistreated by her stepmother and stepsisters is helped by her fairy godmother to go to the prince's ball, where she leaves behind a glass slipper.",
+ "whyNow": "It is a Caldecott winner, a delicate version of the classic tale.",
+ "setting": {
+  "place": "A French kingdom",
+  "time": "Published 1954"
+ },
+ "themes": [
+  "Kindness",
+  "Hope",
+  "Forgiveness",
+  "Fairy tales"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read it aloud.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What made Cinderella good?",
+    "Why does she forgive her sisters?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does the fairy godmother help?",
+    "Why must she leave by midnight?",
+    "How does the prince find her?",
+    "What does the ending teach?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which version did you grow up with?",
+    "How do you teach kids to forgive?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare with a Cinderella from another culture."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Cinderella, or the Little Glass Slipper (editions)",
+   "url": "https://openlibrary.org/works/OL1672344W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Cinderella, or the Little Glass Slipper (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5120425",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1955"
+ ]
+}
