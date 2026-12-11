@@ -1,0 +1,88 @@
+{
+ "slug": "interpreter-of-maladies",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jhumpa Lahiri's debut story collection follows Indian and Indian American characters in Boston, Calcutta and New Jersey, including a couple in crisis during a power outage, a tour guide who interprets symptoms for a doctor and a girl's family friend from East Pakistan in 1971.",
+ "whyNow": "It is a Pulitzer-winning collection about distance, belonging and love.",
+ "setting": {
+  "place": "Boston, Calcutta and New Jersey",
+  "time": "Published 1999"
+ },
+ "themes": [
+  "Belonging",
+  "Marriage",
+  "Immigration",
+  "Loneliness"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "Infant loss and adultery."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which story stayed with you?",
+    "Who is the loneliest character?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What happens during the power outages?",
+    "What does Mrs. Das confess?",
+    "Why does Mr. Pirzada stay?",
+    "How does the last story end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does immigration change families?",
+    "What makes a marriage last?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Cook an Indian dish together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Interpreter of Maladies (editions)",
+   "url": "https://openlibrary.org/works/OL2001065W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Interpreter of Maladies (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6056523",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Interpreter of maladies : stories /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044121217780",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for Fiction, 2000"
+ ]
+}

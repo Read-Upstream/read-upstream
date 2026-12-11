@@ -1,0 +1,74 @@
+{
+ "slug": "i-will-not-ever-never-eat-a-tomato",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Lauren Child's picture book follows Charlie, who must get his fussy little sister Lola to eat her dinner. He tells her the carrots are orange twiglets from Jupiter and the mashed potato is cloud fluff, until Lola surprises him.",
+ "whyNow": "It is a very funny book about picky eating and imagination.",
+ "setting": {
+  "place": "Charlie and Lola's home",
+  "time": "Published 2000"
+ },
+ "themes": [
+  "Picky eating",
+  "Imagination",
+  "Siblings",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read it aloud, especially to a picky eater.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would you call broccoli?",
+    "Who tricked whom?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Lola refuse to eat?",
+    "How does Charlie rename foods?",
+    "What does Lola call tomatoes?",
+    "Why does it work?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you handle picky eating?",
+    "What food did you hate as a kid?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Rename the foods at dinner tonight."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "I Will Not Ever Never Eat a Tomato (editions)",
+   "url": "https://openlibrary.org/works/OL115908W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

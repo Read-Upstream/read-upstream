@@ -1,0 +1,85 @@
+{
+ "slug": "island",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Aldous Huxley's last novel follows Will Farnaby, a cynical journalist shipwrecked on Pala, a fictional island in the Indian Ocean. Pala is a utopia blending Buddhism and Western science, with gentle child-rearing and a mind-opening 'moksha medicine,' but oil-hungry neighbors threaten it.",
+ "whyNow": "It is Huxley's hopeful answer to Brave New World.",
+ "setting": {
+  "place": "The island of Pala",
+  "time": "Published 1962"
+ },
+ "themes": [
+  "Utopia",
+  "Education",
+  "Spirituality",
+  "Power"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Drug use and sexual themes."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Would you live on Pala?",
+    "How is it like Brave New World?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How are children raised?",
+    "What is the moksha medicine?",
+    "Why do mynah birds say 'Attention'?",
+    "Why can't Pala last?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would your ideal community be?",
+    "How do you teach kids to pay attention?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Try a short attention exercise together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Island (editions)",
+   "url": "https://openlibrary.org/works/OL64462W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Island (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2419461",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Island, a novel.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=coo.31924014497618",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

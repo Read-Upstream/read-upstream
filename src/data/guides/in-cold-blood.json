@@ -1,0 +1,79 @@
+{
+ "slug": "in-cold-blood",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Truman Capote's 'nonfiction novel' tells the murder of the Clutter family, a Kansas farmer, his wife and two of their children, in 1959. It follows the killers, Dick Hickock and Perry Smith, through their flight, capture, trial and execution.",
+ "whyNow": "It is a landmark of true crime and literary journalism.",
+ "setting": {
+  "place": "Holcomb, Kansas",
+  "time": "1959 to 1965; published 1966"
+ },
+ "themes": [
+  "Crime",
+  "Justice",
+  "The death penalty",
+  "Community"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Read with older teens.",
+  "notes": [
+   "Murders and executions."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you feel for Perry?",
+    "Is the death penalty just?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did they kill the Clutters?",
+    "How does the town change?",
+    "How did Capote get so close?",
+    "How true is it?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you think about the death penalty?",
+    "How does crime change a town?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about how the investigation unfolded."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "In Cold Blood (editions)",
+   "url": "https://openlibrary.org/works/OL1992198W",
+   "by": "Open Library"
+  },
+  {
+   "label": "In Cold Blood (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1142887",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

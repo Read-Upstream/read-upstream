@@ -1,0 +1,88 @@
+{
+ "slug": "its-like-this-cat",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Emily Neville's novel follows Dave Mitchell, a fourteen-year-old in New York City in the 1960s who argues with his father and adopts a stray tomcat. Through Cat he meets new friends and sees his city and his father in a new way.",
+ "whyNow": "It is a Newbery winner about growing up in the city.",
+ "setting": {
+  "place": "New York City",
+  "time": "The early 1960s; published 1963"
+ },
+ "themes": [
+  "Growing up",
+  "Fathers and sons",
+  "Friendship",
+  "The city"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Cat do for Dave?",
+    "How did his father change?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Dave fight with his father?",
+    "Who does he meet because of Cat?",
+    "What does he learn about Tom?",
+    "How does the city shape him?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How did you get along with your parents at fourteen?",
+    "What pet changed your life?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Take a walk in your town and notice new things."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "It’s Like This, Cat (editions)",
+   "url": "https://openlibrary.org/works/OL9160141W",
+   "by": "Open Library"
+  },
+  {
+   "label": "It’s Like This, Cat (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6090247",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "It's like this, Cat,",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000685477",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1964"
+ ]
+}

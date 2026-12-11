@@ -1,0 +1,88 @@
+{
+ "slug": "jacob-have-i-loved",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Katherine Paterson's novel follows Louise Bradshaw, who grows up on a small island in Chesapeake Bay during the Second World War. Her twin sister Caroline is delicate, talented and adored, and Louise, who works the water like a waterman, burns with jealousy until she finds her own path.",
+ "whyNow": "It is a Newbery winner about sibling rivalry and finding yourself.",
+ "setting": {
+  "place": "Rass Island, Chesapeake Bay",
+  "time": "The 1940s; published 1980"
+ },
+ "themes": [
+  "Jealousy",
+  "Sisters",
+  "Identity",
+  "Faith"
+ ],
+ "kids": {
+  "ages": "Alone from 11",
+  "short": "11 and up",
+  "mode": "Read it with your child.",
+  "notes": [
+   "A grandmother's cruel remarks and a death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Louise's jealousy fair?",
+    "What did the ending mean?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Louise feel unloved?",
+    "What does Captain Wallace give her?",
+    "What does the Bible verse mean to her?",
+    "How does she find her calling?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you handle sibling rivalry?",
+    "When did you find your own path?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up Chesapeake Bay watermen."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Jacob Have I Loved (editions)",
+   "url": "https://openlibrary.org/works/OL16055249W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Jacob Have I Loved (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6118723",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Jacob have I loved /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002301938",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1981"
+ ]
+}

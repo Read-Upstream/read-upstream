@@ -1,0 +1,88 @@
+{
+ "slug": "ironweed",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "William Kennedy's novel follows Francis Phelan, a former baseball player and drifter, who returns to Albany, New York, in 1938, during the Depression. Haunted by the ghosts of men he killed and of his infant son, whom he dropped, he struggles to face the family he left behind.",
+ "whyNow": "It is a Pulitzer winner about guilt, ghosts and redemption.",
+ "setting": {
+  "place": "Albany, New York",
+  "time": "1938; published 1983"
+ },
+ "themes": [
+  "Guilt",
+  "Redemption",
+  "Poverty",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Violence, alcoholism and death of a baby."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Could Francis be forgiven?",
+    "What do the ghosts want?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Francis leave?",
+    "Who is Helen?",
+    "What happens when he goes home?",
+    "What does the ending mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do families forgive?",
+    "How do you talk about addiction?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about Albany in the Depression."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Ironweed (editions)",
+   "url": "https://openlibrary.org/works/OL496970W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Ironweed (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6073321",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Ironweed : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046481936",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for Fiction, 1984"
+ ]
+}

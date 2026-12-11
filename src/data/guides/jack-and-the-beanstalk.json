@@ -1,0 +1,74 @@
+{
+ "slug": "jack-and-the-beanstalk",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Steven Kellogg's retelling of the classic tale follows Jack, who trades the family cow for magic beans. A huge beanstalk carries him up to a giant's castle in the clouds, where he steals gold, a hen that lays golden eggs and a singing harp, and escapes the giant.",
+ "whyNow": "It is a lively, funny version of the folktale.",
+ "setting": {
+  "place": "Jack's cottage and the giant's castle",
+  "time": "Published 1991"
+ },
+ "themes": [
+  "Courage",
+  "Cleverness",
+  "Risk",
+  "Folktales"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read it aloud and use a giant voice.",
+  "notes": [
+   "A scary giant."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Jack a hero or a thief?",
+    "What would you have taken?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Jack trade the cow?",
+    "What does he find at the top?",
+    "How does he escape?",
+    "What happens to the giant?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you taken a big risk?",
+    "What folktales did you grow up with?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Plant a bean and watch it grow."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Jack and the Beanstalk (editions)",
+   "url": "https://openlibrary.org/works/OL497018W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
