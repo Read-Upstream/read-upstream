@@ -401,8 +401,9 @@ export default async function Home() {
             Start a book club that swims against it.
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-3">
-            <Link href="/start" className="btn-primary">{START_LABEL}</Link>
+            <Link href="/start" className="btn-primary">Start a book club</Link>
             <Link href="/bring" className="btn-secondary">Bring your existing club</Link>
+            <Link href="/read-a-thons" className="btn-secondary">Plan a read-a-thon</Link>
           </div>
           <p className="mt-3 text-fg-muted">No cost. Completely free.</p>
         </div>

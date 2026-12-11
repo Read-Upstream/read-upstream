@@ -7,16 +7,16 @@ import { SITE } from "@/lib/site";
 export function Header() {
   return (
     <header className="border-b border-line print:hidden">
-      <div className="page flex items-center justify-between gap-4 py-3">
-        <Link href="/" className="flex items-center gap-2 no-underline" aria-label="Read Upstream, home">
-          <Mark size={36} />
-          <span className="serif text-subheading whitespace-nowrap text-fg">Read Upstream</span>
+      <div className="page flex items-center justify-between gap-2 py-3 sm:gap-4">
+        <Link href="/" className="flex items-center gap-1.5 no-underline sm:gap-2" aria-label="Read Upstream, home">
+          <Mark size={36} className="size-8 sm:size-9" />
+          <span className="serif text-lg whitespace-nowrap text-fg sm:text-subheading">Read Upstream</span>
         </Link>
-        <nav className="flex items-center gap-4 text-sm font-semibold whitespace-nowrap">
-          {/* Phones: Book lists and Read-a-thons live in the footer. With them in, the header is wider than
-              the screen (up to 415px signed in) and the whole page scrolls sideways. */}
-          <Link href="/lists" className="hidden text-fg hover:underline sm:inline">Book lists</Link>
-          <Link href="/read-a-thons" className="hidden text-fg hover:underline sm:inline">Read-a-thons</Link>
+        <nav className="flex items-center gap-2 text-sm font-semibold whitespace-nowrap sm:gap-4">
+          {/* Books is the only page link (Jordan, 11 Dec): the book lists are reached from the top of /books, and
+              read-a-thons from the homepage hero, My Events and the footer. On phones it fits at 360px signed
+              in only with the tighter phone gaps, mark and wordmark above (about 4px to spare). */}
+          <Link href="/books" className="text-fg hover:underline">Books</Link>
           <AccountLink />
           <ThemeToggle />
         </nav>
@@ -45,6 +45,7 @@ export function Footer() {
             <Link href="/start" className="text-on-band underline">Start a book club</Link>
             <Link href="/bring" className="text-on-band underline">Bring your club</Link>
             <Link href="/clubs" className="text-on-band underline">What clubs are reading</Link>
+            <Link href="/books" className="text-on-band underline">Books</Link>
             <Link href="/lists" className="text-on-band underline">Book lists</Link>
             <Link href="/read-a-thons" className="text-on-band underline">Read-a-thons</Link>
             <Link href="/about" className="text-on-band underline">About</Link>
