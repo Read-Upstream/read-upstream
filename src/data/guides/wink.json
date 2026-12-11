@@ -1,0 +1,75 @@
+{
+ "slug": "wink",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Rob Harrell's novel, drawn from his own experience, follows Ross Maloy, a seventh grader who is diagnosed with a rare eye cancer. Radiation treatment, an eye that won't stop watering and a cowboy hat make him the weird kid at school, but humor, comics, a guitar and a few true friends help him get through.",
+ "whyNow": "It is funny and heartfelt about illness and friendship. A family can read it together and laugh and talk.",
+ "setting": {
+  "place": "A middle school and a hospital",
+  "time": "Seventh grade; published 2020"
+ },
+ "themes": [
+  "Illness",
+  "Humor",
+  "Friendship",
+  "Music",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "A good book for a middle schooler; parents will laugh too.",
+  "notes": [
+   "Cancer treatment, described honestly."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which of Ross's comics did you like best?",
+    "Who was Ross's best friend in this?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does humor help Ross?",
+    "Why does Ross hide what's going on?",
+    "What does music give him?",
+    "How do his friends show up?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who got you through a hard time?",
+    "How do you talk with kids about illness?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Wink!"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Wink (editions)",
+   "url": "https://openlibrary.org/works/OL20660368W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

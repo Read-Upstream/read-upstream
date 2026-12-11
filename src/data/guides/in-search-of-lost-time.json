@@ -1,0 +1,86 @@
+{
+ "slug": "in-search-of-lost-time",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Marcel Proust's vast novel, published in seven volumes from 1913 to 1927, follows the narrator from his childhood at Combray, where the taste of a madeleine dipped in tea brings back the past, through love, jealousy and Parisian high society, to his discovery that his own life is the material of art.",
+ "whyNow": "It is one of the greatest and longest novels ever written. A club might take on the first volume, Swann's Way, and talk about memory, love and time.",
+ "setting": {
+  "place": "Combray, Paris and Balbec, France",
+  "time": "The 1880s to the 1920s; published 1913 to 1927"
+ },
+ "themes": [
+  "Memory",
+  "Time",
+  "Love and jealousy",
+  "Society",
+  "Art"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "A very long adult classic; start with Swann's Way.",
+  "notes": [
+   "Sexual themes, including same-sex relationships."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How far did you get, and how did it feel?",
+    "What memory did the madeleine stir in you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does memory work in Proust?",
+    "What does Swann's love for Odette say about jealousy?",
+    "How does Proust satirize society?",
+    "What does the narrator finally discover?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What smell or taste takes you back to childhood?",
+    "How do you help your kids hold onto memories?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is time ever really lost?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "In Search of Lost Time (editions)",
+   "url": "https://openlibrary.org/works/OL1190052W",
+   "by": "Open Library"
+  },
+  {
+   "label": "In Search of Lost Time (facts)",
+   "url": "https://www.wikidata.org/wiki/Q464928",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "In search of lost time /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015053182070",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

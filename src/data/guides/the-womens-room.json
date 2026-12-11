@@ -1,0 +1,87 @@
+{
+ "slug": "the-womens-room",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Marilyn French's novel follows Mira Ward, a sheltered young woman who marries in the 1950s and settles in the suburbs, until her husband leaves her. She goes to graduate school at Harvard in the late 1960s, where she and a circle of women discover feminism and confront how their lives were shaped by men and marriage.",
+ "whyNow": "It was a hugely influential feminist bestseller. A club can talk about marriage, women's choices and how much has changed.",
+ "setting": {
+  "place": "New Jersey suburbs and Cambridge, Massachusetts",
+  "time": "The 1950s to the 1970s; published 1977"
+ },
+ "themes": [
+  "Women's lives",
+  "Marriage",
+  "Feminism",
+  "Friendship",
+  "Freedom"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "A rape and its aftermath.",
+   "Sexual content and strong language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which woman's story moved you most?",
+    "How dated or current did it feel?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What trapped Mira in the suburbs?",
+    "How does Harvard change her?",
+    "Is the book fair to men?",
+    "What has changed for women since?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How did your mother's or grandmother's choices differ from yours?",
+    "What do you want your daughters, and sons, to know?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is Mira free at the end?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Women's Room (editions)",
+   "url": "https://openlibrary.org/works/OL1860053W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Women's Room (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7775594",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The women's room /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046464940",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

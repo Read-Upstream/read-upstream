@@ -1,0 +1,87 @@
+{
+ "slug": "atonement",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ian McEwan's novel opens on a hot summer day in 1935 at an English country house, where thirteen-year-old Briony Tallis, an aspiring writer, misunderstands what she sees between her older sister Cecilia and Robbie Turner, the housekeeper's son, and makes an accusation that ruins their lives. The novel follows them into World War II and Briony's long attempt to make amends.",
+ "whyNow": "It is a gripping, beautiful novel about guilt, storytelling and atonement. A club will want to argue about its ending.",
+ "setting": {
+  "place": "The Tallis estate in Surrey, Dunkirk and wartime London",
+  "time": "1935 to 1999; published 2001"
+ },
+ "themes": [
+  "Guilt",
+  "Atonement",
+  "Storytelling",
+  "Love",
+  "War"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "A sexual assault and a sex scene.",
+   "War violence at Dunkirk."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "When did you realize Briony's mistake?",
+    "How did the ending land for you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Briony accuse Robbie?",
+    "Can her novel be an atonement?",
+    "How does the war change the story?",
+    "Is the ending a betrayal of the reader?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you misjudged someone, and could you make it right?",
+    "How do you teach kids to admit mistakes?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is atonement possible?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Atonement (editions)",
+   "url": "https://openlibrary.org/works/OL1855944W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Atonement (facts)",
+   "url": "https://www.wikidata.org/wiki/Q306619",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Atonement /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015056229316",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

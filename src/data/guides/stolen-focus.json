@@ -1,0 +1,69 @@
+{
+ "slug": "stolen-focus",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Johann Hari, a journalist, travels to talk to experts on attention and argues that our collapsing ability to focus isn't a personal failing but the result of forces including smartphones and social media designed to hook us, stress, poor sleep, diet and the way schools and work are organized. He calls for change at both the personal and the political level.",
+ "whyNow": "It is a timely book on one of the biggest challenges for families. Parents can talk about phones, sleep and attention.",
+ "setting": {
+  "place": "Silicon Valley and around the world",
+  "time": "The present; published 2022"
+ },
+ "themes": [
+  "Attention",
+  "Technology",
+  "Distraction",
+  "Health",
+  "Childhood"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A good book for a parent and teen to read and then try a change together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which of Hari's twelve causes hit home?",
+    "Did you put your phone away while reading?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Is the problem personal or systemic?",
+    "What does Hari say about kids' play?",
+    "How do tech companies profit from distraction?",
+    "Some of his claims have been questioned. How do you weigh them?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What steals your family's focus?",
+    "What one change will you make?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "How do we get our attention back?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

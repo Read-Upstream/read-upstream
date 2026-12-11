@@ -1,0 +1,86 @@
+{
+ "slug": "a-christmas-carol",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Charles Dickens's story tells of Ebenezer Scrooge, a cold, miserly London businessman who scoffs at Christmas. On Christmas Eve he is visited by the ghost of his dead partner, Jacob Marley, and then by the Ghosts of Christmas Past, Present and Yet to Come, who show him his life and what it will become, and he wakes on Christmas morning a changed man.",
+ "whyNow": "It is the great Christmas story about generosity and redemption. Read it aloud as a family in December.",
+ "setting": {
+  "place": "London",
+  "time": "Christmas Eve and Day, the 1840s; published 1843"
+ },
+ "themes": [
+  "Redemption",
+  "Generosity",
+  "Christmas",
+  "Poverty",
+  "Memory"
+ ],
+ "kids": {
+  "ages": "Alone from 10; aloud from 7",
+  "short": "7 and up",
+  "mode": "A wonderful December read-aloud, a stave a night.",
+  "notes": [
+   "The ghosts can be frightening; Tiny Tim's possible death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which ghost scared you most?",
+    "What did you think of Tiny Tim?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Scrooge become so cold?",
+    "What does each ghost show him?",
+    "How does Scrooge change, and why?",
+    "What does Dickens want readers to do?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What Christmas memory would your Ghost of Christmas Past show you?",
+    "How do you teach kids generosity?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "God bless us, every one."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Christmas Carol (editions)",
+   "url": "https://openlibrary.org/works/OL8193497W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Christmas Carol (facts)",
+   "url": "https://www.wikidata.org/wiki/Q62879",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A Christmas Carol in Prose; Being a Ghost Story of Christmas, ebook #46",
+   "url": "https://www.gutenberg.org/ebooks/46",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

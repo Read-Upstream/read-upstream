@@ -1,0 +1,86 @@
+{
+ "slug": "the-gulag-archipelago-vol-1-vol-2-vol-3",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Aleksandr Solzhenitsyn, himself a prisoner for eight years, tells the history of the Soviet labor camp system from 1918 to 1956, drawing on his own experience and the testimony of more than two hundred other prisoners. He traces arrests, interrogations, transport, camp life and resistance, and asks how ordinary people became part of the machine.",
+ "whyNow": "It is one of the most important books of the twentieth century and helped discredit Soviet communism. A club can read the one-volume abridgment and talk about tyranny and conscience.",
+ "setting": {
+  "place": "The Soviet Union",
+  "time": "1918 to 1956; published 1973"
+ },
+ "themes": [
+  "Tyranny",
+  "Conscience",
+  "Suffering",
+  "Truth",
+  "Good and evil"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "A long adult work; the abridged edition is a good start.",
+  "notes": [
+   "Torture, starvation and executions."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What part of the gulag system shocked you most?",
+    "How did you read it: all of it, or the abridgment?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did ordinary people become part of the system?",
+    "What does Solzhenitsyn say about the line between good and evil?",
+    "How did prisoners resist?",
+    "Why did the book matter so much in the West?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where could you be complicit in wrong without seeing it?",
+    "How do you teach your kids about tyranny?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What does this book ask of us now?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Gulag Archipelago: Vol. 1; Vol. 2; Vol. 3. (editions)",
+   "url": "https://openlibrary.org/works/OL10337519W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Gulag Archipelago: Vol. 1; Vol. 2; Vol. 3. (facts)",
+   "url": "https://www.wikidata.org/wiki/Q369944",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Gulag Archipelago, 1918-1956 : an experiment in literary investigation /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=inu.30000011761990",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

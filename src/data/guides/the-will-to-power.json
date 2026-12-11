@@ -1,0 +1,86 @@
+{
+ "slug": "the-will-to-power",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "The Will to Power is a collection of notes from Friedrich Nietzsche's notebooks of the 1880s, edited and published after his death by his sister Elisabeth, who arranged it to suit her own views and later sympathized with the Nazis. It sets out ideas he developed elsewhere: the death of God, nihilism, the revaluation of values, and the will to power as the basic drive of life.",
+ "whyNow": "It is a famous and problematic book. A club can talk about Nietzsche's ideas and how they were misused.",
+ "setting": {
+  "place": "Europe in the late 1800s",
+  "time": "Notes from 1883 to 1888; published 1901"
+ },
+ "themes": [
+  "Nihilism",
+  "Power",
+  "Morality",
+  "Truth",
+  "How books are edited"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult philosophy book.",
+  "notes": [
+   "Harsh views on religion and morality."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What idea provoked you most?",
+    "Did knowing how the book was assembled change your reading?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Nietzsche mean by nihilism?",
+    "What is the will to power?",
+    "How did his sister shape the book?",
+    "How were his ideas misused by the Nazis?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you answer the idea that nothing matters?",
+    "How do you help teens with big questions?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Should we read Nietzsche's notebooks as a book?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Will to Power (editions)",
+   "url": "https://openlibrary.org/works/OL15326243W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Will to Power (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6581071",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Will to Power: An Attempted Transvaluation of All Values. Book I and II, ebook #52914",
+   "url": "https://www.gutenberg.org/ebooks/52914",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

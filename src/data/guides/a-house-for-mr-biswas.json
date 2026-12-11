@@ -1,0 +1,86 @@
+{
+ "slug": "a-house-for-mr-biswas",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "V. S. Naipaul's novel, inspired by his father's life, follows Mohun Biswas, born into a poor Indian family in Trinidad, who marries into the domineering Tulsi clan and spends his life struggling, through failed jobs and humiliations, to own a house of his own.",
+ "whyNow": "It is a comic and tragic masterpiece about dignity and independence. A club can talk about family, colonialism and the dream of a home.",
+ "setting": {
+  "place": "Trinidad",
+  "time": "About 1905 to 1946; published 1961"
+ },
+ "themes": [
+  "Independence",
+  "Dignity",
+  "Family",
+  "Colonialism",
+  "Home"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "Domestic conflict and a mental breakdown."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Mr. Biswas?",
+    "Which scene made you laugh?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does a house mean so much to him?",
+    "What does the Tulsi family represent?",
+    "How does the book show colonial Trinidad?",
+    "Is his life a success?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did owning a home mean to your family?",
+    "How do you teach kids independence?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Was it worth it?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A House for Mr Biswas (editions)",
+   "url": "https://openlibrary.org/works/OL9920252W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A House for Mr Biswas (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4657437",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A house for Mr. Biswas.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106002004437",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

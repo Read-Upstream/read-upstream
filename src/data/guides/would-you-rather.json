@@ -1,0 +1,73 @@
+{
+ "slug": "would-you-rather",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Burningham's picture book asks a series of funny and gross questions, such as would you rather your house was surrounded by water, snow or jungle, or would you rather be made to eat spider stew or slug dumplings, and invites children to choose.",
+ "whyNow": "It is a playful book that starts conversations and giggles. Great for reading aloud with young kids.",
+ "setting": {
+  "place": "The imagination",
+  "time": "Published 1978"
+ },
+ "themes": [
+  "Choices",
+  "Imagination",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "A fun read-aloud; let kids choose and explain.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which choice was hardest?",
+    "Which was the grossest?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do we like choosing?",
+    "Which question would you add?",
+    "What would you never choose?",
+    "Why is the last page cozy?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What 'would you rather' do you ask in your family?",
+    "How do you help kids make choices?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Would you rather...?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Would You Rather... (editions)",
+   "url": "https://openlibrary.org/works/OL1805961W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

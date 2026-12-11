@@ -1,0 +1,74 @@
+{
+ "slug": "big-book-of-the-berenstain-bears-and-the-rest-of-the-series-this-book-is-a-great",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Stan and Jan Berenstain's books follow the Bear family, Papa, Mama, Brother and Sister, who live in a treehouse in Bear Country. Each story takes on an everyday childhood issue, such as messy rooms, too much TV, bad dreams, going to the dentist or getting a new baby, and works it out with humor and a gentle lesson.",
+ "whyNow": "They are friendly, familiar books for talking with young kids about everyday problems.",
+ "setting": {
+  "place": "Bear Country, a treehouse down a sunny dirt road",
+  "time": "Published from 1962"
+ },
+ "themes": [
+  "Family",
+  "Everyday lessons",
+  "Manners",
+  "Feelings"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read aloud; pick the story that fits the week's challenge.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which Berenstain Bears story is your favorite?",
+    "Who are you most like, Brother or Sister?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What problem did the Bears solve?",
+    "How did Mama help?",
+    "Is Papa always right?",
+    "What did the cubs learn?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which everyday problem in your house needs a Berenstain Bears book?",
+    "How do you teach lessons without lecturing?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would your family's Bear book be about?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Big Book of the Berenstain Bears (and the rest of the series - this book is a great start) (editions)",
+   "url": "https://openlibrary.org/works/OL15066306W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

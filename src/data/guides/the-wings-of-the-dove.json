@@ -1,0 +1,86 @@
+{
+ "slug": "the-wings-of-the-dove",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Henry James's novel follows Kate Croy, a clever, poor young Englishwoman who loves Merton Densher, a journalist without money. When they meet Milly Theale, a rich, warm American heiress who is secretly dying, Kate plots for Densher to court Milly so he will inherit her fortune, and the plan works in ways neither expects.",
+ "whyNow": "It is one of James's great late novels about money, love and conscience. A club ready for long sentences can talk about it for hours.",
+ "setting": {
+  "place": "London and Venice",
+  "time": "About 1900; published 1902"
+ },
+ "themes": [
+  "Money",
+  "Love",
+  "Betrayal",
+  "Conscience",
+  "Mortality"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "A demanding adult novel.",
+  "notes": [
+   "A death, and a scheme against a dying woman."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did you manage James's style?",
+    "What did you think of Kate?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Kate make her plan?",
+    "What does Milly know, and when?",
+    "Why does Densher change?",
+    "What does the ending mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has money tested love?",
+    "How do you teach kids about honesty in relationships?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Who is the dove?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Wings of the Dove (editions)",
+   "url": "https://openlibrary.org/works/OL276349W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Wings of the Dove (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1557588",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Wings of the Dove, Volume 1 of 2, ebook #29452",
+   "url": "https://www.gutenberg.org/ebooks/29452",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

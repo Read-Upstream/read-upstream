@@ -1,0 +1,86 @@
+{
+ "slug": "death-comes-for-the-archbishop",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Willa Cather's novel follows Father Jean Marie Latour, a French priest sent in 1851 to New Mexico, newly part of the United States, as its first bishop, and his friend Father Joseph Vaillant. Over decades they travel the desert, meet its Hispanic and Native peoples, and build a cathedral in Santa Fe.",
+ "whyNow": "It is a serene, beautiful novel about faith, friendship and the Southwest. A club can talk about vocation and a life well spent.",
+ "setting": {
+  "place": "New Mexico and Arizona",
+  "time": "1851 to 1889; published 1927"
+ },
+ "themes": [
+  "Faith",
+  "Friendship",
+  "Vocation",
+  "The land",
+  "Cultures"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A good, gentle read for an older teen.",
+  "notes": [
+   "Some violence and a murder told as a story."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which episode did you love most?",
+    "How did Cather make you see the desert?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do Latour and Vaillant complement each other?",
+    "How does the book portray Native and Hispanic people?",
+    "What does the cathedral mean to Latour?",
+    "What does a good death look like here?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who has been your lifelong friend in a shared calling?",
+    "How do you teach kids about vocation?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would you want said of your life?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Death Comes for the Archbishop (editions)",
+   "url": "https://openlibrary.org/works/OL12832W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Death Comes for the Archbishop (facts)",
+   "url": "https://www.wikidata.org/wiki/Q543116",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Death comes for the archbishop, ebook #69730",
+   "url": "https://www.gutenberg.org/ebooks/69730",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

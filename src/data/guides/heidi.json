@@ -1,0 +1,86 @@
+{
+ "slug": "heidi",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Johanna Spyri's novel tells of Heidi, a cheerful orphan sent to live with her gruff grandfather on a mountain in the Swiss Alps. She wins his heart and befriends Peter the goatherd, but is taken to Frankfurt to be a companion to Clara, a girl in a wheelchair, where she grows homesick for the mountains.",
+ "whyNow": "It is a warm classic about joy, nature and kindness, perfect for family reading.",
+ "setting": {
+  "place": "The Swiss Alps and Frankfurt",
+  "time": "The 1800s; published 1880"
+ },
+ "themes": [
+  "Joy",
+  "Nature",
+  "Kindness",
+  "Home",
+  "Faith"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 6",
+  "short": "6 and up",
+  "mode": "A great family read-aloud.",
+  "notes": [
+   "Heidi's homesickness makes her ill; Clara's wheelchair is destroyed."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would you love about the mountain?",
+    "Who was your favorite character?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Heidi change her grandfather?",
+    "Why does Heidi get sick in Frankfurt?",
+    "How does Clara get better?",
+    "What does faith mean to Heidi's grandmother?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where is your family's happy place?",
+    "How do you teach kids kindness?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Would you rather live on the mountain or in the city?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Heidi (editions)",
+   "url": "https://openlibrary.org/works/OL1455042W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Heidi (facts)",
+   "url": "https://www.wikidata.org/wiki/Q271697",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Heidi, ebook #1448",
+   "url": "https://www.gutenberg.org/ebooks/1448",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "the-woman-in-white",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Wilkie Collins's novel begins when Walter Hartright, a young drawing teacher walking at night near London, meets a mysterious woman dressed in white who has escaped from an asylum. Soon he falls for his pupil Laura Fairlie, who looks strangely like her, and is drawn into a plot by Laura's new husband, Sir Percival Glyde, and the charming, sinister Count Fosco to steal her fortune.",
+ "whyNow": "It is one of the first great mystery novels, full of suspense. A club can enjoy its many narrators and its villains.",
+ "setting": {
+  "place": "London, Limmeridge in Cumberland and Blackwater Park",
+  "time": "The 1850s; published 1859 to 1860"
+ },
+ "themes": [
+  "Identity",
+  "Greed",
+  "Women's rights",
+  "Mystery",
+  "Loyalty"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A great long mystery for a teen and parent.",
+  "notes": [
+   "An asylum, a fire and a death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Count Fosco?",
+    "Which narrator did you trust most?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does the law fail Laura?",
+    "Why is Marian Halcombe such a strong character?",
+    "How does Collins build suspense with many narrators?",
+    "What is the secret?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you been caught up in a mystery?",
+    "How do you teach kids about standing up for others?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Who is the woman in white?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Woman in White (editions)",
+   "url": "https://openlibrary.org/works/OL176045W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Woman in White (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1212672",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Woman in White, ebook #583",
+   "url": "https://www.gutenberg.org/ebooks/583",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

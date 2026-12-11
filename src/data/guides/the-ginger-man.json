@@ -1,0 +1,86 @@
+{
+ "slug": "the-ginger-man",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "J. P. Donleavy's comic novel follows Sebastian Dangerfield, an American ex-sailor studying law in Dublin after World War II on the GI Bill, who drinks, borrows, lies and seduces his way through the city while his marriage and finances collapse, charming and appalling everyone he meets.",
+ "whyNow": "It was a scandalous cult classic, banned for years. A club of adults can talk about charm, selfishness and why we enjoy a rogue.",
+ "setting": {
+  "place": "Dublin and London",
+  "time": "The late 1940s; published 1955"
+ },
+ "themes": [
+  "Selfishness",
+  "Charm",
+  "Freedom",
+  "Poverty",
+  "Comedy"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "Sexual content, drinking and domestic violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you laugh at Dangerfield, or despise him?",
+    "What made the book so scandalous?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do people keep forgiving him?",
+    "What does he want from life?",
+    "How does the style capture his mind?",
+    "Is there any growth by the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Have you known a charming rogue?",
+    "How do you teach kids responsibility?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Would you want Dangerfield as a friend?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Ginger Man (editions)",
+   "url": "https://openlibrary.org/works/OL726613W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Ginger Man (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7736458",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The ginger man : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015028713926",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

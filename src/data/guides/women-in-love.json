@@ -1,0 +1,86 @@
+{
+ "slug": "women-in-love",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "D. H. Lawrence's novel follows two sisters, Ursula and Gudrun Brangwen, in a mining town in the English Midlands, and their relationships with two men: Rupert Birkin, a school inspector searching for a new kind of love, and Gerald Crich, a powerful mine owner. The two couples move toward very different ends.",
+ "whyNow": "It is a demanding, intense novel about love, power and modern life. A club can talk about what love should be.",
+ "setting": {
+  "place": "Beldover, a mining town, and the Alps",
+  "time": "Around 1910; published 1920"
+ },
+ "themes": [
+  "Love",
+  "Power",
+  "Industry",
+  "Friendship",
+  "Death"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "Sexual content, a drowning and a death in the snow."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which couple interested you more?",
+    "What did you think of Birkin's ideas?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What kind of love does Birkin want?",
+    "Why does Gudrun and Gerald's relationship turn destructive?",
+    "What does the mine stand for?",
+    "What does Birkin want from Gerald?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What makes love last?",
+    "How do you talk with kids about healthy love?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Who is happy at the end?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Women in Love (editions)",
+   "url": "https://openlibrary.org/works/OL81294W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Women in Love (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2443714",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Women in Love, ebook #4240",
+   "url": "https://www.gutenberg.org/ebooks/4240",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

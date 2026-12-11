@@ -1,0 +1,86 @@
+{
+ "slug": "zuleika-dobson",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Max Beerbohm's satirical novel brings Zuleika Dobson, a dazzlingly beautiful conjurer, to Edwardian Oxford to visit her grandfather, the warden of a college. Every undergraduate falls in love with her, starting with the proud Duke of Dorset, and their hopeless devotion leads to an absurd mass tragedy.",
+ "whyNow": "It is a sparkling comic fantasy that mocks romance, vanity and Oxford. A club can enjoy the wit and talk about love and pride.",
+ "setting": {
+  "place": "Oxford University",
+  "time": "A week in May, the early 1900s; published 1911"
+ },
+ "themes": [
+  "Vanity",
+  "Love",
+  "Satire",
+  "Pride",
+  "Oxford"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult comic novel.",
+  "notes": [
+   "A mass drowning, played for dark comedy."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you laugh at the ending?",
+    "What did you make of Zuleika?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is Beerbohm mocking?",
+    "Why does Zuleika only love those who don't love her?",
+    "What does the Duke stand for?",
+    "What does the last line suggest?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Have you seen a crowd follow a fashion off a cliff?",
+    "How do you talk with kids about crushes?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is Zuleika a villain?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Zuleika Dobson (editions)",
+   "url": "https://openlibrary.org/works/OL767580W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Zuleika Dobson (facts)",
+   "url": "https://www.wikidata.org/wiki/Q8075113",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Zuleika Dobson; Or, An Oxford Love Story, ebook #1845",
+   "url": "https://www.gutenberg.org/ebooks/1845",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

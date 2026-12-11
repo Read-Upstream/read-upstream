@@ -1,0 +1,75 @@
+{
+ "slug": "a-world-split-apart",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "In his 1978 commencement address at Harvard, Aleksandr Solzhenitsyn, exiled from the Soviet Union, startled his audience by criticizing the West. He spoke of a decline in courage among its leaders, a culture of comfort and legalism, a press that shaped opinion without responsibility, and a loss of spiritual life, warning that the West was no model for his country.",
+ "whyNow": "It is a short, bold speech that still provokes. A club can read it in an hour and argue about whether he was right.",
+ "setting": {
+  "place": "Harvard University",
+  "time": "June 8, 1978"
+ },
+ "themes": [
+  "Courage",
+  "Freedom",
+  "Materialism",
+  "Spiritual life",
+  "The West"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "A short speech for an older teen and parent to read together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you most about the speech?",
+    "Which criticism hit home?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does he mean by a decline in courage?",
+    "Why does he criticize legalism?",
+    "What does he say about the press?",
+    "Was he right about the West?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where do you see courage lacking today?",
+    "How do you teach kids to value more than comfort?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would Solzhenitsyn say now?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [
+  {
+   "label": "A world split apart : commencement address delivered at Harvard University, June 8, 1978 /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000016233",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "wild-swans",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jung Chang tells the story of three generations of women in her family across a century of Chinese history: her grandmother, a warlord's concubine with bound feet; her mother, a dedicated Communist official; and herself, a Red Guard who grew disillusioned during the Cultural Revolution and later left for Britain.",
+ "whyNow": "It is a gripping family history and one of the best books on twentieth-century China. A club can talk about family, ideology and survival.",
+ "setting": {
+  "place": "China, especially Manchuria and Sichuan",
+  "time": "1909 to 1978; published 1991"
+ },
+ "themes": [
+  "Family",
+  "Ideology",
+  "Survival",
+  "Women's lives",
+  "Cultural Revolution"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "A strong read for an older teen and parent.",
+  "notes": [
+   "Torture, famine and public humiliation."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which woman's story moved you most?",
+    "What surprised you about China under Mao?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did each generation's world differ?",
+    "Why did Jung Chang's parents believe in the Party?",
+    "How did the Cultural Revolution tear families apart?",
+    "Why was the book banned in China?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did your grandparents live through?",
+    "How do you teach kids about ideology and conscience?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What does the title mean?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Wild Swans (editions)",
+   "url": "https://openlibrary.org/works/OL15845961W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Wild Swans (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1754282",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wild swans : three daughters of China /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x002784463",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

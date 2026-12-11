@@ -1,0 +1,69 @@
+{
+ "slug": "the-wonderful-wizard-of-oz",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "L. Frank Baum's story, first published in 1900, follows Dorothy, a girl from Kansas carried by a cyclone with her dog Toto to the magical Land of Oz. To get home she follows the yellow brick road to the Emerald City, joined by a Scarecrow who wants a brain, a Tin Woodman who wants a heart, and a Cowardly Lion who wants courage.",
+ "whyNow": "It is the great American fairy tale. Families can read it aloud and talk about how the friends already had what they sought.",
+ "setting": {
+  "place": "Kansas and the Land of Oz",
+  "time": "Published 1900"
+ },
+ "themes": [
+  "Home",
+  "Friendship",
+  "Courage",
+  "Wisdom",
+  "Kindness"
+ ],
+ "kids": {
+  "ages": "Alone from 8; aloud from 5",
+  "short": "5 and up",
+  "mode": "A wonderful family read-aloud.",
+  "notes": [
+   "The witches and flying monkeys can be scary; a witch is melted."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Had you seen the film? How is the book different?",
+    "Which friend of Dorothy's was your favorite?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Did the Scarecrow, Tin Woodman and Lion already have what they wanted?",
+    "What is the Wizard really like?",
+    "Why does Dorothy want to go home?",
+    "What do the silver shoes do?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does 'home' mean to your family?",
+    "How do you help kids see their own strengths?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "There's no place like home."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

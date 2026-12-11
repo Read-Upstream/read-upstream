@@ -1,0 +1,85 @@
+{
+ "slug": "the-bfg",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Roald Dahl's story follows Sophie, an orphan who sees a giant in the street at the witching hour and is snatched away to Giant Country. The giant turns out to be the Big Friendly Giant, who catches good dreams and blows them into children's rooms, unlike the other giants, who eat children. Together Sophie and the BFG hatch a plan with the Queen of England to stop them.",
+ "whyNow": "It is one of Dahl's warmest books, full of wordplay and friendship. Great for reading aloud.",
+ "setting": {
+  "place": "An orphanage, Giant Country and Buckingham Palace",
+  "time": "Published 1982"
+ },
+ "themes": [
+  "Friendship",
+  "Courage",
+  "Dreams",
+  "Language"
+ ],
+ "kids": {
+  "ages": "Alone from 8; aloud from 6",
+  "short": "6 and up",
+  "mode": "A wonderful family read-aloud; do the BFG's voice.",
+  "notes": [
+   "The other giants eat children, told comically."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What's your favorite BFG word?",
+    "What dream would you want him to blow to you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is the BFG different from the other giants?",
+    "How does Sophie help him?",
+    "Why does the Queen believe them?",
+    "Why does the BFG speak so oddly?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What dreams did you have as a kid?",
+    "How do you make new words with your kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Whizzpopping!"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The BFG (editions)",
+   "url": "https://openlibrary.org/works/OL45885W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The BFG (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1476462",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The BFG /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000033364728",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

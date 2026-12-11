@@ -1,0 +1,86 @@
+{
+ "slug": "the-communist-manifesto",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Karl Marx and Friedrich Engels's short pamphlet, written in 1848 for the Communist League, argues that all history is the history of class struggle. It describes how the bourgeoisie, the owners of capital, have remade the world, predicts that the working class will overthrow them, and calls on workers of the world to unite.",
+ "whyNow": "It is one of the most influential political texts ever written. A club can read it alongside the history of the regimes it inspired and talk about why it appealed and what it caused.",
+ "setting": {
+  "place": "Europe in the age of industry",
+  "time": "Published 1848"
+ },
+ "themes": [
+  "Class",
+  "Capitalism",
+  "Revolution",
+  "History",
+  "Equality"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "A short read for an older teen and parent, best with some history alongside.",
+  "notes": [
+   "Nothing graphic; the history it inspired includes mass violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about the Manifesto?",
+    "Which part sounded modern?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Marx get right about capitalism?",
+    "What did he get wrong?",
+    "Why did regimes built on it turn so brutal?",
+    "Why does it still appeal to some?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about fairness and wealth?",
+    "What do you think about class in America?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Was Marx a prophet or a false prophet?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Communist Manifesto (editions)",
+   "url": "https://openlibrary.org/works/OL629052W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Communist Manifesto (facts)",
+   "url": "https://www.wikidata.org/wiki/Q40591",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Communist Manifesto, ebook #61",
+   "url": "https://www.gutenberg.org/ebooks/61",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

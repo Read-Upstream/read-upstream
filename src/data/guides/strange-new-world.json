@@ -1,0 +1,69 @@
+{
+ "slug": "strange-new-world",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Carl Trueman, a historian, traces how the modern idea of the self came to be, from Rousseau through the Romantic poets, Marx, Nietzsche and Freud to the sexual revolution. He argues that Western culture now sees identity as something we discover inside and express, and that this explains today's debates about sex, gender and freedom. It is a shorter version of his longer The Rise and Triumph of the Modern Self.",
+ "whyNow": "It is an accessible guide to why our culture thinks as it does about identity. Parents can talk about how these ideas reach their kids.",
+ "setting": {
+  "place": "Western culture",
+  "time": "The 1700s to the present; published 2022"
+ },
+ "themes": [
+  "Identity",
+  "Expressive individualism",
+  "Culture",
+  "Faith",
+  "Sexuality"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "An adult book; an older teen could read it with a parent.",
+  "notes": [
+   "Frank discussion of sexuality and gender."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which thinker in the story surprised you most?",
+    "Did Trueman's account explain something you've seen?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Trueman mean by 'expressive individualism'?",
+    "How did the self become 'psychological'?",
+    "Is his account fair to those who disagree?",
+    "What does he suggest for communities of faith?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where do your kids learn who they are?",
+    "How do you talk about identity at home?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would a healthy view of the self look like?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

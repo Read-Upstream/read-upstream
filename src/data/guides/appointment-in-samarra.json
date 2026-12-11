@@ -1,0 +1,86 @@
+{
+ "slug": "appointment-in-samarra",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John O'Hara's first novel follows Julian English, a popular, well-off car dealer in the small Pennsylvania city of Gibbsville, over three days around Christmas 1930. On impulse he throws a drink in the face of a powerful acquaintance at the country club, and the small social disaster that follows spirals into his destruction.",
+ "whyNow": "It is a sharp, fast novel about status, pride and self-destruction in small-town America. A club can talk about how small acts lead to big falls.",
+ "setting": {
+  "place": "Gibbsville, Pennsylvania",
+  "time": "Christmas 1930; published 1934"
+ },
+ "themes": [
+  "Status",
+  "Pride",
+  "Self-destruction",
+  "Small-town life",
+  "Fate"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "Heavy drinking, an affair and a suicide."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why do you think Julian threw the drink?",
+    "Which character did you feel for?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the title's old fable mean for Julian?",
+    "How does Gibbsville's social ladder work?",
+    "Could Julian have been saved?",
+    "What does the book say about the Depression?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has a small mistake snowballed in your life?",
+    "How do you teach kids to recover from social blunders?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Was Julian's fate sealed?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Appointment in Samarra (editions)",
+   "url": "https://openlibrary.org/works/OL1952570W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Appointment in Samarra (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4410649",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Appointment in Samarra /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002146614",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
