@@ -44,15 +44,15 @@ export const LEAD_QUOTE = {
   source: "essay" as SourceKey,
 };
 
-/** The homepage lays these out as a 2x2 grid: columns are screen time and reading time, rows adults and young people. */
-export const STATS: { figure: string; body: string; source: SourceKey; highlight?: boolean; icon: "phone" | "clock" | "book" | "kid"; col: "screen" | "reading"; row: "adults" | "kids" }[] = [
+/** The homepage lays these out as a 2x2 grid: columns are screen time and reading time, rows everyone and young people. */
+export const STATS: { figure: string; body: string; source: SourceKey; highlight?: boolean; icon: "phone" | "clock" | "book" | "kid"; col: "screen" | "reading"; row: "everyone" | "kids" }[] = [
   {
     figure: "7 hours",
     body: "A day on screens, for the average person.",
     source: "essay",
     icon: "phone",
     col: "screen",
-    row: "adults",
+    row: "everyone",
   },
   {
     figure: "9 hours",
@@ -69,7 +69,7 @@ export const STATS: { figure: string; body: string; source: SourceKey; highlight
     source: "atus",
     icon: "book",
     col: "reading",
-    row: "adults",
+    row: "everyone",
   },
   {
     figure: "35% \u2192 17%",
