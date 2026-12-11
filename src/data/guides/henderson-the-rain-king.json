@@ -1,0 +1,85 @@
+{
+ "slug": "henderson-the-rain-king",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Saul Bellow's comic novel follows Eugene Henderson, a huge, restless American millionaire in his fifties whose inner voice keeps saying 'I want, I want.' He goes to Africa, blunders through a village's water crisis, becomes a rain king and befriends the philosophical King Dahfu, who keeps a lion.",
+ "whyNow": "It is a funny, big-hearted novel about searching for meaning.",
+ "setting": {
+  "place": "Connecticut and an imagined Africa",
+  "time": "The 1950s; published 1959"
+ },
+ "themes": [
+  "Meaning",
+  "Restlessness",
+  "Friendship",
+  "Spirituality"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Violence and colonial-era portrayals of Africa."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Henderson want?",
+    "What did Dahfu teach him?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Henderson go to Africa?",
+    "What happens with the frogs?",
+    "Why the lion?",
+    "How is Africa portrayed?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What is your 'I want'?",
+    "How do people find meaning in midlife?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the opening chapter aloud."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Henderson the Rain King (editions)",
+   "url": "https://openlibrary.org/works/OL10429876W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Henderson the Rain King (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3795484",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Henderson, the rain king : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002261041",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

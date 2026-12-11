@@ -1,0 +1,74 @@
+{
+ "slug": "her-body-can",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Katie Crenshaw and Ady Meschke's rhyming picture book, illustrated by Li Liu, celebrates girls of every shape, size and color and all the things their bodies can do: run, dance, swim, hug and wear whatever they like.",
+ "whyNow": "It is a cheerful, body-positive book for young girls.",
+ "setting": {
+  "place": "Everyday life",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Body positivity",
+  "Confidence",
+  "Diversity",
+  "Joy"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read it aloud together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What can your body do?",
+    "Which girl did you like?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are the girls doing?",
+    "How are their bodies different?",
+    "What does the book say about clothes?",
+    "Why does it matter?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk to kids about their bodies?",
+    "What messages did you hear as a girl?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "List what your body can do today."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Her Body Can (editions)",
+   "url": "https://openlibrary.org/works/OL25453158W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

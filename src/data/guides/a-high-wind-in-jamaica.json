@@ -1,0 +1,85 @@
+{
+ "slug": "a-high-wind-in-jamaica",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Richard Hughes's novel follows the Bas-Thornton children, who after a hurricane in Jamaica in the 1860s are sent to England by ship. Pirates capture the ship and accidentally take the children with them, and the children turn out to be stranger and more dangerous than the pirates.",
+ "whyNow": "It is an unsettling classic about the amorality of children.",
+ "setting": {
+  "place": "Jamaica and the Caribbean Sea",
+  "time": "The 1860s; published 1929"
+ },
+ "themes": [
+  "Childhood",
+  "Innocence",
+  "Morality",
+  "Adventure"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Deaths, a murder and implied sexual abuse."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Were the children innocent?",
+    "Who was more dangerous?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the hurricane do?",
+    "How do the children see the pirates?",
+    "What does Emily do?",
+    "What happens at the trial?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do kids see right and wrong?",
+    "Is childhood innocent?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about real 19th-century piracy."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A High Wind in Jamaica (editions)",
+   "url": "https://openlibrary.org/works/OL31923255W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A High Wind in Jamaica (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3401207",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A high wind in Jamaica, ebook #75530",
+   "url": "https://www.gutenberg.org/ebooks/75530",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "the-high-king",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Lloyd Alexander's final Prydain novel follows Taran, an assistant pig-keeper who has grown into a hero, as he and his companions, Princess Eilonwy, the bard Fflewddur and the loyal Gurgi, join the last war against Arawn, the Death-Lord, to recover the magic sword Dyrnwyn.",
+ "whyNow": "It is a Newbery winner, a grand ending to a classic fantasy series.",
+ "setting": {
+  "place": "The land of Prydain",
+  "time": "Published 1968"
+ },
+ "themes": [
+  "Courage",
+  "Sacrifice",
+  "Growing up",
+  "Duty"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read the earlier books first.",
+  "notes": [
+   "Battles and deaths."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What choice did Taran make?",
+    "Which companion did you love?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Dyrnwyn important?",
+    "What does Taran learn about leadership?",
+    "Why do some leave for the Summer Country?",
+    "What does Taran choose?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What makes someone a hero?",
+    "What would you give up for duty?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the first Prydain book together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The High King (editions)",
+   "url": "https://openlibrary.org/works/OL1966591W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The High King (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7739603",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The high king.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046381862",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1969"
+ ]
+}

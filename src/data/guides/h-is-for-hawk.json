@@ -1,0 +1,83 @@
+{
+ "slug": "h-is-for-hawk",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Helen Macdonald's memoir tells how, after her father's sudden death, she bought and trained a goshawk named Mabel, one of the fiercest birds of prey. She retreats into the hawk's wild world, and interweaves her grief with the troubled life of the writer T.H. White, who also trained a goshawk.",
+ "whyNow": "It is a prize-winning, beautifully written memoir about grief and nature.",
+ "setting": {
+  "place": "Cambridge, England",
+  "time": "The 2000s; published 2014"
+ },
+ "themes": [
+  "Grief",
+  "Nature",
+  "Wildness",
+  "Healing"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "Grief, depression and hunting kills."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Mabel give Helen?",
+    "How was T.H. White like her?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why a goshawk?",
+    "How does training work?",
+    "What does White's story add?",
+    "How does Helen come back to people?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How have you grieved?",
+    "What does nature give you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Watch birds of prey at a raptor center."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "H Is for Hawk (editions)",
+   "url": "https://openlibrary.org/works/OL8868108W",
+   "by": "Open Library"
+  },
+  {
+   "label": "H Is for Hawk (facts)",
+   "url": "https://www.wikidata.org/wiki/Q19902675",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Samuel Johnson Prize, 2014",
+  "Costa Book of the Year, 2014"
+ ]
+}

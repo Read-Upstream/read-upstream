@@ -1,0 +1,85 @@
+{
+ "slug": "the-hiding-place",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Corrie ten Boom's memoir, written with John and Elizabeth Sherrill, tells how her Christian family in Haarlem, the Netherlands, hid Jews from the Nazis in a secret room in their home. Betrayed in 1944, Corrie and her sister Betsie were sent to Ravensbrück concentration camp, where they held on to faith and forgiveness.",
+ "whyNow": "It is a powerful true story about courage, faith and forgiveness.",
+ "setting": {
+  "place": "Haarlem, the Netherlands, and Ravensbrück",
+  "time": "1940s; published 1971"
+ },
+ "themes": [
+  "Faith",
+  "Courage",
+  "Forgiveness",
+  "Suffering"
+ ],
+ "kids": {
+  "ages": "Alone from 12",
+  "short": "12 and up",
+  "mode": "Read it with your child.",
+  "notes": [
+   "Concentration camp cruelty and deaths."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Betsie keep her faith?",
+    "Could you forgive like Corrie?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did the family hide Jews?",
+    "How did the hiding place work?",
+    "What were the fleas for?",
+    "Whom does Corrie forgive?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you risk for others?",
+    "How do you teach forgiveness?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit or look up the Corrie ten Boom House."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Hiding Place (editions)",
+   "url": "https://openlibrary.org/works/OL1915047W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Hiding Place (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7739577",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The hiding place /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000047087729",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

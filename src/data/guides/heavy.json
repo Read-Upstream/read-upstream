@@ -1,0 +1,83 @@
+{
+ "slug": "heavy",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Kiese Laymon's memoir is written to his mother, a brilliant, demanding political science professor in Jackson, Mississippi. He tells of growing up a Black boy in the South, of her love and her violence, of his body's weight, gambling, sexual abuse, and the lies the family and the country tell.",
+ "whyNow": "It is an honest, prize-winning memoir about family, race and the body.",
+ "setting": {
+  "place": "Jackson, Mississippi, and beyond",
+  "time": "The 1980s to 2010s; published 2018"
+ },
+ "themes": [
+  "Family",
+  "Race",
+  "The body",
+  "Truth"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Child abuse, sexual abuse, eating disorders and violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Kiese want from his mother?",
+    "How does he tell the truth?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why write to his mother?",
+    "How does weight shape him?",
+    "What does his grandmother give him?",
+    "What lies does he refuse?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What's hard to say to your parents?",
+    "How do you talk about bodies with kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a letter you've been afraid to write."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Heavy (editions)",
+   "url": "https://openlibrary.org/works/OL19754790W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Heavy : an American memoir /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2jw86q2z",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Andrew Carnegie Medal for Excellence in Nonfiction, 2019"
+ ]
+}
