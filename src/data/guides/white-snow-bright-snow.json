@@ -1,0 +1,82 @@
+{
+ "slug": "white-snow-bright-snow",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Alvin Tresselt's picture book, with Roger Duvoisin's pictures, shows a small town as the first snow of winter falls: the postman, the farmer, the policeman and his wife prepare in their ways, while the children shout for joy. Then winter passes and spring returns.",
+ "whyNow": "It is a quiet, cozy classic about the first snow, perfect for a winter evening.",
+ "setting": {
+  "place": "A small American town",
+  "time": "Winter into spring; published 1947"
+ },
+ "themes": [
+  "Seasons",
+  "Wonder",
+  "Community",
+  "Nature"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "A cozy winter read-aloud.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What do you love about snow?",
+    "Which grown-up's snow day was most like yours?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does each person prepare for snow?",
+    "Why are the children so happy?",
+    "How do the colors change?",
+    "What signs of spring do you see?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What was your favorite snow day as a child?",
+    "How do you mark the seasons with your kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What will you do on the first snow?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "White Snow, Bright Snow (editions)",
+   "url": "https://openlibrary.org/works/OL4453552W",
+   "by": "Open Library"
+  },
+  {
+   "label": "White Snow, Bright Snow (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7995405",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1948"
+ ]
+}

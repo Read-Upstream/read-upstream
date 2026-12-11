@@ -1,0 +1,85 @@
+{
+ "slug": "what-to-expect-when-youre-expecting",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Heidi Murkoff and Arlene Eisenberg's guide walks expecting parents through pregnancy month by month: what's happening with the baby, what the mother may feel, common worries and questions, nutrition, tests, labor and delivery, and the first weeks after birth.",
+ "whyNow": "It is the best-selling pregnancy guide in America. A club of new or expecting parents can share what helped and what worried them.",
+ "setting": {
+  "place": "Pregnancy, month by month",
+  "time": "Published 1984, revised many times"
+ },
+ "themes": [
+  "Pregnancy",
+  "Parenthood",
+  "Health",
+  "Worry and reassurance"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "A guide for expecting parents.",
+  "notes": [
+   "Frank medical and sexual detail."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did the book calm or worry you?",
+    "Which chapter did you reread?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What makes the month-by-month format helpful?",
+    "Has the book's tone changed over editions?",
+    "What did it leave out for you?",
+    "How do you weigh book advice against your doctor's?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you wish you had known before your first child?",
+    "What will you pass on to an expecting friend?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What's the best advice you got?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "What to Expect When You're Expecting (editions)",
+   "url": "https://openlibrary.org/works/OL2140076W",
+   "by": "Open Library"
+  },
+  {
+   "label": "What to Expect When You're Expecting (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7991652",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "What to expect when you're expecting /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000884337",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

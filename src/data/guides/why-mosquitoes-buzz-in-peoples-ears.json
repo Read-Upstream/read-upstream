@@ -1,0 +1,82 @@
+{
+ "slug": "why-mosquitoes-buzz-in-peoples-ears",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Verna Aardema retells a West African folktale, with bold art by Leo and Diane Dillon. A mosquito tells an iguana a silly lie, setting off a chain of mix-ups among the animals that ends in tragedy for an owlet, so that Mother Owl won't wake the sun. The animals hold a council to find who is to blame.",
+ "whyNow": "It is a vivid, rhythmic folktale about how small actions have big consequences, wonderful read aloud.",
+ "setting": {
+  "place": "A West African forest",
+  "time": "A folktale; published 1975"
+ },
+ "themes": [
+  "Consequences",
+  "Responsibility",
+  "Gossip",
+  "Folktales"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "A great read-aloud; the animal sounds are fun.",
+  "notes": [
+   "A baby owl is accidentally killed."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which animal sound was your favorite?",
+    "Who do you think was to blame?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does one lie cause so much trouble?",
+    "Why won't Mother Owl wake the sun?",
+    "How do the animals find the guilty one?",
+    "Why does the mosquito buzz?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has a small fib caused big trouble?",
+    "How do you teach kids about consequences?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Retell the chain of events."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Why Mosquitoes Buzz in People’s Ears (editions)",
+   "url": "https://openlibrary.org/works/OL2654553W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Why Mosquitoes Buzz in People’s Ears (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7997836",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1976"
+ ]
+}

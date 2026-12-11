@@ -1,0 +1,87 @@
+{
+ "slug": "white-fang",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jack London's novel follows White Fang, a wolf-dog born in the wild in the Yukon during the Klondike Gold Rush. He learns the law of survival, is taken in by Native people, is sold to a cruel man who makes him a fighting dog, and is finally rescued by a kind mining engineer, Weedon Scott, whose love tames him.",
+ "whyNow": "It is a classic animal story about how cruelty and kindness shape a creature. Families can talk about nature and nurture.",
+ "setting": {
+  "place": "The Yukon and California",
+  "time": "The 1890s; published 1906"
+ },
+ "themes": [
+  "Nature and nurture",
+  "Survival",
+  "Cruelty and kindness",
+  "Loyalty",
+  "The wild"
+ ],
+ "kids": {
+  "ages": "Alone from 11; aloud from 9",
+  "short": "9 and up",
+  "mode": "A gripping read for an older child; some scenes are rough.",
+  "notes": [
+   "Dogfighting and animal cruelty.",
+   "Violent animal deaths."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which part of White Fang's life was hardest to read?",
+    "How did Weedon Scott win him over?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the 'law' White Fang learns?",
+    "How does cruelty change him?",
+    "How does love change him?",
+    "How is this book like The Call of the Wild?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do kindness and harshness shape kids?",
+    "What animal has taught you about trust?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is White Fang wild or tame at the end?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "White Fang (editions)",
+   "url": "https://openlibrary.org/works/OL74504W",
+   "by": "Open Library"
+  },
+  {
+   "label": "White Fang (facts)",
+   "url": "https://www.wikidata.org/wiki/Q152267",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "White Fang, ebook #910",
+   "url": "https://www.gutenberg.org/ebooks/910",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

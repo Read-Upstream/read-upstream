@@ -1,0 +1,80 @@
+{
+ "slug": "when-the-sea-turned-to-silver",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Grace Lin's fantasy, inspired by Chinese folklore, follows Pinmei, a shy girl whose grandmother, a famous storyteller, is taken by the Emperor's soldiers. With a mysterious boy named Yishan, Pinmei sets off to find the Luminous Stone That Lights the Night, which the Emperor demands, while stories she learned from her grandmother guide her.",
+ "whyNow": "It is a beautiful, story-within-stories adventure about courage and the power of tales.",
+ "setting": {
+  "place": "A mountain village and the Emperor's city, in a legendary China",
+  "time": "Published 2016"
+ },
+ "themes": [
+  "Courage",
+  "Stories",
+  "Family",
+  "Friendship",
+  "Folklore"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 8",
+  "short": "8 and up",
+  "mode": "A lovely family read-aloud.",
+  "notes": [
+   "Some peril and a cruel emperor."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which of Amah's stories was your favorite?",
+    "What did you think of Yishan?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do stories help Pinmei be brave?",
+    "Who is Yishan really?",
+    "What is the Luminous Stone?",
+    "How are the stories connected?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What stories did your grandparents tell?",
+    "How do you help a shy child be brave?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Tell a story you learned from family."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "When the Sea Turned to Silver (editions)",
+   "url": "https://openlibrary.org/works/OL17592067W",
+   "by": "Open Library"
+  },
+  {
+   "label": "When the Sea Turned to Silver (facts)",
+   "url": "https://www.wikidata.org/wiki/Q134603721",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

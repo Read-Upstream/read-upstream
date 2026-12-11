@@ -1,0 +1,89 @@
+{
+ "slug": "the-whipping-boy",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Sid Fleischman's novel follows Jemmy, a rat-catcher's orphaned son taken to the palace to be punished whenever the spoiled Prince Brat misbehaves, since no one may strike a prince. When the bored prince runs away and drags Jemmy along, they are kidnapped by outlaws, and the boys must learn to trust each other.",
+ "whyNow": "It is a short, funny adventure about friendship and fairness. A family can read it in a few nights.",
+ "setting": {
+  "place": "A kingdom, its castle, forest and sewers",
+  "time": "Once upon a time; published 1986"
+ },
+ "themes": [
+  "Friendship",
+  "Fairness",
+  "Responsibility",
+  "Courage",
+  "Class"
+ ],
+ "kids": {
+  "ages": "Alone from 8; aloud from 7",
+  "short": "7 and up",
+  "mode": "A quick, funny family read-aloud.",
+  "notes": [
+   "Whippings and some peril from outlaws."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Prince Brat at first?",
+    "Which adventure was best?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Is it fair that Jemmy is punished for the prince?",
+    "How does Prince Brat change?",
+    "Why does Jemmy want to run away?",
+    "What do the boys learn from each other?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who has taken the blame for you?",
+    "How do you teach kids responsibility?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What makes a good king?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Whipping Boy (editions)",
+   "url": "https://openlibrary.org/works/OL114726W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Whipping Boy (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7774417",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The whipping boy /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000058486122",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1987"
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "slug": "we-the-animals",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Justin Torres's short novel, told in vivid fragments, follows three brothers growing up wild in a poor, loving, volatile family in upstate New York, with a Puerto Rican father and a white mother who had them as a teen. The youngest, the narrator, gradually discovers that he is different from his brothers, which leads to a painful break.",
+ "whyNow": "It is a brief, intense book about brotherhood, family and growing up. A club of adults can talk about love and violence in families.",
+ "setting": {
+  "place": "Upstate New York",
+  "time": "The 1980s; published 2011"
+ },
+ "themes": [
+  "Brotherhood",
+  "Family",
+  "Poverty",
+  "Identity",
+  "Belonging"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "Domestic violence.",
+   "Sexual content, including the narrator's discovery of his sexuality."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What scene with the brothers stayed with you?",
+    "How did the ending affect you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do love and violence mix in this family?",
+    "What does 'we the animals' mean?",
+    "Why do the brothers turn on the narrator?",
+    "How does the style shape the story?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What was your family's wildness like?",
+    "How do you protect kids in hard families?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is the family's love enough?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "We the Animals (editions)",
+   "url": "https://openlibrary.org/works/OL16091566W",
+   "by": "Open Library"
+  },
+  {
+   "label": "We the Animals (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7977895",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
