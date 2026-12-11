@@ -1,0 +1,82 @@
+{
+ "slug": "the-house-in-the-night",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Susan Marie Swanson's bedtime poem, illustrated by Beth Krommes in black-and-white scratchboard with touches of gold, follows a key to a house, a light in the house, a bed, a book, a bird and a song, out to the moon and back.",
+ "whyNow": "It is a Caldecott winner and a beautiful bedtime book.",
+ "setting": {
+  "place": "A house at night",
+  "time": "Published 2008"
+ },
+ "themes": [
+  "Night",
+  "Home",
+  "Light",
+  "Bedtime"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Read it at bedtime.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What does the key open?",
+    "Where does the bird go?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does each thing lead to the next?",
+    "Where is the light?",
+    "Why gold?",
+    "How does it come home?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What's your bedtime routine?",
+    "What makes home feel safe?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make a chain poem about your house."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The House in the Night (editions)",
+   "url": "https://openlibrary.org/works/OL2712229W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The House in the Night (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7740573",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 2009"
+ ]
+}

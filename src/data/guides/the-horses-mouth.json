@@ -1,0 +1,85 @@
+{
+ "slug": "the-horses-mouth",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Joyce Cary's comic novel is narrated by Gulley Jimson, an old, broke and brilliant London painter just out of prison. He schemes, cons and charms his way toward one more great mural, quoting William Blake and refusing to compromise.",
+ "whyNow": "It is a funny, energetic novel about the artist's life.",
+ "setting": {
+  "place": "London",
+  "time": "The late 1930s; published 1944"
+ },
+ "themes": [
+  "Art",
+  "Freedom",
+  "Humor",
+  "Poverty"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Petty crime and some violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Gulley a genius or a fraud?",
+    "Would you trust him?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Gulley keep painting?",
+    "What does Blake mean to him?",
+    "How does he treat others?",
+    "What is his last mural?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you give up for your art?",
+    "How do you support creative people?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read some William Blake poems."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Horse's Mouth (editions)",
+   "url": "https://openlibrary.org/works/OL14861299W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Horse's Mouth (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7740336",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The horse's mouth, a novel / by Joyce Cary.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015000927336",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "the-house-of-morgan",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ron Chernow's history follows four generations of the Morgan banking dynasty, from the founding in Victorian London through J. Pierpont Morgan's dominance of American finance and the Depression to the split of the firm and its role in modern finance.",
+ "whyNow": "It is a vivid history of money and power in America.",
+ "setting": {
+  "place": "London and New York",
+  "time": "1830s to 1980s; published 1990"
+ },
+ "themes": [
+  "Finance",
+  "Power",
+  "Family",
+  "History"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about the Morgans?",
+    "Did they help or harm the country?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Pierpont stop the Panic of 1907?",
+    "How did the firm finance World War I?",
+    "Why was it split up?",
+    "How did banking change?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach kids about money and power?",
+    "Who has power in your community?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about the Panic of 1907."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The House of Morgan (editions)",
+   "url": "https://openlibrary.org/works/OL15843294W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The House of Morgan (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7740637",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The house of Morgan : an American banking dynasty and the rise of modern finance /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076001923478",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "National Book Award for Nonfiction, 1990"
+ ]
+}

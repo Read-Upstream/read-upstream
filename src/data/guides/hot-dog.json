@@ -1,0 +1,82 @@
+{
+ "slug": "hot-dog",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Doug Salati's picture book follows a dog on a sweltering summer day in New York City, overwhelmed by the heat, noise and crowds. He plants himself on the sidewalk, and his owner takes him on a train and ferry to the cool, quiet seashore.",
+ "whyNow": "It is a Caldecott winner about overstimulation and calm.",
+ "setting": {
+  "place": "New York City and the seashore",
+  "time": "Published 2022"
+ },
+ "themes": [
+  "Calm",
+  "Nature",
+  "Overwhelm",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Read it slowly and enjoy the pictures.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did the dog feel?",
+    "Where do you go to feel calm?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What bothers the dog in the city?",
+    "How does his owner help?",
+    "What do they do at the beach?",
+    "How do they feel going home?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you calm down when overwhelmed?",
+    "Where is your family's peaceful place?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Take a quiet walk somewhere green or by water."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Hot Dog (editions)",
+   "url": "https://openlibrary.org/works/OL25453895W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Hot Dog (facts)",
+   "url": "https://www.wikidata.org/wiki/Q123630856",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 2023"
+ ]
+}

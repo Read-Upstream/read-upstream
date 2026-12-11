@@ -1,0 +1,74 @@
+{
+ "slug": "a-history-of-religious-ideas-vol-1-vol-2-vol-3",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Mircea Eliade, a historian of religion, traces the development of religious thought from the Stone Age through ancient Mesopotamia, Egypt, India, Greece and Israel to Buddhism, Christianity and Islam, and on to the Reformation.",
+ "whyNow": "It is a vast survey of humanity's religious imagination.",
+ "setting": {
+  "place": "The world",
+  "time": "Prehistory to the 1500s; published 1976 to 1983"
+ },
+ "themes": [
+  "Religion",
+  "Myth",
+  "Ritual",
+  "History"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which tradition fascinated you?",
+    "What does 'the sacred' mean to Eliade?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are hierophanies?",
+    "How do early myths compare?",
+    "How does Eliade see the Axial Age?",
+    "Where would scholars disagree?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your family practice faith?",
+    "How do you teach kids about other religions?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit a place of worship different from your own."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [
+  {
+   "label": "A history of religious ideas /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x001013266",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

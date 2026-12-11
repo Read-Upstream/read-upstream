@@ -1,0 +1,85 @@
+{
+ "slug": "history",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Elsa Morante's novel is set in Rome during and after the Second World War. Ida Ramundo, a widowed schoolteacher who is secretly half Jewish, is raped by a German soldier and gives birth to Useppe, a gentle, joyful boy. Mother and son struggle to survive bombing, hunger and persecution.",
+ "whyNow": "It is a vast, devastating Italian novel about ordinary people crushed by history.",
+ "setting": {
+  "place": "Rome",
+  "time": "1941 to 1947; published 1974"
+ },
+ "themes": [
+  "War",
+  "Motherhood",
+  "Innocence",
+  "Suffering"
+ ],
+ "kids": {
+  "ages": "Not for kids",
+  "short": "Adults",
+  "mode": "Adults only.",
+  "notes": [
+   "Rape, war, death of a child and persecution."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Useppe mean to you?",
+    "Who is the real subject: History or people?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Ida hide her Jewish ancestry?",
+    "What does Nino want?",
+    "How does Useppe see the world?",
+    "Why the historical summaries?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does history affect ordinary families?",
+    "How do you protect innocence?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about wartime Rome."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "History (editions)",
+   "url": "https://openlibrary.org/works/OL2883795W",
+   "by": "Open Library"
+  },
+  {
+   "label": "History (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2279483",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "History : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015008692561",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
