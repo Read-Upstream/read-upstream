@@ -36,7 +36,7 @@ export type EventDetails = {
   note: string;
   /** How times show on the invite: "5:00 PM" (12h, default) or "17:00" (24h). */
   timeFormat?: TimeFormat;
-  /** The day isn't settled yet: everywhere shows only the month ("January 2027"). */
+  /** Old invites only (before 11 Dec 2026): show only the month. New ones set the date or propose options instead. */
   monthOnly?: boolean;
 };
 

@@ -152,6 +152,8 @@ export async function createEvent(input: {
   baseSlug: string;
   details: EventDetails;
   priv: EventPrivate;
+  /** Set when the organizer set the date outright instead of proposing options. */
+  finalDate?: string | null;
   ipHash: string;
   where: Where;
 }): Promise<{ slug: string; key: string } | "rate_limited"> {
@@ -174,7 +176,7 @@ export async function createEvent(input: {
       marathon_id: input.details.marathonId,
       details: input.details,
       private: input.priv,
-      final_date: null,
+      final_date: input.finalDate ?? null,
       organizer_key_hash: hashKey(key),
       creator_ip_hash: input.ipHash,
       ...(me ? { organizer_id: me.id } : {}),
@@ -372,16 +374,20 @@ export async function listedMarathonEvents(): Promise<ListedMarathonEvent[]> {
     .sort((a, b) => a.startDate.localeCompare(b.startDate));
 }
 
-/** "Date pending: Fri, Jan 1 or Fri, Jan 15" style label pieces, shared by the homepage and /read-a-thons. */
+/**
+ * While families are still weighing in on the options, listings show only the month, or the months the options span:
+ * "Date to be picked · January 2027", "Date to be picked · January or February 2027" (Jordan, 11 Dec). Shared by the
+ * homepage and /read-a-thons.
+ */
 export function pendingLabel(options: string[], days = 1) {
-  const md = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
-  const d = (iso: string) => {
-    if (days < 2) return md(iso);
-    const end = addDays(iso, days - 1);
-    return end.slice(0, 7) === iso.slice(0, 7) ? `${md(iso)}–${Number(end.slice(8))}` : `${md(iso)}–${md(end)}`;
-  };
-  const xs = options.map(d);
-  return `Date pending: ${xs.length < 3 ? xs.join(" or ") : `${xs.slice(0, -1).join(", ")} or ${xs[xs.length - 1]}`}`;
+  const sorted = [...options].sort();
+  const first = sorted[0];
+  const last = addDays(sorted[sorted.length - 1], days - 1);
+  const month = (iso: string, year: boolean) =>
+    new Date(`${iso.slice(0, 7)}-15T12:00:00Z`).toLocaleDateString("en-US", { month: "long", ...(year ? { year: "numeric" } : {}), timeZone: "UTC" });
+  if (first.slice(0, 7) === last.slice(0, 7)) return `Date to be picked · ${month(first, true)}`;
+  const sameYear = first.slice(0, 4) === last.slice(0, 4);
+  return `Date to be picked · ${month(first, !sameYear)} or ${month(last, true)}`;
 }
 
 /** Opening a valid organizer link while signed in ties the marathon to that account, if nobody has it yet. */
