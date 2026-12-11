@@ -66,7 +66,7 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
             </div>
           )}
           <p className="mt-4 text-fg-muted">
-            {m.words.toLocaleString()} words, one voice at a time, everyone takes a turn. About {hours} hours together
+            {m.estimated ? "About " : ""}{m.words.toLocaleString()} words, one voice at a time, everyone takes a turn. About {hours} hours together
             {two ? " over two days" : ""}, with meals and breaks. Organized by {d.host}.
           </p>
           <a href="#reply" className="btn-primary mt-5">{ev.finalDate ? "Say you're coming" : "Reply"}</a>
@@ -107,7 +107,7 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
       </dl>
 
       <section className="mt-8" aria-labelledby="schedule-h">
-        <h2 id="schedule-h" className="text-heading">Reading schedule</h2>
+        <h2 id="schedule-h" className="scroll-mt-6 text-heading">Reading schedule</h2>
         <p className="mt-1 text-fg-muted">
           {m.chunks.length} chunks, each with a time to be done by, so everyone knows what&rsquo;s being read when. Breaks show when they start and end.
           {two && <> Overnight stop after {m.chunks[plan.night - 1].label}.</>}
@@ -135,7 +135,7 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
           </p>
           <p className="mt-4 font-semibold">Run your own, free:</p>
           <div className="mt-2 flex flex-wrap gap-3">
-            <Link href={`/read-a-thons/invite?book=${m.id}`} className="btn-secondary">Plan a read-a-thon</Link>
+            <Link href={d.book ? "/read-a-thons/invite" : `/read-a-thons/invite?book=${m.id}`} className="btn-secondary">Plan a read-a-thon</Link>
             <Link href="/start" className="btn-secondary">Start a book club</Link>
           </div>
           <p className="mt-3 text-sm text-fg-muted">

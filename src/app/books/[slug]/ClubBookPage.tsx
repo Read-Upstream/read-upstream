@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Cover } from "@/components/Cover";
+import { FeedbackBook } from "@/components/Feedback";
 import { ClubsModule, CopiesModule, QuestionsModule } from "@/components/book/modules";
 import { guideFor } from "@/data/book-guides";
 import { clubRecordsFor, copiesFor, type BookContext } from "@/lib/book-page";
@@ -21,6 +22,7 @@ export async function ClubBookPage({ c }: { c: ClubBook }) {
   ].filter(Boolean);
   return (
     <div className="page py-10">
+      <FeedbackBook slug={c.slug} title={c.t} />
       <p className="eyebrow">
         <Link href="/books" className="hover:underline">Books</Link> · Added by a club
       </p>
