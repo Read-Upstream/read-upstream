@@ -1,0 +1,74 @@
+{
+ "slug": "a-madmans-diary",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Lu Xun's short story, one of the first written in modern vernacular Chinese, is the diary of a man who becomes convinced that the people around him, including his own brother, are cannibals. He reads 'eat people' between the lines of old books about virtue and pleads, 'Save the children.'",
+ "whyNow": "It is a short, haunting attack on a society that devours its own people.",
+ "setting": {
+  "place": "A Chinese town",
+  "time": "Published 1918"
+ },
+ "themes": [
+  "Tradition",
+  "Madness",
+  "Society",
+  "Reform"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with a teen alongside some history.",
+  "notes": [
+   "Disturbing images of cannibalism and mental illness."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Is the narrator mad?",
+    "What does 'cannibalism' mean here?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the diarist fear his brother?",
+    "What does he find in the history books?",
+    "What does the preface tell us?",
+    "Why save the children?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which traditions would you keep or change?",
+    "How do you protect kids from harmful customs?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about the May Fourth Movement."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Madman's Diary (facts)",
+   "url": "https://www.wikidata.org/wiki/Q967831",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

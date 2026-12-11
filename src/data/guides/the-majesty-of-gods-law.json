@@ -1,0 +1,74 @@
+{
+ "slug": "the-majesty-of-gods-law",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "W. Cleon Skousen, a Latter-day Saint author, examines the laws of the Bible, especially the law given to Moses, and argues that they shaped Western ideas of justice, property and freedom, and the American founding.",
+ "whyNow": "It is a faith-based study of biblical law and its influence on the American founders.",
+ "setting": {
+  "place": "Ancient Israel and the early United States",
+  "time": "Published 1996"
+ },
+ "themes": [
+  "Law",
+  "Faith",
+  "Justice",
+  "Freedom"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults and older teens studying law or scripture.",
+  "notes": [
+   "Strongly religious and partisan views."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which law struck you most?",
+    "Did Skousen convince you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does biblical law treat restitution?",
+    "What does Skousen see in the Ten Commandments?",
+    "How does he connect Moses to the founders?",
+    "Where might historians disagree?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What role does faith play in your sense of justice?",
+    "How do you talk about rules and fairness at home?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Exodus 20 to 23 together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Majesty of God’s Law (editions)",
+   "url": "https://openlibrary.org/works/OL5478665W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

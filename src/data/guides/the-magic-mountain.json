@@ -1,0 +1,86 @@
+{
+ "slug": "the-magic-mountain",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Thomas Mann's novel follows Hans Castorp, a young engineer from Hamburg who visits his cousin at a tuberculosis sanatorium in the Swiss Alps for three weeks and stays seven years. He listens to debates between the humanist Settembrini and the radical Naphta, falls for the elusive Clavdia Chauchat, and drifts outside ordinary time until the First World War arrives.",
+ "whyNow": "It is a huge, rewarding novel about time, illness, ideas and Europe before the war.",
+ "setting": {
+  "place": "Davos, Switzerland",
+  "time": "1907 to 1914; published 1924"
+ },
+ "themes": [
+  "Time",
+  "Illness",
+  "Ideas",
+  "Love",
+  "Death"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Illness, death and a suicide."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why does Hans stay?",
+    "Who won the debates?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does time change on the mountain?",
+    "What does Hans learn in the snowstorm?",
+    "Who is Peeperkorn?",
+    "What does the war ending mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Have you ever lost track of time?",
+    "How does illness change how you think?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Take a day with no clocks."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Magic Mountain (editions)",
+   "url": "https://openlibrary.org/works/OL14866824W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Magic Mountain (facts)",
+   "url": "https://www.wikidata.org/wiki/Q212898",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The magic mountain /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002382888",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

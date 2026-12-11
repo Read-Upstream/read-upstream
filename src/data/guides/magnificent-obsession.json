@@ -1,0 +1,85 @@
+{
+ "slug": "magnificent-obsession",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Lloyd C. Douglas's novel follows Bobby Merrick, a wealthy, careless young man whose rescue costs the life of a great brain surgeon. Discovering the dead doctor's secret practice of anonymous giving, Bobby becomes a surgeon himself and falls in love with the doctor's widow.",
+ "whyNow": "It is an old-fashioned, inspiring novel about secret generosity and second chances.",
+ "setting": {
+  "place": "Michigan and Europe",
+  "time": "The 1920s; published 1929"
+ },
+ "themes": [
+  "Generosity",
+  "Redemption",
+  "Faith",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Fine for teens who like older novels.",
+  "notes": [
+   "A death and an injury."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Would you give in secret?",
+    "Did Bobby earn his second chance?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the doctor's secret?",
+    "Why must the giving stay secret?",
+    "How does Bobby change?",
+    "Is the romance believable?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your family give?",
+    "What does it mean to repay a debt you can't repay?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Do a kindness this week without telling anyone."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Magnificent Obsession (editions)",
+   "url": "https://openlibrary.org/works/OL12592W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Magnificent Obsession (facts)",
+   "url": "https://www.wikidata.org/wiki/Q12858981",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Magnificent obsession,",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000273237",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
