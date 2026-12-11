@@ -136,7 +136,7 @@ const WHY_CLUB: [typeof IconMonthly, string][] = [
   [IconExample, "Positive influence on your kids"],
 ];
 
-function Tool({ n, icon, title, lead, children }: { n: number; icon: ReactNode; title: string; lead: string; children: ReactNode }) {
+function Tool({ n, icon, title, children }: { n: number; icon: ReactNode; title: string; children: ReactNode }) {
   return (
     <li className="border-t border-line py-10 first:border-t-0">
       <div className="flex items-start gap-4">
@@ -149,10 +149,7 @@ function Tool({ n, icon, title, lead, children }: { n: number; icon: ReactNode; 
             {n}
           </span>
         </div>
-        <div>
-          <h3 className="text-headline">{title}</h3>
-          <p className="mt-1 max-w-2xl text-lg">{lead}</p>
-        </div>
+        <h3 className="text-headline">{title}</h3>
       </div>
       <div className="mt-6">{children}</div>
     </li>
@@ -438,21 +435,21 @@ export default async function Home() {
         </h2>
         <p className="serif mt-4 max-w-2xl text-heading leading-snug">The decline of reading is the biggest cultural shift of our time.</p>
 
-        <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="mt-10 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
           {STATS.map((s) => {
             const Icon = STAT_ICON[s.icon];
             return (
               <li
                 key={s.figure}
-                className={`flex flex-col rounded-lg border p-5 ${s.highlight ? "band border-band" : "border-line bg-surface"}`}
+                className={`flex flex-col rounded-lg border p-4 sm:p-5 ${s.highlight ? "band border-band" : "border-line bg-surface"}`}
               >
                 <div className={`self-start ${s.highlight ? "rounded-md bg-page p-1" : ""}`}>
-                  <Icon className="size-10" />
+                  <Icon className="size-8 sm:size-10" />
                 </div>
-                <p className={`serif mt-4 text-headline leading-none whitespace-nowrap ${s.highlight ? "text-accent" : "text-fg"}`}>
+                <p className={`serif mt-3 text-subheading leading-none whitespace-nowrap sm:mt-4 sm:text-headline ${s.highlight ? "text-accent" : "text-fg"}`}>
                   {s.figure}
                 </p>
-                <p className="mt-3">
+                <p className="mt-2 text-sm sm:mt-3 sm:text-base">
                   {s.body}
                   <Ref k={s.source} onInk={s.highlight} />
                 </p>
@@ -537,7 +534,6 @@ export default async function Home() {
             n={1}
             icon={<IconFriends className="size-14" />}
             title="Tried and true solutions and tools"
-            lead="Book clubs and read-a-thons already running on Read Upstream, using the same free tools you get."
           >
             <div id="clubs-map" className="scroll-mt-20">
               <UsMap
@@ -634,7 +630,6 @@ export default async function Home() {
             n={2}
             icon={<IconLists className="size-14" />}
             title="Book lists you can trust"
-            lead="Turn trusted best-book lists on and off. Books rise by how many of your chosen lists agree, so the next pick is never a guess."
           >
             <div className="space-y-6">
               <BookRow label="On the most lists for grown-ups" books={adults.items} center={adults.center} note={(b) => `On ${b.l.length} lists`} />
@@ -680,7 +675,6 @@ export default async function Home() {
             n={3}
             icon={<IconChapter className="size-14" />}
             title="A page for your book club"
-            lead="One link for everything your club needs to know, so nobody has to dig through a group chat."
           >
             <ChapterPreview chapter={provo} />
           </Tool>
@@ -689,7 +683,6 @@ export default async function Home() {
             n={4}
             icon={<IconGoRound className="size-14" />}
             title="A format that works"
-            lead="Four steps to get going, and one simple way to run every meeting after that."
           >
             <video
               className="aspect-video w-full max-w-reading rounded-lg border border-line bg-page"
@@ -713,16 +706,12 @@ export default async function Home() {
             n={5}
             icon={<IconRecord className="size-14" />}
             title="Reflection and inspiration"
-            lead="A lasting record of everything your club has read, and plenty of ideas for what to read next."
           >
             <RecordDemo
               chapter={virtualClub}
               aside={
                 <div className="max-w-md">
                   <FeatureCallouts items={REFLECT} />
-                  <p className="mt-6 text-sm text-fg-muted">
-                    The phone shows the real meeting record form that members fill in after each meeting. Scroll it to see the whole record.
-                  </p>
                 </div>
               }
             />
