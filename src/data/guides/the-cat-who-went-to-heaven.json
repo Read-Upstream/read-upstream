@@ -1,0 +1,88 @@
+{
+ "slug": "the-cat-who-went-to-heaven",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Elizabeth Coatsworth's short novel follows a poor Japanese artist who is commissioned to paint the death of the Buddha for a temple. His housekeeper brings home a little white cat, Good Fortune. Cats were said to have refused the Buddha, but the artist longs to include her.",
+ "whyNow": "It is a quiet Newbery winner about compassion and art.",
+ "setting": {
+  "place": "A village in Japan",
+  "time": "Published 1930"
+ },
+ "themes": [
+  "Compassion",
+  "Art",
+  "Faith",
+  "Kindness"
+ ],
+ "kids": {
+  "ages": "Alone from 8; aloud from 6",
+  "short": "6 and up",
+  "mode": "Read it aloud together.",
+  "notes": [
+   "The cat's death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did the artist paint the cat?",
+    "What happened to the painting?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why are cats left out of the Buddha's death scene?",
+    "Which animals does he paint?",
+    "What does the priest decide?",
+    "What is the miracle?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you show compassion?",
+    "What art has moved you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Paint an animal you love."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Cat Who Went to Heaven (editions)",
+   "url": "https://openlibrary.org/works/OL15135541W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Cat Who Went to Heaven (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3520221",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The cat who went to heaven, ebook #78393",
+   "url": "https://www.gutenberg.org/ebooks/78393",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1931"
+ ]
+}

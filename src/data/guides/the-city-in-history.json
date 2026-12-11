@@ -1,0 +1,88 @@
+{
+ "slug": "the-city-in-history",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Lewis Mumford's sweeping history traces the city from ancient villages and shrines through Greek, Roman and medieval towns to modern industrial cities and suburbs. He warns against cities built for machines and money instead of human life.",
+ "whyNow": "It is a National Book Award-winning classic of urban history.",
+ "setting": {
+  "place": "Cities across history",
+  "time": "Published 1961"
+ },
+ "themes": [
+  "Cities",
+  "Community",
+  "History",
+  "Planning"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What makes a good city?",
+    "Was Mumford right about suburbs?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What was the first city like?",
+    "What did the medieval town get right?",
+    "Why does he criticize the 'megalopolis'?",
+    "What does he hope for?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you love about your town?",
+    "How would you design a city for families?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Walk your town and note what makes it livable."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The City in History (editions)",
+   "url": "https://openlibrary.org/works/OL1879188W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The City in History (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7723203",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The city in history: its origins, its transformations, and its prospects.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015048145349",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "National Book Award for Nonfiction, 1962"
+ ]
+}

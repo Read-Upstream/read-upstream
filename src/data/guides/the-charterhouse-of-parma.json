@@ -1,0 +1,74 @@
+{
+ "slug": "the-charterhouse-of-parma",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Stendhal's novel follows Fabrice del Dongo, a young Italian nobleman who idolizes Napoleon and wanders onto the battlefield of Waterloo. Back in the small court of Parma, his beautiful aunt Gina and her lover Count Mosca scheme to protect him, while Fabrice, imprisoned in a tower, falls in love with the jailer's daughter Clélia.",
+ "whyNow": "It is a brilliant novel of romance, politics and intrigue.",
+ "setting": {
+  "place": "Lake Como, Waterloo and Parma",
+  "time": "1815 to the 1830s; published 1839"
+ },
+ "themes": [
+  "Love",
+  "Politics",
+  "Ambition",
+  "Passion"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Violence and adultery."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Fabrice see at Waterloo?",
+    "Who truly loved him?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Fabrice idolize Napoleon?",
+    "How does Gina protect him?",
+    "What happens in the Farnese Tower?",
+    "What is the charterhouse?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does politics shape families?",
+    "What would you do for love?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the Waterloo chapters aloud."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Charterhouse of Parma (editions)",
+   "url": "https://openlibrary.org/works/OL46738930W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

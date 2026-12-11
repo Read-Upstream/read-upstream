@@ -1,0 +1,83 @@
+{
+ "slug": "children-of-crisis",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Robert Coles, a child psychiatrist, spent years talking with children and families during the civil rights struggle in the South, including Black children who integrated schools and the white families around them. He records their fear, courage and hopes in their own words.",
+ "whyNow": "It is a Pulitzer-winning study of children's courage.",
+ "setting": {
+  "place": "The American South",
+  "time": "The early 1960s; published from 1967"
+ },
+ "themes": [
+  "Courage",
+  "Race",
+  "Childhood",
+  "Justice"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read with older teens.",
+  "notes": [
+   "Racist abuse of children."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which child moved you?",
+    "Where did they find courage?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did Ruby Bridges face?",
+    "How did white families respond?",
+    "What does Coles learn from the children?",
+    "What do drawings reveal?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do kids show courage?",
+    "How do you talk with kids about civil rights?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read The Story of Ruby Bridges together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Children of Crisis (editions)",
+   "url": "https://openlibrary.org/works/OL260253W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Children of crisis; a study of courage and fear.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000685878",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for General Nonfiction, 1973 (volumes 2 and 3)"
+ ]
+}

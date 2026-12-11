@@ -1,0 +1,74 @@
+{
+ "slug": "catherines-war",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Julia Billet's graphic novel, illustrated by Claire Fauvel, follows Rachel Cohen, a Jewish girl at a progressive boarding school in France who loves photography. When the Nazis occupy France, she is given a new name, Catherine, and hidden in one place after another, recording what she sees with her camera.",
+ "whyNow": "It is a moving graphic novel about hiding and hope in wartime.",
+ "setting": {
+  "place": "Occupied France",
+  "time": "1941 to 1945; published 2017"
+ },
+ "themes": [
+  "War",
+  "Identity",
+  "Hope",
+  "Art"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it with your child.",
+  "notes": [
+   "The Holocaust and danger."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did the camera mean to her?",
+    "Who helped Catherine?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why must Rachel change her name?",
+    "Where does she hide?",
+    "What does she photograph?",
+    "What happens at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about the Holocaust?",
+    "What would you record about your life?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Take photos of your daily life for a week."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Catherine’s War (editions)",
+   "url": "https://openlibrary.org/works/OL21343555W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

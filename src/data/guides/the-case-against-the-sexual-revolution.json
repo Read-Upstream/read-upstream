@@ -1,0 +1,79 @@
+{
+ "slug": "the-case-against-the-sexual-revolution",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Louise Perry, a British journalist, argues that the sexual revolution benefited men more than women. She criticizes hookup culture, pornography and the idea that men and women have the same desires, and urges young women to value marriage and caution.",
+ "whyNow": "It is a provocative, much-debated book on modern sexual ethics.",
+ "setting": {
+  "place": "Modern Britain and America",
+  "time": "Published 2022"
+ },
+ "themes": [
+  "Sexuality",
+  "Women",
+  "Marriage",
+  "Safety"
+ ],
+ "kids": {
+  "ages": "Not for kids",
+  "short": "Adults",
+  "mode": "For adults.",
+  "notes": [
+   "Frank discussion of sexual violence and pornography."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did Perry convince you?",
+    "What would other feminists say?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Perry criticize hookup culture?",
+    "What does she say about consent?",
+    "Why defend marriage?",
+    "What advice does she give?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with daughters about dating?",
+    "How have norms changed?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Discuss the book with someone who disagrees."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Case Against the Sexual Revolution (editions)",
+   "url": "https://openlibrary.org/works/OL28182183W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Case Against the Sexual Revolution (facts)",
+   "url": "https://www.wikidata.org/wiki/Q116922474",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
