@@ -1,0 +1,68 @@
+{
+ "slug": "magnificent-homespun-brown-a-celebration",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Samara Cole Doyon's picture book poem, illustrated by Kaylani Juanita, has a girl celebrate her brown skin and the brown things she loves around her, from cinnamon toast to tree bark, alongside friends of many shades.",
+ "whyNow": "It is a warm, joyful book about loving who you are.",
+ "setting": {
+  "place": "A girl's home and neighborhood",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Self-love",
+  "Identity",
+  "Family",
+  "Nature"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read it aloud slowly and savor the words.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which line did you love?",
+    "What brown things do you love?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the girl compare herself to?",
+    "How do the pictures show joy?",
+    "Why are there friends of many colors?",
+    "How does the poem make you feel?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids feel good in their own skin?",
+    "What words describe your family?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Go on a walk and collect things in your own favorite color."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

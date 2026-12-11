@@ -1,0 +1,85 @@
+{
+ "slug": "lucky-jim",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Kingsley Amis's comic novel follows Jim Dixon, a junior history lecturer at a provincial English university in the 1950s who hates his job and his pompous professor, Welch. He bumbles through a disastrous arts weekend, a burned bedsheet and a drunken public lecture while falling for the wrong man's girlfriend.",
+ "whyNow": "It is one of the funniest British novels of its time, a satire of academic pretension.",
+ "setting": {
+  "place": "A provincial English university",
+  "time": "The 1950s; published 1954"
+ },
+ "themes": [
+  "Humor",
+  "Class",
+  "Work",
+  "Pretension"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Drinking and a little crude humor."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which scene made you laugh?",
+    "Did Jim deserve his luck?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Jim hate his job?",
+    "What is wrong with Margaret?",
+    "What happens at the lecture?",
+    "Is this a happy ending?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Have you ever had a job like Jim's?",
+    "How do you handle pompous people?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the lecture scene aloud."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Lucky Jim (editions)",
+   "url": "https://openlibrary.org/works/OL10425079W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Lucky Jim (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1836777",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Lucky Jim : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015066075030",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

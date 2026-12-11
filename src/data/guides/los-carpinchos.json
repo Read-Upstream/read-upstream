@@ -1,0 +1,74 @@
+{
+ "slug": "los-carpinchos",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Alfredo Soderguit's picture book is about a group of capybaras who arrive at a henhouse fleeing hunting season. The hens don't want these strange newcomers and make rules to keep them out, until a capybara saves a chick and the hens must rethink their fear.",
+ "whyNow": "It is a quiet, wise book about strangers, refugees and welcome.",
+ "setting": {
+  "place": "A farm",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Welcome",
+  "Fear",
+  "Difference",
+  "Friendship"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read it aloud and talk about the hens' rules.",
+  "notes": [
+   "A hunting theme."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Were the hens fair?",
+    "How did the chick help?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do the capybaras come?",
+    "Why are the hens afraid?",
+    "What changes their minds?",
+    "What does the ending mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you welcome new people?",
+    "How do you talk with kids about refugees?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about real capybaras."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Los carpinchos (editions)",
+   "url": "https://openlibrary.org/works/OL20895951W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

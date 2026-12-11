@@ -1,0 +1,74 @@
+{
+ "slug": "magician",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Raymond E. Feist's fantasy novel follows Pug, an orphan apprenticed to a magician in the Kingdom of the Isles, and his friend Tomas. When invaders from another world called Tsuranuanni cross through a magical rift, both boys are swept into a long war that changes them completely.",
+ "whyNow": "It is a big, classic fantasy adventure about growing up, friendship and war between worlds.",
+ "setting": {
+  "place": "The world of Midkemia and Kelewan",
+  "time": "Published 1982"
+ },
+ "themes": [
+  "Friendship",
+  "Magic",
+  "War",
+  "Growing up"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Fine for teens who love fantasy.",
+  "notes": [
+   "Battle violence and slavery."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which world did you prefer?",
+    "Was Tomas changed for good?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Pug find his power?",
+    "What is Tomas's armor doing to him?",
+    "How does Pug see the Tsurani?",
+    "What ends the war?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What friend has stayed with you through change?",
+    "What makes a good apprenticeship?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw a map of Midkemia."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Magician (editions)",
+   "url": "https://openlibrary.org/works/OL554687W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

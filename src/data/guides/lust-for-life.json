@@ -1,0 +1,85 @@
+{
+ "slug": "lust-for-life",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Irving Stone's biographical novel tells the life of Vincent van Gogh, from his failed work as a preacher among Belgian miners to his discovery of painting, his poverty, his devoted brother Theo, his stormy friendship with Gauguin in Arles and his mental illness and death.",
+ "whyNow": "It is a vivid, emotional novel about art and suffering.",
+ "setting": {
+  "place": "The Netherlands, Belgium and France",
+  "time": "1870s to 1890; published 1934"
+ },
+ "themes": [
+  "Art",
+  "Passion",
+  "Mental illness",
+  "Brotherhood"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "Mental illness, self-harm and a suicide."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which painting did you look up?",
+    "What did Theo mean to Vincent?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Vincent fail as a preacher?",
+    "What did he learn in Paris?",
+    "What went wrong with Gauguin?",
+    "How much is legend?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who supports your passions?",
+    "How do you talk about mental illness?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look at van Gogh's paintings together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Lust for Life (editions)",
+   "url": "https://openlibrary.org/works/OL112003W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Lust for Life (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3643591",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Lust for life : the novel of Vincent van Gogh.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000029134991",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

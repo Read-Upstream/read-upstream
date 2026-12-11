@@ -1,0 +1,68 @@
+{
+ "slug": "the-magna-carta",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "The Magna Carta is the charter of liberties that King John of England was forced to seal at Runnymede in 1215 by rebellious barons. It promised protection from illegal imprisonment, swift justice and limits on royal taxes, and later became a symbol of the rule of law.",
+ "whyNow": "It is a short founding document that shaped English and American ideas about rights.",
+ "setting": {
+  "place": "Runnymede, England",
+  "time": "1215"
+ },
+ "themes": [
+  "Rule of law",
+  "Liberty",
+  "Justice",
+  "Power"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Read key clauses together with a short history.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which clause matters most today?",
+    "Why did the king agree?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does clause 39 promise?",
+    "Who did the charter protect?",
+    "Why was it reissued?",
+    "How did it influence the U.S. Constitution?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Why should leaders follow the law?",
+    "How do rules protect people in your family?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a family charter of rights."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

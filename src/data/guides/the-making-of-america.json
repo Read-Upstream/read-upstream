@@ -1,0 +1,74 @@
+{
+ "slug": "the-making-of-america",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "W. Cleon Skousen's study of the United States Constitution walks through its history and then goes clause by clause, explaining the founders' intentions as he understood them. It is written from a strongly conservative point of view, and early editions drew sharp criticism for passages about slavery.",
+ "whyNow": "It is a long, opinionated guide to the Constitution. A club can test its claims against the founders' own words.",
+ "setting": {
+  "place": "Philadelphia and the early United States",
+  "time": "The 1780s; published in the 1980s"
+ },
+ "themes": [
+  "The Constitution",
+  "Liberty",
+  "Government",
+  "History"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Read alongside the Constitution itself.",
+  "notes": [
+   "Strongly partisan views and outdated passages about slavery."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which clause surprised you?",
+    "Where did you disagree with Skousen?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What did the founders fear most?",
+    "How does Skousen read the separation of powers?",
+    "Which claims could you check in the founders' writings?",
+    "Why have critics objected to the book?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which constitutional right matters most to your family?",
+    "How do you teach kids to weigh a point of view?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the Constitution aloud together, one article a night."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Making of America (editions)",
+   "url": "https://openlibrary.org/works/OL5478666W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

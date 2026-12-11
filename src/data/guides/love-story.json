@@ -1,0 +1,85 @@
+{
+ "slug": "love-story",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Erich Segal's short bestseller follows Oliver Barrett IV, a rich Harvard hockey player, and Jenny Cavilleri, a working-class Radcliffe music student. They fall in love and marry against his father's wishes, struggle financially, and then Jenny falls terminally ill.",
+ "whyNow": "It is a short, famous tearjerker about love and class.",
+ "setting": {
+  "place": "Harvard and New York",
+  "time": "The 1960s; published 1970"
+ },
+ "themes": [
+  "Love",
+  "Class",
+  "Fathers and sons",
+  "Grief"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Fine for teens.",
+  "notes": [
+   "Profanity, sex mentioned and a death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did it make you cry?",
+    "What did you think of Oliver's father?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Oliver defy his father?",
+    "What does Jenny give up?",
+    "Does love mean never having to say you're sorry?",
+    "How does the ending change Oliver?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does class shape relationships?",
+    "How do families reconcile?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Watch the film and compare."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Love Story (editions)",
+   "url": "https://openlibrary.org/works/OL2656058W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Love Story (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1373645",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Love story.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015008850250",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

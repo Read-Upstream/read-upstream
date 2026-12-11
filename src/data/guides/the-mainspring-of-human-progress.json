@@ -1,0 +1,85 @@
+{
+ "slug": "the-mainspring-of-human-progress",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Henry Grady Weaver's short book argues that human progress comes from individual freedom and personal responsibility. He surveys history to show that societies flourished when people were free to work, trade and think, and stagnated under rigid control.",
+ "whyNow": "It is a brief, readable case for liberty.",
+ "setting": {
+  "place": "World history",
+  "time": "Published 1947"
+ },
+ "themes": [
+  "Freedom",
+  "Progress",
+  "Responsibility",
+  "Economics"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read it with a teen and argue it out.",
+  "notes": [
+   "One-sided political arguments."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which example convinced you most?",
+    "What did Weaver leave out?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the 'mainspring' of progress?",
+    "Why does Weaver admire the early Americans?",
+    "How does he explain the stagnant centuries?",
+    "Would a critic agree?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where do you see freedom at work in your life?",
+    "How do you teach kids responsibility?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Pick an invention and trace who made it possible."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Mainspring of Human Progress (editions)",
+   "url": "https://openlibrary.org/works/OL2757566W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Mainspring of Human Progress (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7749671",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The mainspring of human progress.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.$b563243",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

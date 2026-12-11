@@ -1,0 +1,85 @@
+{
+ "slug": "lord-jim",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Joseph Conrad's novel follows Jim, a young British sailor who jumps from the steamship Patna when it seems to be sinking, abandoning hundreds of pilgrims. The ship survives, and disgraced Jim wanders the East with the narrator Marlow's help until he finds a chance at redemption as leader of Patusan.",
+ "whyNow": "It is a deep, demanding novel about honor, shame and second chances.",
+ "setting": {
+  "place": "The Indian Ocean and Southeast Asia",
+  "time": "The late 1800s; published 1900"
+ },
+ "themes": [
+  "Honor",
+  "Shame",
+  "Redemption",
+  "Colonialism"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Violence, colonial attitudes and a death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Jim a coward?",
+    "Did he redeem himself?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Jim jump?",
+    "What does Marlow see in him?",
+    "What does Patusan give Jim?",
+    "Was his ending a triumph or a failure?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Have you had a moment you regretted?",
+    "How do we forgive ourselves?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Marlow's first description of Jim aloud."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Lord Jim (editions)",
+   "url": "https://openlibrary.org/works/OL38684W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Lord Jim (facts)",
+   "url": "https://www.wikidata.org/wiki/Q727408",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Lord Jim, ebook #5658",
+   "url": "https://www.gutenberg.org/ebooks/5658",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

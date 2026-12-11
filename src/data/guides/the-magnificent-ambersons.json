@@ -1,0 +1,88 @@
+{
+ "slug": "the-magnificent-ambersons",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Booth Tarkington's novel follows the decline of the rich Amberson family in a growing Midwestern town between the 1870s and 1910s. Spoiled George Amberson Minafer sabotages his widowed mother's love for Eugene Morgan, an automobile maker, while the age of cars and factories leaves the Ambersons behind.",
+ "whyNow": "It is a Pulitzer winner about pride, change and comeuppance.",
+ "setting": {
+  "place": "A Midwestern town",
+  "time": "The 1870s to 1910s; published 1918"
+ },
+ "themes": [
+  "Pride",
+  "Change",
+  "Family",
+  "Progress"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Fine for teens.",
+  "notes": [
+   "A death and an accident."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did George get his comeuppance?",
+    "Was Eugene right about cars?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does George stop his mother from marrying?",
+    "What does the town's growth cost?",
+    "What does Eugene say about the automobile?",
+    "Is the ending fair?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What change has your town gone through?",
+    "How do you keep a child from becoming spoiled?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look at old photos of your town."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Magnificent Ambersons (editions)",
+   "url": "https://openlibrary.org/works/OL54896W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Magnificent Ambersons (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5239187",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Magnificent Ambersons, ebook #8867",
+   "url": "https://www.gutenberg.org/ebooks/8867",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for the Novel, 1919"
+ ]
+}

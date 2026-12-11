@@ -1,0 +1,79 @@
+{
+ "slug": "the-lost-symbol",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Dan Brown's thriller sends Harvard symbologist Robert Langdon to Washington, D.C., where his mentor Peter Solomon has been kidnapped. Langdon races through the Capitol, the Library of Congress and Masonic sites to decode an ancient secret before a tattooed villain named Mal'akh can use it.",
+ "whyNow": "It is a fast, puzzle-filled thriller set among Washington's monuments.",
+ "setting": {
+  "place": "Washington, D.C.",
+  "time": "Published 2009"
+ },
+ "themes": [
+  "Secrets",
+  "Symbols",
+  "Science and faith",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Fine for teens who like thrillers.",
+  "notes": [
+   "Violence, torture and gore."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which clue did you solve first?",
+    "Did the twist surprise you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who is Mal'akh?",
+    "What is the 'Lost Word'?",
+    "What is noetic science?",
+    "How much is true about the Masons?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which monuments would you love to visit?",
+    "How do science and faith fit together for you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up the symbols on a dollar bill."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Lost Symbol (editions)",
+   "url": "https://openlibrary.org/works/OL14873315W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Lost Symbol (facts)",
+   "url": "https://www.wikidata.org/wiki/Q211006",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

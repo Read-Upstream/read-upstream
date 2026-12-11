@@ -1,0 +1,86 @@
+{
+ "slug": "main-street",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Sinclair Lewis's satirical novel follows Carol Kennicott, a lively young librarian from St. Paul who marries a country doctor and moves to the small town of Gopher Prairie, Minnesota. She tries to bring culture and reform to the town and collides with its smugness, gossip and suspicion of anything new.",
+ "whyNow": "It is a sharp, funny and sad novel about small towns, marriage and restlessness.",
+ "setting": {
+  "place": "Gopher Prairie, Minnesota",
+  "time": "The 1910s; published 1920"
+ },
+ "themes": [
+  "Small towns",
+  "Conformity",
+  "Marriage",
+  "Reform",
+  "Restlessness"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Marital strain and some prejudiced characters."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you side with Carol or the town?",
+    "Is Will a good husband?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Carol want to change?",
+    "Why does the town resist her?",
+    "What does she find in Washington?",
+    "Is the ending a defeat?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Have you ever tried to change a place you lived?",
+    "What do you love and dislike about your town?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit your local library or historical society."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Main Street (editions)",
+   "url": "https://openlibrary.org/works/OL51117W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Main Street (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6736091",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Main Street, ebook #543",
+   "url": "https://www.gutenberg.org/ebooks/543",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
