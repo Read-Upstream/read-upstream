@@ -1,0 +1,82 @@
+{
+ "slug": "black-and-white",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "David Macaulay's picture book tells four stories at once, one in each quarter of the page: a boy on a train, parents behaving oddly, a herd of cows and a robber on the loose. Readers can follow each, or see how they may be one story.",
+ "whyNow": "It is a clever, playful puzzle of a picture book.",
+ "setting": {
+  "place": "A train line and countryside",
+  "time": "Published 1990"
+ },
+ "themes": [
+  "Perspective",
+  "Puzzles",
+  "Stories",
+  "Imagination"
+ ],
+ "kids": {
+  "ages": "Read aloud from 6",
+  "short": "6 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Are the stories connected?",
+    "Which story did you like best?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What happens to the train?",
+    "Where did the newspaper come from?",
+    "Why are the parents singing?",
+    "How do the cows fit in?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you encourage kids to look closely?",
+    "What puzzles did you love?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make a four-part story on one page."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Black and White (editions)",
+   "url": "https://openlibrary.org/works/OL74032W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Black and White (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4922228",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1991"
+ ]
+}

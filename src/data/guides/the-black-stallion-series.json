@@ -1,0 +1,68 @@
+{
+ "slug": "the-black-stallion-series",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Walter Farley's series begins with The Black Stallion, in which young Alec Ramsay is shipwrecked on a desert island with a wild Arabian stallion. Boy and horse learn to trust each other, and after their rescue they race, and later books follow the Black, his offspring and other horses.",
+ "whyNow": "It is a classic horse adventure for young readers.",
+ "setting": {
+  "place": "A desert island, New York and beyond",
+  "time": "Published 1941 onward"
+ },
+ "themes": [
+  "Friendship",
+  "Trust",
+  "Courage",
+  "Animals"
+ ],
+ "kids": {
+  "ages": "Alone from 8",
+  "short": "8 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Shipwreck and danger."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Would you tame the Black?",
+    "What makes their bond special?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Alec survive the island?",
+    "Who is Henry?",
+    "Why does the Black let Alec ride?",
+    "Which race was most exciting?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Did you love an animal as a child?",
+    "How do you teach patience with animals?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit a horse stable."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

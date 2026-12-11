@@ -1,0 +1,85 @@
+{
+ "slug": "bowling-alone",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Robert Putnam's study uses huge amounts of data to show that Americans have pulled away from clubs, churches, unions, neighbors and even bowling leagues since the 1960s. He calls this the decline of 'social capital' and shows what it costs democracy, health and happiness.",
+ "whyNow": "It sparked a national conversation about community.",
+ "setting": {
+  "place": "The United States",
+  "time": "The 1960s to the 1990s; published 2000"
+ },
+ "themes": [
+  "Community",
+  "Trust",
+  "Democracy",
+  "Belonging"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Are we more alone now?",
+    "What would Putnam say about phones?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is social capital?",
+    "Why did involvement fall?",
+    "What role did TV play?",
+    "What helped community grow in the past?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What groups does your family belong to?",
+    "How do you know your neighbors?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Invite a neighbor family to dinner."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Bowling Alone (editions)",
+   "url": "https://openlibrary.org/works/OL4291077W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Bowling Alone (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4845526",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Bowling alone : the collapse and revival of American community /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076002091200",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

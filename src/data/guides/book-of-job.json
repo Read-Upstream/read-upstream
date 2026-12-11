@@ -1,0 +1,80 @@
+{
+ "slug": "book-of-job",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "The Book of Job in the Hebrew Bible tells of Job, a righteous man who loses his children, wealth and health when God allows Satan to test him. His friends insist he must have sinned. Job protests his innocence and demands an answer, until God speaks from the whirlwind.",
+ "whyNow": "It is one of the deepest works ever written on suffering.",
+ "setting": {
+  "place": "The land of Uz",
+  "time": "Ancient Israel"
+ },
+ "themes": [
+  "Suffering",
+  "Faith",
+  "Justice",
+  "Friendship"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read with a parent.",
+  "notes": [
+   "Loss of children and intense suffering."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did Job's friends help?",
+    "What does God's answer mean?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Job suffer?",
+    "What do his friends argue?",
+    "Does Job lose faith?",
+    "How does the book end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you comfort a friend who is suffering?",
+    "What helps you when life feels unfair?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read God's speech in chapter 38 aloud outdoors."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Book of Job (editions)",
+   "url": "https://openlibrary.org/works/OL29116287W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Book of Job",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=rul.39030006364238",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
