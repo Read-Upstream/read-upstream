@@ -388,14 +388,14 @@ export default async function Home() {
         <HeroCurrent />
         <div className="page relative z-10 pb-44 pt-12 sm:pb-24 sm:pt-20">
           <h1 className="max-w-2xl text-display">Screen addiction is a powerful current.</h1>
-          <p className="serif mt-4 max-w-xl text-heading leading-snug sm:text-headline">
-            Start a book club that swims against it, with a few people who want the same. No cost. Completely free.
+          <p className="serif mt-4 max-w-xl text-heading leading-snug sm:text-headline lg:max-w-none lg:whitespace-nowrap">
+            Start a book club that swims against it.
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <Link href="/start" className="btn-primary">{START_LABEL}</Link>
-            <Link href="/bring" className="btn-secondary">Bring your club</Link>
+            <Link href="/bring" className="btn-secondary">Bring your existing club</Link>
           </div>
-          <p className="mt-3 text-fg-muted">Already in a book club? Bring it here.</p>
+          <p className="mt-3 text-fg-muted">No cost. Completely free.</p>
         </div>
       </section>
 
