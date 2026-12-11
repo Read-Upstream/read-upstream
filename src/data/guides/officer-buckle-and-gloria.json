@@ -1,0 +1,82 @@
+{
+ "slug": "officer-buckle-and-gloria",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Peggy Rathmann's picture book follows Officer Buckle, who gives boring safety talks at schools, until his new police dog, Gloria, joins him. Behind his back, Gloria acts out each safety tip, and the kids love it. When Officer Buckle finds out, he feels hurt, but learns they make a great team.",
+ "whyNow": "It is a funny book about safety, teamwork and friendship.",
+ "setting": {
+  "place": "Napville schools",
+  "time": "Published 1995"
+ },
+ "themes": [
+  "Teamwork",
+  "Friendship",
+  "Safety",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Look at what Gloria does behind his back.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was Gloria doing?",
+    "Which safety tip do you remember?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did kids find the talks boring?",
+    "Why was Officer Buckle hurt?",
+    "How did they make up?",
+    "What is the best safety tip?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What safety rules matter most in your house?",
+    "How do you work as a team?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make up a safety tip and act it out."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Officer Buckle and Gloria (editions)",
+   "url": "https://openlibrary.org/works/OL2752744W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Officer Buckle and Gloria (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3201599",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1996"
+ ]
+}

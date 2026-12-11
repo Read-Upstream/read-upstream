@@ -1,0 +1,69 @@
+{
+ "slug": "the-northwest-ordinance",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "The Northwest Ordinance, passed by the Confederation Congress in 1787, set out how the lands north of the Ohio River would be governed and become new states equal to the original thirteen. It guaranteed religious freedom and trial by jury, banned slavery there, and declared: 'Religion, morality, and knowledge, being necessary to good government and the happiness of mankind, schools and the means of education shall forever be encouraged.'",
+ "whyNow": "It is one of the founding documents of the United States. A family can read it in one sitting.",
+ "setting": {
+  "place": "The Northwest Territory, now Ohio, Indiana, Illinois, Michigan, Wisconsin and Minnesota",
+  "time": "1787"
+ },
+ "themes": [
+  "Founding",
+  "Liberty",
+  "Education",
+  "Slavery",
+  "Statehood"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Read it together with a map of the territory.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which article surprised you?",
+    "Why ban slavery there?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did territories become states?",
+    "What rights did it protect?",
+    "Why encourage education?",
+    "How did it treat Native Americans?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does your state owe to this document?",
+    "How do you teach kids about founding documents?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Find the states of the Northwest Territory on a map."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

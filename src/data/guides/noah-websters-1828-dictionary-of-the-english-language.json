@@ -1,0 +1,68 @@
+{
+ "slug": "noah-websters-1828-dictionary-of-the-english-language",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Noah Webster spent more than twenty years on this first great American dictionary, with about 70,000 words. He gave American spellings, like 'color' and 'center', and his definitions often draw on the Bible and on moral examples, giving a window into the language and values of early America.",
+ "whyNow": "It is a historic dictionary that many homeschool families use for word study.",
+ "setting": {
+  "place": "The United States",
+  "time": "Published 1828"
+ },
+ "themes": [
+  "Language",
+  "Words",
+  "Education",
+  "America"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Look up one word a day together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which definition surprised you?",
+    "How have words changed?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Webster change spellings?",
+    "How do his definitions show his faith?",
+    "How did his dictionary shape America?",
+    "How has the meaning of a word like 'education' changed?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What words matter most to your family?",
+    "How do you build kids' vocabularies?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up a word in Webster's 1828 and a modern dictionary."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "the-notebook",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Nicholas Sparks's novel tells of an old man in a nursing home who reads to a woman with Alzheimer's from a notebook. It tells the story of Noah Calhoun and Allie Nelson, who fell in love one summer in 1932 North Carolina, were separated by her family, and met again years later.",
+ "whyNow": "It is a best-selling romance about lasting love. A club can talk about commitment and memory.",
+ "setting": {
+  "place": "New Bern, North Carolina",
+  "time": "1932 to 1946 and later; published 1996"
+ },
+ "themes": [
+  "Love",
+  "Memory",
+  "Commitment",
+  "Aging"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A good read for a teen who loves romance.",
+  "notes": [
+   "Some sexual content and Alzheimer's disease."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you guess who the old couple were?",
+    "What did you think of Allie's choice?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Allie's mother keep them apart?",
+    "What makes Noah's love last?",
+    "How does memory work in the book?",
+    "What does commitment mean in old age?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What makes love last?",
+    "How do you care for someone who forgets?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a love letter to your spouse."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Notebook (editions)",
+   "url": "https://openlibrary.org/works/OL54797W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Notebook (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1886814",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

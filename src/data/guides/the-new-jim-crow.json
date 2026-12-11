@@ -1,0 +1,86 @@
+{
+ "slug": "the-new-jim-crow",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Michelle Alexander, a civil rights lawyer, argues that mass incarceration in America, driven by the War on Drugs, works as a new system of racial control. She shows how Black men are targeted, imprisoned and then shut out from voting, jobs and housing for life.",
+ "whyNow": "It is an influential, debated book about justice and race. A club can weigh its evidence.",
+ "setting": {
+  "place": "The United States",
+  "time": "1980s to 2010; published 2010"
+ },
+ "themes": [
+  "Justice",
+  "Race",
+  "Prison",
+  "Drugs",
+  "Civil rights"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Read it with an older teen interested in law.",
+  "notes": [
+   "Discussion of police and prison violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you most?",
+    "Did Alexander persuade you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did the War on Drugs begin?",
+    "Why does she call it a caste system?",
+    "What happens to people after prison?",
+    "What do critics say?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you know about prisons in your state?",
+    "How do you teach kids about justice?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up your state's incarceration rate."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The New Jim Crow (editions)",
+   "url": "https://openlibrary.org/works/OL13826369W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The New Jim Crow (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7753648",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The new Jim Crow : mass incarceration in the age of colorblindness /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044126840461",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

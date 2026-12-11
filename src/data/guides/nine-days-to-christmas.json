@@ -1,0 +1,82 @@
+{
+ "slug": "nine-days-to-christmas",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Marie Hall Ets and Aurora Labastida's picture book follows Ceci, a little girl in Mexico City, who is old enough to have her first posada, one of the nine nights of Christmas celebrations. She picks out a piñata shaped like a star, then worries about it being broken.",
+ "whyNow": "It is a warm picture book about Mexican Christmas traditions.",
+ "setting": {
+  "place": "Mexico City",
+  "time": "Christmas season; published 1959"
+ },
+ "themes": [
+  "Christmas",
+  "Tradition",
+  "Family",
+  "Celebration"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read it in December and learn about las posadas.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would your piñata look like?",
+    "What is a posada?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Ceci excited?",
+    "Why doesn't she want the piñata broken?",
+    "What happens to the star?",
+    "How do families celebrate posadas?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What Christmas traditions does your family keep?",
+    "How do you learn about others' traditions?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make a simple piñata."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Nine Days to Christmas (editions)",
+   "url": "https://openlibrary.org/works/OL55395W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Nine Days to Christmas (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7038291",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1960"
+ ]
+}

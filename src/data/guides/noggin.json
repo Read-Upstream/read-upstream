@@ -1,0 +1,79 @@
+{
+ "slug": "noggin",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Corey Whaley's novel follows Travis Coates, a sixteen-year-old dying of cancer who has his head frozen. Five years later, he wakes up with his head attached to a donor's body. For him no time has passed, but his girlfriend is engaged, his best friend has changed, and his parents have moved on.",
+ "whyNow": "It is a funny, touching story about change and holding on.",
+ "setting": {
+  "place": "Kansas City area",
+  "time": "Five years after his death; published 2014"
+ },
+ "themes": [
+  "Change",
+  "Love",
+  "Friendship",
+  "Identity"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read it alongside your teen.",
+  "notes": [
+   "Cancer, death and some language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would you do if you woke five years later?",
+    "Should Travis have let Cate go?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How has everyone changed?",
+    "Who is Travis now, with a new body?",
+    "Why can't he let go of Cate?",
+    "What does he learn?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you handle change in friendships?",
+    "What would you not want to miss?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a letter to yourself five years from now."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Noggin (editions)",
+   "url": "https://openlibrary.org/works/OL17082064W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Noggin (facts)",
+   "url": "https://www.wikidata.org/wiki/Q139700142",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

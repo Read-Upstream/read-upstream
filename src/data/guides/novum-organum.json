@@ -1,0 +1,85 @@
+{
+ "slug": "novum-organum",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Francis Bacon, the English philosopher and statesman, argues for a new method of science built on careful observation and experiment, reasoning step by step from facts to general laws. He warns against the 'idols', the habits of mind that lead people astray.",
+ "whyNow": "It is a founding work of the scientific method. A club can talk about how we know things.",
+ "setting": {
+  "place": "England",
+  "time": "Published 1620"
+ },
+ "themes": [
+  "Science",
+  "Method",
+  "Reason",
+  "Knowledge"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read the section on the four idols together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which idol do you fall for most?",
+    "How did Bacon change science?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are the four idols?",
+    "What is induction?",
+    "Why did Bacon distrust Aristotle?",
+    "How does science test ideas?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What habits of mind mislead you?",
+    "How do you teach kids to think scientifically?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Do a simple experiment together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Novum Organum (editions)",
+   "url": "https://openlibrary.org/works/OL69399W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Novum Organum (facts)",
+   "url": "https://www.wikidata.org/wiki/Q585046",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Novum organum, ebook #45988",
+   "url": "https://www.gutenberg.org/ebooks/45988",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

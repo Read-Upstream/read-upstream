@@ -1,0 +1,75 @@
+{
+ "slug": "njals-saga",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "This Icelandic saga, written in the late 1200s, tells of events around the year 1000. Njál, a wise lawyer, and his friend Gunnar, a great warrior, are caught in a cycle of insults, killings and lawsuits that spirals into a famous burning of Njál's house with his family inside.",
+ "whyNow": "It is the greatest of the Icelandic sagas. A club can talk about honor, revenge and law.",
+ "setting": {
+  "place": "Iceland",
+  "time": "Around 960 to 1020; written in the late 1200s"
+ },
+ "themes": [
+  "Honor",
+  "Revenge",
+  "Law",
+  "Friendship",
+  "Fate"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with a family tree of characters.",
+  "notes": [
+   "Many killings and a house burned with people inside."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who was the greatest hero?",
+    "Could the feuds have been stopped?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do the feuds keep growing?",
+    "What role does Hallgerd play?",
+    "How does Njál use the law?",
+    "What does the burning mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do feuds start in families?",
+    "How do you teach kids to forgive?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw a map of the feud."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Njál's Saga (editions)",
+   "url": "https://openlibrary.org/works/OL39755177W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
