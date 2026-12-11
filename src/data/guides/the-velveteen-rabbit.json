@@ -1,0 +1,79 @@
+{
+ "slug": "the-velveteen-rabbit",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Margery Williams's story follows a stuffed rabbit given to a boy for Christmas. The wise Skin Horse tells him that a toy becomes Real when a child loves it for a long time. The boy loves the rabbit until he is shabby, but after the boy has scarlet fever, the rabbit is to be burned.",
+ "whyNow": "It is a tender classic about love and becoming Real. A family can talk about love, loss and what makes something precious.",
+ "setting": {
+  "place": "A boy's nursery in England",
+  "time": "Published 1922"
+ },
+ "themes": [
+  "Love",
+  "Becoming real",
+  "Loss",
+  "Childhood"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "A lovely bedtime story; have tissues ready.",
+  "notes": [
+   "A sick child, and the rabbit is nearly burned."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What does it mean to be Real?",
+    "What toy do you love?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the Skin Horse teach?",
+    "Why does being Real hurt?",
+    "What happens when the boy is sick?",
+    "How does the fairy help?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What childhood toy did you love?",
+    "How does love change us?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Tell the story of your favorite toy."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Velveteen Rabbit (editions)",
+   "url": "https://openlibrary.org/works/OL274440W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Velveteen Rabbit (facts)",
+   "url": "https://www.wikidata.org/wiki/Q168351",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

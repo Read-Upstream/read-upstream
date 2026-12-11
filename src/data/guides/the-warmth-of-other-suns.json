@@ -1,0 +1,80 @@
+{
+ "slug": "the-warmth-of-other-suns",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Isabel Wilkerson tells the story of the Great Migration, when about six million Black Americans left the Jim Crow South for northern and western cities between 1915 and 1970. She follows three people: Ida Mae Gladney to Chicago, George Starling to New York and Robert Foster to Los Angeles.",
+ "whyNow": "It is a sweeping, deeply reported history told through unforgettable lives. A club can talk about migration, home and freedom.",
+ "setting": {
+  "place": "The South, Chicago, New York and Los Angeles",
+  "time": "1915 to 1970; published 2010"
+ },
+ "themes": [
+  "Migration",
+  "Freedom",
+  "Race",
+  "Family",
+  "Home"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read a chapter together; the three lives draw teens in.",
+  "notes": [
+   "Lynching and racial violence are described."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Whose story moved you most?",
+    "Did your family migrate?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did people leave the South?",
+    "What did they find in the North and West?",
+    "How did the three lives differ?",
+    "How did the migration change America?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where did your family come from?",
+    "What would make you leave home?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Interview an older relative about a move they made."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Warmth of Other Suns (editions)",
+   "url": "https://openlibrary.org/works/OL15380640W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Warmth of Other Suns (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7773566",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

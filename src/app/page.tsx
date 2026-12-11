@@ -400,7 +400,7 @@ export default async function Home() {
       <section className="relative">
         <HeroCurrent />
         <div className="page relative z-10 pb-44 pt-12 sm:pb-24 sm:pt-20">
-          <h1 className="max-w-2xl text-display">Screen addiction is a powerful current.</h1>
+          <h1 className="max-w-2xl text-display">Screen addiction is a powerful current.{/* token-exempt: the homepage hero, not a page title row */}</h1>
           <p className="serif mt-4 max-w-xl text-heading leading-snug sm:text-headline lg:max-w-none lg:whitespace-nowrap">
             Start a book club that swims against it.
           </p>

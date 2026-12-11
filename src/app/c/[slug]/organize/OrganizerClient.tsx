@@ -3,7 +3,7 @@
 import { EditActions, Fact, SavedFacts } from "@/components/Saved";
 import { useEffect, useMemo, useState, useSyncExternalStore, useTransition } from "react";
 import Link from "next/link";
-import { Breadcrumbs, clubRoot } from "@/components/Breadcrumbs";
+import { clubRoot } from "@/components/Breadcrumbs";
 import {
   deleteMeetingAction,
   dismissProposal,
@@ -47,6 +47,7 @@ import { AudienceIcon, CalendarIcon, KeyIcon, ListIcon, RecordIcon, ShareIcon, S
 import { GENRES, defaultMix } from "@/lib/genres";
 import { TAGS, mixLabel } from "@/lib/tag-list";
 import { TIME_ZONES, isTimeZone } from "@/lib/where";
+import { PageTitle } from "@/components/PageTitle";
 
 type Props = { slug: string; orgKey: string; initial: OrganizerView; startInSetup: boolean };
 type Auth = { slug: string; key: string };
@@ -287,8 +288,8 @@ function Setup({
       <div className="flex items-center gap-3">
         <AudienceIcon audience={c.audience} size={44} />
         <div>
-          <p className="eyebrow">{existing ? "Welcome" : "Your club is ready"} · {AUDIENCE_LABEL[c.audience]}</p>
           <p className="serif text-subheading leading-tight">{view.chapter.name}</p>
+          <p className="text-sm text-fg-muted">{existing ? "Welcome" : "Your club is ready"} · {AUDIENCE_LABEL[c.audience]}</p>
         </div>
       </div>
 
@@ -307,9 +308,9 @@ function Setup({
         Step {step + 1} of {STEPS.length}
       </p>
 
-      <h1 className="mt-4 text-title">{STEPS[step]}</h1>
+      <PageTitle title={STEPS[step]} className="mt-4" />
 
-      <div className="mt-6 space-y-5">
+      <div className="space-y-5">
         {step === 0 && (
           <>
             <div>
@@ -617,17 +618,18 @@ function Dashboard({ auth, view, setView }: { auth: Auth; view: OrganizerView; s
 
   return (
     <div className="page py-8 sm:py-12">
-      <Breadcrumbs items={[clubRoot(true, c.slug), { label: c.name, href: `/c/${c.slug}` }, { label: "Edit club" }]} className="mb-6" />
-      <p className="eyebrow">Edit club</p>
-      <div className="mt-1 flex flex-wrap items-end justify-between gap-3">
-        <h1 className="text-title">{c.name}</h1>
-        <span className="flex flex-wrap items-center gap-4">
-          <Link href={`/c/${c.slug}`} className="link">View club page</Link>
-          <Link href={`/c/${c.slug}/dashboard${auth.key ? `?k=${encodeURIComponent(auth.key)}` : ""}`} className="btn-primary btn-sm">Done</Link>
-        </span>
-      </div>
+      <PageTitle
+        crumbs={[clubRoot(true, c.slug), { label: c.name, href: `/c/${c.slug}` }, { label: "Edit club" }]}
+        title={c.name}
+        action={
+          <span className="flex flex-wrap items-center gap-4">
+            <Link href={`/c/${c.slug}`} className="link">View club page</Link>
+            <Link href={`/c/${c.slug}/dashboard${auth.key ? `?k=${encodeURIComponent(auth.key)}` : ""}`} className="btn-primary btn-sm">Done</Link>
+          </span>
+        }
+      />
 
-      <div className="mt-8 grid gap-4 sm:grid-cols-2">
+      <div className="grid gap-4 sm:grid-cols-2">
         <section className="card p-5" aria-labelledby="invite">
           <div className="flex items-center gap-2">
             <ShareIcon size={28} />

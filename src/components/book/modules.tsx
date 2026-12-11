@@ -65,16 +65,20 @@ export function HeaderModule({ ctx, titleAs = "h1" }: ModuleProps & { titleAs?: 
     <div className="flex flex-col gap-6 sm:flex-row sm:items-start">
       <Cover src={coverFor(b, "L")} title={b.t} author={b.a} credit={foundCover(b.id)?.cr} shape={coverShape(b.id)} className="w-36 shrink-0 sm:w-44" />
       <div className="min-w-0">
-        <div className="flex flex-wrap gap-2">
-          {statusLabel(ctx) && <span className="badge">{statusLabel(ctx)}</span>}
-          {ctx.publicDomain && <span className="badge">Public domain</span>}
-          {ctx.kids && <span className="badge">Kids</span>}
-        </div>
-        <Title className="mt-3 serif text-title">{b.t}</Title>
+        {/* The book page's cover header (not PageTitle: the cover and summary sit beside it). Badges go under the
+            title, never above it like an eyebrow (Jordan, 11 Dec). */}
+        <Title className="serif text-title">{b.t}</Title>
         <p className="mt-1 text-lg">
           {b.a}
           {b.y !== null && <span className="text-fg-muted"> · {yearLabel(b.y)}</span>}
         </p>
+        {(statusLabel(ctx) || ctx.publicDomain || ctx.kids) && (
+          <div className="mt-3 flex flex-wrap gap-2">
+            {statusLabel(ctx) && <span className="badge">{statusLabel(ctx)}</span>}
+            {ctx.publicDomain && <span className="badge">Public domain</span>}
+            {ctx.kids && <span className="badge">Kids</span>}
+          </div>
+        )}
         {summary ? (
           <p className="mt-4 max-w-2xl text-lg">{summary}</p>
         ) : (

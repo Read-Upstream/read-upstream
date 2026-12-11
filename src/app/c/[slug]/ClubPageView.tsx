@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import type { Take } from "@/lib/meetings";
 import Link from "next/link";
-import { Breadcrumbs, clubRoot } from "@/components/Breadcrumbs";
+import { clubRoot } from "@/components/Breadcrumbs";
 import { ClubSignup } from "./ClubSignup";
 import { isUndated, todayISO } from "@/lib/dates";
 import { MeetingHeader, MeetingRecord } from "@/components/MeetingCard";
@@ -21,6 +21,7 @@ import { BookCarousel } from "@/components/BookCarousel";
 import { ClubCharts } from "./ClubCharts";
 import type { MeetingDetails } from "@/lib/meetings";
 import type { ChapterWithMeetings } from "@/lib/types";
+import { PageTitle } from "@/components/PageTitle";
 
 /**
  * The club page itself, with its data passed in. The route (page.tsx) loads the data and renders this;
@@ -74,23 +75,22 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
 
   return (
     <div className="@container page py-10">
-      {!demo && <Breadcrumbs items={[clubRoot(Boolean(role), c.slug), { label: c.name }]} className="mb-6" />}
-      <div className="flex items-center gap-3">
-        <AudienceIcon audience={c.audience} size={44} />
-        <p className="eyebrow">
-          Book club · {AUDIENCE_LABEL[c.audience]}
-          {c.ages ? ` · ${c.ages}` : ""}
-        </p>
-      </div>
-      {/* Organizers get Edit club on the title's row; the "You organize this club" banner is gone (Jordan, 11 Dec). */}
-      <div className="mt-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
-        <h1 className="min-w-0 text-title">{c.name}</h1>
-        {role === "organizer" && !demo && (
+      {/* Organizers get Edit club on the title's row; the "You organize this club" banner is gone (Jordan, 11 Dec).
+          What kind of club it is sits under the name, not in an eyebrow above it (Jordan, 11 Dec). */}
+      <PageTitle
+        crumbs={demo ? undefined : [clubRoot(Boolean(role), c.slug), { label: c.name }]}
+        icon={<AudienceIcon audience={c.audience} size={44} />}
+        title={c.name}
+        action={role === "organizer" && !demo && (
           <Link href={`/c/${c.slug}/organize`} className="btn-secondary btn-sm shrink-0">
             <IconEdit />Edit club
           </Link>
         )}
-      </div>
+      >
+      <p className="mt-2 text-fg-muted">
+        Book club · {AUDIENCE_LABEL[c.audience]}
+        {c.ages ? ` · ${c.ages}` : ""}
+      </p>
       {c.about && <p className="serif mt-2 text-subheading leading-snug">{c.about}</p>}
       <ul className="mt-4 space-y-1.5">
         {where && (
@@ -124,6 +124,7 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
           </li>
         )}
       </ul>
+      </PageTitle>
       {/* Members who may invite get one button up here, by what the club is (Jordan, 10 Dec). */}
       {member?.inviteCode && (
         <CopyShare

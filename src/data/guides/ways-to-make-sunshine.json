@@ -1,0 +1,74 @@
+{
+ "slug": "ways-to-make-sunshine",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Renée Watson's early chapter book introduces Ryan Hart, a Black girl in Portland, Oregon, who always looks on the bright side. When her dad loses his job and the family moves to a smaller house, Ryan finds ways to stay positive with her family and friends.",
+ "whyNow": "It is a warm, gentle story about optimism, family and friendship.",
+ "setting": {
+  "place": "Portland, Oregon",
+  "time": "The present; published 2020"
+ },
+ "themes": [
+  "Optimism",
+  "Family",
+  "Friendship",
+  "Change"
+ ],
+ "kids": {
+  "ages": "Alone from 7; aloud from 6",
+  "short": "6 and up",
+  "mode": "A great first chapter book to read together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How does Ryan make sunshine?",
+    "What did you like about her family?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does the family handle the move?",
+    "What does Ryan's name mean to her?",
+    "How does Ryan deal with her brother?",
+    "When is it hard to be positive?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your family handle hard times?",
+    "How do you teach kids optimism?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "List ten ways to make sunshine."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Ways to Make Sunshine (editions)",
+   "url": "https://openlibrary.org/works/OL20685876W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

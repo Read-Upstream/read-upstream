@@ -7,6 +7,7 @@ import { ClubDashboard } from "@/app/c/[slug]/dashboard/ClubDashboard";
 import { SAMPLE_CLUB, sampleDashboard } from "@/lib/sample-club";
 import { SampleHistoryImport } from "./SampleHistoryImport";
 import { MembersGet } from "@/components/ClubBenefits";
+import { PageTitle } from "@/components/PageTitle";
 
 export const metadata: Metadata = shareMeta({
   path: "/bring",
@@ -45,9 +46,8 @@ export default function BringPage() {
   const d = sampleDashboard();
   return (
     <div className="page py-10 sm:py-14">
-      <p className="eyebrow">For book clubs that already meet</p>
-      <h1 className="mt-2 max-w-reading text-title leading-tight sm:text-display">Your club isn&rsquo;t the only one reading upstream.</h1>
-      <div className="mt-8 flex flex-wrap items-center gap-3">
+      <PageTitle title={<>Your club isn&rsquo;t the only one reading upstream.</>} titleClassName="max-w-reading leading-tight sm:text-display" />
+      <div className="flex flex-wrap items-center gap-3">
         <Link href="/start?existing=1" className="btn-primary">Bring your club</Link>
         <Link href="/clubs" className="btn-secondary">See what clubs are reading</Link>
       </div>

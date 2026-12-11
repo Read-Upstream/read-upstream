@@ -10,7 +10,7 @@ import {
   WhyModule, WordsModule,
 } from "@/components/book/modules";
 import { FEATURED, RANK_DEFAULT, RANK_KIDS } from "@/components/book/layout";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageTitle } from "@/components/PageTitle";
 
 // The same for every visitor: cached, and refreshed at most once a minute.
 export const revalidate = 60;
@@ -95,13 +95,16 @@ export default async function ModulesPage() {
 
   return (
     <div className="page py-10">
-      <Breadcrumbs items={[{ label: "Books", href: "/books" }, { label: "Book page modules" }]} />
-      <h1 className="mt-2 text-title">Book page modules</h1>
-      <p className="mt-3 max-w-2xl text-lg">
-        Every book page is built from these modules. Each one has a rule for when it appears, so feedback on a module changes every page that uses it.
-        {" "}{live.length} are live; {proposed.length} more are proposed.
-      </p>
-      <p className="mt-2 max-w-2xl text-fg-muted">To give feedback, name the module by its number (for example, &ldquo;M12: add a question about the ending&rdquo;).</p>
+      <PageTitle
+        crumbs={[{ label: "Books", href: "/books" }, { label: "Book page modules" }]}
+        title="Book page modules"
+        lead={<>
+          Every book page is built from these modules. Each one has a rule for when it appears, so feedback on a module changes every page that uses it.
+          {" "}{live.length} are live; {proposed.length} more are proposed.
+        </>}
+      >
+        <p className="mt-2 max-w-2xl text-fg-muted">To give feedback, name the module by its number (for example, &ldquo;M12: add a question about the ending&rdquo;).</p>
+      </PageTitle>
 
       <nav aria-label="On this page" className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm">
         <a className="link" href="#layout">Page layout</a>

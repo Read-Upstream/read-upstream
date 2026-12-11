@@ -1,0 +1,88 @@
+{
+ "slug": "the-trumpeter-of-krakow",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Eric P. Kelly's novel is set in 1461 Poland. Young Joseph Charnetski and his family flee to Krakow with a priceless crystal, the Great Tarnov Crystal, which a Tartar villain wants. Joseph becomes the church trumpeter, playing the Heynal hymn that is cut off mid-note in memory of a trumpeter killed by Tartars in 1241.",
+ "whyNow": "It is an exciting historical adventure with alchemy, honor and courage.",
+ "setting": {
+  "place": "Krakow, Poland",
+  "time": "1461; published 1928"
+ },
+ "themes": [
+  "Honor",
+  "Courage",
+  "History",
+  "Faith"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Listen to the real Heynal online together.",
+  "notes": [
+   "Violence and peril."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of the broken note?",
+    "Who was the villain?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the hymn stop mid-note?",
+    "What is the crystal's secret?",
+    "How does Joseph show courage?",
+    "What role does alchemy play?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What traditions honor the past in your family?",
+    "How do you teach kids about keeping promises?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up Krakow on a map."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Trumpeter of Krakow (editions)",
+   "url": "https://openlibrary.org/works/OL266031W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Trumpeter of Krakow (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7770566",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The trumpeter of Krakow, ebook #72600",
+   "url": "https://www.gutenberg.org/ebooks/72600",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1929"
+ ]
+}

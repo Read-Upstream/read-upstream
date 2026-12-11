@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { shareMeta } from "@/lib/share";
 import { StartForm } from "./StartForm";
+import { PageTitle } from "@/components/PageTitle";
 
 export const metadata: Metadata = shareMeta({
   path: "/start",
@@ -14,26 +15,26 @@ export default async function Start({ searchParams }: PageProps<"/start">) {
   const bring = existing === "1";
   return (
     <div className="page py-10 sm:py-14">
-      <p className="eyebrow">No cost. Completely free.</p>
       {bring ? (
-        <>
-          <h1 className="mt-2 text-title">Bring your book club</h1>
-          <p className="mt-3 max-w-2xl text-lg">
+        <PageTitle
+          title="Bring your book club"
+          lead={<>
             Keep your name, your people and your schedule. Answer a few questions, then paste in the books you&rsquo;ve
-            already read and invite your members. About five minutes.
-          </p>
-        </>
+            already read and invite your members. About five minutes. No cost, completely free.
+          </>}
+        />
       ) : (
-        <>
-          <h1 className="mt-2 text-title">Start a book club with your community</h1>
-          <p className="mt-3 max-w-2xl text-lg">
+        <PageTitle
+          title="Start a book club with your community"
+          lead={<>
             Three people and a book is enough. Answer two questions and your club&rsquo;s page is ready. Then take two minutes
-            to set the place, the time and the first book. Already meeting? Choose &ldquo;A club that already meets&rdquo;.
-          </p>
-        </>
+            to set the place, the time and the first book. No cost, completely free. Already meeting? Choose &ldquo;A club that
+            already meets&rdquo;.
+          </>}
+        />
       )}
 
-      <div className="mt-10">
+      <div>
         <StartForm key={bring ? "existing" : "new"} initialKind={bring ? "existing" : "new"} />
       </div>
 

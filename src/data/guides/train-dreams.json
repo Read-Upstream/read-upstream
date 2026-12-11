@@ -1,0 +1,80 @@
+{
+ "slug": "train-dreams",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Denis Johnson's novella follows Robert Grainier, a laborer in the American West who works on railroads and logging crews in the early 1900s. After a wildfire takes his wife and baby daughter, he lives alone in the Idaho woods as the country changes around him.",
+ "whyNow": "It is a short, beautiful book about loss, nature and an ordinary life.",
+ "setting": {
+  "place": "The Idaho Panhandle",
+  "time": "1917 to 1968; published 2002 and 2011"
+ },
+ "themes": [
+  "Loss",
+  "Nature",
+  "Solitude",
+  "Change",
+  "The West"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Short enough to read in a weekend.",
+  "notes": [
+   "Grief, a racial killing and violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you feel for Grainier?",
+    "What did you make of the wolf girl?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Grainier live with loss?",
+    "What does the West become?",
+    "What do the train dreams mean?",
+    "Is his life ordinary or remarkable?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How has your world changed since you were young?",
+    "How do you carry grief?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write the story of an ordinary life you admire."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Train Dreams (editions)",
+   "url": "https://openlibrary.org/works/OL15916948W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Train Dreams (facts)",
+   "url": "https://www.wikidata.org/wiki/Q85810391",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

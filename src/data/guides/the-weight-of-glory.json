@@ -1,0 +1,81 @@
+{
+ "slug": "the-weight-of-glory",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "C.S. Lewis's collection of addresses, given mostly during the Second World War, includes the title sermon preached at Oxford in 1941. Lewis argues that our longing for beauty points to a glory beyond this world, and that there are no ordinary people, since everyone we meet is an immortal soul.",
+ "whyNow": "It holds some of Lewis's finest writing on desire, heaven and how we treat one another. A club can take one essay at a time.",
+ "setting": {
+  "place": "Oxford, England",
+  "time": "The Second World War; published 1949"
+ },
+ "themes": [
+  "Faith",
+  "Desire",
+  "Glory",
+  "Friendship",
+  "War"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read the title essay together and talk it through.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which essay spoke to you most?",
+    "Have you felt the longing Lewis describes?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the weight of glory?",
+    "What does Lewis mean by the inner ring?",
+    "How should we learn in wartime?",
+    "How does seeing others as immortal change how we treat them?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you long for that this world can't give?",
+    "How do you talk with kids about heaven?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Who is the most 'ordinary' person you know, and what would Lewis say about them?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Weight of Glory (editions)",
+   "url": "https://openlibrary.org/works/OL71133W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The weight of glory : and other addresses /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015000763202",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

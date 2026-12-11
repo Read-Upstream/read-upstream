@@ -1,0 +1,80 @@
+{
+ "slug": "the-war-against-boys",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Christina Hoff Sommers, a philosopher, argues that American schools and culture have been failing boys, who lag girls in reading, grades and college. She criticizes research and policies that treat boyhood itself as a problem, and calls for schools that work with boys' natures.",
+ "whyNow": "It is a provocative, much-debated argument about how we raise and teach boys.",
+ "setting": {
+  "place": "American schools",
+  "time": "Published 2000; revised 2013"
+ },
+ "themes": [
+  "Boys",
+  "Education",
+  "Gender",
+  "Research"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "For parents mainly; an older teen may enjoy debating it.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Do you see boys struggling at school?",
+    "Were you persuaded?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Sommers say schools get wrong?",
+    "How does she critique the research?",
+    "What would boy-friendly schools look like?",
+    "What are her critics' objections?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do your boys feel about school?",
+    "How do you raise boys well?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What one change would help boys at your school?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The War Against Boys (editions)",
+   "url": "https://openlibrary.org/works/OL3460235W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The war against boys : how misguided feminism is harming our young men /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x004400635",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

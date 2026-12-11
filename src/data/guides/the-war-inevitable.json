@@ -1,0 +1,68 @@
+{
+ "slug": "the-war-inevitable",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Patrick Henry's speech to the Second Virginia Convention in March 1775 argued that war with Britain could not be avoided and that Virginia must arm its militia. It ends with the famous cry: 'Give me liberty, or give me death!'",
+ "whyNow": "It is one of the most famous speeches in American history. A family can read it aloud and talk about liberty and courage.",
+ "setting": {
+  "place": "St. John's Church, Richmond, Virginia",
+  "time": "March 1775"
+ },
+ "themes": [
+  "Liberty",
+  "Courage",
+  "War",
+  "Persuasion"
+ ],
+ "kids": {
+  "ages": "Alone from 11; aloud from 9",
+  "short": "9 and up",
+  "mode": "Read it aloud together in your best voice.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What line stayed with you?",
+    "Would you have voted with Henry?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Henry say war is inevitable?",
+    "How does he persuade his audience?",
+    "What does liberty mean to him?",
+    "Who disagreed with him, and why?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What is worth risking everything for?",
+    "How do you teach kids about the Revolution?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Memorize the last lines."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

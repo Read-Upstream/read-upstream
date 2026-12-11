@@ -1,0 +1,80 @@
+{
+ "slug": "we-dream-of-space",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Erin Entrada Kelly's novel follows three siblings in Delaware in the weeks before the Challenger shuttle disaster of January 1986. Cash is failing sixth grade, Fitch has a bad temper, and Bird dreams of becoming NASA's first female shuttle commander, while their parents fight all the time.",
+ "whyNow": "It is a tender, honest story about a family drifting apart and the hope in big dreams.",
+ "setting": {
+  "place": "Delaware",
+  "time": "January 1986; published 2020"
+ },
+ "themes": [
+  "Family",
+  "Siblings",
+  "Dreams",
+  "Grief",
+  "Space"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it alongside your child and talk about the Challenger.",
+  "notes": [
+   "Constant parental fighting and the shuttle disaster."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which sibling did you understand most?",
+    "What did you think of the ending?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does each sibling feel alone?",
+    "What does space mean to Bird?",
+    "How does the Challenger change things?",
+    "How do the siblings find each other?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help siblings stay close?",
+    "Where were you when a big event happened?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What do you dream of doing?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "We Dream of Space (editions)",
+   "url": "https://openlibrary.org/works/OL20734401W",
+   "by": "Open Library"
+  },
+  {
+   "label": "We Dream of Space (facts)",
+   "url": "https://www.wikidata.org/wiki/Q137596709",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

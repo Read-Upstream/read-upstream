@@ -1,0 +1,80 @@
+{
+ "slug": "we-are-the-ship",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Kadir Nelson tells the story of Negro League baseball, from its beginnings in the 1920s to the integration of the major leagues, in the voice of an unnamed player. His oil paintings show stars like Satchel Paige, Josh Gibson and Rube Foster.",
+ "whyNow": "It is a beautifully painted history of great players shut out of the majors, and of how they built their own league.",
+ "setting": {
+  "place": "Ballparks across America",
+  "time": "The 1920s to 1950s; published 2008"
+ },
+ "themes": [
+  "Baseball",
+  "Segregation",
+  "Excellence",
+  "History"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 7",
+  "short": "7 and up",
+  "mode": "Look at the paintings together and pick a favorite player.",
+  "notes": [
+   "Racism and segregation are described."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which player would you want to see play?",
+    "Which painting did you love most?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Black players form their own league?",
+    "What was life on the road like?",
+    "What happened when the majors integrated?",
+    "Why is it called We Are the Ship?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who are your sports heroes?",
+    "How do you teach kids about segregation?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Paint or draw your favorite player."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "We are the Ship (editions)",
+   "url": "https://openlibrary.org/works/OL7988250W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "We are the ship : the story of Negro League baseball /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015078797506",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

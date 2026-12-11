@@ -1,0 +1,80 @@
+{
+ "slug": "totto-chan-the-little-girl-at-the-window",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Tetsuko Kuroyanagi, a Japanese television host, remembers her childhood at Tomoe Gakuen, an unusual school in Tokyo with classrooms in old railway cars. After she is expelled from her first school, the kind headmaster Sosaku Kobayashi lets her learn in her own way, until the school is destroyed in the war.",
+ "whyNow": "It is one of Japan's best-selling books ever, a warm memoir about a teacher who saw children's goodness.",
+ "setting": {
+  "place": "Tokyo, Japan",
+  "time": "The late 1930s and 1940s; published 1981"
+ },
+ "themes": [
+  "Education",
+  "Childhood",
+  "Kindness",
+  "Freedom"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 7",
+  "short": "7 and up",
+  "mode": "Read a chapter a night; they are short.",
+  "notes": [
+   "The school is bombed in the war."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Would you want to go to Tomoe?",
+    "What did you love about the headmaster?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why was Totto-chan expelled?",
+    "What made Tomoe special?",
+    "How does the headmaster treat children?",
+    "What did the war take?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What teacher saw the good in you?",
+    "How do you let kids learn their own way?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Design your dream school."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Totto-chan, the Little Girl at the Window (窓ぎわのトットちゃん) (editions)",
+   "url": "https://openlibrary.org/works/OL16926445W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Totto-chan, the little girl at the window /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106018785847",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

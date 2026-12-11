@@ -1,0 +1,69 @@
+{
+ "slug": "under-the-moon-and-over-the-sea",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Agard and Grace Nichols collect poems from Caribbean poets for children, illustrated by five artists. The poems bring the islands to life with their sounds, foods, festivals, families, animals and the sea.",
+ "whyNow": "It is a joyful collection full of rhythm and color, wonderful read aloud.",
+ "setting": {
+  "place": "The Caribbean",
+  "time": "Published 2002"
+ },
+ "themes": [
+  "Poetry",
+  "The Caribbean",
+  "Family",
+  "Nature",
+  "Celebration"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read the poems aloud and clap the rhythms.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which poem made you want to dance?",
+    "Which picture did you love?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the Caribbean sound like in these poems?",
+    "How do the poems use rhythm?",
+    "Which poem would you perform?",
+    "What poem would you write?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What poems did you know as a child?",
+    "How do you share poetry at home?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a poem about your favorite food."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -8,7 +8,7 @@ import { Cover } from "@/components/Cover";
 import { Stars } from "@/components/Stars";
 import { ShareReview } from "@/components/ShareReview";
 import { requireAccount } from "../account";
-import { PageTop } from "../PageTop";
+import { PageTitle } from "@/components/PageTitle";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "My Reviews · My Account", robots: { index: false } };
@@ -28,13 +28,16 @@ export default async function MyReviewsTab() {
 
   return (
     <div className="page py-8">
-      <PageTop title="My Reviews" />
-      {reviews.length ? (
-        <>
+      <PageTitle title="My Reviews">
+        {reviews.length > 0 && (
           <p className="mt-3 text-fg-muted">
             {reviews.length} {reviews.length === 1 ? "book" : "books"}, newest first.
           </p>
-          <ul className="mt-6 divide-y divide-line border-y border-line">
+        )}
+      </PageTitle>
+      {reviews.length ? (
+        <>
+          <ul className="divide-y divide-line border-y border-line">
             {reviews.map(({ c, m, h }) => (
               <li key={m.id} className="flex gap-4 py-5">
                 <Link href={`/c/${c.slug}/m/${m.number}`} className="shrink-0 no-underline" tabIndex={-1} aria-hidden="true">

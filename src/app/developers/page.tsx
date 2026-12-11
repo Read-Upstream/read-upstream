@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { SITE } from "@/lib/site";
 import { LIMIT_IP, LIMIT_TOKEN } from "@/lib/api";
 import { SCOPES } from "@/lib/connections";
+import { PageTitle } from "@/components/PageTitle";
 
 export const metadata: Metadata = {
   title: "Developers",
@@ -46,13 +47,14 @@ function Table({ rows }: { rows: string[][] }) {
 export default function Developers() {
   return (
     <div className="page page-reading py-10">
-      <p className="eyebrow">Developers</p>
-      <h1 className="mt-1 text-title">Build on Read Upstream</h1>
-      <p className="mt-4 text-lg">
-        Read Upstream is open source, and so is its data. Any app can show what clubs are reading, let people sign in with Read
-        Upstream, and, with a member&rsquo;s permission, check off the books they read and the meetings they go to.
-      </p>
-      <div className="mt-6 flex flex-wrap gap-3">
+      <PageTitle
+        title="Build on Read Upstream"
+        lead={<>
+          Read Upstream is open source, and so is its data. Any app can show what clubs are reading, let people sign in with Read
+          Upstream, and, with a member&rsquo;s permission, check off the books they read and the meetings they go to.
+        </>}
+      />
+      <div className="flex flex-wrap gap-3">
         <Link href="/developers/apps" className="btn-primary">Register an app</Link>
         <a href={DOCS} className="btn-secondary">
           <IconGitHub />

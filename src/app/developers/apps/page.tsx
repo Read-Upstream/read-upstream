@@ -3,7 +3,7 @@ import { redirect } from "next/navigation";
 import { appsOwnedBy } from "@/lib/api";
 import { currentPerson } from "@/lib/members";
 import { AppEditor, NewApp } from "./AppForms";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageTitle } from "@/components/PageTitle";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Your apps", robots: { index: false } };
@@ -14,12 +14,12 @@ export default async function Apps() {
   const apps = await appsOwnedBy(me.id);
   return (
     <div className="page page-reading py-10">
-      <Breadcrumbs items={[{ label: "Developers", href: "/developers" }, { label: "Your apps" }]} />
-      <h1 className="mt-4 text-title">Your apps</h1>
-      <p className="mt-3 text-lg">
-        Register an app to get a client ID and secret. Members approve it on Read Upstream before it sees anything of theirs.
-      </p>
-      <div className="mt-8 space-y-6">
+      <PageTitle
+        crumbs={[{ label: "Developers", href: "/developers" }, { label: "Your apps" }]}
+        title="Your apps"
+        lead="Register an app to get a client ID and secret. Members approve it on Read Upstream before it sees anything of theirs."
+      />
+      <div className="space-y-6">
         {apps.map((a) => (
           <AppEditor
             key={a.id}

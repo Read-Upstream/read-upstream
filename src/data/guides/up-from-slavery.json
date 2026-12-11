@@ -1,0 +1,86 @@
+{
+ "slug": "up-from-slavery",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Booker T. Washington's autobiography tells how he was born enslaved in Virginia, worked in salt furnaces and coal mines as a boy, walked to Hampton Institute for an education, and in 1881 founded Tuskegee Institute in Alabama, a school teaching Black students practical trades.",
+ "whyNow": "It is a classic American story of hard work and self-help. A club can also talk about the debate with W.E.B. Du Bois.",
+ "setting": {
+  "place": "Virginia, West Virginia and Alabama",
+  "time": "1856 to 1900; published 1901"
+ },
+ "themes": [
+  "Education",
+  "Work",
+  "Self-reliance",
+  "Race",
+  "Freedom"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Read it with Du Bois's The Souls of Black Folk for a great debate.",
+  "notes": [
+   "Slavery and racism are described."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What part of Washington's story inspired you?",
+    "Do you agree with his approach?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Washington get his education?",
+    "How did he build Tuskegee?",
+    "What was the Atlanta Compromise?",
+    "Why did Du Bois disagree?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach kids the value of work?",
+    "What did you have to work hard for?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn one practical skill this month."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Up from Slavery (editions)",
+   "url": "https://openlibrary.org/works/OL357501W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Up from Slavery (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1568126",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Up from Slavery: An Autobiography, ebook #2376",
+   "url": "https://www.gutenberg.org/ebooks/2376",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

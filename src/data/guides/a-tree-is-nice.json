@@ -1,0 +1,77 @@
+{
+ "slug": "a-tree-is-nice",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Janice May Udry's picture book, illustrated by Marc Simont, lists the simple pleasures of trees: they fill the sky, give shade and apples, make places to climb, shelter birds and cows, and you can plant your own.",
+ "whyNow": "It is a gentle celebration of trees, perfect before a walk outside.",
+ "setting": {
+  "place": "The countryside",
+  "time": "Published 1956"
+ },
+ "themes": [
+  "Nature",
+  "Trees",
+  "Joy",
+  "Seasons"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Read it, then go find a tree.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is your favorite tree?",
+    "What do you do with trees?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is a tree nice?",
+    "How do the pictures change with the seasons?",
+    "Why plant a tree?",
+    "What do animals do with trees?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What tree did you love as a kid?",
+    "How do you help kids love nature?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Plant a tree or a seed together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Tree Is Nice (editions)",
+   "url": "https://openlibrary.org/works/OL114926W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1957"
+ ]
+}

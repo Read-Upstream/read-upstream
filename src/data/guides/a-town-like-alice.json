@@ -1,0 +1,86 @@
+{
+ "slug": "a-town-like-alice",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Nevil Shute's novel follows Jean Paget, an Englishwoman captured by the Japanese in Malaya during the Second World War, who marches with other women and children for months. After the war she inherits money and goes to the Australian outback to find Joe Harman, an Australian soldier who helped them.",
+ "whyNow": "It is a moving story of endurance, love and building a town.",
+ "setting": {
+  "place": "Malaya and the Australian outback",
+  "time": "The 1940s; published 1950"
+ },
+ "themes": [
+  "Endurance",
+  "Love",
+  "War",
+  "Community",
+  "Enterprise"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "A good read for older kids and teens.",
+  "notes": [
+   "War suffering, a crucifixion and deaths."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you admire about Jean?",
+    "What did you think of Joe?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Jean survive the march?",
+    "Why does Joe help them?",
+    "How does Jean build a town?",
+    "What makes a place a town like Alice?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you build if you had the money?",
+    "How do you teach kids endurance?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Plan a town."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Town Like Alice (editions)",
+   "url": "https://openlibrary.org/works/OL2779741W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Town Like Alice (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4660252",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A town like Alice,",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106014579582",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

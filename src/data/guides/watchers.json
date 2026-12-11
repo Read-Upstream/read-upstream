@@ -1,0 +1,85 @@
+{
+ "slug": "watchers",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Dean Koontz's thriller follows Travis Cornell, a lonely former Delta Force soldier who finds a golden retriever of uncanny intelligence in the California woods. The dog, Einstein, escaped from a secret lab, and a monstrous creature from the same lab is hunting him.",
+ "whyNow": "It is a gripping, warm-hearted thriller about loneliness, love and what makes us human. A club can talk about science and ethics.",
+ "setting": {
+  "place": "California",
+  "time": "The 1980s; published 1987"
+ },
+ "themes": [
+  "Loneliness",
+  "Love",
+  "Science and ethics",
+  "Loyalty"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for older teens.",
+  "notes": [
+   "Graphic violence, a stalker, killings and language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you love Einstein?",
+    "What did you think of the Outsider?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Einstein change Travis and Nora?",
+    "Why does the Outsider hate the dog?",
+    "Should the lab have made them?",
+    "What makes someone human?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What should science never make?",
+    "What has a pet taught your family?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would you ask Einstein?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Watchers (editions)",
+   "url": "https://openlibrary.org/works/OL497198W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Watchers (facts)",
+   "url": "https://www.wikidata.org/wiki/Q898433",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Watchers /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015066068175",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "tristram-shandy",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Laurence Sterne's comic novel is the life story of Tristram Shandy, who keeps getting sidetracked. He doesn't manage to be born until volume three, and digressions about his father's theories, his Uncle Toby's model battlefields and noses fill the book, along with a black page and a marbled page.",
+ "whyNow": "It is one of the strangest, funniest novels ever written. A club can talk about how stories are told.",
+ "setting": {
+  "place": "Shandy Hall, England",
+  "time": "The early 1700s; published 1759 to 1767"
+ },
+ "themes": [
+  "Storytelling",
+  "Family",
+  "Humor",
+  "Time"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "For adventurous older readers.",
+  "notes": [
+   "Bawdy jokes and innuendo."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which digression made you laugh?",
+    "Did you finish it?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Tristram keep getting sidetracked?",
+    "What are Uncle Toby's hobby-horses?",
+    "Why the black page?",
+    "Is it a novel?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What hobby-horses does your family have?",
+    "How do you tell a story about your life?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Tell a story with as many digressions as you can."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Tristram Shandy (editions)",
+   "url": "https://openlibrary.org/works/OL16040440W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Tristram Shandy (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1164083",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The life and opinions of Tristram Shandy, gentleman, ebook #1079",
+   "url": "https://www.gutenberg.org/ebooks/1079",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

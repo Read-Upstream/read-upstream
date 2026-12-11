@@ -1,0 +1,86 @@
+{
+ "slug": "the-varieties-of-religious-experience",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "William James, the American philosopher and psychologist, gave these lectures at Edinburgh in 1901 and 1902. He studies religion through personal accounts of conversion, saintliness and mystical experience, and asks what these experiences mean and whether they can be trusted.",
+ "whyNow": "It is a classic study of the inner life of faith. A club can talk about experience, belief and truth.",
+ "setting": {
+  "place": "Edinburgh, Scotland",
+  "time": "Published 1902"
+ },
+ "themes": [
+  "Faith",
+  "Experience",
+  "Psychology",
+  "Mysticism",
+  "Truth"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Good for an older teen who likes philosophy.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Have you had an experience like those James describes?",
+    "What did you think of his approach?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are the healthy-minded and the sick soul?",
+    "What is conversion?",
+    "What makes a saint?",
+    "Can religious experience show truth?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your family talk about faith?",
+    "What experiences shaped your beliefs?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write about a moment of awe."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Varieties of Religious Experience (editions)",
+   "url": "https://openlibrary.org/works/OL1502065W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Varieties of Religious Experience (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2605035",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Varieties of Religious Experience: A Study in Human Nature, ebook #621",
+   "url": "https://www.gutenberg.org/ebooks/621",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

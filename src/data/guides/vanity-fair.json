@@ -1,0 +1,86 @@
+{
+ "slug": "vanity-fair",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "William Makepeace Thackeray's novel follows two young women leaving school in early 1800s England: clever, ruthless Becky Sharp, who schemes her way up society, and gentle, naive Amelia Sedley. Their lives cross through love, money and the Battle of Waterloo.",
+ "whyNow": "It is a funny, sharp satire of a society obsessed with money and status, a 'novel without a hero'.",
+ "setting": {
+  "place": "London, Brussels and Europe",
+  "time": "The 1810s to 1830s; published 1847 to 1848"
+ },
+ "themes": [
+  "Ambition",
+  "Money",
+  "Class",
+  "Love",
+  "Hypocrisy"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Long, but rewarding for a strong teen reader.",
+  "notes": [
+   "Adultery is implied."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you root for Becky?",
+    "What did you think of Amelia?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is it a novel without a hero?",
+    "How does Becky climb?",
+    "Is Dobbin the hero?",
+    "What does Thackeray say about society?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does our Vanity Fair value?",
+    "How do you teach kids about money and status?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Which character are you?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Vanity Fair (editions)",
+   "url": "https://openlibrary.org/works/OL16313W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Vanity Fair (facts)",
+   "url": "https://www.wikidata.org/wiki/Q612836",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Vanity Fair, ebook #599",
+   "url": "https://www.gutenberg.org/ebooks/599",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

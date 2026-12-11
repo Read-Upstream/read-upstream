@@ -9,7 +9,7 @@ import { NavLink, SectionLink } from "./NavLink";
 import { accountTabs, SECTIONS, type Section, type SubTab } from "./sections";
 
 /**
- * Phones: the header's links fold into a menu button (Jordan, 11 Dec). The menu holds Read Upstream, Books and Clubs with their
+ * Phones: the header's links fold into a menu button (Jordan, 11 Dec). The menu holds Read Upstream and Books with their
  * tabs, My Account with its tabs (Organizer only for organizers), and Sign in or Sign out. Light and dark live in Settings. Who
  * is signed in, and whether they organize, comes from the ru_who cookie (Who), so pages stay cacheable.
  * Only the section whose sub-menu is on the page lights a tab, so a club you're in lights My Book Clubs, not Book Clubs.
