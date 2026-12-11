@@ -1,6 +1,6 @@
 import { BooksNav } from "@/components/SubNav";
-import { AccountNav } from "@/app/me/AccountNav";
-import { myAccount } from "@/app/me/account";
+import { AccountNav } from "@/app/(account)/me/AccountNav";
+import { myAccount } from "@/app/(account)/me/account";
 
 /**
  * A read-a-thon invite sits under My Account's Events for someone signed in (its breadcrumbs start there), and under

@@ -15,12 +15,14 @@ import { todayISO } from "@/lib/dates";
 import { byRole, pickClub, requireAccount } from "../account";
 import { ClubSwitch } from "../ClubSwitch";
 import { MeetingRow } from "../rows";
+import { PageTop } from "../PageTop";
 
 export const dynamic = "force-dynamic";
-export const metadata: Metadata = { title: "Book Club · My Account", robots: { index: false } };
+export const metadata: Metadata = { title: "My Book Clubs · My Account", robots: { index: false } };
 
 /**
- * My Account › Book Club: one of your clubs at a time, picked with the club toggle. The club's row (with
+ * My Account › My Book Clubs: one of your clubs at a time. The title at the left and, at the right, the club toggle
+ * with Start a book club under it, as on Organizer (Jordan, 11 Dec). Then the club's row (with
  * Edit club for its organizers; Jordan, 11 Dec), its next meeting, and the books it has read, each with your
  * own stars and review and the links to share it (Jordan, 11 Dec: your reviews live with the club, the meeting
  * and the book, not on Events).
@@ -30,14 +32,11 @@ export default async function BookClubTab({ searchParams }: PageProps<"/me/clubs
   const sorted = byRole(clubs);
   const club = pickClub(sorted, (await searchParams).club);
 
-  const startLink = <Link href="/start" className="btn-quiet btn-sm">Start a book club</Link>;
+  const startLink = <Link href="/start" className="btn-secondary btn-sm">Start a book club</Link>;
   if (!club)
     return (
       <div className="page py-8">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <h1 className="text-title">My Book Clubs</h1>
-          {startLink}
-        </div>
+        <PageTop title="My Book Clubs" action={startLink} />
         <div className="card mt-6 p-5">
           <p className="serif text-subheading">You&rsquo;re not in a book club yet.</p>
           <p className="mt-1 text-fg-muted">Open an invite link from a friend, or start one yourself.</p>
@@ -57,12 +56,17 @@ export default async function BookClubTab({ searchParams }: PageProps<"/me/clubs
 
   return (
     <div className="page py-8">
-      <div className="flex flex-wrap items-center justify-between gap-4">
-        {sorted.length > 1 ? <ClubSwitch clubs={sorted} current={club.slug} path="/me/clubs" /> : <span />}
-        {startLink}
-      </div>
+      <PageTop
+        title="My Book Clubs"
+        action={
+          <>
+            {sorted.length > 1 && <ClubSwitch clubs={sorted} current={club.slug} path="/me/clubs" />}
+            {startLink}
+          </>
+        }
+      />
 
-      <div className="mt-6">
+      <div className="mt-8">
         <EventRow
           href={`/c/${club.slug}`}
           art={<AudienceIcon audience={club.audience as Audience} size={44} />}

@@ -14,6 +14,7 @@ import { dateLabel, eventTitle } from "@/lib/marathon-event-types";
 import { requireAccount } from "../account";
 import { MeetingRow } from "../rows";
 import { PastList, UpcomingList, type PastItem } from "../EventLists";
+import { PageTop } from "../PageTop";
 import type { Answer } from "@/lib/meetings";
 
 export const dynamic = "force-dynamic";
@@ -105,7 +106,7 @@ export default async function EventsTab() {
           invited={invited}
           organizer={organizer}
           next={dn && dn.number === m.number ? dn : null}
-          dashboard={`/me/dashboard?club=${encodeURIComponent(club.slug)}`}
+          dashboard={`/organizer?club=${encodeURIComponent(club.slug)}`}
         />
       ),
     };
@@ -189,13 +190,10 @@ export default async function EventsTab() {
 
   return (
     <div className="page py-8">
-      {/* Planning a read-a-thon sits up top as a ghost button (Jordan, 11 Dec). */}
-      <div className="flex flex-wrap items-end justify-between gap-4">
-        <h1 className="text-title">Events</h1>
-        <Link href="/read-a-thons" className="btn-secondary btn-sm">Plan a read-a-thon</Link>
-      </div>
+      {/* Planning a read-a-thon sits up top as a ghost button (Jordan, 11 Dec): the pattern every My Account page follows (PageTop). */}
+      <PageTop title="Events" action={<Link href="/read-a-thons" className="btn-secondary btn-sm">Plan a read-a-thon</Link>} />
 
-      <section className="mt-6" aria-labelledby="coming-up">
+      <section className="mt-8" aria-labelledby="coming-up">
         <h2 id="coming-up" className="text-heading">Coming up</h2>
         {coming.length > 0 ? (
           <UpcomingList items={coming.map(({ key, row }) => ({ key, row }))} />

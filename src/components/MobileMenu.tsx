@@ -3,18 +3,16 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useId, useState } from "react";
-import { accountMenu } from "@/app/member-actions";
-import { useSignedIn, useSignOut } from "./AccountLink";
+import { myAccountHref, useSignedIn, useSignOut } from "./AccountLink";
+import { useWho } from "./Who";
 import { NavLink, SectionLink } from "./NavLink";
 import { accountTabs, SECTIONS, type Section, type SubTab } from "./sections";
 import { ThemeToggle } from "./ThemeToggle";
 
-type Who = { name: string; organizer: boolean } | null;
-
 /**
  * Phones: the header's links fold into a menu button (Jordan, 11 Dec). The menu holds Books and Clubs with their
- * tabs, My Account with its tabs (Dashboard only for organizers), Sign in or Sign out, and the light/dark switch. Who
- * is signed in, and whether they organize, is asked for the first time the menu opens, so pages stay cacheable.
+ * tabs, My Account with its tabs (Organizer only for organizers), Sign in or Sign out, and the light/dark switch. Who
+ * is signed in, and whether they organize, comes from the ru_who cookie (Who), so pages stay cacheable.
  * Only the section whose sub-menu is on the page lights a tab, so a club you're in lights My Book Clubs, not Book Clubs.
  */
 export function MobileMenu() {
@@ -22,7 +20,7 @@ export function MobileMenu() {
   // Open on the page it was opened on: going to another page closes it.
   const [openOn, setOpenOn] = useState<string | null>(null);
   const open = openOn === path;
-  const [who, setWho] = useState<Who | undefined>(undefined);
+  const who = useWho();
   // The section whose sub-menu (SubNav) is on the page, read when the menu opens.
   const [section, setSection] = useState<Section | null>(null);
   const signedIn = useSignedIn();
@@ -40,7 +38,6 @@ export function MobileMenu() {
     if (open) return setOpenOn(null);
     setOpenOn(path);
     setSection((document.querySelector("[data-subnav]")?.getAttribute("data-subnav") as Section | null) ?? null);
-    if (signedIn && who === undefined) accountMenu().then(setWho, () => setWho(null));
   };
   const close = () => setOpenOn(null);
 
@@ -73,7 +70,7 @@ export function MobileMenu() {
               ))}
               {signedIn ? (
                 <li className="mt-2 border-t border-line pt-2">
-                  <SectionLink section="account" href="/me" className="flex min-h-11 items-center">My Account</SectionLink>
+                  <SectionLink section="account" href={myAccountHref(who)} className="flex min-h-11 items-center">My Account</SectionLink>
                   {who && <p className="-mt-1 mb-1 text-sm font-normal text-fg-muted">Signed in as {who.name}</p>}
                   {tabList("account", accountTabs(Boolean(who?.organizer)))}
                   <button type="button" disabled={pending} onClick={out} className="mt-1 flex min-h-11 items-center text-fg">
