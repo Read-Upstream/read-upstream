@@ -53,28 +53,14 @@ export default async function MarathonPage({ params }: PageProps<"/read-a-thons/
         </ul>
       </section>
 
-      <section className="mt-12 max-w-reading print:hidden" aria-labelledby="finish-h">
-        <h2 id="finish-h" className="text-heading">Finishing together</h2>
-        <p className="mt-2">
-          <strong>{m.finish.passage}.</strong> {m.finish.note}
+      <footer className="mt-12 max-w-reading border-t border-line pt-4 text-sm text-fg-muted print:hidden">
+        <p>
+          {m.edition} The chunks are open data (CC BY 4.0):{" "}
+          <a href={`/read-a-thons/${m.id}.json`} className="link">download them</a> for your own tracker, or{" "}
+          <a href={suggestUrl(m.title)} className="link">suggest a better split</a> on GitHub.
+          {m.contributors.length > 0 && <> With thanks to {m.contributors.join(", ")}.</>}
         </p>
-      </section>
-
-      <section className="mt-12 max-w-reading print:hidden" aria-labelledby="data-h">
-        <h2 id="data-h" className="text-heading">Improve this split</h2>
-        <p className="mt-2">
-          {m.edition} The chunks are open data (CC BY 4.0).
-        </p>
-        <ul className="mt-3 list-fish space-y-1">
-          <li>
-            <a href={suggestUrl(m.title)} className="link">Suggest a better split</a> (on GitHub)
-          </li>
-          <li>
-            <a href={`/read-a-thons/${m.id}.json`} className="link">Download the data</a> for your own tracker or app
-          </li>
-        </ul>
-        {m.contributors.length > 0 && <p className="mt-3 text-sm text-fg-muted">With thanks to {m.contributors.join(", ")}.</p>}
-      </section>
+      </footer>
     </div>
   );
 }

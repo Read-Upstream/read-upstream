@@ -43,7 +43,7 @@ function shelfOf(shelf: Marathon["shelf"], now: Date) {
 const OTHER = [
   "Overnight and chaperone details on the invite",
   "A message to paste and a QR code to share",
-  "Setup notes and a plan for finishing together",
+  "Setup notes for the harder chunks",
   "List it on the map or keep it private",
   "A private organizer link to manage replies",
   "A video playbook for running one",

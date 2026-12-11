@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { fmtHours, readingHours, fmtTime, parseTime, type Marathon } from "@/lib/marathons";
+import { fmtHours, readingHours, fmtTime, parseTime, planFromPreset, schedule, type Marathon } from "@/lib/marathons";
+import { ReadingSchedule } from "@/components/ReadingSchedule";
 import { dateLabel, fmtDate, type PublicEvent } from "@/lib/marathon-event-types";
 import { Mark } from "@/components/Mark";
 import { Cover } from "@/components/Cover";
@@ -23,6 +24,9 @@ function Item({ label, children }: { label: string; children: React.ReactNode })
 export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Marathon; cover: string | null; top?: ReactNode }) {
   const d = ev.details;
   const two = d.days.length > 1;
+  // The organizer's own times with the format's breaks: the same done-by times as the wall chart.
+  const preset = m.presets.find((p) => p.id === d.presetId) ?? m.presets[0];
+  const plan = schedule(m, { ...planFromPreset(preset), days: d.days });
   const hours = Math.round(
     d.days.reduce((a, day) => {
       let e = parseTime(day.end);
@@ -100,11 +104,18 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
             <a href={d.formsUrl} className="link" rel="noopener noreferrer">Permission and medical form</a> (from {d.group})
           </Item>
         )}
-        <Item label="The plan">
-          {m.chunks.length} chunks, each with a done-by time, starting with {m.chunks[0].label} and finishing with {m.chunks[m.chunks.length - 1].label}.{" "}
-          <Link href={`/read-a-thons/${m.id}`} className="link">See the reading plan</Link>
-        </Item>
       </dl>
+
+      <section className="mt-8" aria-labelledby="schedule-h">
+        <h2 id="schedule-h" className="text-heading">Reading schedule</h2>
+        <p className="mt-1 text-fg-muted">
+          {m.chunks.length} chunks, each with a time to be done by, so everyone knows what&rsquo;s being read when. Breaks show when they start and end.
+          {two && <> Overnight stop after {m.chunks[plan.night - 1].label}.</>}
+        </p>
+        <div className="mt-4">
+          <ReadingSchedule days={plan.days} tf={d.timeFormat ?? "12h"} headingLevel="h3" />
+        </div>
+      </section>
 
       <section id="reply" className="card mt-10 scroll-mt-6 p-5 @xl:p-6" aria-labelledby="reply-h">
         <h2 id="reply-h" className="text-headline">Reply</h2>

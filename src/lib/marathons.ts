@@ -20,7 +20,6 @@ export type Preset = {
   days: DaySpec[];
   nightAfter?: number;
   breaks: Break[];
-  finishMinutes: number;
 };
 
 export type Marathon = {
@@ -36,7 +35,6 @@ export type Marathon = {
   estimated: boolean;
   about: string;
   edition: string;
-  finish: { passage: string; note: string };
   contributors: string[];
   presets: Preset[];
   textName: string;
@@ -99,6 +97,14 @@ export function fmtTime(min: number, format: "12h" | "24h" = "12h") {
   return `${h12}:${mm} ${ampm}`;
 }
 
+/** "6:50–7:35 PM" (one AM/PM when both share it), or "18:50–19:35". */
+export function fmtRange(a: number, b: number, format: "12h" | "24h" = "12h") {
+  const s = fmtTime(a, format);
+  const e = fmtTime(b, format);
+  if (format === "12h" && s.slice(-2) === e.slice(-2)) return `${s.slice(0, -3)}–${e}`;
+  return `${s}–${e}`;
+}
+
 export function toInputTime(min: number) {
   const m = ((Math.round(min) % 1440) + 1440) % 1440;
   return `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
@@ -109,7 +115,6 @@ export type Plan = {
   /** Last chunk read on day 1 of a two-day plan. null = choose automatically. */
   nightAfter: number | null;
   breaks: Break[];
-  finishMinutes: number;
   mode: "fit" | "pace";
   wpm: number;
   /** "We're starting chunk N at this time": re-plan the rest from here. */
@@ -118,8 +123,7 @@ export type Plan = {
 
 export type Row =
   | { kind: "chunk"; chunk: Chunk; start: number; end: number; done: boolean }
-  | { kind: "break"; label: string; start: number; end: number }
-  | { kind: "finish"; start: number; end: number };
+  | { kind: "break"; label: string; start: number; end: number };
 
 export type DayResult = {
   label: string;
@@ -139,7 +143,6 @@ export function planFromPreset(p: Preset): Plan {
     days: p.days.map((d) => ({ ...d })),
     nightAfter: p.days.length > 1 ? (p.nightAfter ?? null) : null,
     breaks: p.breaks.map((b) => ({ ...b })),
-    finishMinutes: p.finishMinutes,
     mode: "fit",
     wpm: STEADY_WPM,
     replan: null,
@@ -171,7 +174,7 @@ export function autoNight(m: Marathon, plan: Plan) {
     const paces = [0, 1].map((i) => {
       const cs = dayChunks(m, plan, k, i);
       const { s, e } = span(plan.days[i]);
-      const avail = e - s - breakMinutes(plan, cs) - (i === 1 ? plan.finishMinutes : 0);
+      const avail = e - s - breakMinutes(plan, cs);
       return avail > 0 ? cs.reduce((a, c) => a + c.words, 0) / avail : Infinity;
     });
     const gap = Math.abs(paces[0] - paces[1]);
@@ -190,7 +193,6 @@ export function schedule(m: Marathon, plan: Plan) {
 
   const days: DayResult[] = plan.days.map((d, i) => {
     const cs = dayChunks(m, plan, night, i);
-    const last = i === plan.days.length - 1;
     const { s, e } = span(d);
     let start = s;
     let done = (c: Chunk) => replanDay > i || (replanDay === i && c.n < plan.replan!.chunk);
@@ -203,7 +205,7 @@ export function schedule(m: Marathon, plan: Plan) {
     const todo = cs.filter((c) => !done(c));
     const words = todo.reduce((a, c) => a + c.words, 0);
     const brk = breakMinutes(plan, todo);
-    const readingMinutes = Math.max(1, e - start - brk - (last ? plan.finishMinutes : 0));
+    const readingMinutes = Math.max(1, e - start - brk);
     const wpm = plan.mode === "fit" ? words / readingMinutes : plan.wpm;
 
     const rows: Row[] = [];
@@ -220,10 +222,6 @@ export function schedule(m: Marathon, plan: Plan) {
         rows.push({ kind: "break", label: b.label, start: t, end: t + b.minutes });
         t += b.minutes;
       }
-    }
-    if (last && plan.finishMinutes > 0) {
-      rows.push({ kind: "finish", start: t, end: t + plan.finishMinutes });
-      t += plan.finishMinutes;
     }
     return { label: d.label, start, end: e, rows, words, readingMinutes, wpm, finishAt: t, overrun: t - e };
   });
