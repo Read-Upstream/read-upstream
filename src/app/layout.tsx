@@ -12,7 +12,7 @@ const newsreader = Newsreader({ variable: "--font-newsreader", subsets: ["latin"
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: { default: "Read Upstream: start a book club that swims against the current", template: "%s · Read Upstream" },
+  title: { default: "Read Upstream: the easy way to start and run a book club", template: "%s · Read Upstream" },
   description: SITE.mission,
   applicationName: SITE.name,
   appleWebApp: { capable: true, title: SITE.name, statusBarStyle: "default" },
