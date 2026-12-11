@@ -1,0 +1,85 @@
+{
+ "slug": "alligator-pie",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Dennis Lee's collection of nonsense poems for children, a Canadian classic, is full of bouncy rhymes, silly creatures, skipping songs and Canadian place names, starting with the famous title poem about eating alligator pie.",
+ "whyNow": "It is a joyful, rhythmic collection to read aloud.",
+ "setting": {
+  "place": "Canada",
+  "time": "Published 1974"
+ },
+ "themes": [
+  "Wordplay",
+  "Fun",
+  "Rhythm",
+  "Silliness"
+ ],
+ "kids": {
+  "ages": "Read aloud from 3",
+  "short": "3 and up",
+  "mode": "Perfect for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which poem was silliest?",
+    "Would you eat alligator pie?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What rhymes stick in your head?",
+    "Which places in Canada are named?",
+    "Which poems are good for skipping?",
+    "Can you make up a verse?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What rhymes did you love as a child?",
+    "How do you bring poetry into daily life?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write your own silly food poem."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Alligator Pie (editions)",
+   "url": "https://openlibrary.org/works/OL625149W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Alligator Pie (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4732656",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Alligator pie /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015009188627",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

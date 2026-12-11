@@ -1,0 +1,39 @@
+{
+ "summary": "Arvind Narayanan and Sayash Kapoor, computer scientists at Princeton, explain what artificial intelligence can and cannot do. They separate AI that works, like some generative tools, from 'snake oil' AI that claims to predict things like crime or job success but fails.",
+ "whyNow": "It helps readers think clearly about AI hype.",
+ "setting": [
+  "The modern world",
+  "Published 2024"
+ ],
+ "themes": [
+  "Technology",
+  "Truth",
+  "Prediction",
+  "Society"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "open": [
+  "Where have you seen AI hype?",
+  "What AI is useful?"
+ ],
+ "big": [
+  "What is predictive AI?",
+  "Why does it fail?",
+  "What are the risks of generative AI?",
+  "How should we regulate AI?"
+ ],
+ "home": [
+  "How do you teach kids to judge technology?",
+  "How does your family use AI?"
+ ],
+ "last": [
+  "Test an AI tool and check its answers."
+ ]
+}

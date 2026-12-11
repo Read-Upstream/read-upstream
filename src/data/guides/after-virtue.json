@@ -1,0 +1,74 @@
+{
+ "slug": "after-virtue",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Alasdair MacIntyre's book argues that modern moral debate is broken because we have lost the shared tradition that once made moral words meaningful. He calls for a return to the virtues as Aristotle understood them, lived within communities and traditions.",
+ "whyNow": "It is one of the most influential works of moral philosophy of its century.",
+ "setting": {
+  "place": "Western moral thought",
+  "time": "Published 1981"
+ },
+ "themes": [
+  "Virtue",
+  "Tradition",
+  "Community",
+  "Ethics"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Is moral debate broken?",
+    "What is a practice?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What went wrong with the Enlightenment?",
+    "What is a virtue?",
+    "Why narrative?",
+    "Who is the 'new St Benedict'?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What virtues do you teach your kids?",
+    "What traditions guide your family?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Name the virtues your family most values."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [
+  {
+   "label": "After virtue : a study in moral theory /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.b3932535",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

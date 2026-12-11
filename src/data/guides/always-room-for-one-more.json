@@ -1,0 +1,82 @@
+{
+ "slug": "always-room-for-one-more",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Sorche Nic Leodhas's picture book, based on a Scottish folk song and illustrated by Nonny Hogrogian, tells of Lachie MacLachlan, who lives in a wee house with his wife and ten children. On a stormy night he welcomes every passing traveler inside, until the house bursts, and his guests build him a new one.",
+ "whyNow": "It is a warm, rollicking story about hospitality.",
+ "setting": {
+  "place": "The Scottish Highlands",
+  "time": "Published 1965"
+ },
+ "themes": [
+  "Hospitality",
+  "Community",
+  "Generosity",
+  "Joy"
+ ],
+ "kids": {
+  "ages": "Read aloud from 3",
+  "short": "3 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who comes in from the storm?",
+    "How does the house break?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Lachie keep inviting people?",
+    "What happens at the party?",
+    "How do the guests repay him?",
+    "What does the song say?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your family welcome guests?",
+    "When were you welcomed?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Invite someone new to dinner."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Always Room for One More (editions)",
+   "url": "https://openlibrary.org/works/OL7073375W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Always Room for One More (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4738441",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1966"
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "summary": "Ptolemy's great work on astronomy, written in Alexandria in the second century AD, sets out a mathematical model of the universe with the Earth at the center and the sun, moon, planets and stars moving in circles and epicycles around it. It also includes a catalog of over a thousand stars.",
+ "whyNow": "It is the foundation of astronomy for fourteen centuries.",
+ "setting": [
+  "Alexandria, Egypt",
+  "About 150 AD; printed in Latin from 1515"
+ ],
+ "themes": [
+  "Science",
+  "Astronomy",
+  "Mathematics",
+  "Order"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "17 and up",
+  "mode": "Better for keen students and adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "open": [
+  "Why did Ptolemy's model last so long?",
+  "What did he get right?"
+ ],
+ "big": [
+  "What is an epicycle?",
+  "How did he predict planets?",
+  "What is in the star catalog?",
+  "Why was Copernicus a revolution?"
+ ],
+ "home": [
+  "How do you teach kids that science changes?",
+  "What do you see in the night sky?"
+ ],
+ "last": [
+  "Track a planet across the sky for a month."
+ ]
+}

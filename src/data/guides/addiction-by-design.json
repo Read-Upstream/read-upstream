@@ -1,0 +1,79 @@
+{
+ "slug": "addiction-by-design",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Natasha Dow Schüll, an anthropologist, spent years in Las Vegas studying slot machines and the people who play them. She shows how the gambling industry designs machines to keep players in 'the zone,' and how compulsive gamblers describe losing themselves.",
+ "whyNow": "It is a revealing study of how technology is built to hook us.",
+ "setting": {
+  "place": "Las Vegas, Nevada",
+  "time": "Published 2012"
+ },
+ "themes": [
+  "Addiction",
+  "Technology",
+  "Design",
+  "Responsibility"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Gambling addiction."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is 'the zone'?",
+    "Do your apps work the same way?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How are slot machines designed?",
+    "Who is responsible for addiction?",
+    "What do gamblers say?",
+    "What should change?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you guard your family against addictive tech?",
+    "What hooks you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Track screen time for a week and talk about it."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Addiction by Design (editions)",
+   "url": "https://openlibrary.org/works/OL16521512W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Addiction by Design (facts)",
+   "url": "https://www.wikidata.org/wiki/Q30314382",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

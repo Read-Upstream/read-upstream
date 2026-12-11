@@ -1,0 +1,85 @@
+{
+ "slug": "the-ambassadors",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Henry James's novel follows Lambert Strether, a middle-aged American sent to Paris by his wealthy fiancée to bring her son Chad home to Massachusetts and the family business. Instead Strether is charmed by Paris and by Chad's friend Madame de Vionnet, and begins to see what he has missed in life.",
+ "whyNow": "It is a subtle late masterpiece about seeing and living fully.",
+ "setting": {
+  "place": "Paris and Woollett, Massachusetts",
+  "time": "Around 1900; published 1903"
+ },
+ "themes": [
+  "Experience",
+  "Duty",
+  "Perception",
+  "Regret"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What does 'Live all you can' mean?",
+    "Is Strether right?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Mrs Newsome send Strether?",
+    "How has Chad changed?",
+    "What does Strether see at the river?",
+    "What does he give up?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What have you missed by being busy?",
+    "What do you owe your family?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Discuss a time you changed your mind about someone."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Ambassadors (editions)",
+   "url": "https://openlibrary.org/works/OL276470W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Ambassadors (facts)",
+   "url": "https://www.wikidata.org/wiki/Q650571",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Ambassadors, ebook #432",
+   "url": "https://www.gutenberg.org/ebooks/432",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

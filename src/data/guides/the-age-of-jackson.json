@@ -1,0 +1,83 @@
+{
+ "slug": "the-age-of-jackson",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Arthur Schlesinger Jr.'s history of the presidency of Andrew Jackson and his era argues that Jacksonian democracy was driven by working people in the Northeast, not just western farmers, in a struggle against concentrated wealth. It influenced how many Americans saw the New Deal.",
+ "whyNow": "It is a classic, lively work of American political history.",
+ "setting": {
+  "place": "The United States",
+  "time": "The 1820s to the 1840s; published 1945"
+ },
+ "themes": [
+  "Democracy",
+  "Power",
+  "Class",
+  "Politics"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Jackson a democrat?",
+    "What did Schlesinger leave out?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What was the Bank War?",
+    "Who supported Jackson?",
+    "How does the book relate to the New Deal?",
+    "How have views of Jackson changed?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you judge leaders with dark records?",
+    "What does democracy need?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up the Trail of Tears to round out the story."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Age of Jackson (editions)",
+   "url": "https://openlibrary.org/works/OL15123200W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The age of Jackson.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.b3911524",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for History, 1946"
+ ]
+}

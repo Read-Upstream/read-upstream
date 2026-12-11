@@ -1,0 +1,74 @@
+{
+ "slug": "allegedly",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Tiffany D. Jackson's novel is narrated by Mary B. Addison, who at nine was convicted of killing a white baby in her mother's care. Now a pregnant teen in a group home in Brooklyn, Mary decides to tell the truth about that night to keep her own baby.",
+ "whyNow": "It is a gripping, unsettling thriller about race, justice and truth.",
+ "setting": {
+  "place": "Brooklyn, New York",
+  "time": "Published 2017"
+ },
+ "themes": [
+  "Justice",
+  "Truth",
+  "Race",
+  "Motherhood"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read with older teens.",
+  "notes": [
+   "Child death, abuse, violence and sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you believe Mary?",
+    "What did the ending reveal?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What happened to the baby?",
+    "How does the system fail Mary?",
+    "What is her mother like?",
+    "Why does she speak now?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How should the justice system treat children?",
+    "Whom do you believe, and why?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Discuss how news coverage shapes guilt."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Allegedly (editions)",
+   "url": "https://openlibrary.org/works/OL20046932W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

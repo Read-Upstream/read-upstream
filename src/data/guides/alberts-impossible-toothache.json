@@ -1,0 +1,74 @@
+{
+ "slug": "alberts-impossible-toothache",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Barbara Williams's picture book follows Albert, a young turtle who insists he has a toothache. His family doesn't believe him, since turtles have no teeth, until his grandmother asks him where it hurts, and finds a gopher bit his toe.",
+ "whyNow": "It is a gentle, funny story about listening to children.",
+ "setting": {
+  "place": "A turtle family's home",
+  "time": "Published 1974"
+ },
+ "themes": [
+  "Listening",
+  "Family",
+  "Trust",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Read aloud from 3",
+  "short": "3 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why didn't anyone believe Albert?",
+    "What did Grandmother do?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does each family member react?",
+    "What really hurt?",
+    "Why does Grandmother listen?",
+    "What's funny about the title?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you listen to kids' complaints?",
+    "When did someone not believe you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Practice asking 'Where does it hurt?'"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Albert’s Impossible Toothache (editions)",
+   "url": "https://openlibrary.org/works/OL36235W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

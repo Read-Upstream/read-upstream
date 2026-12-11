@@ -1,0 +1,74 @@
+{
+ "slug": "alienated-america",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Timothy Carney argues that the American dream is dying in places where community has collapsed. Looking at towns and data, he finds that where churches, clubs and neighborhood ties have faded, people are lonelier, less hopeful and more drawn to angry politics.",
+ "whyNow": "It offers a thought-provoking look at community and hope.",
+ "setting": {
+  "place": "The United States",
+  "time": "Published 2019"
+ },
+ "themes": [
+  "Community",
+  "Faith",
+  "Politics",
+  "Hope"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Do you see alienation in your town?",
+    "What makes a community thrive?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did community collapse?",
+    "What role do churches play?",
+    "Why does Carney link this to the 2016 election?",
+    "What does he hope for?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What community does your family belong to?",
+    "How can you strengthen yours?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Join or start a local group."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Alienated America (editions)",
+   "url": "https://openlibrary.org/works/OL19349465W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "slug": "africa-amazing-africa-country-by-country",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Atinuke's illustrated nonfiction book, illustrated by Mouni Feddag, travels through all fifty-four countries of Africa, sharing a few facts and stories about the people, places, food and history of each.",
+ "whyNow": "It is a lively introduction to Africa's diversity.",
+ "setting": {
+  "place": "Africa",
+  "time": "Published 2019"
+ },
+ "themes": [
+  "Geography",
+  "Culture",
+  "Diversity",
+  "Discovery"
+ ],
+ "kids": {
+  "ages": "Alone from 7",
+  "short": "7 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which country would you visit?",
+    "What fact surprised you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How many countries are there?",
+    "Which languages are spoken?",
+    "What foods appear?",
+    "How is Africa different from what you expected?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach kids about the world?",
+    "Where would your family travel?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Cook a dish from one African country."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

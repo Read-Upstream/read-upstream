@@ -1,0 +1,85 @@
+{
+ "slug": "alas-babylon",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Pat Frank's novel follows the people of Fort Repose, a small town in Florida, after a nuclear war destroys America's cities. Cut off without power or supplies, Randy Bragg and his neighbors learn to farm, barter and defend themselves as they rebuild.",
+ "whyNow": "It is a classic, practical story of survival after nuclear war.",
+ "setting": {
+  "place": "Fort Repose, Florida",
+  "time": "The late 1950s; published 1959"
+ },
+ "themes": [
+  "Survival",
+  "Community",
+  "Leadership",
+  "War"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "Violence and radiation sickness; dated racial attitudes."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would you need most?",
+    "How does Randy change?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does 'Alas, Babylon' mean?",
+    "How does the town survive?",
+    "Who leads?",
+    "What does the ending suggest?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How prepared is your family?",
+    "What skills should kids learn?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Plan a week without electricity."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Alas, Babylon (editions)",
+   "url": "https://openlibrary.org/works/OL2003047W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Alas, Babylon (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4525899",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Alas, Babylon /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015008313002",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

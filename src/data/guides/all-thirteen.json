@@ -1,0 +1,72 @@
+{
+ "slug": "all-thirteen",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Christina Soontornvat's nonfiction tells the true story of the twelve boys from a Thai soccer team and their coach who were trapped by floodwaters deep in Tham Luang cave in 2018, and of the divers, engineers and volunteers from around the world who rescued them.",
+ "whyNow": "It is a thrilling, carefully reported rescue story.",
+ "setting": {
+  "place": "Tham Luang cave, northern Thailand",
+  "time": "2018; published 2020"
+ },
+ "themes": [
+  "Courage",
+  "Teamwork",
+  "Survival",
+  "Hope"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "A rescuer's death and danger."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did the boys stay calm?",
+    "Which rescuer did you admire?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did the boys get trapped?",
+    "How were they found?",
+    "How did the divers bring them out?",
+    "What role did meditation play?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you stay calm in a crisis?",
+    "How do communities pull together?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look at a diagram of the cave and trace the route."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Sibert Honor, 2021",
+  "Newbery Honor, 2021"
+ ]
+}
