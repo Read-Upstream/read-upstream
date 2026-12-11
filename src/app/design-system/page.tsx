@@ -390,6 +390,11 @@ export default function DesignSystem() {
               </p>
               <p className="help"><Code>link</Code>: always underlined, so it never relies on colour alone.</p>
             </div>
+            <div className="card p-5">
+              <p className="font-semibold">A point with a link under it</p>
+              <a href="#type" className="link-quiet">See more</a>
+              <p className="help"><Code>link-quiet</Code>: small, regular weight and muted, for a link under a point or heading so it doesn&rsquo;t compete with it.</p>
+            </div>
           </div>
         </Section>
 
