@@ -894,7 +894,7 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
           <Fact label="Club name">{c.name}</Fact>
           <Fact label="How you meet">{c.virtual ? "Online, by video call" : "In person"}</Fact>
           {!c.virtual && <Fact label="Name of location">{c.place}</Fact>}
-          <Fact label="Town">{c.town}</Fact>
+          <Fact label="City">{c.town}</Fact>
           {!c.virtual && <Fact label="Address (members only)">{view.address}</Fact>}
           {c.virtual && <Fact label="Video call link (members only)">{view.videoUrl}</Fact>}
           {kids && <Fact label="Kids' ages">{c.ages}</Fact>}
@@ -981,7 +981,7 @@ function DetailsForm({ auth, view, setView, onDone }: { auth: Auth; view: Organi
           </div>
           )}
           <div>
-            <label htmlFor="t" className="label">Town{meets.virtual && <span className="font-normal text-fg-muted"> (optional)</span>}</label>
+            <label htmlFor="t" className="label">City{meets.virtual && <span className="font-normal text-fg-muted"> (optional)</span>}</label>
             <input id="t" value={f.town} onChange={set("town")} maxLength={80} className="field" />
           </div>
         </div>
