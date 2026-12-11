@@ -1,0 +1,85 @@
+{
+ "slug": "paddle-to-the-sea",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Holling Clancy Holling's book tells of a carved wooden canoe with a figure inside, made by a boy near Lake Superior in Canada. Marked 'Please put me back in water', the canoe travels for years through the Great Lakes, Niagara Falls and the St. Lawrence River to the Atlantic, helped by the people who find it.",
+ "whyNow": "It is a classic of geography and adventure, with beautiful paintings and maps.",
+ "setting": {
+  "place": "The Great Lakes and the St. Lawrence River",
+  "time": "Published 1941"
+ },
+ "themes": [
+  "Journey",
+  "Geography",
+  "Nature",
+  "Kindness"
+ ],
+ "kids": {
+  "ages": "Alone from 8; aloud from 6",
+  "short": "6 and up",
+  "mode": "Follow the journey on a map.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which place on the journey was most exciting?",
+    "Would you put Paddle back in the water?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Paddle travel?",
+    "Who helps him along the way?",
+    "What do the side drawings teach?",
+    "Why does the boy carve him?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What journey would you send something on?",
+    "How do you teach kids geography?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Carve or make a little boat and float it."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Paddle-to-the-Sea (editions)",
+   "url": "https://openlibrary.org/works/OL4528062W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Paddle-to-the-Sea (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7123343",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Paddle to the sea /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=umn.31951000890490w",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

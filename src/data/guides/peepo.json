@@ -1,0 +1,74 @@
+{
+ "slug": "peepo",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Janet and Allan Ahlberg's picture book follows a baby through a day in a family home during the Second World War. A peephole on each page lets the reader see what the baby sees, from his father and mother to his grandma and the kitchen, until he falls asleep.",
+ "whyNow": "It is a cozy, clever book for babies, full of homely detail.",
+ "setting": {
+  "place": "A family home in wartime England",
+  "time": "The 1940s; published 1981"
+ },
+ "themes": [
+  "Family",
+  "Home",
+  "Play",
+  "Daily life"
+ ],
+ "kids": {
+  "ages": "Aloud from 0",
+  "short": "0 and up",
+  "mode": "Play peekaboo through the holes.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did the baby see?",
+    "Can you play peepo?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the baby see through each hole?",
+    "Who is in the family?",
+    "What details show it's long ago?",
+    "What is the baby's favorite thing?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did your home look like as a child?",
+    "How do you play with your baby?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Play peekaboo with a book."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Peepo! (editions)",
+   "url": "https://openlibrary.org/works/OL28353188W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
