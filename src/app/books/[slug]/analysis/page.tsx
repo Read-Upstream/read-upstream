@@ -1,3 +1,4 @@
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -60,9 +61,7 @@ export default async function AnalysisPage({ params }: PageProps<"/books/[slug]/
 
   return (
     <div className="page py-10">
-      <p className="eyebrow">
-        <Link href="/books" className="hover:underline">Books</Link> · <Link href={bookHref(b)} className="hover:underline">{b.t}</Link> · In-depth analysis
-      </p>
+      <Breadcrumbs items={[{ label: "Books", href: "/books" }, { label: b.t, href: bookHref(b) }, { label: "In-depth analysis" }]} />
 
       <div className="mt-4 flex flex-col gap-6 sm:flex-row sm:items-start">
         <Cover src={coverFor(b, "M")} title={b.t} author={b.a} className="w-28 shrink-0" />

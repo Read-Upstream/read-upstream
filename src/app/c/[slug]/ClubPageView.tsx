@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import type { Take } from "@/lib/meetings";
 import Link from "next/link";
+import { Breadcrumbs, clubRoot } from "@/components/Breadcrumbs";
 import { ClubSignup } from "./ClubSignup";
 import { isUndated, todayISO } from "@/lib/dates";
 import { MeetingHeader, MeetingRecord } from "@/components/MeetingCard";
@@ -72,6 +73,7 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
 
   return (
     <div className="@container page py-10">
+      {!demo && <Breadcrumbs items={[clubRoot(Boolean(role)), { label: c.name }]} className="mb-6" />}
       {role === "organizer" && (
         <div className="card mb-6 flex flex-wrap items-center justify-between gap-3 p-4">
           <p className="text-sm">
@@ -165,7 +167,7 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
                 className="mt-3"
               />
             </MeetingHeader>
-            <div className="@2xl:min-w-64 @2xl:border-l @2xl:border-line @2xl:pl-8">
+            <div className="@2xl:min-w-64">
               {nextRsvp && (
                 <p className="text-sm">
                   {nextRsvp.mine === "yes" ? "You're coming." : nextRsvp.mine === "maybe" ? "You said maybe." : nextRsvp.mine === "no" ? "You can't make it." : "You haven't given your RSVP yet."}
@@ -194,7 +196,7 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
             </div>
           ) : null}
           {later.length > 0 && (
-            <p className="mt-4 border-t border-line pt-3 text-sm text-fg-muted">
+            <p className="mt-5 text-sm text-fg-muted">
               Then:{" "}
               {later
                 .map((m) => `No. ${m.number}, ${m.book_title ?? "book to be chosen"}`)

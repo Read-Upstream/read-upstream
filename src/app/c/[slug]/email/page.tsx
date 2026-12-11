@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Breadcrumbs, clubRoot } from "@/components/Breadcrumbs";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getChapter } from "@/lib/db";
@@ -19,11 +20,7 @@ export default async function EmailClubPage({ params }: PageProps<"/c/[slug]/ema
   const [c, me] = await Promise.all([getChapter(slug), currentPerson()]);
   if (!c) notFound();
 
-  const back = (
-    <Link href={`/c/${c.slug}`} className="text-sm font-semibold text-fg underline">
-      ‹ {c.name}
-    </Link>
-  );
+  const back = <Breadcrumbs items={[clubRoot(Boolean(me)), { label: c.name, href: `/c/${c.slug}` }, { label: "Email the club" }]} />;
   if (!me) {
     return (
       <div className="page py-10">
