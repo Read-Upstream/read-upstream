@@ -1,0 +1,87 @@
+{
+ "slug": "band-of-brothers",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Stephen E. Ambrose tells the story of Easy Company, 506th Parachute Infantry Regiment, 101st Airborne Division, from their training in Georgia in 1942 through D-Day in Normandy, Operation Market Garden, the siege of Bastogne and the end of the war at Hitler's Eagle's Nest, drawing on interviews with the men.",
+ "whyNow": "It is the classic small-unit history of World War II, and the basis of the HBO series. A club can talk about leadership, brotherhood and what ordinary men did.",
+ "setting": {
+  "place": "Georgia, England, Normandy, Holland, Belgium and Germany",
+  "time": "1942 to 1945; published 1992"
+ },
+ "themes": [
+  "Brotherhood",
+  "Leadership",
+  "Courage",
+  "Sacrifice",
+  "War"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A good book for a teen and parent, with the series to follow.",
+  "notes": [
+   "Combat violence.",
+   "Strong language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Had you seen the series? How did the book compare?",
+    "Which man in Easy Company stayed with you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What made Dick Winters a great leader?",
+    "What did Captain Sobel's training give the men, despite everything?",
+    "How did the war change them?",
+    "Some veterans disputed details. How should we read oral history?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who are your 'brothers'?",
+    "How do you pass these stories to your kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What does it mean to be a band of brothers?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Band of Brothers (editions)",
+   "url": "https://openlibrary.org/works/OL478550W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Band of Brothers (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2375547",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Band of brothers : E Company, 506th Regiment, 101st Airborne : from Normandy to Hitler's Eagle's nest /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000048593168",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

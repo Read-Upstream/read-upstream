@@ -1,0 +1,86 @@
+{
+ "slug": "with-the-old-breed",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Eugene B. Sledge, a Marine mortarman from Alabama, tells of his World War II service in the Pacific, in the brutal battles of Peleliu in 1944 and Okinawa in 1945. He wrote from notes he kept in his Bible, and he describes the fear, filth, cruelty and comradeship of the war with rare honesty. It was a source for the series The Pacific.",
+ "whyNow": "It is often called the greatest memoir of World War II combat. A club can talk about what war does to people and how they hold onto their humanity.",
+ "setting": {
+  "place": "Peleliu and Okinawa",
+  "time": "1943 to 1945; published 1981"
+ },
+ "themes": [
+  "War",
+  "Humanity",
+  "Brotherhood",
+  "Fear",
+  "Endurance"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "For older teens, best with a parent.",
+  "notes": [
+   "Very graphic combat and mutilation."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Had you seen The Pacific?",
+    "Which scene stayed with you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Sledge hold onto his humanity?",
+    "What did war do to the men around him?",
+    "Why did he write it so many years later?",
+    "How does it compare with Helmet for My Pillow?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Did anyone in your family fight in WWII?",
+    "How do you talk with kids about war?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What should every reader take from this book?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "With the Old Breed (editions)",
+   "url": "https://openlibrary.org/works/OL8621576W",
+   "by": "Open Library"
+  },
+  {
+   "label": "With the Old Breed (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4020562",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "With the old breed : at Peleliu and Okinawa /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000066587682",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

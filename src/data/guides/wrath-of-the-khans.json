@@ -1,0 +1,69 @@
+{
+ "slug": "wrath-of-the-khans",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Wrath of the Khans is a multi-part audio series from Dan Carlin's history podcast Hardcore History, not a printed book. Carlin tells the story of the Mongol conquests, from Genghis Khan's rise on the steppe through the empire built by him and his heirs, and the terror and change it brought to Asia and Europe.",
+ "whyNow": "It is a gripping way to learn a huge, often-skipped chapter of world history. A club that listens to it can talk about conquest, leadership and how we judge the past.",
+ "setting": {
+  "place": "The Mongolian steppe, China, Central Asia, the Middle East and Europe",
+  "time": "About 1160 to the late 1200s; an audio series"
+ },
+ "themes": [
+  "Conquest",
+  "Leadership",
+  "Violence",
+  "Empire",
+  "How history is told"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "For older teens; listen together on a long drive.",
+  "notes": [
+   "Vivid descriptions of massacres and cruelty."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did listening work as well as reading for you?",
+    "What did you know about the Mongols before?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What made Genghis Khan so successful?",
+    "How should we judge a conqueror who also built an empire of trade?",
+    "How does Carlin's storytelling shape the history?",
+    "What did the Mongols change for the world?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What history did you never learn in school?",
+    "How do you use audio to learn with your kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Was Genghis Khan a monster or a genius, or both?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

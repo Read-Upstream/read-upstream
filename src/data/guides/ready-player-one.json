@@ -1,0 +1,81 @@
+{
+ "slug": "ready-player-one",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "In 2045, with the world in crisis, most people escape into the OASIS, a vast virtual reality. When its creator dies, he leaves his fortune and control of the OASIS to whoever can solve a hidden contest built on his love of 1980s pop culture. Wade Watts, a poor teenager, races against a powerful corporation to win it.",
+ "whyNow": "It is a fun, fast adventure full of 1980s nostalgia, and a timely look at life online. A club can talk about technology, escape and real connection.",
+ "setting": {
+  "place": "The OASIS and Oklahoma City",
+  "time": "2044 to 2045; published 2011"
+ },
+ "themes": [
+  "Technology",
+  "Escape",
+  "Friendship",
+  "Nostalgia",
+  "Corporate power"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A fun read for teens and parents who remember the 1980s.",
+  "notes": [
+   "Violence and some strong language.",
+   "Brief sexual references."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which 1980s reference made you smile?",
+    "Would you want to live in the OASIS?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the book say about escaping into virtual worlds?",
+    "How do Wade's friendships change offline?",
+    "Is the corporation, IOI, a fair villain?",
+    "Does the book's nostalgia help or hurt it?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How much time does your family spend in virtual worlds?",
+    "What do you want your kids to know about life online?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would you do with Halliday's fortune?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Ready Player One (editions)",
+   "url": "https://openlibrary.org/works/OL15936512W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Ready Player One (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3906523",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

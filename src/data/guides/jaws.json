@@ -1,0 +1,88 @@
+{
+ "slug": "jaws",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Peter Benchley's novel tells of a great white shark that attacks swimmers off Amity, a small resort town on Long Island, at the start of summer. Police chief Martin Brody wants to close the beaches, but the mayor and businesses resist, and Brody, the scientist Matt Hooper and the shark hunter Quint go out to kill it.",
+ "whyNow": "It is the thriller that became the first summer blockbuster. A club can talk about fear, greed, and how the book differs from the film.",
+ "setting": {
+  "place": "Amity, a resort town on Long Island",
+  "time": "One summer in the early 1970s; published 1974"
+ },
+ "themes": [
+  "Fear",
+  "Greed",
+  "Nature",
+  "Community",
+  "Duty"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "For older teens; the book is more adult than the film.",
+  "notes": [
+   "Graphic shark attacks.",
+   "An affair and sexual content.",
+   "Strong language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Had you seen the film? How is the book different?",
+    "Which scene scared you most?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the town resist closing the beaches?",
+    "What does the shark represent?",
+    "How does Brody grow?",
+    "What did the book do to how people see sharks?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has money trumped safety where you live?",
+    "How do you help kids face fears?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Who is the real villain?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Jaws (editions)",
+   "url": "https://openlibrary.org/works/OL3454888W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Jaws (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1322449",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Jaws.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046412964",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
