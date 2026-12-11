@@ -58,9 +58,7 @@ export function suggestUrl(title: string) {
 /** Groups reading aloud with handoffs between readers usually land here. */
 export const STEADY_WPM = 160;
 export const TYPICAL_LOW = 150;
-/** Above this a plan is too fast to keep up for hours, by teens taking turns (Jordan's test, 11 Dec: about 196
- *  words a minute, reading as fast as he could, was beyond what his young men could follow). */
-export const TYPICAL_HIGH = 175;
+export const TYPICAL_HIGH = 180;
 /** Chunks at or above this difficulty go to strong readers. */
 export const HARD = 4;
 
@@ -258,11 +256,14 @@ export function schedule(m: Marathon, plan: Plan) {
     return { label: d.label, start, end: e, rows, words, readingMinutes, wpm, finishAt: t, overrun: t - e };
   });
 
-  return { days, night, cuts };
+  // The overall pace: every word over every minute of reading, across all the days.
+  const words = days.reduce((a, d) => a + d.words, 0);
+  const reading = days.reduce((a, d) => a + d.readingMinutes, 0);
+  return { days, night, cuts, wpm: words / Math.max(1, reading) };
 }
 
 export function paceVerdict(wpm: number) {
-  if (wpm > TYPICAL_HIGH) return "fast" as const;
+  if (wpm > 200) return "fast" as const;
   if (wpm < 125) return "slow" as const;
   return "ok" as const;
 }

@@ -54,9 +54,8 @@ FORMATS = [
     ("two-long-days", "Two long days", [("Day 1", "07:00", "22:30"), ("Day 2", "07:00", "22:30")], [("Lunch", "12:30", 45), ("Dinner", "18:00", 45), ("Lunch", "12:30", 45), ("Dinner", "18:00", 45)]),
     ("two-days", "Two full days", [("Day 1", "08:00", "20:00"), ("Day 2", "08:00", "20:00")], [("Lunch", "12:30", 45), ("Dinner", "17:30", 45), ("Lunch", "12:30", 45), ("Dinner", "17:30", 45)]),
 ]
-# 175 at most: reading as fast as he could, Jordan managed about 196 words a minute, beyond what
-# his young men could follow (11 Dec). Keep in step with WPM_HIGH in src/lib/book-marathon.ts.
-WPM_LOW, WPM_HIGH, WPM_STEADY = 130, 175, 160
+# Keep in step with WPM_HIGH in src/lib/book-marathon.ts.
+WPM_LOW, WPM_HIGH, WPM_STEADY = 130, 215, 160
 
 
 def mins(t):

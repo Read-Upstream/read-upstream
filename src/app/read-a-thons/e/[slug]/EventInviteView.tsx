@@ -122,6 +122,7 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
         <h2 id="schedule-h" className="scroll-mt-6 text-heading">Reading schedule</h2>
         <p className="mt-1 text-fg-muted">
           {m.chunks.length} chunks, each with a time to be done by, so everyone knows what&rsquo;s being read when. Breaks show when they start and end.
+          {" "}Read at about {Math.round(plan.wpm)} words a minute all the way through.
           {two && <> Overnight {plan.cuts.length > 1 ? "stops" : "stop"} after {plan.cuts.map((c) => m.chunks[c - 1].label).join(" and ")}.</>}
         </p>
         <div className="mt-4">

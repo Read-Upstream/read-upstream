@@ -8,7 +8,7 @@
  *   2. Reading time: words ÷ 160 words a minute, the pace groups reading aloud with handoffs usually keep.
  *   3. Chunks: about 30 minutes of reading each (4,800 words), split by page ("Pages 1–18").
  *   4. Formats: every standard format (one evening, one day, a weekend…) whose reading time, after its breaks,
- *      the group could read at 130 to 175 words a minute, best fit first. Each break sits after the chunk that
+ *      the group could read at 130 to 215 words a minute, best fit first. Each break sits after the chunk that
  *      ends nearest its usual time (lunch near 12:30). The same rule builds the curated books' formats
  *      (scripts/build_marathons.py). Too short or too long for all of them: one sized to the book.
  */
@@ -19,7 +19,7 @@ export const MIN_PAGES = 10;
 export const MAX_PAGES = 3000;
 const CHUNK_WORDS = 4800;
 const WPM_LOW = 130;
-const WPM_HIGH = 175; // in step with scripts/build_marathons.py
+const WPM_HIGH = 215; // in step with scripts/build_marathons.py
 
 /** A book picked by search for a read-a-thon: stored on the invite in place of a curated book. */
 export type OwnBook = { title: string; author: string; pages: number };

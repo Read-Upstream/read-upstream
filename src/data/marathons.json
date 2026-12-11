@@ -1206,6 +1206,24 @@
      "finishMinutes": 20
     },
     {
+     "id": "evening",
+     "name": "One evening",
+     "days": [
+      {
+       "label": "Evening",
+       "start": "18:00",
+       "end": "21:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 5,
+       "label": "Hot cocoa",
+       "minutes": 15
+      }
+     ]
+    },
+    {
      "id": "afternoon",
      "name": "One afternoon",
      "days": [
@@ -1363,63 +1381,54 @@
    "title": "The Book of Mormon",
    "shelf": "Scripture",
    "tradition": "Latter-day Saint",
-   "about": "Fifteen books, from Lehi leaving Jerusalem to Moroni's farewell: fast war chapters, slow Isaiah poetry. About 28 hours of reading aloud, so plan on three days.",
+   "about": "Fifteen books, from Lehi leaving Jerusalem to Moroni's farewell: fast war chapters, slow Isaiah poetry. A weekend lock-in.",
    "edition": "Word counts from the 1981 text. Any edition works; counts differ by a few percent.",
    "contributors": [],
    "presets": [
     {
-     "id": "thu-sat",
-     "name": "Thursday night to Saturday",
+     "id": "weekend",
+     "name": "Weekend read-a-thon",
      "days": [
       {
-       "label": "Thursday",
-       "start": "18:00",
-       "end": "22:00"
-      },
-      {
        "label": "Friday",
-       "start": "07:00",
-       "end": "22:00"
+       "start": "17:00",
+       "end": "24:00"
       },
       {
        "label": "Saturday",
        "start": "07:00",
-       "end": "21:00"
+       "end": "20:00"
       }
      ],
+     "nightAfter": 9,
      "breaks": [
       {
        "after": 2,
-       "label": "Snack",
-       "minutes": 15
-      },
-      {
-       "after": 9,
-       "label": "Lunch",
-       "minutes": 45
-      },
-      {
-       "after": 11,
-       "label": "Activity",
-       "minutes": 30
-      },
-      {
-       "after": 14,
        "label": "Dinner",
        "minutes": 45
       },
       {
-       "after": 16,
+       "after": 4,
+       "label": "Stretch",
+       "minutes": 15
+      },
+      {
+       "after": 9,
+       "label": "Wind down",
+       "minutes": 15
+      },
+      {
+       "after": 12,
        "label": "Speed hike",
        "minutes": 30
       },
       {
-       "after": 18,
+       "after": 15,
        "label": "Lunch",
        "minutes": 45
       },
       {
-       "after": 20,
+       "after": 18,
        "label": "Activity",
        "minutes": 30
       },
@@ -1428,7 +1437,8 @@
        "label": "Dinner",
        "minutes": 40
       }
-     ]
+     ],
+     "finishMinutes": 30
     },
     {
      "id": "two-long-days",
@@ -1453,6 +1463,34 @@
       },
       {
        "after": 11,
+       "label": "Dinner",
+       "minutes": 45
+      }
+     ]
+    },
+    {
+     "id": "two-days",
+     "name": "Two full days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "08:00",
+       "end": "20:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "08:00",
+       "end": "20:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 6,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 13,
        "label": "Dinner",
        "minutes": 45
       }
@@ -1786,6 +1824,39 @@
      "finishMinutes": 20
     },
     {
+     "id": "weekend",
+     "name": "Weekend read-a-thon",
+     "days": [
+      {
+       "label": "Friday",
+       "start": "17:00",
+       "end": "24:00"
+      },
+      {
+       "label": "Saturday",
+       "start": "07:00",
+       "end": "20:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 1,
+       "label": "Dinner",
+       "minutes": 45
+      },
+      {
+       "after": 9,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 11,
+       "label": "Activity",
+       "minutes": 20
+      }
+     ]
+    },
+    {
      "id": "two-days",
      "name": "Two full days",
      "days": [
@@ -2041,6 +2112,67 @@
      "finishMinutes": 30
     },
     {
+     "id": "long-day",
+     "name": "One long day",
+     "days": [
+      {
+       "label": "Saturday",
+       "start": "07:30",
+       "end": "21:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 5,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 8,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 11,
+       "label": "Dinner",
+       "minutes": 45
+      }
+     ]
+    },
+    {
+     "id": "fri-sat",
+     "name": "Friday night and Saturday",
+     "days": [
+      {
+       "label": "Friday",
+       "start": "18:00",
+       "end": "21:30"
+      },
+      {
+       "label": "Saturday",
+       "start": "08:30",
+       "end": "18:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 8,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 11,
+       "label": "Activity",
+       "minutes": 20
+      }
+     ]
+    },
+    {
      "id": "own-1",
      "name": "Your own times: one day",
      "days": [
@@ -2240,6 +2372,29 @@
      ]
     },
     {
+     "id": "two-evenings",
+     "name": "Two evenings",
+     "days": [
+      {
+       "label": "Evening 1",
+       "start": "18:00",
+       "end": "21:30"
+      },
+      {
+       "label": "Evening 2",
+       "start": "18:00",
+       "end": "21:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Snack",
+       "minutes": 15
+      }
+     ]
+    },
+    {
      "id": "own-1",
      "name": "Your own times: one day",
      "days": [
@@ -2428,6 +2583,24 @@
      ]
     },
     {
+     "id": "morning",
+     "name": "One morning",
+     "days": [
+      {
+       "label": "Morning",
+       "start": "08:30",
+       "end": "11:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Snack",
+       "minutes": 15
+      }
+     ]
+    },
+    {
      "id": "own-1",
      "name": "Your own times: one day",
      "days": [
@@ -2596,6 +2769,34 @@
       }
      ],
      "finishMinutes": 20
+    },
+    {
+     "id": "day-std",
+     "name": "One day",
+     "days": [
+      {
+       "label": "Saturday",
+       "start": "08:30",
+       "end": "18:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 5,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 10,
+       "label": "Activity",
+       "minutes": 20
+      }
+     ]
     },
     {
      "id": "own-1",
@@ -3025,6 +3226,29 @@
        "after": 10,
        "label": "Activity",
        "minutes": 20
+      }
+     ]
+    },
+    {
+     "id": "two-evenings",
+     "name": "Two evenings",
+     "days": [
+      {
+       "label": "Evening 1",
+       "start": "18:00",
+       "end": "21:30"
+      },
+      {
+       "label": "Evening 2",
+       "start": "18:00",
+       "end": "21:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Snack",
+       "minutes": 15
       }
      ]
     },
@@ -3591,6 +3815,29 @@
      ]
     },
     {
+     "id": "two-evenings",
+     "name": "Two evenings",
+     "days": [
+      {
+       "label": "Evening 1",
+       "start": "18:00",
+       "end": "21:30"
+      },
+      {
+       "label": "Evening 2",
+       "start": "18:00",
+       "end": "21:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Snack",
+       "minutes": 15
+      }
+     ]
+    },
+    {
      "id": "own-1",
      "name": "Your own times: one day",
      "days": [
@@ -3747,6 +3994,29 @@
        "after": 7,
        "label": "Activity",
        "minutes": 20
+      }
+     ]
+    },
+    {
+     "id": "two-evenings",
+     "name": "Two evenings",
+     "days": [
+      {
+       "label": "Evening 1",
+       "start": "18:00",
+       "end": "21:30"
+      },
+      {
+       "label": "Evening 2",
+       "start": "18:00",
+       "end": "21:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Snack",
+       "minutes": 15
       }
      ]
     },
@@ -4182,6 +4452,29 @@
      "finishMinutes": 20
     },
     {
+     "id": "two-evenings",
+     "name": "Two evenings",
+     "days": [
+      {
+       "label": "Evening 1",
+       "start": "18:00",
+       "end": "21:30"
+      },
+      {
+       "label": "Evening 2",
+       "start": "18:00",
+       "end": "21:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Snack",
+       "minutes": 15
+      }
+     ]
+    },
+    {
      "id": "own-1",
      "name": "Your own times: one day",
      "days": [
@@ -4353,6 +4646,29 @@
       }
      ],
      "finishMinutes": 20
+    },
+    {
+     "id": "two-evenings",
+     "name": "Two evenings",
+     "days": [
+      {
+       "label": "Evening 1",
+       "start": "18:00",
+       "end": "21:30"
+      },
+      {
+       "label": "Evening 2",
+       "start": "18:00",
+       "end": "21:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Snack",
+       "minutes": 15
+      }
+     ]
     },
     {
      "id": "own-1",
@@ -4536,6 +4852,29 @@
       }
      ],
      "finishMinutes": 20
+    },
+    {
+     "id": "two-evenings",
+     "name": "Two evenings",
+     "days": [
+      {
+       "label": "Evening 1",
+       "start": "18:00",
+       "end": "21:30"
+      },
+      {
+       "label": "Evening 2",
+       "start": "18:00",
+       "end": "21:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Snack",
+       "minutes": 15
+      }
+     ]
     },
     {
      "id": "own-1",
@@ -4733,6 +5072,24 @@
       {
        "after": 2,
        "label": "Hot cocoa",
+       "minutes": 15
+      }
+     ]
+    },
+    {
+     "id": "morning",
+     "name": "One morning",
+     "days": [
+      {
+       "label": "Morning",
+       "start": "08:30",
+       "end": "11:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Snack",
        "minutes": 15
       }
      ]
@@ -5050,6 +5407,24 @@
    "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
    "contributors": [],
    "presets": [
+    {
+     "id": "evening",
+     "name": "One evening",
+     "days": [
+      {
+       "label": "Evening",
+       "start": "18:00",
+       "end": "21:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Hot cocoa",
+       "minutes": 15
+      }
+     ]
+    },
     {
      "id": "afternoon",
      "name": "One afternoon",

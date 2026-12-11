@@ -20,7 +20,7 @@ import { ReadingSchedule } from "@/components/ReadingSchedule";
 export function Planner({ m }: { m: Marathon }) {
   const [presetId, setPresetId] = useState(m.presets[0]?.id ?? "");
   const [plan, setPlan] = useState<Plan>(() => planFromPreset(m.presets[0]));
-  const { days, cuts } = useMemo(() => schedule(m, plan), [m, plan]);
+  const { days, cuts, wpm } = useMemo(() => schedule(m, plan), [m, plan]);
   const two = plan.days.length > 1;
   const [tf, setTf] = useState<"12h" | "24h">("12h");
   const set = (p: Partial<Plan>) => setPlan((x) => ({ ...x, ...p }));
@@ -206,6 +206,11 @@ export function Planner({ m }: { m: Marathon }) {
         <p className="hidden print:block serif text-headline">{m.title}: read-a-thon</p>
 
         <div className="mt-4 space-y-3 print:hidden">
+          {plan.mode === "fit" && days.length > 1 && (
+            <p className="font-semibold">
+              Overall: about {Math.round(wpm)} words a minute, the same pace for every chunk.
+            </p>
+          )}
           {days.map((d, i) => {
             const v = paceVerdict(d.wpm);
             return (

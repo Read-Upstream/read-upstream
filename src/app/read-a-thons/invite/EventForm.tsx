@@ -3,7 +3,7 @@
 import { useMemo, useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import { createMarathonEvent, saveMarathonEvent, type EventFormState } from "@/app/marathon-actions";
-import { MARATHONS, STEADY_WPM, TYPICAL_HIGH, TYPICAL_LOW, fmtHours, paceVerdict, planFromPreset, schedule } from "@/lib/marathons";
+import { MARATHONS, STEADY_WPM, TYPICAL_HIGH, TYPICAL_LOW, planFromPreset, schedule } from "@/lib/marathons";
 import { MIN_PAGES, OWN_BOOK_ID, bookMarathon } from "@/lib/book-marathon";
 import { BookChoice, type Choice } from "./BookChoice";
 import { SAMPLE_RULES, type EventDetails, type EventPrivate, type Visibility } from "@/lib/marathon-event-types";
@@ -92,8 +92,7 @@ export function EventForm({
   const pace = (() => {
     if (!m || !preset || !liveDays.length) return null;
     const r = schedule(m, { ...planFromPreset(preset), days: liveDays, nightAfter: null });
-    const reading = r.days.reduce((a, x) => a + x.readingMinutes, 0);
-    return { wpm: m.words / reading, hours: m.words / STEADY_WPM / 60 };
+    return { wpm: r.wpm, hours: m.words / STEADY_WPM / 60 };
   })();
 
   function chooseBook(c: Choice | null) {
@@ -357,23 +356,15 @@ export function EventForm({
 }
 
 /**
- * How fast the group must read to finish in these times. Jordan's test (11 Dec): reading 1 Nephi 1–11 as fast as
- * he could took the 50 minutes planned, about 196 words a minute, too fast for his young men to follow.
+ * The pace these times work out to, as a small note: the organizer's hours stay as they set them. Jordan's test
+ * (11 Dec): reading as fast as he could came to about 196 words a minute.
  */
-function PaceNote({ wpm, hours }: { wpm: number; hours: number }) {
-  const v = paceVerdict(wpm);
+function PaceNote({ wpm }: { wpm: number; hours: number }) {
   const n = Math.round(wpm);
-  if (v === "fast")
-    return (
-      <p role="status" className="rounded-md border-l-4 border-accent bg-surface p-3">
-        <strong>Too fast to keep up:</strong> these times need about {n} words a minute. A group reading aloud manages {TYPICAL_LOW} to{" "}
-        {TYPICAL_HIGH} for hours. At a steady {STEADY_WPM}, the reading alone takes about {fmtHours(hours)} hours, plus breaks. Add time, or
-        choose a longer format.
-      </p>
-    );
   return (
     <p role="status" className="text-sm text-fg-muted">
-      About {n} words a minute{v === "slow" ? ": unhurried, with room for longer breaks." : ", a pace a group reading aloud can keep."}
+      Every chunk is read at about {n} words a minute
+      {n > TYPICAL_HIGH ? `, faster than most groups read aloud (${TYPICAL_LOW} to ${TYPICAL_HIGH}).` : "."}
     </p>
   );
 }

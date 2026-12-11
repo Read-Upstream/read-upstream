@@ -5,7 +5,7 @@
   "tradition": "Latter-day Saint",
   "text": "book-of-mormon",
   "edition": "Word counts from the 1981 text. Any edition works; counts differ by a few percent.",
-  "about": "Fifteen books, from Lehi leaving Jerusalem to Moroni's farewell: fast war chapters, slow Isaiah poetry. About 28 hours of reading aloud, so plan on three days.",
+  "about": "Fifteen books, from Lehi leaving Jerusalem to Moroni's farewell: fast war chapters, slow Isaiah poetry. A weekend lock-in.",
   "finish": {
     "passage": "Moroni 10:3–5",
     "note": "Many groups end by reading Moroni's promise aloud together, then sharing a favorite verse or a short testimony before the last word."
@@ -149,58 +149,49 @@
   ],
   "presets": [
     {
-      "id": "thu-sat",
-      "name": "Thursday night to Saturday",
+      "id": "weekend",
+      "name": "Weekend read-a-thon",
       "days": [
         {
-          "label": "Thursday",
-          "start": "18:00",
-          "end": "22:00"
-        },
-        {
           "label": "Friday",
-          "start": "07:00",
-          "end": "22:00"
+          "start": "17:00",
+          "end": "24:00"
         },
         {
           "label": "Saturday",
           "start": "07:00",
-          "end": "21:00"
+          "end": "20:00"
         }
       ],
+      "nightAfter": 9,
       "breaks": [
         {
           "after": 2,
-          "label": "Snack",
-          "minutes": 15
-        },
-        {
-          "after": 9,
-          "label": "Lunch",
-          "minutes": 45
-        },
-        {
-          "after": 11,
-          "label": "Activity",
-          "minutes": 30
-        },
-        {
-          "after": 14,
           "label": "Dinner",
           "minutes": 45
         },
         {
-          "after": 16,
+          "after": 4,
+          "label": "Stretch",
+          "minutes": 15
+        },
+        {
+          "after": 9,
+          "label": "Wind down",
+          "minutes": 15
+        },
+        {
+          "after": 12,
           "label": "Speed hike",
           "minutes": 30
         },
         {
-          "after": 18,
+          "after": 15,
           "label": "Lunch",
           "minutes": 45
         },
         {
-          "after": 20,
+          "after": 18,
           "label": "Activity",
           "minutes": 30
         },
@@ -209,7 +200,8 @@
           "label": "Dinner",
           "minutes": 40
         }
-      ]
+      ],
+      "finishMinutes": 30
     }
   ]
 }
