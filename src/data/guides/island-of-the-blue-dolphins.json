@@ -1,0 +1,84 @@
+{
+ "slug": "island-of-the-blue-dolphins",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Scott O'Dell's novel, based on a true story, tells of Karana, a young Native American girl left alone on an island off the California coast in the 1800s after her people leave. She survives for years by building shelter, making weapons, hunting and fishing, and tames a wild dog.",
+ "whyNow": "It is a classic survival story about courage and self-reliance, and a good start for talking about Native history.",
+ "setting": {
+  "place": "San Nicolas Island, off the California coast",
+  "time": "The early to mid-1800s; published 1960"
+ },
+ "themes": [
+  "Survival",
+  "Self-reliance",
+  "Loneliness",
+  "Friendship with animals",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 8",
+  "short": "8 and up",
+  "mode": "A great book for middle-grade readers and family read-alouds.",
+  "notes": [
+   "Karana's brother is killed by wild dogs; deaths in a battle with hunters."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would be hardest about being alone on the island?",
+    "What did you think of Rontu?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Karana survive?",
+    "Why does she stop killing animals?",
+    "What does she feel when the ship comes?",
+    "What does the true story tell us?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you had to rely on yourself?",
+    "How do you teach kids to be resourceful?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would you build first?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Island of the Blue Dolphins (editions)",
+   "url": "https://openlibrary.org/works/OL46911839W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Island of the Blue Dolphins /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002196643",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1961"
+ ]
+}

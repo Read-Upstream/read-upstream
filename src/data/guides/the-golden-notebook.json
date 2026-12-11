@@ -1,0 +1,86 @@
+{
+ "slug": "the-golden-notebook",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Doris Lessing's novel follows Anna Wulf, a writer in 1950s London with writer's block, who keeps four notebooks for different parts of her life: black for her time in Africa, red for politics and communism, yellow for a novel about her love life, and blue for her diary. A fifth, golden notebook tries to bring them together.",
+ "whyNow": "It is a landmark novel about women's lives, politics and breakdown. A club can talk about fragmentation and wholeness.",
+ "setting": {
+  "place": "London and colonial Southern Africa",
+  "time": "The 1940s and 1950s; published 1962"
+ },
+ "themes": [
+  "Women's lives",
+  "Politics",
+  "Breakdown",
+  "Writing",
+  "Wholeness"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "A demanding adult novel.",
+  "notes": [
+   "Sexual content and mental breakdown."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which notebook did you find most compelling?",
+    "Did the structure work for you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Anna split her life into notebooks?",
+    "What does the book say about communism?",
+    "What does the golden notebook achieve?",
+    "Why was the book called a feminist landmark?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you keep your life whole?",
+    "How do you talk with kids about politics?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Does Anna find wholeness?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Golden Notebook (editions)",
+   "url": "https://openlibrary.org/works/OL16050724W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Golden Notebook (facts)",
+   "url": "https://www.wikidata.org/wiki/Q784986",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The golden notebook",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=osu.32435004094967",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

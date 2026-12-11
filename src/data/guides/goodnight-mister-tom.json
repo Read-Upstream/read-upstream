@@ -1,0 +1,81 @@
+{
+ "slug": "goodnight-mister-tom",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Michelle Magorian's novel follows William Beech, a frightened, abused boy evacuated from London to a country village at the start of World War II. He is placed with Tom Oakley, a gruff old widower, and the two slowly heal each other, until William's mother calls him back to London.",
+ "whyNow": "It is a moving, much-loved story about kindness and healing. Families can read it and talk about how love changes people.",
+ "setting": {
+  "place": "Little Weirwold, an English village, and London",
+  "time": "1939 to 1940; published 1981"
+ },
+ "themes": [
+  "Kindness",
+  "Healing",
+  "Abuse",
+  "Friendship",
+  "War"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "A strong read for an older child with a parent nearby.",
+  "notes": [
+   "Child abuse, described plainly, and a baby's death.",
+   "A friend's death in the Blitz."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you love about Mister Tom?",
+    "Which friend of William's did you like best?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Tom change William, and William change Tom?",
+    "What does the book say about abuse?",
+    "How does Zach help William?",
+    "Why must William stay with Tom?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who was a Mister Tom in your life?",
+    "How do you help a child who has been hurt?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What does goodnight mean here?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Goodnight Mister Tom (editions)",
+   "url": "https://openlibrary.org/works/OL4093302W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Goodnight Mister Tom (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4348264",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
