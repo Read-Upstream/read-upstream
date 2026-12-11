@@ -1,0 +1,74 @@
+{
+ "slug": "sleeping-beauty",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "This retelling of the classic fairy tale, illustrated by Kinuko Craft, tells of a princess cursed by an angry fairy to prick her finger on a spindle and die. A kind fairy softens the curse to a hundred years of sleep, and in time a prince passes through the thorns to wake her.",
+ "whyNow": "It is a beautifully painted version of a timeless tale about patience and hope.",
+ "setting": {
+  "place": "A royal castle",
+  "time": "A folktale; first written in 1634"
+ },
+ "themes": [
+  "Patience",
+  "Hope",
+  "Fairy tales",
+  "Good and evil"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Look closely at the paintings together.",
+  "notes": [
+   "A curse and a wicked fairy."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why was the fairy angry?",
+    "What would you do for a hundred years?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does the good fairy help?",
+    "Why can't the king stop the curse?",
+    "What does the long sleep mean?",
+    "How does the prince get through?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which fairy tale did you love?",
+    "How do you talk with kids about waiting?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw the castle covered in thorns."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Sleeping Beauty (editions)",
+   "url": "https://openlibrary.org/works/OL8962133W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

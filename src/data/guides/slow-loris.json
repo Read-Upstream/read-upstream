@@ -1,0 +1,74 @@
+{
+ "slug": "slow-loris",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Alexis Deacon's picture book follows Slow Loris, who lives at the zoo and does everything very, very slowly. The visitors think he is boring, but at night, when everyone has gone, he has a secret: he does everything fast and throws a wild party.",
+ "whyNow": "It is a funny book about not judging others by how they seem.",
+ "setting": {
+  "place": "A zoo",
+  "time": "Published 2002"
+ },
+ "themes": [
+  "Judging others",
+  "Secrets",
+  "Fun",
+  "Animals"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read it slowly, then fast.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would you do at Slow Loris's party?",
+    "Were you surprised?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do people think Slow Loris is boring?",
+    "What does he do at night?",
+    "Why does he keep it secret?",
+    "What do the other animals learn?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How have you misjudged someone?",
+    "What secret talents does your family have?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Do something very slowly, then very fast."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Slow Loris (editions)",
+   "url": "https://openlibrary.org/works/OL5851282W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "the-sirens-of-titan",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Kurt Vonnegut's novel follows Malachi Constant, the richest man in America, who is sent on a strange journey across the solar system, from Mars to Mercury to Titan. He's pushed by Winston Niles Rumfoord, a man scattered through time and space, and the whole of human history turns out to serve an alien's tiny errand.",
+ "whyNow": "It is a funny, wise novel about free will, luck and meaning.",
+ "setting": {
+  "place": "Earth, Mars, Mercury and Titan",
+  "time": "The future; published 1959"
+ },
+ "themes": [
+  "Free will",
+  "Meaning",
+  "Luck",
+  "Religion",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it alongside your teen.",
+  "notes": [
+   "War, mind control and some sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you make of the ending?",
+    "Was Malachi free?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who controls Malachi?",
+    "What is the Church of God the Utterly Indifferent?",
+    "What is the Tralfamadorian message?",
+    "What gives life meaning?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What gives your life meaning?",
+    "How much is luck?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write the message you'd send to the stars."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Sirens of Titan (editions)",
+   "url": "https://openlibrary.org/works/OL98485W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Sirens of Titan (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2294155",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The sirens of Titan.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000029136407",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

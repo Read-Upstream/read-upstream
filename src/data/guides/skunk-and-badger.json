@@ -1,0 +1,74 @@
+{
+ "slug": "skunk-and-badger",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Amy Timberlake's chapter book, illustrated by Jon Klassen, follows Badger, a serious rock scientist who lives alone in Aunt Lula's brownstone. One day Skunk arrives with a suitcase, saying he's moving in, and his cooking, chickens and cheer turn Badger's quiet life upside down.",
+ "whyNow": "It is a gentle, funny story about friendship and sharing space, in the tradition of Frog and Toad.",
+ "setting": {
+  "place": "Aunt Lula's brownstone",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Friendship",
+  "Sharing",
+  "Change",
+  "Science"
+ ],
+ "kids": {
+  "ages": "Alone from 7; aloud from 5",
+  "short": "5 and up",
+  "mode": "A great read-aloud.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Are you more like Skunk or Badger?",
+    "Which part made you laugh?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Badger upset?",
+    "What does Skunk bring?",
+    "How does Badger learn to share?",
+    "What makes them friends?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you share space with family?",
+    "What does your family argue over?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Start a rock collection."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Skunk and Badger (editions)",
+   "url": "https://openlibrary.org/works/OL21685802W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

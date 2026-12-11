@@ -1,0 +1,74 @@
+{
+ "slug": "the-skin-you-live-in",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Michael Tyler's picture book, illustrated by David Lee Csicsko, celebrates skin of every shade, describing it with sweet comparisons like cocoa, honey and chocolate chip cookies. It says that whatever color, everyone's skin is good to live in.",
+ "whyNow": "It is a cheerful first book about skin color and acceptance.",
+ "setting": {
+  "place": "Everywhere",
+  "time": "Published 2005"
+ },
+ "themes": [
+  "Skin",
+  "Acceptance",
+  "Diversity",
+  "Self-love"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Compare your skin colors together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What color is your skin like?",
+    "What did you like about the pictures?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the book compare skin to food?",
+    "What does skin do for us?",
+    "Why are people different colors?",
+    "What does it mean to like your skin?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How did you learn about skin color as a kid?",
+    "How do you talk with kids about race?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Mix paints to match your skin."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Skin You Live In (editions)",
+   "url": "https://openlibrary.org/works/OL8199066W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

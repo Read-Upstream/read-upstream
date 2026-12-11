@@ -1,0 +1,86 @@
+{
+ "slug": "sometimes-a-great-notion",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ken Kesey's novel follows the Stampers, a stubborn logging family in Oregon who refuse to join a strike and keep supplying logs to the mill. Hank Stamper, the tough older brother, and Lee, his bookish half-brother who returns from the East to take revenge, clash over family, pride and a woman.",
+ "whyNow": "It is a big, rugged novel about family loyalty and stubborn independence. A club can talk about the price of never giving an inch.",
+ "setting": {
+  "place": "Wakonda, on the Oregon coast",
+  "time": "The early 1960s; published 1964"
+ },
+ "themes": [
+  "Independence",
+  "Family",
+  "Pride",
+  "Brothers",
+  "Nature"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "An affair, violent deaths, suicide and language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you admire Hank?",
+    "What did you think of Lee?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why won't the Stampers give an inch?",
+    "What does Lee want from Hank?",
+    "How does the river shape them?",
+    "What does the ending mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When is stubbornness a virtue?",
+    "How do brothers compete in your family?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write your family's motto."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Sometimes a Great Notion (editions)",
+   "url": "https://openlibrary.org/works/OL17000328W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Sometimes a Great Notion (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4373175",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Sometimes a great notion : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000020620158",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
