@@ -43,6 +43,7 @@ import { STEPS, FORMAT } from "@/lib/content";
 import { BOOK, SOURCES, LEAD_QUOTE, STATS, BOOK_QUOTE, COGNITION_QUOTE, type SourceKey } from "@/data/new-dark-ages";
 import { QuoteCarousel } from "@/components/QuoteCarousel";
 import { UpstreamNav } from "@/components/SubNav";
+import { StepCards, StepNumber } from "@/components/Steps";
 import { SITE } from "@/lib/site";
 import booksData from "@/data/books.json";
 
@@ -152,13 +153,8 @@ function Tool({
 }) {
   return (
     <li className="py-10">
-      {/* The step number gets a row of its own, as big as the icon, so each step clearly starts here. */}
-      <span
-        className="serif flex size-14 items-center justify-center rounded-full bg-accent text-title leading-none text-fg"
-        aria-hidden="true"
-      >
-        {n}
-      </span>
+      {/* The step number gets a row of its own, in the shared step-number style (see /design-system). */}
+      <StepNumber n={n} />
       <div className="mt-5 flex items-start gap-4">
         <div className="shrink-0">{icon}</div>
         <div className="min-w-0 flex-1 lg:flex lg:items-start lg:justify-between lg:gap-8">
@@ -173,29 +169,7 @@ function Tool({
 
 const STEP_ICONS = [IconPlaceTime, IconCriteria, IconLists, IconInvite];
 const FORMAT_ICONS = [IconRate, IconGoRound, IconPickNext, IconRecord];
-
-function StepCards({ label, items, icons }: { label: string; items: { title: string; body: string }[]; icons: (typeof IconRate)[] }) {
-  return (
-    <div>
-      <h4 className="label text-base">{label}</h4>
-      <ol className="mt-3 grid gap-4 sm:grid-cols-2">
-        {items.map((it, i) => {
-          const I = icons[i];
-          return (
-            <li key={it.title} className="card flex flex-col p-5">
-              <div className="flex items-center justify-between">
-                <I className="size-16" />
-                <span className="serif text-headline leading-none text-accent-text" aria-hidden="true">{i + 1}</span>
-              </div>
-              <p className="serif mt-3 text-subheading leading-tight">{it.title}</p>
-              <p className="mt-1.5">{it.body}</p>
-            </li>
-          );
-        })}
-      </ol>
-    </div>
-  );
-}
+const withIcons = (items: { title: string; body: string }[], icons: (typeof IconRate)[]) => items.map((x, i) => ({ ...x, Icon: icons[i] }));
 
 /**
  * Shuffle the trend books so no two neighbours share a topic (counting the wrap-around, since the row loops),
@@ -530,12 +504,7 @@ export default async function Home() {
               </li>
             ))}
           </ul>
-          {/* From the About page, folded in here (Jordan, 11 Dec). */}
-          <p className="mt-10 max-w-2xl text-base">
-            All it takes is a place, a date, and a few people who want to read. Each book club names itself for its own community
-            and sets its own book criteria.
-          </p>
-          <Link href="/start" className="btn-primary mt-4">Start a book club</Link>
+          <Link href="/start" className="btn-primary mt-10">Start a book club</Link>
         </div>
       </section>
 
@@ -703,8 +672,8 @@ export default async function Home() {
             <details className="disclosure mt-6 max-w-reading">
               <summary>Read the steps instead</summary>
               <div className="space-y-8 pt-6">
-                <StepCards label="Starting a book club" items={STEPS} icons={STEP_ICONS} />
-                <StepCards label="How a meeting runs" items={FORMAT} icons={FORMAT_ICONS} />
+                <StepCards label="Starting a book club" items={withIcons(STEPS, STEP_ICONS)} />
+                <StepCards label="How a meeting runs" items={withIcons(FORMAT, FORMAT_ICONS)} />
               </div>
             </details>
           </Tool>

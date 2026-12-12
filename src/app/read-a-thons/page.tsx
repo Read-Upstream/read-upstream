@@ -16,6 +16,7 @@ import { IconFriends, IconInvite, IconOpenBook, IconPhone } from "@/components/I
 import { daysUntil } from "@/lib/seasons";
 import { bookMarathon } from "@/lib/book-marathon";
 import { PageTitle } from "@/components/PageTitle";
+import { StepCards } from "@/components/Steps";
 
 export const revalidate = 600;
 
@@ -105,18 +106,7 @@ export default async function MarathonsPage() {
 
       <section id="how" className="mt-14 scroll-mt-6" aria-labelledby="how-h">
         <h2 id="how-h" className="text-headline">How it works</h2>
-        <ol className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {STEPS.map((x, i) => (
-            <li key={x.title} className="card flex flex-col p-5">
-              <div className="flex items-center justify-between">
-                <x.Icon className="size-16" />
-                <span className="serif text-headline leading-none text-accent-text" aria-hidden="true">{i + 1}</span>
-              </div>
-              <p className="serif mt-3 text-subheading leading-tight">{x.title}</p>
-              <p className="mt-1.5">{x.body}</p>
-            </li>
-          ))}
-        </ol>
+        <StepCards items={STEPS} className="mt-5" />
         <div className="mt-12 max-w-reading pt-5">
           <p className="label">Also included</p>
           <ul className="mt-2 grid gap-x-6 gap-y-1.5 sm:grid-cols-2">
