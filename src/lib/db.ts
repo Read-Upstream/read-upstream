@@ -21,6 +21,8 @@ type Row<T> = T & { id: string };
 type ChapterRow = Row<Chapter> & {
   record_key: string;
   organizer_key_hash?: string | null;
+  /** Imported ratings waiting for whoever claims the club with its organizer link (0049). */
+  held_ratings?: boolean | null;
   organizer_email?: string | null;
   zip?: string | null;
   creator_ip_hash?: string | null;
@@ -58,7 +60,7 @@ type ChapterRow = Row<Chapter> & {
 export type ChapterPatch = Partial<
   Pick<
     ChapterRow,
-    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "invite_prompt" | "founded" | "listed" | "book_picking" | "pick_measure" | "pick_limit" | "pick_days" | "pick_length_rule" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "virtual" | "video_url" | "time_zone" | "open_signup" | "open_join" | "banner_on" | "time_format" | "address" | "lat" | "lng" | "shared_status" | "organizer_key_hash"
+    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "invite_prompt" | "founded" | "listed" | "book_picking" | "pick_measure" | "pick_limit" | "pick_days" | "pick_length_rule" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "virtual" | "video_url" | "time_zone" | "open_signup" | "open_join" | "banner_on" | "time_format" | "address" | "lat" | "lng" | "shared_status" | "organizer_key_hash" | "held_ratings"
   >
 >;
 export type SharedStatus = "auto" | "approved";
@@ -466,11 +468,19 @@ export const EMPTY_NOTES: Notes = {
 
 export const MIN_FINISHED_FOR_AVERAGE = 3;
 
-export function summarize(ratings: Pick<RatingRow, "finished" | "stars">[]): Results {
+/**
+ * A meeting's results. A meeting from a club's brought history (imported) shows its average from the first member's
+ * rating, to the half (Jordan, 12 Dec: the club's old ratings became the organizer's own, and members add theirs by
+ * claiming past meetings). A meeting held here waits for three, in whole numbers, as before.
+ */
+export function summarize(ratings: Pick<RatingRow, "finished" | "stars">[], imported = false): Results {
   const finished = ratings.filter((r) => r.finished && r.stars);
+  const mean = finished.length ? finished.reduce((s, r) => s + Number(r.stars ?? 0), 0) / finished.length : 0;
   const avg =
-    finished.length >= MIN_FINISHED_FOR_AVERAGE
-      ? Math.round(finished.reduce((s, r) => s + (r.stars ?? 0), 0) / finished.length)
+    finished.length >= (imported ? 1 : MIN_FINISHED_FOR_AVERAGE)
+      ? imported
+        ? Math.round(mean * 2) / 2
+        : Math.round(mean)
       : null;
   return { members_rated: ratings.length, finished_count: finished.length, avg_stars: avg };
 }
@@ -581,7 +591,7 @@ async function assembleMany(chapters: ChapterRow[]): Promise<ChapterWithMeetings
               }
             : null,
           // Anonymous ratings from the shared record plus signed-in members' reviews, one per person (rating-merge.ts).
-          results: summarize(resultsOf.get(m.id) ?? []),
+          results: summarize(resultsOf.get(m.id) ?? [], Boolean(m.imported)),
         };
       }),
   }));

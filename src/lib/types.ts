@@ -29,7 +29,7 @@ export type Chapter = {
 export type Results = {
   members_rated: number;
   finished_count: number;
-  avg_stars: number | null; // only when finished_count >= 3
+  avg_stars: number | null; // only when finished_count >= 3 (>= 1 for an imported meeting, to the half)
 };
 
 export type Notes = {

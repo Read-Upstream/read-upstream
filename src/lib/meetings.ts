@@ -477,3 +477,96 @@ export async function clearRsvps(meetingId: string) {
     l.rsvps = (l.rsvps ?? []).filter((r) => r.meeting_id !== meetingId);
   });
 }
+
+// ---------- Claiming past meetings ----------
+
+/** One past meeting, as a member says it was for them: came, read the book, and their rating (halves allowed). */
+export type PastClaim = { meeting_id: string; came: boolean; finished: boolean; stars: number | null };
+
+/**
+ * A member's own record of past meetings (Jordan, 12 Dec: members of a club that brought its history claim which
+ * books they read and which meetings they came to). Changes only their own rows: attendance they add keeps any tick
+ * an organizer gave it, and a review keeps its words and who sees it. Unticking "read it" on a review with words
+ * keeps the words. New ratings are seen by the club only, until the member shares them from the meeting page.
+ */
+export async function savePastClaims(personId: string, claims: PastClaim[]) {
+  if (!claims.length) return;
+  const ids = claims.map((c) => c.meeting_id);
+  const came = claims.filter((c) => c.came).map((c) => c.meeting_id);
+  const gone = claims.filter((c) => !c.came).map((c) => c.meeting_id);
+  const now = new Date().toISOString();
+  const db = serviceClient();
+  if (db) {
+    if (came.length)
+      must(await db.from("attendance").upsert(came.map((meeting_id) => ({ meeting_id, person_id: personId })), { onConflict: "meeting_id,person_id", ignoreDuplicates: true }));
+    if (gone.length) must(await db.from("attendance").delete().eq("person_id", personId).in("meeting_id", gone));
+    const had = must(await db.from("member_reviews").select("meeting_id, review").eq("person_id", personId).in("meeting_id", ids)) as { meeting_id: string; review: string | null }[];
+    const words = new Set(had.filter((r) => r.review?.trim()).map((r) => r.meeting_id));
+    const hadRow = new Set(had.map((r) => r.meeting_id));
+    const read = claims.filter((c) => c.finished || words.has(c.meeting_id));
+    for (const c of read) {
+      const row = { finished: c.finished, stars: c.finished ? c.stars : null, updated_at: now };
+      if (hadRow.has(c.meeting_id)) must(await db.from("member_reviews").update(row).eq("meeting_id", c.meeting_id).eq("person_id", personId));
+      else must(await db.from("member_reviews").insert({ meeting_id: c.meeting_id, person_id: personId, review: null, shown: "members", ...row }));
+    }
+    const drop = claims.filter((c) => !c.finished && hadRow.has(c.meeting_id) && !words.has(c.meeting_id)).map((c) => c.meeting_id);
+    if (drop.length) must(await db.from("member_reviews").delete().eq("person_id", personId).in("meeting_id", drop));
+    return;
+  }
+  await mutate((l) => {
+    l.attendance ??= [];
+    l.member_reviews ??= [];
+    for (const c of claims) {
+      const has = l.attendance.some((a) => a.meeting_id === c.meeting_id && a.person_id === personId);
+      if (c.came && !has) l.attendance.push({ meeting_id: c.meeting_id, person_id: personId, marked_at: now });
+      if (!c.came) l.attendance = l.attendance.filter((a) => !(a.meeting_id === c.meeting_id && a.person_id === personId));
+      const r: NonNullable<LocalDB["member_reviews"]>[number] | undefined = l.member_reviews.find((x) => x.meeting_id === c.meeting_id && x.person_id === personId);
+      if (c.finished) {
+        if (r) Object.assign(r, { finished: true, stars: c.stars, updated_at: now });
+        else l.member_reviews.push({ meeting_id: c.meeting_id, person_id: personId, finished: true, stars: c.stars, review: null, shown: "members", updated_at: now });
+      } else if (r) {
+        if (r.review?.trim()) Object.assign(r, { finished: false, stars: null, updated_at: now });
+        else l.member_reviews = l.member_reviews.filter((x) => x !== r);
+      }
+    }
+  });
+}
+
+/**
+ * Ratings a club brought with its history, held for whoever claims the club with its organizer link (0049: Man Book
+ * Club, held for Micah). They become that person's own ratings of those books (read, not necessarily came), and the
+ * meetings' fixed club_rating is cleared, so from then on the club's numbers come from its members. Runs once.
+ */
+export async function releaseHeldRatings(chapterId: string, personId: string): Promise<number> {
+  const now = new Date().toISOString();
+  const db = serviceClient();
+  if (db) {
+    const c = (await db.from("chapters").select("held_ratings").eq("id", chapterId).maybeSingle()).data as { held_ratings?: boolean } | null;
+    if (!c?.held_ratings) return 0;
+    const rated = must(await db.from("meetings").select("id, club_rating").eq("chapter_id", chapterId).not("club_rating", "is", null)) as { id: string; club_rating: number }[];
+    if (rated.length)
+      must(
+        await db.from("member_reviews").upsert(
+          rated.map((m) => ({ meeting_id: m.id, person_id: personId, finished: true, stars: Math.round(Number(m.club_rating) * 2) / 2, review: null, shown: "members", updated_at: now })),
+          { onConflict: "meeting_id,person_id", ignoreDuplicates: true },
+        ),
+      );
+    must(await db.from("meetings").update({ club_rating: null }).eq("chapter_id", chapterId).not("club_rating", "is", null));
+    must(await db.from("chapters").update({ held_ratings: false }).eq("id", chapterId));
+    return rated.length;
+  }
+  let n = 0;
+  await mutate((l) => {
+    const c = l.chapters.find((x) => x.id === chapterId);
+    if (!c?.held_ratings) return;
+    l.member_reviews ??= [];
+    for (const m of l.meetings.filter((x) => x.chapter_id === chapterId && x.club_rating != null)) {
+      if (!l.member_reviews.some((r) => r.meeting_id === m.id && r.person_id === personId))
+        l.member_reviews.push({ meeting_id: m.id, person_id: personId, finished: true, stars: Math.round(Number(m.club_rating) * 2) / 2, review: null, shown: "members", updated_at: now });
+      m.club_rating = null;
+      n++;
+    }
+    c.held_ratings = false;
+  });
+  return n;
+}

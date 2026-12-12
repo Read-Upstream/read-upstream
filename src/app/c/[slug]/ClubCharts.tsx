@@ -47,8 +47,8 @@ export function ClubCharts({ past, since }: { past: Meeting[]; since: string | n
   const typed = books.length - untyped;
   const kindRows = [...kinds.entries()].sort((a, b) => b[1] - a[1]).slice(0, 10).map(([label, n]) => ({ label, value: n }));
 
-  // Ratings, the last 12 rated books, oldest first.
-  const recent = rated.slice(-12);
+  // Ratings, the last 12 rated books, newest first (Jordan, 12 Dec).
+  const recent = rated.slice(-12).reverse();
 
   return (
     <section className="mt-12" aria-labelledby="numbers">
@@ -76,7 +76,7 @@ export function ClubCharts({ past, since }: { past: Meeting[]; since: string | n
               max={5}
               format={(v) => `${one(v)} ★`}
             />
-            <p className="mt-3 text-xs text-fg-muted">Ratings out of 5, oldest first.</p>
+            <p className="mt-3 text-xs text-fg-muted">Ratings out of 5, newest first.</p>
           </figure>
         )}
         {kindRows.length > 0 && (

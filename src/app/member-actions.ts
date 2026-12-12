@@ -7,7 +7,10 @@ import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { createHash } from "crypto";
 import { getChapter, rawChapter, updateClub } from "@/lib/db";
-import { setRsvp } from "@/lib/meetings";
+import { historyOf, savePastClaims, setRsvp, type PastClaim } from "@/lib/meetings";
+import { trackMeeting } from "@/lib/connections";
+import { isPast } from "@/lib/past-claims";
+import { revalidatePath } from "next/cache";
 import { nextSession, rsvpable, takesNewMembers } from "@/lib/clubs";
 import { todayISO } from "@/lib/dates";
 import { lookupBook } from "@/lib/covers";
@@ -253,6 +256,49 @@ export async function leaveClub(slug: string): Promise<{ ok: true } | { ok: fals
     await updateClub(c.id, { organizer_key_hash: null });
   }
   await removeMember(c.id, me.id);
+  return { ok: true };
+}
+
+/**
+ * "Your past meetings" (Jordan, 12 Dec): a member says, in one go, which of the club's past meetings they came to,
+ * which books they read, and how they rated them. Only their own record changes.
+ */
+export async function claimPastMeetings(
+  slug: string,
+  rows: { number: number; came: boolean; finished: boolean; stars: number | null }[],
+): Promise<{ ok: true } | { ok: false; error: string }> {
+  const me = await currentPerson();
+  if (!me) return { ok: false, error: "Please sign in first." };
+  const c = await getChapter(slug);
+  if (!c) return { ok: false, error: "That club isn't here anymore." };
+  if (!(await roleIn(c.id, me.id))) return { ok: false, error: "Join the club first." };
+  const today = todayISO();
+  const byNumber = new Map(c.meetings.filter((m) => isPast(m, today)).map((m) => [m.number, m]));
+  const claims: PastClaim[] = [];
+  for (const r of Array.isArray(rows) ? rows.slice(0, 1000) : []) {
+    const m = byNumber.get(Number(r?.number));
+    if (!m) continue;
+    const finished = Boolean(r.finished);
+    const raw = Number(r.stars);
+    const stars = finished && raw >= 1 && raw <= 5 ? Math.round(raw * 2) / 2 : null;
+    claims.push({ meeting_id: m.id, came: Boolean(r.came), finished, stars });
+  }
+  // Only what changed, so connected apps hear about each change once, not about every past meeting on every save.
+  const before = await historyOf(me.id);
+  const changed = claims.filter((k) => {
+    const h = before[k.meeting_id];
+    return Boolean(h?.attended) !== k.came || Boolean(h?.finished) !== k.finished || (k.finished && Number(h?.stars ?? 0) !== Number(k.stars ?? 0));
+  });
+  await savePastClaims(me.id, changed);
+  after(async () => {
+    for (const k of changed) {
+      const h = before[k.meeting_id];
+      if (Boolean(h?.attended) !== k.came) await trackMeeting(me.id, slug, k.meeting_id, "meeting.attended", { attended: k.came });
+      if (Boolean(h?.finished) !== k.finished || (k.finished && Number(h?.stars ?? 0) !== Number(k.stars ?? 0)))
+        await trackMeeting(me.id, slug, k.meeting_id, "book.finished", { finished: k.finished, stars: k.stars ?? undefined });
+    }
+  });
+  revalidatePath(`/c/${slug}`);
   return { ok: true };
 }
 

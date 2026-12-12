@@ -3,6 +3,7 @@ import { redirect } from "next/navigation";
 import { authorizeOrganizer, updateClub } from "@/lib/db";
 import { organizerAccess, withExtras } from "@/lib/organizer";
 import { addMember, currentPerson } from "@/lib/members";
+import { releaseHeldRatings } from "@/lib/meetings";
 import { OrganizerGate } from "./OrganizerGate";
 import { OrganizerClient } from "./OrganizerClient";
 
@@ -28,6 +29,8 @@ export default async function OrganizePage({ params, searchParams }: PageProps<"
     await addMember(byKey.chapter.id, me.id, "organizer");
     // Once means once: the link stops working, so nobody who finds it later can make themselves an organizer.
     await updateClub(byKey.chapter.id, { organizer_key_hash: null });
+    // Ratings a club brought with its history, held for whoever claims it (0049): they become this person's own.
+    await releaseHeldRatings(byKey.chapter.id, me.id);
     redirect(`/c/${slug}/organize${setup === "1" ? "?setup=1" : ""}`);
   }
   if (byKey) return <OrganizerGate slug={slug} claim={`/c/${slug}/organize?k=${encodeURIComponent(key)}`} signedIn={false} />;

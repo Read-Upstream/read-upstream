@@ -62,6 +62,7 @@ const PER_PERSON_PAGES = new Set([
   "src/app/(account)/me/events/page.tsx",
   "src/app/(account)/me/settings/page.tsx",
   "src/app/(account)/me/reviews/page.tsx",
+  "src/app/c/[slug]/past/page.tsx", // your own past meetings in a club
   "src/app/signin/page.tsx",
   "src/app/start/page.tsx", // signed out, it asks for the account the club goes on
   "src/app/signup/page.tsx",
