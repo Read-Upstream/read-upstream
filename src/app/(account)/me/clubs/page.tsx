@@ -5,7 +5,7 @@ import type { Audience } from "@/lib/types";
 import { AudienceIcon } from "@/components/ClubIcons";
 import { EventRow } from "@/components/EventRow";
 import { BookCarousel } from "@/components/BookCarousel";
-import { getChapter } from "@/lib/db";
+import { chaptersFor } from "@/lib/db";
 import { detailsFor, historyOf, myRsvps } from "@/lib/meetings";
 import { meetingDateLabel } from "@/lib/history";
 import { todayISO } from "@/lib/dates";
@@ -63,7 +63,9 @@ export default async function MyBookClubsTab({ searchParams }: PageProps<"/me/cl
     );
 
   const today = todayISO();
-  const full = await Promise.all(shown.map((club) => getChapter(club.slug).catch(() => null)));
+  // Every club in one load (three database rounds however many clubs), not a string of queries per club.
+  const loaded = await chaptersFor(shown.map((c) => c.slug)).catch(() => null);
+  const full = shown.map((club) => loaded?.get(club.slug) ?? null);
   const nexts = full.map((c) => c?.meetings.find((m) => m.date >= today) ?? null);
   const ids = nexts.filter((m) => m !== null).map((m) => m.id);
   const [details, answers, history] = await Promise.all([detailsFor(ids), myRsvps(me.id, ids), historyOf(me.id)]);

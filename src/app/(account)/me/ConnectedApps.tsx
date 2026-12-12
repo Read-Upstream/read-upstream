@@ -1,6 +1,7 @@
+import { after } from "next/server";
 import Link from "next/link";
 import { clubsOf } from "@/lib/members";
-import { getChapter } from "@/lib/db";
+import { chaptersFor } from "@/lib/db";
 import { appConfig, getConnection, isScope, SCOPES, syncUpcoming, TOPICS } from "@/lib/connections";
 import { grantsOf } from "@/lib/api";
 import { INTEGRATED_APPS } from "@/lib/site";
@@ -19,13 +20,13 @@ const ERRORS: Record<string, string> = {
  */
 export async function ConnectedApps({ personId, error }: { personId: string; error?: string }) {
   const app = appConfig();
-  let linked = app ? await getConnection(personId, app.id) : null;
-  if (app && linked?.status === "active") {
-    await syncUpcoming(personId).catch((e) => console.error("connections sync", e));
-    linked = await getConnection(personId, app.id);
-  }
+  const linked = app ? await getConnection(personId, app.id) : null;
+  // Catch the app up after the page is sent, not before: the sync calls the other app and could hold the page for
+  // seconds (Jordan, 12 Dec: every page under 3 seconds).
+  if (app && linked?.status === "active") after(() => syncUpcoming(personId).catch((e) => console.error("connections sync", e)));
   const [grants, clubs] = await Promise.all([grantsOf(personId), linked ? clubsOf(personId) : Promise.resolve([])]);
-  const clubRows = (await Promise.all(clubs.map(async (c) => ({ c, id: (await getChapter(c.slug))?.id ?? null })))).filter(
+  const loaded = await chaptersFor(clubs.map((c) => c.slug));
+  const clubRows = clubs.map((c) => ({ c, id: loaded.get(c.slug)?.id ?? null })).filter(
     (x): x is { c: (typeof clubs)[number]; id: string } => Boolean(x.id),
   );
 

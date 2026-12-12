@@ -1,7 +1,7 @@
 import "server-only";
 import { createCipheriv, createDecipheriv, createHash, createHmac, randomBytes, randomUUID } from "crypto";
 import { after } from "next/server";
-import { getChapter, loadLocal, mutate, serviceClient } from "./db";
+import { chaptersFor, getChapter, loadLocal, mutate, serviceClient } from "./db";
 import { SITE } from "./site";
 import { todayISO } from "./dates";
 import type { Chapter, Meeting } from "./types";
@@ -681,7 +681,8 @@ export async function syncUpcoming(personId: string): Promise<void> {
   if (!dests.length) return;
   const today = todayISO();
   const clubs = await myClubIds(personId);
-  const chapters = (await Promise.all(clubs.map((c) => getChapter(c.slug)))).filter((c): c is NonNullable<typeof c> => Boolean(c));
+  const loaded = await chaptersFor(clubs.map((c) => c.slug));
+  const chapters = clubs.map((c) => loaded.get(c.slug)).filter((c): c is NonNullable<typeof c> => Boolean(c));
   const live = new Set(chapters.flatMap((c) => c.meetings.map((m) => m.id)));
   for (const d of dests) {
     const sent = await sentDedupes(personId, d.key, "meeting.scheduled:");

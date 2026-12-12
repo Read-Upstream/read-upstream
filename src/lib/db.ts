@@ -76,6 +76,8 @@ interface Store {
   chapters(): Promise<ChapterRow[]>;
   chapterBySlug(slug: string): Promise<ChapterRow | null>;
   meetings(chapterId: string): Promise<MeetingRow[]>;
+  /** Every meeting of these clubs, in one query. */
+  meetingsOf(chapterIds: string[]): Promise<MeetingRow[]>;
   notesFor(meetingIds: string[]): Promise<NotesRow[]>;
   ratingsFor(meetingIds: string[]): Promise<RatingRow[]>;
   upsertRating(r: Omit<RatingRow, "id">): Promise<void>;
@@ -110,6 +112,16 @@ function supabaseStore(client: SupabaseClient): Store {
           .from("meetings")
           .select("id, chapter_id, number, date, book_title, book_author, book_cover_url, date_precision, club_rating, imported")
           .eq("chapter_id", chapterId)
+          .order("number"),
+      );
+    },
+    async meetingsOf(chapterIds) {
+      if (!chapterIds.length) return [];
+      return must(
+        await client
+          .from("meetings")
+          .select("id, chapter_id, number, date, book_title, book_author, book_cover_url, date_precision, club_rating, imported")
+          .in("chapter_id", chapterIds)
           .order("number"),
       );
     },
@@ -296,6 +308,11 @@ const localStore: Store = {
   async meetings(chapterId) {
     return (await loadLocal()).meetings
       .filter((m) => m.chapter_id === chapterId)
+      .sort((a, b) => a.number - b.number);
+  },
+  async meetingsOf(chapterIds) {
+    return (await loadLocal()).meetings
+      .filter((m) => chapterIds.includes(m.chapter_id))
       .sort((a, b) => a.number - b.number);
   },
   async notesFor(ids) {
@@ -493,43 +510,83 @@ async function attendeesFor(ids: string[]): Promise<{ meeting_id: string; person
   return ((await loadLocal()).attendance ?? []).filter((r) => ids.includes(r.meeting_id));
 }
 
-async function assemble(chapter: ChapterRow): Promise<ChapterWithMeetings> {
+/** Runs a lookup by ids in batches, so a club with hundreds of meetings never builds a URL too long for the API. */
+async function inBatches<T>(ids: string[], get: (ids: string[]) => Promise<T[]>): Promise<T[]> {
+  if (ids.length <= 150) return get(ids);
+  const parts: string[][] = [];
+  for (let i = 0; i < ids.length; i += 150) parts.push(ids.slice(i, i + 150));
+  return (await Promise.all(parts.map(get))).flat();
+}
+
+/**
+ * Clubs with their meetings, notes and ratings, in three database rounds however many clubs there are (Jordan,
+ * 12 Dec: My Book Clubs took over 10 seconds when each club was loaded with its own string of queries).
+ */
+async function assembleMany(chapters: ChapterRow[]): Promise<ChapterWithMeetings[]> {
+  if (!chapters.length) return [];
   const s = store();
-  const meetings = await s.meetings(chapter.id);
+  const meetings = chapters.length === 1 ? await s.meetings(chapters[0].id) : await s.meetingsOf(chapters.map((c) => c.id));
   const ids = meetings.map((m) => m.id);
-  const [notes, ratings, reviews, came] = await Promise.all([s.notesFor(ids), s.ratingsFor(ids), reviewRatingsFor(ids), attendeesFor(ids)]);
-  const merged = mergeRatings(ratings, reviews, came);
-  return {
+  const [notes, ratings, reviews, came] = await Promise.all([
+    inBatches(ids, (x) => s.notesFor(x)),
+    inBatches(ids, (x) => s.ratingsFor(x)),
+    inBatches(ids, reviewRatingsFor),
+    inBatches(ids, attendeesFor),
+  ]);
+  const noteOf = new Map(notes.map((n) => [n.meeting_id, n]));
+  const resultsOf = new Map<string, ReturnType<typeof mergeRatings>>();
+  for (const r of mergeRatings(ratings, reviews, came)) resultsOf.set(r.meeting_id, [...(resultsOf.get(r.meeting_id) ?? []), r]);
+  return chapters.map((chapter) => ({
     ...strip(chapter),
-    meetings: meetings.map((m) => {
-      const n = notes.find((x) => x.meeting_id === m.id);
-      return {
-        ...m,
-        // One cover per book, site-wide: the catalog's when it has the title, else the one saved with the meeting.
-        book_cover_url: m.book_title ? bookCover(m.book_title, m.book_cover_url) : m.book_cover_url,
-        date_precision: m.date_precision ?? "day",
-        club_rating: m.club_rating == null ? null : Number(m.club_rating),
-        imported: Boolean(m.imported),
-        notes: n
-          ? {
-              questions: n.questions ?? [],
-              who_should_read: n.who_should_read,
-              books_mentioned: n.books_mentioned ?? [],
-              next_book_title: n.next_book_title,
-              next_date: n.next_date,
-              updated_at: n.updated_at,
-            }
-          : null,
-        // Anonymous ratings from the shared record plus signed-in members' reviews, one per person (rating-merge.ts).
-        results: summarize(merged.filter((r) => r.meeting_id === m.id)),
-      };
-    }),
-  };
+    meetings: meetings
+      .filter((m) => m.chapter_id === chapter.id)
+      .map((m) => {
+        const n = noteOf.get(m.id);
+        return {
+          ...m,
+          // One cover per book, site-wide: the catalog's when it has the title, else the one saved with the meeting.
+          book_cover_url: m.book_title ? bookCover(m.book_title, m.book_cover_url) : m.book_cover_url,
+          date_precision: m.date_precision ?? "day",
+          club_rating: m.club_rating == null ? null : Number(m.club_rating),
+          imported: Boolean(m.imported),
+          notes: n
+            ? {
+                questions: n.questions ?? [],
+                who_should_read: n.who_should_read,
+                books_mentioned: n.books_mentioned ?? [],
+                next_book_title: n.next_book_title,
+                next_date: n.next_date,
+                updated_at: n.updated_at,
+              }
+            : null,
+          // Anonymous ratings from the shared record plus signed-in members' reviews, one per person (rating-merge.ts).
+          results: summarize(resultsOf.get(m.id) ?? []),
+        };
+      }),
+  }));
+}
+
+async function assemble(chapter: ChapterRow): Promise<ChapterWithMeetings> {
+  return (await assembleMany([chapter]))[0];
 }
 
 export async function getChapters(): Promise<ChapterWithMeetings[]> {
-  const chapters = await store().chapters();
-  return Promise.all(chapters.map(assemble));
+  return assembleMany(await store().chapters());
+}
+
+/**
+ * Several clubs by slug, loaded together (My Account's tabs list every club you're in). Once per request.
+ * Clubs that don't exist are left out of the map.
+ */
+export const chaptersBySlug = cache(async (key: string): Promise<Map<string, ChapterWithMeetings>> => {
+  const slugs = new Set(key.split(",").filter(Boolean));
+  if (!slugs.size) return new Map();
+  const rows = (await store().chapters()).filter((c) => slugs.has(c.slug));
+  return new Map((await assembleMany(rows)).map((c) => [c.slug, c]));
+});
+/** chaptersBySlug for a list of slugs. */
+export function chaptersFor(slugs: string[]) {
+  return chaptersBySlug([...new Set(slugs)].sort().join(","));
 }
 
 /** Clubs on "What clubs are reading": set up, listed, trusted on the shared pages, with at least one meeting. */
@@ -559,13 +616,12 @@ export function earnedSharedSpot(meetings: ChapterWithMeetings["meetings"], toda
 /** The rows the shared pages may use, assembled, and whether each is from before the rule. */
 async function withTrust(rows: ChapterRow[]): Promise<{ chapter: ChapterWithMeetings; approved: boolean }[]> {
   const today = todayISO();
-  const out = await Promise.all(
-    rows.map(async (r) => {
-      const chapter = await assemble(r);
-      if (statusOf(r) === "approved") return { chapter, approved: true };
-      return earnedSharedSpot(chapter.meetings, today) ? { chapter, approved: false } : null;
-    }),
-  );
+  const assembled = await assembleMany(rows);
+  const out = rows.map((r, i) => {
+    const chapter = assembled[i];
+    if (statusOf(r) === "approved") return { chapter, approved: true };
+    return earnedSharedSpot(chapter.meetings, today) ? { chapter, approved: false } : null;
+  });
   return out.filter((x): x is { chapter: ChapterWithMeetings; approved: boolean } => x !== null);
 }
 
@@ -750,7 +806,19 @@ export function keyMatches(c: { organizer_key_hash?: string | null }, key: strin
 export async function organizerViewFor(slug: string): Promise<OrganizerView | null> {
   const c = await store().chapterBySlug(slug);
   if (!c) return null;
-  const chapter = await assemble(c);
+  return viewOf(c, await assemble(c));
+}
+
+/** organizerViewFor for several clubs, loaded together (the Organizer tab and Events list every club you run). */
+export async function organizerViewsFor(slugs: string[]): Promise<Map<string, OrganizerView>> {
+  const want = new Set(slugs);
+  if (!want.size) return new Map();
+  const rows = (await store().chapters()).filter((c) => want.has(c.slug));
+  const full = await assembleMany(rows);
+  return new Map(rows.map((c, i) => [c.slug, viewOf(c, full[i])]));
+}
+
+function viewOf(c: ChapterRow, chapter: ChapterWithMeetings): OrganizerView {
   return {
     chapter,
     existing: Boolean(c.existing_club),

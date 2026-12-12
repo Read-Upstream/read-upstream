@@ -6,7 +6,7 @@ import { eventMarathon } from "@/lib/book-marathon";
 import { EventRow } from "@/components/EventRow";
 import { detailsFor, historyOf, myRsvps } from "@/lib/meetings";
 import { dashboardFor } from "@/lib/dashboard";
-import { getChapter, organizerViewFor } from "@/lib/db";
+import { chaptersFor, organizerViewsFor, type OrganizerView } from "@/lib/db";
 import { addDays, todayISO } from "@/lib/dates";
 import { Cover } from "@/components/Cover";
 import { marathonCover, marathonsOrganizedBy, replyCountsFor } from "@/lib/marathon-events";
@@ -29,9 +29,12 @@ export default async function EventsTab() {
   const { me, clubs } = await requireAccount("/me/events");
   const [marathons, replies] = await Promise.all([marathonsOrganizedBy(me.id), replyCountsFor(me.id)]);
   const today = todayISO();
+  // Your clubs and the open ones in one load, not a string of queries per club; the clubs you run, alongside.
+  const viewsP = organizerViewsFor(clubs.filter((c) => c.role === "organizer").map((c) => c.slug)).catch(() => new Map<string, OrganizerView>());
+  const loaded = await chaptersFor([...clubs.map((c) => c.slug), ...OPEN_CLUBS]);
   const nexts = await Promise.all(
     clubs.map(async (club) => {
-      const c = await getChapter(club.slug);
+      const c = loaded.get(club.slug) ?? null;
       const ms = (c?.meetings ?? []).filter((x) => x.date >= today);
       return { club, c, ms };
     }),
@@ -41,7 +44,7 @@ export default async function EventsTab() {
   const invites = (
     await Promise.all(
       OPEN_CLUBS.filter((slug) => !clubs.some((c) => c.slug === slug)).map(async (slug) => {
-        const full = await getChapter(slug).catch(() => null);
+        const full = loaded.get(slug) ?? null;
         if (!full) return null;
         const c = publicClub(full);
         const m = c.meetings.find((x) => x.date >= today) ?? null;
@@ -75,6 +78,7 @@ export default async function EventsTab() {
     .sort((a, b) => a.m.date.localeCompare(b.m.date));
 
   const roles = new Map(clubs.map((c) => [c.slug, c.role]));
+  const views = await viewsP;
   // A meeting you organize shows its RSVPs and what it still needs, from that club's dashboard.
   const dashOf = new Map(
     (
@@ -82,7 +86,7 @@ export default async function EventsTab() {
         clubs
           .filter((c) => c.role === "organizer")
           .map(async (club) => {
-            const view = await organizerViewFor(club.slug);
+            const view = views.get(club.slug);
             return view ? ([club.slug, (await dashboardFor(view)).next] as const) : null;
           }),
       )

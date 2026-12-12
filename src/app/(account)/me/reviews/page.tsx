@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getChapter } from "@/lib/db";
+import { chaptersFor } from "@/lib/db";
 import { historyOf } from "@/lib/meetings";
 import { meetingDateLabel } from "@/lib/history";
 import { storeLinksForTitle } from "@/lib/store-links";
@@ -21,7 +21,7 @@ export const metadata: Metadata = { title: "My Reviews · My Account", robots: {
  */
 export default async function MyReviewsTab() {
   const { me, clubs } = await requireAccount("/me/reviews");
-  const [history, full] = await Promise.all([historyOf(me.id), Promise.all(clubs.map((c) => getChapter(c.slug).catch(() => null)))]);
+  const [history, full] = await Promise.all([historyOf(me.id), chaptersFor(clubs.map((c) => c.slug)).then((m) => clubs.map((c) => m.get(c.slug) ?? null)).catch(() => clubs.map(() => null))]);
   const reviews = full
     .flatMap((c) => (c ? c.meetings.map((m) => ({ c, m, h: history[m.id] })) : []))
     .filter(({ m, h }) => h && m.book_title && (h.review || h.stars))
