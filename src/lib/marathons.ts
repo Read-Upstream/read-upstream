@@ -1,5 +1,8 @@
 import data from "@/data/marathons.json";
 import { SITE } from "@/lib/site";
+import { type DayHours, type Window, daySpan, parseTime, readingWindows } from "@/lib/reading-times";
+
+export { fmtRange, fmtTime, parseTime, toInputTime } from "@/lib/reading-times";
 
 export type Chunk = {
   n: number;
@@ -13,7 +16,8 @@ export type Chunk = {
 };
 
 export type Break = { after: number; label: string; minutes: number };
-export type DaySpec = { label: string; start: string; end: string };
+/** A day of a read-a-thon: its name, its hours, and the reading times inside them (reading-times.ts). */
+export type DaySpec = { label: string } & DayHours;
 export type Preset = {
   id: string;
   name: string;
@@ -90,35 +94,6 @@ export function fmtDuration(min: number) {
   return r === 0 ? `${h} h` : `${h} h ${r} min`;
 }
 
-export function parseTime(s: string) {
-  const [h, m] = s.split(":").map(Number);
-  return (h || 0) * 60 + (m || 0);
-}
-
-/** "5:00 PM", or "17:00" with the 24-hour clock. */
-export function fmtTime(min: number, format: "12h" | "24h" = "12h") {
-  const m = ((Math.round(min) % 1440) + 1440) % 1440;
-  const h = Math.floor(m / 60);
-  const mm = String(m % 60).padStart(2, "0");
-  if (format === "24h") return `${String(h).padStart(2, "0")}:${mm}`;
-  const ampm = h < 12 ? "AM" : "PM";
-  const h12 = h % 12 === 0 ? 12 : h % 12;
-  return `${h12}:${mm} ${ampm}`;
-}
-
-/** "6:50–7:35 PM" (one AM/PM when both share it), or "18:50–19:35". */
-export function fmtRange(a: number, b: number, format: "12h" | "24h" = "12h") {
-  const s = fmtTime(a, format);
-  const e = fmtTime(b, format);
-  if (format === "12h" && s.slice(-2) === e.slice(-2)) return `${s.slice(0, -3)}–${e}`;
-  return `${s}–${e}`;
-}
-
-export function toInputTime(min: number) {
-  const m = ((Math.round(min) % 1440) + 1440) % 1440;
-  return `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
-}
-
 export type Plan = {
   days: DaySpec[];
   /** Last chunk read on day 1 of a two-day plan. null = choose automatically. */
@@ -132,12 +107,22 @@ export type Plan = {
 
 export type Row =
   | { kind: "chunk"; chunk: Chunk; start: number; end: number; done: boolean }
-  | { kind: "break"; label: string; start: number; end: number };
+  | {
+      kind: "break";
+      label: string;
+      start: number;
+      end: number;
+      /** Time together outside the reading times (a meal, games): the organizer's name for it, or "". */
+      event?: boolean;
+    };
 
 export type DayResult = {
   label: string;
+  /** The day's hours. With reading times set, the reading starts later or ends earlier (`reading`). */
   start: number;
   end: number;
+  /** The reading times, when the day reads for only part of its hours. */
+  reading?: Window[];
   rows: Row[];
   words: number;
   readingMinutes: number;
@@ -159,11 +144,44 @@ export function planFromPreset(p: Preset): Plan {
   };
 }
 
-function span(d: DaySpec) {
-  const s = parseTime(d.start);
-  let e = parseTime(d.end);
-  if (e <= s) e += 1440;
-  return { s, e };
+const span = daySpan;
+
+/** The reading's own span: from the first reading time's start to the last one's end. */
+function readSpan(ws: Window[]) {
+  return { s: ws[0].s, e: ws[ws.length - 1].e };
+}
+
+/**
+ * Where a part `dur` minutes long starts, reading from t: at t, or at the next reading time's start when t falls
+ * between reading times or the part would end mostly past this reading time's end.
+ */
+function placeIn(ws: Window[], t: number, dur: number) {
+  for (const w of ws) {
+    if (t < w.s) return w.s;
+    if (t + dur / 2 <= w.e) return t;
+  }
+  return t;
+}
+
+/** Reading minutes left in a day's reading times from t. */
+function readingLeft(ws: Window[], t: number) {
+  return ws.reduce((a, w) => a + Math.max(0, w.e - Math.max(w.s, t)), 0);
+}
+
+/** The time-together row for the gap before reading time `index` (or after the last one). */
+function eventRow(d: DaySpec, index: number, start: number, end: number): Row {
+  return { kind: "break", label: d.otherTime?.[index]?.trim() ?? "", start, end, event: true };
+}
+
+/** Add the time together before the first reading time and after the last, so the day shows its whole hours. */
+function frame(d: DaySpec, ws: Window[], rows: Row[], finishAt: number) {
+  const { s, e } = span(d);
+  const rs = readSpan(ws).s;
+  const out = [...rows];
+  if (rs > s) out.unshift(eventRow(d, 0, s, rs));
+  // From when the reading's done (at the last reading time's end, unless whole parts finish it sooner).
+  if (finishAt < e && (ws.length > 1 || readSpan(ws).e < e)) out.push(eventRow(d, ws.length, finishAt, e));
+  return out;
 }
 
 /**
@@ -172,7 +190,7 @@ function span(d: DaySpec) {
  */
 function onePace(m: Marathon, plan: Plan) {
   if (plan.mode === "pace") return plan.wpm;
-  const total = plan.days.reduce((a, d) => a + span(d).e - span(d).s, 0);
+  const total = plan.days.reduce((a, d) => a + readingLeft(readingWindows(d), -Infinity), 0);
   const brk = plan.breaks.reduce((a, b) => a + b.minutes, 0);
   return m.chunks.reduce((a, c) => a + c.words, 0) / Math.max(1, total - brk);
 }
@@ -189,14 +207,16 @@ function walkCuts(m: Marathon, plan: Plan) {
   const cuts: number[] = [];
   let k = 0;
   for (let i = 0; i < n - 1; i++) {
-    const { s, e } = span(plan.days[i]);
+    const ws = readingWindows(plan.days[i]);
+    const { s, e } = readSpan(ws);
     let t = s;
     // Leave at least one chunk for each day still to come.
     while (k < m.chunks.length - (n - 1 - i)) {
       const dur = m.chunks[k].words / wpm;
+      const at = placeIn(ws, t, dur);
       // Take the chunk if it ends nearer the day's end than stopping before it would.
-      if (k > (cuts[cuts.length - 1] ?? 0) && t + dur - e > e - t) break;
-      t += dur;
+      if (k > (cuts[cuts.length - 1] ?? 0) && at + dur - e > e - t) break;
+      t = at + dur;
       k++;
       for (const b of plan.breaks) if (b.after === m.chunks[k - 1].n) t += b.minutes;
     }
@@ -232,7 +252,9 @@ export function schedule(m: Marathon, plan: Plan) {
   const days: DayResult[] = plan.days.map((d, i) => {
     const cs = dayChunks(m, cuts, i);
     const { s, e } = span(d);
-    let start = s;
+    const ws = readingWindows(d);
+    const read = readSpan(ws);
+    let start = read.s;
     let done = (c: Chunk) => replanDay > i || (replanDay === i && c.n < plan.replan!.chunk);
     if (replanDay === i) {
       start = parseTime(plan.replan!.time);
@@ -243,7 +265,7 @@ export function schedule(m: Marathon, plan: Plan) {
     const todo = cs.filter((c) => !done(c));
     const words = todo.reduce((a, c) => a + c.words, 0);
     const brk = breakMinutes(plan, todo);
-    const fitMinutes = Math.max(1, e - start - brk);
+    const fitMinutes = Math.max(1, readingLeft(ws, start) - brk);
     const wpm = plan.mode === "pace" ? plan.wpm : shared !== null && replanDay !== i ? shared : words / fitMinutes;
     const readingMinutes = plan.mode === "pace" ? fitMinutes : Math.max(1, words / wpm);
 
@@ -255,6 +277,12 @@ export function schedule(m: Marathon, plan: Plan) {
         continue;
       }
       const dur = c.words / wpm;
+      // Outside the reading times: time together until the next one.
+      const at = placeIn(ws, t, dur);
+      if (at > t) {
+        rows.push(eventRow(d, ws.findIndex((w) => w.s === at), t, at));
+        t = at;
+      }
       rows.push({ kind: "chunk", chunk: c, start: t, end: t + dur, done: false });
       t += dur;
       for (const b of plan.breaks.filter((b) => b.after === c.n)) {
@@ -262,7 +290,19 @@ export function schedule(m: Marathon, plan: Plan) {
         t += b.minutes;
       }
     }
-    return { label: d.label, start, end: e, rows, words, readingMinutes, wpm, finishAt: t, overrun: t - e };
+    const custom = ws.length > 1 || read.s !== s || read.e !== e;
+    return {
+      label: d.label,
+      start: replanDay === i ? start : s,
+      end: e,
+      reading: custom ? ws : undefined,
+      rows: replanDay === i ? rows : frame(d, ws, rows, t),
+      words,
+      readingMinutes,
+      wpm,
+      finishAt: t,
+      overrun: t - read.e,
+    };
   });
 
   // The overall pace: every word over every minute of reading, across all the days.
@@ -293,13 +333,13 @@ export type ClockBreak = { day: number; at: number; label: string; minutes: numb
 export const SHORT_BREAK = { label: "Short break", minutes: 5, every: 60 } as const;
 
 /**
- * Breaks at their times of day: lunch at 12:30 and dinner at 6:00 (45 minutes each) when the day runs through them,
- * and a 5-minute short break about every hour in between, so no hour goes without one.
+ * Breaks at their times of day: lunch at 12:30 and dinner at 6:00 (45 minutes each) when the reading runs through
+ * them, and a 5-minute short break about every hour in between, so no hour goes without one. With reading times set
+ * (reading-times.ts), each reading time gets its own: the time together between them is the organizer's.
  */
 export function clockBreaks(days: DaySpec[]): ClockBreak[] {
   const out: ClockBreak[] = [];
-  days.forEach((d, i) => {
-    const { s, e } = span(d);
+  days.forEach((d, i) => readingWindows(d).forEach(({ s, e }) => {
     const meals: ClockBreak[] = [];
     for (const [label, at, minutes] of [["Lunch", 12 * 60 + 30, 45], ["Dinner", 18 * 60, 45]] as const) {
       for (const t of [at, at + 1440]) if (s + 60 <= t && t + minutes + 60 <= e) meals.push({ day: i, at: t, label, minutes });
@@ -312,7 +352,7 @@ export function clockBreaks(days: DaySpec[]): ClockBreak[] {
       for (let j = 1; j <= n; j++) out.push({ day: i, at: Math.round(from + (gap * j) / (n + 1)), label: SHORT_BREAK.label, minutes: SHORT_BREAK.minutes });
     }
     out.push(...meals);
-  });
+  }));
   return out.sort((a, b) => a.day - b.day || a.at - b.at);
 }
 
@@ -326,7 +366,9 @@ export function readingPlan(m: Marathon, daySpecs: DaySpec[]) {
   const n = daySpecs.length;
   const C = m.chunks.length;
   const breaks = clockBreaks(daySpecs);
-  const spans = daySpecs.map(span);
+  // The reading runs in each day's reading times (the whole day unless the organizer set some).
+  const wins = daySpecs.map(readingWindows);
+  const spans = wins.map(readSpan);
   const prefix = [0];
   for (const c of m.chunks) prefix.push(prefix[prefix.length - 1] + c.words);
   const wordsIn = (a: number, b: number) => prefix[b] - prefix[a];
@@ -339,10 +381,20 @@ export function readingPlan(m: Marathon, daySpecs: DaySpec[]) {
     let t = s;
     for (let k = a; k < b; k++) {
       const dur = m.chunks[k].words / wpm;
+      // Outside the reading times: time together until the next one, and its breaks are behind us.
+      const at = placeIn(wins[i], t, dur);
+      if (at > t) {
+        rows.push(eventRow(daySpecs[i], wins[i].findIndex((x) => x.s === at), t, at));
+        t = at;
+        while (pending.length && pending[0].at < t) pending.shift();
+      }
       while (k > a && pending.length && pending[0].at <= t + dur / 2) {
         const x = pending.shift()!;
         const prev = rows[rows.length - 1];
-        if (prev.kind === "break") {
+        if (prev.kind === "break" && prev.event) {
+          // Straight after time together: no short break, but a meal stays.
+          if (x.label === SHORT_BREAK.label) continue;
+        } else if (prev.kind === "break") {
           // Two breaks fall between the same chunks: a short one joins the other, a meal takes over a short one.
           if (x.label === SHORT_BREAK.label) {
             if (prev.label === SHORT_BREAK.label) { prev.end += x.minutes; t += x.minutes; }
@@ -374,7 +426,7 @@ export function readingPlan(m: Marathon, daySpecs: DaySpec[]) {
     return wpm;
   };
 
-  const totalAvail = spans.reduce((acc, x) => acc + x.e - x.s, 0) - breaks.reduce((acc, x) => acc + x.minutes, 0);
+  const totalAvail = wins.reduce((acc, ws) => acc + readingLeft(ws, -Infinity), 0) - breaks.reduce((acc, x) => acc + x.minutes, 0);
   const guess = wordsIn(0, C) / Math.max(1, totalAvail);
 
   // Where the overnight stops go: every day gets at least one chunk, and the busiest day is as light as it can be.
@@ -409,13 +461,17 @@ export function readingPlan(m: Marathon, daySpecs: DaySpec[]) {
     // A few minutes left (a break that would tip it over was left out): give them to the last break.
     const slack = -d.overrun;
     const lb = d.rows.findLastIndex((x) => x.kind === "break");
-    if (slack > 0.5 && slack <= 15 && lb >= 0) {
+    // Never time together: it starts and ends at the organizer's times.
+    if (slack > 0.5 && slack <= 15 && lb >= 0 && !(d.rows[lb].kind === "break" && d.rows[lb].event)) {
       d.rows[lb].end += slack;
       for (const x of d.rows.slice(lb + 1)) { x.start += slack; x.end += slack; }
       d.finishAt += slack;
       d.overrun = 0;
     }
-    return d;
+    // The day's whole hours, with the time together before and after the reading.
+    const ev = span(daySpecs[i]);
+    const custom = wins[i].length > 1 || wins[i][0].s !== ev.s || wins[i][0].e !== ev.e;
+    return { ...d, start: ev.s, end: ev.e, reading: custom ? wins[i] : undefined, rows: frame(daySpecs[i], wins[i], d.rows, d.finishAt) };
   });
   const cuts = bounds.slice(1, -1);
   return { days, cuts, night: cuts[0] ?? C, wpm: Math.max(...days.map((d) => d.wpm)) };

@@ -3,7 +3,9 @@
 import { useMemo, useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import { createMarathonEvent, saveMarathonEvent, type EventFormState } from "@/app/marathon-actions";
-import { MARATHONS, readingPlan } from "@/lib/marathons";
+import { type DaySpec, MARATHONS, readingPlan } from "@/lib/marathons";
+import { DayHoursFields } from "@/components/DayHoursFields";
+import { hasReadingTimes } from "@/lib/reading-times";
 import { PaceWarning } from "@/components/ReadingSchedule";
 import { MIN_PAGES, OWN_BOOK_ID, bookMarathon } from "@/lib/book-marathon";
 import { BookChoice, type Choice } from "./BookChoice";
@@ -95,15 +97,11 @@ export function EventForm({
   const e = (f: string) => (err?.field === f ? err.message : undefined);
   const days = !m || !preset ? [] : d && d.presetId === preset.id && d.marathonId === m.id && d.book?.title === (m.id === OWN_BOOK_ID ? m.title : undefined) ? d.days : preset.days;
 
-  // The times as typed, so the pace below follows them. Keyed by book and format, which reset the fields.
+  // The hours and reading times as typed, so the pace below follows them. Keyed by book and format, which reset them.
   const gridKey = m && preset ? `${m.id}-${m.words}-${preset.id}` : "";
-  const [typed, setTyped] = useState<Record<string, string>>({});
-  const setTime = (i: number, k: "start" | "end", v: string) => setTyped((t) => ({ ...t, [`${gridKey}:${i}:${k}`]: v }));
-  const liveDays = days.map((day, i) => ({
-    ...day,
-    start: typed[`${gridKey}:${i}:start`] || day.start,
-    end: typed[`${gridKey}:${i}:end`] || day.end,
-  }));
+  const [typed, setTyped] = useState<Record<string, DaySpec[]>>({});
+  const liveDays: DaySpec[] = typed[gridKey] ?? days;
+  const setDay = (i: number, day: DaySpec) => setTyped((t) => ({ ...t, [gridKey]: liveDays.map((x, j) => (j === i ? day : x)) }));
   // Only an overnight, two-day format can add a second night.
   const secondNight = overnight && days.length > 1 && secondNightTicked;
   const pace = m && preset && liveDays.length ? readingPlan(m, liveDays).wpm : null;
@@ -156,28 +154,26 @@ export function EventForm({
             ))}
           </select>
         </Field>
-        <div className="grid gap-4 @xl:grid-cols-2" key={`${m.id}-${m.words}-${preset.id}`}>
+        <div className="grid gap-4 @xl:grid-cols-2" key={gridKey}>
           {liveDays.map((day, i) => (
-            <fieldset key={i} className="inset">
-              <legend className="px-1 text-sm font-semibold">{days.length > 1 ? `Day ${i + 1}` : "The day"}</legend>
-              <input type="hidden" name={`day${i}label`} defaultValue={day.label} />
-              <div className="grid grid-cols-2 gap-2">
-                <div>
-                  <label className="label" htmlFor={`d${i}s`}>Start</label>
-                  <input id={`d${i}s`} name={`day${i}start`} type="time" className="field" defaultValue={day.start} onChange={(x) => setTime(i, "start", x.target.value)} />
-                </div>
-                <div>
-                  <label className="label" htmlFor={`d${i}e`}>End</label>
-                  <input id={`d${i}e`} name={`day${i}end`} type="time" className="field" defaultValue={day.end === "24:00" ? "00:00" : day.end} onChange={(x) => setTime(i, "end", x.target.value)} />
-                </div>
-              </div>
-            </fieldset>
+            <DayHoursFields
+              key={i}
+              id={`f-day${i}`}
+              legend={days.length > 1 ? `Day ${i + 1}` : "The day"}
+              day={day}
+              onChange={(x) => setDay(i, x)}
+              name={`day${i}`}
+              error={e(`day${i}`)}
+            >
+              <input type="hidden" name={`day${i}label`} value={day.label} />
+            </DayHoursFields>
           ))}
         </div>
         {pace !== null && (
           <>
             <p className="text-sm text-fg-muted">
-              Every chunk is read at about {Math.round(pace)} words a minute, with lunch, dinner and short breaks at their usual times.
+              Every chunk is read at about {Math.round(pace)} words a minute, with lunch, dinner and short breaks at their usual times
+              {liveDays.some(hasReadingTimes) ? " inside the reading times" : ""}.
             </p>
             <PaceWarning wpm={pace} />
           </>

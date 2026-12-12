@@ -1,10 +1,12 @@
 import { type DayResult, HARD, HARD_LABEL, HARD_NOTE, fmtDuration, fmtRange, fmtTime, paceWarning } from "@/lib/marathons";
 import type { TimeFormat } from "@/lib/marathon-event-types";
+import { OTHER_TIME_LABEL } from "@/lib/reading-times";
 
 /**
  * The reading schedule, one card per day: each chunk with its done-by time, and each break with its own
  * start and end ("6:50–7:35 PM") so a break never looks like it happens at the same time as the chunk above.
- * Used by the wall chart (Planner) and, read-only, on the invite families see.
+ * Used by the wall chart (Planner) and, read-only, on the invite families see. With reading times set inside the
+ * day's hours, the time outside them shows as its own row ("Dinner and games · no reading").
  */
 export function ReadingSchedule({ days, tf, headingLevel = "p" }: { days: DayResult[]; tf: TimeFormat; headingLevel?: "p" | "h3" }) {
   const Head = headingLevel;
@@ -16,6 +18,11 @@ export function ReadingSchedule({ days, tf, headingLevel = "p" }: { days: DayRes
         <div key={i} className="card overflow-hidden print:mb-6 print:break-inside-avoid print:border-fg">
           <Head className="band px-4 py-2 font-sans text-base font-semibold print:text-subheading">
             {d.label} · {fmtTime(d.start, tf)} to {fmtTime(d.end, tf)}
+            {d.reading && (
+              <span className="block text-sm font-normal">
+                Reading {d.reading.map((w) => fmtRange(w.s, w.e, tf)).join(" and ")}
+              </span>
+            )}
           </Head>
           <table className="w-full text-left">
             <thead>
@@ -34,6 +41,16 @@ export function ReadingSchedule({ days, tf, headingLevel = "p" }: { days: DayRes
                     <td className="py-2 pr-4 print:text-subheading">
                       <span>{r.chunk.label}</span>
                       {r.chunk.difficulty >= HARD && <HardBadge />}
+                    </td>
+                  </tr>
+                ) : r.event ? (
+                  <tr key={j} className="bg-page/70">
+                    <td className="px-4 py-2 align-top text-sm whitespace-nowrap tabular-nums text-fg-muted">
+                      {fmtRange(r.start, r.end, tf)}
+                    </td>
+                    <td className="py-2 pr-4 text-sm">
+                      <span className="font-semibold">{r.label || OTHER_TIME_LABEL}</span>
+                      <span className="text-fg-muted"> · no reading</span>
                     </td>
                   </tr>
                 ) : (
