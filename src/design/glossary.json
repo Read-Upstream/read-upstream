@@ -25,8 +25,9 @@
         "chapter",
         "group"
       ],
-      "means": "A club on Read Upstream. (A book's chapters are still chapters.)",
-      "ruling": "Jordan, 8 Dec"
+      "means": "A club on Read Upstream. It belongs to its organizer, who names it, runs it and decides how it works; Read Upstream is a free tool that helps them do it, never a parent organization. So no \"chapter\", and nothing that frames a club as a franchise, branch or member of a central body. (A book's chapters are still chapters.)",
+      "ruling": "Jordan, 8 Dec; reasons 12 Dec",
+      "lint": "\\b(?:(?:your|our|their|local|new|nearest|sister|founding|start(?:ing)?\\s+a|run(?:ning)?\\s+a|join(?:ing)?\\s+a|lead(?:ing)?\\s+a|host(?:ing)?\\s+a)\\s+chapters?|chapters?\\s+(?:page|organizer|leader|host|founder|member|network|director)s?|Read\\s+Upstream\\s+chapters?|chapters?\\s+of\\s+Read\\s+Upstream)\\b"
     },
     {
       "use": "Organizer Dashboard",
