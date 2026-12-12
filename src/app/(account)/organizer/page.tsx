@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { organizerViewFor } from "@/lib/db";
+import { organizerViewsFor, type OrganizerView } from "@/lib/db";
 import { dashboardFor } from "@/lib/dashboard";
 import { monthLabel } from "@/lib/history";
 import { IconEdit } from "@/components/Icons";
@@ -21,9 +21,11 @@ export default async function OrganizerTab() {
   const { clubs } = await requireAccount("/organizer");
   const mine = clubs.filter((c) => c.role === "organizer");
   if (!mine.length) redirect("/me/clubs");
+  // Every club you run in one load, then each dashboard's own lookups side by side.
+  const views = await organizerViewsFor(mine.map((c) => c.slug)).catch(() => new Map<string, OrganizerView>());
   const boards = await Promise.all(
     mine.map(async (club) => {
-      const view = await organizerViewFor(club.slug).catch(() => null);
+      const view = views.get(club.slug) ?? null;
       return { club, view, d: view ? await dashboardFor(view) : null };
     }),
   );

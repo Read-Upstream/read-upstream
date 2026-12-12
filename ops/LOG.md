@@ -2,6 +2,7 @@
 
 Newest first. One line per change that visitors can see, plus setup milestones.
 
+- 2026-12-12: My Account loads faster. My Book Clubs, Events, My Reviews and Organizer load every club you're in together (three database rounds however many clubs) instead of a string of queries per club, and Settings no longer waits on a connected app's sync before showing (it runs after the page is sent).
 - 2026-12-12: Books lists its books by genre: a shelf of the six most-listed books in each of the 12 genres, each with a See all that turns that genre's filter on. The "With a club guide" and "On the most lists" sections and the Club guide filter are gone, since every book now has a club guide.
 - 2026-12-12: Book covers load from Read Upstream's own cache (/cover) instead of straight from Open Library, which took up to 7 seconds for the homepage's covers even from a fast server. Each cover is fetched from Open Library once and then served from Vercel for a year. A new page-budget check times every main page and every cover on Books and the homepage after each deploy and every 30 minutes, and fails when anything takes over 3 seconds (Jordan: every page under 3 seconds).
 - 2026-12-12: The site's server now runs in Cleveland (Vercel cle1), next to the Supabase database in Ohio (us-east-2), instead of Washington DC, so every page that reads the database waits less for each lookup.
