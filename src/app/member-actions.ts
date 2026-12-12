@@ -172,12 +172,10 @@ export async function proposeBook(
   if (!c || !(await roleIn(c.id, me.id))) return { ok: false, error: "Only members can propose books." };
   const title = clean(input.title, 200);
   if (!title) return { ok: false, error: "Choose a book." };
+  // Each member has at most the organizer's "Open proposals per member" on the list at a time (Jordan, 12 Dec):
+  // to propose another, they withdraw one of theirs first. A cap lowered later holds too: no new ones until under it.
   const cap = c.proposal_cap === undefined ? 5 : c.proposal_cap;
-  if (cap != null && (await countOpenProposalsBy(c.id, me.id)) >= cap)
-    return {
-      ok: false,
-      error: cap === 1 ? "You have a book proposed already. Withdraw it to add another." : `You have ${cap} books proposed already. Withdraw one to add another.`,
-    };
+  if (cap != null && (await countOpenProposalsBy(c.id, me.id)) >= cap) return { ok: false, error: atCapMessage(cap) };
   let author = clean(input.author, 120) || null;
   let cover_url: string | null = null;
   const known = byTitle.get(title.toLowerCase());
@@ -189,8 +187,20 @@ export async function proposeBook(
     author = author ?? found.author;
     cover_url = found.cover_url;
   }
-  await addProposal({ chapter_id: c.id, person_id: me.id, title, author, cover_url, note: clean(input.note, 280) || null });
+  const id = await addProposal({ chapter_id: c.id, person_id: me.id, title, author, cover_url, note: clean(input.note, 280) || null });
+  // Two proposals sent at once (two tabs, a double tap) could both pass the check above; count again and take this
+  // one back if it went over, so the cap holds strictly.
+  if (cap != null && (await countOpenProposalsBy(c.id, me.id)) > cap) {
+    await setProposalStatus(id, "removed");
+    return { ok: false, error: atCapMessage(cap) };
+  }
   return { ok: true };
+}
+
+function atCapMessage(cap: number) {
+  return cap === 1
+    ? "You already have a book proposed, the most this club allows. Withdraw it on the club page to propose a different one."
+    : `You already have ${cap} books proposed, the most this club allows. Withdraw one of yours on the club page to propose another.`;
 }
 
 /** The clubs the signed-in reader belongs to, for the "Propose this" button on book pages. Empty when signed out. */

@@ -219,6 +219,15 @@ export function MemberArea({
   const [pickError, setPickError] = useState("");
   // One book in the row per title, even when two members proposed it. Clubs that vote: most votes first.
   const groups = groupProposals(voting ? [...proposals].sort((a, b) => b.voter_ids.length - a.voter_ids.length) : proposals);
+  // The organizer's "Open proposals per member" (Jordan, 12 Dec): at the cap, a member withdraws one before adding another.
+  const myCount = proposals.filter((p) => p.by_id === myId).length;
+  const atCap = cap != null && myCount >= cap;
+  const capNote =
+    cap == null
+      ? ""
+      : cap === 1
+        ? "You have a book proposed, the most this club allows. Withdraw it to propose a different one."
+        : `You have ${myCount} books proposed, the most this club allows. Withdraw one of yours to propose another.`;
 
   function submit() {
     if (!book) return setError("Choose a book first.");
@@ -275,7 +284,7 @@ export function MemberArea({
               : isOrganizer
                 ? "Make one the next book from Edit club."
                 : "The organizer picks the next book."}
-          {cap != null ? ` You can have up to ${cap} proposed at a time.` : ""}
+          {cap != null ? ` Each member can have up to ${cap} proposed at a time; you have ${myCount}.` : ""}
         </p>
         <div className="mt-4">
           {groups.length ? (
@@ -358,7 +367,8 @@ export function MemberArea({
         ) : (
           <>
             {error && <p role="alert" className="mt-3 font-semibold">{error}</p>}
-            <button type="button" onClick={() => setAdding(true)} className="btn-primary mt-4">Propose a book</button>
+            {atCap && <p className="mt-3 text-sm font-semibold">{capNote}</p>}
+            <button type="button" onClick={() => setAdding(true)} disabled={atCap} className="btn-primary mt-4">Propose a book</button>
           </>
         )}
       </section>
@@ -367,8 +377,10 @@ export function MemberArea({
         <section aria-labelledby="switch-up">
           <h3 id="switch-up" className="text-subheading">Switch-up picks</h3>
           <p className="mt-1 text-sm text-fg-muted">
-            {picks.length} books for the kinds your club has read least of lately. New ones after each meeting.
+            {picks.length} books for the kinds your club has read least of lately
+            {picks.some((p) => p.proposedBy) ? ", starting with ones members have proposed before" : ""}. New ones after each meeting.
           </p>
+          {atCap && <p className="mt-2 text-sm font-semibold">{capNote}</p>}
           <div className="mt-4">
             <BookCarousel
               label="Switch-up picks"
@@ -379,12 +391,12 @@ export function MemberArea({
                   a: p.author,
                   src: p.cover,
                   href: p.href ?? undefined,
-                  note: p.genre,
+                  note: p.proposedBy ? `${p.genre} · proposed before` : p.genre,
                   noteTitle: p.reason,
                   extra: (
                     <button
                       type="button"
-                      disabled={pending || already}
+                      disabled={pending || already || atCap}
                       onClick={() =>
                         start(async () => {
                           const r = await proposeBook(slug, { title: p.title, author: p.author, note: "From the switch-up picks" });
