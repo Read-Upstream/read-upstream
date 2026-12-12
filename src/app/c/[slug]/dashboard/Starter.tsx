@@ -32,7 +32,9 @@ export function Starter({
   return (
     <>
       <div className="mt-6 grid gap-4">
-        {/* Folds shut, like Show more elsewhere (Jordan, 11 Dec): the progress stays visible on the folded card. */}
+        {/* Folds shut, like Show more elsewhere (Jordan, 11 Dec): the progress stays visible on the folded card.
+            Gone once every step is done (Jordan, 12 Dec): a finished checklist is clutter. */}
+        {done < s.steps.length && (
         <details className="disclosure" aria-labelledby={`steps${idp}`}>
           <summary>
             <span className="min-w-0 flex-1">
@@ -71,6 +73,7 @@ export function Starter({
             ))}
           </ul>
         </details>
+        )}
 
         <section aria-labelledby={`whos-in${idp}`} className="card p-5">
           <h2 id={`whos-in${idp}`} className="text-heading">Who&rsquo;s in</h2>

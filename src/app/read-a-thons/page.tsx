@@ -69,10 +69,10 @@ export default async function MarathonsPage() {
   return (
     <div className="page py-10">
       <PageTitle
-        title="Read a whole book aloud, together"
+        title="Read a whole book aloud with a group of kids"
         titleClassName="max-w-reading"
         lead={<>
-          One book, cover to cover, in a day or a weekend. One voice at a time, and everyone reads. The{" "}
+          One book, cover to cover, in a day or a weekend. One voice at a time. The{" "}
           <Link href="/lists" className="link">book lists</Link> help you choose; a read-a-thon is how you read one together.
         </>}
       />
