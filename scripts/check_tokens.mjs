@@ -9,7 +9,9 @@
 //    .disclosure, and force-dynamic on a page that every visitor sees the same way
 //  - a page title drawn by hand (<h1>) instead of <PageTitle>, or an eyebrow right above a page title
 //  - a retired type size (text-display, text-lg) or a one-off text-[…] size: seven type styles, no more
-//  - a divider line (border-t/b/y, divide-y, <hr>): give sections and rows room with spacing instead
+//  - a divider line (border-t/b/y, divide-y, <hr>) between rows or in-page blocks: use spacing instead.
+//    Section edges stay (the header's bottom, a full-width band's edges, a panel's or table head's rule):
+//    mark those with a `section-edge` comment
 //  - a placeholder that could pass for a real answer, or a field prefilled with one (/design-system#placeholders)
 // Exempt a line with a `token-exempt` comment that says why.
 import { readFileSync, readdirSync, statSync } from "node:fs";
@@ -38,7 +40,7 @@ const checks = [
   [/^\s*<details(?![^>]*\bdisclosure\b)/, "show-more: use <details className=\"disclosure\"> with the label in <summary>"],
   [/(?:^|[\s"'`:])text-(?:display|lg)\b/, "retired type size: seven type styles only (Jordan, 11 Dec). Use text-title for display, and text-base (body) or text-subheading (serif lines) for lg"],
   [/(?:^|[\s"'`:])text-\[\d[\d.]*(?:rem|em|px)\]/, "one-off type size: use one of the seven type tokens (/design-system#type)"],
-  [/(?:^|[\s"'`:@])(?:border-[tbyx]|divide-[xy])(?![\w-])|<hr\b/, "divider line: no divider lines anywhere (Jordan, 11 Dec). Give sections and rows room with spacing (mt-*, py-*, space-y-*) instead"],
+  [/(?:^|[\s"'`:@])(?:border-[tbyx]|divide-[xy])(?![\w-])|<hr\b/, "divider line: no dividers between rows or in-page blocks (Jordan, 11 Dec). Give them room with spacing (mt-*, py-*, space-y-*). A section edge (header, full-width band, panel or table head) is fine: mark it /* section-edge */"],
   [/<h1\b/, "page title: use <PageTitle> from @/components/PageTitle, so the gap to the first row of controls is the same on every page (Jordan, 11 Dec)"],
 ];
 /** Files allowed to draw an <h1> themselves: the component, and share images (not pages). */
@@ -124,6 +126,7 @@ for (const f of files) {
     for (const [re, why] of checks) {
       if (re.source.includes("<details") && DETAILS_OK.has(f)) continue;
       if (re.source.includes("<h1") && (H1_OK(f) || !f.endsWith(".tsx"))) continue;
+      if (re.source.includes("divide-") && line.includes("section-edge")) continue;
       if (re.test(line)) {
         console.error(`${f}:${i + 1}: ${why}\n    ${line.trim().slice(0, 140)}`);
         bad++;

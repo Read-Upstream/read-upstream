@@ -148,6 +148,16 @@ export const clubCatalog = cache(async (): Promise<{ listed: Set<number>; added:
   return { listed, added, pending };
 });
 
+/** The page for a book a meeting read: its catalog page, else the club book page, else none (a title with no page yet). */
+export async function bookPageForTitle(title: string | null | undefined): Promise<string | null> {
+  if (!title) return null;
+  const hit = bookByTitle(tidy(title));
+  if (hit) return `/books/${hit.slug}`;
+  const k = titleKey(tidy(title));
+  const club = (await clubCatalog().catch(() => null))?.added.find((b) => b.key === k);
+  return club ? `/books/${club.slug}` : null;
+}
+
 export async function clubBookBySlug(slug: string) {
   return (await clubCatalog()).added.find((b) => b.slug === slug) ?? null;
 }

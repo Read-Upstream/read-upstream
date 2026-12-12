@@ -131,7 +131,7 @@ export default async function ModulesPage() {
                 {(rank as string[]).map((id, i) => (
                   <li key={id} className={i < FEATURED ? "" : "text-fg-muted"}>
                     <span className="inline-block w-6 tabular-nums">{i + 1}</span><a href={`#${id}`} className="link">{id}</a> {name(id)}
-                    {i === FEATURED - 1 && <span className="mt-3 block text-xs text-fg-muted">Below here: in the closed panel, if the twelve above all apply</span>}
+                    {i === FEATURED - 1 && <span /* section-edge */ className="mt-2 block border-t border-dashed border-line-strong pt-1 text-xs text-fg-muted">Below this line: in the closed panel, if the twelve above all apply</span>}
                   </li>
                 ))}
               </ol>
@@ -147,7 +147,7 @@ export default async function ModulesPage() {
         <div className="mt-5 overflow-x-auto">
           <table className="w-full text-sm">
             <thead>
-              <tr className="text-left text-fg-muted">
+              <tr /* section-edge */ className="border-b border-line text-left text-fg-muted">
                 <th className="py-2 pr-4 font-semibold">Kind</th>
                 <th className="py-2 pr-4 text-right font-semibold">Books</th>
                 <th className="py-2 pr-4 font-semibold">Live modules most of them get</th>

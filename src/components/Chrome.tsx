@@ -6,7 +6,7 @@ import { SITE } from "@/lib/site";
 
 export function Header() {
   return (
-    <header className="relative print:hidden">
+    <header /* section-edge */ className="relative border-b border-line print:hidden">
       <div className="page flex items-center justify-between gap-x-2 gap-y-1 py-3 sm:flex-wrap sm:gap-4">
         <Link href="/" className="flex items-center gap-1.5 no-underline sm:gap-2" aria-label="Read Upstream, home">
           <Mark size={36} className="size-8 sm:size-9" />

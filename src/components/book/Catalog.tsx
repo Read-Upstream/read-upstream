@@ -214,7 +214,7 @@ export function FilterBar({ picked, counts, toggles, pick, clearFilter, filterin
                 id={panelId}
                 className="absolute left-0 right-0 z-30 mt-2 max-h-[60vh] overflow-y-auto rounded-lg border-[1.5px] border-fg bg-surface shadow-lg sm:right-auto sm:w-80"
               >
-                <div className="sticky top-0 flex items-center justify-between gap-3 bg-surface px-4 py-2">
+                <div /* section-edge */ className="sticky top-0 flex items-center justify-between gap-3 border-b border-line bg-surface px-4 py-2">
                   <span className="eyebrow">{f.title}</span>
                   {sel.size > 0 && (
                     <button type="button" className="link min-h-9 text-sm" onClick={() => clearFilter(f.id)}>Any</button>
@@ -235,7 +235,7 @@ export function FilterBar({ picked, counts, toggles, pick, clearFilter, filterin
                     );
                   })}
                 </ul>
-                {f.note && <p className="px-4 py-3 text-sm text-fg-muted">{f.note}</p>}
+                {f.note && <p /* section-edge */ className="border-t border-line px-4 py-3 text-sm text-fg-muted">{f.note}</p>}
               </div>
             )}
           </div>

@@ -130,10 +130,10 @@ const REFLECT: Callout[] = [
 ];
 
 const WHY_CLUB: [typeof IconMonthly, string][] = [
-  [IconMonthly, "One routine time"],
   [IconFriends, "Friends who hold you to it"],
   [IconGrowth, "Become a more interesting person"],
   [IconExample, "Positive influence on your kids"],
+  [IconMonthly, "It’s easy · one routine time"],
 ];
 
 function Tool({
@@ -152,16 +152,15 @@ function Tool({
 }) {
   return (
     <li className="py-10">
-      <div className="flex items-start gap-4">
-        <div className="relative shrink-0">
-          {icon}
-          <span
-            className="serif absolute -right-2 -top-2 flex size-6 items-center justify-center rounded-full bg-accent text-sm text-fg"
-            aria-hidden="true"
-          >
-            {n}
-          </span>
-        </div>
+      {/* The step number gets a row of its own, as big as the icon, so each step clearly starts here. */}
+      <span
+        className="serif flex size-14 items-center justify-center rounded-full bg-accent text-title leading-none text-fg"
+        aria-hidden="true"
+      >
+        {n}
+      </span>
+      <div className="mt-5 flex items-start gap-4">
+        <div className="shrink-0">{icon}</div>
         <div className="min-w-0 flex-1 lg:flex lg:items-start lg:justify-between lg:gap-8">
           <h3 className="text-headline">{title}</h3>
           {aside && <div className="mt-3 lg:mt-2 lg:max-w-72 lg:shrink-0">{aside}</div>}
@@ -406,7 +405,7 @@ export default async function Home() {
         </div>
       </section>
 
-      {stats.first && <section className="bg-surface/70" aria-label="Read Upstream clubs so far">
+      {stats.first && <section /* section-edge */ className="border-y border-line bg-surface/70" aria-label="Read Upstream clubs so far">
         <div className="page grid gap-6 py-8 sm:grid-cols-3">
           <div>
             <p className="serif text-headline leading-none">
@@ -730,9 +729,9 @@ export default async function Home() {
 
       {/* The last band is white (surface), alternating with the cream tools above and the ink footer below (Jordan, 11 Dec).
           -mb-12 cancels the footer's top margin here, so the band meets the footer with no gap. */}
-      <section className="relative mt-6 -mb-12 overflow-hidden bg-surface py-16" aria-labelledby="marathons-h">
+      <section /* section-edge */ className="relative mt-6 -mb-12 overflow-hidden border-t border-line bg-surface py-16" aria-labelledby="marathons-h">
         <div className="page relative z-10">
-          <p className="eyebrow">Also free</p>
+          <p className="eyebrow">Read-a-thons with kids · Also free</p>
           <h2 id="marathons-h" className="mt-2 max-w-2xl text-title">Read a whole book aloud, together</h2>
           <p className="mt-4 max-w-xl text-base">
             A group reads one book aloud cover to cover in a day or a weekend. We handle the schedule and

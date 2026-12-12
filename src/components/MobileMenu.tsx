@@ -58,7 +58,7 @@ export function MobileMenu() {
         </svg>
       </button>
       {open && (
-        <div id={id} className="absolute inset-x-0 top-full z-40 bg-page shadow-md">
+        <div id={id} /* section-edge */ className="absolute inset-x-0 top-full z-40 border-b border-line bg-page shadow-md">
           <nav aria-label="Menu" className="page py-3 text-base font-semibold" onClick={(e) => (e.target as HTMLElement).closest("a") && close()}>
             <ul>
               {SECTIONS.map((sec, i) => (

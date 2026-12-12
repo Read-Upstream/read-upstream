@@ -34,7 +34,7 @@ export default async function VocabularySheet({ params }: PageProps<"/books/[slu
       </PageTitle>
       <table className="w-full border-collapse text-left">
         <thead>
-          <tr>
+          <tr /* section-edge */ className="border-b-2 border-line-strong">
             <th className="w-40 py-2 pr-3 font-semibold">Word</th>
             <th className="w-20 py-2 pr-3 text-right font-semibold">Times</th>
             <th className="py-2 font-semibold">What it means</th>
