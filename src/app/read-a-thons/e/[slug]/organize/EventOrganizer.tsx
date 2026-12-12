@@ -11,7 +11,7 @@ import { deleteMarathonEvent, deleteReply, getOrganizerEvent, setFinalDate } fro
 import { EventForm, VISIBILITY } from "@/app/read-a-thons/invite/EventForm";
 import { Fact, SavedFacts } from "@/components/Saved";
 import type { OrganizerEvent } from "@/lib/marathon-events";
-import { HELPS, chaperonesStillNeeded, dateLabel, eventTitle, type Response } from "@/lib/marathon-event-types";
+import { HELPS, chaperonesStillNeeded, dateLabel, eventSpan, eventTitle, type Response } from "@/lib/marathon-event-types";
 import { QR_COLORS } from "@/design/brand";
 import { PageTitle } from "@/components/PageTitle";
 
@@ -61,8 +61,8 @@ export function EventOrganizer({
     !ev.finalDate
       ? `Please choose the date that works best for your family here`
       : d.monthOnly
-        ? `It's planned for ${dateLabel(ev.finalDate, d.days.length, true)}, and the exact day isn't set yet. Say you're coming here, and we'll confirm the day`
-        : `It's on ${dateLabel(ev.finalDate, d.days.length)}. Reply here`
+        ? `It's planned for ${dateLabel(ev.finalDate, eventSpan(d), true)}, and the exact day isn't set yet. Say you're coming here, and we'll confirm the day`
+        : `It's on ${dateLabel(ev.finalDate, eventSpan(d))}. Reply here`
   }: ${inviteUrl}`;
 
   useEffect(() => {
@@ -205,7 +205,7 @@ export function EventOrganizer({
             const isFinal = ev.finalDate === t.date;
             return (
               <li key={t.date} className={`card p-4 ${isFinal ? "border-fg ring-2 ring-fg" : ""}`}>
-                <p className="serif text-subheading leading-tight">{dateLabel(t.date, d.days.length)}</p>
+                <p className="serif text-subheading leading-tight">{dateLabel(t.date, eventSpan(d))}</p>
                 <p className="mt-2">
                   <strong>{t.yes}</strong> yes · {t.maybe} maybe · {t.no} no
                 </p>
@@ -238,7 +238,7 @@ export function EventOrganizer({
           {ev.finalDate ? "Coming on the date" : "In total"}: <strong>{kidsCount} kids</strong> and <strong>{adultsCount} adults</strong>.
         </p>
         <div className="mt-4 grid gap-3 @xl:grid-cols-2">
-          {HELPS.map(([id, label]) => {
+          {HELPS.filter(([id]) => id !== "secondNight" || d.secondNight).map(([id, label]) => {
             const names = coming.filter((r) => r.helps.includes(id)).map((r) => r.name);
             return (
               <div key={id} className="inset">
@@ -272,8 +272,9 @@ export function EventOrganizer({
               <p className="text-sm">
                 {d.dates.map((x) => `${dateLabel(x, 1).split(",").slice(0, 2).join(",")}: ${r.dates[x] ?? "no answer"}`).join(" · ")}
               </p>
-              {r.helps.length > 0 && (
-                <p className="text-sm">Can help: {r.helps.map((h) => HELPS.find(([id]) => id === h)?.[1]).join(", ")}</p>
+              {r.helps.includes("secondNight") && <p className="text-sm">Staying the second night.</p>}
+              {r.helps.some((h) => h !== "secondNight") && (
+                <p className="text-sm">Can help: {r.helps.filter((h) => h !== "secondNight").map((h) => HELPS.find(([id]) => id === h)?.[1]).join(", ")}</p>
               )}
               {r.foodNeeds && <p className="text-sm">Food: {r.foodNeeds}</p>}
               {r.note && <p className="mt-1 text-sm italic">&ldquo;{r.note}&rdquo;</p>}

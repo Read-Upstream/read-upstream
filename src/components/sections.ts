@@ -19,13 +19,13 @@ export const BOOKS_TABS: SubTab[] = [
   { href: "/read-a-thons", label: "Read-a-thons" },
 ];
 
-/** My Account's tabs. Club pages sit under My Book Clubs, and read-a-thon invites under Events, for people signed in. */
+/** My Account's tabs. Club pages sit under My Book Clubs, and read-a-thon invites under My Events, for people signed in. */
 export function accountTabs(organizer: boolean): SubTab[] {
   return [
     ...(organizer ? [{ href: "/organizer", label: "Organizer" }] : []),
     { href: "/me/clubs", label: "My Book Clubs", also: ["/c"] },
     { href: "/me/reviews", label: "My Reviews" },
-    { href: "/me/events", label: "Events", also: ["/read-a-thons/e"] },
+    { href: "/me/events", label: "My Events", also: ["/read-a-thons/e"] },
     { href: "/me/settings", label: "Settings" },
   ];
 }

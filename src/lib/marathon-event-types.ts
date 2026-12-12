@@ -24,6 +24,13 @@ export type EventDetails = {
   town: string;
   overnight: boolean;
   sleeping: string; // what's provided, what to bring, how rooms are split
+  /**
+   * An optional second night after the last reading day (Jordan, 12 Dec: stay over Saturday too, then church together
+   * Sunday morning). Overnight read-a-thons only. Families and chaperones each say on their form whether they're staying.
+   */
+  secondNight?: boolean;
+  /** What happens the morning after the second night, in the organizer's words: "Church together at 9:00 AM". */
+  morningAfter?: string;
   chaperones: string[];
   /** How many chaperones the organizer wants in all, counting the ones listed above. Unset: no "still needed" line. */
   chaperonesNeeded?: number;
@@ -76,10 +83,16 @@ export const HELPS = [
   ["food", "Bring food"],
   ["drive", "Drive"],
   ["setup", "Set up or clean up"],
+  ["secondNight", "Staying the second night"],
 ] as const;
 export type Help = (typeof HELPS)[number][0];
 /** The help an organizer can choose to ask families for on the reply form. */
-export const ASKABLE_HELPS = HELPS.filter(([id]) => id !== "chaperone" && id !== "overnight");
+export const ASKABLE_HELPS = HELPS.filter(([id]) => id !== "chaperone" && id !== "overnight" && id !== "secondNight");
+
+/** How many calendar days an invite spans: the reading days, plus the morning after an optional second night. */
+export function eventSpan(d: Pick<EventDetails, "days" | "secondNight">) {
+  return Math.max(1, d.days?.length ?? 1) + (d.secondNight ? 1 : 0);
+}
 
 export type Response = {
   id: string;

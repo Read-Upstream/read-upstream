@@ -78,6 +78,7 @@ export function EventForm({
   const [presetId, setPresetId] = useState(d?.presetId ?? "");
   const preset = m ? (m.presets.find((p) => p.id === presetId) ?? m.presets[0]) : undefined;
   const [overnight, setOvernight] = useState(d ? d.overnight : false);
+  const [secondNightTicked, setSecondNight] = useState(Boolean(d?.secondNight));
   const [audience, setAudience] = useState<Audience | null>(d?.audienceKind ?? null);
   const [visibility, setVisibility] = useState<Visibility>(filled?.visibility ?? "private");
   // An invite with one date that's already set was set outright; anything else is still (or was) a choice of dates.
@@ -100,6 +101,8 @@ export function EventForm({
     start: typed[`${gridKey}:${i}:start`] || day.start,
     end: typed[`${gridKey}:${i}:end`] || day.end,
   }));
+  // Only an overnight, two-day format can add a second night.
+  const secondNight = overnight && days.length > 1 && secondNightTicked;
   const pace = m && preset && liveDays.length ? readingPlan(m, liveDays).wpm : null;
 
   function chooseBook(c: Choice | null) {
@@ -221,7 +224,7 @@ export function EventForm({
             <OptionCards name="dateMode" options={DATE_MODES} value={dateMode} onChange={setDateMode} cols={2} />
           </div>
           {dateMode === "set" && (
-            <Field id="f-date" label={days.length > 1 ? "First day" : "Date"} hint={days.length > 1 ? `It runs ${days.length} days from here, at the times above.` : "At the times above."}>
+            <Field id="f-date" label={days.length > 1 ? "First day" : "Date"} hint={days.length > 1 || secondNight ? `It runs ${days.length + (secondNight ? 1 : 0)} days from here${secondNight ? ", counting the morning after the second night" : ", at the times above"}.` : "At the times above."}>
               <input id="f-date" type="date" name="date" className="field mt-1 @xl:w-60" value={setDate} onChange={(ev) => setSetDate(ev.target.value)} />
             </Field>
           )}
@@ -229,7 +232,7 @@ export function EventForm({
             <div className="mt-4">
               <p className="label">Date options</p>
               <p className="mb-2 text-sm text-fg-muted">
-                {days.length > 1 ? "Two or three options. Pick the first day of each; it runs into the next day." : "Two or three options."}
+                {days.length > 1 || secondNight ? "Two or three options. Pick the first day of each; it runs on from there." : "Two or three options."}
               </p>
               <div className="grid gap-2 @xl:grid-cols-3">
                 {dates.map((x, i) => (
@@ -293,6 +296,25 @@ export function EventForm({
               placeholder="e.g. Sleeping bag, pillow and toothbrush. Separate rooms for boys and girls, with adults in each."
             />
           </Field>
+        )}
+        {overnight && days.length > 1 && (
+          <div className="inset space-y-3">
+            {/* Two-night read-a-thons (Jordan, 12 Dec): the reading days stay the same; a second night after the last one is optional. */}
+            <label className="flex min-h-11 items-start gap-2 font-semibold">
+              <input type="checkbox" name="secondNight" value="yes" className="mt-1" checked={secondNightTicked} onChange={(x) => setSecondNight(x.target.checked)} />
+              <span>
+                Offer an optional second night
+                <span className="block text-sm font-normal text-fg-muted">
+                  Kids can stay over after the last reading day too, then go home the next morning. Families and chaperones each say whether they&rsquo;re staying.
+                </span>
+              </span>
+            </label>
+            {secondNight && (
+              <Field id="f-morningAfter" label="The morning after (optional)" hint="What happens before everyone heads home.">
+                <input id="f-morningAfter" name="morningAfter" className="field" maxLength={160} defaultValue={d?.morningAfter} placeholder="e.g. Church together at 9:00 AM, then parents pick up." />
+              </Field>
+            )}
+          </div>
         )}
         {/* Chaperones are required once kids sleep over (Jordan, 10 Dec); for a day event they're optional. */}
         <Field

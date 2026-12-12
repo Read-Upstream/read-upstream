@@ -7,7 +7,7 @@ import { HELPS, dateLabel, type Help } from "@/lib/marathon-event-types";
 
 
 /**
- * A family's reply. `chaperone`: the shorter sign-up to chaperone on the invite page (Jordan, 11 Dec): no kids, one
+ * A family's RSVP. `chaperone`: the shorter sign-up to chaperone on the invite page (Jordan, 11 Dec): no kids, one
  * adult, the chaperone help ticked (overnight too when kids sleep over). It is still a reply, so the organizer sees it
  * with the others, under "Chaperone".
  */
@@ -19,6 +19,7 @@ export function ReplyForm({
   host,
   chaperone,
   askHelp = [],
+  secondNight,
 }: {
   slug: string;
   dates: string[];
@@ -28,6 +29,8 @@ export function ReplyForm({
   chaperone?: "day" | "overnight";
   /** The help the organizer chose to ask for; none, no "Can you help?". */
   askHelp?: Help[];
+  /** The day an optional second night follows ("Saturday", "Day 2"); unset when there isn't one. */
+  secondNight?: string;
 }) {
   const [state, setState] = useState<ReplyState>({ status: "idle", message: "" });
   const [pending, startTransition] = useTransition();
@@ -37,7 +40,7 @@ export function ReplyForm({
   if (state.status === "ok")
     return (
       <div aria-live="polite">
-        <p className="serif text-heading">Thanks, {state.name}. {chaperone ? `${host} knows you can chaperone.` : `${host} has your reply.`}</p>
+        <p className="serif text-heading">Thanks, {state.name}. {chaperone ? `${host} knows you can chaperone.` : `${host} has your family's RSVP.`}</p>
         <p className="mt-2">Final details will come from {host} directly. Need to change something? Reply again and mention it in the note.</p>
         <p className="mt-4">
           While you&rsquo;re here: <Link href="/read-a-thons" className="link">how a read-a-thon works</Link>, or{" "}
@@ -88,7 +91,7 @@ export function ReplyForm({
 
       <div className="grid gap-4 @xl:grid-cols-2">
         <div>
-          <label htmlFor={`r-name${chaperone ? "-c" : ""}`} className="label">Your name</label>
+          <label htmlFor={`r-name${chaperone ? "-c" : ""}`} className="label">{chaperone ? "Your name (the chaperone)" : "Your name (parent or guardian)"}</label>
           <input id={`r-name${chaperone ? "-c" : ""}`} name="name" className="field" autoComplete="name" required />
           {err?.field === "name" && <p role="alert" className="mt-1 font-semibold">{err.message}</p>}
         </div>
@@ -99,10 +102,17 @@ export function ReplyForm({
         </div>
       </div>
 
+      {chaperone && secondNight && (
+        <label className="flex min-h-11 items-center gap-2">
+          <input type="checkbox" name="help" value="secondNight" />
+          I can stay the second night too (after {secondNight})
+        </label>
+      )}
+
       {!chaperone && (
         <>
       <fieldset>
-        <legend className="label">Kids coming</legend>
+        <legend className="label">Kids you&rsquo;re replying for</legend>
         <p className="mb-2 text-sm text-fg-muted">First names only.</p>
         <ul className="space-y-2">
           {Array.from({ length: kids }, (_, i) => (
@@ -123,6 +133,22 @@ export function ReplyForm({
         </div>
         {err?.field === "kids" && <p role="alert" className="mt-1 font-semibold">{err.message}</p>}
       </fieldset>
+
+      {secondNight && (
+      <fieldset>
+        <legend className="label">Staying the second night (after {secondNight})?</legend>
+        <div className="mt-1 flex flex-wrap gap-2">
+          <label className="chip">
+            <input type="radio" name="help" value="secondNight" className="sr-only" />
+            Yes, they&rsquo;re staying
+          </label>
+          <label className="chip">
+            <input type="radio" name="help" value="" className="sr-only" />
+            No, home after the reading
+          </label>
+        </div>
+      </fieldset>
+      )}
 
       {askHelp.length > 0 && (
       <fieldset>
@@ -158,7 +184,7 @@ export function ReplyForm({
       {err && !err.field && <p role="alert" className="font-semibold">{err.message}</p>}
 
       <button className="btn-primary w-full @xl:w-auto" disabled={pending}>
-        {pending ? "Sending…" : chaperone ? "Sign up to chaperone" : "Send my reply"}
+        {pending ? "Sending…" : chaperone ? "Sign up to chaperone" : "Send our RSVP"}
       </button>
     </form>
   );
