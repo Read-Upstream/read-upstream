@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState, useTransition } from "react";
 import { replyToMarathon, type ReplyState } from "@/app/marathon-actions";
-import { HELPS, dateLabel, type Help } from "@/lib/marathon-event-types";
+import { HELPS, shortDateLabel, type Help } from "@/lib/marathon-event-types";
 
 
 /**
@@ -72,7 +72,7 @@ export function ReplyForm({
         <div className="mt-1 space-y-2">
           {dates.map((d) => (
             <div key={d} className="inset">
-              <p className="font-semibold">{dateLabel(d, days)}</p>
+              <p className="font-semibold">{shortDateLabel(d, days)}</p>
               <div className="mt-2 flex flex-wrap gap-2">
                 {(["yes", "maybe", "no"] as const).map((a) => (
                   <label
