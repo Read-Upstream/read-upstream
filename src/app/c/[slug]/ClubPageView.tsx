@@ -14,7 +14,7 @@ import { HomeScreenSteps } from "@/components/HomeScreenSteps";
 import { AudienceIcon, CalendarIcon, MembersIcon, PinIcon, ShelfIcon, VideoIcon } from "@/components/ClubIcons";
 import { initials } from "@/lib/names";
 import { videoLabel, zoneShort } from "@/lib/where";
-import { AUDIENCE_LABEL, cityOf, nextDatedMeeting, placeName, publicClub, publicWhere, takesNewMembers } from "@/lib/clubs";
+import { AUDIENCE_LABEL, cityOf, nextSession, placeName, publicClub, publicWhere, takesNewMembers } from "@/lib/clubs";
 import { PlaceLines } from "@/components/PlaceLines";
 import { SITE } from "@/lib/site";
 import { meetingDateLabel, monthLabel, publicDateLabel } from "@/lib/history";
@@ -401,7 +401,7 @@ function Takes({ takes }: { takes: Take[] }) {
 
 /** For visitors to a club taking new members: the next session and one button to join and RSVP. */
 function JoinCard({ club }: { club: ChapterWithMeetings }) {
-  const next = nextDatedMeeting(club.meetings, todayISO());
+  const next = nextSession(club.meetings, todayISO());
   return (
     <section id="sign-up" className="card mt-8 scroll-mt-20 border-accent p-5" aria-labelledby="join-h">
       <h2 id="join-h" className="text-heading">Taking new members</h2>

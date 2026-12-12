@@ -8,7 +8,7 @@ import { redirect } from "next/navigation";
 import { createHash } from "crypto";
 import { getChapter, rawChapter } from "@/lib/db";
 import { setRsvp } from "@/lib/meetings";
-import { nextDatedMeeting, takesNewMembers } from "@/lib/clubs";
+import { nextSession, takesNewMembers } from "@/lib/clubs";
 import { todayISO } from "@/lib/dates";
 import { lookupBook } from "@/lib/covers";
 import {
@@ -148,7 +148,7 @@ export async function joinAndRsvp(slug: string): Promise<{ ok: true; number: num
   if (!c || !takesNewMembers(c)) return { ok: false, error: "This club isn't taking new members right now. Ask a member for an invite link." };
   const wasMember = await roleIn(c.id, me.id);
   if (!wasMember) await addMember(c.id, me.id, "member");
-  const next = nextDatedMeeting(c.meetings, todayISO());
+  const next = nextSession(c.meetings, todayISO());
   if (next) await setRsvp(next.id, me.id, "yes", 0);
   if (!wasMember) after(() => autoWelcome(c.slug, me.id).catch((e) => console.error("autoWelcome", e)));
   return { ok: true, number: next?.number ?? null };
