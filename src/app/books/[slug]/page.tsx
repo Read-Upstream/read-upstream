@@ -36,6 +36,7 @@ export async function generateMetadata({ params }: PageProps<"/books/[slug]">): 
           path: `/books/${slug}`,
           title: `${c.t}${c.a ? ` by ${c.a}` : ""}: for book clubs`,
           description: `${c.t}, added to the Read Upstream catalog by a book club. What clubs thought and where to get a copy.`,
+          preview: "What book clubs thought, and where to get a copy.",
         })
       : {};
   }
@@ -43,6 +44,7 @@ export async function generateMetadata({ params }: PageProps<"/books/[slug]">): 
     path: `/books/${b.slug}`,
     title: `${b.t} by ${b.a}: for book clubs`,
     description: `Is ${b.t} right for your book club? On ${b.l.length} of ${LISTS.length} best-book lists. Length, difficulty, discussion questions and what other clubs thought. Free.`,
+    preview: `Is ${b.t} right for your book club? Discussion questions and what clubs thought.`,
   });
 }
 

@@ -12,8 +12,20 @@ export function shareMeta({
   path,
   title,
   description,
+  preview,
   ...rest
-}: { path: string; title?: string; description?: string } & Omit<Metadata, "title" | "description" | "openGraph" | "twitter" | "alternates">): Metadata {
+}: {
+  path: string;
+  title?: string;
+  /** For search engines: can run to a couple of sentences. */
+  description?: string;
+  /**
+   * What the link preview says under the title, if not `description`. Links are shared bare (Jordan, 12 Dec), so
+   * WhatsApp, Slack and Gmail show this above the link: keep it to one short line, never a page's own paragraph.
+   */
+  preview?: string;
+} & Omit<Metadata, "title" | "description" | "openGraph" | "twitter" | "alternates">): Metadata {
+  const card = preview ?? description;
   return {
     ...(title ? { title } : {}),
     ...(description ? { description } : {}),
@@ -25,8 +37,8 @@ export function shareMeta({
       locale: "en_US",
       url: path,
       ...(title ? { title } : {}),
-      ...(description ? { description } : {}),
+      ...(card ? { description: card } : {}),
     },
-    twitter: { card: "summary_large_image", ...(title ? { title } : {}), ...(description ? { description } : {}) },
+    twitter: { card: "summary_large_image", ...(title ? { title } : {}), ...(card ? { description: card } : {}) },
   };
 }
