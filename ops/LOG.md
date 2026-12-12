@@ -2,6 +2,7 @@
 
 Newest first. One line per change that visitors can see, plus setup milestones.
 
+- 2026-12-12: Books lists its books by genre: a shelf of the six most-listed books in each of the 12 genres, each with a See all that turns that genre's filter on. The "With a club guide" and "On the most lists" sections and the Club guide filter are gone, since every book now has a club guide.
 - 2026-12-12: The site's server now runs in Cleveland (Vercel cle1), next to the Supabase database in Ohio (us-east-2), instead of Washington DC, so every page that reads the database waits less for each lookup.
 - 2026-12-12: Faster clicks, round two. Club and meeting pages ask the database in two rounds instead of up to nine queries one after another, and load the club once per visit instead of twice. A click from a club to a meeting (or between Books, Lists, read-a-thon or club pages) shows the loading bar and page outline at once instead of nothing. The 150 most-listed book pages are built ahead with each deploy, and every book page reads the clubs' records from a one-minute shared cache instead of the database on its first visit.
 - 2026-12-11: Books shows its cover grids again (With a club guide, On the most lists); searching or filtering shows the matching books as the same cover tiles. Books and Lists lose their intro paragraphs and divider lines, and the Lists count sits at the right of the list dropdowns.
