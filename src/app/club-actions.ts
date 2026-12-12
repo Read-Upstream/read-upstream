@@ -13,7 +13,7 @@ import { planPastBooks } from "@/lib/past-books-plan";
 import { bookByTitle, titleKey } from "@/lib/books";
 import { organizerAccess, withExtras, type OrganizerData } from "@/lib/organizer";
 import { cleanMix } from "@/lib/tag-list";
-import { addMember, currentPerson, getProposal, removeMember, setProposalStatus } from "@/lib/members";
+import { addMember, createAccount, currentPerson, getProposal, removeMember, setProposalStatus, startSession } from "@/lib/members";
 import {
   CRITERIA_SUGGESTIONS,
   FORMAT_DEFAULTS,
@@ -57,15 +57,23 @@ function monthToDate(v: string): string | null {
 
 export type StartState =
   | { status: "idle" | "error"; message: string; field?: string }
-  | { status: "ok"; slug: string; key: string };
+  | { status: "ok"; slug: string };
 
+/**
+ * Starting a club ties it to an account (Jordan, 12 Dec: "Regular people will not want to deal with a key"). Signed
+ * in: the club goes on that account. Signed out: the form also asks for a name and password, and we make the account
+ * here. Either way the organizer gets back in by signing in, and "Forgot your password?" covers a lost password.
+ */
 export async function startClub(_prev: StartState, form: FormData): Promise<StartState> {
   if (clean(form.get("website"), 100)) return { status: "error", message: "Something went wrong. Please try again." };
 
   const audience = String(form.get("audience") ?? "");
   const town = clean(form.get("town"), 80);
   const zip = clean(form.get("zip"), 5);
-  const email = clean(form.get("email"), 254).toLowerCase();
+  const me = await currentPerson();
+  const email = me ? me.email : clean(form.get("email"), 254).toLowerCase();
+  const yourName = clean(form.get("your_name"), 80);
+  const password = String(form.get("password") ?? "");
   const ages = clean(form.get("ages"), 40);
   const parent = form.get("parent") === "yes";
   const existing = form.get("kind") === "existing";
@@ -79,16 +87,36 @@ export async function startClub(_prev: StartState, form: FormData): Promise<Star
   // Online clubs can be from anywhere; the town is optional.
   if (!virtual && town.length < 2) return { status: "error", field: "town", message: "Add your city and state." };
   if (zip && !/^\d{5}$/.test(zip)) return { status: "error", field: "zip", message: "Zip code should be 5 digits." };
-  // Required (Jordan, 10 Dec): the email is the only way an organizer can recover the club's private link, and where reminders go.
-  if (!email) return { status: "error", field: "email", message: "Add your email so you can always get back to your club." };
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email))
-    return { status: "error", field: "email", message: "Please check your email address." };
+  if (!me) {
+    if (yourName.length < 1) return { status: "error", field: "your_name", message: "Add your name. Your members will see it." };
+    if (!email) return { status: "error", field: "email", message: "Add your email. It's how you sign in to run your club." };
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email))
+      return { status: "error", field: "email", message: "Please check your email address." };
+    if (password.length < 8) return { status: "error", field: "password", message: "Use at least 8 characters." };
+    if (password.length > 200) return { status: "error", field: "password", message: "That password is too long." };
+    if (form.get("adult") !== "yes")
+      return { status: "error", field: "adult", message: "Clubs are run by grown-ups. Tick the box to confirm you're 18 or older." };
+  }
   if (isKidsClub(audience) && !parent)
     return {
       status: "error",
       field: "parent",
       message: "Clubs for kids are always run by a parent. Tick the box to confirm that's you.",
     };
+
+  let organizer = me;
+  if (!organizer) {
+    try {
+      const p = await createAccount(yourName, email, password);
+      if (p === "exists")
+        return { status: "error", field: "email", message: "There's already an account with that email. Sign in first, then start your club." };
+      await startSession(p.id);
+      organizer = p;
+    } catch (e) {
+      console.error("startClub account", e);
+      return { status: "error", message: "We couldn't create your account just now. Please try again." };
+    }
+  }
 
   try {
     const r = await createClub({
@@ -110,10 +138,9 @@ export async function startClub(_prev: StartState, form: FormData): Promise<Star
     });
     if (r === "rate_limited")
       return { status: "error", message: "That's a lot of new clubs from here today. Please try again tomorrow." };
-    const me = await currentPerson();
-    const c = me ? await rawChapter(r.slug) : null;
-    if (me && c) await addMember(c.id, me.id, "organizer");
-    return { status: "ok", slug: r.slug, key: r.key };
+    const c = await rawChapter(r.slug);
+    if (c) await addMember(c.id, organizer.id, "organizer");
+    return { status: "ok", slug: r.slug };
   } catch (e) {
     console.error("startClub", e);
     return { status: "error", message: "We couldn't create your club just now. Please try again." };
@@ -147,7 +174,7 @@ export async function signUpForClub(slug: string, _prev: SignupState, form: Form
 type Auth = { slug: string; key: string };
 type Result = { ok: true; view: OrganizerData } | { ok: false; error: string };
 
-const NO_ACCESS = { ok: false as const, error: "That organizer link didn't work. Use the full link you saved." };
+const NO_ACCESS = { ok: false as const, error: "Sign in as one of this club's organizers to make changes." };
 
 // No revalidatePath: club pages render fresh on every request (force-dynamic), and a
 // revalidate would refresh, and reset, the organizer page mid-setup.

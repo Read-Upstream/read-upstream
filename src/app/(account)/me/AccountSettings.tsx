@@ -132,7 +132,7 @@ function DeleteAccount() {
       <form action={action} className="mt-3 space-y-4">
         <p className="max-w-reading">
           This deletes your account, your club memberships, RSVPs, ratings and reviews, and your email settings, for good. It
-          can&rsquo;t be undone. Clubs and read-a-thons you organize keep running from their organizer links, and questions or
+          can&rsquo;t be undone. Clubs you organize keep running for their other organizers, so if you&rsquo;re the only one, make someone else an organizer first. Read-a-thons keep running from their organizer links. Questions or
           books you suggested stay on them without your name.
         </p>
         <label className="flex cursor-pointer items-start gap-3">

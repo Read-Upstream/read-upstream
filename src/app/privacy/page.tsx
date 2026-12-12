@@ -40,7 +40,7 @@ export default function Privacy() {
       <h2 className="mt-10 text-heading">If you start or bring a club</h2>
       <Bullets
         items={[
-          <><strong>Your email.</strong> Your club lives on a private organizer link, and your email is how you get it back if you lose it, and how we reach you about your club. It is never shown on your club&rsquo;s page.</>,
+          <><strong>Your email.</strong> Your club is tied to your account, so your email is how you sign in to run it, how you reset a forgotten password, and how we reach you about your club. A read-a-thon&rsquo;s email is how you get its private organizer link back. It is never shown on your club&rsquo;s page.</>,
           <><strong>Your club&rsquo;s details:</strong> its name, city, who it&rsquo;s for, and when and where it meets. These are on your club&rsquo;s page for anyone to see, like a sign on the door. If you meet at home, the street address is never on the public page.</>,
           <><strong>Your zip code</strong>, if you give it, so we can point people near you toward your club. It is never shown.</>,
         ]}

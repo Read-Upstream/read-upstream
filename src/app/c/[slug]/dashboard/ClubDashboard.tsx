@@ -17,7 +17,7 @@ const plural = (n: number, word: string, many = `${word}s`) => `${n} ${n === 1 ?
 /**
  * One club's organizer dashboard, everything under its title: next meeting, stats, attendance, reading,
  * the Meetings table, members, picking and growth. My Account's Organizer tab shows every club you organize, one
- * after another (Jordan, 11 Dec); /c/[slug]/dashboard still shows it on its own for organizer links that use a key.
+ * after another (Jordan, 11 Dec).
  * `idp` keeps heading ids unique when several clubs share a page. `next={false}` leaves out the Next
  * meeting card where the page already shows that meeting. `preview` draws every link as plain text, for the
  * invented sample club on /bring, whose meetings have no pages.
