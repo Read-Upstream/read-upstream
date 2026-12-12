@@ -8,7 +8,7 @@ import { MARATHONS, type Marathon } from "./marathons";
 import type { OwnBook } from "./book-marathon";
 import { bookByTitle, coverFor } from "./books";
 import { cachedCover, foundCover } from "./covers";
-import { CHAPERONE_HELPS, eventSpan, type Answer, type EventDetails, type Visibility, type Where, type EventPrivate, type Help, type PublicEvent, type Response } from "./marathon-event-types";
+import { CHAPERONE_HELPS, eventSpan, firstName, type RosterEntry, type Answer, type EventDetails, type Visibility, type Where, type EventPrivate, type Help, type PublicEvent, type Response } from "./marathon-event-types";
 
 /**
  * Read-a-thon invites. Supabase on Vercel (tables from migration 0005); locally, with
@@ -118,18 +118,28 @@ export async function getEvent(slug: string): Promise<PublicEvent | null> {
   return e ? toPublic(e) : null;
 }
 
-/** The invite as families see it, plus how many replies offered to chaperone (a count, never who). */
+/**
+ * The invite as families see it, plus who's replied: first names, kids' first names, chaperones and date answers
+ * (Jordan, 12 Dec). Contact details, notes and food needs never leave the organizer view.
+ */
 export async function getInvite(slug: string): Promise<PublicEvent | null> {
   const e = await eventBySlug(slug);
   if (!e) return null;
   const db = serviceClient();
-  const rows: Pick<ResponseRow, "helps" | "dates">[] = db
-    ? must(await db.from("marathon_responses").select("helps, dates").eq("event_id", e.id))
+  const rows: Pick<ResponseRow, "name" | "kids" | "helps" | "dates" | "created_at">[] = db
+    ? must(await db.from("marathon_responses").select("name, kids, helps, dates, created_at").eq("event_id", e.id).order("created_at"))
     : (await loadLocal()).responses.filter((r) => r.event_id === e.id);
+  const roster: RosterEntry[] = rows.map((r) => ({
+    name: firstName(r.name),
+    kids: (r.kids ?? []).map((k) => firstName(k.name)).filter(Boolean),
+    chaperone: (r.helps ?? []).some((h) => (CHAPERONE_HELPS as readonly string[]).includes(h)),
+    secondNight: (r.helps ?? []).includes("secondNight"),
+    dates: r.dates ?? {},
+  }));
   const chaperoneSignups = rows.filter(
     (r) => (r.helps ?? []).some((h) => (CHAPERONE_HELPS as readonly string[]).includes(h)) && !(e.final_date && r.dates?.[e.final_date] === "no"),
   ).length;
-  return { ...toPublic(e), chaperoneSignups };
+  return { ...toPublic(e), chaperoneSignups, roster };
 }
 
 /** Deletes the read-a-thon and its replies (they cascade), if the organizer key is right. */
