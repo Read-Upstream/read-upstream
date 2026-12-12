@@ -54,7 +54,13 @@
   }
  ],
  "further": [],
- "sources": [],
+ "sources": [
+  {
+   "label": "Essays of Ralph Waldo Emerson,",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000305203",
+   "by": "HathiTrust"
+  }
+ ],
  "credits": [
   "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
  ],

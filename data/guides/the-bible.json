@@ -39,5 +39,17 @@
  ],
  "last": [
   "What part should the club read next?"
+ ],
+ "sources": [
+  {
+   "label": "The Christian Bible",
+   "url": "https://smarthistory.org/the-christian-bible",
+   "by": "Smarthistory"
+  },
+  {
+   "label": "The Bible",
+   "url": "https://www.history.com/.amp/topics/religion/bible",
+   "by": "HISTORY"
+  }
  ]
 }

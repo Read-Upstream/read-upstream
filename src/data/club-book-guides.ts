@@ -25,6 +25,7 @@ export const CLUB_BOOK_FACTS: Record<string, { y?: number; pages?: number; isbn?
   "the-mysterious-case-of-rudolf-diesel": { y: 2023, pages: 384, isbn: "9781982169909" },
   corruptible: { y: 2021, pages: 336, isbn: "9781982154097" },
   "empire-of-the-summer-moon": { y: 2010, pages: 384, isbn: "9781416591061" },
+  "the-will-to-change": { y: 2004, pages: 224, isbn: "9780743456081" },
 };
 
 export const CLUB_BOOK_GUIDES: BookGuide[] = [

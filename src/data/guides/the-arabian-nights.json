@@ -54,7 +54,13 @@
   }
  ],
  "further": [],
- "sources": [],
+ "sources": [
+  {
+   "label": "The Arabian Nights, Volume 3 (of 4), ebook #44105",
+   "url": "https://www.gutenberg.org/ebooks/44105",
+   "by": "Project Gutenberg"
+  }
+ ],
  "credits": [
   "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
  ],
