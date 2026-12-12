@@ -114,6 +114,11 @@ const STANDARDS: { rule: string; why: string; use: ReactNode; lint?: boolean }[]
     lint: true,
   },
   {
+    rule: "Jumps within the page are links, not buttons",
+    why: "A button promises an action. Scrolling to another part of the same page is navigation, and a ghost button makes it look more important than it is (Jordan, 12 Dec).",
+    use: <>An <Code>{"href=\"#…\""}</Code> takes <Code>link</Code>, never <Code>btn-secondary</Code>. Beside a <Code>btn-primary</Code>, centre the row (<Code>items-center</Code>).</>,
+  },
+  {
     rule: "Saved information shows read-only",
     why: "People see what they saved as plain facts, and fields appear only when they choose Edit, so nothing changes by accident.",
     use: <><a className="link" href="#saved-then-edit">Saved, then edit</a>: <Code>SavedFacts</Code> and <Code>Fact</Code>, then one Edit button that opens the fields with Save and Cancel (<Code>EditActions</Code>).</>,
