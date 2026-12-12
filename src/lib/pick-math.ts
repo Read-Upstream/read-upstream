@@ -4,8 +4,10 @@
  *
  * Jordan, 12 Dec: neither the turn to propose nor the votes are equal. Each member counts by their attendance:
  *
- * - Attendance share: of the club's meetings in the last 12 months that have attendance marked, the share this
- *   member came to, counted from when they joined (or their first meeting, for imported history).
+ * - Each of the club's meetings in the last 12 months that has attendance marked is worth 1: half for coming, half
+ *   for finishing the book (Jordan, 12 Dec). So a monthly club's year runs from 0/24 to 24/24. Counted from when the
+ *   member joined (or their first meeting, for imported history). Finishing counts from the member's own review or
+ *   the organizer's tick in Who came, even on a night they missed.
  * - New members count by their own attendance from the start (Jordan, 12 Dec: no club-average start). A member with
  *   no marked meeting since joining yet counts 0 until their first one.
  * - Votes are shown with each member's weight: with weighted votes, hiding them would be pointless (Jordan, 12 Dec).
@@ -31,6 +33,8 @@ export const LONG_ALLOWED = 1;
 export type PickMember = { id: string; name: string; joined_at: string };
 export type PickMeeting = { id: string; date: string };
 export type PickAttendance = { meeting_id: string; person_id: string };
+/** Someone finished that meeting's book. */
+export type PickFinished = { meeting_id: string; person_id: string };
 
 /** "new": no marked meeting since they joined yet. "no-record": the club has no attendance marked. */
 export type Basis = "attendance" | "new" | "no-record";
@@ -39,6 +43,8 @@ export type Weight = {
   name: string;
   /** Marked meetings in the window this member came to. */
   came: number;
+  /** Of those meetings, the books this member finished. */
+  finished: number;
   /** Marked meetings in the window that count for this member. */
   of: number;
   /** All meetings of this club they have come to, ever. */
@@ -60,6 +66,7 @@ export function attendanceWeights(
   meetings: PickMeeting[],
   attendance: PickAttendance[],
   today: string,
+  finishedRows: PickFinished[] = [],
 ): { weights: Weight[]; marked: number } {
   const ids = new Set(meetings.map((m) => m.id));
   const att = attendance.filter((a) => ids.has(a.meeting_id));
@@ -74,9 +81,10 @@ export function attendanceWeights(
   }
   if (!window.length)
     return {
-      weights: members.map((m) => ({ person_id: m.id, name: m.name, came: 0, of: 0, ever: cameTo.get(m.id)?.size ?? 0, weight: 1, basis: "no-record" as const })),
+      weights: members.map((m) => ({ person_id: m.id, name: m.name, came: 0, finished: 0, of: 0, ever: cameTo.get(m.id)?.size ?? 0, weight: 1, basis: "no-record" as const })),
       marked: 0,
     };
+  const done = new Set(finishedRows.map((f) => `${f.meeting_id} ${f.person_id}`));
   const rows = members.map((m) => {
     const mine = cameTo.get(m.id) ?? new Set<string>();
     const firstCame = [...mine].map((id) => dateOf.get(id)!).sort()[0];
@@ -84,7 +92,9 @@ export function attendanceWeights(
     const start = firstCame && firstCame < joined ? firstCame : joined;
     const counted = window.filter((x) => x.date >= start);
     const came = counted.filter((x) => mine.has(x.id)).length;
-    return { person_id: m.id, name: m.name, came, of: counted.length, ever: mine.size, share: counted.length ? came / counted.length : 0 };
+    const finished = counted.filter((x) => done.has(`${x.id} ${m.id}`)).length;
+    const share = counted.length ? (came + finished) / (2 * counted.length) : 0;
+    return { person_id: m.id, name: m.name, came, finished, of: counted.length, ever: mine.size, share };
   });
   const weights = rows.map(({ share, ...r }) =>
     r.of === 0 ? { ...r, weight: MIN_WEIGHT, basis: "new" as const } : { ...r, weight: round2(Math.max(MIN_WEIGHT, share)), basis: "attendance" as const },

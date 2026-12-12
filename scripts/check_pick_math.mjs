@@ -11,17 +11,26 @@ const members = [
 const att = [];
 for (const m of meetings) att.push({ meeting_id: m.id, person_id: "a" });
 for (const m of meetings.slice(0, 5)) att.push({ meeting_id: m.id, person_id: "b" });
-const w = attendanceWeights(members, meetings, att, today);
+const w = attendanceWeights(members, meetings, att, today, att.map((a) => ({ ...a })));
 const by = Object.fromEntries(w.weights.map((x) => [x.person_id, x]));
 if (by.a.weight !== 1 || by.a.of !== 10) fail("Ann came to all 10, counted from her first meeting", by.a);
 if (by.b.weight !== 0.5) fail("Bo came to 5 of 10", by.b);
 if (by.c.basis !== "new" || by.c.weight !== 0) fail("Cy has no marked meeting since joining", by.c);
 // Jordan's example: 1 of the last 12 months counts 0.08.
 const m12 = Array.from({ length: 12 }, (_, i) => ({ id: "y" + i, date: `2026-${String(i + 1).padStart(2, "0")}-05` }));
-const one = attendanceWeights([{ id: "q", name: "Q", joined_at: "2025-01-01" }, { id: "r", name: "R", joined_at: "2025-01-01" }], m12, [...m12.map((m) => ({ meeting_id: m.id, person_id: "r" })), { meeting_id: "y0", person_id: "q" }], today);
+const qAtt = [...m12.map((m) => ({ meeting_id: m.id, person_id: "r" })), { meeting_id: "y0", person_id: "q" }];
+const one = attendanceWeights([{ id: "q", name: "Q", joined_at: "2025-01-01" }, { id: "r", name: "R", joined_at: "2025-01-01" }], m12, qAtt, today, qAtt);
+// Half for coming, half for finishing (Jordan, 12 Dec): R came to all 12 and finished 6 = 18/24 = 0.75; Q came once, didn't finish = 1/24.
+const half = attendanceWeights([{ id: "q", name: "Q", joined_at: "2025-01-01" }, { id: "r", name: "R", joined_at: "2025-01-01" }], m12, qAtt, today, m12.slice(0, 6).map((m) => ({ meeting_id: m.id, person_id: "r" })));
+if (half.weights[1].weight !== 0.75 || half.weights[1].finished !== 6) fail("12 came, 6 finished", half.weights[1]);
+if (half.weights[0].weight !== 0.04) fail("1 came, none finished", half.weights[0]);
+// Finished without coming still counts half for that meeting.
+const missed = attendanceWeights([{ id: "q", name: "Q", joined_at: "2025-01-01" }, { id: "r", name: "R", joined_at: "2025-01-01" }], m12, qAtt, today, [{ meeting_id: "y0", person_id: "q" }, { meeting_id: "y1", person_id: "q" }]);
+if (missed.weights[0].weight !== 0.13) fail("came 1, finished 2 = 3/24", missed.weights[0]);
 if (one.weights[0].weight !== 0.08) fail("1 of 12", one.weights[0]);
 // Zed 3 of 10.
-const w0 = attendanceWeights([{ id: "z", name: "Zed", joined_at: "2025-01-01" }, ...members], meetings, [...att, { meeting_id: "m0", person_id: "z" }, { meeting_id: "m1", person_id: "z" }, { meeting_id: "m2", person_id: "z" }], today);
+const zAtt = [...att, { meeting_id: "m0", person_id: "z" }, { meeting_id: "m1", person_id: "z" }, { meeting_id: "m2", person_id: "z" }];
+const w0 = attendanceWeights([{ id: "z", name: "Zed", joined_at: "2025-01-01" }, ...members], meetings, zAtt, today, zAtt);
 if (w0.weights[0].weight !== 0.3) fail("Zed 3 of 10", w0.weights[0]);
 // No attendance marked: everyone 1.
 if (attendanceWeights(members, meetings, [], today).weights.some((x) => x.weight !== 1)) fail("no record", 0);

@@ -92,20 +92,48 @@ export async function roundsOf(chapterId: string, limit = 20): Promise<Round[]> 
     }));
 }
 
-/** Who came to which of these meetings. */
-export async function attendanceOf(meetingIds: string[]): Promise<{ meeting_id: string; person_id: string }[]> {
-  if (!meetingIds.length) return [];
+type Pair = { meeting_id: string; person_id: string };
+export type Participation = { attendance: Pair[]; finished: Pair[] };
+
+/**
+ * Who came to which of these meetings, and who finished each book: the organizer's tick in Who came (0047) or the
+ * member's own review saying they finished. Half each of a member's vote weight (Jordan, 12 Dec).
+ */
+export async function attendanceOf(meetingIds: string[]): Promise<Participation> {
+  if (!meetingIds.length) return { attendance: [], finished: [] };
   const db = serviceClient();
   if (db) {
     const parts: string[][] = [];
     for (let i = 0; i < meetingIds.length; i += 100) parts.push(meetingIds.slice(i, i + 100));
     const got = await Promise.all(
-      parts.map(async (p) => must(await db.from("attendance").select("meeting_id, person_id").in("meeting_id", p)) as { meeting_id: string; person_id: string }[]),
+      parts.map(async (p) => {
+        const [att, rev] = await Promise.all([
+          db.from("attendance").select("meeting_id, person_id, finished").in("meeting_id", p),
+          db.from("member_reviews").select("meeting_id, person_id").eq("finished", true).in("meeting_id", p),
+        ]);
+        // Before migration 0047 there is no finished column: attendance alone.
+        const rows = att.error
+          ? (must(await db.from("attendance").select("meeting_id, person_id").in("meeting_id", p)) as Pair[]).map((r) => ({ ...r, finished: false }))
+          : (att.data as (Pair & { finished: boolean | null })[]);
+        return { rows, rev: (rev.data ?? []) as Pair[] };
+      }),
     );
-    return got.flat();
+    const rows = got.flatMap((g) => g.rows);
+    return {
+      attendance: rows.map(({ meeting_id, person_id }) => ({ meeting_id, person_id })),
+      finished: [...rows.filter((r) => r.finished).map(({ meeting_id, person_id }) => ({ meeting_id, person_id })), ...got.flatMap((g) => g.rev)],
+    };
   }
   const ids = new Set(meetingIds);
-  return ((await loadLocal()).attendance ?? []).filter((a) => ids.has(a.meeting_id));
+  const l = await loadLocal();
+  const att = (l.attendance ?? []).filter((a) => ids.has(a.meeting_id));
+  return {
+    attendance: att.map(({ meeting_id, person_id }) => ({ meeting_id, person_id })),
+    finished: [
+      ...att.filter((a) => a.finished).map(({ meeting_id, person_id }) => ({ meeting_id, person_id })),
+      ...(l.member_reviews ?? []).filter((r) => ids.has(r.meeting_id) && r.finished).map(({ meeting_id, person_id }) => ({ meeting_id, person_id })),
+    ],
+  };
 }
 
 export type PickState = {
@@ -121,13 +149,15 @@ export type PickState = {
 };
 
 /** Everything the pick page needs, worked out from rows already fetched, after settling a round whose time is up. */
-export async function pickState(c: ChapterWithMeetings, members: Member[], rounds: Round[], attendance: { meeting_id: string; person_id: string }[]): Promise<PickState> {
+export async function pickState(c: ChapterWithMeetings, members: Member[], rounds: Round[], participation: Participation): Promise<PickState> {
+  const attendance = participation.attendance;
   const today = todayISO();
   const { weights, marked } = attendanceWeights(
     members.map((m) => ({ id: m.id, name: m.name, joined_at: m.joined_at })),
     c.meetings.map((m) => ({ id: m.id, date: m.date })),
     attendance,
     today,
+    participation.finished,
   );
   let current = rounds.find(isOpen) ?? null;
   if (current) {
