@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Newsreader } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 import { Header, Footer } from "@/components/Chrome";
 import { ScrollToTop } from "@/components/ScrollToTop";
@@ -48,6 +49,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Footer />
         <Feedback />
         <ScrollToTop />
+        {/* Plausible: privacy-friendly analytics for readupstream.org, no cookies (Jordan, 12 Dec). */}
+        <Script src="https://plausible.io/js/pa-SGQG3wS-GWSREBS523XwL.js" strategy="afterInteractive" />
+        <Script id="plausible-init" strategy="afterInteractive">
+          {`window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};plausible.init()`}
+        </Script>
       </body>
     </html>
   );
