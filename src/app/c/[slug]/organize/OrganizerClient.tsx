@@ -21,6 +21,7 @@ import {
   setOpenJoin,
   setBannerOn,
   setBookPicking,
+  setPickRules,
   setMix,
   setProposalCap,
   type DetailsInput,
@@ -949,6 +950,77 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
   );
 }
 
+/** Book picks by turns: how long a book may be. Saved, then edit. */
+function PickRulesPanel({ auth, view, setView }: { auth: Auth; view: OrganizerView; setView: (v: OrganizerView) => void }) {
+  const rules = view.pickRules;
+  const [editing, setEditing] = useState(false);
+  const [f, setF] = useState({ measure: rules.measure, limit: rules.limit == null ? "" : String(rules.limit), rule: rules.rule });
+  const act = useAction(auth, setView);
+  const unit = (m: string) => (m === "pages" ? "pages" : "hours of audiobook");
+  const slug = view.chapter.slug;
+  if (!editing)
+    return (
+      <SavedFacts
+        className="mt-4 rounded-md bg-page p-4"
+        note={
+          <>
+            Each pick: one member, drawn by attendance from who came to the latest meeting, proposes three books. Everyone votes for a first and a
+            last choice, weighted by attendance, until 6 hours after the next meeting starts.{" "}
+            <Link href={`/c/${slug}/pick`} className="link">Open the book pick</Link>
+          </>
+        }
+        onEdit={() => {
+          setF({ measure: rules.measure, limit: rules.limit == null ? "" : String(rules.limit), rule: rules.rule });
+          setEditing(true);
+        }}
+      >
+        <Fact label="Longest book">{rules.limit == null ? "No limit" : `${rules.limit} ${unit(rules.measure)}`}</Fact>
+        {rules.limit != null && <Fact label="Over the limit">{rules.rule === "hard" ? "Never: every book must fit" : "One of the three may run long"}</Fact>}
+      </SavedFacts>
+    );
+  return (
+    <form
+      className="mt-4 space-y-4 rounded-md bg-page p-4"
+      onSubmit={(e) => {
+        e.preventDefault();
+        act.run(() => setPickRules(auth, { measure: f.measure, limit: f.limit.trim() ? Number(f.limit) : null, rule: f.rule, days: rules.days }), () => setEditing(false));
+      }}
+    >
+      <fieldset>
+        <legend className="label">Measure length in</legend>
+        <div className="segmented">
+          {([["pages", "Pages"], ["hours", "Audiobook hours"]] as const).map(([v, l]) => (
+            <button key={v} type="button" className="segment" aria-pressed={f.measure === v} onClick={() => setF({ ...f, measure: v })}>
+              {l}
+            </button>
+          ))}
+        </div>
+      </fieldset>
+      <div>
+        <label htmlFor="pick-limit" className="label">
+          Longest book, in {unit(f.measure)} <span className="font-normal text-fg-muted">(leave empty for no limit)</span>
+        </label>
+        <input id="pick-limit" inputMode="decimal" value={f.limit} onChange={(e) => setF({ ...f, limit: e.target.value.replace(/[^0-9.]/g, "") })} className="field w-32" />
+      </div>
+      {f.limit.trim() && (
+        <fieldset>
+          <legend className="label">Books over the limit</legend>
+          <div className="grid gap-2 sm:grid-cols-2">
+            {([["one-long", "One of the three may run long"], ["hard", "None: every book must fit"]] as const).map(([v, l]) => (
+              <label key={v} className="flex min-h-12 cursor-pointer items-center gap-2 rounded-md border-[1.5px] border-line-strong bg-surface px-3 has-[:checked]:border-fg has-[:checked]:bg-page">
+                <input type="radio" name="pick-rule" checked={f.rule === v} onChange={() => setF({ ...f, rule: v })} className="size-4 accent-fg" />
+                <span>{l}</span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
+      )}
+      {act.error && <p role="alert" className="font-semibold">{act.error}</p>}
+      <EditActions pending={act.pending} onCancel={() => setEditing(false)} />
+    </form>
+  );
+}
+
 function monthLabelOf(iso: string) {
   const [y, m] = iso.split("-").map(Number);
   return new Date(Date.UTC(y, (m || 1) - 1, 1)).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
@@ -1291,7 +1363,7 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
         )}
       </div>
 
-      <div className="card mt-4 p-5">
+      <div id="picking" className="card mt-4 scroll-mt-24 p-5">
         <h3 className="text-subheading">Proposed books</h3>
         <fieldset className="mt-3">
           <legend className="label">How the next book is picked</legend>
@@ -1300,6 +1372,7 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
               ["organizer", "Organizer picks"],
               ["vote", "Members vote, organizer confirms"],
               ["group", "We discuss and decide as a group"],
+              ["turns", "Take turns: one member proposes three, everyone votes"],
             ] as const).map(([v, l]) => (
               <label
                 key={v}
@@ -1317,6 +1390,7 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
             ))}
           </div>
         </fieldset>
+        {view.bookPicking === "turns" && <PickRulesPanel auth={auth} view={view} setView={setView} />}
         <div className="mt-3 flex flex-wrap items-center gap-2">
           <label htmlFor="cap" className="label mb-0">Open proposals per member</label>
           <select
@@ -1332,7 +1406,9 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
           </select>
         </div>
         <p className="mt-1 text-sm text-fg-muted">
-          {openMeeting
+          {view.bookPicking === "turns"
+            ? "Members' ideas for the proposer to choose from. The book pick's winner becomes the next book."
+            : openMeeting
             ? `“Make it the next book” sets the book for No. ${openMeeting.number}${isUndated(openMeeting.date) ? " (date to be decided)" : ` on ${formatDate(openMeeting.date)}`}.`
             : "Every meeting on the list has a book, so “Make it the next book” adds a new meeting."}
         </p>
@@ -1366,14 +1442,17 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
                       {p.voter_ids.length} {p.voter_ids.length === 1 ? "vote" : "votes"}
                     </span>
                   )}
-                  <button
-                    type="button"
-                    disabled={act.pending}
-                    onClick={() => (openMeeting ? act.run(() => pickProposal(auth, p.id)) : setPicking(p.id))}
-                    className="btn-primary min-h-10 px-3 text-sm"
-                  >
-                    Make it the next book
-                  </button>
+                  {/* Clubs that take turns pick by the vote on the book pick page; nobody overrides it (Jordan, 12 Dec). */}
+                  {view.bookPicking !== "turns" && (
+                    <button
+                      type="button"
+                      disabled={act.pending}
+                      onClick={() => (openMeeting ? act.run(() => pickProposal(auth, p.id)) : setPicking(p.id))}
+                      className="btn-primary min-h-10 px-3 text-sm"
+                    >
+                      Make it the next book
+                    </button>
+                  )}
                   <button type="button" onClick={() => act.run(() => dismissProposal(auth, p.id))} className="link text-sm">
                     Remove
                   </button>

@@ -1,0 +1,301 @@
+import "server-only";
+import { randomInt, randomUUID } from "crypto";
+import { after } from "next/server";
+import { autoAnnounce } from "./club-email";
+import { loadLocal, mutate, serviceClient, saveMeeting, type PickRules } from "./db";
+import { UNDATED, todayISO } from "./dates";
+import { parseTime } from "./clubs";
+import { zonedInstant } from "./where";
+import { SITE } from "./site";
+import { setProposalStatus, type Member } from "./members";
+import type { ChapterWithMeetings } from "./types";
+import { attendanceWeights, proposerOdds, tally, type Odds, type Weight } from "./pick-math";
+
+/**
+ * Book picks by turns (migration 0045): one member proposes three books, everyone votes for a first and a last
+ * choice, votes count by attendance, and the winner becomes the club's next book. The arithmetic is in
+ * pick-math.ts; this file reads and writes rounds, options and votes. Server only, members only.
+ *
+ * Voting closes 6 hours after the next meeting starts (Jordan, 12 Dec: late discussions shouldn't be cut off at
+ * midnight), or after the club's pick_days when no dated meeting is coming. Whoever opens the club page or the pick
+ * page next settles it (settle()), so no scheduled job is needed.
+ */
+
+export type RoundStatus = "proposing" | "voting" | "tied" | "closed" | "cancelled";
+export type RoundRow = {
+  id: string;
+  chapter_id: string;
+  proposer_id: string | null;
+  odds: { person_id: string; name: string; chance: number }[] | null;
+  status: RoundStatus;
+  voting_ends: string | null;
+  closes_at_meeting: number | null;
+  winner_id: string | null;
+  meeting_number: number | null;
+  created_at: string;
+  closed_at: string | null;
+};
+export type OptionRow = {
+  id: string;
+  round_id: string;
+  position: number;
+  title: string;
+  author: string | null;
+  cover_url: string | null;
+  note: string | null;
+  pages: number | null;
+  hours: number | null;
+  proposal_id: string | null;
+};
+export type VoteRow = { round_id: string; person_id: string; first_id: string; last_id: string; weight: number; updated_at: string };
+export type Round = RoundRow & { options: OptionRow[]; votes: VoteRow[] };
+
+const OPEN: RoundStatus[] = ["proposing", "voting", "tied"];
+export const isOpen = (r: Pick<RoundRow, "status">) => OPEN.includes(r.status);
+
+function must<T>(res: { data: T | null; error: { message: string } | null }): T {
+  if (res.error) throw new Error(res.error.message);
+  return res.data as T;
+}
+
+// ---------- Reading ----------
+
+/** This club's picks, newest first, with their books and votes. Empty before migration 0045 has run. */
+export async function roundsOf(chapterId: string, limit = 20): Promise<Round[]> {
+  const db = serviceClient();
+  if (db) {
+    const { data, error } = await db
+      .from("pick_rounds")
+      .select("*, pick_options(*), pick_votes(*)")
+      .eq("chapter_id", chapterId)
+      .order("created_at", { ascending: false })
+      .limit(limit);
+    if (error) {
+      console.error("pick_rounds", error.message);
+      return [];
+    }
+    return (data as (RoundRow & { pick_options: OptionRow[]; pick_votes: VoteRow[] })[]).map(({ pick_options, pick_votes, ...r }) => ({
+      ...r,
+      options: [...pick_options].sort((a, b) => a.position - b.position).map((o) => ({ ...o, hours: o.hours == null ? null : Number(o.hours) })),
+      votes: pick_votes.map((v) => ({ ...v, weight: Number(v.weight) })),
+    }));
+  }
+  const l = await loadLocal();
+  return (l.pick_rounds ?? [])
+    .filter((r) => r.chapter_id === chapterId)
+    .sort((a, b) => b.created_at.localeCompare(a.created_at))
+    .slice(0, limit)
+    .map((r) => ({
+      ...r,
+      options: (l.pick_options ?? []).filter((o) => o.round_id === r.id).sort((a, b) => a.position - b.position),
+      votes: (l.pick_votes ?? []).filter((v) => v.round_id === r.id),
+    }));
+}
+
+/** Who came to which of these meetings. */
+export async function attendanceOf(meetingIds: string[]): Promise<{ meeting_id: string; person_id: string }[]> {
+  if (!meetingIds.length) return [];
+  const db = serviceClient();
+  if (db) {
+    const parts: string[][] = [];
+    for (let i = 0; i < meetingIds.length; i += 100) parts.push(meetingIds.slice(i, i + 100));
+    const got = await Promise.all(
+      parts.map(async (p) => must(await db.from("attendance").select("meeting_id, person_id").in("meeting_id", p)) as { meeting_id: string; person_id: string }[]),
+    );
+    return got.flat();
+  }
+  const ids = new Set(meetingIds);
+  return ((await loadLocal()).attendance ?? []).filter((a) => ids.has(a.meeting_id));
+}
+
+export type PickState = {
+  rounds: Round[];
+  current: Round | null;
+  weights: Weight[];
+  marked: number;
+  odds: Odds[];
+  /** The meeting the next proposer is drawn from (who came to it), or null when the club marks no attendance. */
+  drawFrom: { number: number; came: number } | null;
+  /** The latest meeting has no attendance marked yet (and the club does mark it): mark it before drawing. */
+  markFirst: number | null;
+};
+
+/** Everything the pick page needs, worked out from rows already fetched, after settling a round whose time is up. */
+export async function pickState(c: ChapterWithMeetings, members: Member[], rounds: Round[], attendance: { meeting_id: string; person_id: string }[]): Promise<PickState> {
+  const today = todayISO();
+  const { weights, marked } = attendanceWeights(
+    members.map((m) => ({ id: m.id, name: m.name, joined_at: m.joined_at })),
+    c.meetings.map((m) => ({ id: m.id, date: m.date })),
+    attendance,
+    today,
+  );
+  let current = rounds.find(isOpen) ?? null;
+  if (current) {
+    const settled = await settle(c, current);
+    if (settled) {
+      rounds = rounds.map((r) => (r.id === settled.id ? settled : r));
+      current = isOpen(settled) ? settled : null;
+    }
+  }
+  // The proposer must have been at the club that day: drawn from who came to the latest meeting held.
+  const held = c.meetings.filter((m) => m.date <= today);
+  const latest = held[held.length - 1];
+  const came = latest ? new Set(attendance.filter((a) => a.meeting_id === latest.id).map((a) => a.person_id)) : new Set<string>();
+  const memberIds = new Set(members.map((m) => m.id));
+  const present = new Set([...came].filter((id) => memberIds.has(id)));
+  const drawFrom = marked && latest && present.size ? { number: latest.number, came: present.size } : null;
+  const markFirst = marked && latest && !present.size ? latest.number : null;
+  const odds = proposerOdds(weights, rounds.filter((r) => !isOpen(r)), drawFrom ? present : null);
+  return { rounds, current, weights, marked, odds, drawFrom, markFirst };
+}
+
+// ---------- Writing ----------
+
+async function patchRound(id: string, patch: Partial<RoundRow>) {
+  const db = serviceClient();
+  if (db) {
+    must(await db.from("pick_rounds").update(patch).eq("id", id));
+    return;
+  }
+  await mutate((l) => {
+    const r = (l.pick_rounds ?? []).find((x) => x.id === id);
+    if (r) Object.assign(r, patch);
+  });
+}
+
+/** Starts a pick: draws who proposes by `odds`. */
+export async function startRound(chapterId: string, odds: Odds[]): Promise<"open" | RoundRow> {
+  let who: string | null = null;
+  {
+    const r = randomInt(0, 1_000_000) / 1_000_000;
+    let acc = 0;
+    for (const o of odds) {
+      acc += o.chance;
+      if (r < acc) {
+        who = o.person_id;
+        break;
+      }
+    }
+    who ??= odds.filter((o) => o.chance > 0).at(-1)?.person_id ?? null;
+  }
+  const row: RoundRow = {
+    id: randomUUID(),
+    chapter_id: chapterId,
+    proposer_id: who,
+    odds: odds.map((o) => ({ person_id: o.person_id, name: o.name, chance: Math.round(o.chance * 1000) / 1000 })),
+    status: "proposing",
+    voting_ends: null,
+    closes_at_meeting: null,
+    winner_id: null,
+    meeting_number: null,
+    created_at: new Date().toISOString(),
+    closed_at: null,
+  };
+  const db = serviceClient();
+  if (db) {
+    const { error } = await db.from("pick_rounds").insert(row);
+    if (error) {
+      if (/pick_rounds_one_open|duplicate/i.test(error.message)) return "open";
+      throw new Error(error.message);
+    }
+    return row;
+  }
+  const r = await mutate((l) => {
+    if ((l.pick_rounds ?? []).some((x) => x.chapter_id === chapterId && isOpen(x))) return "open";
+    (l.pick_rounds ??= []).push(row);
+  });
+  return r === "open" ? "open" : row;
+}
+
+export async function cancelRound(roundId: string) {
+  await patchRound(roundId, { status: "cancelled", closed_at: new Date().toISOString() });
+}
+
+export type NewOption = Omit<OptionRow, "id" | "round_id">;
+
+/**
+ * When voting closes: 6 hours after the next dated meeting starts (6 PM when it has no start time, so midnight), in
+ * the club's time zone; with no dated meeting coming, `days` days from now. The proposer is drawn at a meeting, so
+ * voting closes at the first meeting after the day of the draw (`drawn`, YYYY-MM-DD), never the same evening.
+ */
+export function votingCloses(c: ChapterWithMeetings, startTimes: Record<string, string | null>, days: number, drawn: string): { ends: string; meeting: number | null } {
+  const now = Date.now();
+  for (const m of c.meetings) {
+    if (m.date === UNDATED || (m.date_precision && m.date_precision !== "day") || m.date < todayISO() || m.date <= drawn) continue;
+    const start = parseTime(startTimes[m.id] ?? c.meeting_time) ?? "18:00";
+    const at = zonedInstant(m.date, start, c.time_zone || SITE.timeZone).getTime() + 6 * 3_600_000;
+    if (at > now) return { ends: new Date(at).toISOString(), meeting: m.number };
+  }
+  return { ends: new Date(now + days * 86_400_000).toISOString(), meeting: null };
+}
+
+/** The proposer's three books: saves them and opens voting until `ends`. */
+export async function openVoting(roundId: string, options: NewOption[], ends: string, meeting: number | null) {
+  const rows: OptionRow[] = options.map((o) => ({ ...o, id: randomUUID(), round_id: roundId }));
+  const db = serviceClient();
+  if (db) {
+    must(await db.from("pick_options").delete().eq("round_id", roundId));
+    must(await db.from("pick_options").insert(rows));
+    must(await db.from("pick_rounds").update({ status: "voting", voting_ends: ends, closes_at_meeting: meeting }).eq("id", roundId).eq("status", "proposing"));
+    return;
+  }
+  await mutate((l) => {
+    l.pick_options = (l.pick_options ?? []).filter((o) => o.round_id !== roundId).concat(rows);
+    const r = (l.pick_rounds ?? []).find((x) => x.id === roundId);
+    if (r && r.status === "proposing") Object.assign(r, { status: "voting", voting_ends: ends, closes_at_meeting: meeting });
+  });
+}
+
+export async function castVote(v: Omit<VoteRow, "updated_at">) {
+  const row = { ...v, updated_at: new Date().toISOString() };
+  const db = serviceClient();
+  if (db) {
+    must(await db.from("pick_votes").upsert(row, { onConflict: "round_id,person_id" }));
+    return;
+  }
+  await mutate((l) => {
+    l.pick_votes = (l.pick_votes ?? []).filter((x) => !(x.round_id === v.round_id && x.person_id === v.person_id));
+    l.pick_votes.push(row);
+  });
+}
+
+/**
+ * Closes a round whose voting time is up. A clear winner becomes the next book; a tie waits for the proposer.
+ * Returns the round as it is now, or null when nothing changed.
+ */
+export async function settle(c: ChapterWithMeetings, r: Round): Promise<Round | null> {
+  if (r.status !== "voting" || r.voting_ends == null || r.voting_ends > new Date().toISOString()) return null;
+  const { top } = tally(
+    r.options.map((o) => o.id),
+    r.votes,
+  );
+  if (top.length > 1) {
+    await patchRound(r.id, { status: "tied" });
+    return { ...r, status: "tied" };
+  }
+  return finish(c, r, top[0]);
+}
+
+/** The winner becomes the club's next book: on the next meeting without a book, or a new meeting with no date yet. */
+export async function finish(c: ChapterWithMeetings, r: Round, winnerId: string): Promise<Round> {
+  const o = r.options.find((x) => x.id === winnerId)!;
+  const today = todayISO();
+  const ms = c.meetings;
+  const open = ms.find((m) => m.date >= today && !m.book_title);
+  const last = ms[ms.length - 1];
+  let number: number | null = null;
+  if (open) {
+    await saveMeeting(c.id, { number: open.number, date: open.date, book_title: o.title, book_author: o.author, book_cover_url: o.cover_url });
+    number = open.number;
+  } else if (!last || last.date !== UNDATED) {
+    number = (last?.number ?? 0) + 1;
+    await saveMeeting(c.id, { number, date: UNDATED, book_title: o.title, book_author: o.author, book_cover_url: o.cover_url });
+  }
+  if (o.proposal_id) await setProposalStatus(o.proposal_id, "picked");
+  const patch = { status: "closed" as const, winner_id: winnerId, meeting_number: number, closed_at: new Date().toISOString() };
+  await patchRound(r.id, patch);
+  if (number != null) after(() => autoAnnounce(c.slug).then(() => undefined, (e) => console.error("autoAnnounce", e)));
+  return { ...r, ...patch };
+}
+
+export type { PickRules };

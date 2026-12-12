@@ -99,6 +99,42 @@ function listNames(names: string[]) {
   return u.length < 3 ? u.join(" and ") : `${u.slice(0, -1).join(", ")} and ${u[u.length - 1]}`;
 }
 
+/** The pick under way, for clubs that take turns (see /c/[slug]/pick). */
+export type PickSummary =
+  | { state: "none" }
+  | { state: "proposing"; proposer: string | null; mine: boolean }
+  | { state: "voting"; voted: boolean; count: number; meeting: number | null }
+  | { state: "closing" };
+
+function PickCard({ slug, pick, memberCount }: { slug: string; pick: PickSummary; memberCount: number }) {
+  const href = `/c/${slug}/pick`;
+  const [title, line, cta] =
+    pick.state === "proposing"
+      ? pick.mine
+        ? ["Your turn to propose three books", "Choose three for the club to vote on.", "Propose three books"]
+        : [`${pick.proposer ?? "A member"}’s turn to propose`, "Voting opens once they’ve chosen three books.", "See the book pick"]
+      : pick.state === "voting"
+        ? [
+            pick.voted ? "You’ve voted on the next book" : "Vote on the next book",
+            `${pick.count} of ${memberCount} voted${pick.meeting != null ? ` · closes at No. ${pick.meeting}` : ""}`,
+            pick.voted ? "See the votes" : "Vote now",
+          ]
+        : pick.state === "closing"
+          ? ["Voting has closed", "See which book won.", "See the result"]
+          : ["Book pick", "No pick under way. An organizer draws the next proposer from who came to the latest meeting.", "See how votes count"];
+  return (
+    <section aria-labelledby="pick" className="card flex flex-wrap items-center justify-between gap-4 p-5">
+      <div className="min-w-0">
+        <h3 id="pick" className="text-subheading">{title}</h3>
+        <p className="mt-1 text-sm text-fg-muted">{line}</p>
+      </div>
+      <Link href={href} className={pick.state === "voting" && !pick.voted || pick.state === "proposing" && pick.mine ? "btn-primary" : "btn-secondary"}>
+        {cta}
+      </Link>
+    </section>
+  );
+}
+
 export function MemberArea({
   slug,
   clubName,
@@ -112,6 +148,7 @@ export function MemberArea({
   together = false,
   picks = [],
   cap = null,
+  pick = null,
 }: {
   slug: string;
   clubName: string;
@@ -128,6 +165,8 @@ export function MemberArea({
   picks?: Pick[];
   /** Max open proposals per member; null = no limit. */
   cap?: number | null;
+  /** Clubs that take turns: the pick under way. */
+  pick?: PickSummary | null;
 }) {
   const router = useRouter();
   const [pending, start] = useTransition();
@@ -174,6 +213,8 @@ export function MemberArea({
         </p>
       </div>
 
+      {pick && <PickCard slug={slug} pick={pick} memberCount={memberCount} />}
+
       <section aria-labelledby="proposed">
         <div className="flex items-center gap-2">
           <ListIcon size={26} />
@@ -185,6 +226,8 @@ export function MemberArea({
             ? "Vote for the ones you want to read. You can vote for as many as you like; the organizer makes the pick."
             : together
               ? "Bring them to the meeting; we discuss and decide the next book as a group."
+              : pick
+                ? "When it’s your turn to propose, you can choose your three from here."
               : isOrganizer
                 ? "Make one the next book from Edit club."
                 : "The organizer picks the next book."}
