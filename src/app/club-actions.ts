@@ -13,7 +13,7 @@ import { planPastBooks } from "@/lib/past-books-plan";
 import { bookByTitle, titleKey } from "@/lib/books";
 import { organizerAccess, withExtras, type OrganizerData } from "@/lib/organizer";
 import { cleanMix } from "@/lib/tag-list";
-import { addMember, createAccount, currentPerson, getProposal, removeMember, setProposalStatus, startSession } from "@/lib/members";
+import { addMember, createAccount, currentPerson, getProposal, removeMember, setMemberRole, setProposalStatus, startSession } from "@/lib/members";
 import {
   CRITERIA_SUGGESTIONS,
   FORMAT_DEFAULTS,
@@ -646,8 +646,7 @@ export async function setRole(a: Auth, personId: string, role: "organizer" | "me
   if (!target) return refreshed(a);
   if (role === "member" && target.role === "organizer" && v.members.filter((m) => m.role === "organizer").length <= 1)
     return { ok: false, error: "A club needs at least one organizer." };
-  await removeMember(v.chapter.id, personId);
-  await addMember(v.chapter.id, personId, role);
+  await setMemberRole(v.chapter.id, personId, role);
   return refreshed(a);
 }
 

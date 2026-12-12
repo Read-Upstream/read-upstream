@@ -6,7 +6,7 @@ import { autoWelcome } from "@/lib/club-email";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { createHash } from "crypto";
-import { getChapter, rawChapter } from "@/lib/db";
+import { getChapter, rawChapter, updateClub } from "@/lib/db";
 import { setRsvp } from "@/lib/meetings";
 import { nextSession, rsvpable, takesNewMembers } from "@/lib/clubs";
 import { todayISO } from "@/lib/dates";
@@ -21,6 +21,8 @@ import {
   currentPerson,
   endSession,
   getProposal,
+  membersOf,
+  removeMember,
   roleIn,
   setProposalStatus,
   setVote,
@@ -219,6 +221,28 @@ export async function voteProposal(slug: string, id: string, on: boolean): Promi
   if (c.book_picking !== "vote") return { ok: false, error: "This club's organizer picks the books." };
   if (!(await roleIn(c.id, me.id))) return { ok: false, error: "Only members can vote." };
   await setVote(id, me.id, Boolean(on));
+  return { ok: true };
+}
+
+/**
+ * Leave a club (Jordan, 12 Dec: handing a club to someone else). Anyone can leave, except the last organizer: a club
+ * always keeps one, so they make someone else an organizer first. An organizer leaving also retires the club's old
+ * organizer link, so it can't bring them back by accident.
+ */
+export async function leaveClub(slug: string): Promise<{ ok: true } | { ok: false; error: string }> {
+  const me = await currentPerson();
+  if (!me) return { ok: false, error: "Please sign in first." };
+  const c = await rawChapter(slug);
+  if (!c) return { ok: false, error: "That club isn't here anymore." };
+  const role = await roleIn(c.id, me.id);
+  if (!role) return { ok: true };
+  if (role === "organizer") {
+    const organizers = (await membersOf(c.id)).filter((m) => m.role === "organizer").length;
+    if (organizers <= 1)
+      return { ok: false, error: "You're the only organizer. In Edit club, make another member an organizer first, then leave." };
+    await updateClub(c.id, { organizer_key_hash: null });
+  }
+  await removeMember(c.id, me.id);
   return { ok: true };
 }
 

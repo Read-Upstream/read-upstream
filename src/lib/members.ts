@@ -211,6 +211,23 @@ export async function removeMember(chapterId: string, personId: string) {
   await trackMembership(personId, chapterId, "left");
 }
 
+/**
+ * Changes a member's role in place (Make organizer, Make member). Keeps when they joined, and tells their connected
+ * apps about the new role without a "left" in between.
+ */
+export async function setMemberRole(chapterId: string, personId: string, role: Role) {
+  const db = serviceClient();
+  if (db) {
+    must(await db.from("memberships").update({ role }).eq("chapter_id", chapterId).eq("person_id", personId));
+  } else {
+    await mutate((l) => {
+      const m = l.memberships?.find((x) => x.chapter_id === chapterId && x.person_id === personId);
+      if (m) m.role = role;
+    });
+  }
+  await trackMembership(personId, chapterId, { role });
+}
+
 export async function membersOf(chapterId: string): Promise<Member[]> {
   const db = serviceClient();
   let rows: { person_id: string; role: Role; joined_at: string; name: string }[];

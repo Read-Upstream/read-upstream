@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
-import { authorizeOrganizer } from "@/lib/db";
+import { authorizeOrganizer, updateClub } from "@/lib/db";
 import { organizerAccess, withExtras } from "@/lib/organizer";
 import { addMember, currentPerson } from "@/lib/members";
 import { OrganizerGate } from "./OrganizerGate";
@@ -26,6 +26,8 @@ export default async function OrganizePage({ params, searchParams }: PageProps<"
   const byKey = key ? await authorizeOrganizer(slug, key) : null;
   if (byKey && me) {
     await addMember(byKey.chapter.id, me.id, "organizer");
+    // Once means once: the link stops working, so nobody who finds it later can make themselves an organizer.
+    await updateClub(byKey.chapter.id, { organizer_key_hash: null });
     redirect(`/c/${slug}/organize${setup === "1" ? "?setup=1" : ""}`);
   }
   if (byKey) return <OrganizerGate slug={slug} claim={`/c/${slug}/organize?k=${encodeURIComponent(key)}`} signedIn={false} />;
