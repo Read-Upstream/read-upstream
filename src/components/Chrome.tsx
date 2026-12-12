@@ -27,7 +27,7 @@ export function Footer() {
         <div className="space-y-2 text-sm leading-relaxed">
           <p className="serif text-subheading text-on-band">Read Upstream</p>
           <p>
-            Read Upstream is{" "}
+            Read Upstream is free and{" "}
             <a href={SITE.repo} className="text-on-band underline">open source</a>: anyone can read its code and use its
             book data, and{" "}
             <Link href="/developers" className="text-on-band underline">developers can build on it</Link>. See{" "}

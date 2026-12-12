@@ -1,6 +1,6 @@
 {
 "_about":"Direct store IDs per book slug, from Wikidata and Open Library (scripts/find_store_links.py). URLs are built in src/lib/store-links.ts. Hand fixes: data/store-links/overrides.json.",
-"updated":"2026-12-11",
+"updated":"2026-12-12",
 "counts":{
 "books":1789,
 "isbn13":1489,
