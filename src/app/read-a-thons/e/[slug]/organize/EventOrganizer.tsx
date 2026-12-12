@@ -114,9 +114,10 @@ export function EventOrganizer({
           <EventForm
             edit={{ slug, orgKey, details: d, priv: ev.priv, visibility: ev.visibility, finalDate: ev.finalDate }}
             covers={covers}
+            signedIn={ev.onMyAccount}
             onSaved={() => {
               // Saved, then show it: the invite page, with the saved details read-only (Jordan, 10 Dec).
-              rememberKey(`marathon:${slug}`, orgKey);
+              if (orgKey && !ev.onMyAccount) rememberKey(`marathon:${slug}`, orgKey);
               router.push(`/read-a-thons/e/${slug}?saved=1`);
             }}
           />
@@ -130,7 +131,9 @@ export function EventOrganizer({
         crumbs={[eventsRoot, { label: eventTitle(bookTitle), href: `/read-a-thons/e/${slug}` }, { label: "Organizer tools" }]}
         title={eventTitle(bookTitle)}
       >
-        <p className="mt-1 text-fg-muted">Organizer tools. Only people with your organizer link see this page.</p>
+        <p className="mt-1 text-fg-muted">
+          {ev.onMyAccount ? "Organizer tools. Only you see this page." : "Organizer tools. Only people with your organizer link see this page."}
+        </p>
       </PageTitle>
       <div className="flex flex-wrap gap-3">
         <button type="button" className="btn-secondary" onClick={() => setEditing(true)}>Edit the invite</button>
@@ -152,7 +155,8 @@ export function EventOrganizer({
         <p className="mt-3 text-fg-muted">Check the invite page, and edit anything, before you share it. Changes show up right away.</p>
       )}
 
-      {isNew && (
+      {/* Signed in, it's on the account: no private link to keep (Jordan, 12 Dec). My Account lists it on any device. */}
+      {isNew && !ev.onMyAccount && (
         <section className="mt-6 border-l-4 border-accent bg-surface p-5" aria-labelledby="save-h">
           <h2 id="save-h" className="text-heading">Save your private organizer link</h2>
           <p className="mt-1">

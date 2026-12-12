@@ -43,8 +43,11 @@ export function EventForm({
   edit,
   covers = {},
   onSaved,
+  signedIn = false,
 }: {
   initialBook?: string;
+  /** Signed in (a new invite), or editing one that's on the viewer's account: no email or private link needed. */
+  signedIn?: boolean;
   edit?: { slug: string; orgKey: string; details: EventDetails; priv: EventPrivate; visibility?: Visibility; finalDate?: string | null };
   /** Covers of the popular read-a-thon books, by id, for the book chooser. */
   covers?: Record<string, string | null>;
@@ -124,6 +127,8 @@ export function EventForm({
       setState(r);
       if (r.status === "ok") {
         if (edit) return onSaved?.();
+        // Signed in, it's on the account: open the organizer tools without a private key (Jordan, 12 Dec).
+        if (signedIn) return router.push(`/read-a-thons/e/${r.slug}/organize?new=1`);
         rememberKey(`marathon:${r.slug}`, r.key);
         router.push(`/read-a-thons/e/${r.slug}/organize?k=${encodeURIComponent(r.key)}&new=1`);
       } else {
@@ -398,11 +403,15 @@ export function EventForm({
         </Field>
       </fieldset>
 
-      <fieldset className="space-y-4">
-        <legend className="serif text-heading">Your private organizer link</legend>
-        <span id="f-email" />
-        <OrganizerEmail what="read-a-thon" defaultValue={filled?.priv.email || undefined} error={e("email")} />
-      </fieldset>
+      {/* Signed in, the read-a-thon goes on the account, and the account's email is how we reach you (Jordan, 12 Dec:
+          "Is this private organizer link necessary? I'm already signed into my account"). */}
+      {!signedIn && (
+        <fieldset className="space-y-4">
+          <legend className="serif text-heading">Your private organizer link</legend>
+          <span id="f-email" />
+          <OrganizerEmail what="read-a-thon" defaultValue={filled?.priv.email || undefined} error={e("email")} />
+        </fieldset>
+      )}
 
       {/* Next to the button too, so a Save that didn't go through never looks like one that did. */}
       {err && (

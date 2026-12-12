@@ -304,3 +304,27 @@ select.field {
   background-size: 1.1rem;
   text-overflow: ellipsis;
 }
+
+/* Fields never run past the edge of a phone (Jordan, 12 Dec: the read-a-thon Date and Reply by boxes did).
+   Two causes, both fixed here for every form on the site:
+   1. A <fieldset> is as wide as its widest child by default (min-width: min-content), so one wide field
+      stretches the whole group past the screen. Let fieldsets shrink like any other box.
+   2. iOS Safari draws date and time inputs at their own fixed width and ignores width: 100%. Take its native
+      look away there (only there: the desktop calendar button stays) and let the box shrink to fit. */
+fieldset {
+  min-width: 0;
+}
+input.field:is([type="date"], [type="time"], [type="datetime-local"], [type="month"]) {
+  min-width: 0;
+  max-width: 100%;
+}
+@supports (-webkit-touch-callout: none) {
+  input.field:is([type="date"], [type="time"], [type="datetime-local"], [type="month"]) {
+    -webkit-appearance: none;
+    appearance: none;
+    text-align: left;
+  }
+  input.field::-webkit-date-and-time-value {
+    text-align: left;
+  }
+}

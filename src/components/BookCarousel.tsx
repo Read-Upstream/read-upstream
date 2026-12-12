@@ -27,6 +27,9 @@ export type CarouselBook = {
  * <DemoPhone>), and it always drifts slowly left on its own, like a current carrying the books past.
  * It opens centred on `center` (the best book; x.5 centres between two) and loops:
  * scroll far enough either way and you come back round to where you started.
+ * It loops only when a book can never be on screen twice at once (the row is wider than the screen by at least a book).
+ * A shorter row (three proposed books on a phone) is drawn once and simply scrolls, with no drift and no wraparound
+ * (Jordan, 12 Dec: "a repeated cycle of proposed books ... I don't want that").
  * The drift stops while someone hovers, touches, scrolls or tabs into it, and for anyone who asks for less motion.
  * The list is drawn three times; when you settle in the outer copies we jump, unseen, to the same spot in the middle one.
  * When every book fits on screen at once there's nothing to scroll: the books sit still in a row, lined up with the page text.
@@ -45,6 +48,8 @@ export function BookCarousel({
   const [ready, setReady] = useState(false);
   /** Every book fits on screen: draw them once, no loop, no drift, no arrows. */
   const [fits, setFits] = useState(false);
+  /** Too few books to loop without one showing twice: draw them once, no loop, no drift (but it may still scroll). */
+  const [once, setOnce] = useState(false);
   /** Drift waits until this time (performance.now()) after someone scrolls it themselves. */
   const restUntil = useRef(0);
   /** Set while drifting: holds the drift off for a few seconds (the arrow buttons sit outside the scroller). */
@@ -57,7 +62,9 @@ export function BookCarousel({
       const item = el.querySelector<HTMLElement>("li");
       if (!item) return;
       const gap = 16; // gap-4
-      setFits(books.length * (item.offsetWidth + gap) + gap <= el.clientWidth);
+      const row = books.length * (item.offsetWidth + gap) + gap;
+      setFits(row <= el.clientWidth);
+      setOnce(row < el.clientWidth + item.offsetWidth + gap);
     };
     measure();
     window.addEventListener("resize", measure);
@@ -78,12 +85,12 @@ export function BookCarousel({
       const b = mid(Math.ceil(center));
       if (a !== null && b !== null) el.scrollLeft = (a + b) / 2 - el.clientWidth / 2;
     };
-    if (fits) el.scrollLeft = 0;
+    if (once) el.scrollLeft = 0;
     else place();
     setReady(true);
     let timer: ReturnType<typeof setTimeout> | undefined;
     const settle = () => {
-      if (fits) return;
+      if (once) return;
       const w = copy();
       if (el.scrollLeft < w * 0.5) el.scrollLeft += w;
       else if (el.scrollLeft > w * 1.5) el.scrollLeft -= w;
@@ -94,7 +101,7 @@ export function BookCarousel({
     };
     el.addEventListener("scroll", onScroll, { passive: true });
     const onResize = () => {
-      if (!fits) place();
+      if (!once) place();
     };
     window.addEventListener("resize", onResize);
     return () => {
@@ -102,11 +109,11 @@ export function BookCarousel({
       el.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onResize);
     };
-  }, [center, fits]);
+  }, [center, once]);
 
   useEffect(() => {
     const el = ref.current;
-    if (!el || !ready || fits) return;
+    if (!el || !ready || once) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const SPEED = 18; // pixels a second: slow enough to read the titles going by
     let pos = el.scrollLeft;
@@ -147,7 +154,7 @@ export function BookCarousel({
       el.removeEventListener("touchstart", pause);
       el.removeEventListener("wheel", pause);
     };
-  }, [ready, fits]);
+  }, [ready, once]);
 
   const nudge = (dir: 1 | -1) => {
     const el = ref.current;
@@ -166,8 +173,8 @@ export function BookCarousel({
         className={`overflow-x-auto pb-3 [scrollbar-width:none] focus-visible:outline-2 focus-visible:outline-accent ${ready ? "opacity-100" : "opacity-0"} transition-opacity duration-300`}
       >
         {/* Edge to edge but only a few books: start them where the page's text starts, not at the window's edge. */}
-        <ol className={`flex w-max gap-4 ${fits ? "pr-2 pl-[max(1rem,calc((var(--device-w,100vw)_-_var(--container-page))_/_2_+_1rem))]" : "px-2"}`}>
-          {(fits ? [1] : [0, 1, 2]).flatMap((c) =>
+        <ol className={`flex w-max gap-4 ${once ? "pr-2 pl-[max(1rem,calc((var(--device-w,100vw)_-_var(--container-page))_/_2_+_1rem))]" : "px-2"}`}>
+          {(once ? [1] : [0, 1, 2]).flatMap((c) =>
             books.map((b, i) => (
               <li
                 key={`${c}-${i}`}

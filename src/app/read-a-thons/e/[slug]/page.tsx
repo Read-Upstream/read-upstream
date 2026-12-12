@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getEvent, getInvite, marathonCover } from "@/lib/marathon-events";
+import { getEvent, getInvite, marathonCover, organizesEvent } from "@/lib/marathon-events";
 import { shareMeta } from "@/lib/share";
 import { eventMarathon } from "@/lib/book-marathon";
 import { eventTitle } from "@/lib/marathon-event-types";
@@ -28,12 +28,12 @@ export default async function EventPage({ params, searchParams }: PageProps<"/re
   const ev = await getInvite(slug);
   const m = ev && eventMarathon(ev.details);
   if (!ev || !m) notFound();
-  const [cover, me] = await Promise.all([marathonCover(m).catch(() => null), currentPerson()]);
+  const [cover, me, mine] = await Promise.all([marathonCover(m).catch(() => null), currentPerson(), organizesEvent(slug)]);
   // Signed in: a way back to My Account's My Events tab (Jordan, 11 Dec). Families without an account: back to Read-a-thons.
   const top = (
     <>
       <Breadcrumbs items={[me ? eventsRoot : { label: "Read-a-thons", href: "/read-a-thons" }, { label: eventTitle(m.title) }]} className="mb-6" />
-      <OrganizerBar slug={ev.slug} saved={saved} />
+      <OrganizerBar slug={ev.slug} saved={saved} mine={mine} />
     </>
   );
   return <EventInviteView ev={ev} m={m} cover={cover} top={top} />;

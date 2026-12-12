@@ -20,6 +20,7 @@ import { trackMarathonReply } from "@/lib/connections";
 import { ASKABLE_HELPS, audienceText, HELPS, type Answer, type EventDetails, type EventPrivate, type Help, type Where } from "@/lib/marathon-event-types";
 import { townPoint } from "@/lib/address";
 import { AUDIENCE_LABEL, isAudience } from "@/lib/clubs";
+import { currentPerson } from "@/lib/members";
 
 const clean = (v: unknown, len: number) => String(v ?? "").trim().replace(/\s+/g, " ").slice(0, len);
 const cleanBlock = (v: unknown, len: number) => String(v ?? "").replace(/\r/g, "").trim().slice(0, len);
@@ -55,7 +56,7 @@ export type EventFormState = { status: "idle" | "error"; message: string; field?
  * invite made before them must still save when edited, or its organizer is stuck on a form that won't take
  * their changes (Jordan, 10 Dec: "The changes I'm making ... are not saving").
  */
-function parseEvent(form: FormData, isNew: boolean): { details: EventDetails; priv: EventPrivate; setDate: string | null } | { field: string; message: string } {
+function parseEvent(form: FormData, isNew: boolean, accountEmail?: string): { details: EventDetails; priv: EventPrivate; setDate: string | null } | { field: string; message: string } {
   const id = String(form.get("marathonId") ?? "");
   let book: OwnBook | undefined;
   if (id === OWN_BOOK_ID) {
@@ -78,7 +79,8 @@ function parseEvent(form: FormData, isNew: boolean): { details: EventDetails; pr
     end: TIME.test(String(form.get(`day${i}end`))) ? String(form.get(`day${i}end`)) : d.end,
   }));
   const formsUrl = clean(form.get("formsUrl"), 300);
-  const email = clean(form.get("email"), 254).toLowerCase();
+  // Signed in, the form has no email field: the account's email is how we reach the organizer (Jordan, 12 Dec).
+  const email = form.has("email") ? clean(form.get("email"), 254).toLowerCase() : (accountEmail ?? "");
   const replyBy = String(form.get("replyBy") ?? "");
   const rawAudience = form.get("audience");
   const audienceKind = isAudience(rawAudience) ? rawAudience : undefined;
@@ -151,7 +153,7 @@ async function whereOf(form: FormData, town: string): Promise<Where> {
 
 export async function createMarathonEvent(_prev: EventFormState, form: FormData): Promise<EventFormState> {
   if (clean(form.get("website"), 100)) return { status: "error", message: "Something went wrong. Please try again." };
-  const p = parseEvent(form, true);
+  const p = parseEvent(form, true, (await currentPerson())?.email);
   if ("field" in p) return { status: "error", ...p };
   const bookPart = p.details.book ? slugify(p.details.book.title).slice(0, 30) : p.details.marathonId;
   const base = `${slugify(p.details.group).slice(0, 40) || "group"}-${bookPart}`.replace(/-+$/g, "");
@@ -162,10 +164,11 @@ export async function createMarathonEvent(_prev: EventFormState, form: FormData)
 }
 
 export async function saveMarathonEvent(slug: string, key: string, form: FormData): Promise<EventFormState> {
-  const p = parseEvent(form, false);
-  if ("field" in p) return { status: "error", ...p };
   const before = await organizerEvent(slug, key);
   if (!before) return { status: "error", message: "That organizer link didn't work." };
+  // No email field (it's on the organizer's account): keep the one on file.
+  const p = parseEvent(form, false, before.priv.email || (await currentPerson())?.email);
+  if ("field" in p) return { status: "error", ...p };
   // Proposing keeps a date already picked from the options, if it's still one of them. A date that was set
   // outright (one date, no options) is not a pick: switching to "propose" reopens it, so the invite and the
   // homepage listing say "Date to be picked" instead of the old date (Jordan, 11 Dec).
