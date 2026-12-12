@@ -12,6 +12,7 @@
 //  - a divider line (border-t/b/y, divide-y, <hr>) between rows or in-page blocks: use spacing instead.
 //    Section edges stay (the header's bottom, a full-width band's edges, a panel's or table head's rule):
 //    mark those with a `section-edge` comment
+//  - a text field that saves on blur or as you type ("permanent edit mode"): Saved, then edit (Jordan, 11 Dec)
 //  - a placeholder that could pass for a real answer, or a field prefilled with one (/design-system#placeholders)
 // Exempt a line with a `token-exempt` comment that says why.
 import { readFileSync, readdirSync, statSync } from "node:fs";
@@ -41,6 +42,7 @@ const checks = [
   [/(?:^|[\s"'`:])text-(?:display|lg)\b/, "retired type size: seven type styles only (Jordan, 11 Dec). Use text-title for display, and text-base (body) or text-subheading (serif lines) for lg"],
   [/(?:^|[\s"'`:])text-\[\d[\d.]*(?:rem|em|px)\]/, "one-off type size: use one of the seven type tokens (/design-system#type)"],
   [/(?:^|[\s"'`:@])(?:border-[tbyx]|divide-[xy])(?![\w-])|<hr\b/, "divider line: no dividers between rows or in-page blocks (Jordan, 11 Dec). Give them room with spacing (mt-*, py-*, space-y-*). A section edge (header, full-width band, panel or table head) is fine: mark it /* section-edge */"],
+  [/onBlur=\{[^}]*\b(?:flush|persist|save\w*)\(|\bsaves? as (?:you|they) type\b/i, "permanent edit mode: a saved field must read as text with an Edit button, and open fields save only from Save (SavedFacts + EditActions, /design-system#saved-then-edit). Jordan has asked for this repeatedly (11 Dec)"],
   [/<h1\b/, "page title: use <PageTitle> from @/components/PageTitle, so the gap to the first row of controls is the same on every page (Jordan, 11 Dec)"],
 ];
 /** Files allowed to draw an <h1> themselves: the component, and share images (not pages). */

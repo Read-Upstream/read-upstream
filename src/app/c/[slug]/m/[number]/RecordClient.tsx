@@ -1,12 +1,10 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { getRecord, saveNote, type RecordSnapshot } from "@/app/actions";
+import { EditActions, Fact, SavedFacts } from "@/components/Saved";
 import { Stars } from "@/components/Stars";
 import { addDays, formatDate, isUndated } from "@/lib/dates";
-
-type Field = "questions" | "who_should_read" | "books_mentioned" | "next_book";
-type SaveState = "idle" | "saving" | "saved" | "error";
 
 function padQuestions(q: string[]) {
   const out = [...q];
@@ -14,9 +12,14 @@ function padQuestions(q: string[]) {
   return out;
 }
 
+const clean = (xs: string[]) => xs.map((x) => x.trim()).filter(Boolean);
+
 /**
  * The meeting record, filled in together by signed-in members on the meeting page.
  * Stars and reviews are each member's own, in "Your take on the book" above; this is the shared part.
+ *
+ * Saved, then edit (Jordan, 11 Dec): once saved, the record and the next meeting read as text with Edit and
+ * Add buttons. Fields show only while someone is editing, and close on Save or Cancel.
  */
 export function RecordClient({
   slug,
@@ -38,48 +41,12 @@ export function RecordClient({
   const [snap, setSnap] = useState(initial);
   const ref = { slug, number };
 
-  const notes = initial.meeting.notes;
-  // No date filled in for them: many clubs decide the next date together at the end of the meeting.
-  const defaultDate = "";
-  const knownNext = initial.next && !isUndated(initial.next.date) ? initial.next.date : "";
-  const [questions, setQuestions] = useState<string[]>(padQuestions(notes?.questions ?? []));
-  const [who, setWho] = useState(notes?.who_should_read ?? "");
-  const [mentioned, setMentioned] = useState((notes?.books_mentioned ?? []).join("\n"));
-  const [nextTitle, setNextTitle] = useState(notes?.next_book_title ?? initial.next?.book_title ?? "");
-  const [nextDate, setNextDate] = useState(notes?.next_date ?? (knownNext || defaultDate));
-  const [saveStates, setSaveStates] = useState<Record<Field, SaveState>>({
-    questions: "idle",
-    who_should_read: "idle",
-    books_mentioned: "idle",
-    next_book: "idle",
-  });
-  const [error, setError] = useState("");
-  // Once the next meeting is saved it shows as a summary with Change, not a form that looks unsaved (Jordan, 11 Dec).
-  const [editingNext, setEditingNext] = useState(!initial.next);
-
-  // Fields with unsaved local edits are never overwritten by polling.
-  const dirty = useRef<Record<Field, boolean>>({ questions: false, who_should_read: false, books_mentioned: false, next_book: false });
-  const timers = useRef<Partial<Record<Field, ReturnType<typeof setTimeout>>>>({});
-  const versions = useRef<Record<Field, number>>({ questions: 0, who_should_read: 0, books_mentioned: 0, next_book: 0 });
-
-  function applySnapshot(s: RecordSnapshot) {
-    setSnap(s);
-    const n = s.meeting.notes;
-    if (!dirty.current.questions) setQuestions(padQuestions(n?.questions ?? []));
-    if (!dirty.current.who_should_read) setWho(n?.who_should_read ?? "");
-    if (!dirty.current.books_mentioned) setMentioned((n?.books_mentioned ?? []).join("\n"));
-    if (!dirty.current.next_book && (n?.next_book_title || n?.next_date)) {
-      setNextTitle(n?.next_book_title ?? "");
-      setNextDate(n?.next_date ?? defaultDate);
-    }
-  }
-
   useEffect(() => {
     if (demo) return;
     let alive = true;
     const poll = async () => {
       const s = await getRecord({ slug, number }).catch(() => null);
-      if (alive && s) applySnapshot(s);
+      if (alive && s) setSnap(s);
     };
     const t = setInterval(() => {
       if (document.visibilityState === "visible") poll();
@@ -90,38 +57,10 @@ export function RecordClient({
     };
   }, [slug, number, demo]);
 
-  async function persist(field: Field, value: unknown) {
+  async function refresh() {
     if (demo) return;
-    const version = versions.current[field];
-    setSaveStates((s) => ({ ...s, [field]: "saving" }));
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    const r = await saveNote(ref, { field, value } as any).catch(() => null);
-    if (r?.ok) {
-      // Only accept the server's copy again if nothing was typed while saving.
-      if (versions.current[field] === version) dirty.current[field] = false;
-      setSaveStates((s) => ({ ...s, [field]: "saved" }));
-      setError("");
-      if (field === "next_book") setEditingNext(false);
-      const fresh = await getRecord(ref).catch(() => null);
-      if (fresh) applySnapshot(fresh);
-    } else {
-      setSaveStates((s) => ({ ...s, [field]: "error" }));
-      setError(r && !r.ok ? r.error : "Couldn't save. Check your connection and try again.");
-    }
-  }
-
-  function edit(field: Exclude<Field, "next_book">, value: unknown, delay = 1200) {
-    dirty.current[field] = true;
-    versions.current[field] += 1;
-    setSaveStates((s) => ({ ...s, [field]: "idle" }));
-    clearTimeout(timers.current[field]);
-    timers.current[field] = setTimeout(() => persist(field, value), delay);
-  }
-
-  function flush(field: Exclude<Field, "next_book">, value: unknown) {
-    if (!dirty.current[field]) return;
-    clearTimeout(timers.current[field]);
-    persist(field, value);
+    const fresh = await getRecord(ref).catch(() => null);
+    if (fresh) setSnap(fresh);
   }
 
   const r = snap.meeting.results;
@@ -142,13 +81,101 @@ export function RecordClient({
         )}
       </div>
 
-      {/* Shared fields: any member can edit */}
-      <section className="card space-y-6 p-5" aria-labelledby="together">
-        <div>
-          <h3 id="together" className="text-subheading">Together</h3>
-          <p className="mt-1 text-sm text-fg-muted">Any member can fill these in. Changes save as you type and show on everyone&rsquo;s phone.</p>
-        </div>
+      <Together slug={slug} number={number} m={m} demo={demo} refresh={refresh} />
+      <NextMeeting slug={slug} number={number} m={m} next={snap.next} meetingTime={meetingTime} titles={titles} demo={demo} refresh={refresh} />
+    </div>
+  );
+}
 
+type Saver = { slug: string; number: number; demo: boolean; refresh: () => Promise<void> };
+
+/** Questions, who should read it and books mentioned: any member can edit, one Save for all three. */
+function Together({ slug, number, m, demo, refresh }: Saver & { m: RecordSnapshot["meeting"] }) {
+  const n = m.notes;
+  const savedQuestions = clean(n?.questions ?? []);
+  const savedWho = (n?.who_should_read ?? "").trim();
+  const savedBooks = clean(n?.books_mentioned ?? []);
+  const anything = savedQuestions.length > 0 || savedWho !== "" || savedBooks.length > 0;
+
+  const [editing, setEditing] = useState(!anything);
+  const [questions, setQuestions] = useState<string[]>(padQuestions(savedQuestions));
+  const [who, setWho] = useState(savedWho);
+  const [mentioned, setMentioned] = useState(savedBooks.join("\n"));
+  const [pending, setPending] = useState(false);
+  const [error, setError] = useState("");
+
+  // Opens the fields with what is saved now (another member may have changed it since this page loaded).
+  function open(addQuestion = false) {
+    const q = padQuestions(savedQuestions);
+    setQuestions(addQuestion && savedQuestions.length >= 2 && q.length < 5 ? [...q, ""] : q);
+    setWho(savedWho);
+    setMentioned(savedBooks.join("\n"));
+    setError("");
+    setEditing(true);
+  }
+
+  async function save() {
+    if (demo) return setEditing(false);
+    setPending(true);
+    setError("");
+    const ref = { slug, number };
+    const q = clean(questions);
+    const b = clean(mentioned.split("\n"));
+    const jobs: Promise<{ ok: boolean; error?: string } | null>[] = [];
+    if (q.join("\n") !== savedQuestions.join("\n")) jobs.push(saveNote(ref, { field: "questions", value: q }).catch(() => null));
+    if (who.trim() !== savedWho) jobs.push(saveNote(ref, { field: "who_should_read", value: who.trim() }).catch(() => null));
+    if (b.join("\n") !== savedBooks.join("\n")) jobs.push(saveNote(ref, { field: "books_mentioned", value: b }).catch(() => null));
+    const results = await Promise.all(jobs);
+    const failed = results.find((x) => !x?.ok);
+    if (failed !== undefined) {
+      setError(failed?.error ?? "Couldn't save. Check your connection and try again.");
+    } else {
+      await refresh();
+      setEditing(false);
+    }
+    setPending(false);
+  }
+
+  if (!editing)
+    return (
+      <section className="card p-5" aria-labelledby="together">
+        <h3 id="together" className="text-subheading">Together</h3>
+        <SavedFacts className="mt-3" note="Any member can change these." onEdit={() => open()}>
+          <Fact label="Questions the book raised" wide>
+            {savedQuestions.length > 0 && (
+              <ol className="list-decimal space-y-1 pl-5">
+                {savedQuestions.map((q, i) => <li key={i}>{q}</li>)}
+              </ol>
+            )}
+          </Fact>
+          <Fact label="Who should read it" wide>{savedWho}</Fact>
+          <Fact label="Books mentioned" wide>
+            {savedBooks.length > 0 && (
+              <ul className="list-fish space-y-1">
+                {savedBooks.map((b, i) => <li key={i}>{b}</li>)}
+              </ul>
+            )}
+          </Fact>
+        </SavedFacts>
+        {savedQuestions.length < 5 && (
+          <button type="button" onClick={() => open(true)} className="btn-secondary btn-sm mt-3">
+            + Add a question
+          </button>
+        )}
+      </section>
+    );
+
+  return (
+    <section className="card p-5" aria-labelledby="together">
+      <h3 id="together" className="text-subheading">Together</h3>
+      <p className="mt-1 text-sm text-fg-muted">Any member can fill these in. Everyone sees them once you save.</p>
+      <form
+        className="mt-5 space-y-6"
+        onSubmit={(e) => {
+          e.preventDefault();
+          save();
+        }}
+      >
         <fieldset>
           <legend className="label">Questions the book raised (2 to 5)</legend>
           <div className="space-y-2">
@@ -159,26 +186,17 @@ export function RecordClient({
                 value={q}
                 aria-label={`Question ${i + 1}`}
                 placeholder={i === 0 ? "e.g. What did the West get right that we've forgotten?" : undefined}
-                onChange={(e) => {
-                  const next = questions.map((x, j) => (j === i ? e.target.value : x));
-                  setQuestions(next);
-                  edit("questions", next);
-                }}
-                onBlur={() => flush("questions", questions)}
+                onChange={(e) => setQuestions(questions.map((x, j) => (j === i ? e.target.value : x)))}
+                maxLength={300}
                 className="field resize-none"
               />
             ))}
           </div>
           {questions.length < 5 && (
-            <button
-              type="button"
-              onClick={() => setQuestions([...questions, ""])}
-              className="mt-2 min-h-12 font-semibold underline"
-            >
+            <button type="button" onClick={() => setQuestions([...questions, ""])} className="mt-2 min-h-12 font-semibold underline">
               + Add a question
             </button>
           )}
-          <SaveNote s={saveStates.questions} />
         </fieldset>
 
         <div>
@@ -187,117 +205,103 @@ export function RecordClient({
             id="who"
             value={who}
             placeholder="e.g. Any dad who thinks history is boring"
-            onChange={(e) => {
-              setWho(e.target.value);
-              edit("who_should_read", e.target.value);
-            }}
-            onBlur={() => flush("who_should_read", who)}
+            onChange={(e) => setWho(e.target.value)}
+            maxLength={300}
             className="field"
           />
-          <SaveNote s={saveStates.who_should_read} />
         </div>
 
         <div>
           <label htmlFor="mentioned" className="label">Books mentioned (one per line)</label>
-          <textarea
-            id="mentioned"
-            rows={3}
-            value={mentioned}
-            onChange={(e) => {
-              setMentioned(e.target.value);
-              edit("books_mentioned", e.target.value.split("\n"));
-            }}
-            onBlur={() => flush("books_mentioned", mentioned.split("\n"))}
-            className="field"
-          />
-          <SaveNote s={saveStates.books_mentioned} />
+          <textarea id="mentioned" rows={3} value={mentioned} onChange={(e) => setMentioned(e.target.value)} className="field" />
         </div>
 
-        <fieldset className="space-y-3 pt-5">
-          <legend className="sr-only">Next meeting</legend>
-          <h3 className="text-subheading">Next book and date</h3>
-          {snap.next && !editingNext ? (
-            <div className="space-y-3">
-              <p className="font-semibold" aria-live="polite">
-                Saved: No. {snap.next.number},{" "}
-                {isUndated(snap.next.date) ? "date to be set" : formatDate(snap.next.date)}
-                {snap.next.book_title ? `, ${snap.next.book_title}` : ", book to be chosen"}.
-              </p>
-              <p className="text-sm text-fg-muted">It&rsquo;s on the club page.</p>
-              <button type="button" onClick={() => setEditingNext(true)} className="btn-secondary">
-                Change
-              </button>
-            </div>
-          ) : (
-            <>
-              <div>
-                <label htmlFor="nextTitle" className="label">Next book</label>
-                <input
-                  id="nextTitle"
-                  list="titles"
-                  value={nextTitle}
-                  onChange={(e) => {
-                    dirty.current.next_book = true;
-                    versions.current.next_book += 1;
-                    setNextTitle(e.target.value);
-                    setSaveStates((s) => ({ ...s, next_book: "idle" }));
-                  }}
-                  className="field"
-                  autoComplete="off"
-                />
-                <datalist id="titles">
-                  {titles.map((t) => <option key={t} value={t} />)}
-                </datalist>
-              </div>
-              <div>
-                <label htmlFor="nextDate" className="label">Date{meetingTime ? ` (at ${meetingTime})` : ""}</label>
-                <input
-                  id="nextDate"
-                  type="date"
-                  value={nextDate}
-                  min={addDays(m.date, 1)}
-                  onChange={(e) => {
-                    dirty.current.next_book = true;
-                    versions.current.next_book += 1;
-                    setNextDate(e.target.value);
-                    setSaveStates((s) => ({ ...s, next_book: "idle" }));
-                  }}
-                  className="field"
-                />
-              </div>
-              <button
-                type="button"
-                disabled={saveStates.next_book === "saving" || (!nextDate && !nextTitle.trim())}
-                onClick={() => persist("next_book", { title: nextTitle.trim(), date: nextDate })}
-                className="btn-primary w-full"
-              >
-                {saveStates.next_book === "saving" ? "Saving…" : "Save the next meeting"}
-              </button>
-              <p className="text-sm text-fg-muted">No date yet? Leave it blank and decide it next time.</p>
-              {snap.next && (
-                <button type="button" onClick={() => {
-                    dirty.current.next_book = false;
-                    applySnapshot(snap);
-                    setEditingNext(false);
-                  }}
-                  className="min-h-12 font-semibold underline">
-                  Keep it as it is
-                </button>
-              )}
-            </>
-          )}
-        </fieldset>
-
         {error && <p role="alert" className="font-semibold">{error}</p>}
-      </section>
-    </div>
+        <EditActions pending={pending} onCancel={anything ? () => setEditing(false) : undefined} />
+      </form>
+    </section>
   );
 }
 
-function SaveNote({ s }: { s: SaveState }) {
+/** The next book and date: saved, it reads as the meeting it made, with Change. */
+function NextMeeting({
+  slug,
+  number,
+  m,
+  next,
+  meetingTime,
+  titles,
+  demo,
+  refresh,
+}: Saver & { m: RecordSnapshot["meeting"]; next: RecordSnapshot["next"]; meetingTime: string | null; titles: string[] }) {
+  const n = m.notes;
+  const savedTitle = n?.next_book_title ?? next?.book_title ?? "";
+  const savedDate = n?.next_date ?? (next && !isUndated(next.date) ? next.date : "");
+  const [editing, setEditing] = useState(!next);
+  const [title, setTitle] = useState(savedTitle);
+  const [date, setDate] = useState(savedDate);
+  const [pending, setPending] = useState(false);
+  const [error, setError] = useState("");
+
+  function open() {
+    setTitle(savedTitle);
+    setDate(savedDate);
+    setError("");
+    setEditing(true);
+  }
+
+  async function save() {
+    if (demo) return setEditing(false);
+    setPending(true);
+    setError("");
+    const r = await saveNote({ slug, number }, { field: "next_book", value: { title: title.trim(), date } }).catch(() => null);
+    if (r?.ok) {
+      await refresh();
+      setEditing(false);
+    } else {
+      setError(r && !r.ok ? r.error : "Couldn't save. Check your connection and try again.");
+    }
+    setPending(false);
+  }
+
+  if (next && !editing)
+    return (
+      <section className="card p-5" aria-labelledby="next-meeting">
+        <h3 id="next-meeting" className="text-subheading">Next book and date</h3>
+        <SavedFacts className="mt-3" note={`Meeting No. ${next.number}, on the club page.`} onEdit={open} editLabel="Change">
+          <Fact label="Next book">{next.book_title ?? "To be chosen"}</Fact>
+          <Fact label="Date">
+            {isUndated(next.date) ? "To be set" : `${formatDate(next.date)}${meetingTime ? ` at ${meetingTime}` : ""}`}
+          </Fact>
+        </SavedFacts>
+      </section>
+    );
+
   return (
-    <p className="mt-1 min-h-5 text-xs text-fg-muted" aria-live="polite">
-      {s === "saving" ? "Saving…" : s === "saved" ? "Saved" : s === "error" ? "Not saved" : ""}
-    </p>
+    <section className="card p-5" aria-labelledby="next-meeting">
+      <h3 id="next-meeting" className="text-subheading">Next book and date</h3>
+      <form
+        className="mt-4 space-y-3"
+        onSubmit={(e) => {
+          e.preventDefault();
+          save();
+        }}
+      >
+        <div>
+          <label htmlFor="nextTitle" className="label">Next book</label>
+          <input id="nextTitle" list="titles" value={title} onChange={(e) => setTitle(e.target.value)} className="field" autoComplete="off" />
+          <datalist id="titles">
+            {titles.map((t) => <option key={t} value={t} />)}
+          </datalist>
+        </div>
+        <div>
+          <label htmlFor="nextDate" className="label">Date{meetingTime ? ` (at ${meetingTime})` : ""}</label>
+          <input id="nextDate" type="date" value={date} min={addDays(m.date, 1)} onChange={(e) => setDate(e.target.value)} className="field" />
+        </div>
+        <p className="text-sm text-fg-muted">No date yet? Leave it blank and decide it next time.</p>
+        {error && <p role="alert" className="font-semibold">{error}</p>}
+        <EditActions pending={pending} onCancel={next ? () => setEditing(false) : undefined} saveLabel="Save the next meeting" />
+      </form>
+    </section>
   );
 }

@@ -18,7 +18,7 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 
 ## Read Upstream design rules agents keep missing
 
-- **Saved, then edit.** Once something is saved, show it as read-only information (`SavedFacts` + `Fact` from `src/components/Saved.tsx`) with one Edit button. Open fields belong only in the Edit view (Save and Cancel), which closes on save. Never leave a saved form sitting open with a "Saved." note. Jordan has asked for this more than once; it applies to every form on the site. Switches that save on change are settings and are fine.
+- **Saved, then edit.** Once something is saved, show it as read-only information (`SavedFacts` + `Fact` from `src/components/Saved.tsx`) with one Edit button. Open fields belong only in the Edit view (Save and Cancel), which closes on save. Never leave a saved form sitting open with a "Saved." note. Jordan has asked for this more than once; it applies to every form on the site. Switches that save on change are settings and are fine. No autosave text fields either (no save on blur, no "saves as you type"): the meeting record lived in permanent edit mode until Jordan caught it again on 11 Dec. `npm run lint` now fails on both.
 - **Fish bullets.** Bulleted lists use `list-fish`, never hyphens, dashes or `list-disc` (lint fails on them).
 - **Book rows.** Every horizontal row of book covers is `BookCarousel`, full device width (the default `bleed`), with covers bottom-aligned so the text under them lines up.
 - **One page width.** Every page's outer box is `page` (see /design-system).
