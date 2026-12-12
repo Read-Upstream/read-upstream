@@ -37,6 +37,14 @@ export function CopyShare({
   const [copied, setCopied] = useState(false);
   const canShare = asPhone || (typeof navigator !== "undefined" && typeof navigator.share === "function");
 
+  // Many share targets (Messages on a Mac, WhatsApp, Gmail) keep `text` and drop `url`, which sent
+  // "Join me at …:" with no link (Jordan, 11 Dec). So the link always goes in the text itself.
+  function share() {
+    const body = text ? (text.includes(url) ? text : `${text} ${url}`) : undefined;
+    const data: ShareData = body ? { title, text: body } : { title, url };
+    navigator.share(data).catch(() => {});
+  }
+
   async function copy() {
     try {
       await navigator.clipboard.writeText(copyText ?? url);
@@ -53,7 +61,7 @@ export function CopyShare({
         <button
           type="button"
           className={`${secondary ? "btn-secondary" : "btn-primary"} gap-2`}
-          onClick={() => navigator.share({ url, text, title }).catch(() => {})}
+          onClick={share}
         >
           <ShareIcon size={20} onSalmon={!secondary} />
           {shareLabel}

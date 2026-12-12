@@ -54,6 +54,8 @@ export function RecordClient({
     next_book: "idle",
   });
   const [error, setError] = useState("");
+  // Once the next meeting is saved it shows as a summary with Change, not a form that looks unsaved (Jordan, 11 Dec).
+  const [editingNext, setEditingNext] = useState(!initial.next);
 
   // Fields with unsaved local edits are never overwritten by polling.
   const dirty = useRef<Record<Field, boolean>>({ questions: false, who_should_read: false, books_mentioned: false, next_book: false });
@@ -99,6 +101,7 @@ export function RecordClient({
       if (versions.current[field] === version) dirty.current[field] = false;
       setSaveStates((s) => ({ ...s, [field]: "saved" }));
       setError("");
+      if (field === "next_book") setEditingNext(false);
       const fresh = await getRecord(ref).catch(() => null);
       if (fresh) applySnapshot(fresh);
     } else {
@@ -213,55 +216,75 @@ export function RecordClient({
         <fieldset className="space-y-3 pt-5">
           <legend className="sr-only">Next meeting</legend>
           <h3 className="text-subheading">Next book and date</h3>
-          <div>
-            <label htmlFor="nextTitle" className="label">Next book</label>
-            <input
-              id="nextTitle"
-              list="titles"
-              value={nextTitle}
-              onChange={(e) => {
-                dirty.current.next_book = true;
-                versions.current.next_book += 1;
-                setNextTitle(e.target.value);
-                setSaveStates((s) => ({ ...s, next_book: "idle" }));
-              }}
-              className="field"
-              autoComplete="off"
-            />
-            <datalist id="titles">
-              {titles.map((t) => <option key={t} value={t} />)}
-            </datalist>
-          </div>
-          <div>
-            <label htmlFor="nextDate" className="label">Date{meetingTime ? ` (at ${meetingTime})` : ""}</label>
-            <input
-              id="nextDate"
-              type="date"
-              value={nextDate}
-              min={addDays(m.date, 1)}
-              onChange={(e) => {
-                dirty.current.next_book = true;
-                versions.current.next_book += 1;
-                setNextDate(e.target.value);
-                setSaveStates((s) => ({ ...s, next_book: "idle" }));
-              }}
-              className="field"
-            />
-          </div>
-          <button
-            type="button"
-            disabled={saveStates.next_book === "saving" || (!nextDate && !nextTitle.trim())}
-            onClick={() => persist("next_book", { title: nextTitle.trim(), date: nextDate })}
-            className="btn-primary w-full"
-          >
-            {saveStates.next_book === "saving" ? "Saving…" : "Save the next meeting"}
-          </button>
-          <p className="text-sm text-fg-muted">No date yet? Leave it blank and decide it next time.</p>
-          {snap.next && (
-            <p className="text-sm text-fg-muted" aria-live="polite">
-              On the club page: No. {snap.next.number}, {formatDate(snap.next.date)}
-              {snap.next.book_title ? `, ${snap.next.book_title}` : ", book to be chosen"}.
-            </p>
+          {snap.next && !editingNext ? (
+            <div className="space-y-3">
+              <p className="font-semibold" aria-live="polite">
+                Saved: No. {snap.next.number},{" "}
+                {isUndated(snap.next.date) ? "date to be set" : formatDate(snap.next.date)}
+                {snap.next.book_title ? `, ${snap.next.book_title}` : ", book to be chosen"}.
+              </p>
+              <p className="text-sm text-fg-muted">It&rsquo;s on the club page.</p>
+              <button type="button" onClick={() => setEditingNext(true)} className="btn-secondary">
+                Change
+              </button>
+            </div>
+          ) : (
+            <>
+              <div>
+                <label htmlFor="nextTitle" className="label">Next book</label>
+                <input
+                  id="nextTitle"
+                  list="titles"
+                  value={nextTitle}
+                  onChange={(e) => {
+                    dirty.current.next_book = true;
+                    versions.current.next_book += 1;
+                    setNextTitle(e.target.value);
+                    setSaveStates((s) => ({ ...s, next_book: "idle" }));
+                  }}
+                  className="field"
+                  autoComplete="off"
+                />
+                <datalist id="titles">
+                  {titles.map((t) => <option key={t} value={t} />)}
+                </datalist>
+              </div>
+              <div>
+                <label htmlFor="nextDate" className="label">Date{meetingTime ? ` (at ${meetingTime})` : ""}</label>
+                <input
+                  id="nextDate"
+                  type="date"
+                  value={nextDate}
+                  min={addDays(m.date, 1)}
+                  onChange={(e) => {
+                    dirty.current.next_book = true;
+                    versions.current.next_book += 1;
+                    setNextDate(e.target.value);
+                    setSaveStates((s) => ({ ...s, next_book: "idle" }));
+                  }}
+                  className="field"
+                />
+              </div>
+              <button
+                type="button"
+                disabled={saveStates.next_book === "saving" || (!nextDate && !nextTitle.trim())}
+                onClick={() => persist("next_book", { title: nextTitle.trim(), date: nextDate })}
+                className="btn-primary w-full"
+              >
+                {saveStates.next_book === "saving" ? "Saving…" : "Save the next meeting"}
+              </button>
+              <p className="text-sm text-fg-muted">No date yet? Leave it blank and decide it next time.</p>
+              {snap.next && (
+                <button type="button" onClick={() => {
+                    dirty.current.next_book = false;
+                    applySnapshot(snap);
+                    setEditingNext(false);
+                  }}
+                  className="min-h-12 font-semibold underline">
+                  Keep it as it is
+                </button>
+              )}
+            </>
           )}
         </fieldset>
 
