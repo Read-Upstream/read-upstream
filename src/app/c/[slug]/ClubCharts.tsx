@@ -101,7 +101,7 @@ function range(a: number, b: number) {
 function Tile({ label, value, note, serifNote = false }: { label: string; value: string; note: string; serifNote?: boolean }) {
   return (
     <div className="card p-4">
-      <p className="eyebrow">{label}</p>
+      <p className="text-sm font-semibold">{label}</p>
       <p className="serif mt-1 text-headline leading-none">{value}</p>
       <p className={`mt-2 line-clamp-2 text-xs text-fg-muted ${serifNote ? "serif text-sm italic" : ""}`}>{note}</p>
     </div>

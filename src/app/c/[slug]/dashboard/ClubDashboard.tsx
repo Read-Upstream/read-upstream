@@ -165,7 +165,7 @@ function MeetingHistory({ d, slug, idp, preview }: { d: Dashboard; slug: string;
 function Stat({ label, value, note }: { label: string; value: string; note: string }) {
   return (
     <div className="card p-4">
-      <p className="eyebrow">{label}</p>
+      <p className="text-sm font-semibold">{label}</p>
       <p className="serif mt-1 text-headline leading-none">{value}</p>
       <p className="mt-2 text-xs text-fg-muted">{note}</p>
     </div>
@@ -201,11 +201,11 @@ function NextUp({ d, slug, organize, idp, preview }: { d: Dashboard; slug: strin
         </span>
       </L>
       <div>
-        <p className="eyebrow">RSVPs</p>
+        <p className="text-sm font-semibold">RSVPs</p>
         <RsvpSummary rsvp={n.rsvp} className="mt-2" />
       </div>
       <div>
-        <p className="eyebrow">After that</p>
+        <p className="text-sm font-semibold">After that</p>
         {d.later.length ? (
           <ul className="mt-2 space-y-1 text-sm">
             {d.later.map((u) => (
@@ -296,7 +296,7 @@ function Reading({ d, idp }: { d: Dashboard; idp: string }) {
       <h2 id={`read${idp}`} className="text-heading">What you&rsquo;ve read</h2>
       {d.years.length > 1 && (
         <>
-          <p className="eyebrow mt-4">Books per year</p>
+          <p className="text-sm font-semibold mt-4">Books per year</p>
           <div className="mt-2 flex h-28 items-end gap-1.5" role="img" aria-label={d.years.map((y) => `${y.year}: ${y.books}`).join(", ")}>
             {d.years.map((y) => (
               <div key={y.year} className="flex h-full flex-1 flex-col items-center justify-end gap-1" title={`${y.year}: ${plural(y.books, "book")}`}>
@@ -310,7 +310,7 @@ function Reading({ d, idp }: { d: Dashboard; idp: string }) {
       )}
       {d.genres.length > 0 && (
         <>
-          <p className="eyebrow mt-5">By type{hasTargets ? " · tick shows your target" : ""}</p>
+          <p className="text-sm font-semibold mt-5">By type{hasTargets ? " · tick shows your target" : ""}</p>
           <ul className="mt-2 space-y-2">
             {d.genres.map((g) => {
               const share = d.tagged ? g.books / d.tagged : 0;
@@ -347,7 +347,7 @@ function Landed({ d, slug, idp, preview }: { d: Dashboard; slug: string; idp: st
       <h2 id={`landed${idp}`} className="text-heading">How the books landed</h2>
       {d.topRated.length ? (
         <>
-          <p className="eyebrow mt-4">Highest rated</p>
+          <p className="text-sm font-semibold mt-4">Highest rated</p>
           <ul className="mt-1">
             {d.topRated.map((b) => (
               <li key={b.number} className="flex items-center justify-between gap-3 py-2">
@@ -365,7 +365,7 @@ function Landed({ d, slug, idp, preview }: { d: Dashboard; slug: string; idp: st
       )}
       {d.leastFinished.length > 0 && (
         <>
-          <p className="eyebrow mt-5">Fewest finished</p>
+          <p className="text-sm font-semibold mt-5">Fewest finished</p>
           <ul className="mt-1">
             {d.leastFinished.map((b) => (
               <li key={b.number} className="flex items-center justify-between gap-3 py-2">
@@ -461,7 +461,7 @@ function Growth({ d, idp }: { d: Dashboard; idp: string }) {
       </dl>
       {s && s.total > 0 && (
         <>
-          <p className="eyebrow mt-4">Sign-ups, last 8 weeks</p>
+          <p className="text-sm font-semibold mt-4">Sign-ups, last 8 weeks</p>
           <div className="mt-2 flex h-16 items-end gap-1" role="img" aria-label={s.weeks.map((w) => `week of ${w.week}: ${w.count}`).join(", ")}>
             {s.weeks.map((w) => (
               <div key={w.week} className="flex h-full flex-1 items-end" title={`Week of ${formatDate(w.week, { weekday: false })}: ${w.count}`}>

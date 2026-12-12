@@ -84,7 +84,7 @@ export function Starter({
           </div>
           {s.newest.length > 0 && (
             <>
-              <p className="eyebrow mt-5">Newest members</p>
+              <p className="text-sm font-semibold mt-5">Newest members</p>
               <ul className="mt-1 text-sm">
                 {s.newest.map((m) => (
                   <li key={m.name + m.joined} className="flex justify-between gap-3 py-2">
@@ -97,7 +97,7 @@ export function Starter({
           )}
           {s.signupsLatest.length > 0 && (
             <>
-              <p className="eyebrow mt-5">Latest sign-ups</p>
+              <p className="text-sm font-semibold mt-5">Latest sign-ups</p>
               <ul className="mt-1 text-sm">
                 {s.signupsLatest.map((x) => (
                   <li key={x.label + x.at} className="flex justify-between gap-3 py-2">
