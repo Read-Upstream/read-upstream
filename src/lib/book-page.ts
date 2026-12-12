@@ -5,7 +5,7 @@ import { CLUB_READS, CLUBS } from "@/data/club-reads";
 import { MARATHONS } from "@/lib/marathons";
 import { firstName, publicReviewsFor } from "@/lib/meetings";
 import { todayISO } from "@/lib/dates";
-import { getChapters } from "@/lib/db";
+import { cachedChapters } from "@/lib/db";
 import { enrichmentFor } from "@/lib/book-enrichment";
 import { amazonPage } from "@/lib/store-links";
 import {
@@ -47,7 +47,7 @@ export const REVIEWS_ON_BOOK_PAGE = 6;
 export async function clubRecordsFor(b: Book): Promise<ClubRecord[]> {
   const key = titleKey(b.t);
   const out: ClubRecord[] = [];
-  const chapters = await getChapters().catch(() => []);
+  const chapters = await cachedChapters().catch(() => []);
   const today = todayISO();
   const thisYear = Number(today.slice(0, 4));
   for (const c of chapters) {

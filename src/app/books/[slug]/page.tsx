@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { shareMeta } from "@/lib/share";
 import { notFound } from "next/navigation";
-import { bookBySlug, LISTS } from "@/lib/books";
+import { BOOKS, bookBySlug, LISTS } from "@/lib/books";
 import { bookContext } from "@/lib/book-page";
 import { AboutModule, consensusIntro, CopiesModule, GlanceModule, HeaderModule } from "@/components/book/modules";
 import { ModuleRun, PAGE_SECTIONS, planPage } from "@/components/book/layout";
@@ -15,9 +15,15 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 // The same for every visitor: cached, and refreshed at most once a minute.
 export const revalidate = 60;
 
-// No book pages at build time: each one renders on its first visit, then comes from the cache.
+// The most-listed books are built ahead with each deploy, so the ones people click most never wait on a first render
+// (Jordan, 12 Dec: a cold book page took one to two seconds). The rest render on their first visit, then come from
+// the cache.
+const BUILT_AHEAD = 150;
 export async function generateStaticParams() {
-  return [];
+  return [...BOOKS]
+    .sort((x, y) => y.l.length - x.l.length)
+    .slice(0, BUILT_AHEAD)
+    .map((b) => ({ slug: b.slug }));
 }
 
 export async function generateMetadata({ params }: PageProps<"/books/[slug]">): Promise<Metadata> {

@@ -1,4 +1,6 @@
 import "server-only";
+import { cache } from "react";
+import { unstable_cache } from "next/cache";
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import { promises as fs } from "fs";
 import path from "path";
@@ -572,10 +574,22 @@ export async function trustedChapters() {
   return withTrust(await store().chapters());
 }
 
+/**
+ * Every club with its meetings, kept in Vercel's data cache for a minute and shared by every visitor (and across
+ * deploys). For pages that are the same for everyone, like a book page, so a first visit doesn't wait on a dozen
+ * database round trips to Supabase. Never for a club's own pages, which show edits at once.
+ */
+export const cachedChapters = unstable_cache(() => getChapters(), ["all-chapters-v1"], { revalidate: 60, tags: ["chapters"] });
+/** trustedChapters, cached the same way, for the catalog of club-added books. */
+export const cachedTrustedChapters = unstable_cache(() => trustedChapters(), ["trusted-chapters-v1"], { revalidate: 60, tags: ["chapters"] });
+
 export async function getChapter(slug: string): Promise<ChapterWithMeetings | null> {
   const c = await store().chapterBySlug(slug);
   return c ? assemble(c) : null;
 }
+
+/** getChapter once per page view: a club page's title and its body share one load instead of two. Read-only pages only. */
+export const chapterForPage = cache(getChapter);
 
 function safeEqual(a: string, b: string) {
   const ab = Buffer.from(a);
