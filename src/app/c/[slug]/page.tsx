@@ -21,6 +21,8 @@ export async function generateMetadata({ params }: PageProps<"/c/[slug]">): Prom
         path: `/c/${c.slug}`,
         title: c.name,
         description: `${c.name}: a book club for ${AUDIENCE_LABEL[c.audience].toLowerCase()}${publicWhere(c) ? `. ${publicWhere(c)}` : ""}. ${c.about ? c.about.slice(0, 140) : "Free on Read Upstream."}`,
+        // The club's own "about" stays out of the preview: a shared club link showed it as a paragraph over the link (Jordan, 12 Dec).
+        preview: `A book club for ${AUDIENCE_LABEL[c.audience].toLowerCase()}${publicWhere(c) ? `. ${publicWhere(c)}` : ""}. Free on Read Upstream.`,
       })
     : {};
 }
