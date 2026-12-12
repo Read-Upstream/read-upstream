@@ -8,6 +8,7 @@ import { SAMPLE_CLUB, sampleDashboard } from "@/lib/sample-club";
 import { SampleHistoryImport } from "./SampleHistoryImport";
 import { MembersGet } from "@/components/ClubBenefits";
 import { PageTitle } from "@/components/PageTitle";
+import { StepCards } from "@/components/Steps";
 
 export const metadata: Metadata = shareMeta({
   path: "/bring",
@@ -89,15 +90,7 @@ export default function BringPage() {
 
       <section className="mt-16" aria-labelledby="how">
         <h2 id="how" className="text-headline">How bringing your club works</h2>
-        <ol className="mt-6 grid gap-4 sm:grid-cols-5">
-          {STEPS.map(([title, body], i) => (
-            <li key={title} className="card p-4">
-              <p className="serif text-headline text-accent">{i + 1}</p>
-              <p className="mt-1 font-semibold">{title}</p>
-              <p className="mt-1 text-sm text-fg-muted">{body}</p>
-            </li>
-          ))}
-        </ol>
+        <StepCards items={STEPS.map(([title, body]) => ({ title, body }))} className="mt-6" />
         <Link href="/start?existing=1" className="btn-primary mt-8">Bring your club</Link>
       </section>
 

@@ -17,6 +17,7 @@ import { IconLists, IconGoRound, IconChapter, IconRecord, IconInvite, IconRate, 
 import { CalendarIcon, ShareIcon, PinIcon, KeyIcon, FishBullet } from "@/components/ClubIcons";
 import { SITE } from "@/lib/site";
 import { PageTitle } from "@/components/PageTitle";
+import { StepCards } from "@/components/Steps";
 import { GenreTag } from "@/components/GenreIcons";
 import { GENRES } from "@/lib/genres";
 
@@ -577,6 +578,26 @@ export default function DesignSystem() {
                     <li>Fiction welcome</li>
                     <li>Ties back to fatherhood or manhood</li>
                   </ul>
+                </BothThemes>
+              </div>
+            </div>
+
+            <div>
+              <h3 className="text-heading">Numbered steps and sections</h3>
+              <p className="help">
+                One way to number things in order (Jordan, 12 Dec). <Code>StepNumber</Code> is the plain serif digit in rust, on a row of its own:
+                no circle, no badge. Numbered page sections put it above their title. <Code>StepCards</Code> (<Code>src/components/Steps.tsx</Code>)
+                puts it top left of each card, the icon below it and the title and text to the right of the icon, two cards per row,
+                one per row on phones.
+              </p>
+              <div className="mt-4">
+                <BothThemes>
+                  <StepCards
+                    items={[
+                      { Icon: IconInvite, title: "Invite a few people", body: "Three is enough to start." },
+                      { Icon: IconRate, title: "Rate it and say your piece", body: "Each person in turn rates the book from 1 to 5." },
+                    ]}
+                  />
                 </BothThemes>
               </div>
             </div>
