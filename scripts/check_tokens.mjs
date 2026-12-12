@@ -14,6 +14,8 @@
 //    mark those with a `section-edge` comment
 //  - a text field that saves on blur or as you type ("permanent edit mode"): Saved, then edit (Jordan, 11 Dec)
 //  - a placeholder that could pass for a real answer, or a field prefilled with one (/design-system#placeholders)
+//  - an uppercase label: labels are plain semibold; `eyebrow` is only the short kicker over a card or section heading
+//  - a hyphen, dash or bar between facts on one line: the middle dot (" · ") separates them
 // Exempt a line with a `token-exempt` comment that says why.
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
@@ -43,6 +45,8 @@ const checks = [
   [/(?:^|[\s"'`:])text-\[\d[\d.]*(?:rem|em|px)\]/, "one-off type size: use one of the seven type tokens (/design-system#type)"],
   [/(?:^|[\s"'`:@])(?:border-[tbyx]|divide-[xy])(?![\w-])|<hr\b/, "divider line: no dividers between rows or in-page blocks (Jordan, 11 Dec). Give them room with spacing (mt-*, py-*, space-y-*). A section edge (header, full-width band, panel or table head) is fine: mark it /* section-edge */"],
   [/onBlur=\{[^}]*\b(?:flush|persist|save\w*)\(|\bsaves? as (?:you|they) type\b/i, "permanent edit mode: a saved field must read as text with an Edit button, and open fields save only from Save (SavedFacts + EditActions, /design-system#saved-then-edit). Jordan has asked for this repeatedly (11 Dec)"],
+  [/className=\{?["'`][^"'`]*\buppercase\b|<(?:dt|th|h[2-6])\b[^>]*className="eyebrow\b/, "uppercase label: label a value, a group or a block in plain `font-semibold` (`text-sm font-semibold` in dense panels). `eyebrow` is only the short kicker over a card or a section heading (fewer text styles, Jordan, 12 Dec)"],
+  [/\{["'`] [-–—|] ["'`]\}/, "separator: put a middle dot between facts on one line (\" · \"), never a hyphen, dash or bar (Jordan, 12 Dec)"],
   [/<h1\b/, "page title: use <PageTitle> from @/components/PageTitle, so the gap to the first row of controls is the same on every page (Jordan, 11 Dec)"],
 ];
 /** Files allowed to draw an <h1> themselves: the component, and share images (not pages). */

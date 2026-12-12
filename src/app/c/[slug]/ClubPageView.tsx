@@ -326,7 +326,7 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
 function Takes({ takes }: { takes: Take[] }) {
   return (
     <div className="mt-4">
-      <h4 className="eyebrow mb-2">What members thought</h4>
+      <h4 className="mb-2 font-semibold">What members thought</h4>
       <ul className="space-y-3">
         {takes.map((t, i) => (
           <li key={i}>

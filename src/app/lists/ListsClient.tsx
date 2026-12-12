@@ -132,7 +132,7 @@ function ListPicker({ on, open, setOpen, toggle, setGroup }: PickerProps) {
               >
                 {g.ids.length > 1 && (
                   <div /* section-edge */ className="sticky top-0 flex items-center justify-between gap-3 border-b border-line bg-surface px-4 py-2">
-                    <span className="eyebrow">{g.title}</span>
+                    <span className="text-sm font-semibold">{g.title}</span>
                     <span className="flex gap-4 text-sm">
                       <button type="button" className="link min-h-9" onClick={() => setGroup(g.ids, true)}>All on</button>
                       <button type="button" className="link min-h-9" onClick={() => setGroup(g.ids, false)}>All off</button>

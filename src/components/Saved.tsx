@@ -67,7 +67,7 @@ export function Fact({ label, children, wide = false }: { label: string; childre
   const empty = children === null || children === undefined || children === "" || children === false;
   return (
     <div className={wide ? "sm:col-span-2" : ""}>
-      <dt className="eyebrow">{label}</dt>
+      <dt className="font-semibold">{label}</dt>
       <dd className="mt-1 text-fg">{empty ? <span className="text-fg-muted">Not set</span> : children}</dd>
     </div>
   );
