@@ -6,6 +6,7 @@ import { chaperonesStillNeeded, dateLabel, dayLabels, eventSpan, eventTitle, fmt
 import { Mark } from "@/components/Mark";
 import { Cover } from "@/components/Cover";
 import { ReplyForm } from "./ReplyForm";
+import { WhosComing } from "./WhosComing";
 
 /**
  * The invite page families see, with its data passed in. The route (page.tsx) loads the event and
@@ -91,6 +92,8 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
         </div>
       </div>
 
+      {ev.roster && <WhosComing roster={ev.roster} dates={ev.finalDate ? [ev.finalDate] : d.dates} finalDate={ev.finalDate} />}
+
       {d.note && (
         <blockquote className="serif mt-8 border-l-4 border-accent pl-4 text-subheading leading-snug whitespace-pre-line">
           {d.note}
@@ -166,7 +169,7 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
         </div>
         <div className="p-5 @xl:p-6">
           <p className="text-fg-muted">
-            Takes a minute. Only {d.host} sees your contact details.
+            Takes a minute. Only {d.host} sees your contact details; your first name, your kids&rsquo; first names and your dates show under Who&rsquo;s coming.
             {chaperoneSignup && <> Volunteering to supervise? Use <a href="#chaperone" className="link">Sign up to chaperone</a> instead.</>}
           </p>
           <div className="mt-5">
@@ -184,7 +187,7 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
           <div className="p-5 @xl:p-6">
             <p className="text-fg-muted">
               {moreLine ? `${moreLine} ` : ""}
-              Only {d.host} sees your contact details. Bringing kids as well? Send <a href="#reply" className="link">RSVP for your family</a> for them too.
+              Only {d.host} sees your contact details; your first name shows under Who&rsquo;s coming. Bringing kids as well? Send <a href="#reply" className="link">RSVP for your family</a> for them too.
             </p>
             <div className="mt-5">
               <ReplyForm

@@ -64,9 +64,29 @@ export type PublicEvent = {
   /** Street address: only once the final date is set. */
   address: string | null;
   createdAt: string;
-  /** How many replies offered to chaperone (on site or overnight). A count only: names stay with the organizer. */
+  /** How many replies offered to chaperone (on site or overnight). */
   chaperoneSignups?: number;
+  /**
+   * Who's replied, as the invite shows it (Jordan, 12 Dec: "I want people to know which families, kids, chaperones
+   * have signed up"). First names and date answers only: never contact details, notes or food needs.
+   */
+  roster?: RosterEntry[];
 };
+
+export type RosterEntry = {
+  /** The replier's first name. */
+  name: string;
+  /** Kids' first names (a family RSVP). */
+  kids: string[];
+  chaperone: boolean;
+  secondNight: boolean;
+  dates: Record<string, Answer>;
+};
+
+/** "Sarah Jones" → "Sarah": the invite shows first names only. */
+export function firstName(name: string) {
+  return name.trim().split(/\s+/)[0] ?? "";
+}
 
 /** The helps that count as signing up to chaperone. */
 export const CHAPERONE_HELPS = ["chaperone", "overnight"] as const;
