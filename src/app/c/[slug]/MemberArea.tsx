@@ -260,6 +260,8 @@ export function MemberArea({
             </>
           )}
           {" · "}
+          <Link href={`/c/${slug}/past`} className="link">Your past meetings</Link>
+          {" · "}
           <LeaveClub slug={slug} clubName={clubName} />
         </p>
       </div>
