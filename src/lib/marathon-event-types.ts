@@ -43,6 +43,11 @@ export type EventDetails = {
   note: string;
   /** The help the reply form asks for, if any (Jordan, 11 Dec: off unless the organizer opts in). Chaperones have their own sign-up. */
   askHelp?: Help[];
+  /**
+   * Families can't share the invite from its page (Jordan, 12 Dec: sharing is on by default; the organizer can turn
+   * it off). Unset or false: the invite has a Share invite button.
+   */
+  sharingOff?: boolean;
   /** How times show on the invite: "5:00 PM" (12h, default) or "17:00" (24h). */
   timeFormat?: TimeFormat;
   /** Old invites only (before 11 Dec 2026): show only the month. New ones set the date or propose options instead. */

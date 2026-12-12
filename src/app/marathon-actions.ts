@@ -132,6 +132,7 @@ function parseEvent(form: FormData, isNew: boolean): { details: EventDetails; pr
       replyBy: isValidISODate(replyBy) ? replyBy : "",
       note: cleanBlock(form.get("note"), 800),
       timeFormat: form.get("timeFormat") === "24h" ? "24h" : "12h",
+      ...(form.get("guestSharing") === "yes" ? {} : { sharingOff: true }),
       askHelp: form.getAll("askHelp").map(String).filter((h): h is Help => ASKABLE_HELPS.some(([id]) => id === h)),
     },
     priv: { address: clean(form.get("address"), 200), email },

@@ -277,6 +277,14 @@ export function EventForm({
             <OptionCards name="visibility" options={VISIBILITY} value={visibility} onChange={setVisibility} cols={1} />
           </div>
         </fieldset>
+        {/* On by default (Jordan, 12 Dec): families can pass the invite on to others. */}
+        <label className="flex min-h-11 items-start gap-2">
+          <input type="checkbox" name="guestSharing" value="yes" className="mt-1" defaultChecked={!d?.sharingOff} />
+          <span>
+            <span className="font-semibold">Let families share the invite</span>
+            <span className="block text-sm text-fg-muted">Shows a Share invite button on the invite, so they can invite friends.</span>
+          </span>
+        </label>
       </fieldset>
 
       <fieldset className="space-y-4">
