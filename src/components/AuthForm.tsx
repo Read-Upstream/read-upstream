@@ -6,7 +6,18 @@ import { useRouter } from "next/navigation";
 import { signIn, signUp, type AuthState } from "@/app/member-actions";
 
 /** Sign up or sign in. A plain submit handler so an error never clears what was typed. */
-export function AuthForm({ mode, next, kidsNote = false }: { mode: "signin" | "signup"; next: string; kidsNote?: boolean }) {
+export function AuthForm({
+  mode,
+  next,
+  kidsNote = false,
+  otherHref,
+}: {
+  mode: "signin" | "signup";
+  next: string;
+  kidsNote?: boolean;
+  /** Where "Sign in" / "Create an account" goes. Default: the other page, coming back to `next`. */
+  otherHref?: string;
+}) {
   const [state, setState] = useState<AuthState>({ status: "idle", message: "" });
   const [pending, start] = useTransition();
   const router = useRouter();
@@ -82,7 +93,7 @@ export function AuthForm({ mode, next, kidsNote = false }: { mode: "signin" | "s
       </button>
       <p className="text-center text-sm">
         {mode === "signup" ? "Already have an account? " : "New here? "}
-        <Link href={`${other}?next=${encodeURIComponent(next)}`} className="link">
+        <Link href={otherHref ?? `${other}?next=${encodeURIComponent(next)}`} className="link">
           {mode === "signup" ? "Sign in" : "Create an account"}
         </Link>
       </p>

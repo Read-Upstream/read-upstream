@@ -3,7 +3,7 @@
 import { cleanVideoUrl } from "@/lib/where";
 import { getChapter } from "@/lib/db";
 import { addMember, currentPerson, membersOf, personByEmail, roleIn } from "@/lib/members";
-import { OPEN_CLUBS } from "@/lib/site";
+import { takesNewMembers } from "@/lib/clubs";
 import {
   addQuestion as addQ,
   attendanceFor,
@@ -47,13 +47,13 @@ async function access(slug: string, number: number) {
 
 export async function rsvp(slug: string, number: number, answer: Answer, guests: number): Promise<Result> {
   if (!["yes", "maybe", "no"].includes(answer)) return fail("Choose yes, maybe or no.");
-  // Clubs open to everyone: an answer from someone not in the club yet. Yes or maybe joins them;
+  // Clubs taking new members: an answer from someone not in the club yet. Yes or maybe joins them;
   // no is just recorded, so the invitation on My Events shows it was answered.
-  if (OPEN_CLUBS.includes(slug)) {
+  {
     const me = await currentPerson();
     const c = me ? await getChapter(slug) : null;
     const m = c?.meetings.find((x) => x.number === number);
-    if (me && c && m && !(await roleIn(c.id, me.id))) {
+    if (me && c && m && takesNewMembers(c) && !(await roleIn(c.id, me.id))) {
       if (answer === "no") {
         await setRsvp(m.id, me.id, "no", 0);
         return { ok: true };

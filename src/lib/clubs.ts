@@ -1,4 +1,5 @@
 import type { Audience, ChapterWithMeetings } from "./types";
+import { OPEN_CLUBS } from "./site";
 
 /** Who a club is for. The order is the order shown on /start. */
 export const AUDIENCES: { id: Audience; label: string; blurb: string; kids: boolean }[] = [
@@ -226,4 +227,17 @@ export function publicClub<C extends ChapterWithMeetings>(c: C): C {
 /** A club's public one-line description: who it's for and its town. */
 export function publicWhere(c: { virtual: boolean; town: string | null }) {
   return c.virtual ? `Meets virtually${c.town ? `, from ${c.town}` : ""}` : c.town;
+}
+
+/**
+ * Taking new members (Jordan, 12 Dec): the organizer switched it on, or it's a club every account is invited to.
+ * Anyone with an account can then join from the club page (Join and RSVP), no invite link needed.
+ */
+export function takesNewMembers(c: { slug: string; open_join?: boolean | null }) {
+  return Boolean(c.open_join) || OPEN_CLUBS.includes(c.slug);
+}
+
+/** The next meeting with a set day: the one a new member says they're coming to. */
+export function nextDatedMeeting<M extends { date: string; date_precision: string }>(meetings: M[], today: string) {
+  return meetings.find((m) => m.date >= today && m.date_precision === "day") ?? null;
 }

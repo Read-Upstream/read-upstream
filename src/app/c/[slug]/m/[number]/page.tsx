@@ -6,7 +6,7 @@ import { chapterPrivate, chapterForPage } from "@/lib/db";
 import { videoLabel } from "@/lib/where";
 import { currentPerson, membersOf, roleIn } from "@/lib/members";
 import { attendanceFor, detailsFor, guestsFor, headCount, meetingAddress, myRsvps, publicReviewsFor, questionsFor, reviewsFor, rsvpsFor } from "@/lib/meetings";
-import { isKidsClub, publicClub } from "@/lib/clubs";
+import { isKidsClub, publicClub, takesNewMembers } from "@/lib/clubs";
 import { isUndated, todayISO } from "@/lib/dates";
 import { MeetingRecord, MeetingWhen } from "@/components/MeetingCard";
 import { Cover } from "@/components/Cover";
@@ -19,7 +19,6 @@ import { bookPageForTitle } from "@/lib/club-books";
 import { RecordClient } from "./RecordClient";
 import { MeetingClient } from "./MeetingClient";
 import { OpenRsvp } from "./OpenRsvp";
-import { OPEN_CLUBS } from "@/lib/site";
 
 import booksData from "@/data/books.json";
 import { PageTitle } from "@/components/PageTitle";
@@ -93,8 +92,8 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
           };
         })()
       : null;
-  // A club open to every account: anyone signed in can answer, and yes or maybe joins them.
-  const open = !role && OPEN_CLUBS.includes(c.slug) ? { mine: me ? (await myRsvps(me.id, [m.id]))[m.id] ?? null : null } : null;
+  // A club taking new members: anyone signed in can answer, and yes or maybe joins them.
+  const open = !role && takesNewMembers(c) ? { mine: me ? (await myRsvps(me.id, [m.id]))[m.id] ?? null : null } : null;
   const publicReviews = member ? [] : (allPublicReviews[m.id] ?? []).flatMap((r) => (r.text ? [{ ...r, text: r.text }] : []));
   const host = member?.members.find((x) => x.id === details.host_id) ?? null;
   const address = member && !c.virtual ? member.ownAddress || member.clubAddress : "";
@@ -194,8 +193,8 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
           <OpenRsvp slug={c.slug} number={m.number} clubName={c.name} mine={open.mine} />
         ) : (
           <p className="card mt-6 p-5">
-            Everyone on Read Upstream is welcome at this one.{" "}
-            <Link href={`/signin?next=/c/${c.slug}/m/${m.number}`} className="link">Sign in to RSVP</Link>
+            {c.name} is taking new members.{" "}
+            <Link href={`/c/${c.slug}/join`} className="link">Join and RSVP</Link>
           </p>
         )
       ) : (

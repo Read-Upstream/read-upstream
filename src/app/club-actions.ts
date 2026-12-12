@@ -562,6 +562,22 @@ export async function setInvitePrompt(a: Auth, on: boolean): Promise<Result> {
   return refreshed(a);
 }
 
+/** Taking new members (Jordan, 12 Dec): anyone with an account can join from the club page, and it's listed on Book Clubs. */
+export async function setOpenJoin(a: Auth, on: boolean): Promise<Result> {
+  const v = await organizerAccess(a.slug, a.key);
+  if (!v) return NO_ACCESS;
+  await updateClub(v.chapter.id, { open_join: Boolean(on) });
+  return refreshed(a);
+}
+
+/** The featured club's announcement bar under the header, on or off. */
+export async function setBannerOn(a: Auth, on: boolean): Promise<Result> {
+  const v = await organizerAccess(a.slug, a.key);
+  if (!v) return NO_ACCESS;
+  await updateClub(v.chapter.id, { banner_on: Boolean(on) });
+  return refreshed(a);
+}
+
 export async function setBookPicking(a: Auth, mode: "organizer" | "vote" | "group"): Promise<Result> {
   const v = await organizerAccess(a.slug, a.key);
   if (!v) return NO_ACCESS;
