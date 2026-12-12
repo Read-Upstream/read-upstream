@@ -52,6 +52,7 @@ import { GenreIcon } from "@/components/GenreIcons";
 import { TAGS, mixLabel } from "@/lib/tag-list";
 import { TIME_ZONES, isTimeZone } from "@/lib/where";
 import { PageTitle } from "@/components/PageTitle";
+import { WeightedVotingTip } from "@/components/WeightedVoting";
 
 type Props = { slug: string; initial: OrganizerView; startInSetup: boolean };
 type Auth = { slug: string; key: string };
@@ -956,9 +957,9 @@ function PickRulesPanel({ auth, view, setView }: { auth: Auth; view: OrganizerVi
         className="mt-4 rounded-md bg-page p-4"
         note={
           <>
-            Each pick: one member, drawn by attendance from who came to the latest meeting, proposes three books. Everyone votes for a first and a
-            last choice, weighted by attendance, until 6 hours after the next meeting starts.{" "}
-            <Link href={`/c/${slug}/pick`} className="link">Open the book pick</Link>
+            Each pick: the member furthest behind their earned share, and at the meeting, proposes three books. Everyone votes for a first and a
+            last choice, weighted by meetings they came to and books they finished, until 6 hours after the next meeting starts.{" "}
+            <Link href={`/c/${slug}/pick`} className="link">Open book voting</Link>
           </>
         }
         onEdit={() => {
@@ -1370,7 +1371,7 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
               ["organizer", "Organizer picks"],
               ["vote", "Members vote, organizer confirms"],
               ["group", "We discuss and decide as a group"],
-              ["turns", "Take turns: one member proposes three, everyone votes"],
+              ["turns", "Weighted representation voting"],
             ] as const).map(([v, l]) => (
               <label
                 key={v}
@@ -1384,6 +1385,7 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
                   className="size-4 accent-fg"
                 />
                 <span>{l}</span>
+                {v === "turns" && <WeightedVotingTip />}
               </label>
             ))}
           </div>

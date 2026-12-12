@@ -8,10 +8,11 @@ import { currentPerson, membersOf, openProposals, roleIn } from "@/lib/members";
 import { isKidsClub } from "@/lib/clubs";
 import { attendanceOf, pickState, roundsOf, type Round } from "@/lib/picks";
 import { tally } from "@/lib/pick-math";
+import { WEIGHTED_VOTING, WeightedVotingTip } from "@/components/WeightedVoting";
 import { PickClient, type Ballot, type PickView, type ResultView } from "./PickClient";
 
 export const dynamic = "force-dynamic";
-export const metadata: Metadata = { title: "Book pick", robots: { index: false } };
+export const metadata: Metadata = { title: "Weighted representation voting", robots: { index: false } };
 
 /** Every member's vote, with what it counted. Votes are open to members (Jordan, 12 Dec). */
 function ballotsOf(r: Round, names: Map<string, string>): Ballot[] {
@@ -54,7 +55,7 @@ export default async function PickPage({ params }: PageProps<"/c/[slug]/pick">) 
   const { slug } = await params;
   const [c, me] = await Promise.all([getChapter(slug), currentPerson()]);
   if (!c) notFound();
-  const crumbs = [clubRoot(Boolean(me), c.slug), { label: c.name, href: `/c/${c.slug}` }, { label: "Book pick" }];
+  const crumbs = [clubRoot(Boolean(me), c.slug), { label: c.name, href: `/c/${c.slug}` }, { label: "Book voting" }];
   // One round to the database for everything below (a round whose time is up is settled on the way).
   const [role, raw, members, rounds, attendance, proposals] = me
     ? await Promise.all([roleIn(c.id, me.id), rawChapter(slug), membersOf(c.id), roundsOf(c.id), attendanceOf(c.meetings.map((m) => m.id)), openProposals(c.id)])
@@ -62,7 +63,7 @@ export default async function PickPage({ params }: PageProps<"/c/[slug]/pick">) 
   if (!me || !role) {
     return (
       <div className="page py-10">
-        <PageTitle crumbs={crumbs} title="Book pick">
+        <PageTitle crumbs={crumbs} title={<span className="inline-flex items-center gap-2">{WEIGHTED_VOTING}<WeightedVotingTip /></span>}>
           <p className="mt-3">
             The club&rsquo;s book picks are for members.{" "}
             {me ? (
@@ -81,7 +82,10 @@ export default async function PickPage({ params }: PageProps<"/c/[slug]/pick">) 
   const names = new Map(members.map((m) => [m.id, m.name]));
   const cur = state.current;
   const myVote = cur?.votes.find((v) => v.person_id === me.id) ?? null;
-  const proposerOdds = cur?.odds?.find((o) => o.person_id === cur.proposer_id)?.chance ?? null;
+  const proposerEarned = cur?.odds?.find((o) => o.person_id === cur.proposer_id)?.earned ?? null;
+  // Who's up if a pick starts now, and the runner-up: the next in line who could come.
+  const upIdx = state.up ? state.order.findIndex((o) => o.person_id === state.up!.person_id) : -1;
+  const runner = upIdx >= 0 ? state.order.slice(upIdx + 1).find((o) => o.earned > 0) ?? null : null;
   const tied = cur?.status === "tied" ? tally(cur.options.map((o) => o.id), cur.votes).top : [];
 
   const view: PickView = {
@@ -98,7 +102,7 @@ export default async function PickPage({ params }: PageProps<"/c/[slug]/pick">) 
           status: cur.status as "proposing" | "voting" | "tied",
           proposerId: cur.proposer_id,
           proposer: cur.proposer_id ? names.get(cur.proposer_id) ?? "A former member" : null,
-          chance: proposerOdds,
+          earned: proposerEarned,
           started: cur.created_at.slice(0, 10),
           ends: cur.voting_ends,
           closesAt: cur.closes_at_meeting,
@@ -110,8 +114,14 @@ export default async function PickPage({ params }: PageProps<"/c/[slug]/pick">) 
           tied,
         }
       : null,
-    results: state.rounds.filter((r) => r.status === "closed").map((r) => resultOf(r, names)),
-    weights: state.weights.map((w) => ({ ...w, chance: state.odds.find((o) => o.person_id === w.person_id)?.chance ?? 0 })),
+    // A pick recorded from before the club used the site has a proposer but no books: it counts in the line, not here.
+    results: state.rounds.filter((r) => r.status === "closed" && r.options.length > 0).map((r) => resultOf(r, names)),
+    weights: state.weights.map((w) => {
+      const i = state.order.findIndex((o) => o.person_id === w.person_id);
+      return { ...w, earned: state.order[i]?.earned ?? 0, had: state.order[i]?.had ?? 0, place: i + 1 };
+    }),
+    up: state.up && !cur ? { id: state.up.person_id, name: state.up.name } : null,
+    runnerUp: runner && !cur ? { id: runner.person_id, name: runner.name } : null,
     marked: state.marked,
     drawFrom: state.drawFrom,
     markFirst: state.markFirst,
@@ -123,8 +133,8 @@ export default async function PickPage({ params }: PageProps<"/c/[slug]/pick">) 
     <div className="page py-10">
       <PageTitle
         crumbs={crumbs}
-        title="Book pick"
-        lead="One member proposes three books. Everyone chooses a first and a last choice, and each vote counts by how often that member comes to meetings. Voting closes at the next meeting."
+        title={<span className="inline-flex items-center gap-2">{WEIGHTED_VOTING}<WeightedVotingTip /></span>}
+        lead="The member furthest behind their earned share proposes three books. Everyone chooses a first and a last choice, and each vote counts by how often that member comes and finishes the book. Voting closes at the next meeting."
         action={
           role === "organizer" ? (
             <Link href={`/c/${c.slug}/organize#picking`} className="btn-secondary">Pick settings</Link>

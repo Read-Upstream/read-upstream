@@ -74,6 +74,15 @@
       "means": "The middle dot, with a space each side, between facts on one line: Dad Book Club · Provo · Monthly. An en dash stays for ranges.",
       "ruling": "Jordan, 12 Dec",
       "checkedBy": "the separator rule in scripts/check_tokens.mjs"
+    },
+    {
+      "use": "Weighted representation voting",
+      "not": [
+        "take turns",
+        "book pick draw"
+      ],
+      "means": "How a club picks its next book when votes count by each member's attendance and books finished, and the member furthest behind their earned share proposes the three options. Always shown with its explanation (WeightedVotingTip).",
+      "ruling": "Jordan, 12 Dec"
     }
   ]
 }

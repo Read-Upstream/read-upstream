@@ -1,5 +1,5 @@
 // Book picks by turns: attendance weights, the proposer draw, the tally and the length rule (src/lib/pick-math.ts).
-import { attendanceWeights, proposerOdds, draw, tally, lengthCheck } from "../src/lib/pick-math.ts";
+import { attendanceWeights, proposerOrder, nextProposer, tally, lengthCheck } from "../src/lib/pick-math.ts";
 const fail = (m, x) => { console.error("check_pick_math: FAIL", m, JSON.stringify(x)); process.exit(1); };
 const today = "2026-12-12";
 const meetings = Array.from({ length: 10 }, (_, i) => ({ id: "m" + i, date: `2026-${String(i + 2).padStart(2, "0")}-10` }));
@@ -34,16 +34,24 @@ const w0 = attendanceWeights([{ id: "z", name: "Zed", joined_at: "2025-01-01" },
 if (w0.weights[0].weight !== 0.3) fail("Zed 3 of 10", w0.weights[0]);
 // No attendance marked: everyone 1.
 if (attendanceWeights(members, meetings, [], today).weights.some((x) => x.weight !== 1)) fail("no record", 0);
-// Odds: last proposer sits out; longer waits count more.
-const odds = proposerOdds(w.weights, [{ proposer_id: "a", status: "closed", created_at: "2026-11-01" }, { proposer_id: "b", status: "closed", created_at: "2026-10-01" }]);
-const o = Object.fromEntries(odds.map((x) => [x.person_id, x]));
-if (o.a.chance !== 0) fail("last proposer sits out", odds);
-if (o.c.waited !== 3 || o.c.chance !== 0) fail("never proposed, but no attendance yet: no chance", odds);
-// Only who came to the latest meeting can be drawn.
-const only = proposerOdds(w.weights, [], new Set(["b"]));
-if (only.find((x) => x.person_id === "b").chance !== 1) fail("eligible only", only);
-if (Math.abs(odds.reduce((s, x) => s + x.chance, 0) - 1) > 1e-9) fail("chances add to 1", odds);
-if (draw(odds, 0) === "a" || draw(odds, 0.9999) === "a") fail("draw never picks a zero chance", odds);
+// Order: by earned share; the last proposer goes to the back; ties broken the same way every time.
+const order = proposerOrder(w.weights, [{ proposer_id: "a", status: "closed", created_at: "2026-11-01" }], "club");
+if (order.at(-1).person_id !== "a") fail("last proposer to the back", order);
+if (order[0].person_id !== "b") fail("Bo is owed most (Cy has earned nothing)", order);
+// Weights 1, 0.5, 0.5: over 8 picks the first proposes about half of them (the last proposer always sits one out).
+const three = [{ person_id: "p", name: "P", weight: 1 }, { person_id: "q", name: "Q", weight: 0.5 }, { person_id: "r", name: "R", weight: 0.5 }];
+let past = [];
+for (let i = 0; i < 8; i++) {
+  const next = nextProposer(proposerOrder(three, past, "club"), null).person_id;
+  past.push({ proposer_id: next, status: "closed", created_at: `2026-0${i + 1}-01` });
+}
+const count = (id) => past.filter((r) => r.proposer_id === id).length;
+if (count("p") !== 4 || count("q") !== 2 || count("r") !== 2) fail("4, 2, 2 of 8 picks", past);
+// Tie: same seed, same order; next in line when the first isn't there.
+const tied = [{ person_id: "x", name: "X", weight: 1 }, { person_id: "y", name: "Y", weight: 1 }];
+const first = proposerOrder(tied, [], "s");
+if (first.map((x) => x.person_id).join() !== proposerOrder(tied, [], "s").map((x) => x.person_id).join()) fail("ties are stable", first);
+if (nextProposer(first, new Set([first[1].person_id])).person_id !== first[1].person_id) fail("next in line who is here", first);
 // Tally: weighted +1/-1.
 const t = tally(["x", "y", "z"], [
   { first_id: "x", last_id: "z", weight: 1 },

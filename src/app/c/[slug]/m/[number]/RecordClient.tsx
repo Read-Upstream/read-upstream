@@ -180,16 +180,28 @@ function Together({ slug, number, m, demo, refresh }: Saver & { m: RecordSnapsho
           <legend className="label">Questions the book raised (2 to 5)</legend>
           <div className="space-y-2">
             {questions.map((q, i) => (
-              <textarea
-                key={i}
-                rows={2}
-                value={q}
-                aria-label={`Question ${i + 1}`}
-                placeholder={i === 0 ? "e.g. What did the West get right that we've forgotten?" : undefined}
-                onChange={(e) => setQuestions(questions.map((x, j) => (j === i ? e.target.value : x)))}
-                maxLength={300}
-                className="field resize-none"
-              />
+              <div key={i} className="flex items-start gap-2">
+                <textarea
+                  rows={2}
+                  value={q}
+                  aria-label={`Question ${i + 1}`}
+                  placeholder={i === 0 ? "e.g. What did the West get right that we've forgotten?" : undefined}
+                  onChange={(e) => setQuestions(questions.map((x, j) => (j === i ? e.target.value : x)))}
+                  maxLength={300}
+                  className="field resize-none"
+                />
+                {/* Put the questions in the order the club will discuss them (Jordan, 12 Dec). */}
+                {questions.length > 1 && (
+                  <div className="flex shrink-0 flex-col gap-1">
+                    <button type="button" disabled={i === 0} onClick={() => setQuestions(move(questions, i, i - 1))} aria-label={`Move question ${i + 1} up`} className="icon-btn">
+                      <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6" /></svg>
+                    </button>
+                    <button type="button" disabled={i === questions.length - 1} onClick={() => setQuestions(move(questions, i, i + 1))} aria-label={`Move question ${i + 1} down`} className="icon-btn">
+                      <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+                    </button>
+                  </div>
+                )}
+              </div>
             ))}
           </div>
           {questions.length < 5 && (
@@ -304,4 +316,12 @@ function NextMeeting({
       </form>
     </section>
   );
+}
+
+/** The list with the item at `from` moved to `to`. */
+function move<T>(xs: T[], from: number, to: number): T[] {
+  const out = [...xs];
+  const [x] = out.splice(from, 1);
+  out.splice(to, 0, x);
+  return out;
 }

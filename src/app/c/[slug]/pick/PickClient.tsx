@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import { BookCarousel } from "@/components/BookCarousel";
 import { BookPicker, type PickedBook } from "@/components/BookPicker";
 import { Cover } from "@/components/Cover";
+import { WeightedVotingTip } from "@/components/WeightedVoting";
 import { SavedFacts, Fact } from "@/components/Saved";
 import { formatDate } from "@/lib/dates";
 import { LONG_ALLOWED, MIN_WEIGHT, lengthCheck, lengthLabel, type Basis } from "@/lib/pick-math";
@@ -38,7 +39,8 @@ export type PickView = {
     status: "proposing" | "voting" | "tied";
     proposerId: string | null;
     proposer: string | null;
-    chance: number | null;
+    /** The proposer's earned share of picks when the pick started. */
+    earned: number | null;
     started: string;
     ends: string | null;
     /** The meeting voting closes at, 6 hours after it starts. */
@@ -51,7 +53,10 @@ export type PickView = {
     tied: string[];
   } | null;
   results: ResultView[];
-  weights: { person_id: string; name: string; came: number; finished: number; of: number; ever: number; weight: number; basis: Basis; chance: number }[];
+  weights: { person_id: string; name: string; came: number; finished: number; of: number; ever: number; weight: number; basis: Basis; earned: number; had: number; place: number }[];
+  /** Who proposes if a pick starts now (first in line who came to the latest meeting), and who's next after them. */
+  up: { id: string; name: string } | null;
+  runnerUp: { id: string; name: string } | null;
   marked: number;
   drawFrom: { number: number; came: number } | null;
   markFirst: number | null;
@@ -129,13 +134,16 @@ function Current({ v }: { v: PickView }) {
   if (!cur)
     return (
       <section aria-labelledby="now" className="card p-5">
-        <h2 id="now" className="text-subheading">No pick under way</h2>
+        <h2 id="now" className="text-subheading">
+          {v.up ? `${v.up.id === v.meId ? "You're" : `${v.up.name} is`} next to propose` : "No pick under way"}
+        </h2>
         <p className="mt-1 text-sm text-fg-muted">
+          {v.runnerUp ? `Runner-up: ${v.runnerUp.name}, if ${v.up?.name ?? "they"} can't come. ` : ""}
           {v.markFirst != null
-            ? `The next proposer is drawn from who came to the latest meeting, No. ${v.markFirst}. Mark who came on its page first.`
+            ? `The proposer must be at the meeting: mark who came to No. ${v.markFirst} first.`
             : v.drawFrom
-              ? `The next proposer is drawn from the ${v.drawFrom.came} ${v.drawFrom.came === 1 ? "member" : "members"} who came to No. ${v.drawFrom.number}, by the chances in the table below.`
-              : "The next proposer is drawn by the chances in the table below."}
+              ? `Next in line by earned share, among the ${v.drawFrom.came} who came to No. ${v.drawFrom.number}.`
+              : "Next in line by earned share (the table below)."}
         </p>
         {v.isOrganizer ? (
           <div className="mt-4 flex flex-wrap items-center gap-2">
@@ -143,19 +151,19 @@ function Current({ v }: { v: PickView }) {
               <Link href={`/c/${v.slug}/m/${v.markFirst}`} className="btn-primary">Mark who came to No. {v.markFirst}</Link>
             ) : (
               <button type="button" disabled={act.pending} onClick={() => act.run(() => startPick(v.slug))} className="btn-primary">
-                {act.pending ? "Drawing…" : "Draw who proposes next"}
+                {act.pending ? "Starting…" : `Start the pick${v.up ? ` with ${v.up.name}` : ""}`}
               </button>
             )}
           </div>
         ) : (
-          <p className="mt-3">An organizer draws the next proposer, usually at the meeting.</p>
+          <p className="mt-3">An organizer starts the pick at the meeting.</p>
         )}
         {act.error && <p role="alert" className="mt-3 font-semibold">{act.error}</p>}
       </section>
     );
 
   const mine = cur.proposerId === v.meId;
-  const how = `Drawn by attendance on ${formatDate(cur.started, { year: false })}${cur.chance != null ? ` with a ${pct(cur.chance)} chance` : ""}.`;
+  const how = `Next in line on ${formatDate(cur.started, { year: false })}${cur.earned != null ? `, with ${pct(cur.earned)} of the picks earned` : ""}.`;
 
   return (
     <section aria-labelledby="now" className="space-y-5">
@@ -526,7 +534,9 @@ function Weights({ v }: { v: PickView }) {
   const rows = [...v.weights].sort((a, b) => b.weight - a.weight || a.name.localeCompare(b.name));
   return (
     <section aria-labelledby="weights">
-      <h2 id="weights" className="text-heading">How votes count</h2>
+      <h2 id="weights" className="flex items-center gap-1 text-heading">
+        How weighted representation voting works <WeightedVotingTip />
+      </h2>
       <ul className="list-fish mt-3 space-y-1 text-sm">
         <li>
           Each meeting in the last 12 months
@@ -537,9 +547,9 @@ function Weights({ v }: { v: PickView }) {
         <li>A first choice adds that number to a book; a last choice takes it away. The highest score wins, and on a tie the proposer decides.</li>
         <li>New members count by their own record from their first meeting. Someone who came to 1 of 12 meetings and finished that book counts 0.08.</li>
         <li>
-          Who proposes next is drawn at random from the members who came to the latest meeting. Your chance grows with your attendance and with every pick
-          since your last turn, so everyone gets a turn, and those who come most get more of them. Whoever proposed last sits the next one out. Nobody can
-          override the draw.
+          Proposing the three options is shared out the same way: each member earns a share of the picks equal to their share of the club&rsquo;s weight, and
+          whoever is furthest behind their share goes next. Ties are broken at random, and who proposed is kept, so it counts in every later turn. Whoever
+          proposed last waits a turn. The proposer must be at the meeting; if they aren&rsquo;t, the next in line who is proposes. Nobody can override it.
         </li>
         <li>Voting closes 6 hours after the next meeting starts. Every vote is shown with what it counts, since the counts differ anyway.</li>
         {v.rules.limit != null && <li>Books are measured in {v.rules.measure === "pages" ? "pages" : "audiobook hours"}. {lengthRule(v.rules)}</li>}
@@ -555,7 +565,9 @@ function Weights({ v }: { v: PickView }) {
               <th className="py-2 pr-4 text-right font-semibold">Came</th>
               <th className="py-2 pr-4 text-right font-semibold">Finished</th>
               <th className="py-2 pr-4 text-right font-semibold">Vote counts</th>
-              <th className="py-2 text-right font-semibold">Chance to propose next</th>
+              <th className="py-2 pr-4 text-right font-semibold">Picks earned</th>
+              <th className="py-2 pr-4 text-right font-semibold">Proposed</th>
+              <th className="py-2 text-right font-semibold">Next in line</th>
             </tr>
           </thead>
           <tbody>
@@ -573,7 +585,9 @@ function Weights({ v }: { v: PickView }) {
                   <span className="font-semibold">{w.weight.toFixed(2)}</span>
                   {w.basis === "attendance" && <span className="block text-xs text-fg-muted">{w.came + w.finished} of {2 * w.of} points</span>}
                 </td>
-                <td className="py-2 text-right">{v.current ? "After this pick" : pct(w.chance)}</td>
+                <td className="py-2 pr-4 text-right">{pct(w.earned)}</td>
+                <td className="py-2 pr-4 text-right">{w.had}</td>
+                <td className="py-2 text-right">{v.current ? "After this pick" : w.earned > 0 ? w.place : ""}</td>
               </tr>
             ))}
           </tbody>
