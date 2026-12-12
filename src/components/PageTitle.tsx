@@ -43,8 +43,9 @@ export function PageTitle({
       {crumbs && <Breadcrumbs items={crumbs} className="mb-crumbs print:hidden" />}
       <div className={media ? (stack ? "flex flex-col gap-6 sm:flex-row sm:items-start" : "flex gap-5 sm:gap-8") : undefined}>
         {media}
-        <div className="flex min-w-0 flex-1 flex-wrap items-start justify-between gap-x-6 gap-y-4">
-          <div className="min-w-0">
+        {/* No wrap from sm up: a long lead used to push the action under it, not top right (Jordan, 11 Dec). */}
+        <div className="flex min-w-0 flex-1 flex-wrap items-start justify-between gap-x-6 gap-y-4 sm:flex-nowrap">
+          <div className="w-full min-w-0 sm:w-auto sm:flex-1">
             <div className={icon ? "flex items-center gap-3" : undefined}>
               {icon}
               <h1 className={`min-w-0 text-title ${titleClassName}`}>{title}</h1>
@@ -52,7 +53,7 @@ export function PageTitle({
             {lead && <p className="mt-3 max-w-2xl text-base">{lead}</p>}
             {children}
           </div>
-          {action && <div className="flex max-w-full flex-col items-start gap-3 sm:items-end">{action}</div>}
+          {action && <div className="flex max-w-full shrink-0 flex-col items-start gap-3 sm:items-end">{action}</div>}
         </div>
       </div>
     </header>
