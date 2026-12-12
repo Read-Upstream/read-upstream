@@ -8,7 +8,7 @@ import type { Answer } from "@/lib/meetings";
 const LABEL: Record<Answer, string> = { yes: "I'm coming", maybe: "Maybe", no: "Can't make it" };
 
 /**
- * A club open to every Read Upstream account (OPEN_CLUBS): someone not in it yet answers here.
+ * A club taking new members (takesNewMembers): someone signed in but not in it yet answers here.
  * "I'm coming" or "Maybe" joins the club, and the page then shows everything members see.
  */
 export function OpenRsvp({ slug, number, clubName, mine }: { slug: string; number: number; clubName: string; mine: Answer | null }) {
@@ -19,7 +19,7 @@ export function OpenRsvp({ slug, number, clubName, mine }: { slug: string; numbe
     <section className="card mt-6 p-5" aria-labelledby="open-rsvp">
       <h2 id="open-rsvp" className="text-subheading">You&rsquo;re invited. Are you coming?</h2>
       <p className="mt-1 text-sm text-fg-muted">
-        Everyone on Read Upstream is welcome at {clubName}. Saying yes or maybe adds you to the club, so you get the video link and can add discussion questions.
+        {clubName} is taking new members. Saying yes or maybe adds you to the club, so you get the video link and can add discussion questions.
       </p>
       <div className="mt-3 flex flex-wrap gap-2" role="group" aria-label="Your answer">
         {(["yes", "maybe", "no"] as Answer[]).map((a) => (

@@ -12,6 +12,7 @@ export const PROVO = {
   founded: null as string | null,
   virtual: false,
   open_signup: false,
+  open_join: false,
   time_format: "12h" as const,
   time_zone: null as string | null,
   place: "Startup Building, Provo, Utah",

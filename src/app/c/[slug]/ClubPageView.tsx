@@ -13,7 +13,7 @@ import { IconEdit } from "@/components/Icons";
 import { HomeScreenSteps } from "@/components/HomeScreenSteps";
 import { AudienceIcon, CalendarIcon, PinIcon, ShelfIcon, VideoIcon } from "@/components/ClubIcons";
 import { videoLabel, zoneShort } from "@/lib/where";
-import { AUDIENCE_LABEL, cityOf, placeName, publicClub, publicWhere } from "@/lib/clubs";
+import { AUDIENCE_LABEL, cityOf, nextDatedMeeting, placeName, publicClub, publicWhere, takesNewMembers } from "@/lib/clubs";
 import { PlaceLines } from "@/components/PlaceLines";
 import { SITE } from "@/lib/site";
 import { meetingDateLabel, monthLabel, publicDateLabel } from "@/lib/history";
@@ -140,7 +140,10 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
         />
       )}
 
-      {c.open_signup && !member && (
+      {/* Taking new members: visitors join and RSVP to the next session in one step (Jordan, 12 Dec). */}
+      {takesNewMembers(club) && !member && !demo ? (
+        <JoinCard club={club} />
+      ) : c.open_signup && !member && (
         <ClubSignup
           slug={c.slug}
           clubName={c.name}
@@ -339,5 +342,28 @@ function Takes({ takes }: { takes: Take[] }) {
         ))}
       </ul>
     </div>
+  );
+}
+
+/** For visitors to a club taking new members: the next session and one button to join and RSVP. */
+function JoinCard({ club }: { club: ChapterWithMeetings }) {
+  const next = nextDatedMeeting(club.meetings, todayISO());
+  return (
+    <section id="sign-up" className="card mt-8 scroll-mt-20 border-accent p-5" aria-labelledby="join-h">
+      <h2 id="join-h" className="text-heading">Taking new members</h2>
+      <p className="mt-1">
+        {next ? (
+          <>
+            Next session <b>{meetingDateLabel(next)}</b>
+            {next.book_title ? <> · <em>{next.book_title}</em></> : null}. Join the club and RSVP in one step.
+          </>
+        ) : (
+          <>Anyone with a Read Upstream account can join. It costs nothing.</>
+        )}
+      </p>
+      <Link href={`/c/${club.slug}/join`} className="btn-primary mt-4">
+        {next ? "Join and RSVP" : `Join ${club.name}`}
+      </Link>
+    </section>
   );
 }

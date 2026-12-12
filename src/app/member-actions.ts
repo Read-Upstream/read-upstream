@@ -6,7 +6,10 @@ import { autoWelcome } from "@/lib/club-email";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { createHash } from "crypto";
-import { rawChapter } from "@/lib/db";
+import { getChapter, rawChapter } from "@/lib/db";
+import { setRsvp } from "@/lib/meetings";
+import { nextDatedMeeting, takesNewMembers } from "@/lib/clubs";
+import { todayISO } from "@/lib/dates";
 import { lookupBook } from "@/lib/covers";
 import {
   addMember,
@@ -130,6 +133,24 @@ export async function joinClub(slug: string, code: string): Promise<{ ok: true }
   await addMember(c.id, me.id, "member");
   if (!wasMember) after(() => autoWelcome(c.slug, me.id).catch((e) => console.error("autoWelcome", e)));
   return { ok: true };
+}
+
+/**
+ * Join and RSVP (Jordan, 12 Dec): for a club taking new members, no invite link needed. Joins the club and says
+ * "I'm coming" to its next session, so the visitor who followed the announcement ends up both in the club and on
+ * that session's list.
+ */
+export async function joinAndRsvp(slug: string): Promise<{ ok: true; number: number | null } | { ok: false; error: string }> {
+  const me = await currentPerson();
+  if (!me) return { ok: false, error: "Sign in first." };
+  const c = await getChapter(slug);
+  if (!c || !takesNewMembers(c)) return { ok: false, error: "This club isn't taking new members right now. Ask a member for an invite link." };
+  const wasMember = await roleIn(c.id, me.id);
+  if (!wasMember) await addMember(c.id, me.id, "member");
+  const next = nextDatedMeeting(c.meetings, todayISO());
+  if (next) await setRsvp(next.id, me.id, "yes", 0);
+  if (!wasMember) after(() => autoWelcome(c.slug, me.id).catch((e) => console.error("autoWelcome", e)));
+  return { ok: true, number: next?.number ?? null };
 }
 
 // ---------- Proposals (member side) ----------

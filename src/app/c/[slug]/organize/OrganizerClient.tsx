@@ -18,6 +18,8 @@ import {
   setRole,
   setWhoCanInvite,
   setInvitePrompt,
+  setOpenJoin,
+  setBannerOn,
   setBookPicking,
   setMix,
   setProposalCap,
@@ -1213,6 +1215,38 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
             </span>
           </span>
         </label>
+        <label className="flex cursor-pointer items-start gap-3">
+          <input
+            type="checkbox"
+            checked={c.open_join}
+            onChange={(e) => act.run(() => setOpenJoin(auth, e.target.checked))}
+            className="check mt-1"
+          />
+          <span>
+            <span className="font-semibold">Take new members</span>
+            <span className="block text-sm text-fg-muted">
+              Anyone with a Read Upstream account can join from your club page, no invite link needed, and say they&rsquo;re coming
+              to your next meeting. Your club is listed under Taking new members on the{" "}
+              <Link href="/clubs#taking-members" className="underline">Book Clubs</Link> page{view.listed ? "" : " once it's shown there"}.
+            </span>
+          </span>
+        </label>
+        {view.featured && (
+          <label className="flex cursor-pointer items-start gap-3">
+            <input
+              type="checkbox"
+              checked={view.bannerOn}
+              onChange={(e) => act.run(() => setBannerOn(auth, e.target.checked))}
+              className="check mt-1"
+            />
+            <span>
+              <span className="font-semibold">Announcement bar on every page</span>
+              <span className="block text-sm text-fg-muted">
+                The bar under the site&rsquo;s menu announcing your next meeting and its book{c.open_join ? ", with a sign-up link" : ""}. Changes show within a few minutes.
+              </span>
+            </span>
+          </label>
+        )}
         <p className="text-sm text-fg-muted">
           Link shared too widely?{" "}
           <button type="button" onClick={() => act.run(() => resetInviteLink(auth))} className="link">

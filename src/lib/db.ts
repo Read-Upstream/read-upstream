@@ -42,6 +42,8 @@ type ChapterRow = Row<Chapter> & {
   video_url?: string | null;
   /** Gets a site-wide banner before each session (0022). */
   featured?: boolean | null;
+  /** The featured club's announcement bar is on (0044). Missing = on. */
+  banner_on?: boolean | null;
   /** Street address, members only (0017). */
   address?: string | null;
   lat?: number | null;
@@ -51,7 +53,7 @@ type ChapterRow = Row<Chapter> & {
 export type ChapterPatch = Partial<
   Pick<
     ChapterRow,
-    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "invite_prompt" | "founded" | "listed" | "book_picking" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "virtual" | "video_url" | "time_zone" | "open_signup" | "time_format" | "address" | "lat" | "lng" | "shared_status"
+    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "invite_prompt" | "founded" | "listed" | "book_picking" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "virtual" | "video_url" | "time_zone" | "open_signup" | "open_join" | "banner_on" | "time_format" | "address" | "lat" | "lng" | "shared_status"
   >
 >;
 export type SharedStatus = "auto" | "approved";
@@ -475,6 +477,7 @@ function strip(c: ChapterRow): Chapter {
     virtual: Boolean(c.virtual),
     time_zone: c.time_zone ?? null,
     open_signup: Boolean(c.open_signup),
+    open_join: Boolean(c.open_join),
     time_format: c.time_format === "24h" ? "24h" : "12h",
   };
 }
@@ -729,6 +732,7 @@ export async function createClub(c: NewClub): Promise<{ slug: string; key: strin
       time_zone: c.time_zone,
       video_url: null,
       open_signup: false,
+      open_join: false,
       time_format: "12h",
       about: null,
       place: null,
@@ -764,6 +768,9 @@ export type OrganizerView = {
   inviteCode: string;
   whoCanInvite: "organizers" | "members";
   invitePrompt: boolean;
+  /** Gets the announcement bar under the header (0022), and whether it's on (0044). */
+  featured: boolean;
+  bannerOn: boolean;
   bookPicking: "organizer" | "vote" | "group";
   mix: import("./genres").Mix | null;
   /** Max open proposals per member; null = no limit. */
@@ -829,6 +836,8 @@ function viewOf(c: ChapterRow, chapter: ChapterWithMeetings): OrganizerView {
     inviteCode: c.invite_code ?? "",
     whoCanInvite: c.who_can_invite ?? "organizers",
     invitePrompt: c.invite_prompt !== false,
+    featured: Boolean(c.featured),
+    bannerOn: c.banner_on !== false,
     bookPicking: c.book_picking ?? "organizer",
     mix: c.mix ?? null,
     proposalCap: c.proposal_cap === undefined ? 5 : c.proposal_cap,
@@ -853,6 +862,12 @@ export async function homepageClubs(): Promise<(ChapterWithMeetings & { pin: { l
       pin: !c.virtual && c.lat != null && c.lng != null ? { lat: round(c.lat), lng: round(c.lng) } : null,
     };
   });
+}
+
+/** Featured clubs whose announcement bar is on, with their meetings: one read of the clubs, then only theirs. */
+export async function bannerChapters(): Promise<ChapterWithMeetings[]> {
+  const rows = (await store().chapters()).filter((c) => c.featured && c.banner_on !== false && c.setup_done !== false);
+  return rows.length ? assembleMany(rows) : [];
 }
 
 export async function rawChapter(slug: string) {

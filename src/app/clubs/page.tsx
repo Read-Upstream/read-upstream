@@ -4,8 +4,8 @@ import { shareMeta } from "@/lib/share";
 import { getListedChapters, homepageClubs } from "@/lib/db";
 import { listedMarathonEvents } from "@/lib/marathon-events";
 import { todayISO } from "@/lib/dates";
-import { AUDIENCE_LABEL, cityOf } from "@/lib/clubs";
-import { publicDateLabel, monthLabel } from "@/lib/history";
+import { AUDIENCE_LABEL, cityOf, nextDatedMeeting, publicWhere, takesNewMembers } from "@/lib/clubs";
+import { meetingDateLabel, publicDateLabel, monthLabel } from "@/lib/history";
 import { AudienceIcon } from "@/components/ClubIcons";
 import { Cover } from "@/components/Cover";
 import { Stars } from "@/components/Stars";
@@ -93,6 +93,12 @@ export default async function ClubsPage() {
     .filter((rs) => new Set(rs.map((r) => r.club.id)).size > 1)
     .sort((a, b) => b.length - a.length)
     .slice(0, 12);
+
+  // Clubs taking new members, listed at the bottom (Jordan, 12 Dec): the ones with a session coming up first.
+  const taking = clubs
+    .filter(takesNewMembers)
+    .map((club) => ({ club, next: nextDatedMeeting(club.meetings, today) }))
+    .sort((a, b) => (a.next?.date ?? "9999").localeCompare(b.next?.date ?? "9999"));
 
   const withQuestions = reads
     .filter((r) => r.m.notes?.questions.length)
@@ -231,6 +237,45 @@ export default async function ClubsPage() {
           <Link href="/start" className="btn-secondary">Start a book club</Link>
         </div>
       </section>
+
+      {taking.length > 0 && (
+        <section id="taking-members" className="mt-16 scroll-mt-20" aria-labelledby="taking">
+          <h2 id="taking" className="text-headline">Taking new members</h2>
+          <p className="mt-1 text-fg-muted">Join with a free account and RSVP to the next session in one step.</p>
+          <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {taking.map(({ club, next }) => (
+              <li key={club.id} className="card flex flex-col p-5">
+                <div className="flex items-center gap-3">
+                  <AudienceIcon audience={club.audience} size={36} />
+                  <p className="serif text-heading leading-tight">
+                    <Link href={`/c/${club.slug}`} className="text-fg no-underline hover:underline">{club.name}</Link>
+                  </p>
+                </div>
+                <p className="mt-2 text-sm text-fg-muted">
+                  {[AUDIENCE_LABEL[club.audience], club.ages, publicWhere(club)].filter(Boolean).join(" · ")}
+                </p>
+                {next ? (
+                  <div className="mt-4 flex gap-3">
+                    <Cover src={next.book_cover_url} title={next.book_title ?? "Book to be chosen"} author={next.book_author} className="w-12 shrink-0" />
+                    <div className="min-w-0">
+                      <p className="text-sm font-semibold">Next session · {meetingDateLabel(next)}</p>
+                      <p className="serif text-subheading leading-tight">{next.book_title ?? "Book to be chosen"}</p>
+                      {next.book_author && <p className="text-sm text-fg-muted">{next.book_author}</p>}
+                    </div>
+                  </div>
+                ) : (
+                  <p className="mt-4 text-sm">Next session to be set.</p>
+                )}
+                <div className="mt-auto pt-5">
+                  <Link href={`/c/${club.slug}/join`} className="btn-primary btn-sm">
+                    {next ? "Join and RSVP" : "Join"}
+                  </Link>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </div>
   );
 }
