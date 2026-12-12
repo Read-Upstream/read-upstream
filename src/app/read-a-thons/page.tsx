@@ -3,7 +3,6 @@ import type { Metadata } from "next";
 import { shareMeta } from "@/lib/share";
 import { MARATHONS, fmtHours, readingHours, type Marathon } from "@/lib/marathons";
 import { PLAYBOOK_LINE } from "@/data/marathon-content";
-import { SITE } from "@/lib/site";
 import { listedMarathonEvents, marathonCover, pendingLabel } from "@/lib/marathon-events";
 import { dateLabel } from "@/lib/marathon-event-types";
 import { bookByTitle } from "@/lib/books";
@@ -76,9 +75,9 @@ export default async function MarathonsPage() {
           <Link href="/lists" className="link">book lists</Link> help you choose; a read-a-thon is how you read one together.
         </>}
       />
-      <div className="flex flex-wrap gap-3">
+      <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
         <Link href="/read-a-thons/invite" className="btn-primary">Plan one and invite people</Link>
-        <a href="#playbook" className="btn-secondary">How to run one</a>
+        <a href="#playbook" className="link">How to run one</a>
       </div>
 
       {upcoming.length > 0 && (
@@ -161,11 +160,6 @@ export default async function MarathonsPage() {
         />
         <p className="mt-3 max-w-reading text-sm text-fg-muted">{PLAYBOOK_LINE}</p>
       </section>
-
-      <p className="mt-14 max-w-reading">
-        <strong>Add a book.</strong> Each read-a-thon is a small open data file (CC BY 4.0). Ran one we don&rsquo;t have? Share it on{" "}
-        <a href={SITE.repo} className="link">GitHub</a>.
-      </p>
     </div>
   );
 }
