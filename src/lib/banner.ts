@@ -4,7 +4,7 @@ import { detailsFor } from "./meetings";
 import { addDays } from "./dates";
 import { zoneShort } from "./where";
 import { SITE } from "./site";
-import { nextDatedMeeting, takesNewMembers } from "./clubs";
+import { nextSession, takesNewMembers } from "./clubs";
 
 /**
  * The announcement bar under the header (Jordan, 12 Dec): a featured club's next session, its book and a sign-up
@@ -17,10 +17,10 @@ export type Banner = {
   /** Where the link goes: Join and RSVP when the club takes new members, otherwise the session's page. */
   href: string;
   signup: boolean;
-  /** "Today", "Tomorrow", a weekday this week, or "Thursday, Jan 8". */
+  /** "Today", "Tomorrow", a weekday this week, "Thursday, Jan 8", or "February 2027" when only the month is set. */
   when: string;
   date: string;
-  /** "8 PM Eastern", or null when no time is set. */
+  /** "8 PM Eastern", or null when no time or no day is set. */
   time: string | null;
   rawTime: string | null;
   tz: string | null;
@@ -42,21 +42,26 @@ function whenLabel(date: string, today: string) {
   return new Intl.DateTimeFormat("en-US", { timeZone: "UTC", ...fmt }).format(d);
 }
 
+function monthLabel(date: string) {
+  return new Intl.DateTimeFormat("en-US", { timeZone: "UTC", month: "long", year: "numeric" }).format(new Date(date + "T12:00:00Z"));
+}
+
 export async function currentBanner(): Promise<Banner | null> {
   for (const c of await bannerChapters()) {
     const tz = c.time_zone ?? SITE.timeZone;
     const today = todayIn(tz);
-    const m = nextDatedMeeting(c.meetings, today);
+    const m = nextSession(c.meetings, today);
     if (!m) continue;
     const d = (await detailsFor([m.id]))[m.id];
-    const t = d.start_time ?? c.meeting_time;
+    const dayKnown = m.date_precision === "day";
+    const t = dayKnown ? d.start_time ?? c.meeting_time : null;
     const signup = takesNewMembers(c);
     return {
       id: `${c.slug}/${m.number}/${m.date}`,
       club: c.name,
       href: signup ? `/c/${c.slug}/join` : `/c/${c.slug}/m/${m.number}`,
       signup,
-      when: whenLabel(m.date, today),
+      when: dayKnown ? whenLabel(m.date, today) : monthLabel(m.date),
       date: m.date,
       time: t ? `${t}${c.virtual && c.time_zone ? ` ${zoneShort(c.time_zone)}` : ""}` : null,
       rawTime: t,

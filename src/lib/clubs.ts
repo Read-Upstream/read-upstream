@@ -237,7 +237,14 @@ export function takesNewMembers(c: { slug: string; open_join?: boolean | null })
   return Boolean(c.open_join) || OPEN_CLUBS.includes(c.slug);
 }
 
-/** The next meeting with a set day: the one a new member says they're coming to. */
-export function nextDatedMeeting<M extends { date: string; date_precision: string }>(meetings: M[], today: string) {
-  return meetings.find((m) => m.date >= today && m.date_precision === "day") ?? null;
+/**
+ * The next session a new member can say they're coming to: one with a set day, or one planned for a month
+ * (21st Century Parenting sets the day later, Jordan, 12 Dec). A month's session counts all through that month.
+ */
+export function nextSession<M extends { date: string; date_precision: string }>(meetings: M[], today: string) {
+  return (
+    meetings.find((m) =>
+      m.date_precision === "day" ? m.date >= today : m.date_precision === "month" && m.date.slice(0, 7) >= today.slice(0, 7),
+    ) ?? null
+  );
 }

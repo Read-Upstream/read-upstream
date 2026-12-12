@@ -4,7 +4,7 @@ import { shareMeta } from "@/lib/share";
 import { getListedChapters, homepageClubs } from "@/lib/db";
 import { listedMarathonEvents } from "@/lib/marathon-events";
 import { todayISO } from "@/lib/dates";
-import { AUDIENCE_LABEL, cityOf, nextDatedMeeting, publicWhere, takesNewMembers } from "@/lib/clubs";
+import { AUDIENCE_LABEL, cityOf, nextSession, publicWhere, takesNewMembers } from "@/lib/clubs";
 import { meetingDateLabel, publicDateLabel, monthLabel } from "@/lib/history";
 import { AudienceIcon } from "@/components/ClubIcons";
 import { Cover } from "@/components/Cover";
@@ -97,7 +97,7 @@ export default async function ClubsPage() {
   // Clubs taking new members, listed at the bottom (Jordan, 12 Dec): the ones with a session coming up first.
   const taking = clubs
     .filter(takesNewMembers)
-    .map((club) => ({ club, next: nextDatedMeeting(club.meetings, today) }))
+    .map((club) => ({ club, next: nextSession(club.meetings, today) }))
     .sort((a, b) => (a.next?.date ?? "9999").localeCompare(b.next?.date ?? "9999"));
 
   const withQuestions = reads

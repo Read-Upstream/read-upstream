@@ -4,7 +4,7 @@ import { redirect } from "next/navigation";
 import { chapterForPage, getChapter, rawChapter } from "@/lib/db";
 import { shareMeta } from "@/lib/share";
 import { currentPerson, roleIn } from "@/lib/members";
-import { AUDIENCE_LABEL, isKidsClub, nextDatedMeeting, publicClub, publicWhere, takesNewMembers } from "@/lib/clubs";
+import { AUDIENCE_LABEL, isKidsClub, nextSession, publicClub, publicWhere, takesNewMembers } from "@/lib/clubs";
 import { todayISO } from "@/lib/dates";
 import { AudienceIcon } from "@/components/ClubIcons";
 import { AuthForm } from "@/components/AuthForm";
@@ -47,8 +47,8 @@ export default async function Join({ params, searchParams }: PageProps<"/c/[slug
   // The venue's name and address stay for members either way.
   const c = open ? { ...club, place: null } : valid ? club : publicClub(club);
   const today = todayISO();
-  const next = open ? nextDatedMeeting(c.meetings, today) ?? c.meetings.find((m) => m.date >= today) : c.meetings.find((m) => m.date >= today);
-  const rsvpTo = open && next && next.date_precision === "day" ? next : null;
+  const next = open ? nextSession(c.meetings, today) ?? c.meetings.find((m) => m.date >= today) : c.meetings.find((m) => m.date >= today);
+  const rsvpTo = open && next && nextSession([next], today) ? next : null;
   const qs = (extra: Record<string, string>) => {
     const p = new URLSearchParams({ ...(code ? { i: code } : {}), ...extra });
     const t = p.toString();
