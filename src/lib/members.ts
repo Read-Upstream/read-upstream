@@ -5,6 +5,7 @@ import { createHash, randomBytes, randomUUID, scryptSync, timingSafeEqual } from
 import { freshAuthClient, loadLocal, mutate, serviceClient, type LocalDB } from "./db";
 import { trackMembership } from "./connections";
 import { claimGuestSpots } from "./meetings";
+import { shownName } from "./names";
 
 /**
  * Member accounts. Passwords are checked by Supabase Auth in production (a local
@@ -215,18 +216,37 @@ export async function membersOf(chapterId: string): Promise<Member[]> {
   let rows: { person_id: string; role: Role; joined_at: string; name: string }[];
   if (db) {
     const data = must(
-      await db.from("memberships").select("person_id, role, joined_at, people(name)").eq("chapter_id", chapterId),
-    ) as unknown as { person_id: string; role: Role; joined_at: string; people: { name: string } | null }[];
-    rows = data.map((r) => ({ ...r, name: r.people?.name ?? "Member" }));
+      await db.from("memberships").select("person_id, role, joined_at, people(name, last_initial)").eq("chapter_id", chapterId),
+    ) as unknown as { person_id: string; role: Role; joined_at: string; people: { name: string; last_initial: boolean | null } | null }[];
+    rows = data.map((r) => ({ ...r, name: r.people ? shownName(r.people.name, r.people.last_initial) : "Member" }));
   } else {
     const l = await loadLocal();
     rows = (l.memberships ?? [])
       .filter((m) => m.chapter_id === chapterId)
-      .map((m) => ({ ...m, name: l.people?.find((p) => p.id === m.person_id)?.name ?? "Member" }));
+      .map((m) => {
+        const p = l.people?.find((x) => x.id === m.person_id);
+        return { ...m, name: p ? shownName(p.name, p.last_initial) : "Member" };
+      });
   }
   return rows
     .map((r) => ({ id: r.person_id, name: r.name, role: r.role, joined_at: r.joined_at }))
     .sort((a, b) => (a.role === b.role ? a.joined_at.localeCompare(b.joined_at) : a.role === "organizer" ? -1 : 1));
+}
+
+/** How many members a club has, for everyone to see (Jordan, 12 Dec): a count, never the names. */
+export async function memberCount(chapterId: string): Promise<number> {
+  const db = serviceClient();
+  if (db) {
+    const { count, error } = await db.from("memberships").select("person_id", { count: "exact", head: true }).eq("chapter_id", chapterId);
+    if (error) throw new Error(error.message);
+    return count ?? 0;
+  }
+  return ((await loadLocal()).memberships ?? []).filter((m) => m.chapter_id === chapterId).length;
+}
+
+function nameOf(l: LocalDB, personId: string | null) {
+  const p = personId ? l.people?.find((x) => x.id === personId) : null;
+  return p ? shownName(p.name, p.last_initial) : null;
 }
 
 export type MyClub = { slug: string; name: string; role: Role; audience: string };
@@ -292,18 +312,18 @@ async function openProposalsOnly(chapterId: string): Promise<Omit<Proposal, "vot
     const data = must(
       await db
         .from("proposals")
-        .select("id, title, author, cover_url, note, person_id, created_at, people!proposals_person_id_fkey(name)")
+        .select("id, title, author, cover_url, note, person_id, created_at, people!proposals_person_id_fkey(name, last_initial)")
         .eq("chapter_id", chapterId)
         .eq("status", "open")
         .order("created_at", { ascending: false }),
-    ) as unknown as (Omit<ProposalRow, "chapter_id" | "status"> & { people: { name: string } | null })[];
+    ) as unknown as (Omit<ProposalRow, "chapter_id" | "status"> & { people: { name: string; last_initial: boolean | null } | null })[];
     return data.map((r) => ({
       id: r.id,
       title: r.title,
       author: r.author,
       cover_url: r.cover_url,
       note: r.note,
-      by: r.people?.name ?? null,
+      by: r.people ? shownName(r.people.name, r.people.last_initial) : null,
       by_id: r.person_id,
       created_at: r.created_at,
     }));
@@ -318,7 +338,7 @@ async function openProposalsOnly(chapterId: string): Promise<Omit<Proposal, "vot
       author: p.author,
       cover_url: p.cover_url,
       note: p.note,
-      by: l.people?.find((x) => x.id === p.person_id)?.name ?? null,
+      by: nameOf(l, p.person_id),
       by_id: p.person_id,
       created_at: p.created_at,
     }));
@@ -449,6 +469,28 @@ export async function setRemindersOn(personId: string, on: boolean) {
   await mutate((l) => {
     const p = l.people?.find((x) => x.id === personId);
     if (p) p.email_reminders = on;
+  });
+}
+
+/** Show only the first name and last initial to the rest of their clubs (lib/names). */
+export async function lastInitialOn(personId: string): Promise<boolean> {
+  const db = serviceClient();
+  if (db) {
+    const { data } = await db.from("people").select("last_initial").eq("id", personId).maybeSingle();
+    return (data as { last_initial?: boolean } | null)?.last_initial === true;
+  }
+  return (await loadLocal()).people?.find((p) => p.id === personId)?.last_initial === true;
+}
+
+export async function setLastInitialOn(personId: string, on: boolean) {
+  const db = serviceClient();
+  if (db) {
+    must(await db.from("people").update({ last_initial: on }).eq("id", personId));
+    return;
+  }
+  await mutate((l) => {
+    const p = l.people?.find((x) => x.id === personId);
+    if (p) p.last_initial = on;
   });
 }
 

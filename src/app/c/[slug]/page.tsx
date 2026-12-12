@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { shareMeta } from "@/lib/share";
 import { chapterPrivate, chapterForPage } from "@/lib/db";
-import { currentPerson, membersOf, openProposals, roleIn } from "@/lib/members";
+import { currentPerson, memberCount, membersOf, openProposals, roleIn } from "@/lib/members";
 import { roundsOf, isOpen } from "@/lib/picks";
 import { isKidsClub, publicWhere, AUDIENCE_LABEL } from "@/lib/clubs";
 import { MemberArea } from "./MemberArea";
@@ -35,10 +35,12 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
   const today = todayISO();
   const next = c.meetings.find((m) => m.date >= today);
   const pastIds = c.meetings.filter((m) => m.date < today).map((m) => m.id);
-  const [role, nextDetails, visitorTakes] = await Promise.all([
+  // The member count shows to everyone, above the fold (Jordan, 12 Dec); the names only to members, in round two.
+  const [role, nextDetails, visitorTakes, count] = await Promise.all([
     me ? roleIn(c.id, me.id) : null,
     next ? detailsFor([next.id]).then((d) => d[next.id]) : null,
     me ? null : takesFor(pastIds, false),
+    memberCount(c.id),
   ]);
   // Round two, for members: what only members see.
   const isMember = Boolean(me && role);
@@ -62,6 +64,8 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
           return {
             proposals,
             count: members.length,
+            // Who's in, for the member list. Names as each member chose to show them (lib/names); never emails.
+            members,
             // The Copy invite link button at the top, unless the organizer switched off encouraging invites.
             inviteCode: canInvite && priv?.invitePrompt !== false ? priv?.inviteCode ?? null : null,
             voting: priv?.bookPicking === "vote",
@@ -90,6 +94,8 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
       signedIn={Boolean(me)}
       role={role}
       member={member}
+      memberCount={member?.count ?? count}
+      myId={me?.id ?? null}
       nextDetails={nextDetails}
       nextAddress={nextAddressOrClub}
       nextRsvp={nextRsvp}

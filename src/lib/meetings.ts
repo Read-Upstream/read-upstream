@@ -1,6 +1,15 @@
 import "server-only";
 import { randomUUID } from "crypto";
-import { loadLocal, mutate, serviceClient } from "./db";
+import { loadLocal, mutate, serviceClient, type LocalDB } from "./db";
+import { shownName } from "./names";
+
+type NamedRow = { people: { name: string; last_initial?: boolean | null } | null };
+/** How a member chose to show their name to their clubs (lib/names). */
+const named = (r: NamedRow) => (r.people ? shownName(r.people.name, r.people.last_initial) : null);
+const localName = (l: LocalDB, id: string | null) => {
+  const p = id ? l.people?.find((x) => x.id === id) : null;
+  return p ? shownName(p.name, p.last_initial) : null;
+};
 
 /**
  * The per-meeting page: place, start time and host for one meeting, RSVPs, and
@@ -108,15 +117,15 @@ export async function rsvpsFor(meetingId: string): Promise<Rsvp[]> {
   let rows: Rsvp[];
   if (db) {
     const data = must(
-      await db.from("rsvps").select("person_id, answer, guests, updated_at, people(name)").eq("meeting_id", meetingId).order("updated_at"),
-    ) as unknown as { person_id: string; answer: Answer; guests: number; people: { name: string } | null }[];
-    rows = data.map((r) => ({ person_id: r.person_id, answer: r.answer, guests: r.guests ?? 0, name: r.people?.name ?? "Member" }));
+      await db.from("rsvps").select("person_id, answer, guests, updated_at, people(name, last_initial)").eq("meeting_id", meetingId).order("updated_at"),
+    ) as unknown as { person_id: string; answer: Answer; guests: number; people: NamedRow["people"] }[];
+    rows = data.map((r) => ({ person_id: r.person_id, answer: r.answer, guests: r.guests ?? 0, name: named(r) ?? "Member" }));
   } else {
     const l = await loadLocal();
     rows = (l.rsvps ?? [])
       .filter((r) => r.meeting_id === meetingId)
       .sort((a, b) => a.updated_at.localeCompare(b.updated_at))
-      .map((r) => ({ person_id: r.person_id, answer: r.answer, guests: r.guests, name: l.people?.find((p) => p.id === r.person_id)?.name ?? "Member" }));
+      .map((r) => ({ person_id: r.person_id, answer: r.answer, guests: r.guests, name: localName(l, r.person_id) ?? "Member" }));
   }
   return rows;
 }
@@ -170,17 +179,17 @@ export async function questionsFor(meetingId: string): Promise<Question[]> {
     const data = must(
       await db
         .from("meeting_questions")
-        .select("id, body, person_id, hidden, created_at, people(name)")
+        .select("id, body, person_id, hidden, created_at, people(name, last_initial)")
         .eq("meeting_id", meetingId)
         .order("created_at"),
-    ) as unknown as { id: string; body: string; person_id: string | null; hidden: boolean; created_at: string; people: { name: string } | null }[];
-    return data.map((q) => ({ id: q.id, body: q.body, by: q.people?.name ?? null, by_id: q.person_id, hidden: q.hidden, created_at: q.created_at }));
+    ) as unknown as { id: string; body: string; person_id: string | null; hidden: boolean; created_at: string; people: NamedRow["people"] }[];
+    return data.map((q) => ({ id: q.id, body: q.body, by: named(q), by_id: q.person_id, hidden: q.hidden, created_at: q.created_at }));
   }
   const l = await loadLocal();
   return (l.meeting_questions ?? [])
     .filter((q) => q.meeting_id === meetingId)
     .sort((a, b) => a.created_at.localeCompare(b.created_at))
-    .map((q) => ({ id: q.id, body: q.body, by: l.people?.find((p) => p.id === q.person_id)?.name ?? null, by_id: q.person_id, hidden: q.hidden, created_at: q.created_at }));
+    .map((q) => ({ id: q.id, body: q.body, by: localName(l, q.person_id), by_id: q.person_id, hidden: q.hidden, created_at: q.created_at }));
 }
 
 export async function addQuestion(meetingId: string, personId: string, body: string) {
@@ -326,14 +335,14 @@ export async function reviewsFor(meetingId: string): Promise<Review[]> {
   const db = serviceClient();
   if (db) {
     const data = must(
-      await db.from("member_reviews").select("person_id, finished, stars, review, shown, updated_at, people(name)").eq("meeting_id", meetingId).order("updated_at"),
-    ) as unknown as (Omit<Review, "name"> & { people: { name: string } | null })[];
-    return data.map((r) => ({ person_id: r.person_id, finished: r.finished, stars: r.stars, review: r.review, shown: r.shown ?? "members", updated_at: r.updated_at, name: r.people?.name ?? "Member" }));
+      await db.from("member_reviews").select("person_id, finished, stars, review, shown, updated_at, people(name, last_initial)").eq("meeting_id", meetingId).order("updated_at"),
+    ) as unknown as (Omit<Review, "name"> & NamedRow)[];
+    return data.map((r) => ({ person_id: r.person_id, finished: r.finished, stars: r.stars, review: r.review, shown: r.shown ?? "members", updated_at: r.updated_at, name: named(r) ?? "Member" }));
   }
   const l = await loadLocal();
   return (l.member_reviews ?? [])
     .filter((r) => r.meeting_id === meetingId)
-    .map((r) => ({ ...r, shown: r.shown ?? "members", name: l.people?.find((p) => p.id === r.person_id)?.name ?? "Member" }));
+    .map((r) => ({ ...r, shown: r.shown ?? "members", name: localName(l, r.person_id) ?? "Member" }));
 }
 
 export type PublicTake = { text: string | null; by: string | null; stars: number | null; at: string };

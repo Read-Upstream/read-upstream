@@ -1,23 +1,24 @@
 import type { Metadata } from "next";
 import { clubEmailsOn } from "@/lib/club-email";
 import { emailOn } from "@/lib/email";
-import { remindersOn } from "@/lib/members";
+import { lastInitialOn, remindersOn } from "@/lib/members";
 import { HomeScreenSteps } from "@/components/HomeScreenSteps";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { AccountSettings } from "../AccountSettings";
 import { ConnectedApps } from "../ConnectedApps";
 import { RemindersToggle } from "../RemindersToggle";
 import { ClubEmailsToggle } from "../ClubEmailsToggle";
+import { LastInitialToggle } from "../LastInitialToggle";
 import { requireAccount } from "../account";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Settings · My Account", robots: { index: false } };
 
-/** My Account › Settings: Your account, Appearance (light or dark), Connected apps, then Put Read Upstream on your home screen (Jordan, 11 Dec). */
+/** My Account › Settings: Your account, Your name in your clubs, Appearance (light or dark), Connected apps, then Put Read Upstream on your home screen (Jordan, 11 Dec). */
 export default async function SettingsTab({ searchParams }: PageProps<"/me/settings">) {
   const { me, clubs } = await requireAccount("/me/settings");
   const { error } = await searchParams;
-  const [reminders, clubEmails] = await Promise.all([remindersOn(me.id), clubEmailsOn(me.id)]);
+  const [reminders, clubEmails, lastInitial] = await Promise.all([remindersOn(me.id), clubEmailsOn(me.id), lastInitialOn(me.id)]);
   return (
     <div className="page py-8">
       <AccountSettings
@@ -38,6 +39,13 @@ export default async function SettingsTab({ searchParams }: PageProps<"/me/setti
           ) : null
         }
       />
+      {/* Each member chooses how fellow members see their name (Jordan, 12 Dec: a member list on the club page). */}
+      <section id="your-name" className="mt-10 scroll-mt-20" aria-labelledby="your-name-h">
+        <h2 id="your-name-h" className="text-heading">Your name in your clubs</h2>
+        <div className="card mt-3 p-5">
+          <LastInitialToggle name={me.name} initial={lastInitial} />
+        </div>
+      </section>
       {/* Light and dark moved here from the header, where your initials now sit (Jordan, 11 Dec). */}
       <section className="mt-10" aria-labelledby="appearance">
         <h2 id="appearance" className="text-heading">Appearance</h2>
