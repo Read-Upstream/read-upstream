@@ -26,7 +26,7 @@ import {
   setProposalCap,
   type DetailsInput,
 } from "@/app/club-actions";
-import { InvitePanel, ProposalList } from "../MemberArea";
+import { InvitePanel, LeaveClub, ProposalList } from "../MemberArea";
 import { PastBooksImport } from "./PastBooksImport";
 import type { OrganizerData as OrganizerView } from "@/lib/organizer";
 import type { Meeting } from "@/lib/types";
@@ -1348,6 +1348,12 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
                   <button type="button" onClick={() => act.run(() => removeMemberAction(auth, m.id))} className="link text-sm">
                     Remove
                   </button>
+                )}
+                {/* Handing the club over: once someone else is an organizer, you can leave (Jordan, 12 Dec). */}
+                {view.me?.id === m.id && organizers > 1 && (
+                  <span className="text-sm">
+                    <LeaveClub slug={auth.slug} clubName={c.name} />
+                  </span>
                 )}
               </li>
             ))}

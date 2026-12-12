@@ -4,7 +4,7 @@ import { useEffect, useState, useSyncExternalStore, useTransition } from "react"
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import QRCode from "qrcode";
-import { proposeBook, voteProposal, withdrawProposal } from "@/app/member-actions";
+import { leaveClub, proposeBook, voteProposal, withdrawProposal } from "@/app/member-actions";
 import type { Proposal } from "@/lib/members";
 import type { Pick } from "@/lib/switchups";
 import { SITE } from "@/lib/site";
@@ -41,6 +41,48 @@ export function InvitePanel({ slug, code, clubName }: { slug: string; code: stri
       </div>
       {show && qr && <img src={qr} alt={`QR code to join ${clubName}`} width={240} height={240} className="mx-auto mt-4 rounded-md" />}
     </div>
+  );
+}
+
+/**
+ * Leave the club, after a "Leave?" check. The last organizer is told to make someone else an organizer first
+ * (member-actions leaveClub), so a club never ends up with nobody to run it.
+ */
+export function LeaveClub({ slug, clubName }: { slug: string; clubName: string }) {
+  const router = useRouter();
+  const [asking, setAsking] = useState(false);
+  const [error, setError] = useState("");
+  const [pending, start] = useTransition();
+  if (!asking)
+    return (
+      <button type="button" onClick={() => setAsking(true)} className="link">
+        Leave club
+      </button>
+    );
+  return (
+    <span role="group" aria-label={`Leave ${clubName}`}>
+      {error ? <span role="alert" className="font-semibold">{error}</span> : <>Leave {clubName}?</>}{" "}
+      {!error && (
+        <button
+          type="button"
+          disabled={pending}
+          onClick={() =>
+            start(async () => {
+              const r = await leaveClub(slug);
+              if (!r.ok) return setError(r.error);
+              router.push(`/c/${slug}`);
+              router.refresh();
+            })
+          }
+          className="link font-semibold"
+        >
+          {pending ? "Leaving…" : "Leave"}
+        </button>
+      )}{" "}
+      <button type="button" onClick={() => { setAsking(false); setError(""); }} className="link">
+        {error ? "OK" : "Cancel"}
+      </button>
+    </span>
   );
 }
 
@@ -210,6 +252,8 @@ export function MemberArea({
               <Link href={`/c/${slug}/organize`} className="link">Edit club</Link>
             </>
           )}
+          {" · "}
+          <LeaveClub slug={slug} clubName={clubName} />
         </p>
       </div>
 

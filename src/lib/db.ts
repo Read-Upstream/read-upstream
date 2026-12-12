@@ -58,7 +58,7 @@ type ChapterRow = Row<Chapter> & {
 export type ChapterPatch = Partial<
   Pick<
     ChapterRow,
-    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "invite_prompt" | "founded" | "listed" | "book_picking" | "pick_measure" | "pick_limit" | "pick_days" | "pick_length_rule" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "virtual" | "video_url" | "time_zone" | "open_signup" | "open_join" | "banner_on" | "time_format" | "address" | "lat" | "lng" | "shared_status"
+    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "invite_prompt" | "founded" | "listed" | "book_picking" | "pick_measure" | "pick_limit" | "pick_days" | "pick_length_rule" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "virtual" | "video_url" | "time_zone" | "open_signup" | "open_join" | "banner_on" | "time_format" | "address" | "lat" | "lng" | "shared_status" | "organizer_key_hash"
   >
 >;
 export type SharedStatus = "auto" | "approved";
