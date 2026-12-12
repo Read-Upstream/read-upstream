@@ -15,7 +15,7 @@ import { WhosComing } from "./WhosComing";
 function Item({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <div className="py-4">
-      <dt className="eyebrow">{label}</dt>
+      <dt className="font-semibold">{label}</dt>
       <dd className="mt-1 whitespace-pre-line">{children}</dd>
     </div>
   );
@@ -67,15 +67,15 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
         <div className="px-6 py-6">
           {ev.finalDate ? (
             <div>
-              <p className="eyebrow">It&rsquo;s on</p>
-              <p className="serif mt-1 text-headline leading-tight">{dateLabel(ev.finalDate, span, d.monthOnly)}</p>
+              <p className="font-semibold">It&rsquo;s on</p>
+              <p className="serif mt-1 text-heading">{dateLabel(ev.finalDate, span, d.monthOnly)}</p>
             </div>
           ) : (
             <div>
-              <p className="eyebrow">Help pick the date</p>
+              <p className="font-semibold">Help pick the date</p>
               <ul className="mt-2 space-y-1">
                 {d.dates.map((x) => (
-                  <li key={x} className="serif text-heading leading-tight">{dateLabel(x, span, d.monthOnly)}</li>
+                  <li key={x} className="serif text-heading">{dateLabel(x, span, d.monthOnly)}</li>
                 ))}
               </ul>
               {d.replyBy && <p className="mt-3 font-semibold">Please reply by {fmtDate(d.replyBy)}.</p>}
@@ -95,9 +95,9 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
       {ev.roster && <WhosComing roster={ev.roster} dates={ev.finalDate ? [ev.finalDate] : d.dates} finalDate={ev.finalDate} />}
 
       {d.note && (
-        <blockquote className="serif mt-8 border-l-4 border-accent pl-4 text-subheading leading-snug whitespace-pre-line">
+        <blockquote className="mt-8 border-l-4 border-accent pl-4 whitespace-pre-line">
           {d.note}
-          <footer className="mt-2 font-sans text-sm text-fg-muted not-italic">{d.host}</footer>
+          <footer className="mt-1 text-fg-muted">{d.host}</footer>
         </blockquote>
       )}
 
@@ -117,13 +117,13 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
         </Item>
         <Item label="Where">
           {[d.placeName, ev.address, d.town].filter(Boolean).join("\n")}
-          {!ev.address && !ev.finalDate && <span className="block text-sm text-fg-muted">The address comes with the final date.</span>}
+          {!ev.address && !ev.finalDate && <span className="block text-fg-muted">The address comes with the final date.</span>}
         </Item>
         {d.overnight && (
           <Item label={second ? "Overnight (two nights)" : "Overnight"}>
             {d.sleeping || "Chaperoned sleepover at the venue."}
             {second && (
-              <span className="mt-1 block">
+              <span className="block">
                 The second night, after {labels[d.days.length - 1]}, is optional. Say on your RSVP whether your kids are staying.
               </span>
             )}
@@ -132,7 +132,7 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
         {(d.chaperones.length > 0 || chaperoneSignup) && (
           <Item label="Chaperones">
             {d.chaperones.join("\n")}
-            {moreLine && <span className="mt-1 block font-semibold">{moreLine}</span>}
+            {moreLine && <span className="block">{moreLine}</span>}
           </Item>
         )}
         {d.food && <Item label="Food">{d.food}</Item>}
@@ -149,8 +149,7 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
       <section className="mt-8" aria-labelledby="schedule-h">
         <h2 id="schedule-h" className="scroll-mt-6 text-heading">Reading schedule</h2>
         <p className="mt-1 text-fg-muted">
-          {m.chunks.length} chunks, each with a time to be done by, so everyone knows what&rsquo;s being read when. Breaks show when they start and end.
-          {" "}{paceLine}
+          Each part has a time to be done by. {paceLine}
           {two && <> Overnight {plan.cuts.length > 1 ? "stops" : "stop"} after {plan.cuts.map((c) => m.chunks[c - 1].label).join(" and ")}.</>}
           {second && <> The reading ends on {labels[d.days.length - 1]}; the second night after it is optional.</>}
         </p>
@@ -164,8 +163,8 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
           sign-up after it, with a rust one. Each says who it's for and points to the other. */}
       <section id="reply" className="card mt-10 scroll-mt-6 overflow-hidden" aria-labelledby="reply-h">
         <div className="band px-5 py-4 @xl:px-6">
-          <h2 id="reply-h" className="text-headline text-on-band">RSVP for your family</h2>
-          <p className="mt-1 text-on-band/90">For parents and guardians: tell {d.host} which kids are coming.</p>
+          <h2 id="reply-h" className="text-heading text-on-band">RSVP for your family</h2>
+          <p className="mt-1 text-on-band/90">For parents and guardians: tell {d.host} and the chaperones which kids are coming.</p>
         </div>
         <div className="p-5 @xl:p-6">
           <p className="text-fg-muted">
@@ -181,7 +180,7 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
       {chaperoneSignup && (
         <section id="chaperone" className="card mt-10 scroll-mt-6 overflow-hidden" aria-labelledby="chaperone-h">
           <div className="bg-accent/25 px-5 py-4 @xl:px-6">
-            <h2 id="chaperone-h" className="text-headline">Sign up to chaperone</h2>
+            <h2 id="chaperone-h" className="text-heading">Sign up to chaperone</h2>
             <p className="mt-1">For adults volunteering to supervise{d.overnight ? ", overnight too" : ""}. Not an RSVP for your kids.</p>
           </div>
           <div className="p-5 @xl:p-6">

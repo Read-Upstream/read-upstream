@@ -25,8 +25,7 @@ export function WhosComing({ roster, dates, finalDate }: { roster: RosterEntry[]
       ) : (
         <>
           <p className="mt-1">
-            <strong>{plural(families.length, "family", "families")}</strong> · <strong>{plural(kids, "kid", "kids")}</strong> ·{" "}
-            <strong>{plural(chaperones, "chaperone", "chaperones")}</strong>
+            {plural(families.length, "family", "families")} · {plural(kids, "kid", "kids")} · {plural(chaperones, "chaperone", "chaperones")}
             {finalDate ? " so far." : " so far, across the date options."}
           </p>
           {!finalDate && dates.length > 1 && (
@@ -35,8 +34,8 @@ export function WhosComing({ roster, dates, finalDate }: { roster: RosterEntry[]
                 const yes = shown.filter((r) => r.dates[d] === "yes").length;
                 const maybe = shown.filter((r) => r.dates[d] === "maybe").length;
                 return (
-                  <li key={d} className="inset text-sm">
-                    <span className="font-semibold">{short(d)}</span>: {yes} yes{maybe ? `, ${maybe} maybe` : ""}
+                  <li key={d} className="inset">
+                    {short(d)}: {yes} yes{maybe ? `, ${maybe} maybe` : ""}
                   </li>
                 );
               })}
@@ -49,12 +48,12 @@ export function WhosComing({ roster, dates, finalDate }: { roster: RosterEntry[]
                   {r.name}
                   {r.chaperone && <span className="ml-2 badge">Chaperone</span>}
                 </p>
-                {r.kids.length > 0 && <p className="text-sm">Kids: {r.kids.join(", ")}</p>}
-                {r.secondNight && <p className="text-sm">Staying the second night</p>}
+                {r.kids.length > 0 && <p>Kids: {r.kids.join(", ")}</p>}
+                {r.secondNight && <p>Staying the second night</p>}
                 {finalDate ? (
-                  r.dates[finalDate] === "maybe" && <p className="text-sm text-fg-muted">Maybe</p>
+                  r.dates[finalDate] === "maybe" && <p className="text-fg-muted">Maybe</p>
                 ) : (
-                  <p className="text-sm text-fg-muted">
+                  <p className="text-fg-muted">
                     {dates.map((d) => `${short(d)}: ${r.dates[d] ? ANSWER[r.dates[d]] : "no answer"}`).join(" · ")}
                   </p>
                 )}
