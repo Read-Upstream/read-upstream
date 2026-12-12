@@ -32,7 +32,7 @@ This is everything a new Claude needs to pick up Read Upstream with no access to
 ## 3. Voice and content rules
 
 - Write **"kids"**, never "children".
-- **Never call a book club a "chapter"** in visible copy (the code still says chapter). Never assume meetings are at night or in the evening.
+- **Never call a book club a "chapter"** in visible copy (the code still says chapter), and never frame clubs as franchises of a central body: organizers are in full control of their club, and Read Upstream is a tool that helps them (Jordan, 12 Dec). Never assume meetings are at night or in the evening.
 - **No affiliate links anywhere.** Plain Amazon links only, with `tag=` and `ref=as_li_` stripped. One plain buy link per book.
 - Credit every source list by name and link; link to lists rather than reproducing them.
 - Meeting records are tied to the club, never to a member's name.
