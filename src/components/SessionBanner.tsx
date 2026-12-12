@@ -25,7 +25,7 @@ export function SessionBanner() {
   }, []);
   if (!b) return null;
   return (
-    <div className="bg-accent/15 print:hidden" role="region" aria-label="Coming up">
+    <div /* section-edge */ className="border-b border-line bg-accent/15 print:hidden" role="region" aria-label="Coming up">
       <div className="page flex items-center gap-3 py-2.5 text-sm">
         <p className="min-w-0 flex-1">
           <span className="font-semibold">

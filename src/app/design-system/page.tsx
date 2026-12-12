@@ -74,9 +74,9 @@ const STANDARDS: { rule: string; why: string; use: ReactNode; lint?: boolean }[]
     lint: true,
   },
   {
-    rule: "No divider lines",
-    why: "Lines between sections and rows add clutter without adding meaning. Space does the same job and lets the page breathe.",
-    use: <>Separate sections with margin and padding (<Code>mt-*</Code>, <Code>pt-*</Code>), and list rows with <Code>py-*</Code> or <Code>space-y-*</Code>. No <Code>border-t</Code>, <Code>border-b</Code>, <Code>border-y</Code>, <Code>divide-y</Code> or <Code>{"<hr>"}</Code>. Cards keep their outline; a chart keeps its baseline.{/* token-exempt: names the rule, not a divider */}</>,
+    rule: "No divider lines, but keep section edges",
+    why: "Lines between rows and blocks add clutter without adding meaning; space does that job. A line at the edge of a section is different: it marks where the header, a band or a panel starts and ends.",
+    use: <>Separate blocks with margin and padding (<Code>mt-*</Code>, <Code>pt-*</Code>), and list rows with <Code>py-*</Code> or <Code>space-y-*</Code>, never <Code>divide-y</Code> or <Code>{"<hr>"}</Code>. Keep the rule under the header, the top and bottom of a full-width band, a banner, a panel&rsquo;s header, a table&rsquo;s head row, and mark each <Code>section-edge</Code>. Cards keep their outline; a chart keeps its baseline.{/* token-exempt: names the rule, not a divider */}</>,
     lint: true,
   },
   {
@@ -290,7 +290,7 @@ export default function DesignSystem() {
           <div className="mt-4 overflow-x-auto">
             <table className="w-full min-w-[40rem] text-left text-sm">
               <thead>
-                <tr>
+                <tr /* section-edge */ className="border-b border-fg">
                   <th className="py-2 pr-4 font-semibold">Token</th>
                   <th className="py-2 pr-4 font-semibold">Light</th>
                   <th className="py-2 pr-4 font-semibold">Dark</th>
@@ -330,7 +330,7 @@ export default function DesignSystem() {
           <div className="overflow-x-auto">
             <table className="w-full min-w-[34rem] text-left text-sm">
               <thead>
-                <tr>
+                <tr /* section-edge */ className="border-b border-fg">
                   <th className="py-2 pr-4 font-semibold">Text or mark</th>
                   <th className="py-2 pr-4 font-semibold">On</th>
                   <th className="py-2 pr-4 font-semibold">Needs</th>
@@ -851,7 +851,7 @@ export default function DesignSystem() {
           <div className="overflow-x-auto">
             <table className="w-full min-w-[28rem] text-left text-sm">
               <thead>
-                <tr>
+                <tr /* section-edge */ className="border-b border-fg">
                   <th className="py-2 pr-4 font-semibold">Was</th>
                   <th className="py-2 font-semibold">Now</th>
                 </tr>

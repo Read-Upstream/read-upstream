@@ -209,7 +209,7 @@ function ChapterTable({ chapters }: { chapters: NonNullable<NonNullable<Awaited<
     <div className="overflow-x-auto">
       <table className="w-full min-w-[32rem] text-sm">
         <thead>
-          <tr className="text-left text-fg-muted">
+          <tr /* section-edge */ className="border-b border-line text-left text-fg-muted">
             <th className="py-2 pr-3 font-semibold">Chapter</th>
             <th className="py-2 pr-3 font-semibold">Length</th>
             <th className="py-2 pr-3 text-right font-semibold">Words</th>

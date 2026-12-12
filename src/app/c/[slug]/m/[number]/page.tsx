@@ -15,6 +15,7 @@ import { PlaceLines } from "@/components/PlaceLines";
 import { CalendarButtons } from "@/components/CalendarButtons";
 import { ReviewQuote } from "@/components/ReviewQuote";
 import { storeLinksForTitle } from "@/lib/store-links";
+import { bookPageForTitle } from "@/lib/club-books";
 import { RecordClient } from "./RecordClient";
 import { MeetingClient } from "./MeetingClient";
 import { OpenRsvp } from "./OpenRsvp";
@@ -94,6 +95,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
   const index = c.meetings.findIndex((x) => x.id === m.id);
   const prev = c.meetings[index - 1];
   const next = c.meetings[index + 1];
+  const bookPage = await bookPageForTitle(m.book_title);
 
   return (
     <div className="page py-10">
@@ -101,12 +103,19 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
       <PageTitle
         crumbs={[clubRoot(Boolean(role), c.slug), { label: c.name, href: `/c/${c.slug}` }, meetingCrumb(c.slug, m, false)]}
         media={
-          <Cover
-            src={m.book_cover_url}
-            title={m.book_title ?? "Book to be chosen"}
-            author={m.book_author}
-            className="w-24 shrink-0 self-start sm:w-36"
-          />
+          bookPage ? (
+            // The cover opens the book's page (Jordan, 12 Dec).
+            <Link href={bookPage} aria-label={`About ${m.book_title}`} className="shrink-0 self-start">
+              <Cover src={m.book_cover_url} title={m.book_title ?? ""} author={m.book_author} className="w-24 sm:w-36" />
+            </Link>
+          ) : (
+            <Cover
+              src={m.book_cover_url}
+              title={m.book_title ?? "Book to be chosen"}
+              author={m.book_author}
+              className="w-24 shrink-0 self-start sm:w-36"
+            />
+          )
         }
         title={m.book_title ?? "Book to be chosen"}
       >

@@ -58,7 +58,7 @@ export default function BringPage() {
           A club that has met for years, as its organizer sees it. Every number comes from what your club already does:
           who came, who finished, how they rated it. This one is a made-up club with invented members.
         </p>
-        <div className="mt-6 sm:rounded-lg sm:border-2 sm:border-dashed sm:border-line-strong sm:p-6">
+        <div /* section-edge */ className="mt-6 border-t-2 border-dashed border-line-strong pt-4 sm:rounded-lg sm:border-2 sm:p-6">
           <p className="eyebrow">Sample club · invented data</p>
           <h3 className="mt-1 text-headline">{SAMPLE_CLUB.name}</h3>
           <p className="mt-1 text-fg-muted">

@@ -582,7 +582,7 @@ export function CastModule({ ctx }: ModuleProps) {
         <table className="w-full self-start text-sm">
           <caption className="sr-only">Characters by how often they are named</caption>
           <thead>
-            <tr className="text-left text-fg-muted">
+            <tr /* section-edge */ className="border-b border-line text-left text-fg-muted">
               <th className="py-2 font-semibold">Character</th>
               <th className="py-2 text-right font-semibold">Named</th>
               <th className="py-2 text-right font-semibold">First in</th>

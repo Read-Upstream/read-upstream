@@ -131,7 +131,7 @@ function ListPicker({ on, open, setOpen, toggle, setGroup }: PickerProps) {
                 className="absolute left-0 right-0 z-30 mt-2 max-h-[70vh] overflow-y-auto rounded-lg border-[1.5px] border-fg bg-surface shadow-lg sm:right-auto sm:w-[28rem]"
               >
                 {g.ids.length > 1 && (
-                  <div className="sticky top-0 flex items-center justify-between gap-3 bg-surface px-4 py-2">
+                  <div /* section-edge */ className="sticky top-0 flex items-center justify-between gap-3 border-b border-line bg-surface px-4 py-2">
                     <span className="eyebrow">{g.title}</span>
                     <span className="flex gap-4 text-sm">
                       <button type="button" className="link min-h-9" onClick={() => setGroup(g.ids, true)}>All on</button>
@@ -161,7 +161,7 @@ function ListPicker({ on, open, setOpen, toggle, setGroup }: PickerProps) {
                   })}
                 </ul>
                 {g.ids.length === 1 && LIST_BY_ID.get(g.ids[0])?.note && (
-                  <p className="px-4 py-3 text-sm text-fg-muted">{LIST_BY_ID.get(g.ids[0])!.note}</p>
+                  <p /* section-edge */ className="border-t border-line px-4 py-3 text-sm text-fg-muted">{LIST_BY_ID.get(g.ids[0])!.note}</p>
                 )}
               </div>
             )}
