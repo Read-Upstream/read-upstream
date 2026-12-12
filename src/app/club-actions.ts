@@ -6,7 +6,7 @@ import { autoAnnounce } from "@/lib/club-email";
 import { headers } from "next/headers";
 import { createHash } from "crypto";
 import { randomBytes } from "crypto";
-import { cancelMeetingRow, createClub, placeHistory, rawChapter, removeMeeting, saveMeeting, updateClub, type BookPicking, type ChapterPatch, type NewMeeting } from "@/lib/db";
+import { cancelMeetingRow, createClub, placeHistory, rawChapter, removeMeeting, renameClubAddress, saveMeeting, updateClub, type BookPicking, type ChapterPatch, type NewMeeting } from "@/lib/db";
 import { MAX_HISTORY_ROWS, parseHistory, placeDates } from "@/lib/history";
 import { matchBook, readPaste, type PastBookRow } from "@/lib/past-books";
 import { planPastBooks } from "@/lib/past-books-plan";
@@ -19,7 +19,6 @@ import {
   FORMAT_DEFAULTS,
   DEFAULT_FREQUENCY,
   FREQUENCIES,
-  baseSlug,
   formatTime,
   parseTime,
   isAudience,
@@ -32,6 +31,9 @@ import { cleanVideoUrl, isTimeZone } from "@/lib/where";
 import { addSignup } from "@/lib/signups";
 import { UNDATED, addDays, isUndated, isValidISODate, todayISO } from "@/lib/dates";
 import booksData from "@/data/books.json";
+import { clubAddress, typedAddress } from "@/lib/club-address";
+import { forgetMovedClubs } from "@/lib/club-moves";
+import { FIXED_ADDRESS_CLUBS } from "@/lib/site";
 
 const clean = (v: unknown, len: number) => String(v ?? "").trim().replace(/\s+/g, " ").slice(0, len);
 const cleanLines = (v: unknown, max: number, len: number) =>
@@ -118,9 +120,10 @@ export async function startClub(_prev: StartState, form: FormData): Promise<Star
     }
   }
 
+  const clubName = existing ? name : suggestName(audience, town, virtual);
   try {
     const r = await createClub({
-      name: existing ? name : suggestName(audience, town, virtual),
+      name: clubName,
       audience,
       town: town || null,
       virtual,
@@ -131,7 +134,7 @@ export async function startClub(_prev: StartState, form: FormData): Promise<Star
       format: existing ? [] : FORMAT_DEFAULTS[audience],
       founded: existing ? founded : null,
       existing,
-      baseSlug: baseSlug(audience, town, virtual),
+      baseSlug: clubAddress(clubName, town || null, virtual),
       zip: zip || null,
       email,
       ip_hash: await ipHash(),
@@ -214,6 +217,8 @@ export type DetailsInput = {
   time_format?: "12h" | "24h";
   /** Street address, members only. Required for in-person clubs. */
   address?: { address: string; lat: number | null; lng: number | null; town?: string | null };
+  /** The club's web address, /c/<slug>. The old one keeps redirecting. */
+  slug?: string;
 };
 
 export async function saveDetails(a: Auth, input: DetailsInput): Promise<Result> {
@@ -291,8 +296,21 @@ export async function saveDetails(a: Auth, input: DetailsInput): Promise<Result>
     const town = clean(input.address.town ?? "", 80);
     if (town && !v.chapter.town && patch.town == null) patch.town = town;
   }
+  let slug = v.chapter.slug;
+  if (input.slug !== undefined) {
+    const t = typedAddress(input.slug);
+    if (!t.ok) return t;
+    if (t.slug !== slug) {
+      if (FIXED_ADDRESS_CLUBS.includes(slug))
+        return { ok: false, error: "This club's web address is built into the site, so it can't be changed here. Ask Jordan." };
+      if ((await renameClubAddress(v.chapter.id, t.slug)) === "taken")
+        return { ok: false, error: `Another club has /c/${t.slug}. Try adding your city or a word of your own.` };
+      forgetMovedClubs();
+      slug = t.slug;
+    }
+  }
   await updateClub(v.chapter.id, patch);
-  return refreshed(a);
+  return refreshed({ ...a, slug });
 }
 
 type BookRow = { t: string; a: string; c?: number; isbn?: string };

@@ -331,9 +331,9 @@ function clubStats(clubs: HomeClub[]) {
 
 export default async function Home() {
   const [clubs, marathons] = await Promise.all([homepageClubs().catch(() => []), listedMarathonEvents().catch(() => [])]);
-  const provo = clubs.find((c) => c.slug === "provo-dads") ?? null;
+  const provo = clubs.find((c) => c.slug === "provo-dad-book-club") ?? null;
   // Step 5 demos the record with the virtual club (Jordan, 10 Dec).
-  const virtualClub = clubs.find((c) => c.slug === "read-upstream-parents") ?? clubs.find((c) => c.online) ?? provo;
+  const virtualClub = clubs.find((c) => c.slug === "virtual-21st-century-parenting-book-club") ?? clubs.find((c) => c.online) ?? provo;
   const stats = clubStats(clubs);
   // Up to 5 clubs, longest-standing first; past that, /clubs lists them all. As many read-a-thons as clubs.
   const shownClubs = stats.all.slice(0, 5);

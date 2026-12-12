@@ -3,6 +3,8 @@
 import { EditActions, Fact, SavedFacts } from "@/components/Saved";
 import { useEffect, useMemo, useState, useSyncExternalStore, useTransition } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { clubAddress } from "@/lib/club-address";
 import { clubRoot } from "@/components/Breadcrumbs";
 import {
   deleteMeetingAction,
@@ -115,6 +117,13 @@ export function OrganizerClient({ slug, initial, startInSetup }: Props) {
 
   // An old organizer link this phone remembered isn't needed once the club is on the account.
   useEffect(() => forgetKey(slug), [slug]);
+
+  // The club's web address changed in Edit club: move this page to it (the old one redirects anyway).
+  const router = useRouter();
+  const now = view.chapter.slug;
+  useEffect(() => {
+    if (now !== slug) router.replace(`/c/${now}/organize#details`);
+  }, [now, slug, router]);
 
   return mode === "setup" ? (
     <Setup auth={auth} view={view} setView={setView} onDone={() => setMode("dashboard")} />
@@ -919,6 +928,7 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
       ) : (
         <SavedFacts className="card mt-4 p-5" onEdit={() => setEditing(true)}>
           <Fact label="Club name">{c.name}</Fact>
+          <Fact label="Web address">{`${SITE.url.replace(/^https?:\/\//, "")}/c/${c.slug}`}</Fact>
           <Fact label="How you meet">{c.virtual ? "Virtual, by video call" : "In person"}</Fact>
           {!c.virtual && <Fact label="Name of location">{c.place}</Fact>}
           <Fact label="City">{c.town}</Fact>
@@ -1035,6 +1045,7 @@ function DetailsForm({ auth, view, setView, onDone }: { auth: Auth; view: Organi
     criteria: c.criteria.join("\n"),
     format: c.format.join("\n"),
     founded: c.founded?.slice(0, 7) ?? "",
+    slug: c.slug,
   });
   const [address, setAddress] = useState<AddressValue>({ address: view.address ?? "", lat: view.lat, lng: view.lng });
   const [noTime, setNoTime] = useState(Boolean(c.schedule) && !c.meeting_time);
@@ -1069,6 +1080,24 @@ function DetailsForm({ auth, view, setView, onDone }: { auth: Auth; view: Organi
         <div>
           <label htmlFor="n" className="label">Club name</label>
           <input id="n" value={f.name} onChange={set("name")} maxLength={80} className="field" />
+        </div>
+        <div>
+          <label htmlFor="sl" className="label">Web address</label>
+          <div className="flex items-center gap-1">
+            <span className="shrink-0 text-fg-muted">{SITE.url.replace(/^https?:\/\//, "")}/c/</span>
+            <input id="sl" value={f.slug} onChange={set("slug")} maxLength={60} autoCapitalize="none" spellCheck={false} className="field" />
+          </div>
+          <p className="mt-1 text-sm text-fg-muted">
+            Old links keep working: they take people to the new address.{" "}
+            {(() => {
+              const suggested = clubAddress(f.name, meets.virtual ? null : f.town, meets.virtual);
+              return suggested !== f.slug ? (
+                <button type="button" className="link" onClick={() => setF((x) => ({ ...x, slug: suggested }))}>
+                  Use {suggested}
+                </button>
+              ) : null;
+            })()}
+          </p>
         </div>
         <HowYouMeet value={meets} onChange={setMeets} />
         <div className="grid gap-5 sm:grid-cols-2">
