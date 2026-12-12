@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { fmtHours, readingHours, fmtTime, parseTime, readingPlan, type Marathon } from "@/lib/marathons";
 import { PaceWarning, ReadingSchedule } from "@/components/ReadingSchedule";
-import { chaperonesStillNeeded, dateLabel, dayLabels, eventSpan, eventTitle, fmtDate, type PublicEvent } from "@/lib/marathon-event-types";
+import { chaperonesStillNeeded, dateLabel, dayLabels, eventSpan, eventTitle, fmtDate, shortDateLabel, type PublicEvent } from "@/lib/marathon-event-types";
 import { Mark } from "@/components/Mark";
 import { Cover } from "@/components/Cover";
 import { ReplyForm } from "./ReplyForm";
@@ -75,9 +75,10 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
           ) : (
             <div>
               <p className="font-semibold">Help pick the date</p>
-              <ul className="mt-2 space-y-1">
+              {/* Body size and the short form, so each option fits on one line on a phone (Jordan, 12 Dec). */}
+              <ul className="list-fish mt-2 space-y-1">
                 {d.dates.map((x) => (
-                  <li key={x} className="serif text-heading">{dateLabel(x, span, d.monthOnly)}</li>
+                  <li key={x} className="whitespace-nowrap">{shortDateLabel(x, span, d.monthOnly)}</li>
                 ))}
               </ul>
               {d.replyBy && <p className="mt-3 font-semibold">Please reply by {fmtDate(d.replyBy)}.</p>}

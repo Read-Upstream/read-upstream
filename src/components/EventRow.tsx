@@ -31,29 +31,39 @@ export function EventRow({
   /** More under the status, e.g. the RSVP summary an organizer sees on My Events. */
   more?: ReactNode;
 }) {
+  // Phones (Jordan, 12 Dec): cover and title on top, then the RSVP summary across the card's full width, then a
+  // full-width Manage button. From @lg up, the summary sits under the title and Manage on the right, as before.
+  const span = more ? "@lg:row-span-2" : "";
   return (
-    <div className={`card relative flex items-center gap-4 p-4 ${href ? "transition-colors hover:border-fg" : ""}`}>
-      <span className="shrink-0 self-start">{art}</span>
-      <div className="min-w-0 flex-1">
-        {eyebrow && <span className="eyebrow block">{eyebrow}</span>}
-        {href ? (
-          <Link href={href} className="serif block text-subheading leading-tight text-fg no-underline after:absolute after:inset-0 after:content-['']">
-            {title}
+    <div className="@container">
+      <div
+        className={`card relative grid grid-cols-[auto_minmax(0,1fr)_auto] items-start gap-x-4 gap-y-3 p-4 @lg:items-center ${href ? "transition-colors hover:border-fg" : ""}`}
+      >
+        <span className={`col-start-1 row-start-1 self-start ${span}`}>{art}</span>
+        <div className={`row-start-1 min-w-0 ${manage ? "col-span-2 @lg:col-span-1" : "col-start-2"} @lg:col-start-2`}>
+          {eyebrow && <span className="eyebrow block">{eyebrow}</span>}
+          {href ? (
+            <Link href={href} className="serif block text-subheading leading-tight text-fg no-underline after:absolute after:inset-0 after:content-['']">
+              {title}
+            </Link>
+          ) : (
+            <span className="serif block text-subheading leading-tight text-fg">{title}</span>
+          )}
+          {sub && <span className="block text-sm text-fg-muted">{sub}</span>}
+          {status && <span className={`mt-1 block text-sm text-fg ${statusStrong ? "font-semibold" : ""}`}>{status}</span>}
+        </div>
+        {more && <div className="col-span-3 min-w-0 @lg:col-span-1 @lg:col-start-2 @lg:row-start-2 @lg:max-w-md">{more}</div>}
+        {manage ? (
+          <Link
+            href={manage.href}
+            className={`btn-secondary btn-sm relative z-10 col-span-3 w-full @lg:col-span-1 @lg:col-start-3 @lg:row-start-1 @lg:w-auto ${span}`}
+          >
+            {manage.label ?? "Manage"}
           </Link>
-        ) : (
-          <span className="serif block text-subheading leading-tight text-fg">{title}</span>
-        )}
-        {sub && <span className="block text-sm text-fg-muted">{sub}</span>}
-        {status && <span className={`mt-1 block text-sm text-fg ${statusStrong ? "font-semibold" : ""}`}>{status}</span>}
-        {more && <div className="mt-3 max-w-md">{more}</div>}
+        ) : href ? (
+          <span aria-hidden="true" className={`col-start-3 row-start-1 self-center text-heading text-fg ${span}`}>›</span>
+        ) : null}
       </div>
-      {manage ? (
-        <Link href={manage.href} className="btn-secondary btn-sm relative z-10 shrink-0">
-          {manage.label ?? "Manage"}
-        </Link>
-      ) : href ? (
-        <span aria-hidden="true" className="text-heading text-fg">›</span>
-      ) : null}
     </div>
   );
 }

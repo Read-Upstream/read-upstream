@@ -160,6 +160,19 @@ export function dateLabel(iso: string, days: number, monthOnly = false) {
   return days === 2 ? `${fmtDate(iso)} and ${end}` : `${fmtDate(iso)} to ${end}`;
 }
 
+/**
+ * The compact form for a list of date options (Jordan, 12 Dec: the long form was too big and wordy on a phone):
+ * "Fri, Jan 1 – Sun, Jan 3", "Sat, Jan 2" for one day, "January 2027" when only the month is settled.
+ */
+export function shortDateLabel(iso: string, days: number, monthOnly = false) {
+  if (monthOnly) return fmtDate(iso, { month: "long", year: "numeric" });
+  const short: Intl.DateTimeFormatOptions = { weekday: "short", month: "short", day: "numeric" };
+  if (days < 2) return fmtDate(iso, short);
+  let last = iso;
+  for (let i = 1; i < days; i++) last = nextDay(last);
+  return `${fmtDate(iso, short)} – ${fmtDate(last, short)}`;
+}
+
 /** What every read-a-thon is called (Jordan, 11 Dec): "The Book of Mormon Read-a-thon". */
 export function eventTitle(bookTitle: string) {
   return `${bookTitle} Read-a-thon`;

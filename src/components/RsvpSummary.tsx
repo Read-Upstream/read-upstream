@@ -9,8 +9,9 @@ export function RsvpSummary({ rsvp, names = true, className = "" }: { rsvp: Rsvp
   const total = rsvp.yes + rsvp.maybe + rsvp.no + rsvp.none;
   const seg = (x: number) => `${total ? (x / total) * 100 : 0}%`;
   if (!total) return <p className={`text-sm text-fg-muted ${className}`}>No members yet. Share the invite link from Edit.</p>;
+  // A container, so the key stacks two to a row where the summary is narrow (a phone's My Events card) and runs in one line where it's wide.
   return (
-    <div className={className}>
+    <div className={`@container ${className}`}>
       <div
         className="flex h-3 gap-0.5 overflow-hidden rounded-full"
         role="img"
@@ -21,7 +22,7 @@ export function RsvpSummary({ rsvp, names = true, className = "" }: { rsvp: Rsvp
         <span className="bg-line-strong" style={{ width: seg(rsvp.no) }} title={`${rsvp.no} can't`} />
         <span className="bg-line" style={{ width: seg(rsvp.none) }} title={`${rsvp.none} haven't answered`} />
       </div>
-      <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+      <ul className="mt-2 grid grid-cols-2 gap-x-4 gap-y-1 text-sm @sm:flex @sm:flex-wrap">
         <Key cls="bg-fg" text={`${rsvp.yes} coming`} />
         <Key cls="bg-accent" text={`${rsvp.maybe} maybe`} />
         <Key cls="bg-line-strong" text={`${rsvp.no} can't`} />
