@@ -14,7 +14,7 @@ import { HomeScreenSteps } from "@/components/HomeScreenSteps";
 import { AudienceIcon, CalendarIcon, MembersIcon, PinIcon, ShelfIcon, VideoIcon } from "@/components/ClubIcons";
 import { initials } from "@/lib/names";
 import { videoLabel, zoneShort } from "@/lib/where";
-import { AUDIENCE_LABEL, cityOf, nextSession, placeName, publicClub, publicWhere, takesNewMembers } from "@/lib/clubs";
+import { AUDIENCE_LABEL, cityOf, nextSession, placeName, rsvpable, publicClub, publicWhere, takesNewMembers } from "@/lib/clubs";
 import { PlaceLines } from "@/components/PlaceLines";
 import { SITE } from "@/lib/site";
 import { meetingDateLabel, monthLabel, publicDateLabel } from "@/lib/history";
@@ -408,15 +408,16 @@ function JoinCard({ club }: { club: ChapterWithMeetings }) {
       <p className="mt-1">
         {next ? (
           <>
-            Next session <b>{meetingDateLabel(next)}</b>
-            {next.book_title ? <> · <em>{next.book_title}</em></> : null}. Join the club and RSVP in one step.
+            Next session <b>{meetingDateLabel(next)}{rsvpable(next) ? "" : ", date pending"}</b>
+            {next.book_title ? <> · <em>{next.book_title}</em></> : null}.{" "}
+            {rsvpable(next) ? "Join the club and RSVP in one step." : "Join the club now and RSVP once the day is set."}
           </>
         ) : (
           <>Anyone with a Read Upstream account can join. It costs nothing.</>
         )}
       </p>
       <Link href={`/c/${club.slug}/join`} className="btn-primary mt-4">
-        {next ? "Join and RSVP" : `Join ${club.name}`}
+        {rsvpable(next) ? "Join and RSVP" : `Join ${club.name}`}
       </Link>
     </section>
   );

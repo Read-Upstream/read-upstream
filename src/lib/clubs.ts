@@ -241,6 +241,11 @@ export function takesNewMembers(c: { slug: string; open_join?: boolean | null })
  * The next session a new member can say they're coming to: one with a set day, or one planned for a month
  * (21st Century Parenting sets the day later, Jordan, 12 Dec). A month's session counts all through that month.
  */
+/** Only a session with a set day takes RSVPs; one planned for a month is "date pending" (Jordan, 12 Dec). */
+export function rsvpable(m: { date_precision: string } | null | undefined) {
+  return m?.date_precision === "day";
+}
+
 export function nextSession<M extends { date: string; date_precision: string }>(meetings: M[], today: string) {
   return (
     meetings.find((m) =>

@@ -4,7 +4,7 @@ import { redirect } from "next/navigation";
 import { chapterForPage, getChapter, rawChapter } from "@/lib/db";
 import { shareMeta } from "@/lib/share";
 import { currentPerson, roleIn } from "@/lib/members";
-import { AUDIENCE_LABEL, isKidsClub, nextSession, publicClub, publicWhere, takesNewMembers } from "@/lib/clubs";
+import { AUDIENCE_LABEL, isKidsClub, nextSession, publicClub, rsvpable, publicWhere, takesNewMembers } from "@/lib/clubs";
 import { todayISO } from "@/lib/dates";
 import { AudienceIcon } from "@/components/ClubIcons";
 import { AuthForm } from "@/components/AuthForm";
@@ -48,7 +48,8 @@ export default async function Join({ params, searchParams }: PageProps<"/c/[slug
   const c = open ? { ...club, place: null } : valid ? club : publicClub(club);
   const today = todayISO();
   const next = open ? nextSession(c.meetings, today) ?? c.meetings.find((m) => m.date >= today) : c.meetings.find((m) => m.date >= today);
-  const rsvpTo = open && next && nextSession([next], today) ? next : null;
+  const rsvpTo = open && rsvpable(next) ? next : null;
+  const pending = open && next && !rsvpable(next);
   const qs = (extra: Record<string, string>) => {
     const p = new URLSearchParams({ ...(code ? { i: code } : {}), ...extra });
     const t = p.toString();
@@ -72,7 +73,7 @@ export default async function Join({ params, searchParams }: PageProps<"/c/[slug
       </PageTitle>
       {next && (
         <div className="card mt-6 p-4">
-          {open && <p className="mb-3 text-sm font-semibold">{rsvpTo ? "Next session" : "Next meeting"}</p>}
+          {open && <p className="mb-3 text-sm font-semibold">{rsvpTo ? "Next session" : pending ? "Next session · date pending" : "Next meeting"}</p>}
           <MeetingHeader m={next} time={c.meeting_time} tz={c.virtual ? c.time_zone : null} />
         </div>
       )}
@@ -91,6 +92,7 @@ export default async function Join({ params, searchParams }: PageProps<"/c/[slug
             {c.virtual ? ". You'll also get the video call link" : ""}.
           </p>
           {open && rsvpTo && <p className="mt-2">Join and you&rsquo;re on the list for the next session. You can change your RSVP any time.</p>}
+          {pending && <p className="mt-2">The day isn&rsquo;t set yet. Join now and you can RSVP once it is.</p>}
           <JoinButton slug={slug} code={code} open={open} label={rsvpTo ? "Join and RSVP" : `Join ${c.name}`} />
         </div>
       ) : (

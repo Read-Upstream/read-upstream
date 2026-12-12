@@ -4,7 +4,7 @@ import { shareMeta } from "@/lib/share";
 import { getListedChapters, homepageClubs } from "@/lib/db";
 import { listedMarathonEvents } from "@/lib/marathon-events";
 import { todayISO } from "@/lib/dates";
-import { AUDIENCE_LABEL, cityOf, nextSession, publicWhere, takesNewMembers } from "@/lib/clubs";
+import { AUDIENCE_LABEL, cityOf, nextSession, publicWhere, rsvpable, takesNewMembers } from "@/lib/clubs";
 import { meetingDateLabel, publicDateLabel, monthLabel } from "@/lib/history";
 import { AudienceIcon } from "@/components/ClubIcons";
 import { Cover } from "@/components/Cover";
@@ -241,7 +241,7 @@ export default async function ClubsPage() {
       {taking.length > 0 && (
         <section id="taking-members" className="mt-16 scroll-mt-20" aria-labelledby="taking">
           <h2 id="taking" className="text-headline">Taking new members</h2>
-          <p className="mt-1 text-fg-muted">Join with a free account and RSVP to the next session in one step.</p>
+          <p className="mt-1 text-fg-muted">Join with a free Read Upstream account. Once a session has its day set, you RSVP in the same step.</p>
           <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {taking.map(({ club, next }) => (
               <li key={club.id} className="card flex flex-col p-5">
@@ -258,7 +258,7 @@ export default async function ClubsPage() {
                   <div className="mt-4 flex gap-3">
                     <Cover src={next.book_cover_url} title={next.book_title ?? "Book to be chosen"} author={next.book_author} className="w-12 shrink-0" />
                     <div className="min-w-0">
-                      <p className="text-sm font-semibold">Next session · {meetingDateLabel(next)}</p>
+                      <p className="text-sm font-semibold">Next session · {meetingDateLabel(next)}{rsvpable(next) ? "" : ", date pending"}</p>
                       <p className="serif text-subheading leading-tight">{next.book_title ?? "Book to be chosen"}</p>
                       {next.book_author && <p className="text-sm text-fg-muted">{next.book_author}</p>}
                     </div>
@@ -268,7 +268,7 @@ export default async function ClubsPage() {
                 )}
                 <div className="mt-auto pt-5">
                   <Link href={`/c/${club.slug}/join`} className="btn-primary btn-sm">
-                    {next ? "Join and RSVP" : "Join"}
+                    {rsvpable(next) ? "Join and RSVP" : "Join"}
                   </Link>
                 </div>
               </li>
