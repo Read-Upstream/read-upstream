@@ -22,6 +22,8 @@ import { OpenRsvp } from "./OpenRsvp";
 
 import booksData from "@/data/books.json";
 import { PageTitle } from "@/components/PageTitle";
+import { WeightedVotingTip } from "@/components/WeightedVoting";
+import { attendanceOf, isOpen, lineup, roundsOf } from "@/lib/picks";
 
 /** Suggestions for the record's "next book" field. Kept on the server; only the titles go to the form. */
 const TITLES = Array.from(new Set((booksData.books as { t: string }[]).map((b) => b.t))).sort();
@@ -65,7 +67,9 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
   const member =
     me && role
       ? await (async () => {
-          const [rsvps, questions, members, attended, reviews, priv, own, guests] = await Promise.all([
+          // Clubs with weighted representation voting: who proposes the options at this meeting, if it's the next one.
+          const nextMeeting = c.meetings.find((x) => x.date >= today);
+          const [rsvps, questions, members, attended, reviews, priv, own, guests, rounds, participation] = await Promise.all([
             rsvpsFor(m.id),
             questionsFor(m.id),
             membersOf(c.id),
@@ -74,7 +78,18 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
             chapterPrivate(slug),
             meetingAddress(m.id),
             guestsFor(m.id),
+            nextMeeting?.id === m.id ? roundsOf(c.id) : null,
+            nextMeeting?.id === m.id ? attendanceOf(c.meetings.map((x) => x.id)) : null,
           ]);
+          const proposing =
+            priv?.bookPicking === "turns" && rounds && participation
+              ? (() => {
+                  const open = rounds.find(isOpen);
+                  if (open) return open.status === "proposing" ? { up: members.find((x) => x.id === open.proposer_id)?.name ?? "A member", runnerUp: null, started: true } : null;
+                  const l = lineup(c, members, rounds, participation);
+                  return l ? { up: l.up.name, runnerUp: l.runnerUp?.name ?? null, started: false } : null;
+                })()
+              : null;
           const canRun = role === "organizer" || details.host_id === me.id;
           return {
             rsvps,
@@ -90,6 +105,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
             ownAddress: own?.address ?? "",
             virtual: Boolean(priv?.virtual),
             videoUrl: priv?.videoUrl ?? "",
+            proposing,
           };
         })()
       : null;
@@ -164,6 +180,21 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
           )}
       </PageTitle>
 
+      {member?.proposing && (
+        <section aria-labelledby="proposing" className="card mb-6 flex flex-wrap items-center justify-between gap-4 p-5">
+          <div className="min-w-0">
+            <h2 id="proposing" className="flex items-center gap-1 text-subheading">
+              {member.proposing.up} proposes the options for the next book <WeightedVotingTip />
+            </h2>
+            <p className="mt-1 text-sm text-fg-muted">
+              {member.proposing.started
+                ? "Their three books open for voting once they've chosen."
+                : `${member.proposing.runnerUp ? `Runner-up: ${member.proposing.runnerUp}, if ${member.proposing.up} isn't here. ` : ""}Earned by meetings attended and books finished.`}
+            </p>
+          </div>
+          <Link href={`/c/${c.slug}/pick`} className="btn-secondary">Book voting</Link>
+        </section>
+      )}
       {m.imported ? (
         <p className="card p-5 text-fg-muted">From the club&rsquo;s reading list before it moved to Read Upstream.</p>
       ) : member && me ? (

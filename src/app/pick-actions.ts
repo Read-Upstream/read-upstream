@@ -42,8 +42,8 @@ export async function startPick(slug: string): Promise<Res> {
   if (L.state.current) return { ok: false, error: "A pick is already under way." };
   if (L.state.markFirst != null)
     return { ok: false, error: `Mark who came to No. ${L.state.markFirst} first. The proposer is drawn from who was there.` };
-  if (!L.state.odds.some((o) => o.chance > 0)) return { ok: false, error: "There's nobody to draw yet." };
-  const r = await startRound(L.c.id, L.state.odds);
+  if (!L.state.up) return { ok: false, error: "Nobody who came has earned a turn yet. Mark who came and who finished the book." };
+  const r = await startRound(L.c.id, L.state.order, L.state.up.person_id);
   return r === "open" ? { ok: false, error: "A pick is already under way." } : { ok: true };
 }
 

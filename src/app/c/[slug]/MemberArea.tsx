@@ -14,6 +14,7 @@ import { BookCarousel } from "@/components/BookCarousel";
 import { CopyShare } from "@/components/CopyShare";
 import { ListIcon } from "@/components/ClubIcons";
 import { QR_COLORS } from "@/design/brand";
+import { WeightedVotingTip } from "@/components/WeightedVoting";
 
 const noop = () => () => {};
 const useOrigin = () => useSyncExternalStore(noop, () => window.location.origin, () => SITE.url);
@@ -143,7 +144,7 @@ function listNames(names: string[]) {
 
 /** The pick under way, for clubs that take turns (see /c/[slug]/pick). */
 export type PickSummary =
-  | { state: "none" }
+  | { state: "none"; up: string | null; runnerUp: string | null }
   | { state: "proposing"; proposer: string | null; mine: boolean }
   | { state: "voting"; voted: boolean; count: number; meeting: number | null }
   | { state: "closing" };
@@ -163,11 +164,17 @@ function PickCard({ slug, pick, memberCount }: { slug: string; pick: PickSummary
           ]
         : pick.state === "closing"
           ? ["Voting has closed", "See which book won.", "See the result"]
-          : ["Book pick", "No pick under way. An organizer draws the next proposer from who came to the latest meeting.", "See how votes count"];
+          : [
+              pick.up ? `${pick.up} proposes the options at the next meeting` : "Weighted representation voting",
+              pick.up
+                ? `${pick.runnerUp ? `Runner-up: ${pick.runnerUp}, if ${pick.up} can't come. ` : ""}Earned by attendance and books finished.`
+                : "No pick under way. The member furthest behind their earned share proposes next.",
+              "See how votes count",
+            ];
   return (
     <section aria-labelledby="pick" className="card flex flex-wrap items-center justify-between gap-4 p-5">
       <div className="min-w-0">
-        <h3 id="pick" className="text-subheading">{title}</h3>
+        <h3 id="pick" className="flex items-center gap-1 text-subheading">{title} <WeightedVotingTip /></h3>
         <p className="mt-1 text-sm text-fg-muted">{line}</p>
       </div>
       <Link href={href} className={pick.state === "voting" && !pick.voted || pick.state === "proposing" && pick.mine ? "btn-primary" : "btn-secondary"}>

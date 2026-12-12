@@ -15,11 +15,9 @@
  *
  * A vote: first choice adds the voter's weight to that book, last choice takes it away. Highest score wins.
  *
- * Who proposes next: drawn at random from the members who came to the club's latest meeting (Jordan, 12 Dec: the
- * proposer must be there that day), each one's chance in proportion to their weight times the number of picks since
- * they last proposed (never proposed counts as every pick so far plus one). Whoever proposed last time sits this one
- * out. Members who come more are drawn more, and everyone's chance grows while they wait, so everyone gets a turn.
- * Nobody can override the draw.
+ * Who proposes next: by earned share, not a draw (proposerOrder). Each member's share of the picks matches their share
+ * of the club's weight; the one furthest behind goes next, and must be at the meeting, else the next in line who is.
+ * Nobody can override it. Jordan named the whole method "Weighted representation voting" (12 Dec).
  *
  * Length: "one-long" (David Evans's rule) lets one of the three run over the club's limit; "hard" allows none.
  */
@@ -103,36 +101,52 @@ export function attendanceWeights(
 }
 
 export type PastRound = { proposer_id: string | null; status: string; created_at: string };
-export type Odds = { person_id: string; name: string; chance: number; waited: number };
+export type InLine = {
+  person_id: string;
+  name: string;
+  /** Their weight as a share of everyone's: the share of picks they have earned. */
+  earned: number;
+  /** Picks they have proposed so far. */
+  had: number;
+  /** How many picks behind their earned share they are, counting the next one (earned x (picks + 1) - had). */
+  owed: number;
+  /** Proposed the last pick, so waits this one out. */
+  sitsOut: boolean;
+};
 
-/**
- * Each member's chance to be drawn to propose next. `rounds` are this club's earlier picks, any order. `eligible`:
- * the members who may be drawn (who came to the latest meeting); null = everyone.
- */
-export function proposerOdds(weights: Weight[], rounds: PastRound[], eligible: Set<string> | null = null): Odds[] {
-  const done = rounds.filter((r) => r.status !== "cancelled").sort((a, b) => b.created_at.localeCompare(a.created_at));
-  const waited = (id: string) => {
-    const i = done.findIndex((r) => r.proposer_id === id);
-    return i === -1 ? done.length + 1 : i;
-  };
-  const can = (id: string) => !eligible || eligible.has(id);
-  let raw = weights.map((w) => ({ person_id: w.person_id, name: w.name, waited: waited(w.person_id), score: can(w.person_id) ? w.weight * waited(w.person_id) : 0 }));
-  // Only the last proposer came: they may go again.
-  if (!raw.some((r) => r.score > 0)) raw = raw.map((r) => ({ ...r, score: can(r.person_id) ? 1 : 0 }));
-  const total = raw.reduce((s, r) => s + r.score, 0);
-  return raw
-    .map((r) => ({ person_id: r.person_id, name: r.name, waited: r.waited, chance: total ? r.score / total : 0 }))
-    .sort((a, b) => b.chance - a.chance || a.name.localeCompare(b.name));
+/** A number in [0, 1) from a string, the same every time: a fair coin for ties that anyone can check later. */
+function coin(s: string) {
+  let h = 2166136261;
+  for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619);
+  return (h >>> 0) / 4294967296;
 }
 
-/** Draws one member by their chance. `rand` is a number in [0, 1). */
-export function draw(odds: Odds[], rand: number): string | null {
-  let acc = 0;
-  for (const o of odds) {
-    acc += o.chance;
-    if (rand < acc) return o.person_id;
-  }
-  return odds.filter((o) => o.chance > 0).at(-1)?.person_id ?? null;
+/**
+ * Who proposes next, in order (Jordan, 12 Dec): each member earns a share of the picks equal to their share of the
+ * club's total weight, and the member furthest behind their earned share goes next. Whoever proposed the last pick
+ * goes to the back. Ties are broken at random, by a coin seeded with the club and the number of picks so far, so
+ * the order is the same all day and can be shown ahead of the meeting; who proposed is kept with each pick, so the
+ * tie counts in every later turn. If the first in line isn't at the meeting, the next one present proposes.
+ */
+export function proposerOrder(weights: Weight[], rounds: PastRound[], seed: string): InLine[] {
+  const done = rounds.filter((r) => r.status !== "cancelled").sort((a, b) => b.created_at.localeCompare(a.created_at));
+  const last = done[0]?.proposer_id ?? null;
+  const total = weights.reduce((s, w) => s + w.weight, 0);
+  const n = done.length + 1;
+  const tie = (id: string) => coin(`${seed}:${done.length}:${id}`);
+  return weights
+    .map((w) => {
+      const earned = total > 0 ? w.weight / total : 1 / Math.max(1, weights.length);
+      const had = done.filter((r) => r.proposer_id === w.person_id).length;
+      return { person_id: w.person_id, name: w.name, earned, had, owed: Math.round((earned * n - had) * 1e6) / 1e6, sitsOut: w.person_id === last && weights.length > 1 };
+    })
+    .sort((a, b) => Number(a.sitsOut) - Number(b.sitsOut) || b.owed - a.owed || tie(a.person_id) - tie(b.person_id));
+}
+
+/** The first in line who is here (`present`; null when nobody is marked), skipping anyone who has earned nothing. */
+export function nextProposer(order: InLine[], present: Set<string> | null): InLine | null {
+  const can = order.filter((o) => o.earned > 0 && (!present || present.has(o.person_id)));
+  return can[0] ?? null;
 }
 
 export type Vote = { first_id: string; last_id: string; weight: number };

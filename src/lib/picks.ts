@@ -1,5 +1,5 @@
 import "server-only";
-import { randomInt, randomUUID } from "crypto";
+import { randomUUID } from "crypto";
 import { after } from "next/server";
 import { autoAnnounce } from "./club-email";
 import { loadLocal, mutate, serviceClient, saveMeeting, type PickRules } from "./db";
@@ -9,7 +9,7 @@ import { zonedInstant } from "./where";
 import { SITE } from "./site";
 import { setProposalStatus, type Member } from "./members";
 import type { ChapterWithMeetings } from "./types";
-import { attendanceWeights, proposerOdds, tally, type Odds, type Weight } from "./pick-math";
+import { attendanceWeights, nextProposer, proposerOrder, tally, type InLine, type Weight } from "./pick-math";
 
 /**
  * Book picks by turns (migration 0045): one member proposes three books, everyone votes for a first and a last
@@ -26,7 +26,8 @@ export type RoundRow = {
   id: string;
   chapter_id: string;
   proposer_id: string | null;
-  odds: { person_id: string; name: string; chance: number }[] | null;
+  /** The line when the pick started, kept so members can see how the proposer was chosen. (Before 12 Dec: draw chances.) */
+  odds: { person_id: string; name: string; earned?: number; had?: number; owed?: number; chance?: number }[] | null;
   status: RoundStatus;
   voting_ends: string | null;
   closes_at_meeting: number | null;
@@ -141,8 +142,11 @@ export type PickState = {
   current: Round | null;
   weights: Weight[];
   marked: number;
-  odds: Odds[];
-  /** The meeting the next proposer is drawn from (who came to it), or null when the club marks no attendance. */
+  /** Who proposes next, in order (proposerOrder). */
+  order: InLine[];
+  /** The first in line who came to the latest meeting: the one who proposes if a pick starts now. */
+  up: InLine | null;
+  /** The meeting the proposer must have come to, or null when the club marks no attendance. */
   drawFrom: { number: number; came: number } | null;
   /** The latest meeting has no attendance marked yet (and the club does mark it): mark it before drawing. */
   markFirst: number | null;
@@ -167,7 +171,7 @@ export async function pickState(c: ChapterWithMeetings, members: Member[], round
       current = isOpen(settled) ? settled : null;
     }
   }
-  // The proposer must have been at the club that day: drawn from who came to the latest meeting held.
+  // The proposer must be at the club that day: the first in line who came to the latest meeting held.
   const held = c.meetings.filter((m) => m.date <= today);
   const latest = held[held.length - 1];
   const came = latest ? new Set(attendance.filter((a) => a.meeting_id === latest.id).map((a) => a.person_id)) : new Set<string>();
@@ -175,8 +179,9 @@ export async function pickState(c: ChapterWithMeetings, members: Member[], round
   const present = new Set([...came].filter((id) => memberIds.has(id)));
   const drawFrom = marked && latest && present.size ? { number: latest.number, came: present.size } : null;
   const markFirst = marked && latest && !present.size ? latest.number : null;
-  const odds = proposerOdds(weights, rounds.filter((r) => !isOpen(r)), drawFrom ? present : null);
-  return { rounds, current, weights, marked, odds, drawFrom, markFirst };
+  const order = proposerOrder(weights, rounds.filter((r) => !isOpen(r)), c.id);
+  const up = nextProposer(order, drawFrom ? present : null);
+  return { rounds, current, weights, marked, order, up, drawFrom, markFirst };
 }
 
 // ---------- Writing ----------
@@ -193,26 +198,14 @@ async function patchRound(id: string, patch: Partial<RoundRow>) {
   });
 }
 
-/** Starts a pick: draws who proposes by `odds`. */
-export async function startRound(chapterId: string, odds: Odds[]): Promise<"open" | RoundRow> {
-  let who: string | null = null;
-  {
-    const r = randomInt(0, 1_000_000) / 1_000_000;
-    let acc = 0;
-    for (const o of odds) {
-      acc += o.chance;
-      if (r < acc) {
-        who = o.person_id;
-        break;
-      }
-    }
-    who ??= odds.filter((o) => o.chance > 0).at(-1)?.person_id ?? null;
-  }
+/** Starts a pick with `proposer` (the first in line who is here), keeping the whole line with it. */
+export async function startRound(chapterId: string, order: InLine[], proposer: string): Promise<"open" | RoundRow> {
+  const who = proposer;
   const row: RoundRow = {
     id: randomUUID(),
     chapter_id: chapterId,
     proposer_id: who,
-    odds: odds.map((o) => ({ person_id: o.person_id, name: o.name, chance: Math.round(o.chance * 1000) / 1000 })),
+    odds: order.map((o) => ({ person_id: o.person_id, name: o.name, earned: Math.round(o.earned * 1000) / 1000, had: o.had, owed: Math.round(o.owed * 100) / 100 })),
     status: "proposing",
     voting_ends: null,
     closes_at_meeting: null,
@@ -329,3 +322,20 @@ export async function finish(c: ChapterWithMeetings, r: Round, winnerId: string)
 }
 
 export type { PickRules };
+
+/**
+ * Who proposes the options next, and the runner-up if they can't come (Jordan, 12 Dec: show it on the meeting).
+ * Reads only: no round is settled here. Null when a pick is already under way or nobody has earned a turn.
+ */
+export function lineup(c: ChapterWithMeetings, members: Member[], rounds: Round[], participation: Participation): { up: InLine; runnerUp: InLine | null } | null {
+  if (rounds.some(isOpen)) return null;
+  const { weights } = attendanceWeights(
+    members.map((m) => ({ id: m.id, name: m.name, joined_at: m.joined_at })),
+    c.meetings.map((m) => ({ id: m.id, date: m.date })),
+    participation.attendance,
+    todayISO(),
+    participation.finished,
+  );
+  const order = proposerOrder(weights, rounds, c.id).filter((o) => o.earned > 0);
+  return order[0] ? { up: order[0], runnerUp: order[1] ?? null } : null;
+}
