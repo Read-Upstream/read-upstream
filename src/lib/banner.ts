@@ -61,7 +61,7 @@ export async function currentBanner(): Promise<Banner | null> {
       club: c.name,
       href: signup ? `/c/${c.slug}/join` : `/c/${c.slug}/m/${m.number}`,
       signup,
-      when: dayKnown ? whenLabel(m.date, today) : monthLabel(m.date),
+      when: dayKnown ? whenLabel(m.date, today) : `${monthLabel(m.date)}, date pending`,
       date: m.date,
       time: t ? `${t}${c.virtual && c.time_zone ? ` ${zoneShort(c.time_zone)}` : ""}` : null,
       rawTime: t,
