@@ -65,7 +65,7 @@ export function MeetingRecord({ m }: { m: Meeting }) {
   );
 }
 
-/** `tz`: online clubs only. The time is in the club's zone, and readers elsewhere also see their own time. */
+/** `tz`: virtual clubs only. The time is in the club's zone, and readers elsewhere also see their own time. */
 /** The eyebrow over a meeting: "No. 2 · Sat, Dec 12, 2026, 8 PM", or just the month when that's all that's known or shown. */
 export function MeetingWhen({ m, time, tz, prefix, className = "eyebrow" }: { m: Meeting; time?: string | null; tz?: string | null; prefix?: string; className?: string }) {
   const timed = Boolean(time && m.date_precision === "day" && !isUndated(m.date));

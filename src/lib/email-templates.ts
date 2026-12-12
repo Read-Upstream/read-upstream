@@ -17,7 +17,7 @@ export type TemplateMeeting = {
   time: string | null;
   place: string | null;
   host: string | null;
-  /** Online clubs: the club meets by video call. `video` is the link, if set. */
+  /** Virtual clubs: the club meets by video call. `video` is the link, if set. */
   online?: boolean;
   video?: string | null;
 };

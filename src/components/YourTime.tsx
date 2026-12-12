@@ -7,7 +7,7 @@ import { zonedInstant } from "@/lib/where";
 const noop = () => () => {};
 
 /**
- * Online clubs span time zones. When the reader's zone differs from the club's,
+ * Virtual clubs span time zones. When the reader's zone differs from the club's,
  * shows the same meeting in their own time: " (7 PM your time)".
  */
 export function YourTime({ date, time, tz, className }: { date: string; time: string | null; tz: string | null; className?: string }) {

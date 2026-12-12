@@ -42,7 +42,7 @@ export function placeName(place: string, town: string | null) {
 
 /**
  * The name we suggest. The town shows under the name on the club page, so it isn't repeated in it
- * (Jordan, 10 Dec: "Dad Book Club", not "Dad Book Club, Provo"). Online clubs with no town are named
+ * (Jordan, 10 Dec: "Dad Book Club", not "Dad Book Club, Provo"). Virtual clubs with no town are named
  * for meeting virtually: "Virtual Dad Book Club". A general club has nothing else to go by, so it takes its town.
  */
 export function suggestName(audience: Audience, town: string, virtual = false) {
@@ -73,8 +73,8 @@ export function slugify(s: string) {
 }
 
 export function baseSlug(audience: Audience, town: string, virtual = false) {
-  const where = slugify(cityOf(town)) || (virtual ? "online" : "club");
-  return `${virtual && town.trim() ? "online-" : ""}${where}-${SLUG_WORD[audience]}`;
+  const where = slugify(cityOf(town)) || (virtual ? "virtual" : "club");
+  return `${virtual && town.trim() ? "virtual-" : ""}${where}-${SLUG_WORD[audience]}`;
 }
 
 /** Starting points for a club's book criteria. Organizers tick, edit or add their own. */

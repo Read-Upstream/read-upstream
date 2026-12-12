@@ -79,12 +79,12 @@ export async function startClub(_prev: StartState, form: FormData): Promise<Star
   const existing = form.get("kind") === "existing";
   const name = clean(form.get("name"), 80);
   const founded = monthToDate(clean(form.get("founded"), 7));
-  const virtual = form.get("meets") === "online";
+  const virtual = form.get("meets") === "virtual";
   const tz = clean(form.get("tz"), 64);
 
   if (!isAudience(audience)) return { status: "error", field: "audience", message: "Choose who the club is for." };
   if (existing && name.length < 3) return { status: "error", field: "name", message: "Add your club's name, as you call it." };
-  // Online clubs can be from anywhere; the town is optional.
+  // Virtual clubs can be from anywhere; the town is optional.
   if (!virtual && town.length < 2) return { status: "error", field: "town", message: "Add your city and state." };
   if (zip && !/^\d{5}$/.test(zip)) return { status: "error", field: "zip", message: "Zip code should be 5 digits." };
   if (!me) {
@@ -203,9 +203,9 @@ export type DetailsInput = {
   listed?: boolean;
   /** No set day or time: the schedule is just how often ("About once a month"). */
   noTime?: boolean;
-  /** Meets online instead of in person. */
+  /** Meets virtually instead of in person. */
   virtual?: boolean;
-  /** Online clubs: the video call link (required) and time zone. */
+  /** Virtual clubs: the video call link (required) and time zone. */
   video_url?: string;
   time_zone?: string;
   /** Anyone can leave their email on the club page. */
@@ -229,7 +229,7 @@ export async function saveDetails(a: Auth, input: DetailsInput): Promise<Result>
   const virtual = input.virtual ?? v.chapter.virtual;
   if (input.virtual !== undefined) patch.virtual = Boolean(input.virtual);
   if (virtual) {
-    // An online club always has a link members can click.
+    // A virtual club always has a link members can click.
     if (input.video_url !== undefined || input.virtual) {
       const url = cleanVideoUrl(input.video_url ?? v.videoUrl);
       if (!url) return { ok: false, error: "Add your video call link, like https://zoom.us/j/123456789 or https://meet.google.com/abc-defg-hij." };
@@ -239,7 +239,7 @@ export async function saveDetails(a: Auth, input: DetailsInput): Promise<Result>
       if (!isTimeZone(input.time_zone)) return { ok: false, error: "Choose your club's time zone." };
       patch.time_zone = input.time_zone;
     }
-    // A club is in person or online, never both: no place for an online club.
+    // A club is in person or virtual, never both: no place for a virtual club.
     if (input.virtual) Object.assign(patch, { place: null, address: null, lat: null, lng: null });
   } else if (input.virtual === false) {
     patch.video_url = null;

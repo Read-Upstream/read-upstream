@@ -26,7 +26,7 @@ export const LIST_SHORT: Record<string, string> = {
   "britannica-12": "Britannica 12",
   "oedb-50": "OEDb 50",
   bokklubben: "Bokklubben",
-  "tjed-children": "TJEd family",
+  "tjed-children": "TJEd family", // token-exempt: a list id, not shown
   "tjed-youth": "TJEd youth",
   "tjed-adults": "TJEd adults",
   "aom-100": "Art of Manliness 100",
@@ -53,7 +53,7 @@ export const LIST_SHORT: Record<string, string> = {
 export const CAMPS: { id: string; name: string; blurb: string; lists: string[] }[] = [
   { id: "critics", name: "Critics and editors", blurb: "Panels of critics, editors and authors", lists: ["britannica-12", "oedb-50", "bokklubben", "ml-novels", "ml-nonfiction", "time-novels", "nyt-21st"] },
   { id: "readers", name: "Readers", blurb: "Public votes and all-time sales", lists: ["bestsellers", "great-american-read", "bbc-big-read"] },
-  { id: "formation", name: "Great Books and character", blurb: "Reading lists for a formed mind and life", lists: ["21cpf", "tjed-adults", "tjed-youth", "tjed-children", "aom-100", "peterson"] },
+  { id: "formation", name: "Great Books and character", blurb: "Reading lists for a formed mind and life", lists: ["21cpf", "tjed-adults", "tjed-youth", "tjed-children", "aom-100", "peterson"] }, // token-exempt: list ids, not shown
   { id: "kids", name: "Kids’ lists", blurb: "Librarians, teachers and editors choosing for kids", lists: ["bbc-11", "booktrust-100", "nypl-110", "rd-25", "time-100", "reedsy-125", "csm-50", "time-ya"] },
   { id: "medals", name: "Medals", blurb: "The American Library Association’s annual prizes", lists: ["newbery", "caldecott"] },
 ];

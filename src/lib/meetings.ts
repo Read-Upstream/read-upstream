@@ -22,7 +22,7 @@ export type MeetingDetails = {
   place: string | null;
   start_time: string | null;
   host_id: string | null;
-  /** Online clubs: a different video link for just this meeting. */
+  /** Virtual clubs: a different video link for just this meeting. */
   video_url: string | null;
 };
 export type Rsvp = { person_id: string; name: string; answer: Answer; guests: number };

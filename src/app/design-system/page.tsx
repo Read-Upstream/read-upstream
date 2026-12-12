@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import tokens from "@/design/tokens.json";
 import retired from "@/design/retired.json";
+import glossary from "@/design/glossary.json";
 import { contrast } from "@/design/contrast";
 import { Mark } from "@/components/Mark";
 import { Stars } from "@/components/Stars";
@@ -53,6 +54,7 @@ const SECTIONS = [
   ["components", "Components"],
   ["imagery", "Marks, icons, covers"],
   ["voice", "Voice"],
+  ["words", "Words"],
   ["map", "Retired names"],
 ] as const;
 
@@ -170,7 +172,7 @@ const STANDARDS: { rule: string; why: string; use: ReactNode; lint?: boolean }[]
   {
     rule: "One phone menu",
     why: "On a phone, every page is one tap from anywhere, in a menu that looks like the rest of the site rather than a cramped dropdown.",
-    use: <><Code>{"<MobileMenu>"}</Code> opens full screen with its own header and Close button. Links sit in card groups (Read Upstream, Books, My Account), each group&rsquo;s name over a <Code>card</Code> of rows; the page you&rsquo;re on is filled in, and the page behind stops scrolling. Light and dark live in Settings, not in the menu.</>,
+    use: <><Code>{"<MobileMenu>"}</Code> opens full screen with its own header and Close button. Links sit in card groups (Read Upstream, Books, My Account), each group&rsquo;s name over a <Code>card</Code> of rows; the page you&rsquo;re on is filled in, and the page behind stops scrolling. Dark mode (or Light mode) is the last row of the My Account card.</>,
   },
   {
     rule: "One footer",
@@ -870,7 +872,10 @@ export default function DesignSystem() {
                   <Code>{"<PageLoading>"}</Code> in each section&rsquo;s <Code>loading.tsx</Code>: a thin salmon bar along the top and the page&rsquo;s
                   shape in grey, shown the moment a link is tapped.
                 </li>
-                <li><Code>{"<ScrollToTop>"}</Code> and <Code>{"<ThemeToggle>"}</Code> (light and dark, in Settings on a phone).</li>
+                <li>
+                  <Code>{"<ScrollToTop>"}</Code>, and <Code>{"<ThemeToggle row>"}</Code>: Dark mode or Light mode as a row of the account menu,
+                  between Settings and Sign out, exactly as tall as they are (the last row of My Account on a phone; also on Settings).
+                </li>
               </ul>
             </div>
 
@@ -1007,7 +1012,7 @@ export default function DesignSystem() {
           <ul className="grid gap-4 sm:grid-cols-2">
             {[
               ["Say less, mean it", "Short sentences, concrete nouns. One idea per paragraph."],
-              ["Write “kids”", "Not “children”. Call it a “book club”, never a “chapter”."],
+              ["One word for one thing", "The same thing always has the same name. The words are listed below, under Words."],
               ["Don't assume", "Clubs meet whenever suits them, so never say “tonight” or “evening”."],
               ["No selling", "Free forever, no ads, no affiliate links. Plain Amazon links with no tags."],
             ].map(([h, b]) => (
@@ -1017,6 +1022,35 @@ export default function DesignSystem() {
               </li>
             ))}
           </ul>
+        </Section>
+
+        <Section
+          id="words"
+          title="Words"
+          intro={<>One word for one thing, everywhere: pages, emails and the announcement bar. The list lives in <Code>src/design/glossary.json</Code>; a word marked checked fails <Code>npm run lint</Code> wherever people would read it.</>}
+        >
+          <div className="overflow-x-auto">
+            <table className="w-full min-w-[36rem] text-left text-sm">
+              <thead>
+                <tr /* section-edge */ className="border-b border-fg">
+                  <th className="py-2 pr-4 font-semibold">Say</th>
+                  <th className="py-2 pr-4 font-semibold">Never</th>
+                  <th className="py-2 pr-4 font-semibold">Meaning</th>
+                  <th className="py-2 font-semibold">Checked</th>
+                </tr>
+              </thead>
+              <tbody>
+                {glossary.terms.map((t) => (
+                  <tr key={t.use} className="align-top">
+                    <td className="py-3 pr-4 font-semibold whitespace-pre">{t.use === " · " ? "·  (middle dot)" : t.use}</td>
+                    <td className="py-3 pr-4 text-fg-muted">{t.not.map((w) => w.trim() || w).join(", ")}</td>
+                    <td className="py-3 pr-4">{t.means} <span className="text-fg-muted">({t.ruling})</span></td>
+                    <td className="py-3">{"lint" in t || "checkedBy" in t ? <span className="badge">Lint</span> : null}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </Section>
 
         <Section id="map" title="Retired names" intro="Older code used brand names directly. They no longer exist; use the role instead.">

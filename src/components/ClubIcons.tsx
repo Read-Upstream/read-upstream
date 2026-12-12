@@ -171,7 +171,7 @@ export function PinIcon({ size = 24 }: { size?: number }) {
   );
 }
 
-/** Online clubs: a video camera. */
+/** Virtual clubs: a video camera. */
 export function VideoIcon({ size = 24 }: { size?: number }) {
   return (
     <Svg size={size}>

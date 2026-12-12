@@ -16,6 +16,7 @@
 //  - a placeholder that could pass for a real answer, or a field prefilled with one (/design-system#placeholders)
 //  - an uppercase label: labels are plain semibold; `eyebrow` is only the short kicker over a card or section heading
 //  - a hyphen, dash or bar between facts on one line: the middle dot (" · ") separates them
+//  - a word the glossary (src/design/glossary.json) says not to use, in user-facing text ("online": say Virtual)
 // Exempt a line with a `token-exempt` comment that says why.
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
@@ -97,6 +98,25 @@ function placeholderProblem(line) {
   return null;
 }
 
+/** The glossary's checked words, looked for only in what people read: string literals, JSX text and lines of plain
+ *  prose inside JSX. Code names (`c.online`, `children`) and comments are left alone. */
+const GLOSSARY = JSON.parse(readFileSync("src/design/glossary.json", "utf8"))
+  .terms.filter((t) => t.lint)
+  .map((t) => ({ re: new RegExp(t.lint, "i"), why: `say "${t.use}", not "${t.not.join('" or "')}" (${t.ruling}; /design-system#words)` }));
+const CODE_LINE = /^(?:import|export|const|let|var|return|if|else|function|type|interface|case|for|while|await|async|throw|[}\])]|\.|&&|\|\||\?|:)/;
+function readableText(line, tsx) {
+  const code = line.replace(/\/\*.*?\*\//g, "").replace(/(^|[^:"'`\\])\/\/.*$/, "$1");
+  if (/^\s*(?:\*|\/\*|\/\/)/.test(code)) return "";
+  const parts = [];
+  for (const m of code.matchAll(/"((?:[^"\\]|\\.)*)"|`((?:[^`\\]|\\.)*)`/g)) parts.push((m[1] ?? m[2]).replace(/\$\{[^}]*\}/g, " "));
+  if (tsx) {
+    for (const m of code.matchAll(/(?<![=\-])>([^<>{}]+)/g)) if (!/^\s*[:?]/.test(m[1])) parts.push(m[1]);
+    const t = code.trim();
+    if (/\S+\s+\S+\s+\S+/.test(t) && !CODE_LINE.test(t) && !/[=;(){}<>]/.test(t)) parts.push(t);
+  }
+  return parts.join(" \u0000 ");
+}
+
 const files = [];
 (function walk(d) {
   for (const f of readdirSync(d)) {
@@ -122,6 +142,15 @@ for (const f of files) {
       console.error(`${f}:${i + 1}: a page everyone sees the same way is cached: use \`export const revalidate = 60\`, not force-dynamic\n    ${line.trim()}`);
       bad++;
       return;
+    }
+    if (/\.tsx?$/.test(f)) {
+      const text = readableText(line, f.endsWith(".tsx"));
+      const term = GLOSSARY.find((g) => g.re.test(text));
+      if (term) {
+        console.error(`${f}:${i + 1}: ${term.why}\n    ${line.trim().slice(0, 140)}`);
+        bad++;
+        return;
+      }
     }
     if (f.endsWith(".tsx")) {
       const why = placeholderProblem(line);

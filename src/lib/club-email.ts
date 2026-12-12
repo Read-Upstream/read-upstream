@@ -227,7 +227,7 @@ export async function sendClubEmail(c: Chapter, me: Person, subject: string, bod
 
 // ---------- Templates ----------
 
-/** Online clubs span time zones: "8 PM" -> "8 PM Mountain time". */
+/** Virtual clubs span time zones: "8 PM" -> "8 PM Mountain time". */
 function withZone(time: string | null, c: Chapter) {
   return time && c.virtual && c.time_zone ? `${time} ${zoneShort(c.time_zone)} time` : time;
 }

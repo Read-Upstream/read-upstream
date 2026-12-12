@@ -43,7 +43,7 @@ export default async function CancelMeetingPage({ params, searchParams }: PagePr
   const { m, next, bookTo } = plan;
   const d = (await detailsFor([m.id]))[m.id];
   const time = d.start_time ?? c.meeting_time;
-  const place = c.virtual ? "online" : d.place ?? c.place;
+  const place = c.virtual ? "Virtual" : d.place ?? c.place;
   const recipients = me ? await recipientsFor(c.id, me.id) : { on: [], off: 0 };
   const draft = (keepBook: boolean) =>
     cancelEmail({ club: c.name, m, time, place: c.virtual ? null : place, next, keepBook, bookTo, sender: me?.name ?? "The organizer", clubUrl: `${SITE.url}/c/${slug}` });
