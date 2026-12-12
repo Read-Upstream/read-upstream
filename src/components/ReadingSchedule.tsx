@@ -32,7 +32,7 @@ export function ReadingSchedule({ days, tf, headingLevel = "p" }: { days: DayRes
                       {r.done ? "Done" : fmtTime(r.end, tf)}
                     </td>
                     <td className="py-2 pr-4 print:text-subheading">
-                      <span className="serif text-subheading">{r.chunk.label}</span>
+                      <span>{r.chunk.label}</span>
                       {r.chunk.difficulty >= HARD && <HardBadge />}
                     </td>
                   </tr>
@@ -41,8 +41,8 @@ export function ReadingSchedule({ days, tf, headingLevel = "p" }: { days: DayRes
                     <td className="px-4 py-2 align-top text-sm whitespace-nowrap tabular-nums text-fg-muted">
                       {fmtRange(r.start, r.end, tf)}
                     </td>
-                    <td className="py-2 pr-4 text-sm font-semibold">
-                      {r.label} <span className="font-normal text-fg-muted">({fmtDuration(r.end - r.start)} break)</span>
+                    <td className="py-2 pr-4 text-sm text-fg-muted">
+                      {r.label} ({fmtDuration(r.end - r.start)})
                     </td>
                   </tr>
                 ),
