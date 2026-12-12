@@ -76,7 +76,7 @@ export function ClubPageView({ c: club, signedIn, role, member, memberCount = 0,
   const city = c.town ? cityOf(c.town) : null;
   const where = c.virtual || !c.place ? publicWhere(c) : [c.place, city && c.place.includes(city) ? null : c.town].filter(Boolean).join(", ");
   const placeLine = !c.virtual && c.place ? { name: placeName(c.place, c.town), town: c.town } : null;
-  // Online clubs: this meeting's link, or the club's usual one. Members only.
+  // Virtual clubs: this meeting's link, or the club's usual one. Members only.
   const nextVideo = c.virtual && member ? nextDetails?.video_url ?? member.videoUrl : null;
 
   return (

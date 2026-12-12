@@ -1,10 +1,10 @@
 /**
- * Where a club meets: in person (a place) or online (a video call). A club is one
+ * Where a club meets: in person (a place) or virtually (a video call). A club is one
  * or the other. The video link is private to members; the public only ever sees
  * "Virtual".
  */
 
-/** The time zones offered to online clubs, US first. Any IANA zone is accepted. */
+/** The time zones offered to virtual clubs, US first. Any IANA zone is accepted. */
 export const TIME_ZONES: { id: string; label: string; short: string }[] = [
   { id: "America/New_York", label: "Eastern (New York)", short: "Eastern" },
   { id: "America/Chicago", label: "Central (Chicago)", short: "Central" },

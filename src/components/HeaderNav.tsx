@@ -7,6 +7,7 @@ import { NavLink, SectionLink } from "./NavLink";
 import { accountTabs, SECTIONS, type Section, type SubTab } from "./sections";
 import { myAccountHref, useSignOut } from "./AccountLink";
 import { initials, useSignedIn, useWho } from "./Who";
+import { ThemeToggle } from "./ThemeToggle";
 
 /** The section a page says it's in (SubNav's marker), read when a dropdown opens. */
 const pageSection = () => (document.querySelector("[data-subnav]")?.getAttribute("data-subnav") as Section | null) ?? null;
@@ -126,6 +127,7 @@ function Avatar() {
         <>
           {who && <p className="px-4 pt-1 pb-2 text-xs text-fg-muted">Signed in as {who.name}</p>}
           <Link href="/me/settings" className={item}>Settings</Link>
+          <ThemeToggle row className={item} />
           <button type="button" disabled={pending} onClick={out} className={`${item} text-left font-normal`}>
             {pending ? "Signing out…" : "Sign out"}
           </button>
@@ -134,6 +136,7 @@ function Avatar() {
         <>
           <Link href="/signin" className={item}>Sign in</Link>
           <Link href="/signup" className={item}>Sign up</Link>
+          <ThemeToggle row className={item} />
         </>
       )}
     </Menu>

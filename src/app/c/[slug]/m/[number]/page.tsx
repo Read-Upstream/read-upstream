@@ -98,7 +98,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
   const publicReviews = member ? [] : (allPublicReviews[m.id] ?? []).flatMap((r) => (r.text ? [{ ...r, text: r.text }] : []));
   const host = member?.members.find((x) => x.id === details.host_id) ?? null;
   const address = member && !c.virtual ? member.ownAddress || member.clubAddress : "";
-  // Online clubs: the call link is for members only.
+  // Virtual clubs: the call link is for members only.
   const video = c.virtual && member ? details.video_url ?? (member.videoUrl || null) : null;
   const index = c.meetings.findIndex((x) => x.id === m.id);
   const prev = c.meetings[index - 1];

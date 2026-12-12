@@ -43,7 +43,7 @@ type ChapterRow = Row<Chapter> & {
   listed?: boolean | null;
   /** Whether the shared pages may show this club (0034). Missing = from before the rule, so approved. */
   shared_status?: SharedStatus | null;
-  /** Members-only video call link (online clubs). */
+  /** Members-only video call link (virtual clubs). */
   video_url?: string | null;
   /** Gets a site-wide banner before each session (0022). */
   featured?: boolean | null;
@@ -794,7 +794,7 @@ export type OrganizerView = {
   mix: import("./genres").Mix | null;
   /** Max open proposals per member; null = no limit. */
   proposalCap: number | null;
-  /** Online clubs: the members-only video call link. */
+  /** Virtual clubs: the members-only video call link. */
   videoUrl: string | null;
   /** Street address (members only). */
   address: string | null;

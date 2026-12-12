@@ -24,7 +24,7 @@ export type Banner = {
   time: string | null;
   rawTime: string | null;
   tz: string | null;
-  /** Only what's public: "Online", or the club's town. Never the venue or address. */
+  /** Only what's public: "Virtual", or the club's town. Never the venue or address. */
   where: string | null;
   book: string | null;
 };
@@ -66,7 +66,7 @@ export async function currentBanner(): Promise<Banner | null> {
       time: t ? `${t}${c.virtual && c.time_zone ? ` ${zoneShort(c.time_zone)}` : ""}` : null,
       rawTime: t,
       tz: c.virtual ? c.time_zone : null,
-      where: c.virtual ? "Online" : c.town,
+      where: c.virtual ? "Virtual" : c.town,
       book: m.book_title,
     };
   }

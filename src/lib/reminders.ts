@@ -64,7 +64,7 @@ export async function sendDueReminders(): Promise<{ status: "off" | "ok"; meetin
       const people = await contacts(members.map((x) => x.id).filter((id) => !done.has(id) && answer.get(id) !== "no"));
       const time = d.start_time ?? c.meeting_time;
       const place = c.virtual ? null : d.place ?? c.place;
-      // Reminders only go to members, so online clubs' call link can go in them.
+      // Reminders only go to members, so virtual clubs' call link can go in them.
       const video = c.virtual ? d.video_url ?? (await rawChapter(c.slug))?.video_url ?? null : null;
       const zone = c.virtual && c.time_zone && time ? ` ${zoneShort(c.time_zone)} time` : "";
       const when = `${formatDate(m.date)}${time ? `, ${time}${zone}` : ""}`;

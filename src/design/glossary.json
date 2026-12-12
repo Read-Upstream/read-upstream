@@ -1,0 +1,79 @@
+{
+  "about": "One word for one thing, everywhere on the site, in emails and in the announcement bar. Shown on /design-system#words. Entries with `lint` fail `npm run lint` when the word to avoid appears in user-facing text (a string or JSX text); code names and comments are left alone. Mark a line `token-exempt` with the reason when the word is meant (a book's own title, a list's subject).",
+  "terms": [
+    {
+      "use": "Virtual",
+      "not": [
+        "online"
+      ],
+      "means": "A club or meeting held by video call. One word, used 100% consistently: Virtual Book Club, Where: Virtual, a book club meeting virtually.",
+      "ruling": "Jordan, 12 Dec",
+      "lint": "\\bonline\\b"
+    },
+    {
+      "use": "kids",
+      "not": [
+        "children"
+      ],
+      "means": "Anyone a club reads for or with who isn't a grown-up: kids' books, read-a-thons with kids.",
+      "ruling": "Jordan, 7 Dec",
+      "lint": "\\bchildren\\b"
+    },
+    {
+      "use": "book club",
+      "not": [
+        "chapter",
+        "group"
+      ],
+      "means": "A club on Read Upstream. (A book's chapters are still chapters.)",
+      "ruling": "Jordan, 8 Dec"
+    },
+    {
+      "use": "Organizer Dashboard",
+      "not": [
+        "console",
+        "admin console"
+      ],
+      "means": "The organizer's page of stats and next steps for their clubs, under My Account.",
+      "ruling": "Jordan, 11 Dec",
+      "lint": "\\bconsole\\b(?!\\.)"
+    },
+    {
+      "use": "My Events",
+      "not": [
+        "Events",
+        "My meetings"
+      ],
+      "means": "The My Account tab listing your club meetings and read-a-thons.",
+      "ruling": "Jordan, 11 Dec"
+    },
+    {
+      "use": "rating",
+      "not": [
+        "stars"
+      ],
+      "means": "What a member gives a book, out of 5: rated 4 out of 5. The star icons stay; the words never say stars.",
+      "ruling": "Jordan, 11 Dec"
+    },
+    {
+      "use": "City",
+      "not": [
+        "Town"
+      ],
+      "means": "Where an in-person club meets, as a field label and a saved fact.",
+      "ruling": "Jordan, 10 Dec",
+      "checkedBy": "the Town rule in scripts/check_tokens.mjs"
+    },
+    {
+      "use": " · ",
+      "not": [
+        " - ",
+        " — ",
+        " | "
+      ],
+      "means": "The middle dot, with a space each side, between facts on one line: Dad Book Club · Provo · Monthly. An en dash stays for ranges.",
+      "ruling": "Jordan, 12 Dec",
+      "checkedBy": "the separator rule in scripts/check_tokens.mjs"
+    }
+  ]
+}

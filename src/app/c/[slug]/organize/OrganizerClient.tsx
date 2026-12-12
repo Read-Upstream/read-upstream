@@ -126,7 +126,7 @@ export function OrganizerClient({ slug, initial, startInSetup }: Props) {
 // Setup: the follow-up step right after someone starts a club.
 // ---------------------------------------------------------------------------
 
-/** The visitor's own time zone, as a starting point for an online club. */
+/** The visitor's own time zone, as a starting point for a virtual club. */
 function browserZone() {
   const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
   return isTimeZone(tz) ? tz : "America/New_York";
@@ -134,7 +134,7 @@ function browserZone() {
 
 type Meets = { virtual: boolean; video: string; tz: string };
 
-/** In person or online. Online clubs need a video call link (members only) and a time zone. */
+/** In person or virtual. Virtual clubs need a video call link (members only) and a time zone. */
 function HowYouMeet({ value, onChange }: { value: Meets; onChange: (v: Meets) => void }) {
   const zones = TIME_ZONES.some((z) => z.id === value.tz) || !value.tz ? TIME_ZONES : [{ id: value.tz, label: value.tz, short: value.tz }, ...TIME_ZONES];
   return (

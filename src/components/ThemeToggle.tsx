@@ -19,8 +19,9 @@ function subscribe(cb: () => void) {
 }
 
 /** Switches between light and dark; the choice is remembered on this device. On My Account › Settings, `label`led
- *  with words (it left the header for your initials; Jordan, 11 Dec). */
-export function ThemeToggle({ className = "", label = false }: { className?: string; label?: boolean }) {
+ *  with words (it left the header for your initials; Jordan, 11 Dec). `row` makes it one row of the account menu,
+ *  drawn only by `className` so it is exactly the height of the Settings and Sign out rows beside it (Jordan, 12 Dec). */
+export function ThemeToggle({ className = "", label = false, row = false }: { className?: string; label?: boolean; row?: boolean }) {
   const theme = useSyncExternalStore<Theme | null>(
     subscribe,
     () => (document.documentElement.dataset.theme as Theme) ?? "light",
@@ -30,7 +31,7 @@ export function ThemeToggle({ className = "", label = false }: { className?: str
   return (
     <button
       type="button"
-      className={`${label ? "inline-flex min-h-11 items-center gap-2" : "icon-btn"} ${className}`}
+      className={row ? `${className} justify-between gap-3 text-left` : `${label ? "inline-flex min-h-11 items-center gap-2" : "icon-btn"} ${className}`}
       aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
       title={theme === "dark" ? "Light mode" : "Dark mode"}
       onClick={() => {
@@ -40,6 +41,7 @@ export function ThemeToggle({ className = "", label = false }: { className?: str
         } catch {}
       }}
     >
+      {row && <span>{theme === "dark" ? "Light mode" : "Dark mode"}</span>}
       {/* Before hydration the button shows the moon; both icons use currentColor. */}
       {theme === "dark" ? (
         <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
@@ -51,7 +53,7 @@ export function ThemeToggle({ className = "", label = false }: { className?: str
           <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" />
         </svg>
       )}
-      {label && (theme === "dark" ? "Light mode" : "Dark mode")}
+      {label && !row && (theme === "dark" ? "Light mode" : "Dark mode")}
     </button>
   );
 }

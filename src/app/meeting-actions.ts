@@ -110,7 +110,7 @@ export async function saveMeetingDetails(
   if ("error" in a) return fail(a.error!);
   if (!a.canRun) return fail("Only the organizer or this meeting's host can change that.");
   const patch: { place?: string | null; start_time?: string | null; host_id?: string | null; video_url?: string | null } = {};
-  // Online clubs have no place; in-person clubs have no video link.
+  // Virtual clubs have no place; in-person clubs have no video link.
   if (input.place !== undefined && !a.c.virtual) patch.place = input.place.trim().slice(0, 160) || null;
   if (input.video_url !== undefined && a.c.virtual) {
     const raw = input.video_url.trim();

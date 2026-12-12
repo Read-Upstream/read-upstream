@@ -6,12 +6,13 @@ import { useEffect, useId, useState, type ReactNode } from "react";
 import { Mark } from "./Mark";
 import { useSignedIn, useSignOut } from "./AccountLink";
 import { useWho } from "./Who";
+import { ThemeToggle } from "./ThemeToggle";
 import { useIsCurrent } from "./NavLink";
 import { accountTabs, SECTIONS, type Section, type SubTab } from "./sections";
 
 /**
  * Phones: the header's links fold into a menu button (Jordan, 11 Dec) that opens a full-screen menu (Jordan, 12 Dec). The menu holds Read Upstream and Books with their
- * tabs, My Account with its tabs (Organizer only for organizers), and Sign in or Sign out. Light and dark live in Settings. Who
+ * tabs, My Account with its tabs (Organizer only for organizers), and Sign in or Sign out. Light and dark is the last row of My Account (Jordan, 12 Dec), as in the account menu. Who
  * is signed in, and whether they organize, comes from the ru_who cookie (Who), so pages stay cacheable.
  * Only the section whose sub-menu is on the page lights a tab, so a club you're in lights My Book Clubs, not Book Clubs.
  */
@@ -105,7 +106,12 @@ export function MobileMenu() {
               <>
                 {group(
                   "My Account",
-                  tabRows("account", accountTabs(Boolean(who?.organizer))),
+                  <>
+                    {tabRows("account", accountTabs(Boolean(who?.organizer)))}
+                    <li>
+                      <ThemeToggle row className="flex min-h-12 w-full items-center rounded-md px-3 text-base text-fg transition-colors hover:bg-page" />
+                    </li>
+                  </>,
                   who ? <p className="px-1 text-sm text-fg-muted">Signed in as {who.name}</p> : null,
                 )}
                 <button type="button" disabled={pending} onClick={out} className="btn-secondary w-full">

@@ -15,7 +15,7 @@ const KINDS = [
 ] as const;
 const MEETS = [
   ["in_person", "In person", "At a home, library, church or anywhere you gather."],
-  ["online", "Virtual", "By video call: Zoom, Google Meet or any link. Members can be anywhere."],
+  ["virtual", "Virtual", "By video call: Zoom, Google Meet or any link. Members can be anywhere."],
 ] as const;
 
 /** Who is starting the club: the signed-in account, or null (the form asks for name, email and password). */
@@ -111,7 +111,7 @@ export function StartForm({ initialKind = "new", me }: { initialKind?: "new" | "
 
       <fieldset className="space-y-4">
         <legend className="serif text-heading">Where?</legend>
-        <OptionCards name="meets" options={MEETS} value={online ? "online" : "in_person"} onChange={(v) => setOnline(v === "online")} />
+        <OptionCards name="meets" options={MEETS} value={online ? "virtual" : "in_person"} onChange={(v) => setOnline(v === "virtual")} />
         <div className="grid gap-4 sm:grid-cols-[1fr_10rem]">
           <div>
             <label htmlFor="town" className="label">

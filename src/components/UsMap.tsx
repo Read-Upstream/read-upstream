@@ -56,7 +56,7 @@ export function UsMap({ pins, dots = [], online = [], className = "" }: { pins: 
   });
   const said = [
     pins.length ? `book clubs in ${pins.map((p) => p.label).join(" and ")}` : "",
-    online.length ? `${online.length === 1 ? "a book club" : `${online.length} book clubs`} meeting virtually` : "",
+    online.length ? `${online.length === 1 ? "a book club" : `${online.length} book clubs`} meeting virtually` : "", // token-exempt: `online` is the prop name; the words say "meeting virtually"
     dots.length ? `read-a-thons in ${[...new Set(dots.map((d) => d.label))].join(" and ")}` : "",
   ].filter(Boolean);
   return (
