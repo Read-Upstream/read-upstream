@@ -13,7 +13,7 @@ async function time(path, rsc) {
   const t = performance.now();
   const res = await fetch(BASE + path, {
     redirect: "manual",
-    headers: rsc ? { RSC: "1", "Next-Router-State-Tree": encodeURIComponent('["",{"children":["__PAGE__",{}]},null,null,true]') } : { "User-Agent": "ReadUpstream-page-budget" },
+    headers: rsc ? { RSC: "1", "Next-Router-State-Tree": "%5B%22%22%2C%7B%7D%5D" } : { "User-Agent": "ReadUpstream-page-budget" },
   });
   const ttfb = performance.now() - t;
   const body = await res.arrayBuffer();
@@ -45,6 +45,36 @@ for (const p of paths) {
     }
   }
 }
+// What a visitor actually waits for on a page of covers: the pictures, not just the page. Every cover on /books and the
+// homepage, fetched at once the way a browser does, timed until the last one arrives.
+for (const p of ["/books", "/"]) {
+  const html = await (await fetch(BASE + p)).text();
+  const srcs = [...new Set([...html.matchAll(/<img[^>]+src="([^"]+)"/g)].map((m) => m[1].replace(/&amp;/g, "&")))].map((u) => (u.startsWith("/") ? BASE + u : u));
+  const t = performance.now();
+  const each = await Promise.all(
+    srcs.map(async (u) => {
+      const s = performance.now();
+      try {
+        const r = await fetch(u, { signal: AbortSignal.timeout(20000) });
+        await r.arrayBuffer();
+        return { u, ms: Math.round(performance.now() - s), ok: r.ok };
+      } catch {
+        return { u, ms: 20000, ok: false };
+      }
+    }),
+  );
+  const total = Math.round(performance.now() - t);
+  const hosts = {};
+  for (const e of each) {
+    const h = new URL(e.u).host;
+    hosts[h] ??= { n: 0, max: 0, failed: 0 };
+    hosts[h].n++;
+    hosts[h].max = Math.max(hosts[h].max, e.ms);
+    if (!e.ok) hosts[h].failed++;
+  }
+  rows.push({ path: `${p} (all ${srcs.length} images)`, kind: "imgs", status: 200, ttfb: 0, total, kb: 0, cache: "-", region: JSON.stringify(hosts) });
+}
+
 const over = rows.filter((r) => r.total > BUDGET_MS);
 console.log(`Base ${BASE}, budget ${BUDGET_MS} ms\n`);
 console.log("path".padEnd(34) + "kind  status  first-byte  total   size  cache      region");
