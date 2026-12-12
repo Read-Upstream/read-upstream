@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 import { chapterPrivate, chapterForPage } from "@/lib/db";
 import { videoLabel } from "@/lib/where";
 import { currentPerson, membersOf, roleIn } from "@/lib/members";
-import { attendanceFor, detailsFor, guestsFor, headCount, meetingAddress, myRsvps, publicReviewsFor, questionsFor, reviewsFor, rsvpsFor } from "@/lib/meetings";
+import { attendanceRows, detailsFor, guestsFor, headCount, meetingAddress, myRsvps, publicReviewsFor, questionsFor, reviewsFor, rsvpsFor } from "@/lib/meetings";
 import { isKidsClub, publicClub, takesNewMembers } from "@/lib/clubs";
 import { isUndated, todayISO } from "@/lib/dates";
 import { MeetingRecord, MeetingWhen } from "@/components/MeetingCard";
@@ -69,7 +69,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
             rsvpsFor(m.id),
             questionsFor(m.id),
             membersOf(c.id),
-            attendanceFor(m.id),
+            attendanceRows(m.id),
             reviewsFor(m.id),
             chapterPrivate(slug),
             meetingAddress(m.id),
@@ -80,7 +80,8 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
             rsvps,
             questions: canRun ? questions : questions.filter((q) => !q.hidden || q.by_id === me.id),
             members: members.map((x) => ({ id: x.id, name: x.name })),
-            attended,
+            attended: attended.map((r) => r.person_id),
+            finishedMarked: attended.filter((r) => r.finished).map((r) => r.person_id),
             // Emails are for whoever runs the meeting; members see names only.
             guests: canRun ? guests : guests.map((g) => ({ name: g.name, email: null })),
             reviews,
@@ -172,6 +173,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
           past={past}
           started={past || isToday}
           attended={member.attended}
+          finishedMarked={member.finishedMarked}
           guests={member.guests}
           reviews={member.reviews}
           myId={me.id}

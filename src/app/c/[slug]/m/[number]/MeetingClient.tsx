@@ -19,6 +19,8 @@ type Props = {
   /** The meeting day has come: reviews and attendance open. */
   started: boolean;
   attended: string[];
+  /** Who the organizer or host ticked as having finished the book (half of a member's book-pick vote weight). */
+  finishedMarked: string[];
   /** People who came but haven't joined yet (organizer or host sees their emails). */
   guests: Guest[];
   reviews: Review[];
@@ -439,9 +441,13 @@ function ReviewCard({ slug, number, myId, myName, clubName, reviews, shareLinks 
   );
 }
 
-function AttendanceCard({ slug, number, canRun, members, attended, guests, rsvps }: Props) {
+function AttendanceCard({ slug, number, canRun, members, attended, finishedMarked, reviews, guests, rsvps }: Props) {
   const marked = attended.length > 0 || guests.length > 0;
   const [picked, setPicked] = useState<string[]>(marked ? attended : rsvps.filter((r) => r.answer === "yes").map((r) => r.person_id));
+  // Finished the book: ticked here, or said so in their own review.
+  const selfFinished = new Set(reviews.filter((r) => r.finished).map((r) => r.person_id));
+  const [done, setDone] = useState<string[]>(finishedMarked);
+  const finishedNames = members.filter((m) => attended.includes(m.id) && (finishedMarked.includes(m.id) || selfFinished.has(m.id))).map((m) => m.name);
   const [extra, setExtra] = useState<{ name: string; email: string }[]>(guests.map((g) => ({ name: g.name, email: g.email ?? "" })));
   const [editing, setEditing] = useState(!marked);
   const { pending, error, run } = useRun();
@@ -465,11 +471,13 @@ function AttendanceCard({ slug, number, canRun, members, attended, guests, rsvps
           className="mt-3"
           onEdit={() => {
             setPicked(attended);
+            setDone(finishedMarked);
             setExtra(guests.map((g) => ({ name: g.name, email: g.email ?? "" })));
             setEditing(true);
           }}
         >
           <Fact label={`${names.length} came`} wide>{names.join(", ")}</Fact>
+          <Fact label={`${finishedNames.length} finished the book`} wide>{finishedNames.join(", ") || "Nobody marked yet"}</Fact>
           {guests.length > 0 && (
             <Fact label="Not in the club here yet" wide>
               {guests.map((g) => (g.email ? `${g.name} (${g.email})` : g.name)).join(", ")}
@@ -484,18 +492,34 @@ function AttendanceCard({ slug, number, canRun, members, attended, guests, rsvps
     <section className="card p-5" aria-labelledby="came">
       <h2 id="came" className="text-subheading">Who came</h2>
       <p className="mt-1 text-sm text-fg-muted">{marked ? "Tick who was there." : "Ticked from the RSVPs. Fix it to match who was there."}</p>
+      <p className="help">Tick &ldquo;finished&rdquo; for those who finished the book. It counts toward their vote in book picks, as does saying so in their own review.</p>
       <ul className="mt-3 grid gap-2 sm:grid-cols-2">
         {members.map((m) => (
-          <li key={m.id}>
+          <li key={m.id} className="flex flex-wrap items-center gap-x-4">
             <label className="flex min-h-11 cursor-pointer items-center gap-2">
               <input
                 type="checkbox"
                 className="check"
                 checked={picked.includes(m.id)}
-                onChange={(e) => setPicked((p) => (e.target.checked ? [...p, m.id] : p.filter((x) => x !== m.id)))}
+                onChange={(e) => {
+                  setPicked((p) => (e.target.checked ? [...p, m.id] : p.filter((x) => x !== m.id)));
+                  if (!e.target.checked) setDone((d) => d.filter((x) => x !== m.id));
+                }}
               />
               <span>{m.name}</span>
             </label>
+            {picked.includes(m.id) && (
+              <label className="flex min-h-11 cursor-pointer items-center gap-2 text-sm">
+                <input
+                  type="checkbox"
+                  className="check"
+                  checked={done.includes(m.id) || selfFinished.has(m.id)}
+                  disabled={selfFinished.has(m.id)}
+                  onChange={(e) => setDone((d) => (e.target.checked ? [...d, m.id] : d.filter((x) => x !== m.id)))}
+                />
+                <span>finished{selfFinished.has(m.id) ? " (their review says so)" : ""}</span>
+              </label>
+            )}
           </li>
         ))}
       </ul>
@@ -532,7 +556,7 @@ function AttendanceCard({ slug, number, canRun, members, attended, guests, rsvps
         <button
           type="button"
           disabled={pending}
-          onClick={() => run(() => saveAttendance(slug, number, picked, filled.map((g) => ({ name: g.name, email: g.email || null }))), () => setEditing(false))}
+          onClick={() => run(() => saveAttendance(slug, number, picked, filled.map((g) => ({ name: g.name, email: g.email || null })), done), () => setEditing(false))}
           className="btn-primary"
         >
           {pending ? "Saving…" : `Save (${count} came)`}

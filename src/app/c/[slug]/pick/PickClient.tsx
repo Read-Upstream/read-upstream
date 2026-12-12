@@ -51,7 +51,7 @@ export type PickView = {
     tied: string[];
   } | null;
   results: ResultView[];
-  weights: { person_id: string; name: string; came: number; of: number; ever: number; weight: number; basis: Basis; chance: number }[];
+  weights: { person_id: string; name: string; came: number; finished: number; of: number; ever: number; weight: number; basis: Basis; chance: number }[];
   marked: number;
   drawFrom: { number: number; came: number } | null;
   markFirst: number | null;
@@ -529,11 +529,13 @@ function Weights({ v }: { v: PickView }) {
       <h2 id="weights" className="text-heading">How votes count</h2>
       <ul className="list-fish mt-3 space-y-1 text-sm">
         <li>
-          Each member&rsquo;s vote counts by the share of meetings they came to in the last 12 months
-          {v.marked ? ` (${v.marked} ${v.marked === 1 ? "meeting has" : "meetings have"} attendance marked)` : ""}, counted from when they joined.
+          Each meeting in the last 12 months
+          {v.marked ? ` (${v.marked} with attendance marked)` : ""} is worth up to one point: half for coming, half for finishing the book. A member&rsquo;s vote
+          counts their points out of the most they could have had since joining, so a monthly club&rsquo;s year runs from 0 of 24 to 24 of 24.
         </li>
+        <li>Finishing counts when the member says so in their review of the book, or the organizer ticks it in Who came.</li>
         <li>A first choice adds that number to a book; a last choice takes it away. The highest score wins, and on a tie the proposer decides.</li>
-        <li>New members count by their own attendance from their first meeting. Someone who came to 1 of 12 meetings counts 0.08.</li>
+        <li>New members count by their own record from their first meeting. Someone who came to 1 of 12 meetings and finished that book counts 0.08.</li>
         <li>
           Who proposes next is drawn at random from the members who came to the latest meeting. Your chance grows with your attendance and with every pick
           since your last turn, so everyone gets a turn, and those who come most get more of them. Whoever proposed last sits the next one out. Nobody can
@@ -551,6 +553,7 @@ function Weights({ v }: { v: PickView }) {
             <tr className="border-b border-line text-left" /* section-edge */>
               <th className="py-2 pr-4 font-semibold">Member</th>
               <th className="py-2 pr-4 text-right font-semibold">Came</th>
+              <th className="py-2 pr-4 text-right font-semibold">Finished</th>
               <th className="py-2 pr-4 text-right font-semibold">Vote counts</th>
               <th className="py-2 text-right font-semibold">Chance to propose next</th>
             </tr>
@@ -565,7 +568,11 @@ function Weights({ v }: { v: PickView }) {
                 <td className="py-2 pr-4 text-right">
                   {w.basis === "no-record" ? "Not marked" : w.basis === "new" ? "No meetings yet" : `${w.came} of ${w.of}`}
                 </td>
-                <td className="py-2 pr-4 text-right font-semibold">{w.weight.toFixed(2)}</td>
+                <td className="py-2 pr-4 text-right">{w.basis === "attendance" ? `${w.finished} of ${w.of}` : ""}</td>
+                <td className="py-2 pr-4 text-right">
+                  <span className="font-semibold">{w.weight.toFixed(2)}</span>
+                  {w.basis === "attendance" && <span className="block text-xs text-fg-muted">{w.came + w.finished} of {2 * w.of} points</span>}
+                </td>
                 <td className="py-2 text-right">{v.current ? "After this pick" : pct(w.chance)}</td>
               </tr>
             ))}

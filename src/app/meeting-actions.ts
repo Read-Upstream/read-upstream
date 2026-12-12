@@ -142,7 +142,7 @@ export async function saveMeetingDetails(
 }
 
 /** Who came: organizer or host, on or after the meeting date. */
-export async function saveAttendance(slug: string, number: number, personIds: string[], guests: Guest[] = []): Promise<Result> {
+export async function saveAttendance(slug: string, number: number, personIds: string[], guests: Guest[] = [], finishedIds: string[] = []): Promise<Result> {
   const a = await access(slug, number);
   if ("error" in a) return fail(a.error!);
   if (!a.canRun) return fail("Only the organizer or this meeting's host can mark who came.");
@@ -167,7 +167,7 @@ export async function saveAttendance(slug: string, number: number, personIds: st
     }
     if (!cleaned.some((x) => (email && x.email === email) || (!email && x.name === name))) cleaned.push({ name, email });
   }
-  await setAttendance(a.m.id, now);
+  await setAttendance(a.m.id, now, (Array.isArray(finishedIds) ? finishedIds : []).filter((id) => now.includes(id)));
   await setGuests(a.m.id, cleaned);
   const marked = new Set(now);
   for (const id of marked) if (!before.has(id)) await trackMeeting(id, slug, a.m.id, "meeting.attended", { attended: true });

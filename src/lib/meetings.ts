@@ -237,26 +237,36 @@ export async function deleteQuestion(id: string) {
 // ---------- Attendance ----------
 
 export async function attendanceFor(meetingId: string): Promise<string[]> {
-  const db = serviceClient();
-  if (db) {
-    const rows = must(await db.from("attendance").select("person_id").eq("meeting_id", meetingId)) as { person_id: string }[];
-    return rows.map((r) => r.person_id);
-  }
-  return ((await loadLocal()).attendance ?? []).filter((a) => a.meeting_id === meetingId).map((a) => a.person_id);
+  return (await attendanceRows(meetingId)).map((r) => r.person_id);
 }
 
-/** Replace who came to a meeting. */
-export async function setAttendance(meetingId: string, personIds: string[]) {
+/** Who came, and which of them the organizer or host ticked as having finished the book (0047). */
+export async function attendanceRows(meetingId: string): Promise<{ person_id: string; finished: boolean }[]> {
+  const db = serviceClient();
+  if (db) {
+    const { data, error } = await db.from("attendance").select("person_id, finished").eq("meeting_id", meetingId);
+    if (!error) return (data as { person_id: string; finished: boolean | null }[]).map((r) => ({ person_id: r.person_id, finished: Boolean(r.finished) }));
+    // Before migration 0047.
+    const rows = must(await db.from("attendance").select("person_id").eq("meeting_id", meetingId)) as { person_id: string }[];
+    return rows.map((r) => ({ person_id: r.person_id, finished: false }));
+  }
+  return ((await loadLocal()).attendance ?? []).filter((a) => a.meeting_id === meetingId).map((a) => ({ person_id: a.person_id, finished: Boolean(a.finished) }));
+}
+
+/** Replace who came to a meeting, and who of them finished the book. */
+export async function setAttendance(meetingId: string, personIds: string[], finishedIds: string[] = []) {
+  const done = new Set(finishedIds);
   const db = serviceClient();
   if (db) {
     must(await db.from("attendance").delete().eq("meeting_id", meetingId));
-    if (personIds.length) must(await db.from("attendance").insert(personIds.map((person_id) => ({ meeting_id: meetingId, person_id }))));
+    if (personIds.length)
+      must(await db.from("attendance").insert(personIds.map((person_id) => ({ meeting_id: meetingId, person_id, ...(done.size ? { finished: done.has(person_id) } : {}) }))));
     return;
   }
   await mutate((l) => {
     const now = new Date().toISOString();
     l.attendance = (l.attendance ?? []).filter((a) => a.meeting_id !== meetingId);
-    l.attendance.push(...personIds.map((person_id) => ({ meeting_id: meetingId, person_id, marked_at: now })));
+    l.attendance.push(...personIds.map((person_id) => ({ meeting_id: meetingId, person_id, marked_at: now, finished: done.has(person_id) })));
   });
 }
 
