@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import type { CoverShape } from "@/lib/covers";
+import { coverSrc } from "@/lib/cover-src";
 import { ReadCountBadge, useReadCount } from "@/components/ReadCount";
 
 /** Frame for each cover shape. Most books are 2:3; board and picture books are often square or wide. */
@@ -57,7 +58,7 @@ export function Cover({
   if (src && !failed) {
     const img = (
       <img
-        src={src}
+        src={coverSrc(src)}
         alt=""
         title={credit ?? undefined}
         loading="lazy"

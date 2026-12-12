@@ -1,0 +1,23 @@
+name: page-budget
+# Every page under 3 seconds (Jordan, 12 Dec). Times the live site after each deploy to main and every 30 minutes,
+# and fails (so the red X shows on the commit and in Actions) when a page is over budget.
+on:
+  pull_request:
+    paths: ["scripts/page-budget.mjs", ".github/workflows/page-budget.yml"]
+  push:
+    branches: [main]
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+jobs:
+  budget:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # After a push, give Vercel time to finish deploying main before timing it.
+      - if: github.event_name == 'push'
+        run: sleep 240
+      - run: node scripts/page-budget.mjs https://readupstream.org
