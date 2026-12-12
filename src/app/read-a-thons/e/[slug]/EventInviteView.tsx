@@ -6,6 +6,8 @@ import { chaperonesStillNeeded, dateLabel, dayLabels, eventSpan, eventTitle, fmt
 import { Mark } from "@/components/Mark";
 import { Cover } from "@/components/Cover";
 import { ReplyForm } from "./ReplyForm";
+import { CopyShare } from "@/components/CopyShare";
+import { SITE } from "@/lib/site";
 import { WhosComing } from "./WhosComing";
 
 /**
@@ -88,6 +90,17 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
           <div className="mt-5 flex flex-wrap gap-3">
             <a href="#reply" className="btn-primary">RSVP for your family</a>
             {chaperoneSignup && <a href="#chaperone" className="btn-secondary">Sign up to chaperone</a>}
+            {!d.sharingOff && (
+              <CopyShare
+                url={`${SITE.url}/read-a-thons/e/${ev.slug}`}
+                text={`You're invited: ${eventTitle(m.title)}, with ${d.group}. Say which dates work for your family here:`}
+                title={eventTitle(m.title)}
+                shareLabel="Share invite"
+                copyLabel="Copy invite link"
+                secondary
+                shareFirst
+              />
+            )}
           </div>
         </div>
       </div>
