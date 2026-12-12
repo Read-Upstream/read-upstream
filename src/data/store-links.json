@@ -2,13 +2,13 @@
 "_about":"Direct store IDs per book slug, from Wikidata and Open Library (scripts/find_store_links.py). URLs are built in src/lib/store-links.ts. Hand fixes: data/store-links/overrides.json.",
 "updated":"2026-12-12",
 "counts":{
-"books":1790,
-"isbn13":1507,
-"isbn10":1460,
+"books":1791,
+"isbn13":1508,
+"isbn10":1461,
 "asin":352,
-"goodreads":1015,
+"goodreads":1016,
 "storygraph":2,
-"librarything":1212
+"librarything":1213
 },
 "books":{
 "10-04":{
@@ -1777,6 +1777,11 @@
 "isbn10":"0547487045",
 "asin":"0547487045",
 "checked":"2026-12-11"
+},
+"cynical-theories":{
+"isbn13":"9781800750050",
+"isbn10":"1800750056",
+"checked":"2026-12-12"
 },
 "cyrano-de-bergerac":{
 "librarything":"6996",
@@ -9918,8 +9923,11 @@
 "checked":"2026-12-11"
 },
 "the-will-to-change":{
+"goodreads":"896586",
+"librarything":"2102662",
 "isbn13":"9780743456081",
 "isbn10":"0743456084",
+"checked":"2026-12-12",
 "asin":"0743456084"
 },
 "the-will-to-power":{
