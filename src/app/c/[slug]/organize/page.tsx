@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { redirect } from "next/navigation";
 import { authorizeOrganizer } from "@/lib/db";
 import { organizerAccess, withExtras } from "@/lib/organizer";
 import { addMember, currentPerson } from "@/lib/members";
@@ -20,12 +21,17 @@ export default async function OrganizePage({ params, searchParams }: PageProps<"
   const key = typeof k === "string" ? k : "";
   const me = await currentPerson();
 
-  // Signed in and holding the organizer link: tie the club to this account.
+  // An organizer link from before accounts (Jordan, 12 Dec): it still works, once. Signed in, it ties the club to this
+  // account and the link is never needed again. Signed out, the gate asks them to sign in or make an account first.
   const byKey = key ? await authorizeOrganizer(slug, key) : null;
-  if (byKey && me) await addMember(byKey.chapter.id, me.id, "organizer");
+  if (byKey && me) {
+    await addMember(byKey.chapter.id, me.id, "organizer");
+    redirect(`/c/${slug}/organize${setup === "1" ? "?setup=1" : ""}`);
+  }
+  if (byKey) return <OrganizerGate slug={slug} claim={`/c/${slug}/organize?k=${encodeURIComponent(key)}`} signedIn={false} />;
 
-  const view = byKey ?? (await organizerAccess(slug, ""));
+  const view = await organizerAccess(slug, "");
   if (!view) return <OrganizerGate slug={slug} tried={Boolean(key)} signedIn={Boolean(me)} />;
   const data = await withExtras(view);
-  return <OrganizerClient slug={slug} orgKey={byKey ? key : ""} initial={data} startInSetup={setup === "1" || !view.setupDone} />;
+  return <OrganizerClient slug={slug} initial={data} startInSetup={setup === "1" || !view.setupDone} />;
 }

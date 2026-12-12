@@ -1,11 +1,11 @@
 "use client";
 
 import { useState, useTransition } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { startClub, type StartState } from "@/app/club-actions";
 import { isKidsClub, suggestName } from "@/lib/clubs";
-import { AudiencePicker, OptionCards, OrganizerEmail } from "@/components/FormChoices";
-import { rememberKey } from "@/lib/organizer-key";
+import { AudiencePicker, OptionCards } from "@/components/FormChoices";
 import { ClubBenefits } from "@/components/ClubBenefits";
 import type { Audience } from "@/lib/types";
 
@@ -18,7 +18,10 @@ const MEETS = [
   ["online", "Virtual", "By video call: Zoom, Google Meet or any link. Members can be anywhere."],
 ] as const;
 
-export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "existing" }) {
+/** Who is starting the club: the signed-in account, or null (the form asks for name, email and password). */
+export type Starter = { name: string; email: string } | null;
+
+export function StartForm({ initialKind = "new", me }: { initialKind?: "new" | "existing"; me: Starter }) {
   // A plain submit handler (not a form action) so a validation error never clears what was typed.
   const [state, setState] = useState<StartState>({ status: "idle", message: "" });
   const [pending, startTransition] = useTransition();
@@ -37,8 +40,8 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
       const r = await startClub(state, data);
       setState(r);
       if (r.status === "ok") {
-        rememberKey(r.slug, r.key);
-        router.push(`/c/${r.slug}/organize?k=${encodeURIComponent(r.key)}&setup=1`);
+        router.push(`/c/${r.slug}/organize?setup=1`);
+        router.refresh();
       }
     });
   }
@@ -139,7 +142,7 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
         </p>
       </fieldset>
 
-      <OrganizerEmail what="club" error={err?.field === "email" ? err.message : undefined} />
+      <YourAccount me={me} kind={kind} err={err} />
 
       <div aria-hidden="true" className="absolute -left-[9999px]">
         <label htmlFor="website">Leave this empty</label>
@@ -162,5 +165,61 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
     </form>
     <ClubBenefits kind={kind} />
     </>
+  );
+}
+
+/**
+ * The organizer's account. The club is tied to it, so they get back to their club tools by signing in anywhere, with
+ * no private link to keep (Jordan, 12 Dec).
+ */
+function YourAccount({ me, kind, err }: { me: Starter; kind: "new" | "existing"; err: { field?: string; message: string } | null }) {
+  const back = kind === "existing" ? "/start?existing=1" : "/start";
+  const e = (f: string) => (err?.field === f ? <p role="alert" className="mt-1 font-semibold">{err.message}</p> : null);
+  if (me)
+    return (
+      <fieldset className="space-y-2">
+        <legend className="serif text-heading">You&rsquo;ll run it</legend>
+        <p>
+          The club goes on your account, <span className="font-semibold">{me.email}</span>. Sign in on any phone or computer to
+          get back to it. You can add co-organizers later.
+        </p>
+      </fieldset>
+    );
+  return (
+    <fieldset className="space-y-4">
+      <legend className="serif text-heading">Your account</legend>
+      <p className="text-fg-muted">
+        Your club goes on this account. Sign in on any phone or computer to run it; forgot your password? We&rsquo;ll email you
+        a link. Already have an account?{" "}
+        <Link href={`/signin?next=${encodeURIComponent(back)}`} className="link">Sign in first</Link>.
+      </p>
+      <div className="grid gap-4 sm:grid-cols-2">
+        <div>
+          <label htmlFor="your_name" className="label">Your name</label>
+          <input id="your_name" name="your_name" autoComplete="name" maxLength={80} className="field" aria-invalid={err?.field === "your_name" || undefined} />
+          <p className="mt-1 text-sm text-fg-muted">Members see this. First name is fine.</p>
+          {e("your_name")}
+        </div>
+        <div>
+          <label htmlFor="email" className="label">Your email</label>
+          <input id="email" name="email" type="email" autoComplete="email" maxLength={254} className="field" aria-invalid={err?.field === "email" || undefined} />
+          <p className="mt-1 text-sm text-fg-muted">
+            Never shown on your page, never shared or sold. <Link href="/privacy" className="link">Privacy</Link>
+          </p>
+          {e("email")}
+        </div>
+        <div>
+          <label htmlFor="password" className="label">Password</label>
+          <input id="password" name="password" type="password" autoComplete="new-password" minLength={8} className="field" aria-invalid={err?.field === "password" || undefined} />
+          <p className="mt-1 text-sm text-fg-muted">At least 8 characters.</p>
+          {e("password")}
+        </div>
+      </div>
+      <label className="flex cursor-pointer items-start gap-3">
+        <input type="checkbox" name="adult" value="yes" className="check mt-1" />
+        <span>I&rsquo;m 18 or older.</span>
+      </label>
+      {e("adult")}
+    </fieldset>
   );
 }

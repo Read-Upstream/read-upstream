@@ -1,4 +1,7 @@
-/** Browser-only helpers: remember a club's organizer key on this device. */
+/**
+ * Browser-only helpers for organizer keys saved on this device. Clubs no longer hand out keys (organizers sign in,
+ * Jordan 12 Dec); an old club key is read once so it can be claimed, then forgotten. Read-a-thons still use theirs.
+ */
 const k = (slug: string) => `ru-organizer:${slug}`;
 
 export function rememberKey(slug: string, key: string) {
@@ -15,6 +18,8 @@ export function recallKey(slug: string): string | null {
   }
 }
 
-export function organizerUrl(origin: string, slug: string, key: string) {
-  return `${origin}/c/${slug}/organize?k=${encodeURIComponent(key)}`;
+export function forgetKey(slug: string) {
+  try {
+    localStorage.removeItem(k(slug));
+  } catch {}
 }

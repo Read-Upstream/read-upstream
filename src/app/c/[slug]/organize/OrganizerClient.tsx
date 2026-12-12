@@ -37,20 +37,20 @@ import {
 } from "@/lib/clubs";
 import { addDays, formatDate, isUndated, todayISO } from "@/lib/dates";
 import { meetingDateLabel, parseHistory, placeDates } from "@/lib/history";
-import { organizerUrl, rememberKey } from "@/lib/organizer-key";
+import { forgetKey } from "@/lib/organizer-key";
 import { SITE } from "@/lib/site";
 import { BookPicker, type PickedBook } from "@/components/BookPicker";
 import { AddressInput, type AddressValue } from "@/components/AddressInput";
 import { Cover } from "@/components/Cover";
 import { CopyShare } from "@/components/CopyShare";
-import { AudienceIcon, CalendarIcon, KeyIcon, ListIcon, RecordIcon, ShareIcon, ShelfIcon } from "@/components/ClubIcons";
+import { AudienceIcon, CalendarIcon, ListIcon, RecordIcon, ShareIcon, ShelfIcon } from "@/components/ClubIcons";
 import { GENRES, defaultMix } from "@/lib/genres";
 import { GenreIcon } from "@/components/GenreIcons";
 import { TAGS, mixLabel } from "@/lib/tag-list";
 import { TIME_ZONES, isTimeZone } from "@/lib/where";
 import { PageTitle } from "@/components/PageTitle";
 
-type Props = { slug: string; orgKey: string; initial: OrganizerView; startInSetup: boolean };
+type Props = { slug: string; initial: OrganizerView; startInSetup: boolean };
 type Auth = { slug: string; key: string };
 
 const noop = () => () => {};
@@ -103,17 +103,14 @@ function useAction(auth: Auth, setView: (v: OrganizerView) => void) {
   return { pending, error, saved, run, auth };
 }
 
-export function OrganizerClient({ slug, orgKey, initial, startInSetup }: Props) {
+export function OrganizerClient({ slug, initial, startInSetup }: Props) {
   const [view, setView] = useState(initial);
   const [mode, setMode] = useState<"setup" | "dashboard">(startInSetup ? "setup" : "dashboard");
-  const auth = useMemo(() => ({ slug, key: orgKey }), [slug, orgKey]);
+  // Organizers get in by signing in, so the actions carry no key (Jordan, 12 Dec).
+  const auth = useMemo(() => ({ slug, key: "" }), [slug]);
 
-  useEffect(() => {
-    if (!orgKey) return;
-    rememberKey(slug, orgKey);
-    // Keep the key out of the address bar once it's saved on this phone.
-    window.history.replaceState(null, "", `/c/${slug}/organize`);
-  }, [slug, orgKey]);
+  // An old organizer link this phone remembered isn't needed once the club is on the account.
+  useEffect(() => forgetKey(slug), [slug]);
 
   return mode === "setup" ? (
     <Setup auth={auth} view={view} setView={setView} onDone={() => setMode("dashboard")} />
@@ -495,7 +492,7 @@ function Setup({
           </>
         )}
 
-        {!existing && step === 4 && <ShareStep auth={auth} view={view} />}
+        {!existing && step === 4 && <ShareStep view={view} />}
       </div>
 
       {act.error && <p role="alert" className="mt-4 font-semibold">{act.error}</p>}
@@ -543,30 +540,13 @@ function Setup({
   );
 }
 
-function OrganizerLinkCard({ auth, view }: { auth: Auth; view: OrganizerView }) {
-  const origin = useOrigin();
-  const url = organizerUrl(origin, auth.slug, auth.key);
-  const mail = `mailto:${view.email ?? ""}?subject=${encodeURIComponent(`Organizer link for ${view.chapter.name}`)}&body=${encodeURIComponent(
-    `Keep this private. It opens the edit page for ${view.chapter.name} on Read Upstream:\n\n${url}\n`,
-  )}`;
+/** Step 5: no key to save. The club is on their account; co-organizers are one tap in Members (Jordan, 12 Dec). */
+function OnYourAccount({ view }: { view: OrganizerView }) {
   return (
-    <section className="card border-fg p-5" aria-labelledby="orgkey">
-      <div className="flex items-start gap-3">
-        <KeyIcon size={36} />
-        <div className="min-w-0 flex-1">
-          <h2 id="orgkey" className="text-subheading">Save your private organizer link</h2>
-          <p className="mt-1 text-sm">
-            It&rsquo;s the only way back into these tools from another phone or computer. This phone remembers it. Don&rsquo;t
-            share it with members; send them the club page instead.
-          </p>
-          <p className="mt-3 rounded-md border border-line bg-page px-3 py-2 font-mono text-xs break-all">{url}</p>
-          <div className="mt-3 flex flex-wrap gap-2">
-            <CopyShare url={url} copyLabel="Copy organizer link" shareLabel="Save it" title="Organizer link" />
-            <a href={mail} className="btn-secondary">Email it to myself</a>
-          </div>
-        </div>
-      </div>
-    </section>
+    <p className="text-sm text-fg-muted">
+      This club is on your account{view.me ? `, ${view.me.name}` : ""}. Sign in on any phone or computer to get back to these
+      tools. Want help running it? Once someone joins, choose &ldquo;Make organizer&rdquo; next to their name in Members.
+    </p>
   );
 }
 
@@ -577,7 +557,7 @@ function inviteText(view: OrganizerView, url: string) {
   return `Join our book club, ${c.name}.${when} Everything's here: ${url}`;
 }
 
-function ShareStep({ auth, view }: { auth: Auth; view: OrganizerView }) {
+function ShareStep({ view }: { view: OrganizerView }) {
   const origin = useOrigin();
   const url = `${origin}/c/${view.chapter.slug}`;
   return (
@@ -591,14 +571,7 @@ function ShareStep({ auth, view }: { auth: Auth; view: OrganizerView }) {
         <p className="mt-3 rounded-md bg-page px-3 py-2 text-sm">{inviteText(view, url)}</p>
         <CopyShare url={url} text={inviteText(view, url)} title={view.chapter.name} shareLabel="Invite people" className="mt-4" />
       </div>
-      {auth.key ? <OrganizerLinkCard auth={auth} view={view} /> : null}
-      {!view.me && (
-        <p className="text-sm">
-          Want to sign in from anywhere instead?{" "}
-          <Link href={`/signup?next=/c/${auth.slug}/organize`} className="link">Create an account</Link> and this
-          club is tied to it.
-        </p>
-      )}
+      <OnYourAccount view={view} />
     </>
   );
 }
@@ -625,7 +598,7 @@ function Dashboard({ auth, view, setView }: { auth: Auth; view: OrganizerView; s
         action={
           <span className="flex flex-wrap items-center gap-4">
             <Link href={`/c/${c.slug}`} className="link">View club page</Link>
-            <Link href={`/c/${c.slug}/dashboard${auth.key ? `?k=${encodeURIComponent(auth.key)}` : ""}`} className="btn-primary btn-sm">Done</Link>
+            <Link href={`/c/${c.slug}/dashboard`} className="btn-primary btn-sm">Done</Link>
           </span>
         }
       />
@@ -680,17 +653,11 @@ function Dashboard({ auth, view, setView }: { auth: Auth; view: OrganizerView; s
       <Details auth={auth} view={view} setView={setView} />
 
       <div className="mt-10 space-y-4">
-        {view.me ? (
+        {view.me && (
           <p className="text-sm text-fg-muted">
             Signed in as {view.me.name}. You can open these tools from any device by signing in.
           </p>
-        ) : (
-          <p className="text-sm">
-            <Link href={`/signup?next=/c/${auth.slug}/organize`} className="link">Create an account</Link> to open
-            these tools from any device without the private link.
-          </p>
         )}
-        {auth.key ? <OrganizerLinkCard auth={auth} view={view} /> : null}
       </div>
     </div>
   );
@@ -1534,14 +1501,7 @@ function BringMembersStep({ auth, view }: { auth: Auth; view: OrganizerView }) {
       <div className="card p-5">
         <InvitePanel slug={auth.slug} code={view.inviteCode} clubName={view.chapter.name} />
       </div>
-      {auth.key ? <OrganizerLinkCard auth={auth} view={view} /> : null}
-      {!view.me && (
-        <p className="text-sm">
-          Want to sign in from anywhere instead?{" "}
-          <Link href={`/signup?next=/c/${auth.slug}/organize`} className="link">Create an account</Link> and this
-          club is tied to it.
-        </p>
-      )}
+      <OnYourAccount view={view} />
     </>
   );
 }

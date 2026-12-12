@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import { shareMeta } from "@/lib/share";
 import { StartForm } from "./StartForm";
 import { PageTitle } from "@/components/PageTitle";
+import { currentPerson } from "@/lib/members";
+
+export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = shareMeta({
   path: "/start",
@@ -13,6 +16,8 @@ export const metadata: Metadata = shareMeta({
 export default async function Start({ searchParams }: PageProps<"/start">) {
   const { existing } = await searchParams;
   const bring = existing === "1";
+  const p = await currentPerson();
+  const me = p ? { name: p.name, email: p.email } : null;
   return (
     <div className="page py-10 sm:py-14">
       {bring ? (
@@ -35,7 +40,7 @@ export default async function Start({ searchParams }: PageProps<"/start">) {
       )}
 
       <div>
-        <StartForm key={bring ? "existing" : "new"} initialKind={bring ? "existing" : "new"} />
+        <StartForm key={bring ? "existing" : "new"} initialKind={bring ? "existing" : "new"} me={me} />
       </div>
 
     </div>

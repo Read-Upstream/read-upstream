@@ -54,6 +54,7 @@ const PER_PERSON_PAGES = new Set([
   "src/app/(account)/me/settings/page.tsx",
   "src/app/(account)/me/reviews/page.tsx",
   "src/app/signin/page.tsx",
+  "src/app/start/page.tsx", // signed out, it asks for the account the club goes on
   "src/app/signup/page.tsx",
   "src/app/reset/page.tsx",
   "src/app/books/choose/[id]/page.tsx", // which book you voted for
