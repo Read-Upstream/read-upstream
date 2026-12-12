@@ -20,6 +20,11 @@ import { PageTitle } from "@/components/PageTitle";
 import { StepCards } from "@/components/Steps";
 import { GenreTag } from "@/components/GenreIcons";
 import { GENRES } from "@/lib/genres";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { CopyShare } from "@/components/CopyShare";
+import { CalendarButtons } from "@/components/CalendarButtons";
+import { RsvpSummary } from "@/components/RsvpSummary";
+import { ReviewQuote } from "@/components/ReviewQuote";
 
 /** One real book for each cover frame (ids from src/data/books.json). */
 const COVER_SHAPES: [string, number, CoverShape][] = [
@@ -116,7 +121,7 @@ const STANDARDS: { rule: string; why: string; use: ReactNode; lint?: boolean }[]
   {
     rule: "One row for events",
     why: "A club meeting and a read-a-thon look the same wherever they are listed, so people learn the shape once.",
-    use: <><Code>{"<EventRow>"}</Code>: cover, date eyebrow, title, detail, your status, and one Manage button for whoever runs it.</>,
+    use: <><Code>{"<EventRow>"}</Code>: cover, date eyebrow, title, detail, your status, and one Manage button for whoever runs it. On a phone the card stacks: cover and title, then the RSVP summary across the card, then a full-width Edit or Manage button.</>,
   },
   {
     rule: "One look for each kind of box",
@@ -125,10 +130,62 @@ const STANDARDS: { rule: string; why: string; use: ReactNode; lint?: boolean }[]
     lint: true,
   },
   {
-    rule: "Pages open fast",
-    why: "Pages everyone sees the same way are served from the cache, so they open at once.",
-    use: <><Code>export const revalidate = 60</Code>. Only pages that show each person their own things render per request.</>,
+    rule: "Every page opens in under 3 seconds",
+    why: "A page that makes people wait feels broken, especially on a phone. Three seconds from tap to a usable page is the budget for every page, on a phone over mobile data.",
+    use: <>Pages everyone sees the same way are cached (<Code>export const revalidate = 60</Code>; only pages that show each person their own things render per request). A page fetches its data in at most two database rounds. Each section has a <Code>loading.tsx</Code> (<Code>{"<PageLoading>"}</Code>), so a click shows the new page&rsquo;s shape at once while the header stays put.</>,
     lint: true,
+  },
+  {
+    rule: "Labels are plain, not capitals",
+    why: "Fewer text styles make a page calmer. A label in small capitals shouts and is harder to read than the words beside it.",
+    use: <>A label over a value, a group or a block is <Code>font-semibold</Code> (<Code>text-sm font-semibold</Code> in a dense panel or dashboard tile), as in <Code>{"<Fact>"}</Code>. <Code>eyebrow</Code> is kept for one job: the short kicker over a card or a section heading (a date, a club&rsquo;s name, &ldquo;Our mission&rdquo;). No other <Code>uppercase</Code>.</>,
+    lint: true,
+  },
+  {
+    rule: "A middle dot between facts",
+    why: "Facts on one line read as a calm list, the same on every page: Dad Book Club · Provo · Monthly.",
+    use: <>Put <Code>{" · "}</Code> (a middle dot with a space each side) between facts on one line, in text and in eyebrows. Never a hyphen, dash or bar. An en dash stays for ranges (Fri, Jan 1 &ndash; Sun, Jan 3; pages 4&ndash;9).</>,
+    lint: true,
+  },
+  {
+    rule: "The page's action sits top right",
+    why: "Whoever runs a club or event always finds Edit in the same place, without scrolling past the page.",
+    use: <>Pass it as <Code>{"<PageTitle action>"}</Code>: Edit club, Edit read-a-thon, Manage. It is a secondary button (never the filled one), stays at the right of the title on tablets and computers however long the lead, and drops under the title on a phone.</>,
+  },
+  {
+    rule: "Breadcrumbs show where you are",
+    why: "People deep inside a club or meeting can see the way back up, instead of a lone Back link.",
+    use: <><Code>{"<PageTitle crumbs>"}</Code> with <Code>{"<Breadcrumbs>"}</Code> items, built from <Code>clubRoot</Code>, <Code>meetingCrumb</Code> and <Code>eventsRoot</Code>: My Account › Dad Book Club › No. 2 · How the West Won. Every crumb but the last is a link.</>,
+  },
+  {
+    rule: "Genres always carry their icon",
+    why: "Each genre has a picture people learn to spot, on shelves, club cards and book pages alike.",
+    use: <><Code>{"<GenreTag>"}</Code> wherever a genre is named, or <Code>{"<GenreIcon>"}</Code> beside a label that already names it. The icons and names come from <Code>src/lib/genres.ts</Code>.</>,
+  },
+  {
+    rule: "One phone menu",
+    why: "On a phone, every page is one tap from anywhere, in a menu that looks like the rest of the site rather than a cramped dropdown.",
+    use: <><Code>{"<MobileMenu>"}</Code> opens full screen with its own header and Close button. Links sit in card groups (Read Upstream, Books, My Account), each group&rsquo;s name over a <Code>card</Code> of rows; the page you&rsquo;re on is filled in, and the page behind stops scrolling. Light and dark live in Settings, not in the menu.</>,
+  },
+  {
+    rule: "One footer",
+    why: "Every page ends by saying what Read Upstream is: free and open source, no ads, who runs it and who supports it.",
+    use: <><Code>{"<Footer>"}</Code> (in <Code>Chrome.tsx</Code>) on a <Code>band</Code>: &ldquo;Read Upstream is free and open source&rdquo; with links to the code, developers and the club network, then the 21st Century Parenting Foundation, the founding supporter, no ads and Privacy. Supporters come from <Code>SITE</Code>, not typed into the page.</>,
+  },
+  {
+    rule: "Share with the link in the text",
+    why: "Many apps keep the message and drop the link, so an invite arrived with nothing to tap.",
+    use: <><Code>{"<CopyShare>"}</Code> for every Share and Copy link button: the phone&rsquo;s share sheet where there is one, else copy, and the link is always written into the shared text.</>,
+  },
+  {
+    rule: "Same question, same form piece",
+    why: "Starting a club and inviting families to a read-a-thon ask the same things the same way, so a second form feels familiar.",
+    use: <>From <Code>FormChoices.tsx</Code>: <Code>{"<OptionCards>"}</Code> for one choice among a few cards, <Code>{"<AudiencePicker>"}</Code> for &ldquo;Who is it for?&rdquo;, <Code>{"<OrganizerEmail>"}</Code> for the organizer&rsquo;s email. <Code>{"<BookPicker>"}</Code> to choose a book, <Code>{"<AddressInput>"}</Code> for a street address.</>,
+  },
+  {
+    rule: "Meeting parts are shared",
+    why: "A meeting looks the same on the club page, the meeting page and My Events, and adding it to a calendar works the same everywhere.",
+    use: <><Code>{"<MeetingWhen>"}</Code> for the date eyebrow (No. 2 · Sat, Dec 12, 8 PM), <Code>{"<MeetingRecord>"}</Code> for what a meeting decided, <Code>{"<RsvpSummary>"}</Code> for who&rsquo;s coming, <Code>{"<CalendarButtons>"}</Code> for Add to calendar (switched off until there is an exact day), <Code>{"<ReviewQuote>"}</Code> for a member&rsquo;s take.</>,
   },
 ];
 
@@ -383,7 +440,16 @@ export default function DesignSystem() {
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
             <div className="card p-5">
               <p className="eyebrow">Eyebrow</p>
-              <p className="help"><Code>eyebrow</Code>: a small label inside a card or above a section&rsquo;s heading. Never above a page title (<Code>{"<PageTitle>"}</Code>).</p>
+              <p className="help"><Code>eyebrow</Code>: the short kicker over a card or a section&rsquo;s heading (a date, a club&rsquo;s name). Never above a page title (<Code>{"<PageTitle>"}</Code>), and never as a label for a value or group: those are plain <Code>font-semibold</Code>.</p>
+            </div>
+            <div className="card p-5">
+              <p className="font-semibold">Label</p>
+              <p className="mt-1">Dad Book Club</p>
+              <p className="help"><Code>font-semibold</Code>: a label over a value or a group, as in <Code>{"<Fact>"}</Code>. No capitals.</p>
+            </div>
+            <div className="card p-5">
+              <p>Dad Book Club · Provo · Monthly</p>
+              <p className="help">The middle dot, <Code>{" · "}</Code>, between facts on one line. Never a hyphen, dash or bar.</p>
             </div>
             <div className="card p-5">
               <p>
@@ -650,6 +716,10 @@ export default function DesignSystem() {
 
             <div>
               <h3 className="text-heading">Ratings</h3>
+              <p className="help">
+                <Code>{"<Stars>"}</Code> draws a rating out of 5, in halves, with a <Code>label</Code> for screen readers. The words always say
+                &ldquo;rating&rdquo; (&ldquo;rated 4 out of 5&rdquo;), never &ldquo;stars&rdquo;.
+              </p>
               <div className="mt-4">
                 <BothThemes>
                   <Stars value={4} size={22} />
@@ -721,6 +791,82 @@ export default function DesignSystem() {
                   sub="Private group · Sundance"
                 />
               </div>
+            </div>
+
+            <div id="page-top" className="scroll-mt-6">
+              <h3 className="text-heading">Page title, breadcrumbs and the page&rsquo;s action</h3>
+              <p className="help">
+                The top of this page is a live <Code>{"<PageTitle>"}</Code>. Breadcrumbs sit 16px above the title; the page&rsquo;s one action (Edit
+                club, Manage) sits top right as a secondary button and drops under the title on a phone; the first row of controls sits 32px below.
+              </p>
+              <div className="mt-4">
+                <BothThemes>
+                  <Breadcrumbs items={[{ label: "My Account", href: "#page-top" }, { label: "Dad Book Club", href: "#page-top" }, { label: "No. 2 · How the West Won" }]} />
+                  <div className="mt-crumbs flex flex-wrap items-start justify-between gap-4">
+                    <p className="serif text-title">How the West Won</p>
+                    <span className="btn-secondary btn-sm">Edit club</span>
+                  </div>
+                </BothThemes>
+              </div>
+            </div>
+
+            <div>
+              <h3 className="text-heading">Meeting parts</h3>
+              <p className="help">
+                <Code>{"<RsvpSummary>"}</Code> shows organizers who&rsquo;s coming as one bar with a key (two to a row where it&rsquo;s narrow).{" "}
+                <Code>{"<CalendarButtons>"}</Code> stays switched off until the meeting has an exact day. <Code>{"<ReviewQuote>"}</Code> is a
+                member&rsquo;s take as visitors see it, with the rating and a first name.
+              </p>
+              <div className="mt-4">
+                <BothThemes>
+                  <RsvpSummary rsvp={{ yes: 5, maybe: 2, no: 1, none: 3, noneNames: ["Sam", "Luis", "Ben"] }} />
+                  <CalendarButtons slug="example" number={2} signedIn={false} dated={false} className="mt-5" />
+                  <div className="mt-5">
+                    <ReviewQuote r={{ text: "The best argument for reading aloud I have heard.", by: "Sam", club: "Dad Book Club", stars: 5 }} />
+                  </div>
+                </BothThemes>
+              </div>
+            </div>
+
+            <div>
+              <h3 className="text-heading">Share and copy</h3>
+              <p className="help">
+                <Code>{"<CopyShare>"}</Code> for every Share and Copy link button. It opens the phone&rsquo;s share sheet where there is one, and
+                always writes the link into the shared text. Pass <Code>secondary</Code> where the page&rsquo;s main action is something else.
+              </p>
+              <div className="mt-4">
+                <BothThemes>
+                  <CopyShare url={`${SITE.url}/design-system`} text="The Read Upstream design system" secondary />
+                </BothThemes>
+              </div>
+            </div>
+
+            <div>
+              <h3 className="text-heading">Header, phone menu, footer, feedback</h3>
+              <p className="help">The parts around every page, each drawn once:</p>
+              <ul className="mt-3 max-w-2xl list-fish space-y-1 text-sm text-fg-muted">
+                <li>
+                  <Code>{"<HeaderNav>"}</Code>: every header item has a dropdown; the section you&rsquo;re in is underlined (pages say which with{" "}
+                  <Code>{"<SubNav>"}</Code>, which draws nothing). The header&rsquo;s bottom rule is a section edge.
+                </li>
+                <li>
+                  <Code>{"<MobileMenu>"}</Code> on phones: full screen, its own header and Close button, links in card groups, the page you&rsquo;re on
+                  filled in, the page behind locked.
+                </li>
+                <li>
+                  <Code>{"<Footer>"}</Code> on a band: &ldquo;Read Upstream is free and open source&rdquo;, the foundation and founding supporter, no
+                  ads, Privacy.
+                </li>
+                <li>
+                  <Code>{"<Feedback>"}</Code> on every page: a tab on the left edge on wide screens, a small round button bottom left on phones. On
+                  a book page it becomes &ldquo;Suggest a change&rdquo; for that book.
+                </li>
+                <li>
+                  <Code>{"<PageLoading>"}</Code> in each section&rsquo;s <Code>loading.tsx</Code>: a thin salmon bar along the top and the page&rsquo;s
+                  shape in grey, shown the moment a link is tapped.
+                </li>
+                <li><Code>{"<ScrollToTop>"}</Code> and <Code>{"<ThemeToggle>"}</Code> (light and dark, in Settings on a phone).</li>
+              </ul>
             </div>
 
             <div>

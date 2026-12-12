@@ -19,7 +19,7 @@ export function ReadingSchedule({ days, tf, headingLevel = "p" }: { days: DayRes
           </Head>
           <table className="w-full text-left">
             <thead>
-              <tr className="text-xs font-semibold tracking-wide text-fg-muted uppercase">
+              <tr className="text-sm font-semibold text-fg-muted">
                 <th className="px-4 pt-2 pb-1">Done by</th>
                 <th className="pt-2 pb-1">Read</th>
               </tr>

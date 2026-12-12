@@ -18,7 +18,7 @@ export function PatrolFamilyLogo({ size = 20, className = "" }: { /** The wordma
         <path d="M11 29 L24 18 L37 29" />
         <path d="M11 38 L24 27 L37 38" />
       </svg>
-      <span aria-hidden="true" className={`${saira.className} font-bold uppercase leading-none tracking-[0.05em]`}>
+      <span aria-hidden="true" className={`${saira.className} font-bold uppercase leading-none tracking-[0.05em]`}>{/* token-exempt: Patrol Family's own wordmark is set in capitals */}
         Patrol Family
       </span>
     </span>

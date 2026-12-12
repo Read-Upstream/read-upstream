@@ -114,7 +114,7 @@ export default async function BookPage({ params }: PageProps<"/books/[slug]">) {
           <div>
             {hidden.map((s) => (
               <section key={s.id} className="mt-8" aria-label={s.title}>
-                <h2 className="eyebrow">{s.title}</h2>
+                <h2 className="text-subheading">{s.title}</h2>
                 <div className="mt-4"><ModuleRun slots={s.more} ctx={ctx} /></div>
               </section>
             ))}

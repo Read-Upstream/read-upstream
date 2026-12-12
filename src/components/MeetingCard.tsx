@@ -41,7 +41,7 @@ export function MeetingRecord({ m }: { m: Meeting }) {
       <ResultsLine m={m} />
       {n?.questions.length ? (
         <div>
-          <h4 className="eyebrow mb-1">Questions it raised</h4>
+          <h4 className="mb-1 font-semibold">Questions it raised</h4>
           <ol className="list-decimal space-y-1 pl-5">
             {n.questions.map((q, i) => <li key={i}>{q}</li>)}
           </ol>
@@ -49,13 +49,13 @@ export function MeetingRecord({ m }: { m: Meeting }) {
       ) : null}
       {n?.who_should_read ? (
         <div>
-          <h4 className="eyebrow mb-1">Who should read it</h4>
+          <h4 className="mb-1 font-semibold">Who should read it</h4>
           <p>{n.who_should_read}</p>
         </div>
       ) : null}
       {n?.books_mentioned.length ? (
         <div>
-          <h4 className="eyebrow mb-1">Books mentioned</h4>
+          <h4 className="mb-1 font-semibold">Books mentioned</h4>
           <ul className="space-y-0.5">
             {n.books_mentioned.map((b, i) => <li key={i} className="serif italic">{b}</li>)}
           </ul>
