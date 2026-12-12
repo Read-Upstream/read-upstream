@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { shareMeta } from "@/lib/share";
 import { chapterPrivate, chapterForPage } from "@/lib/db";
-import { currentPerson, memberCount, membersOf, openProposals, roleIn } from "@/lib/members";
+import { currentPerson, memberCount, membersOf, openProposals, pastProposals, roleIn } from "@/lib/members";
 import { attendanceOf, lineup, roundsOf, isOpen } from "@/lib/picks";
 import { isKidsClub, publicWhere, AUDIENCE_LABEL } from "@/lib/clubs";
 import { MemberArea } from "./MemberArea";
@@ -48,7 +48,7 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
   const isMember = Boolean(me && role);
   const [member, nextAddress, nextRsvp, takes] = await Promise.all([
     me && role
-      ? Promise.all([chapterPrivate(slug), openProposals(c.id), membersOf(c.id), roundsOf(c.id), attendanceOf(c.meetings.map((m) => m.id))]).then(([priv, proposals, members, rounds, participation]) => {
+      ? Promise.all([chapterPrivate(slug), openProposals(c.id), membersOf(c.id), roundsOf(c.id), attendanceOf(c.meetings.map((m) => m.id)), pastProposals(c.id)]).then(([priv, proposals, members, rounds, participation, past]) => {
           const round = rounds[0];
           // Book picks by turns: a line about the pick under way, linking to /c/[slug]/pick.
           const turns = priv?.bookPicking === "turns";
@@ -66,7 +66,9 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
                   ? { state: "closing" as const }
                   : { state: "voting" as const, voted: open.votes.some((v) => v.person_id === me.id), count: open.votes.length, meeting: open.closes_at_meeting };
           const canInvite = role === "organizer" || priv?.whoCanInvite === "members";
-          const picks = priv?.mix && priv.listed ? switchUpPicks(c, priv.mix, [], undefined, 20) : [];
+          // Switch-up picks: members' past proposals that fit first, then the site's book lists. Books already on the
+          // open list above are left out, so the two rows don't repeat each other.
+          const picks = priv?.mix && priv.listed ? switchUpPicks(c, priv.mix, proposals.map((p) => p.title), undefined, 20, past) : [];
           return {
             proposals,
             count: members.length,

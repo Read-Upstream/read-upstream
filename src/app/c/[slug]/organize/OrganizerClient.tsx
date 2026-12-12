@@ -1405,6 +1405,7 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
             ))}
           </select>
         </div>
+        <p className="mt-1 text-sm text-fg-muted">A member at the limit withdraws one of theirs before proposing another.</p>
         <p className="mt-1 text-sm text-fg-muted">
           {view.bookPicking === "turns"
             ? "Members' ideas for the proposer to choose from. The book pick's winner becomes the next book."

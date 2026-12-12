@@ -15,6 +15,10 @@ import type { ChapterWithMeetings } from "./types";
  * given its target mix. Six for organizer tools; up to 20 for the club page's book row.
  * The same picks until the club next meets; new ones after each meeting (Jordan, 10 Dec: not
  * every Monday, since the club only changes what it has read when it meets).
+ *
+ * Members' own ideas come first (Jordan, 12 Dec): books the club's members proposed in the past fill each kind's
+ * slots before anything from the site's book lists, as long as they meet the same test (a kind the club is short of,
+ * right for the club's age group, not read yet). Only proposals that match a book in the catalog can be placed.
  */
 
 type Book = { id: number; t: string; a: string; y: number | null; c?: number; l?: string[]; k?: boolean };
@@ -27,7 +31,11 @@ export type Pick = {
   reason: string;
   cover: string | null;
   href: string | null;
+  /** Who in the club proposed it before, when it came from members' past proposals. */
+  proposedBy?: string[];
 };
+/** A book a member proposed before (lib/members `pastProposals`). */
+export type ProposedBefore = { title: string; by: string | null };
 /** How many of the club's recent books fall under each mix key (a category tag or a whole genre). */
 export type MixReport = { window: number; counts: Record<string, number>; unknown: number };
 
@@ -101,7 +109,14 @@ export function mixReport(c: ChapterWithMeetings, today = todayISO()): MixReport
   return { window: past.length - unknown, counts, unknown, eras };
 }
 
-export function switchUpPicks(c: ChapterWithMeetings, mix: Mix, exclude: string[] = [], round = picksRound(c), count = COUNT): Pick[] {
+export function switchUpPicks(
+  c: ChapterWithMeetings,
+  mix: Mix,
+  exclude: string[] = [],
+  round = picksRound(c),
+  count = COUNT,
+  proposed: ProposedBefore[] = [],
+): Pick[] {
   const targets = Object.entries(mix.targets);
   if (!targets.length) return [];
   const rep = mixReport(c);
@@ -132,9 +147,44 @@ export function switchUpPicks(c: ChapterWithMeetings, mix: Mix, exclude: string[
     if (!full) return !kidsClub;
     return kidsClub ? readWithKids(full) : !isKidsBook(full);
   };
+  // Members' past proposals, one entry per catalog book, with everyone who proposed it.
+  const fromMembers = new Map<number, { b: Book; by: string[]; n: number }>();
+  for (const [i, p] of proposed.entries()) {
+    const b = BY_TITLE.get(norm(p.title));
+    if (!b) continue;
+    const e = fromMembers.get(b.id) ?? { b, by: [], n: i };
+    if (p.by && !e.by.includes(p.by)) e.by.push(p.by);
+    fromMembers.set(b.id, e);
+  }
   const picks: Pick[] = [];
+  const pick = (b: Book, g: string, by?: string[]) => {
+    seen.add(norm(b.t));
+    const full = bookById(b.id);
+    const t = mix.targets[g] ?? 0;
+    const have = rep.counts[g] ?? 0;
+    const label = mixLabel(g);
+    const why = n ? `${label}: ${have} of your last ${n}, target ${t}%` : `${label}: target ${t}%`;
+    picks.push({
+      cover: full ? coverFor(full) : null,
+      href: full ? bookHref(full) : null,
+      id: b.id,
+      title: b.t,
+      author: b.a,
+      year: b.y,
+      genre: label,
+      reason: by ? `Proposed before${by.length ? ` by ${by.join(", ")}` : ""} · ${why}` : why,
+      ...(by ? { proposedBy: by } : {}),
+    });
+  };
   for (const [g, k] of slots) {
     if (!k) continue;
+    // Members' ideas first: the most often proposed, then the most recent.
+    const mine = [...fromMembers.values()]
+      .filter((e) => keysForBook(e.b).has(g) && !seen.has(norm(e.b.t)) && fitsAudience(e.b))
+      .sort((a, b) => b.by.length - a.by.length || a.n - b.n)
+      .slice(0, k);
+    for (const e of mine) pick(e.b, g, e.by);
+    if (mine.length >= k) continue;
     const pool = BOOKS.filter((b) => keysForBook(b).has(g) && !seen.has(norm(b.t)) && fitsAudience(b))
       // The most widely recommended first: how many book lists a book is on.
       .sort((a, b) => (b.l?.length ?? 0) - (a.l?.length ?? 0))
@@ -143,30 +193,19 @@ export function switchUpPicks(c: ChapterWithMeetings, mix: Mix, exclude: string[
       .sort((a, b) => a.r - b.r)
       // Within a kind, lean toward the era the club reads least.
       .sort((a, b) => eraOrder.indexOf(era(a.b.y)) - eraOrder.indexOf(era(b.b.y)))
-      .slice(0, k);
-    const t = mix.targets[g] ?? 0;
-    const have = rep.counts[g] ?? 0;
-    const label = mixLabel(g);
-    for (const { b } of pool) {
-      seen.add(norm(b.t));
-      const full = bookById(b.id);
-      picks.push({
-        cover: full ? coverFor(full) : null,
-        href: full ? bookHref(full) : null,
-        id: b.id,
-        title: b.t,
-        author: b.a,
-        year: b.y,
-        genre: label,
-        reason: n ? `${label}: ${have} of your last ${n}, target ${t}%` : `${label}: target ${t}%`,
-      });
-    }
+      .slice(0, k - mine.length);
+    for (const { b } of pool) pick(b, g);
   }
-  // Deal the kinds out in turn, so a long row doesn't show five of one kind together.
-  const byType = new Map<string, Pick[]>();
-  for (const p of picks) byType.set(p.genre, [...(byType.get(p.genre) ?? []), p]);
-  const dealt: Pick[] = [];
-  for (let i = 0; dealt.length < picks.length; i++) for (const list of byType.values()) if (list[i]) dealt.push(list[i]);
+  // Members' ideas lead the row; within each group, deal the kinds out in turn so a long row doesn't show five of
+  // one kind together.
+  const deal = (list: Pick[]) => {
+    const byType = new Map<string, Pick[]>();
+    for (const p of list) byType.set(p.genre, [...(byType.get(p.genre) ?? []), p]);
+    const out: Pick[] = [];
+    for (let i = 0; out.length < list.length; i++) for (const l of byType.values()) if (l[i]) out.push(l[i]);
+    return out;
+  };
+  const dealt = [...deal(picks.filter((p) => p.proposedBy)), ...deal(picks.filter((p) => !p.proposedBy))];
   // Last line of defence: whatever changes above, a grown-ups' club is never shown a young children's book.
   if (!kidsClub) return dealt.filter((p) => !youngKids(BOOKS.find((b) => b.id === p.id)!));
   return dealt;

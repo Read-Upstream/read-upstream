@@ -361,15 +361,49 @@ async function openProposalsOnly(chapterId: string): Promise<Omit<Proposal, "vot
     }));
 }
 
-export async function addProposal(p: Omit<ProposalRow, "id" | "status" | "created_at">) {
+/** Adds a proposal and returns its id. */
+export async function addProposal(p: Omit<ProposalRow, "id" | "status" | "created_at">): Promise<string> {
+  const db = serviceClient();
+  if (db) return (must(await db.from("proposals").insert(p).select("id").single()) as { id: string }).id;
+  const id = randomUUID();
+  await mutate((l) => {
+    (l.proposals ??= []).push({ ...p, id, status: "open", created_at: new Date().toISOString() });
+  });
+  return id;
+}
+
+/** A book a member proposed in the past: withdrawn, removed or picked, newest first. */
+export type PastProposal = { title: string; author: string | null; by: string | null; by_id: string | null; created_at: string };
+
+/**
+ * Everything the club's members have proposed before and is no longer on the open list. The club page's switch-up
+ * picks draw from these first (Jordan, 12 Dec), before the site's book lists.
+ */
+export async function pastProposals(chapterId: string): Promise<PastProposal[]> {
   const db = serviceClient();
   if (db) {
-    must(await db.from("proposals").insert(p));
-    return;
+    const data = must(
+      await db
+        .from("proposals")
+        .select("title, author, person_id, created_at, people!proposals_person_id_fkey(name, last_initial)")
+        .eq("chapter_id", chapterId)
+        .neq("status", "open")
+        .order("created_at", { ascending: false })
+        .limit(500),
+    ) as unknown as { title: string; author: string | null; person_id: string | null; created_at: string; people: { name: string; last_initial: boolean | null } | null }[];
+    return data.map((r) => ({
+      title: r.title,
+      author: r.author,
+      by: r.people ? shownName(r.people.name, r.people.last_initial) : null,
+      by_id: r.person_id,
+      created_at: r.created_at,
+    }));
   }
-  await mutate((l) => {
-    (l.proposals ??= []).push({ ...p, id: randomUUID(), status: "open", created_at: new Date().toISOString() });
-  });
+  const l = await loadLocal();
+  return (l.proposals ?? [])
+    .filter((p) => p.chapter_id === chapterId && p.status !== "open")
+    .sort((a, b) => b.created_at.localeCompare(a.created_at))
+    .map((p) => ({ title: p.title, author: p.author, by: nameOf(l, p.person_id), by_id: p.person_id, created_at: p.created_at }));
 }
 
 export async function getProposal(id: string) {
