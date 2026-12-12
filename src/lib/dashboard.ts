@@ -325,7 +325,6 @@ export async function dashboardFor(v: OrganizerView): Promise<Dashboard> {
   let starter: Starter | null = null;
   if (past.length < NEW_CLUB_MEETINGS) {
     const next = ups[0] ?? null;
-    const dated = sorted.filter((m) => !isUndated(m.date));
     const firstPast = past[0];
     const others = members.filter((p) => p.role !== "organizer").length;
     const steps: Step[] = [
@@ -346,7 +345,6 @@ export async function dashboardFor(v: OrganizerView): Promise<Dashboard> {
         actionable: Boolean(firstPast),
         hint: firstPast ? "Open the meeting and tick who was there." : "After your first meeting, tick who was there.",
       },
-      { label: "Plan two meetings ahead", done: dated.length >= 2, href: "meetings", hint: "Clubs that know the next date before they leave keep meeting." },
     ];
 
     const signs: Sign[] = [];
