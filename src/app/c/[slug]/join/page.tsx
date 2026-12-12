@@ -1,7 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
-import { getChapter, rawChapter } from "@/lib/db";
+import { chapterForPage, getChapter, rawChapter } from "@/lib/db";
+import { shareMeta } from "@/lib/share";
 import { currentPerson, roleIn } from "@/lib/members";
 import { AUDIENCE_LABEL, isKidsClub, nextDatedMeeting, publicClub, publicWhere, takesNewMembers } from "@/lib/clubs";
 import { todayISO } from "@/lib/dates";
@@ -13,7 +14,23 @@ import { clubRoot } from "@/components/Breadcrumbs";
 import { PageTitle } from "@/components/PageTitle";
 
 export const dynamic = "force-dynamic";
-export const metadata: Metadata = { title: "Join a book club", robots: { index: false }, referrer: "no-referrer" };
+/**
+ * An invite link is shared as the bare link (Jordan, 12 Dec), so its preview says what it is: "Join <club>", with the
+ * club's own picture (./opengraph-image.tsx). Public facts only, as on the club page: no venue, time or invite code.
+ */
+export async function generateMetadata({ params }: PageProps<"/c/[slug]/join">): Promise<Metadata> {
+  const { slug } = await params;
+  const c = await chapterForPage(slug).catch(() => null);
+  const base = { robots: { index: false }, referrer: "no-referrer" } as const;
+  if (!c) return { title: "Join a book club", ...base };
+  const where = publicWhere(c);
+  return shareMeta({
+    path: `/c/${c.slug}/join`,
+    title: `Join ${c.name}`,
+    description: `You're invited to ${c.name}, a book club for ${AUDIENCE_LABEL[c.audience].toLowerCase()}${where ? `. ${where}` : ""}. Free on Read Upstream.`,
+    ...base,
+  });
+}
 
 export default async function Join({ params, searchParams }: PageProps<"/c/[slug]/join">) {
   const { slug } = await params;

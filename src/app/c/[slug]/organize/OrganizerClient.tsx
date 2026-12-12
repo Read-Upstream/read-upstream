@@ -552,13 +552,6 @@ function OnYourAccount({ view }: { view: OrganizerView }) {
   );
 }
 
-function inviteText(view: OrganizerView, url: string) {
-  const c = view.chapter;
-  const next = c.meetings.find((m) => m.date >= todayISO());
-  const when = next ? ` Next up: ${next.book_title ? `${next.book_title}, ` : ""}${isUndated(next.date) ? "date to be decided" : `${formatDate(next.date)}${c.meeting_time ? ` at ${c.meeting_time}` : ""}`}.` : "";
-  return `Join our book club, ${c.name}.${when} Everything's here: ${url}`;
-}
-
 function ShareStep({ view }: { view: OrganizerView }) {
   const origin = useOrigin();
   const url = `${origin}/c/${view.chapter.slug}`;
@@ -570,8 +563,7 @@ function ShareStep({ view }: { view: OrganizerView }) {
       <div className="card p-5">
         <p className="label">Your club page</p>
         <p className="serif text-subheading break-all">{url.replace(/^https?:\/\//, "")}</p>
-        <p className="mt-3 rounded-md bg-page px-3 py-2 text-sm">{inviteText(view, url)}</p>
-        <CopyShare url={url} text={inviteText(view, url)} title={view.chapter.name} shareLabel="Invite people" className="mt-4" />
+        <CopyShare url={url} shareLabel="Invite people" copyLabel="Copy club page link" className="mt-4" />
       </div>
       <OnYourAccount view={view} />
     </>
@@ -611,8 +603,8 @@ function Dashboard({ auth, view, setView }: { auth: Auth; view: OrganizerView; s
             <ShareIcon size={28} />
             <h2 id="invite" className="text-subheading">Share the club page</h2>
           </div>
-          <p className="mt-2 text-sm">{inviteText(view, url)}</p>
-          <CopyShare url={url} text={inviteText(view, url)} title={c.name} shareLabel="Share" className="mt-4" />
+          <p className="mt-2 break-all text-sm">{url.replace(/^https?:\/\//, "")}</p>
+          <CopyShare url={url} shareLabel="Share" copyLabel="Copy club page link" className="mt-4" />
           <p className="mt-3 text-xs text-fg-muted">Anyone can see this page. To let people join and propose books, send the invite link under Members and invites.</p>
         </section>
         {recordable && <RecordCard auth={auth} m={recordable} tonight={Boolean(tonight)} />}
@@ -1508,29 +1500,18 @@ function HistoryStep({
   );
 }
 
-function groupText(view: OrganizerView, inviteUrl: string) {
-  const c = view.chapter;
-  const past = c.meetings.filter((m) => m.date < todayISO()).length;
-  return (
-    `Our book club has a home now: ${c.name} on Read Upstream. ` +
-    (past ? `All ${past} books we've read are on one page. ` : "") +
-    `It's free, with no ads. Join here so you can see what's next, add meetings to your calendar, propose books and rate each one: ${inviteUrl}`
-  );
-}
-
 function BringMembersStep({ auth, view }: { auth: Auth; view: OrganizerView }) {
   const origin = useOrigin();
   const inviteUrl = `${origin}/c/${view.chapter.slug}/join?i=${encodeURIComponent(view.inviteCode)}`;
-  const text = groupText(view, inviteUrl);
   return (
     <>
       <p className="text-base">
-        Your club&rsquo;s page is live. Paste this into your group text or email, or show the QR code at your next meeting.
+        Your club&rsquo;s page is live. Send this link to your group text or email, or show the QR code at your next meeting.
       </p>
       <div className="card p-5">
-        <p className="label">Ready to paste</p>
-        <p className="mt-1 rounded-md bg-page px-3 py-2 text-sm">{text}</p>
-        <CopyShare url={inviteUrl} text={text} title={view.chapter.name} shareLabel="Send to members" copyLabel="Copy message" copyText={text} className="mt-4" />
+        <p className="label">Your members&rsquo; invite link</p>
+        <p className="serif mt-1 break-all text-subheading">{inviteUrl.replace(/^https?:\/\//, "")}</p>
+        <CopyShare url={inviteUrl} shareLabel="Send to members" copyLabel="Copy invite link" className="mt-4" />
       </div>
       <div className="card p-5">
         <InvitePanel slug={auth.slug} code={view.inviteCode} clubName={view.chapter.name} />
