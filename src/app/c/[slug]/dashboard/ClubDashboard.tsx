@@ -427,7 +427,7 @@ function Members({ d, idp }: { d: Dashboard; idp: string }) {
   );
 }
 
-const PICKING = { organizer: "Organizer picks", vote: "Members vote", group: "Decided together at the meeting" } as const;
+const PICKING = { organizer: "Organizer picks", vote: "Members vote", group: "Decided together at the meeting", turns: "Members take turns proposing three; votes count by attendance" } as const;
 
 function Picking({ d, organize, idp, preview }: { d: Dashboard; organize: string; idp: string; preview: boolean }) {
   const p = d.picking;

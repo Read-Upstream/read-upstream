@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { shareMeta } from "@/lib/share";
 import { chapterPrivate, chapterForPage } from "@/lib/db";
 import { currentPerson, membersOf, openProposals, roleIn } from "@/lib/members";
+import { roundsOf, isOpen } from "@/lib/picks";
 import { isKidsClub, publicWhere, AUDIENCE_LABEL } from "@/lib/clubs";
 import { MemberArea } from "./MemberArea";
 import { ClubPageView } from "./ClubPageView";
@@ -43,7 +44,19 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
   const isMember = Boolean(me && role);
   const [member, nextAddress, nextRsvp, takes] = await Promise.all([
     me && role
-      ? Promise.all([chapterPrivate(slug), openProposals(c.id), membersOf(c.id)]).then(([priv, proposals, members]) => {
+      ? Promise.all([chapterPrivate(slug), openProposals(c.id), membersOf(c.id), roundsOf(c.id, 1)]).then(([priv, proposals, members, [round]]) => {
+          // Book picks by turns: a line about the pick under way, linking to /c/[slug]/pick.
+          const turns = priv?.bookPicking === "turns";
+          const open = turns && round && isOpen(round) ? round : null;
+          const pick = !turns
+            ? null
+            : !open
+              ? { state: "none" as const }
+              : open.status === "proposing"
+                ? { state: "proposing" as const, proposer: members.find((m) => m.id === open.proposer_id)?.name ?? null, mine: open.proposer_id === me.id }
+                : open.status === "tied" || (open.voting_ends != null && open.voting_ends <= new Date().toISOString())
+                  ? { state: "closing" as const }
+                  : { state: "voting" as const, voted: open.votes.some((v) => v.person_id === me.id), count: open.votes.length, meeting: open.closes_at_meeting };
           const canInvite = role === "organizer" || priv?.whoCanInvite === "members";
           const picks = priv?.mix && priv.listed ? switchUpPicks(c, priv.mix, [], undefined, 20) : [];
           return {
@@ -52,6 +65,7 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
             // The Copy invite link button at the top, unless the organizer switched off encouraging invites.
             inviteCode: canInvite && priv?.invitePrompt !== false ? priv?.inviteCode ?? null : null,
             voting: priv?.bookPicking === "vote",
+            pick,
             together: priv?.bookPicking === "group",
             picks,
             cap: priv?.proposalCap ?? null,
@@ -96,6 +110,7 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
             together={member.together}
             picks={member.picks}
             cap={member.cap}
+            pick={member.pick}
           />
         )
       }

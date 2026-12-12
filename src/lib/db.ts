@@ -29,7 +29,12 @@ type ChapterRow = Row<Chapter> & {
   who_can_invite?: "organizers" | "members" | null;
   /** Show members the "Invite someone" card on the club page (0038). */
   invite_prompt?: boolean | null;
-  book_picking?: "organizer" | "vote" | "group" | null;
+  book_picking?: BookPicking | null;
+  /** Book picks by turns (0045): how length is measured, the limit (null = none), days voting stays open. */
+  pick_measure?: "pages" | "hours" | null;
+  pick_limit?: number | null;
+  pick_days?: number | null;
+  pick_length_rule?: "one-long" | "hard" | null;
   mix?: import("./genres").Mix | null;
   proposal_cap?: number | null;
   auto_emails?: { announce?: boolean; recap?: boolean; welcome?: boolean } | null;
@@ -53,10 +58,19 @@ type ChapterRow = Row<Chapter> & {
 export type ChapterPatch = Partial<
   Pick<
     ChapterRow,
-    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "invite_prompt" | "founded" | "listed" | "book_picking" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "virtual" | "video_url" | "time_zone" | "open_signup" | "open_join" | "banner_on" | "time_format" | "address" | "lat" | "lng" | "shared_status"
+    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "invite_prompt" | "founded" | "listed" | "book_picking" | "pick_measure" | "pick_limit" | "pick_days" | "pick_length_rule" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "virtual" | "video_url" | "time_zone" | "open_signup" | "open_join" | "banner_on" | "time_format" | "address" | "lat" | "lng" | "shared_status"
   >
 >;
 export type SharedStatus = "auto" | "approved";
+/** How a club picks its next book. "turns": one member proposes three, everyone votes, weighted by attendance (0045). */
+export type BookPicking = "organizer" | "vote" | "group" | "turns";
+export type PickRules = { measure: "pages" | "hours"; limit: number | null; rule: "one-long" | "hard"; days: number };
+export const pickRulesOf = (c: Pick<ChapterRow, "pick_measure" | "pick_limit" | "pick_days" | "pick_length_rule">): PickRules => ({
+  measure: c.pick_measure === "hours" ? "hours" : "pages",
+  limit: c.pick_limit == null ? null : Number(c.pick_limit),
+  rule: c.pick_length_rule === "hard" ? "hard" : "one-long",
+  days: c.pick_days ?? 7,
+});
 type MeetingExtras = "date_precision" | "club_rating" | "imported";
 // The newer columns are optional so older local files (and the seed) still load.
 type MeetingRow = Omit<Meeting, "notes" | "results" | MeetingExtras> & Partial<Pick<Meeting, MeetingExtras>>;
@@ -253,6 +267,10 @@ type LocalDB = {
   meeting_guests?: { id: string; meeting_id: string; name: string; email: string | null; created_at: string }[];
   member_reviews?: { meeting_id: string; person_id: string; finished: boolean; stars: number | null; review: string | null; shown?: "members" | "name" | "anonymous"; updated_at: string }[];
   meeting_questions?: { id: string; meeting_id: string; person_id: string | null; body: string; hidden: boolean; created_at: string }[];
+  // Book picks by turns (see picks.ts).
+  pick_rounds?: import("./picks").RoundRow[];
+  pick_options?: import("./picks").OptionRow[];
+  pick_votes?: import("./picks").VoteRow[];
   // Connected apps (see connections.ts).
   connections?: import("./connections").Connection[];
   connection_events?: import("./connections").SentEvent[];
@@ -771,7 +789,8 @@ export type OrganizerView = {
   /** Gets the announcement bar under the header (0022), and whether it's on (0044). */
   featured: boolean;
   bannerOn: boolean;
-  bookPicking: "organizer" | "vote" | "group";
+  bookPicking: BookPicking;
+  pickRules: PickRules;
   mix: import("./genres").Mix | null;
   /** Max open proposals per member; null = no limit. */
   proposalCap: number | null;
@@ -793,7 +812,8 @@ export async function chapterPrivate(slug: string) {
     inviteCode: c.invite_code ?? "",
     whoCanInvite: (c.who_can_invite ?? "organizers") as "organizers" | "members",
     invitePrompt: c.invite_prompt !== false,
-    bookPicking: (c.book_picking ?? "organizer") as "organizer" | "vote" | "group",
+    bookPicking: (c.book_picking ?? "organizer") as BookPicking,
+    pickRules: pickRulesOf(c),
     mix: c.mix ?? null,
     proposalCap: c.proposal_cap === undefined ? 5 : c.proposal_cap,
     listed: c.listed !== false,
@@ -839,6 +859,7 @@ function viewOf(c: ChapterRow, chapter: ChapterWithMeetings): OrganizerView {
     featured: Boolean(c.featured),
     bannerOn: c.banner_on !== false,
     bookPicking: c.book_picking ?? "organizer",
+    pickRules: pickRulesOf(c),
     mix: c.mix ?? null,
     proposalCap: c.proposal_cap === undefined ? 5 : c.proposal_cap,
     videoUrl: c.video_url ?? null,

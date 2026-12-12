@@ -1,0 +1,137 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import type { Metadata } from "next";
+import { clubRoot } from "@/components/Breadcrumbs";
+import { PageTitle } from "@/components/PageTitle";
+import { getChapter, pickRulesOf, rawChapter } from "@/lib/db";
+import { currentPerson, membersOf, openProposals, roleIn } from "@/lib/members";
+import { isKidsClub } from "@/lib/clubs";
+import { attendanceOf, pickState, roundsOf, type Round } from "@/lib/picks";
+import { tally } from "@/lib/pick-math";
+import { PickClient, type Ballot, type PickView, type ResultView } from "./PickClient";
+
+export const dynamic = "force-dynamic";
+export const metadata: Metadata = { title: "Book pick", robots: { index: false } };
+
+/** Every member's vote, with what it counted. Votes are open to members (Jordan, 12 Dec). */
+function ballotsOf(r: Round, names: Map<string, string>): Ballot[] {
+  const title = (id: string) => r.options.find((o) => o.id === id)?.title ?? "";
+  return r.votes
+    .map((v) => ({ name: names.get(v.person_id) ?? "A former member", id: v.person_id, weight: v.weight, first: title(v.first_id), last: title(v.last_id) }))
+    .sort((a, b) => b.weight - a.weight || a.name.localeCompare(b.name));
+}
+
+/** Totals, the winner and every vote of a finished pick. */
+function resultOf(r: Round, names: Map<string, string>): ResultView {
+  const { totals } = tally(
+    r.options.map((o) => o.id),
+    r.votes,
+  );
+  return {
+    id: r.id,
+    date: (r.closed_at ?? r.created_at).slice(0, 10),
+    proposer: r.proposer_id ? names.get(r.proposer_id) ?? "A former member" : "A former member",
+    winnerId: r.winner_id,
+    meetingNumber: r.meeting_number,
+    voters: r.votes.length,
+    ballots: ballotsOf(r, names),
+    books: totals.map((t) => {
+      const o = r.options.find((x) => x.id === t.id)!;
+      return {
+        id: o.id,
+        title: o.title,
+        author: o.author,
+        cover: o.cover_url,
+        score: t.score,
+        firsts: t.firsts,
+        lasts: t.lasts,
+      };
+    }),
+  };
+}
+
+export default async function PickPage({ params }: PageProps<"/c/[slug]/pick">) {
+  const { slug } = await params;
+  const [c, me] = await Promise.all([getChapter(slug), currentPerson()]);
+  if (!c) notFound();
+  const crumbs = [clubRoot(Boolean(me), c.slug), { label: c.name, href: `/c/${c.slug}` }, { label: "Book pick" }];
+  // One round to the database for everything below (a round whose time is up is settled on the way).
+  const [role, raw, members, rounds, attendance, proposals] = me
+    ? await Promise.all([roleIn(c.id, me.id), rawChapter(slug), membersOf(c.id), roundsOf(c.id), attendanceOf(c.meetings.map((m) => m.id)), openProposals(c.id)])
+    : [null, null, [], [], [], []];
+  if (!me || !role) {
+    return (
+      <div className="page py-10">
+        <PageTitle crumbs={crumbs} title="Book pick">
+          <p className="mt-3">
+            The club&rsquo;s book picks are for members.{" "}
+            {me ? (
+              "Ask the organizer for an invite link."
+            ) : (
+              <Link href={`/signin?next=/c/${c.slug}/pick`} className="link">Sign in</Link>
+            )}
+          </p>
+        </PageTitle>
+      </div>
+    );
+  }
+
+  const rules = pickRulesOf(raw ?? {});
+  const state = await pickState(c, members, rounds, attendance);
+  const names = new Map(members.map((m) => [m.id, m.name]));
+  const cur = state.current;
+  const myVote = cur?.votes.find((v) => v.person_id === me.id) ?? null;
+  const proposerOdds = cur?.odds?.find((o) => o.person_id === cur.proposer_id)?.chance ?? null;
+  const tied = cur?.status === "tied" ? tally(cur.options.map((o) => o.id), cur.votes).top : [];
+
+  const view: PickView = {
+    slug: c.slug,
+    forKids: isKidsClub(c.audience),
+    on: raw?.book_picking === "turns",
+    meId: me.id,
+    isOrganizer: role === "organizer",
+    rules,
+    members: members.map((m) => ({ id: m.id, name: m.name })),
+    current: cur
+      ? {
+          id: cur.id,
+          status: cur.status as "proposing" | "voting" | "tied",
+          proposerId: cur.proposer_id,
+          proposer: cur.proposer_id ? names.get(cur.proposer_id) ?? "A former member" : null,
+          chance: proposerOdds,
+          started: cur.created_at.slice(0, 10),
+          ends: cur.voting_ends,
+          closesAt: cur.closes_at_meeting,
+          voted: cur.votes.length,
+          ballots: ballotsOf(cur, names),
+          totals: tally(cur.options.map((o) => o.id), cur.votes).totals,
+          options: cur.options.map((o) => ({ id: o.id, title: o.title, author: o.author, cover: o.cover_url, note: o.note, pages: o.pages, hours: o.hours })),
+          myVote: myVote ? { first: myVote.first_id, last: myVote.last_id, weight: myVote.weight } : null,
+          tied,
+        }
+      : null,
+    results: state.rounds.filter((r) => r.status === "closed").map((r) => resultOf(r, names)),
+    weights: state.weights.map((w) => ({ ...w, chance: state.odds.find((o) => o.person_id === w.person_id)?.chance ?? 0 })),
+    marked: state.marked,
+    drawFrom: state.drawFrom,
+    markFirst: state.markFirst,
+    proposerHere: Boolean(cur?.proposer_id && names.has(cur.proposer_id)),
+    proposals: proposals.map((p) => ({ id: p.id, title: p.title, author: p.author, cover: p.cover_url, by: p.by })),
+  };
+
+  return (
+    <div className="page py-10">
+      <PageTitle
+        crumbs={crumbs}
+        title="Book pick"
+        lead="One member proposes three books. Everyone chooses a first and a last choice, and each vote counts by how often that member comes to meetings. Voting closes at the next meeting."
+        action={
+          role === "organizer" ? (
+            <Link href={`/c/${c.slug}/organize#picking`} className="btn-secondary">Pick settings</Link>
+          ) : undefined
+        }
+      />
+      <PickClient v={view} />
+    </div>
+  );
+}

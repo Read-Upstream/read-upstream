@@ -6,7 +6,7 @@ import { autoAnnounce } from "@/lib/club-email";
 import { headers } from "next/headers";
 import { createHash } from "crypto";
 import { randomBytes } from "crypto";
-import { cancelMeetingRow, createClub, placeHistory, rawChapter, removeMeeting, saveMeeting, updateClub, type ChapterPatch, type NewMeeting } from "@/lib/db";
+import { cancelMeetingRow, createClub, placeHistory, rawChapter, removeMeeting, saveMeeting, updateClub, type BookPicking, type ChapterPatch, type NewMeeting } from "@/lib/db";
 import { MAX_HISTORY_ROWS, parseHistory, placeDates } from "@/lib/history";
 import { matchBook, readPaste, type PastBookRow } from "@/lib/past-books";
 import { planPastBooks } from "@/lib/past-books-plan";
@@ -578,10 +578,27 @@ export async function setBannerOn(a: Auth, on: boolean): Promise<Result> {
   return refreshed(a);
 }
 
-export async function setBookPicking(a: Auth, mode: "organizer" | "vote" | "group"): Promise<Result> {
+export async function setBookPicking(a: Auth, mode: BookPicking): Promise<Result> {
   const v = await organizerAccess(a.slug, a.key);
   if (!v) return NO_ACCESS;
-  await updateClub(v.chapter.id, { book_picking: mode === "vote" || mode === "group" ? mode : "organizer" });
+  await updateClub(v.chapter.id, { book_picking: mode === "vote" || mode === "group" || mode === "turns" ? mode : "organizer" });
+  return refreshed(a);
+}
+
+/**
+ * Book picks by turns: length measured in pages or audiobook hours, the limit (null = none), whether one book may run
+ * over it, and how long voting stays open when no meeting is coming.
+ */
+export async function setPickRules(a: Auth, rules: { measure: string; limit: number | null; rule: string; days: number }): Promise<Result> {
+  const v = await organizerAccess(a.slug, a.key);
+  if (!v) return NO_ACCESS;
+  const measure = rules.measure === "hours" ? "hours" : "pages";
+  const limit = rules.limit == null || !Number.isFinite(Number(rules.limit)) ? null : Number(rules.limit);
+  if (limit != null && (limit <= 0 || limit > (measure === "pages" ? 5000 : 200)))
+    return { ok: false, error: measure === "pages" ? "Choose a page limit between 1 and 5,000." : "Choose a limit between 1 and 200 hours." };
+  const days = Math.round(Number(rules.days));
+  if (!(days >= 1 && days <= 30)) return { ok: false, error: "Voting can stay open for 1 to 30 days." };
+  await updateClub(v.chapter.id, { pick_length_rule: rules.rule === "hard" ? "hard" : "one-long", pick_measure: measure, pick_limit: limit == null ? null : measure === "pages" ? Math.round(limit) : Math.round(limit * 10) / 10, pick_days: days });
   return refreshed(a);
 }
 
@@ -638,6 +655,7 @@ export async function setRole(a: Auth, personId: string, role: "organizer" | "me
 export async function pickProposal(a: Auth, proposalId: string, newDate?: string): Promise<Result> {
   const v = await organizerAccess(a.slug, a.key);
   if (!v) return NO_ACCESS;
+  if (v.bookPicking === "turns") return { ok: false, error: "Your club takes turns: the book pick's vote chooses the next book." };
   const p = await getProposal(proposalId);
   if (!p || p.chapter_id !== v.chapter.id || p.status !== "open") return refreshed(a);
   const today = todayISO();

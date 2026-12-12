@@ -75,6 +75,7 @@ const PER_PERSON_PAGES = new Set([
   "src/app/c/[slug]/m/[number]/cancel/page.tsx", // organizers only, with their own email
   "src/app/c/[slug]/organize/page.tsx",
   "src/app/c/[slug]/email/page.tsx",
+  "src/app/c/[slug]/pick/page.tsx", // your vote, and your turn to propose
   "src/app/read-a-thons/e/[slug]/page.tsx", // the organizer bar for whoever holds the link
   "src/app/read-a-thons/e/[slug]/organize/page.tsx",
 ]);

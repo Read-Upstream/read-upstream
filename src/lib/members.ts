@@ -537,7 +537,7 @@ export async function deleteAccount(personId: string) {
         }
         const mine = r.person_id === personId || r.owner_id === personId || r.to_person === personId;
         if (mine && !SET_NULL.has(table)) continue;
-        for (const k of ["person_id", "sender_id", "host_id", "organizer_id", "auto_sender_id"]) if (r[k] === personId) r[k] = null;
+        for (const k of ["person_id", "sender_id", "host_id", "organizer_id", "auto_sender_id", "proposer_id"]) if (r[k] === personId) r[k] = null;
         kept.push(r);
       }
       rec[table] = kept;
