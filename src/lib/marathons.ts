@@ -59,8 +59,17 @@ export function suggestUrl(title: string) {
 export const STEADY_WPM = 160;
 export const TYPICAL_LOW = 150;
 export const TYPICAL_HIGH = 180;
-/** Chunks at or above this difficulty go to strong readers. */
+/**
+ * Chunks at or above this difficulty go to strong readers. Difficulty (1 to 5) is set by hand in each book's spec
+ * (data/marathons/<id>.json) for how hard the text is to read aloud and follow: Isaiah's poetry, a long allegory, a
+ * dense sermon. It is not about length or importance, and it doesn't change the pace: every chunk in a day is read
+ * at that day's one pace.
+ */
 export const HARD = 4;
+/** What the schedule calls a HARD chunk (Jordan, 12 Dec: "Strong readers" didn't say what it meant). */
+export const HARD_LABEL = "Harder text";
+export const HARD_NOTE =
+  "Dense or poetic passages that are harder to read aloud and follow, like Isaiah or a long sermon. Same pace as the rest. Give these to your most confident readers.";
 
 export function readingHours(words: number, wpm = STEADY_WPM) {
   return words / wpm / 60;

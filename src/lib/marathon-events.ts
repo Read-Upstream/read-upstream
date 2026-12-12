@@ -8,7 +8,7 @@ import { MARATHONS, type Marathon } from "./marathons";
 import type { OwnBook } from "./book-marathon";
 import { bookByTitle, coverFor } from "./books";
 import { cachedCover, foundCover } from "./covers";
-import { CHAPERONE_HELPS, type Answer, type EventDetails, type Visibility, type Where, type EventPrivate, type Help, type PublicEvent, type Response } from "./marathon-event-types";
+import { CHAPERONE_HELPS, eventSpan, type Answer, type EventDetails, type Visibility, type Where, type EventPrivate, type Help, type PublicEvent, type Response } from "./marathon-event-types";
 
 /**
  * Read-a-thon invites. Supabase on Vercel (tables from migration 0005); locally, with
@@ -349,7 +349,7 @@ export async function listedMarathonEvents(): Promise<ListedMarathonEvent[]> {
   return rows
     .flatMap((e): ListedMarathonEvent[] => {
       const isPrivate = Boolean(e.is_private);
-      const days = Math.max(1, e.details.days?.length ?? 1);
+      const days = eventSpan(e.details);
       const options = e.final_date ? [e.final_date] : [...(e.details.dates ?? [])].sort();
       // Drop options that are already over; a pending event with none left is gone.
       const live = options.filter((d) => addDays(d, days - 1) >= addDays(today, -1));
@@ -445,7 +445,7 @@ export async function marathonsOrganizedBy(personId: string): Promise<MyMarathon
       town: e.details.town ?? "",
       dates: e.details.dates ?? [],
       finalDate: e.final_date,
-      days: Math.max(1, e.details.days?.length ?? 1),
+      days: eventSpan(e.details),
       monthOnly: Boolean(e.details.monthOnly),
     }))
     .sort((a, b) => (a.finalDate ?? [...a.dates].sort()[0] ?? "9999").localeCompare(b.finalDate ?? [...b.dates].sort()[0] ?? "9999"));

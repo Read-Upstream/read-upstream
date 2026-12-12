@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { shareMeta } from "@/lib/share";
 import { notFound } from "next/navigation";
-import { HARD, MARATHONS, getMarathon, suggestUrl } from "@/lib/marathons";
+import { HARD, HARD_LABEL, MARATHONS, getMarathon, suggestUrl } from "@/lib/marathons";
 import { Planner } from "./Planner";
 import { MarathonIntro } from "./MarathonIntro";
+import { HardBadge } from "@/components/ReadingSchedule";
 
 export function generateStaticParams() {
   return MARATHONS.map((m) => ({ id: m.id }));
@@ -39,13 +40,13 @@ export default async function MarathonPage({ params }: PageProps<"/read-a-thons/
 
       <section className="mt-12 print:hidden" aria-labelledby="setup-h">
         <h2 id="setup-h" className="text-heading">Setup notes</h2>
-        <p className="mt-1 max-w-2xl text-fg-muted">A minute from an adult before each of these. {hard.length} chunks are for strong readers.</p>
+        <p className="mt-1 max-w-2xl text-fg-muted">A minute from an adult before each of these. {hard.length} chunks are marked {HARD_LABEL.toLowerCase()}: harder to read aloud and follow, so give them to strong readers.</p>
         <ul className="mt-4">
           {notes.map((c) => (
             <li key={c.n} className="py-4">
               <p className="serif text-subheading">
                 {c.label}
-                {c.difficulty >= HARD && <span className="ml-2 badge">Strong readers</span>}
+                {c.difficulty >= HARD && <HardBadge />}
               </p>
               <p className="mt-1 max-w-reading">{c.setup}</p>
             </li>

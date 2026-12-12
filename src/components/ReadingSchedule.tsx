@@ -1,4 +1,4 @@
-import { type DayResult, HARD, fmtDuration, fmtRange, fmtTime, paceWarning } from "@/lib/marathons";
+import { type DayResult, HARD, HARD_LABEL, HARD_NOTE, fmtDuration, fmtRange, fmtTime, paceWarning } from "@/lib/marathons";
 import type { TimeFormat } from "@/lib/marathon-event-types";
 
 /**
@@ -8,7 +8,9 @@ import type { TimeFormat } from "@/lib/marathon-event-types";
  */
 export function ReadingSchedule({ days, tf, headingLevel = "p" }: { days: DayResult[]; tf: TimeFormat; headingLevel?: "p" | "h3" }) {
   const Head = headingLevel;
+  const anyHard = days.some((d) => d.rows.some((r) => r.kind === "chunk" && r.chunk.difficulty >= HARD));
   return (
+    <>
     <div className={`grid gap-6 ${days.length > 1 ? "@4xl:grid-cols-2" : ""} print:block`}>
       {days.map((d, i) => (
         <div key={i} className="card overflow-hidden print:mb-6 print:break-inside-avoid print:border-fg">
@@ -31,7 +33,7 @@ export function ReadingSchedule({ days, tf, headingLevel = "p" }: { days: DayRes
                     </td>
                     <td className="py-2 pr-4 print:text-subheading">
                       <span className="serif text-subheading">{r.chunk.label}</span>
-                      {r.chunk.difficulty >= HARD && <span className="ml-2 badge">Strong readers</span>}
+                      {r.chunk.difficulty >= HARD && <HardBadge />}
                     </td>
                   </tr>
                 ) : (
@@ -50,6 +52,21 @@ export function ReadingSchedule({ days, tf, headingLevel = "p" }: { days: DayRes
         </div>
       ))}
     </div>
+    {anyHard && (
+      <p className="mt-3 text-sm text-fg-muted">
+        <HardBadge /> {HARD_NOTE}
+      </p>
+    )}
+    </>
+  );
+}
+
+/** The tag on a chunk that's harder to read aloud (marathons HARD). Says what it means on hover and to screen readers. */
+export function HardBadge({ className = "ml-2" }: { className?: string }) {
+  return (
+    <span className={`${className} badge`} title={`${HARD_LABEL}: ${HARD_NOTE}`}>
+      {HARD_LABEL}
+    </span>
   );
 }
 

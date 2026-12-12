@@ -84,6 +84,7 @@ function parseEvent(form: FormData, isNew: boolean): { details: EventDetails; pr
   const audienceKind = isAudience(rawAudience) ? rawAudience : undefined;
   const audienceNote = clean(form.get("audienceNote"), 120);
   const overnight = form.get("overnight") === "yes";
+  const secondNight = overnight && preset.days.length > 1 && form.get("secondNight") === "yes";
   const chaperones = lines(form.get("chaperones"), 12, 60);
   const needed = Math.round(Number(form.get("chaperonesNeeded")));
   const chaperonesNeeded = Number.isFinite(needed) && needed > 0 ? Math.min(needed, 30) : undefined;
@@ -120,6 +121,7 @@ function parseEvent(form: FormData, isNew: boolean): { details: EventDetails; pr
       town: clean(form.get("town"), 80),
       overnight,
       sleeping: overnight ? cleanBlock(form.get("sleeping"), 500) : "",
+      ...(secondNight ? { secondNight, morningAfter: clean(form.get("morningAfter"), 160) } : {}),
       chaperones,
       ...(chaperonesNeeded ? { chaperonesNeeded } : {}),
       food: cleanBlock(form.get("food"), 400),

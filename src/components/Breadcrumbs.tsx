@@ -44,7 +44,7 @@ export function clubRoot(inClub: boolean, slug?: string): Crumb {
     : { label: "Book Clubs", href: "/clubs" };
 }
 
-/** The first crumb for a read-a-thon you organize: My Account's Events tab. */
+/** The first crumb for a read-a-thon you organize: My Account's My Events tab. */
 export const eventsRoot: Crumb = { label: "My Account", href: "/me/events" };
 
 /** "No. 2 · How the West Won", the crumb for one meeting. */

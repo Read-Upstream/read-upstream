@@ -636,7 +636,7 @@ export default function DesignSystem() {
                     <p className="eyebrow">Next meeting</p>
                     <p className="serif mt-1 text-subheading">The Count of Monte Cristo</p>
                     <p className="mt-1 text-sm text-fg-muted">Alexandre Dumas · Thursday, 7 January</p>
-                    <p className="mt-2"><span className="badge">Strong readers</span></p>
+                    <p className="mt-2"><span className="badge">Harder text</span></p>
                   </div>
                   <div className="panel mt-3 p-4 text-sm">A panel floats above the page, like an open menu.</div>
                   <div className="band mt-3 rounded-lg p-4">
