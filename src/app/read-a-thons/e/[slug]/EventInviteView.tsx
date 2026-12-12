@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { fmtHours, readingHours, fmtTime, parseTime, readingPlan, type Marathon } from "@/lib/marathons";
 import { PaceWarning, ReadingSchedule } from "@/components/ReadingSchedule";
+import { daySpan, hasReadingTimes, readingMinutesOf, readingTimesText } from "@/lib/reading-times";
 import { chaperonesStillNeeded, dateLabel, dayLabels, eventSpan, eventTitle, fmtDate, shortDateLabel, type PublicEvent } from "@/lib/marathon-event-types";
 import { Mark } from "@/components/Mark";
 import { Cover } from "@/components/Cover";
@@ -45,14 +46,10 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
     new Set(paces).size <= 1
       ? `Read at about ${paces[0]} words a minute all the way through.`
       : `Read at about ${paces.map((p, i) => (i === 0 ? `${p} words a minute on ${labels[i]}` : `${p} on ${labels[i]}`)).join(" and ")}, so each day fills its hours.`;
-  const hours = Math.round(
-    d.days.reduce((a, day) => {
-      let e = parseTime(day.end);
-      const s = parseTime(day.start);
-      if (e <= s) e += 1440;
-      return a + (e - s) / 60;
-    }, 0),
-  );
+  const hours = Math.round(d.days.reduce((a, day) => a + (daySpan(day).e - daySpan(day).s) / 60, 0));
+  // Reading for part of the hours (Jordan, 12 Dec): say how much of the time is reading.
+  const partReading = d.days.some(hasReadingTimes);
+  const readingHrs = fmtHours(d.days.reduce((a, day) => a + readingMinutesOf(day), 0) / 60);
 
   return (
     <div className="@container page py-10">
@@ -86,7 +83,8 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
           )}
           <p className="mt-4 text-fg-muted">
             {m.estimated ? "About " : ""}{m.words.toLocaleString()} words, one voice at a time, everyone takes a turn. About {hours} hours together
-            {two ? ` over ${d.days.length === 2 ? "two" : d.days.length} days` : ""}, with meals and breaks{second ? ", and an optional second night" : ""}. Organized by {d.host}.
+            {two ? ` over ${d.days.length === 2 ? "two" : d.days.length} days` : ""}
+            {partReading ? `, ${readingHrs} of them reading` : ""}, with meals and breaks{second ? ", and an optional second night" : ""}. Organized by {d.host}.
           </p>
           <div className="mt-5 flex flex-wrap gap-3">
             <a href="#reply" className="btn-primary">RSVP for your family</a>
@@ -118,6 +116,7 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
             <span key={i} className="block">
               {two ? `${day.label}: ` : ""}
               {fmtTime(parseTime(day.start), d.timeFormat)} to {fmtTime(parseTime(day.end), d.timeFormat)}
+              {hasReadingTimes(day) && <> · {readingTimesText(day, d.timeFormat).replace(/^Reading/, "reading")}</>}
             </span>
           ))}
           {second && (

@@ -14,6 +14,7 @@ import type { OrganizerEvent } from "@/lib/marathon-events";
 import { HELPS, chaperonesStillNeeded, dateLabel, eventSpan, eventTitle, type Response } from "@/lib/marathon-event-types";
 import { QR_COLORS } from "@/design/brand";
 import { PageTitle } from "@/components/PageTitle";
+import { daySpan, fmtTime, readingTimesText } from "@/lib/reading-times";
 
 function going(r: Response, date: string | null) {
   if (!date) return true;
@@ -141,6 +142,19 @@ export function EventOrganizer({
       </div>
       {/* The saved settings, read-only, so the organizer can see a change took (Jordan, 11 Dec). */}
       <SavedFacts className="card mt-6 p-5" onEdit={() => setEditing(true)}>
+        {/* The hours and, when it's only part of them, the reading times (Jordan, 12 Dec). */}
+        <Fact label="Hours">
+          {d.days.map((day, i) => {
+            const { s, e } = daySpan(day);
+            return (
+              <span key={i} className="block">
+                {d.days.length > 1 ? `Day ${i + 1}: ` : ""}
+                {fmtTime(s, d.timeFormat)} to {fmtTime(e, d.timeFormat)}
+                <span className="block text-sm text-fg-muted">{readingTimesText(day, d.timeFormat) || "Reading the whole time"}</span>
+              </span>
+            );
+          })}
+        </Fact>
         <Fact label="Who can find it">
           <span className="font-semibold">{seen[1]}</span>
           <span className="block text-sm text-fg-muted">{seen[2]}</span>

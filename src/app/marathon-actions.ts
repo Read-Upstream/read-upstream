@@ -7,6 +7,7 @@ import { slugify } from "@/lib/clubs";
 import { getMarathon } from "@/lib/marathons";
 import { MAX_PAGES, MIN_PAGES, OWN_BOOK_ID, bookMarathon, type OwnBook } from "@/lib/book-marathon";
 import { isValidISODate } from "@/lib/dates";
+import { MAX_READING_TIMES, type TimeBlock, daySpan, fmtTime, hasReadingTimes, parseTime, readingMinutesOf, readingWindows, toInputTime } from "@/lib/reading-times";
 import {
   addResponse,
   createEvent,
@@ -49,6 +50,50 @@ async function ipHash() {
   return createHash("sha256").update(ip + "read-upstream").digest("hex").slice(0, 32);
 }
 
+const time = (form: FormData, k: string) => {
+  const v = String(form.get(k) ?? "");
+  return TIME.test(v) ? v : null;
+};
+
+/**
+ * One day's hours and its reading times (Jordan, 12 Dec: a 3-hour reading time inside a longer evening). Reading
+ * times must fall inside the hours; stored only when they leave part of the day for something else, so a day that
+ * reads the whole time saves just as it did before.
+ */
+function parseDay(form: FormData, i: number, d: { label: string; start: string; end: string }): EventDetails["days"][number] | { message: string } {
+  const base = {
+    label: clean(form.get(`day${i}label`), 20) || d.label,
+    start: time(form, `day${i}start`) ?? d.start,
+    end: time(form, `day${i}end`) ?? d.end,
+  };
+  const blocks: TimeBlock[] = [];
+  for (let j = 0; j < MAX_READING_TIMES; j++) {
+    const start = time(form, `day${i}r${j}start`);
+    const end = time(form, `day${i}r${j}end`);
+    if (form.has(`day${i}r${j}start`) && (!start || !end)) return { message: "Add a start and end for each reading time." };
+    if (start && end) blocks.push({ start, end });
+  }
+  if (!blocks.length) return base;
+  const { s, e } = daySpan(base);
+  const day = { ...base, reading: blocks };
+  for (const b of blocks) {
+    let a = parseTime(b.start);
+    while (a < s) a += 1440;
+    let z = parseTime(b.end);
+    while (z <= a) z += 1440;
+    if (a >= e || z > e) return { message: `Reading times must fall inside the hours, ${fmtTime(s)} to ${fmtTime(e)}.` };
+  }
+  if (readingMinutesOf(day) < 15) return { message: "Leave at least 15 minutes of reading time." };
+  if (!hasReadingTimes(day)) return base;
+  const ws = readingWindows(day);
+  const otherTime = Array.from({ length: ws.length + 1 }, (_, k) => clean(form.get(`day${i}other${k}`), 60));
+  return {
+    ...base,
+    reading: ws.map((w) => ({ start: toInputTime(w.s), end: toInputTime(w.e) })),
+    ...(otherTime.some(Boolean) ? { otherTime } : {}),
+  };
+}
+
 export type EventFormState = { status: "idle" | "error"; message: string; field?: string } | { status: "ok"; slug: string; key: string };
 
 /**
@@ -73,11 +118,12 @@ function parseEvent(form: FormData, isNew: boolean, accountEmail?: string): { de
   const group = clean(form.get("group"), 80);
   const host = clean(form.get("host"), 40);
   const dates = Array.from(new Set(form.getAll("date").map((d) => String(d)).filter((d) => isValidISODate(d)))).sort().slice(0, 4);
-  const days = preset.days.map((d, i) => ({
-    label: clean(form.get(`day${i}label`), 20) || d.label,
-    start: TIME.test(String(form.get(`day${i}start`))) ? String(form.get(`day${i}start`)) : d.start,
-    end: TIME.test(String(form.get(`day${i}end`))) ? String(form.get(`day${i}end`)) : d.end,
-  }));
+  const days: EventDetails["days"] = [];
+  for (const [i, d] of preset.days.entries()) {
+    const day = parseDay(form, i, d);
+    if ("message" in day) return { field: `day${i}`, message: day.message };
+    days.push(day);
+  }
   const formsUrl = clean(form.get("formsUrl"), 300);
   // Signed in, the form has no email field: the account's email is how we reach the organizer (Jordan, 12 Dec).
   const email = form.has("email") ? clean(form.get("email"), 254).toLowerCase() : (accountEmail ?? "");

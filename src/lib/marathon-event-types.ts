@@ -2,6 +2,7 @@
 
 import type { Audience } from "./types";
 import type { OwnBook } from "./book-marathon";
+import type { DayHours } from "./reading-times";
 
 export type EventDetails = {
   /** A curated read-a-thon's id, or "own" (OWN_BOOK_ID) for a book found by search, stored in `book`. */
@@ -19,7 +20,8 @@ export type EventDetails = {
   audienceNote?: string;
   /** Candidate start dates (ISO). A two-day format runs the start date and the next day. */
   dates: string[];
-  days: { label: string; start: string; end: string }[];
+  /** Each day's hours, and the reading times inside them (Jordan, 12 Dec); no reading times: the whole day. */
+  days: ({ label: string } & DayHours)[];
   placeName: string;
   town: string;
   overnight: boolean;

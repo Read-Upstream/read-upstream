@@ -16,6 +16,7 @@ import {
   toInputTime,
 } from "@/lib/marathons";
 import { PaceWarning, ReadingSchedule } from "@/components/ReadingSchedule";
+import { DayHoursFields } from "@/components/DayHoursFields";
 
 export function Planner({ m }: { m: Marathon }) {
   const [presetId, setPresetId] = useState(m.presets[0]?.id ?? "");
@@ -32,7 +33,7 @@ export function Planner({ m }: { m: Marathon }) {
     setPlan((x) => ({ ...planFromPreset(p), mode: x.mode, wpm: x.wpm }));
   };
 
-  const setDay = (i: number, k: "label" | "start" | "end", v: string) =>
+  const setDay = (i: number, k: "label", v: string) =>
     set({ days: plan.days.map((d, j) => (j === i ? { ...d, [k]: v } : d)) });
 
   const setBreak = (i: number, k: "after" | "label" | "minutes", v: string) =>
@@ -71,27 +72,12 @@ export function Planner({ m }: { m: Marathon }) {
 
         <div className="mt-5 grid gap-4 @xl:grid-cols-2">
           {plan.days.map((d, i) => (
-            <fieldset key={i} className="inset">
-              <legend className="px-1 text-sm font-semibold">{two ? `Day ${i + 1}` : "The day"}</legend>
-              <label className="label" htmlFor={`dl${i}`}>Name</label>
-              <input id={`dl${i}`} className="field" value={d.label} onChange={(e) => setDay(i, "label", e.target.value)} />
-              <div className="mt-2 grid grid-cols-2 gap-2">
-                <div>
-                  <label className="label" htmlFor={`ds${i}`}>Start</label>
-                  <input id={`ds${i}`} type="time" className="field" value={d.start} onChange={(e) => setDay(i, "start", e.target.value)} />
-                </div>
-                <div>
-                  <label className="label" htmlFor={`de${i}`}>End</label>
-                  <input
-                    id={`de${i}`}
-                    type="time"
-                    className="field"
-                    value={d.end === "24:00" ? "00:00" : d.end}
-                    onChange={(e) => setDay(i, "end", e.target.value)}
-                  />
-                </div>
+            <DayHoursFields key={i} id={`pd${i}`} legend={two ? `Day ${i + 1}` : "The day"} day={d} tf={tf} onChange={(x) => set({ days: plan.days.map((y, j) => (j === i ? x : y)) })}>
+              <div>
+                <label className="label" htmlFor={`dl${i}`}>Name</label>
+                <input id={`dl${i}`} className="field" value={d.label} onChange={(e) => setDay(i, "label", e.target.value)} />
               </div>
-            </fieldset>
+            </DayHoursFields>
           ))}
         </div>
 
