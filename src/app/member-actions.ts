@@ -30,6 +30,7 @@ import {
   createReset,
   redeemReset,
   setRemindersOn,
+  setLastInitialOn,
   setName,
   setEmail,
   setPassword,
@@ -269,6 +270,15 @@ export async function setReminders(on: boolean): Promise<{ ok: boolean }> {
   const me = await currentPerson();
   if (!me) return { ok: false };
   await setRemindersOn(me.id, Boolean(on));
+  return { ok: true };
+}
+
+/** How your name shows to your clubs: as typed, or first name and last initial. A setting, so it saves on change. */
+export async function setLastInitial(on: boolean): Promise<{ ok: boolean }> {
+  const me = await currentPerson();
+  if (!me) return { ok: false };
+  await setLastInitialOn(me.id, Boolean(on));
+  // Club pages are dynamic; My Account shows the new name on its next load.
   return { ok: true };
 }
 

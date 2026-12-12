@@ -150,6 +150,18 @@ export function ShelfIcon({ size = 24 }: { size?: number }) {
   );
 }
 
+/** A club's members: two people side by side, the nearer one's head in salmon. */
+export function MembersIcon({ size = 24 }: { size?: number }) {
+  return (
+    <Svg size={size}>
+      <circle cx={31} cy={15} r={5.5} />
+      <path d="M22 33 A10 10 0 0 1 41 33 V38" />
+      <circle cx={18} cy={19} r={6} fill={SALMON} stroke={SALMON} />
+      <path d="M7 41 V38 A11 11 0 0 1 29 38 V41" />
+    </Svg>
+  );
+}
+
 export function PinIcon({ size = 24 }: { size?: number }) {
   return (
     <Svg size={size}>

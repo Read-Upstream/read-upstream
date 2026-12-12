@@ -11,7 +11,8 @@ import { Stars } from "@/components/Stars";
 import { CopyShare } from "@/components/CopyShare";
 import { IconEdit } from "@/components/Icons";
 import { HomeScreenSteps } from "@/components/HomeScreenSteps";
-import { AudienceIcon, CalendarIcon, PinIcon, ShelfIcon, VideoIcon } from "@/components/ClubIcons";
+import { AudienceIcon, CalendarIcon, MembersIcon, PinIcon, ShelfIcon, VideoIcon } from "@/components/ClubIcons";
+import { initials } from "@/lib/names";
 import { videoLabel, zoneShort } from "@/lib/where";
 import { AUDIENCE_LABEL, cityOf, nextDatedMeeting, placeName, publicClub, publicWhere, takesNewMembers } from "@/lib/clubs";
 import { PlaceLines } from "@/components/PlaceLines";
@@ -20,6 +21,7 @@ import { meetingDateLabel, monthLabel, publicDateLabel } from "@/lib/history";
 import { BookCarousel } from "@/components/BookCarousel";
 import { ClubCharts } from "./ClubCharts";
 import type { MeetingDetails } from "@/lib/meetings";
+import type { Member } from "@/lib/members";
 import type { ChapterWithMeetings } from "@/lib/types";
 import { PageTitle } from "@/components/PageTitle";
 
@@ -35,7 +37,11 @@ export type ClubPageViewProps = {
   /** Their role in this club, if any. */
   role: string | null;
   /** Members-only details. Null for visitors. */
-  member: { videoUrl: string | null; address: string | null; inviteCode?: string | null } | null;
+  member: { videoUrl: string | null; address: string | null; inviteCode?: string | null; members?: Member[] } | null;
+  /** How many members the club has. Everyone sees the count; only members see the names (Jordan, 12 Dec). */
+  memberCount?: number;
+  /** The signed-in person, to mark "you" in the member list. */
+  myId?: string | null;
   /** Time and place details for the next meeting. */
   nextDetails: MeetingDetails | null;
   /** Members only: where exactly the next meeting is. */
@@ -52,7 +58,7 @@ export type ClubPageViewProps = {
   demo?: boolean;
 };
 
-export function ClubPageView({ c: club, signedIn, role, member, nextDetails: details, nextAddress, nextRsvp, memberArea, homeScreen = false, demo = false, takes }: ClubPageViewProps) {
+export function ClubPageView({ c: club, signedIn, role, member, memberCount = 0, myId = null, nextDetails: details, nextAddress, nextRsvp, memberArea, homeScreen = false, demo = false, takes }: ClubPageViewProps) {
   // Visitors see the city and the month; the venue, schedule and times are for members.
   const c = member ? club : publicClub(club);
   const nextDetails = member ? details : null;
@@ -121,6 +127,17 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
           <li className="flex items-center gap-2">
             <ShelfIcon size={22} />
             <span>Meeting since {monthLabel(c.founded)}</span>
+          </li>
+        )}
+        {/* Above the fold for everyone (Jordan, 12 Dec). Members can jump to who's in; visitors get the number only. */}
+        {memberCount > 0 && (
+          <li className="flex items-center gap-2">
+            <MembersIcon size={22} />
+            {member?.members?.length ? (
+              <a href="#members" className="link">{memberCount} {memberCount === 1 ? "member" : "members"}</a>
+            ) : (
+              <span>{memberCount} {memberCount === 1 ? "member" : "members"}</span>
+            )}
           </li>
         )}
       </ul>
@@ -244,6 +261,8 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
 
       {memberArea}
 
+      {member?.members?.length ? <Members members={member.members} myId={myId} /> : null}
+
       <ClubCharts past={past} since={c.founded ?? past[past.length - 1]?.date ?? null} />
 
       <div className="mt-10 grid gap-8 @xl:grid-cols-2">
@@ -319,6 +338,44 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
         </p>
       )}
     </div>
+  );
+}
+
+/**
+ * Who's in the club, for its signed-in members only (Jordan, 12 Dec). Visitors see the count, never names: the
+ * sign-up form promises "Members of your clubs see this", and a kids' club's list would say which families have kids.
+ * Each name shows as that member chose (first name and last initial, or as typed). Never an email.
+ */
+function Members({ members, myId }: { members: Member[]; myId: string | null }) {
+  return (
+    <section id="members" className="mt-10 scroll-mt-20" aria-labelledby="members-h">
+      <div className="flex items-center gap-2">
+        <MembersIcon size={26} />
+        <h2 id="members-h" className="text-heading">Members</h2>
+        <span className="text-fg-muted">· {members.length}</span>
+      </div>
+      <ul className="mt-4 grid gap-x-6 gap-y-4 @xl:grid-cols-2 @4xl:grid-cols-3">
+        {members.map((m) => (
+          <li key={m.id} className="flex items-center gap-3">
+            <span aria-hidden="true" className="grid size-10 shrink-0 place-items-center rounded-full bg-fg text-xs font-semibold text-page">
+              {initials(m.name)}
+            </span>
+            <span className="min-w-0">
+              <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                <span className="font-semibold">{m.name}</span>
+                {m.id === myId && <span className="text-fg-muted">(you)</span>}
+                {m.role === "organizer" && <span className="badge">Organizer</span>}
+              </span>
+              <span className="block text-sm text-fg-muted">Member since {monthLabel(m.joined_at.slice(0, 10))}</span>
+            </span>
+          </li>
+        ))}
+      </ul>
+      <p className="mt-4 text-sm text-fg-muted">
+        Only members see this list; visitors see how many of you there are.{" "}
+        <Link href="/me/settings#your-name" className="link">Choose how your name shows</Link>
+      </p>
+    </section>
   );
 }
 
