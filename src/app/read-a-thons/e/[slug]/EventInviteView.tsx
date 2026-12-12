@@ -94,12 +94,9 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
             {!d.sharingOff && (
               <CopyShare
                 url={`${SITE.url}/read-a-thons/e/${ev.slug}`}
-                text={`You're invited: ${eventTitle(m.title)}, with ${d.group}. Say which dates work for your family here:`}
-                title={eventTitle(m.title)}
                 shareLabel="Share invite"
                 copyLabel="Copy invite link"
                 secondary
-                shareFirst
               />
             )}
           </div>

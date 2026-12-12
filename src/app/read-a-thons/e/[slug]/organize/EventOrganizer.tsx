@@ -165,7 +165,7 @@ export function EventOrganizer({
           </p>
           <p className="mt-3 break-all rounded-sm bg-page p-2 font-mono text-sm">{orgUrl}</p>
           <div className="mt-3 flex flex-wrap gap-3">
-            <CopyShare url={orgUrl} copyLabel="Copy organizer link" shareLabel="Save it" title="My read-a-thon organizer link" />
+            <CopyShare url={orgUrl} copyLabel="Copy organizer link" shareLabel="Save it" />
             <a
               className="btn-secondary"
               href={`mailto:${encodeURIComponent(ev.priv.email)}?subject=${encodeURIComponent(`Organizer link: ${eventTitle(bookTitle)} (${d.group})`)}&body=${encodeURIComponent(orgUrl)}`}
@@ -183,7 +183,7 @@ export function EventOrganizer({
           <p className="mt-3 break-all font-semibold">
             <Link href={`/read-a-thons/e/${slug}`} className="underline">{inviteUrl}</Link>
           </p>
-          <CopyShare url={inviteUrl} text={message} title={eventTitle(bookTitle)} className="mt-3" />
+          <CopyShare url={inviteUrl} shareLabel="Share invite" copyLabel="Copy invite link" className="mt-3" />
           <p className="label mt-5">A message you can paste</p>
           <p className="inset text-sm">{message}</p>
           <div className="mt-4 flex flex-wrap gap-4 text-sm font-semibold">

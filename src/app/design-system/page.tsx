@@ -173,9 +173,9 @@ const STANDARDS: { rule: string; why: string; use: ReactNode; lint?: boolean }[]
     use: <><Code>{"<Footer>"}</Code> (in <Code>Chrome.tsx</Code>) on a <Code>band</Code>: &ldquo;Read Upstream is free and open source&rdquo; with links to the code, developers and the club network, then the 21st Century Parenting Foundation, the founding supporter, no ads and Privacy. Supporters come from <Code>SITE</Code>, not typed into the page.</>,
   },
   {
-    rule: "Share with the link in the text",
-    why: "Many apps keep the message and drop the link, so an invite arrived with nothing to tap.",
-    use: <><Code>{"<CopyShare>"}</Code> for every Share and Copy link button: the phone&rsquo;s share sheet where there is one, else copy, and the link is always written into the shared text.</>,
+    rule: "Share the link, nothing else",
+    why: "The link's preview already shows the page's title and picture, so a “Join me at…” line only gets in the way (Jordan, 12 Dec).",
+    use: <><Code>{"<CopyShare>"}</Code> is the one Share button: the phone&rsquo;s share sheet with only the link, or, where there is no share sheet (most desktops), it copies the link and says &ldquo;Link copied&rdquo;. Never a Copy link button beside it. Every page people share needs its own Open Graph title and picture (<Code>shareMeta</Code> and an <Code>opengraph-image</Code>).</>,
   },
   {
     rule: "Same question, same form piece",
@@ -831,12 +831,12 @@ export default function DesignSystem() {
             <div>
               <h3 className="text-heading">Share and copy</h3>
               <p className="help">
-                <Code>{"<CopyShare>"}</Code> for every Share and Copy link button. It opens the phone&rsquo;s share sheet where there is one, and
-                always writes the link into the shared text. Pass <Code>secondary</Code> where the page&rsquo;s main action is something else.
+                <Code>{"<CopyShare>"}</Code> is the one Share button. It opens the phone&rsquo;s share sheet with only the link, or copies the link
+                and says &ldquo;Link copied&rdquo; where there is no share sheet. Pass <Code>secondary</Code> where the page&rsquo;s main action is something else.
               </p>
               <div className="mt-4">
                 <BothThemes>
-                  <CopyShare url={`${SITE.url}/design-system`} text="The Read Upstream design system" secondary />
+                  <CopyShare url={`${SITE.url}/design-system`} secondary />
                 </BothThemes>
               </div>
             </div>

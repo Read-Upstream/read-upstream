@@ -99,7 +99,7 @@ export function HeaderModule({ ctx, titleAs = "h1" }: ModuleProps & { titleAs?: 
         <div className="mt-5 flex flex-wrap gap-3">
           <Link href="/start" className="btn-primary">Start a club with this book</Link>
           <ProposeButton title={b.t} author={b.a} />
-          <CopyShare url={url} title={b.t} copyLabel="Copy link" secondary copyOnly />
+          <CopyShare url={url} secondary copyOnly />
         </div>
       </div>
     </div>

@@ -1,7 +1,8 @@
 import Link from "next/link";
 
 /**
- * Organizer / Member at the top right of My Book Clubs, only for people who organize a club (Jordan, 11 Dec).
+ * Organizer / Member at the top right of My Book Clubs, only for people who both organize a club and are a member
+ * of another (Jordan, 12 Dec); someone who is only one or the other never sees it.
  * Links to ?view=, so the choice survives a reload. Drawn like the club toggle it replaced.
  */
 export function RoleSwitch({ current }: { current: "organizer" | "member" }) {

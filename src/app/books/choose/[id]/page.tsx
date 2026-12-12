@@ -6,6 +6,7 @@ import { getPoll, myVote } from "@/lib/book-polls";
 import { CompareTable } from "@/components/book/Compare";
 import { CopyShare } from "@/components/CopyShare";
 import { SITE } from "@/lib/site";
+import { shareMeta } from "@/lib/share";
 import { vote } from "../actions";
 import { PageTitle } from "@/components/PageTitle";
 
@@ -14,7 +15,14 @@ export const dynamic = "force-dynamic";
 export async function generateMetadata({ params }: PageProps<"/books/choose/[id]">): Promise<Metadata> {
   const { id } = await params;
   const p = await getPoll(id).catch(() => null);
-  return { title: p?.poll.title ? `${p.poll.title}: vote` : "Help us choose: vote", robots: { index: false } };
+  // Shared as the bare link (Jordan, 12 Dec): the preview carries the question, the books and ./opengraph-image.tsx.
+  const books = (p?.poll.slugs ?? []).map((s) => bookBySlug(s)?.t).filter(Boolean);
+  return shareMeta({
+    path: `/books/choose/${id}`,
+    title: p?.poll.title ? `${p.poll.title}: vote` : "Which book should we read? Vote",
+    description: books.length ? `Vote on our next book: ${books.join(", ")}.` : "Vote on our next book.",
+    robots: { index: false },
+  });
 }
 
 export default async function PollPage({ params, searchParams }: PageProps<"/books/choose/[id]">) {
@@ -41,7 +49,7 @@ export default async function PollPage({ params, searchParams }: PageProps<"/boo
       {sp.new && (
         <div className="card p-5">
           <p className="font-semibold">Your vote link is ready. Send it to your club.</p>
-          <div className="mt-3"><CopyShare url={url} title={p.poll.title ?? "Which book should we read?"} text="Vote on our next book" shareLabel="Send to my club" copyLabel="Copy link" /></div>
+          <div className="mt-3"><CopyShare url={url} shareLabel="Send to my club" /></div>
         </div>
       )}
       <div className="mt-8">
@@ -66,7 +74,7 @@ export default async function PollPage({ params, searchParams }: PageProps<"/boo
       </div>
       {!sp.new && (
         <div className="mt-8">
-          <CopyShare url={url} title={p.poll.title ?? "Which book should we read?"} text="Vote on our next book" shareLabel="Send to my club" copyLabel="Copy link" secondary />
+          <CopyShare url={url} shareLabel="Send to my club" secondary />
         </div>
       )}
     </div>

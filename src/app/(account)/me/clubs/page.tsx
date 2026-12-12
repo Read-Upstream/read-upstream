@@ -18,8 +18,8 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "My Book Clubs · My Account", robots: { index: false } };
 
 /**
- * My Account › My Book Clubs: every club you're in, one after another (Jordan, 11 Dec). Organizers get an
- * Organizer / Member toggle at the top right, with Start a book club under it: Organizer lists the clubs you run,
+ * My Account › My Book Clubs: every club you're in, one after another (Jordan, 11 Dec). Someone who organizes one club
+ * and is a member of another gets an Organizer / Member toggle at the top right (only them: Jordan, 12 Dec), with Start a book club under it: Organizer lists the clubs you run,
  * Member the ones you belong to. Each club: its row (Edit club for its organizers), its next meeting and its shelf,
  * a book row of what it has read with your own stars. Your reviews live on My Reviews.
  */
@@ -29,7 +29,9 @@ export default async function MyBookClubsTab({ searchParams }: PageProps<"/me/cl
   // ?club= (from a club's breadcrumbs) opens the side that club is on.
   const asked = clubs.find((c) => c.slug === sp.club);
   const wantMember = asked ? asked.role !== "organizer" : sp.view === "member";
-  const view = organizer ? (wantMember ? "member" : "organizer") : "all";
+  // The Organizer / Member switch only for someone who is both (Jordan, 12 Dec): everyone else sees all their clubs.
+  const both = organizer && clubs.some((c) => c.role !== "organizer");
+  const view = both ? (wantMember ? "member" : "organizer") : "all";
   const shown = byRole(clubs).filter((c) => (view === "all" ? true : view === "organizer" ? c.role === "organizer" : c.role !== "organizer"));
 
   const startLink = <Link href="/start" className="btn-secondary btn-sm">Start a book club</Link>;
@@ -38,7 +40,7 @@ export default async function MyBookClubsTab({ searchParams }: PageProps<"/me/cl
       title="My Book Clubs"
       action={
         <>
-          {organizer && <RoleSwitch current={view === "member" ? "member" : "organizer"} />}
+          {both && <RoleSwitch current={view === "member" ? "member" : "organizer"} />}
           {startLink}
         </>
       }
