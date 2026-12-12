@@ -4,5 +4,11 @@
   "Essays of Ralph Waldo Emerson": {"_why": "The sheet swapped the two essayists' names.", "a": "Ralph Waldo Emerson", "y": 1841},
   "The Arabian Nights": {"_why": "The sheet credited Tahir Shah, who wrote the travel book In Arabian Nights. The tales are anonymous; the linked edition is Richard Burton's translation.", "a": "Anonymous"},
   "Little Boy Blue": {"_why": "TJEd's list means Eugene Field's 1888 poem; the sheet matched M.J. Arlidge's 2016 thriller of the same name.", "a": "Eugene Field", "y": 1888, "amz": null, "isbn": null},
-  "Soldiers, Statesmen & Heroes": {"_why": "First published 1987 by the National Center for Constitutional Studies (ISBN 0880800275).", "a": "Jay A. Parry", "y": 1987}
+  "Soldiers, Statesmen & Heroes": {"_why": "First published 1987 by the National Center for Constitutional Studies (ISBN 0880800275).", "a": "Jay A. Parry", "y": 1987},
+  "The Iliad and the Odyssey": {"_why": "Ancient; the sheet had no year. Both poems are conventionally dated to the 700s BC; c. 750 BC used.", "y": -750},
+  "The Republic": {"_why": "Ancient; the sheet had no year. Plato's Republic is usually dated c. 375 BC.", "y": -375},
+  "Oedipus the King": {"_why": "Ancient; the sheet had no year. First staged in Athens c. 429 BC.", "y": -429},
+  "Nicomachean Ethics": {"_why": "Ancient; the sheet had no year. Aristotle's lectures are usually dated c. 340 BC.", "y": -340},
+  "The Tale of Genji": {"_why": "The sheet had no year. Written in the early 1000s; c. 1010 is the usual date.", "y": 1010},
+  "Stamped: Racism, Antiracism, and You": {"_why": "The sheet gave 2016, the year of Kendi's Stamped from the Beginning. Reynolds's remix came out March 10, 2020 (Little, Brown Books for Young Readers).", "y": 2020}
 }

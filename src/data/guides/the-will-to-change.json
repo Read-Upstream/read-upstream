@@ -1,0 +1,82 @@
+{
+ "slug": "the-will-to-change",
+ "version": "0.1.0",
+ "updated": "2026-12-12",
+ "summary": "The cultural critic bell hooks argues that patriarchy harms men as well as women: from boyhood, it teaches them to bury their feelings, prize dominance and accept violence, and so cuts them off from the love they want. In twelve short chapters that follow a man's life from infancy through adolescence into adulthood, she looks at fathers and sons, work, sex, intimacy and the trauma many men carry, and argues that a feminist movement that welcomes men is their way to heal.",
+ "whyNow": "Talk about boys struggling, male loneliness and 'toxic masculinity' is everywhere; hooks made a feminist case, twenty years ago, that men's emotional lives are the heart of the matter.",
+ "setting": {
+  "place": "The United States, at home, at work and in popular culture",
+  "time": "Published 2004"
+ },
+ "themes": [
+  "Masculinity",
+  "Love",
+  "Feminism",
+  "Family",
+  "Emotional health"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Frank discussion of sexuality, abuse and violence in families.",
+   "Some parents will disagree with her politics; it makes good discussion."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Where did you first learn what a man is supposed to be?",
+    "Did any part of the book describe someone you know?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does hooks mean by patriarchy, and does she make the case that it hurts men?",
+    "Why does she think boys are taught to hide feelings, and who teaches them?",
+    "What does she say love requires that patriarchy forbids?",
+    "Where do you agree with her and where do you push back?",
+    "What would it look like for a man to choose to change, in her sense?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do the boys in your family see feelings shown?",
+    "What did your father teach you about love, in words or without them?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Name one thing you want the boys and men in your life to hear from you this month."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [
+  {
+   "label": "The Will to Change",
+   "url": "https://www.simonandschuster.ca/books/The-Will-to-Change/bell-hooks/9780743456081",
+   "by": "Simon & Schuster"
+  },
+  {
+   "label": "Publishers Weekly review",
+   "url": "https://publishersweekly.com/9780743456074",
+   "by": "Publishers Weekly"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-12",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

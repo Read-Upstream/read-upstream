@@ -58,7 +58,18 @@
   }
  ],
  "further": [],
- "sources": [],
+ "sources": [
+  {
+   "label": "The Christian Bible",
+   "url": "https://smarthistory.org/the-christian-bible",
+   "by": "Smarthistory"
+  },
+  {
+   "label": "The Bible",
+   "url": "https://www.history.com/.amp/topics/religion/bible",
+   "by": "HISTORY"
+  }
+ ],
  "credits": [
   "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
  ],
