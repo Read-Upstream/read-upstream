@@ -15,7 +15,7 @@ import { cache } from "react";
 import { BOOKS, bookByTitle, bookCover, slugify, titleKey, type Book } from "@/lib/books";
 import { coverFromIsbn } from "@/lib/covers";
 import { CLUB_READS } from "@/data/club-reads";
-import { loadLocal, serviceClient, trustedChapters } from "@/lib/db";
+import { cachedTrustedChapters, loadLocal, serviceClient } from "@/lib/db";
 import { clubFacts, genreFromSubjects, type Facts } from "@/lib/catalog-facts";
 import { CLUB_BOOK_FACTS, CLUB_BOOK_GENRES } from "@/data/club-book-guides";
 
@@ -85,7 +85,7 @@ const tidy = (s: string) => s.replace(/\s+/g, " ").trim();
 /** Every book clubs have added: the ones already in the catalog (by id) and the new ones. */
 export const clubCatalog = cache(async (): Promise<{ listed: Set<number>; added: ClubBook[]; pending: Seen[] }> => {
   const seen: Seen[] = [];
-  const chapters = await trustedChapters().catch(() => []);
+  const chapters = await cachedTrustedChapters().catch(() => []);
   const vouched = new Map(chapters.map((x) => [x.chapter.id, x.approved]));
   for (const { chapter: c, approved } of chapters)
     for (const m of c.meetings)

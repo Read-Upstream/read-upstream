@@ -2,7 +2,7 @@ import Link from "next/link";
 import { clubRoot, meetingCrumb } from "@/components/Breadcrumbs";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { chapterPrivate, getChapter } from "@/lib/db";
+import { chapterPrivate, chapterForPage } from "@/lib/db";
 import { videoLabel } from "@/lib/where";
 import { currentPerson, membersOf, roleIn } from "@/lib/members";
 import { attendanceFor, detailsFor, guestsFor, headCount, meetingAddress, myRsvps, publicReviewsFor, questionsFor, reviewsFor, rsvpsFor } from "@/lib/meetings";
@@ -31,7 +31,7 @@ export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: PageProps<"/c/[slug]/m/[number]">): Promise<Metadata> {
   const { slug, number } = await params;
-  const c = await getChapter(slug).catch(() => null);
+  const c = await chapterForPage(slug).catch(() => null);
   const m = c?.meetings.find((x) => x.number === Number(number));
   return c && m ? { title: `${m.book_title ?? `No. ${m.number}`} · ${c.name}`, robots: { index: false } } : {};
 }
@@ -39,9 +39,17 @@ export async function generateMetadata({ params }: PageProps<"/c/[slug]/m/[numbe
 export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[number]">) {
   const { slug, number } = await params;
   const n = Number(number);
-  const [club, me] = await Promise.all([getChapter(slug), currentPerson()]);
-  if (!club || !club.meetings.some((x) => x.number === n)) notFound();
-  const role = me ? await roleIn(club.id, me.id) : null;
+  const [club, me] = await Promise.all([chapterForPage(slug), currentPerson()]);
+  const found = club?.meetings.find((x) => x.number === n);
+  if (!club || !found) notFound();
+  // The role, the meeting's details, the book's page and visitors' reviews come back in one round, not one after
+  // another (Jordan, 12 Dec: clicks were slow). Reviews are fetched for everyone and used only for visitors.
+  const [role, allDetails, bookPage, allPublicReviews] = await Promise.all([
+    me ? roleIn(club.id, me.id) : null,
+    detailsFor([found.id]),
+    bookPageForTitle(found.book_title),
+    publicReviewsFor([found.id]),
+  ]);
   // Visitors see the month and the city; the venue and time are for members.
   const c = role ? club : publicClub(club);
   const m = c.meetings.find((x) => x.number === n)!;
@@ -51,7 +59,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
   const meetsToday = m.date === today;
   // "Today" is for members; visitors see only the month.
   const isToday = meetsToday && Boolean(role);
-  const details = (await detailsFor([m.id]))[m.id];
+  const details = allDetails[m.id];
   const place = c.virtual || !role ? null : details.place ?? c.place;
   const time = role ? details.start_time ?? c.meeting_time : null;
 
@@ -87,7 +95,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
       : null;
   // A club open to every account: anyone signed in can answer, and yes or maybe joins them.
   const open = !role && OPEN_CLUBS.includes(c.slug) ? { mine: me ? (await myRsvps(me.id, [m.id]))[m.id] ?? null : null } : null;
-  const publicReviews = member ? [] : ((await publicReviewsFor([m.id]))[m.id] ?? []).flatMap((r) => (r.text ? [{ ...r, text: r.text }] : []));
+  const publicReviews = member ? [] : (allPublicReviews[m.id] ?? []).flatMap((r) => (r.text ? [{ ...r, text: r.text }] : []));
   const host = member?.members.find((x) => x.id === details.host_id) ?? null;
   const address = member && !c.virtual ? member.ownAddress || member.clubAddress : "";
   // Online clubs: the call link is for members only.
@@ -95,7 +103,6 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
   const index = c.meetings.findIndex((x) => x.id === m.id);
   const prev = c.meetings[index - 1];
   const next = c.meetings[index + 1];
-  const bookPage = await bookPageForTitle(m.book_title);
 
   return (
     <div className="page py-10">

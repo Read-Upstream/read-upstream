@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { shareMeta } from "@/lib/share";
-import { chapterPrivate, getChapter } from "@/lib/db";
+import { chapterPrivate, chapterForPage } from "@/lib/db";
 import { currentPerson, membersOf, openProposals, roleIn } from "@/lib/members";
 import { isKidsClub, publicWhere, AUDIENCE_LABEL } from "@/lib/clubs";
 import { MemberArea } from "./MemberArea";
@@ -14,7 +14,7 @@ export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: PageProps<"/c/[slug]">): Promise<Metadata> {
   const { slug } = await params;
-  const c = await getChapter(slug).catch(() => null);
+  const c = await chapterForPage(slug).catch(() => null);
   return c
     ? shareMeta({
         path: `/c/${c.slug}`,
@@ -27,13 +27,23 @@ export async function generateMetadata({ params }: PageProps<"/c/[slug]">): Prom
 export default async function ChapterPage({ params, searchParams }: PageProps<"/c/[slug]">) {
   const { slug } = await params;
   const { joined } = await searchParams;
-  const [c, me] = await Promise.all([getChapter(slug), currentPerson()]);
+  const [c, me] = await Promise.all([chapterForPage(slug), currentPerson()]);
   if (!c) notFound();
-  const role = me ? await roleIn(c.id, me.id) : null;
-  const member =
+  // Everything below is asked of the database in two rounds, not one query after another (Jordan, 12 Dec: clicks were
+  // slow). Round one: the visitor's role, the next meeting's details, and, for visitors, the past meetings' takes.
+  const today = todayISO();
+  const next = c.meetings.find((m) => m.date >= today);
+  const pastIds = c.meetings.filter((m) => m.date < today).map((m) => m.id);
+  const [role, nextDetails, visitorTakes] = await Promise.all([
+    me ? roleIn(c.id, me.id) : null,
+    next ? detailsFor([next.id]).then((d) => d[next.id]) : null,
+    me ? null : takesFor(pastIds, false),
+  ]);
+  // Round two, for members: what only members see.
+  const isMember = Boolean(me && role);
+  const [member, nextAddress, nextRsvp, takes] = await Promise.all([
     me && role
-      ? await (async () => {
-          const [priv, proposals, members] = await Promise.all([chapterPrivate(slug), openProposals(c.id), membersOf(c.id)]);
+      ? Promise.all([chapterPrivate(slug), openProposals(c.id), membersOf(c.id)]).then(([priv, proposals, members]) => {
           const canInvite = role === "organizer" || priv?.whoCanInvite === "members";
           const picks = priv?.mix && priv.listed ? switchUpPicks(c, priv.mix, [], undefined, 20) : [];
           return {
@@ -48,20 +58,16 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
             videoUrl: priv?.videoUrl ?? null,
             address: priv?.address ?? null,
           };
-        })()
-      : null;
-
-  const next = c.meetings.find((m) => m.date >= todayISO());
-  const nextDetails = next ? (await detailsFor([next.id]))[next.id] : null;
-  // Members only: where exactly the next meeting is.
-  const nextAddress = next && member && !c.virtual ? (await meetingAddress(next.id))?.address ?? member.address : null;
-  const nextRsvp =
-    next && me && member
-      ? await Promise.all([myRsvps(me.id, [next.id]), rsvpsFor(next.id)]).then(([mine, all]) => ({ mine: mine[next.id] ?? null, count: headCount(all) }))
-      : null;
-
-  const pastIds = c.meetings.filter((m) => m.date < todayISO()).map((m) => m.id);
-  const takes = await takesFor(pastIds, Boolean(member));
+        })
+      : null,
+    // Members only: where exactly the next meeting is (the club's own address when the meeting has none, below).
+    next && isMember && !c.virtual ? meetingAddress(next.id).then((a) => a?.address ?? null) : null,
+    next && me && isMember
+      ? Promise.all([myRsvps(me.id, [next.id]), rsvpsFor(next.id)]).then(([mine, all]) => ({ mine: mine[next.id] ?? null, count: headCount(all) }))
+      : null,
+    visitorTakes ?? takesFor(pastIds, isMember),
+  ]);
+  const nextAddressOrClub = next && member && !c.virtual ? nextAddress ?? member.address : null;
 
   return (
     <ClubPageView
@@ -71,7 +77,7 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
       role={role}
       member={member}
       nextDetails={nextDetails}
-      nextAddress={nextAddress}
+      nextAddress={nextAddressOrClub}
       nextRsvp={nextRsvp}
       homeScreen={Boolean(member) && joined === "1"}
       memberArea={
