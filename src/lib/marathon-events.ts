@@ -208,7 +208,13 @@ export async function createEvent(input: {
   throw new Error("Could not find a free address for this read-a-thon.");
 }
 
-export type OrganizerEvent = PublicEvent & { priv: EventPrivate; responses: Response[]; visibility: Visibility };
+export type OrganizerEvent = PublicEvent & {
+  priv: EventPrivate;
+  responses: Response[];
+  visibility: Visibility;
+  /** The signed-in viewer is the account that organizes it: no private link needed (Jordan, 12 Dec). */
+  onMyAccount: boolean;
+};
 
 function visibilityOf(e: EventRow): Visibility {
   return !e.listed ? "hidden" : e.is_private ? "private" : "listed";
@@ -226,7 +232,15 @@ export async function organizerEvent(slug: string, key: string): Promise<Organiz
   const rows: ResponseRow[] = db
     ? must(await db.from("marathon_responses").select("*").eq("event_id", e.id).order("created_at"))
     : (await loadLocal()).responses.filter((r) => r.event_id === e.id);
-  return { ...toPublic(e), address: e.private.address || null, priv: e.private, responses: rows.map(toResponse), visibility: visibilityOf(e) };
+  const onMyAccount = Boolean(e.organizer_id) && (await currentPerson())?.id === e.organizer_id;
+  return { ...toPublic(e), address: e.private.address || null, priv: e.private, responses: rows.map(toResponse), visibility: visibilityOf(e), onMyAccount };
+}
+
+/** The signed-in person organizes this read-a-thon through their account (for the invite page's organizer bar). */
+export async function organizesEvent(slug: string): Promise<boolean> {
+  const e = await eventBySlug(slug);
+  if (!e?.organizer_id) return false;
+  return (await currentPerson())?.id === e.organizer_id;
 }
 
 export async function updateEvent(

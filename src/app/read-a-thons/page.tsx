@@ -56,7 +56,7 @@ const OTHER = [
   "A message to paste and a QR code to share",
   "Setup notes for the harder chunks",
   "List it on the map or keep it private",
-  "A private organizer link to manage replies",
+  "Organizer tools on your account to manage replies",
   "A video playbook for running one",
 ];
 
