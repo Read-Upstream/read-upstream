@@ -11,7 +11,7 @@ export const SITE = {
   /** Where privacy questions and delete requests go (the /privacy page). The mailbox must exist before this is linked. */
   privacyEmail: "privacy@readupstream.org",
   /** The organizers of this club are the site's editors: book page suggestions are emailed to them. */
-  editorsClub: "read-upstream-parents",
+  editorsClub: "virtual-21st-century-parenting-book-club",
   supporters: [
     {
       name: "Patrol Family",
@@ -27,7 +27,13 @@ export const SITE = {
  * Clubs every Read Upstream account is invited to (Jordan, 10 Dec): their next meeting shows on
  * everyone's My Events, and answering "I'm coming" or "Maybe" joins the club.
  */
-export const OPEN_CLUBS: readonly string[] = ["read-upstream-parents"];
+export const OPEN_CLUBS: readonly string[] = ["virtual-21st-century-parenting-book-club"];
+
+/**
+ * Clubs whose web address the code above names, so Edit club doesn't let it change (it would quietly switch these
+ * features off). Change the address here and in a migration together.
+ */
+export const FIXED_ADDRESS_CLUBS: readonly string[] = [SITE.editorsClub, ...OPEN_CLUBS];
 
 /**
  * Apps that integrate with Read Upstream, listed on My Events (Jordan, 10 Dec). `id` matches

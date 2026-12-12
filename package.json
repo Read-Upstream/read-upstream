@@ -6,7 +6,7 @@
     "dev": "next dev",
     "build": "node scripts/migrate.mjs && next build",
     "start": "next start",
-    "lint": "eslint && node scripts/build_tokens.mjs --check && node scripts/check_tokens.mjs && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check_age_fit.mjs && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check_rating_merge.mjs && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check_past_books.mjs && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check_pick_math.mjs && node scripts/check_share_link_only.mjs",
+    "lint": "eslint && node scripts/build_tokens.mjs --check && node scripts/check_tokens.mjs && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check_age_fit.mjs && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check_rating_merge.mjs && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check_past_books.mjs && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check_pick_math.mjs && node scripts/check_share_link_only.mjs && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check_club_addresses.mjs",
     "tokens": "node scripts/build_tokens.mjs"
   },
   "dependencies": {

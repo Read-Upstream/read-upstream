@@ -3,7 +3,7 @@
 
 export const PROVO = {
   id: "8b0c6a0e-4f6e-4d3a-9a51-2f1f6c1d0a01",
-  slug: "provo-dads",
+  slug: "provo-dad-book-club",
   name: "Dad Book Club",
   audience: "dads" as const,
   town: "Provo, Utah",
@@ -33,7 +33,7 @@ export const PROVO = {
   ],
   // Local development only. Production keys are set in Supabase, never in the repo.
   record_key: "dev-provo-key",
-  // sha256("dev-provo-organizer"): open /c/provo-dads/organize?k=dev-provo-organizer locally.
+  // sha256("dev-provo-organizer"): open /c/provo-dad-book-club/organize (or the old /c/provo-dads/organize, which redirects)?k=dev-provo-organizer locally.
   organizer_key_hash: "b0a4703f6b4aed92cc93d1cc8e72fabdff752eee531c3b4151e93fda17909f1a",
   setup_done: true,
   // Town-level pin for the homepage map (migration 0017 sets the same in production).
@@ -44,6 +44,9 @@ export const PROVO = {
 };
 
 export const SEED_CHAPTERS = [PROVO];
+
+/** The Provo club's old address, as migration 0050 records it in production. */
+export const SEED_ADDRESS_HISTORY = [{ old_slug: "provo-dads", chapter_id: PROVO.id }];
 
 export const SEED_MEETINGS = [
   {

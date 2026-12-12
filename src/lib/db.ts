@@ -6,7 +6,8 @@ import { promises as fs } from "fs";
 import path from "path";
 import { createHash, randomBytes, randomUUID, timingSafeEqual } from "crypto";
 import type { Chapter, ChapterWithMeetings, Meeting, Notes, Results } from "./types";
-import { SEED_CHAPTERS, SEED_MEETINGS } from "./seed";
+import { SEED_ADDRESS_HISTORY, SEED_CHAPTERS, SEED_MEETINGS } from "./seed";
+import { numbered } from "./club-address";
 import { mergeRatings } from "./rating-merge";
 import { UNDATED, todayISO } from "./dates";
 import { bookCover } from "./books";
@@ -103,6 +104,10 @@ interface Store {
   upsertMeeting(m: Omit<MeetingRow, "id">): Promise<void>;
   addInterest(i: InterestInput): Promise<"ok" | "duplicate" | "rate_limited">;
   createChapter(c: Omit<ChapterRow, "id">): Promise<"ok" | "taken">;
+  /** Whether an address is a club's now or was one's before (club_address_history, 0050). */
+  addressTaken(slug: string): Promise<boolean>;
+  /** Moves a club to a new address; the old one goes in club_address_history so it redirects for good. */
+  renameChapter(id: string, slug: string): Promise<"ok" | "taken">;
   updateChapter(id: string, patch: ChapterPatch): Promise<void>;
   deleteMeeting(chapterId: string, number: number): Promise<void>;
   insertMeetings(rows: Omit<MeetingRow, "id">[]): Promise<void>;
@@ -122,7 +127,24 @@ function supabaseStore(client: SupabaseClient): Store {
       return must(await client.from("chapters").select("*").order("created_at"));
     },
     async chapterBySlug(slug) {
-      return must(await client.from("chapters").select("*").eq("slug", slug).maybeSingle());
+      const c = must(await client.from("chapters").select("*").eq("slug", slug).maybeSingle());
+      if (c) return c;
+      // An old address: the club it belonged to (a tab left open, an action sent from the old page).
+      const h = must(await client.from("club_address_history").select("chapter_id").eq("old_slug", slug).maybeSingle()) as { chapter_id: string } | null;
+      return h ? must(await client.from("chapters").select("*").eq("id", h.chapter_id).maybeSingle()) : null;
+    },
+    async addressTaken(slug) {
+      const [a, b] = await Promise.all([
+        client.from("chapters").select("id", { count: "exact", head: true }).eq("slug", slug),
+        client.from("club_address_history").select("old_slug", { count: "exact", head: true }).eq("old_slug", slug),
+      ]);
+      if (a.error || b.error) throw new Error((a.error ?? b.error)!.message);
+      return (a.count ?? 0) + (b.count ?? 0) > 0;
+    },
+    async renameChapter(id, slug) {
+      const { data, error } = await client.rpc("rename_club_address", { club: id, new_slug: slug });
+      if (error) throw new Error(error.message);
+      return data === "ok" ? "ok" : "taken";
     },
     async meetings(chapterId) {
       return must(
@@ -239,6 +261,8 @@ type LocalDB = {
   notes: NotesRow[];
   ratings: RatingRow[];
   interest: (InterestInput & { id: string; created_at: string })[];
+  /** Old club addresses (0050). Optional so older local files still load. */
+  address_history?: { old_slug: string; chapter_id: string; created_at: string }[];
   // Member accounts (see members.ts). Optional so older local files still load.
   people?: { id: string; email: string; name: string; password_hash: string; created_at: string; email_reminders?: boolean; club_emails?: boolean; last_initial?: boolean }[];
   password_resets?: { token_hash: string; person_id: string; expires_at: string; used_at: string | null; created_at: string }[];
@@ -295,6 +319,7 @@ export async function loadLocal(): Promise<LocalDB> {
       notes: [],
       ratings: [],
       interest: [],
+      address_history: SEED_ADDRESS_HISTORY.map((h) => ({ ...h, created_at: new Date().toISOString() })),
     };
     await saveLocal(db);
     return db;
@@ -325,7 +350,29 @@ const localStore: Store = {
     return (await loadLocal()).chapters;
   },
   async chapterBySlug(slug) {
-    return (await loadLocal()).chapters.find((c) => c.slug === slug) ?? null;
+    const db = await loadLocal();
+    const c = db.chapters.find((x) => x.slug === slug);
+    if (c) return c;
+    const h = db.address_history?.find((x) => x.old_slug === slug);
+    return (h && db.chapters.find((x) => x.id === h.chapter_id)) ?? null;
+  },
+  async addressTaken(slug) {
+    const db = await loadLocal();
+    return db.chapters.some((x) => x.slug === slug) || Boolean(db.address_history?.some((x) => x.old_slug === slug));
+  },
+  async renameChapter(id, slug) {
+    const r = await mutate((db) => {
+      const c = db.chapters.find((x) => x.id === id);
+      if (!c) return "taken";
+      if (c.slug === slug) return "ok";
+      const h = (db.address_history ??= []);
+      if (db.chapters.some((x) => x.slug === slug) || h.some((x) => x.old_slug === slug && x.chapter_id !== id)) return "taken";
+      db.address_history = h.filter((x) => x.old_slug !== slug);
+      db.address_history.push({ old_slug: c.slug, chapter_id: id, created_at: new Date().toISOString() });
+      c.slug = slug;
+      return "ok";
+    });
+    return r as "ok" | "taken";
   },
   async meetings(chapterId) {
     return (await loadLocal()).meetings
@@ -747,7 +794,9 @@ export async function createClub(c: NewClub): Promise<{ slug: string; key: strin
   if ((await s.recentChaptersFrom(c.ip_hash)) >= MAX_CLUBS_PER_DAY) return "rate_limited";
   const key = newKey(12);
   for (let i = 1; i <= 50; i++) {
-    const slug = i === 1 ? c.baseSlug : `${c.baseSlug}-${i}`;
+    const slug = numbered(c.baseSlug, i);
+    // An old address keeps pointing at its club, so a new club can't have it.
+    if (await s.addressTaken(slug)) continue;
     const r = await s.createChapter({
       slug,
       name: c.name,
@@ -910,6 +959,11 @@ export async function authorizeOrganizer(slug: string, key: string): Promise<Org
   const c = await store().chapterBySlug(slug);
   if (!c || !keyMatches(c, key)) return null;
   return organizerViewFor(slug);
+}
+
+/** Gives a club a new web address. The old one redirects for good. */
+export async function renameClubAddress(chapterId: string, slug: string) {
+  return store().renameChapter(chapterId, slug);
 }
 
 export async function updateClub(chapterId: string, patch: ChapterPatch) {

@@ -127,7 +127,7 @@ export function ClubBenefits({ kind }: { kind: "new" | "existing" }) {
         <MembersGet />
       </div>
       <p className="mt-8 text-fg-muted">
-        No ads, no affiliate links. See a club in action: <Link href="/c/provo-dads" className="link">Dad Book Club</Link> in Provo.
+        No ads, no affiliate links. See a club in action: <Link href="/c/provo-dad-book-club" className="link">Dad Book Club</Link> in Provo.
       </p>
     </section>
   );

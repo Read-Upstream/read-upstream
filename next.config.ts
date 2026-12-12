@@ -16,9 +16,8 @@ const nextConfig: NextConfig = {
     },
   },
   async redirects() {
-    // A duplicate Provo page; the club lives at /c/provo-dads (migration 0015).
+    // Old club addresses (like /c/provo-dads) redirect in src/proxy.ts, from club_address_history (migration 0050).
     return [
-      { source: "/c/provo-dads-2/:path*", destination: "/c/provo-dads/:path*", permanent: false },
       // "Marathons" became "Read-a-thons" (10 Dec 2026). Old links, invites and open data keep working.
       { source: "/marathons", destination: "/read-a-thons", permanent: true },
       { source: "/marathons/:path*", destination: "/read-a-thons/:path*", permanent: true },

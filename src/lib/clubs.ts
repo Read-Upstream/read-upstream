@@ -52,15 +52,6 @@ export function suggestName(audience: Audience, town: string, virtual = false) {
   return `${kind}Book Club`;
 }
 
-const SLUG_WORD: Record<Audience, string> = {
-  adults: "readers",
-  parents: "parents",
-  dads: "dads",
-  moms: "moms",
-  kids: "kids",
-  family: "families",
-};
-
 export function slugify(s: string) {
   return s
     .normalize("NFKD")
@@ -70,11 +61,6 @@ export function slugify(s: string) {
     .replace(/^-+|-+$/g, "")
     .slice(0, 40)
     .replace(/-+$/g, "");
-}
-
-export function baseSlug(audience: Audience, town: string, virtual = false) {
-  const where = slugify(cityOf(town)) || (virtual ? "virtual" : "club");
-  return `${virtual && town.trim() ? "virtual-" : ""}${where}-${SLUG_WORD[audience]}`;
 }
 
 /** Starting points for a club's book criteria. Organizers tick, edit or add their own. */

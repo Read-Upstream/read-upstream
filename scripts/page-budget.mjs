@@ -6,7 +6,7 @@ const BUDGET_MS = Number(process.env.BUDGET_MS || 3000);
 const PAGES = [
   "/", "/books", "/lists", "/clubs", "/read-a-thons", "/bring", "/start", "/developers", "/privacy",
   "/books/themes", "/books/map", "/books/1984", "/books/the-new-dark-ages", "/books/beloved",
-  "/c/provo-dads", "/c/provo-dads/m/1", "/c/bentonville-readers", "/signin", "/me", "/organizer",
+  "/c/provo-dad-book-club", "/c/provo-dad-book-club/m/1", "/c/bentonville-man-book-club", "/signin", "/me", "/organizer",
 ];
 
 async function time(path, rsc) {
