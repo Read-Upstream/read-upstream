@@ -10,5 +10,10 @@
   "Oedipus the King": {"_why": "Ancient; the sheet had no year. First staged in Athens c. 429 BC.", "y": -429},
   "Nicomachean Ethics": {"_why": "Ancient; the sheet had no year. Aristotle's lectures are usually dated c. 340 BC.", "y": -340},
   "The Tale of Genji": {"_why": "The sheet had no year. Written in the early 1000s; c. 1010 is the usual date.", "y": 1010},
-  "Stamped: Racism, Antiracism, and You": {"_why": "The sheet gave 2016, the year of Kendi's Stamped from the Beginning. Reynolds's remix came out March 10, 2020 (Little, Brown Books for Young Readers).", "y": 2020}
+  "Stamped: Racism, Antiracism, and You": {"_why": "The sheet gave 2016, the year of Kendi's Stamped from the Beginning. Reynolds's remix came out March 10, 2020 (Little, Brown Books for Young Readers).", "y": 2020},
+  "In Search of Lost Time": {"_why": "The sheet had no year. The first volume, Swann's Way, came out in 1913.", "y": 1913},
+  "The Canterbury Tales": {"_why": "The sheet had no year. Chaucer wrote the tales from about 1387 until his death in 1400, leaving them unfinished.", "y": 1400},
+  "The Art of War": {"_why": "Ancient; the sheet had no year. Traditionally dated to the 5th century BC; c. 500 BC used.", "y": -500},
+  "Andersen's Fairy Tales": {"_why": "The sheet had no year. Andersen's first booklet of fairy tales came out in 1835.", "y": 1835},
+  "Constitution of the United States": {"_why": "The sheet had no author. Written by the Constitutional Convention in Philadelphia and signed September 17, 1787.", "a": "Constitutional Convention"}
 }

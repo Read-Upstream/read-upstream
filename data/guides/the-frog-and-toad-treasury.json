@@ -35,5 +35,22 @@
  ],
  "last": [
   "Write a letter to a friend."
+ ],
+ "sources": [
+  {
+   "label": "Frog and Toad Are Friends",
+   "url": "https://icanread.com/9780064440202/frog-and-toad-are-friends",
+   "by": "I Can Read (HarperCollins)"
+  },
+  {
+   "label": "Frog and Toad Together",
+   "url": "https://www.icanread.com/9780060239596/frog-and-toad-together",
+   "by": "I Can Read (HarperCollins)"
+  },
+  {
+   "label": "Days with Frog and Toad",
+   "url": "https://www.icanread.com/9780060239633/days-with-frog-and-toad",
+   "by": "I Can Read (HarperCollins)"
+  }
  ]
 }

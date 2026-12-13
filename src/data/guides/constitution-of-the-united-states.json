@@ -55,7 +55,18 @@
   }
  ],
  "further": [],
- "sources": [],
+ "sources": [
+  {
+   "label": "The Constitution of the United States",
+   "url": "https://www.archives.gov/milestone-documents/constitution",
+   "by": "National Archives"
+  },
+  {
+   "label": "Drafting the U.S. Constitution",
+   "url": "https://prologue.blogs.archives.gov/2022/09/12/drafting-the-u-s-constitution",
+   "by": "National Archives"
+  }
+ ],
  "credits": [
   "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
  ],

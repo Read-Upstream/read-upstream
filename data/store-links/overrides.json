@@ -242,5 +242,113 @@
     "isbn13": "9781250199591",
     "isbn10": "125019959X",
     "asin": "125019959X"
+  },
+  "in-search-of-lost-time": {
+    "_why": "Open data had no ISBN. Modern Library six-volume set (Moncrieff, Kilmartin and Mayor, revised by Enright), per penguinrandomhouse.com.",
+    "isbn13": "9780812969641",
+    "isbn10": "0812969642",
+    "asin": "0812969642"
+  },
+  "the-idiot": {
+    "_why": "Open data had no ISBN. Vintage Classics paperback, Pevear and Volokhonsky translation, per penguinrandomhouse.com.",
+    "isbn13": "9780375702242",
+    "isbn10": "0375702245",
+    "asin": "0375702245"
+  },
+  "the-heart-of-the-matter": {
+    "_why": "Open data had no ISBN. Penguin Classics Deluxe paperback, per penguinrandomhouse.com.",
+    "isbn13": "9780142437995",
+    "isbn10": "0142437999",
+    "asin": "0142437999"
+  },
+  "the-gulag-archipelago-vol-1-vol-2-vol-3": {
+    "_why": "Open data had no ISBN. Harper Perennial Modern Classics, Volume 1 of the three-volume edition.",
+    "isbn13": "9780061253713",
+    "isbn10": "0061253715",
+    "asin": "0061253715"
+  },
+  "go-tell-it-on-the-mountain": {
+    "_why": "Open data had no ISBN. Vintage International paperback, per penguinrandomhouse.com.",
+    "isbn13": "9780375701870",
+    "isbn10": "0375701877",
+    "asin": "0375701877"
+  },
+  "the-golden-notebook": {
+    "_why": "Open data had no ISBN. Harper Perennial Deluxe paperback.",
+    "isbn13": "9780061582486",
+    "isbn10": "0061582484",
+    "asin": "0061582484"
+  },
+  "from-the-mixed-up-files-of-mrs-basil-e-frankweiler": {
+    "_why": "Open data had no ISBN. Atheneum paperback.",
+    "isbn13": "9780689711817",
+    "isbn10": "0689711816",
+    "asin": "0689711816"
+  },
+  "fahrenheit-451": {
+    "_why": "Open data had no ISBN. Simon & Schuster paperback, per simonandschuster.com.",
+    "isbn13": "9781451673319",
+    "isbn10": "1451673310",
+    "asin": "1451673310"
+  },
+  "the-day-of-the-locust": {
+    "_why": "Open data had no ISBN. New Directions paperback reissue, per ndbooks.com.",
+    "isbn13": "9780811224611",
+    "isbn10": "0811224619",
+    "asin": "0811224619"
+  },
+  "the-da-vinci-code": {
+    "_why": "Open data had no ISBN. Anchor paperback.",
+    "isbn13": "9780307474278",
+    "isbn10": "0307474275",
+    "asin": "0307474275"
+  },
+  "david-copperfield": {
+    "_why": "Open data had no ISBN. Penguin Classics, edited by Jeremy Tambling, per penguinrandomhouse.com.",
+    "isbn13": "9780140439441",
+    "isbn10": "0140439447",
+    "asin": "0140439447"
+  },
+  "a-confederacy-of-dunces": {
+    "_why": "Open data had no ISBN. Grove Press paperback.",
+    "isbn13": "9780802130204",
+    "isbn10": "0802130208",
+    "asin": "0802130208"
+  },
+  "a-clockwork-orange": {
+    "_why": "Open data had no ISBN. W. W. Norton paperback, per wwnorton.co.uk.",
+    "isbn13": "9780393341768",
+    "isbn10": "0393341763",
+    "asin": "0393341763"
+  },
+  "the-brief-wondrous-life-of-oscar-wao": {
+    "_why": "Open data had no ISBN. Riverhead paperback, per penguinrandomhouse.com.",
+    "isbn13": "9781594483295",
+    "isbn10": "1594483299",
+    "asin": "1594483299"
+  },
+  "the-autobiography-of-malcolm-x": {
+    "_why": "Open data had no ISBN. Ballantine paperback.",
+    "isbn13": "9780345350688",
+    "isbn10": "0345350685",
+    "asin": "0345350685"
+  },
+  "atlas-shrugged": {
+    "_why": "Open data had no ISBN. Signet paperback, per penguinrandomhouse.com.",
+    "isbn13": "9780451191144",
+    "isbn10": "0451191145",
+    "asin": "0451191145"
+  },
+  "the-art-of-war": {
+    "_why": "Open data had no ISBN. Oxford University Press paperback, Samuel B. Griffith translation.",
+    "isbn13": "9780195014761",
+    "isbn10": "0195014766",
+    "asin": "0195014766"
+  },
+  "all-the-kings-men": {
+    "_why": "Open data had no ISBN. Harcourt paperback.",
+    "isbn13": "9780156004800",
+    "isbn10": "0156004801",
+    "asin": "0156004801"
   }
 }
