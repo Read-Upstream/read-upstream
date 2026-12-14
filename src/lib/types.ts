@@ -22,6 +22,8 @@ export type Chapter = {
   open_signup: boolean;
   /** Taking new members: anyone with an account can join from the club page, no invite link needed (0044). */
   open_join: boolean;
+  /** Come even if you didn't finish the book; spoilers are allowed (0051). */
+  spoilers_ok?: boolean;
   /** How the club's times show: "8 PM" (12h, default) or "20:00" (24h). */
   time_format: "12h" | "24h";
 };

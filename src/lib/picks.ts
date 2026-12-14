@@ -9,7 +9,7 @@ import { zonedInstant } from "./where";
 import { SITE } from "./site";
 import { setProposalStatus, type Member } from "./members";
 import type { ChapterWithMeetings } from "./types";
-import { attendanceWeights, nextProposer, proposerOrder, tally, type InLine, type Weight } from "./pick-math";
+import { attendanceWeights, nextProposer, proposerOrder, tally, wheelCycle, wheelEntrants, type InLine, type Weight } from "./pick-math";
 
 /**
  * Book picks by turns (migration 0045): one member proposes three books, everyone votes for a first and a last
@@ -25,6 +25,8 @@ export type RoundStatus = "proposing" | "voting" | "tied" | "closed" | "cancelle
 export type RoundRow = {
   id: string;
   chapter_id: string;
+  /** "wheel" (0051): drawn from who came and hasn't picked this time around, and they choose one book. */
+  method?: "turns" | "wheel" | null;
   proposer_id: string | null;
   /** The line when the pick started, kept so members can see how the proposer was chosen. (Before 12 Dec: draw chances.) */
   odds: { person_id: string; name: string; earned?: number; had?: number; owed?: number; chance?: number }[] | null;
@@ -53,6 +55,7 @@ export type Round = RoundRow & { options: OptionRow[]; votes: VoteRow[] };
 
 const OPEN: RoundStatus[] = ["proposing", "voting", "tied"];
 export const isOpen = (r: Pick<RoundRow, "status">) => OPEN.includes(r.status);
+export const isWheel = (r: Pick<RoundRow, "method">) => r.method === "wheel";
 
 function must<T>(res: { data: T | null; error: { message: string } | null }): T {
   if (res.error) throw new Error(res.error.message);
@@ -150,7 +153,37 @@ export type PickState = {
   drawFrom: { number: number; came: number } | null;
   /** The latest meeting has no attendance marked yet (and the club does mark it): mark it before drawing. */
   markFirst: number | null;
+  /** Spin the wheel: who goes on it now, and who has already picked this time around. */
+  wheel: Wheel;
 };
+
+export type Wheel = {
+  /** Members who came to the latest meeting and haven't picked this time around. */
+  on: { id: string; name: string }[];
+  /** Everyone here has picked already, so they all go back on: a new time around. */
+  fresh: boolean;
+  /** Members who have picked this time around, in order. */
+  had: { id: string; name: string }[];
+  /** Members who haven't picked yet this time around, here or not. */
+  waiting: { id: string; name: string }[];
+  /** The meeting the wheel is filled from: the latest one held, with attendance marked. */
+  from: number | null;
+};
+
+/** Who goes on the wheel: members at the latest meeting who haven't picked since everyone last went back on. */
+export function wheelOf(members: Member[], rounds: Round[], present: Set<string>, from: number | null): Wheel {
+  const name = new Map(members.map((m) => [m.id, m.name]));
+  const picks = rounds.filter((r) => isWheel(r) && !isOpen(r));
+  const { had } = wheelCycle(
+    members.map((m) => m.id),
+    picks,
+  );
+  const here = members.filter((m) => present.has(m.id)).map((m) => m.id);
+  const { on, fresh } = wheelEntrants(here, had);
+  const done = new Set(had);
+  const named = (id: string) => ({ id, name: name.get(id) ?? "A member" });
+  return { on: on.map(named), fresh, had: had.map(named), waiting: members.filter((m) => !done.has(m.id)).map((m) => named(m.id)), from };
+}
 
 /** Everything the pick page needs, worked out from rows already fetched, after settling a round whose time is up. */
 export async function pickState(c: ChapterWithMeetings, members: Member[], rounds: Round[], participation: Participation): Promise<PickState> {
@@ -179,9 +212,10 @@ export async function pickState(c: ChapterWithMeetings, members: Member[], round
   const present = new Set([...came].filter((id) => memberIds.has(id)));
   const drawFrom = marked && latest && present.size ? { number: latest.number, came: present.size } : null;
   const markFirst = marked && latest && !present.size ? latest.number : null;
-  const order = proposerOrder(weights, rounds.filter((r) => !isOpen(r)), c.id);
+  const order = proposerOrder(weights, rounds.filter((r) => !isOpen(r) && !isWheel(r)), c.id);
   const up = nextProposer(order, drawFrom ? present : null);
-  return { rounds, current, weights, marked, order, up, drawFrom, markFirst };
+  const wheel = wheelOf(members, rounds, present, drawFrom?.number ?? null);
+  return { rounds, current, weights, marked, order, up, drawFrom, markFirst, wheel };
 }
 
 // ---------- Writing ----------
@@ -200,12 +234,23 @@ async function patchRound(id: string, patch: Partial<RoundRow>) {
 
 /** Starts a pick with `proposer` (the first in line who is here), keeping the whole line with it. */
 export async function startRound(chapterId: string, order: InLine[], proposer: string): Promise<"open" | RoundRow> {
-  const who = proposer;
+  return insertRound({
+    chapter_id: chapterId,
+    proposer_id: proposer,
+    odds: order.map((o) => ({ person_id: o.person_id, name: o.name, earned: Math.round(o.earned * 1000) / 1000, had: o.had, owed: Math.round(o.owed * 100) / 100 })),
+  });
+}
+
+/** Spins the wheel: whoever it lands on (`picker`, drawn by the caller) chooses the next book. Keeps who was on it. */
+export async function startWheel(chapterId: string, on: { id: string; name: string }[], picker: string): Promise<"open" | RoundRow> {
+  return insertRound({ chapter_id: chapterId, method: "wheel", proposer_id: picker, odds: on.map((o) => ({ person_id: o.id, name: o.name })) });
+}
+
+async function insertRound(start: Pick<RoundRow, "chapter_id" | "proposer_id" | "odds"> & { method?: "wheel" }): Promise<"open" | RoundRow> {
+  const chapterId = start.chapter_id;
   const row: RoundRow = {
     id: randomUUID(),
-    chapter_id: chapterId,
-    proposer_id: who,
-    odds: order.map((o) => ({ person_id: o.person_id, name: o.name, earned: Math.round(o.earned * 1000) / 1000, had: o.had, owed: Math.round(o.owed * 100) / 100 })),
+    ...start,
     status: "proposing",
     voting_ends: null,
     closes_at_meeting: null,
@@ -216,6 +261,7 @@ export async function startRound(chapterId: string, order: InLine[], proposer: s
   };
   const db = serviceClient();
   if (db) {
+    // A turns pick leaves method out, so it saves before migration 0051 has run too.
     const { error } = await db.from("pick_rounds").insert(row);
     if (error) {
       if (/pick_rounds_one_open|duplicate/i.test(error.message)) return "open";
@@ -267,6 +313,21 @@ export async function openVoting(roundId: string, options: NewOption[], ends: st
     const r = (l.pick_rounds ?? []).find((x) => x.id === roundId);
     if (r && r.status === "proposing") Object.assign(r, { status: "voting", voting_ends: ends, closes_at_meeting: meeting });
   });
+}
+
+/** The wheel's pick: their one book, which becomes the club's next book straight away. */
+export async function chooseBook(c: ChapterWithMeetings, r: Round, book: NewOption): Promise<Round> {
+  const row: OptionRow = { ...book, position: 1, id: randomUUID(), round_id: r.id };
+  const db = serviceClient();
+  if (db) {
+    must(await db.from("pick_options").delete().eq("round_id", r.id));
+    must(await db.from("pick_options").insert(row));
+  } else {
+    await mutate((l) => {
+      l.pick_options = (l.pick_options ?? []).filter((o) => o.round_id !== r.id).concat([row]);
+    });
+  }
+  return finish(c, { ...r, options: [row] }, row.id);
 }
 
 export async function castVote(v: Omit<VoteRow, "updated_at">) {
@@ -336,6 +397,6 @@ export function lineup(c: ChapterWithMeetings, members: Member[], rounds: Round[
     todayISO(),
     participation.finished,
   );
-  const order = proposerOrder(weights, rounds, c.id).filter((o) => o.earned > 0);
+  const order = proposerOrder(weights, rounds.filter((r) => !isWheel(r)), c.id).filter((o) => o.earned > 0);
   return order[0] ? { up: order[0], runnerUp: order[1] ?? null } : null;
 }

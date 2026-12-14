@@ -68,3 +68,25 @@ if (!lengthCheck([{}, {}, {}], "pages", null).ok) fail("no limit", 0);
 if (lengthCheck([{ pages: 250 }, { pages: 300 }, { pages: 800 }], "pages", 300, "hard").ok) fail("hard cap", 0);
 if (!lengthCheck([{ pages: 250 }, { pages: 300 }, { pages: 290 }], "pages", 300, "hard").ok) fail("hard cap ok", 0);
 console.log("check_pick_math: ok");
+
+// Spin the wheel (Jordan, 14 Dec): who's on it, and when everyone goes back on.
+{
+  const { wheelCycle, wheelEntrants } = await import("../src/lib/pick-math.ts");
+  const ids = ["a", "b", "c"];
+  const pick = (id, day, status = "closed") => ({ proposer_id: id, status, created_at: `2026-0${day}-01T00:00:00Z` });
+  let cy = wheelCycle(ids, []);
+  if (cy.had.length || cy.turn !== 1) fail("no picks yet", cy);
+  cy = wheelCycle(ids, [pick("b", 2), pick("a", 1), pick("c", 3, "cancelled")]);
+  if (cy.had.join() !== "a,b" || cy.turn !== 1) fail("a and b have picked; a cancelled pick doesn't count", cy);
+  let w = wheelEntrants(["a", "c"], cy.had);
+  if (w.on.join() !== "c" || w.fresh) fail("only c is here and hasn't picked", w);
+  cy = wheelCycle(ids, [pick("a", 1), pick("b", 2), pick("c", 3)]);
+  if (cy.had.length || cy.turn !== 2) fail("everyone has picked: everyone goes back on", cy);
+  w = wheelEntrants(["a", "b"], ["a", "b"]);
+  if (w.on.join() !== "a,b" || !w.fresh) fail("everyone here has picked: a new time around", w);
+  cy = wheelCycle(ids, [pick("a", 1), pick("b", 2), pick("a", 3)]);
+  if (cy.had.join() !== "a" || cy.turn !== 2) fail("a picked again: a new time around started then", cy);
+  cy = wheelCycle(["a", "b"], [pick("a", 1), pick("x", 2)]);
+  if (cy.had.join() !== "a") fail("a former member's pick isn't listed", cy);
+  if (wheelEntrants([], []).on.length) fail("nobody here, nobody on the wheel", 0);
+}

@@ -11,7 +11,7 @@ import { Stars } from "@/components/Stars";
 import { CopyShare } from "@/components/CopyShare";
 import { IconEdit } from "@/components/Icons";
 import { HomeScreenSteps } from "@/components/HomeScreenSteps";
-import { AudienceIcon, CalendarIcon, MembersIcon, PinIcon, ShelfIcon, VideoIcon } from "@/components/ClubIcons";
+import { AudienceIcon, CalendarIcon, MembersIcon, PinIcon, RecordIcon, ShelfIcon, VideoIcon } from "@/components/ClubIcons";
 import { initials } from "@/lib/names";
 import { videoLabel, zoneShort } from "@/lib/where";
 import { AUDIENCE_LABEL, cityOf, nextSession, placeName, rsvpable, publicClub, publicWhere, takesNewMembers } from "@/lib/clubs";
@@ -127,6 +127,13 @@ export function ClubPageView({ c: club, signedIn, role, member, memberCount = 0,
           <li className="flex items-center gap-2">
             <ShelfIcon size={22} />
             <span>Meeting since {monthLabel(c.founded)}</span>
+          </li>
+        )}
+        {/* David Evans's norm, if the club turns it on in Edit club (Jordan, 14 Dec). */}
+        {c.spoilers_ok && (
+          <li className="flex items-center gap-2">
+            <RecordIcon size={22} />
+            <span>Come even if you didn&rsquo;t finish the book. Spoilers are allowed.</span>
           </li>
         )}
         {/* Above the fold for everyone (Jordan, 12 Dec). Members can jump to who's in; visitors get the number only. */}

@@ -196,3 +196,47 @@ export function lengthLabel(b: Length, measure: Measure) {
   const m = Math.round((b.hours - h) * 60);
   return m ? `${h} hr ${m} min listening` : `${h} hr listening`;
 }
+
+// ---------- Spin the wheel ----------
+//
+// David Evans's family book club (running since 2000), built in by Jordan on 14 Dec: only members at the meeting who
+// haven't picked yet this time around go on the wheel; whoever it lands on chooses the next book. Once every member
+// has had a turn, everyone goes back on. If everyone at the meeting has already had a turn while some who stayed home
+// haven't, the wheel would be empty, so a new time around starts with everyone who is there.
+
+export type WheelPick = { proposer_id: string | null; status: string; created_at: string };
+
+/**
+ * Who has picked since everyone last went back on the wheel, from the club's wheel picks (any order) and its members
+ * now. `turn` counts the times around, from 1. A pick by someone who had already picked means a new time around
+ * started then (the empty-wheel case above).
+ */
+export function wheelCycle(memberIds: string[], picks: WheelPick[]): { had: string[]; turn: number } {
+  const members = new Set(memberIds);
+  const done = picks.filter((p) => p.status !== "cancelled" && p.proposer_id).sort((a, b) => a.created_at.localeCompare(b.created_at));
+  let had = new Set<string>();
+  let turn = 1;
+  for (const p of done) {
+    if (had.has(p.proposer_id!)) {
+      had = new Set();
+      turn++;
+    }
+    had.add(p.proposer_id!);
+    if (members.size && [...members].every((id) => had.has(id))) {
+      had = new Set();
+      turn++;
+    }
+  }
+  return { had: [...had].filter((id) => members.has(id)), turn };
+}
+
+/**
+ * Who goes on the wheel: the members here (`present`) who haven't picked this time around. When all of them have,
+ * everyone here goes back on and a new time around starts (`fresh`).
+ */
+export function wheelEntrants(present: string[], had: string[]): { on: string[]; fresh: boolean } {
+  const done = new Set(had);
+  const on = present.filter((id) => !done.has(id));
+  if (on.length || !present.length) return { on, fresh: false };
+  return { on: [...present], fresh: true };
+}
