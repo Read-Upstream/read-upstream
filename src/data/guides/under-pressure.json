@@ -55,7 +55,18 @@
   }
  ],
  "further": [],
- "sources": [],
+ "sources": [
+  {
+   "label": "Under Pressure",
+   "url": "https://www.penguinrandomhouse.com/books/isbn/9780399180071",
+   "by": "Penguin Random House"
+  },
+  {
+   "label": "Review",
+   "url": "https://kirkusreviews.com/book-reviews/lisa-damour/under-pressure-damour",
+   "by": "Kirkus Reviews"
+  }
+ ],
  "credits": [
   "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
  ],

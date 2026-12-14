@@ -36,5 +36,17 @@
  ],
  "last": [
   "There's no place like home."
+ ],
+ "sources": [
+  {
+   "label": "The Wizard of Oz: An American Fairy Tale",
+   "url": "https://loc.gov/exhibits/oz",
+   "by": "Library of Congress"
+  },
+  {
+   "label": "The Wonderful Wizard of Oz (free ebook)",
+   "url": "https://standardebooks.org/ebooks/l-frank-baum/the-wonderful-wizard-of-oz",
+   "by": "Standard Ebooks"
+  }
  ]
 }

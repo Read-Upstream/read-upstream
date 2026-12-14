@@ -356,5 +356,107 @@
     "isbn13": "9780593236598",
     "isbn10": "0593236599",
     "asin": "0593236599"
+  },
+  "girls-on-the-edge": {
+    "_why": "Open data had no ISBN. Basic Books paperback, new edition, per hachettebookgroup.com.",
+    "isbn13": "9781541617803",
+    "isbn10": "1541617800",
+    "asin": "1541617800"
+  },
+  "you-should-see-me-in-a-crown": {
+    "_why": "Open data had no ISBN. Scholastic paperback, per scholastic.ca.",
+    "isbn13": "9781338503296",
+    "isbn10": "1338503294",
+    "asin": "1338503294"
+  },
+  "your-erroneous-zones": {
+    "_why": "Open data had no ISBN. Harper Perennial paperback.",
+    "isbn13": "9780060919764",
+    "isbn10": "0060919760",
+    "asin": "0060919760"
+  },
+  "young-fu-of-the-upper-yangtze": {
+    "_why": "Open data had no ISBN. Square Fish paperback, per us.macmillan.com.",
+    "isbn13": "9780312380076",
+    "isbn10": "0312380070",
+    "asin": "0312380070"
+  },
+  "the-year-of-magical-thinking": {
+    "_why": "Open data had no ISBN. Vintage International paperback.",
+    "isbn13": "9781400078431",
+    "isbn10": "1400078431",
+    "asin": "1400078431"
+  },
+  "a-year-down-yonder": {
+    "_why": "Open data had no ISBN. Puffin paperback, per penguinrandomhouse.com.",
+    "isbn13": "9780142300701",
+    "isbn10": "0142300705",
+    "asin": "0142300705"
+  },
+  "the-womens-room": {
+    "_why": "Open data had no ISBN. Penguin paperback, per penguinrandomhouse.com.",
+    "isbn13": "9780143114505",
+    "isbn10": "0143114506",
+    "asin": "0143114506"
+  },
+  "wolf-totem": {
+    "_why": "Open data had no ISBN. Penguin paperback, Howard Goldblatt translation.",
+    "isbn13": "9780143115144",
+    "isbn10": "0143115146",
+    "asin": "0143115146"
+  },
+  "woke-a-young-poets-call-to-justice": {
+    "_why": "Open data had no ISBN. Roaring Brook Press hardcover, per us.macmillan.com.",
+    "isbn13": "9781250311207",
+    "isbn10": "1250311209",
+    "asin": "1250311209"
+  },
+  "a-wish-in-the-dark": {
+    "_why": "Open data had no ISBN. Candlewick hardcover.",
+    "isbn13": "9781536204940",
+    "isbn10": "1536204943",
+    "asin": "1536204943"
+  },
+  "the-wings-of-the-dove": {
+    "_why": "Open data had no ISBN. Penguin Classics, edited by Millicent Bell, per penguin.co.uk.",
+    "isbn13": "9780141441283",
+    "isbn10": "0141441283",
+    "asin": "0141441283"
+  },
+  "who-moved-my-cheese": {
+    "_why": "Open data had no ISBN. Putnam hardcover, per penguinrandomhouse.com.",
+    "isbn13": "9780399144462",
+    "isbn10": "0399144463",
+    "asin": "0399144463"
+  },
+  "when-we-cease-to-understand-the-world": {
+    "_why": "Open data had no ISBN. New York Review Books paperback, Adrian Nathan West translation.",
+    "isbn13": "9781681375663",
+    "isbn10": "1681375664",
+    "asin": "1681375664"
+  },
+  "when-stars-are-scattered": {
+    "_why": "Open data had no ISBN. Dial paperback.",
+    "isbn13": "9780525553915",
+    "isbn10": "0525553916",
+    "asin": "0525553916"
+  },
+  "the-wheel-on-the-school": {
+    "_why": "Open data had no ISBN. HarperTrophy paperback.",
+    "isbn13": "9780064400213",
+    "isbn10": "0064400212",
+    "asin": "0064400212"
+  },
+  "what-happened-to-you": {
+    "_why": "Open data had no ISBN. Little, Brown Books for Young Readers hardcover, per hachettebookgroup.com.",
+    "isbn13": "9780316506472",
+    "isbn10": "0316506478",
+    "asin": "0316506478"
+  },
+  "weetzie-bat": {
+    "_why": "Open data had no ISBN. HarperTeen paperback.",
+    "isbn13": "9780060736255",
+    "isbn10": "0060736259",
+    "asin": "0060736259"
   }
 }
