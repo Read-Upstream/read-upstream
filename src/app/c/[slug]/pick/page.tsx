@@ -6,10 +6,12 @@ import { PageTitle } from "@/components/PageTitle";
 import { getChapter, pickRulesOf, rawChapter } from "@/lib/db";
 import { currentPerson, membersOf, openProposals, roleIn } from "@/lib/members";
 import { isKidsClub } from "@/lib/clubs";
-import { attendanceOf, pickState, roundsOf, type Round } from "@/lib/picks";
+import { attendanceOf, isWheel, pickState, roundsOf, type Round } from "@/lib/picks";
+import { todayISO } from "@/lib/dates";
 import { tally } from "@/lib/pick-math";
 import { WEIGHTED_VOTING, WeightedVotingTip } from "@/components/WeightedVoting";
 import { PickClient, type Ballot, type PickView, type ResultView } from "./PickClient";
+import { WheelClient, type WheelView } from "./WheelClient";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Weighted representation voting", robots: { index: false } };
@@ -80,6 +82,58 @@ export default async function PickPage({ params }: PageProps<"/c/[slug]/pick">) 
   const rules = pickRulesOf(raw ?? {});
   const state = await pickState(c, members, rounds, attendance);
   const names = new Map(members.map((m) => [m.id, m.name]));
+  const proposalsView = proposals.map((p) => ({ id: p.id, title: p.title, author: p.author, cover: p.cover_url, by: p.by }));
+
+  if (raw?.book_picking === "wheel") {
+    const cur = state.current && isWheel(state.current) ? state.current : null;
+    const w = state.wheel;
+    const onNow = new Set(w.on.map((p) => p.id));
+    // With no attendance marked on the latest meeting held, the organizer marks it before spinning.
+    const held = c.meetings.filter((m) => m.date <= todayISO());
+    const latest = held[held.length - 1];
+    const wheel: WheelView = {
+      slug: c.slug,
+      forKids: isKidsClub(c.audience),
+      meId: me.id,
+      isOrganizer: role === "organizer",
+      on: cur ? (cur.odds ?? []).map((o) => ({ id: o.person_id, name: names.get(o.person_id) ?? o.name })) : w.on,
+      fresh: w.fresh,
+      had: w.had,
+      away: w.waiting.filter((p) => !onNow.has(p.id)),
+      from: w.from,
+      markFirst: state.markFirst ?? (!w.from && latest ? latest.number : null),
+      current: cur ? { id: cur.id, picker: cur.proposer_id ? { id: cur.proposer_id, name: names.get(cur.proposer_id) ?? "A former member" } : null, started: cur.created_at.slice(0, 10) } : null,
+      proposals: proposalsView,
+      history: state.rounds
+        .filter((r) => isWheel(r) && r.status === "closed" && r.options.length > 0)
+        .map((r) => ({
+          id: r.id,
+          date: (r.closed_at ?? r.created_at).slice(0, 10),
+          picker: r.proposer_id ? names.get(r.proposer_id) ?? "A former member" : "A former member",
+          title: r.options[0].title,
+          author: r.options[0].author,
+          cover: r.options[0].cover_url,
+          meetingNumber: r.meeting_number,
+          on: r.odds?.length ?? 0,
+        })),
+    };
+    return (
+      <div className="page py-10">
+        <PageTitle
+          crumbs={[...crumbs.slice(0, -1), { label: "Book pick" }]}
+          title="Spin the wheel"
+          lead="Everyone at the meeting who hasn’t picked yet goes on the wheel, and whoever it lands on chooses the next book. Once every member has had a turn, everyone goes back on."
+          action={
+            role === "organizer" ? (
+              <Link href={`/c/${c.slug}/organize#picking`} className="btn-secondary">Pick settings</Link>
+            ) : undefined
+          }
+        />
+        {/* A fresh wheel once a spin starts or ends, so the last spin's turn and name don't carry over. */}
+        <WheelClient key={cur?.id ?? `idle-${wheel.history.length}`} v={wheel} />
+      </div>
+    );
+  }
   const cur = state.current;
   const myVote = cur?.votes.find((v) => v.person_id === me.id) ?? null;
   const proposerEarned = cur?.odds?.find((o) => o.person_id === cur.proposer_id)?.earned ?? null;
@@ -115,7 +169,7 @@ export default async function PickPage({ params }: PageProps<"/c/[slug]/pick">) 
         }
       : null,
     // A pick recorded from before the club used the site has a proposer but no books: it counts in the line, not here.
-    results: state.rounds.filter((r) => r.status === "closed" && r.options.length > 0).map((r) => resultOf(r, names)),
+    results: state.rounds.filter((r) => r.status === "closed" && r.options.length > 0 && !isWheel(r)).map((r) => resultOf(r, names)),
     weights: state.weights.map((w) => {
       const i = state.order.findIndex((o) => o.person_id === w.person_id);
       return { ...w, earned: state.order[i]?.earned ?? 0, had: state.order[i]?.had ?? 0, place: i + 1 };
@@ -126,7 +180,7 @@ export default async function PickPage({ params }: PageProps<"/c/[slug]/pick">) 
     drawFrom: state.drawFrom,
     markFirst: state.markFirst,
     proposerHere: Boolean(cur?.proposer_id && names.has(cur.proposer_id)),
-    proposals: proposals.map((p) => ({ id: p.id, title: p.title, author: p.author, cover: p.cover_url, by: p.by })),
+    proposals: proposalsView,
   };
 
   return (

@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { shareMeta } from "@/lib/share";
 import { chapterPrivate, chapterForPage } from "@/lib/db";
 import { currentPerson, memberCount, membersOf, openProposals, pastProposals, roleIn } from "@/lib/members";
-import { attendanceOf, lineup, roundsOf, isOpen } from "@/lib/picks";
+import { attendanceOf, lineup, roundsOf, isOpen, isWheel, wheelOf } from "@/lib/picks";
 import { isKidsClub, publicWhere, AUDIENCE_LABEL } from "@/lib/clubs";
 import { MemberArea } from "./MemberArea";
 import { ClubPageView } from "./ClubPageView";
@@ -53,7 +53,15 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
           // Book picks by turns: a line about the pick under way, linking to /c/[slug]/pick.
           const turns = priv?.bookPicking === "turns";
           const open = turns && round && isOpen(round) ? round : null;
-          const pick = !turns
+          const wheelOpen = priv?.bookPicking === "wheel" && round && isOpen(round) && isWheel(round) ? round : null;
+          const pick = priv?.bookPicking === "wheel"
+            ? {
+                state: "wheel" as const,
+                picker: wheelOpen ? members.find((m) => m.id === wheelOpen.proposer_id)?.name ?? "A member" : null,
+                mine: wheelOpen?.proposer_id === me.id,
+                left: wheelOf(members, rounds, new Set(), null).waiting.length,
+              }
+            : !turns
             ? null
             : !open
               ? (() => {

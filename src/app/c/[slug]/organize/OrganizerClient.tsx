@@ -22,6 +22,7 @@ import {
   setInvitePrompt,
   setOpenJoin,
   setBannerOn,
+  setSpoilersOk,
   setBookPicking,
   setPickRules,
   setMix,
@@ -1312,6 +1313,20 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
         <label className="flex cursor-pointer items-start gap-3">
           <input
             type="checkbox"
+            checked={view.spoilersOk}
+            onChange={(e) => act.run(() => setSpoilersOk(auth, e.target.checked))}
+            className="check mt-1"
+          />
+          <span>
+            <span className="font-semibold">Come even if you didn&rsquo;t finish</span>
+            <span className="block text-sm text-fg-muted">
+              Says on your club page that everyone is welcome whether they finished the book or not, and that spoilers are allowed.
+            </span>
+          </span>
+        </label>
+        <label className="flex cursor-pointer items-start gap-3">
+          <input
+            type="checkbox"
             checked={c.open_join}
             onChange={(e) => act.run(() => setOpenJoin(auth, e.target.checked))}
             className="check mt-1"
@@ -1401,6 +1416,7 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
               ["vote", "Members vote, organizer confirms"],
               ["group", "We discuss and decide as a group"],
               ["turns", "Weighted representation voting"],
+              ["wheel", "Spin the wheel"],
             ] as const).map(([v, l]) => (
               <label
                 key={v}
@@ -1420,6 +1436,13 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
           </div>
         </fieldset>
         {view.bookPicking === "turns" && <PickRulesPanel auth={auth} view={view} setView={setView} />}
+        {view.bookPicking === "wheel" && (
+          <p className="mt-2 text-sm text-fg-muted">
+            Members at the meeting who haven&rsquo;t picked yet go on the wheel, and whoever it lands on chooses the next book. Once
+            everyone has had a turn, everyone goes back on. Spin it on the{" "}
+            <Link href={`/c/${auth.slug}/pick`} className="link">book pick page</Link>.
+          </p>
+        )}
         <div className="mt-3 flex flex-wrap items-center gap-2">
           <label htmlFor="cap" className="label mb-0">Open proposals per member</label>
           <select
@@ -1438,6 +1461,8 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
         <p className="mt-1 text-sm text-fg-muted">
           {view.bookPicking === "turns"
             ? "Members' ideas for the proposer to choose from. The book pick's winner becomes the next book."
+            : view.bookPicking === "wheel"
+            ? "Members' ideas for whoever the wheel lands on. Their choice becomes the next book."
             : openMeeting
             ? `“Make it the next book” sets the book for No. ${openMeeting.number}${isUndated(openMeeting.date) ? " (date to be decided)" : ` on ${formatDate(openMeeting.date)}`}.`
             : "Every meeting on the list has a book, so “Make it the next book” adds a new meeting."}
@@ -1473,7 +1498,7 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
                     </span>
                   )}
                   {/* Clubs that take turns pick by the vote on the book pick page; nobody overrides it (Jordan, 12 Dec). */}
-                  {view.bookPicking !== "turns" && (
+                  {view.bookPicking !== "turns" && view.bookPicking !== "wheel" && (
                     <button
                       type="button"
                       disabled={act.pending}

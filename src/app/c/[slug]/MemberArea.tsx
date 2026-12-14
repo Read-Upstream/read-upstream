@@ -147,12 +147,20 @@ export type PickSummary =
   | { state: "none"; up: string | null; runnerUp: string | null }
   | { state: "proposing"; proposer: string | null; mine: boolean }
   | { state: "voting"; voted: boolean; count: number; meeting: number | null }
-  | { state: "closing" };
+  | { state: "closing" }
+  /** Spin the wheel: who it landed on (null before a spin), and how many haven't picked yet this time around. */
+  | { state: "wheel"; picker: string | null; mine: boolean; left: number };
 
 function PickCard({ slug, pick, memberCount }: { slug: string; pick: PickSummary; memberCount: number }) {
   const href = `/c/${slug}/pick`;
   const [title, line, cta] =
-    pick.state === "proposing"
+    pick.state === "wheel"
+      ? pick.mine
+        ? ["The wheel landed on you", "Choose the club’s next book.", "Choose the book"]
+        : pick.picker
+          ? [`The wheel landed on ${pick.picker}`, "They choose the club’s next book.", "See the wheel"]
+          : ["Spin the wheel at the meeting", `${pick.left} ${pick.left === 1 ? "member hasn’t" : "members haven’t"} picked yet this time around. Whoever it lands on chooses the next book.`, "See the wheel"]
+      : pick.state === "proposing"
       ? pick.mine
         ? ["Your turn to propose three books", "Choose three for the club to vote on.", "Propose three books"]
         : [`${pick.proposer ?? "A member"}’s turn to propose`, "Voting opens once they’ve chosen three books.", "See the book pick"]
@@ -174,10 +182,10 @@ function PickCard({ slug, pick, memberCount }: { slug: string; pick: PickSummary
   return (
     <section aria-labelledby="pick" className="card flex flex-wrap items-center justify-between gap-4 p-5">
       <div className="min-w-0">
-        <h3 id="pick" className="flex items-center gap-1 text-subheading">{title} <WeightedVotingTip /></h3>
+        <h3 id="pick" className="flex items-center gap-1 text-subheading">{title} {pick.state !== "wheel" && <WeightedVotingTip />}</h3>
         <p className="mt-1 text-sm text-fg-muted">{line}</p>
       </div>
-      <Link href={href} className={pick.state === "voting" && !pick.voted || pick.state === "proposing" && pick.mine ? "btn-primary" : "btn-secondary"}>
+      <Link href={href} className={pick.state === "voting" && !pick.voted || pick.state === "proposing" && pick.mine || pick.state === "wheel" && pick.mine ? "btn-primary" : "btn-secondary"}>
         {cta}
       </Link>
     </section>
@@ -288,6 +296,8 @@ export function MemberArea({
             ? "Vote for the ones you want to read. You can vote for as many as you like; the organizer makes the pick."
             : together
               ? "Bring them to the meeting; we discuss and decide the next book as a group."
+              : pick?.state === "wheel"
+                ? "When the wheel lands on you, you can choose the next book from here."
               : pick
                 ? "When it’s your turn to propose, you can choose your three from here."
               : isOrganizer

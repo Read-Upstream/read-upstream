@@ -6,7 +6,8 @@ import { lookupBook } from "@/lib/covers";
 import { bookByTitle } from "@/lib/books";
 import { bookPages } from "@/lib/book-search-remote";
 import { MIN_WEIGHT, lengthCheck, tally, type Measure } from "@/lib/pick-math";
-import { attendanceOf, cancelRound, castVote, finish, openVoting, pickState, roundsOf, startRound, votingCloses, type NewOption } from "@/lib/picks";
+import { randomInt } from "crypto";
+import { attendanceOf, cancelRound, castVote, chooseBook, finish, isWheel, openVoting, pickState, roundsOf, startRound, startWheel, votingCloses, type NewOption } from "@/lib/picks";
 import { detailsFor } from "@/lib/meetings";
 import { todayISO } from "@/lib/dates";
 
@@ -38,7 +39,7 @@ export async function startPick(slug: string): Promise<Res> {
   const L = await load(slug);
   if ("error" in L) return { ok: false, error: L.error! };
   if (L.role !== "organizer") return { ok: false, error: "Only an organizer can start a pick." };
-  if (L.raw.book_picking !== "turns") return { ok: false, error: "Switch the club to taking turns first, in Edit club." };
+  if (L.raw.book_picking !== "turns") return { ok: false, error: "Switch the club to weighted representation voting first, in Edit club." };
   if (L.state.current) return { ok: false, error: "A pick is already under way." };
   if (L.state.markFirst != null)
     return { ok: false, error: `Mark who came to No. ${L.state.markFirst} first. The proposer is drawn from who was there.` };
@@ -59,6 +60,36 @@ export async function cancelPick(slug: string, roundId: string): Promise<Res> {
 
 export type ProposedBook = { title: string; author?: string; note?: string; pages?: number | null; hours?: number | null; proposalId?: string | null };
 
+/** A chosen book's title, author and cover: from the club's proposed books when it is one, else the catalog or a lookup. */
+async function resolveBook(chapterId: string, b: ProposedBook) {
+  let title = clean(b.title, 200);
+  let author = clean(b.author, 120) || null;
+  let cover_url: string | null = null;
+  let proposal_id: string | null = null;
+  if (b.proposalId) {
+    const p = await getProposal(String(b.proposalId));
+    if (p && p.chapter_id === chapterId && p.status === "open") {
+      title = p.title;
+      author = p.author;
+      cover_url = p.cover_url;
+      proposal_id = p.id;
+    }
+  }
+  if (!title) return null;
+  if (!cover_url) {
+    const known = bookByTitle(title);
+    if (known) {
+      author = known.a || author;
+      cover_url = known.c ? `https://covers.openlibrary.org/b/id/${known.c}-M.jpg` : null;
+    } else {
+      const found = await lookupBook(author ? `${title} ${author}` : title);
+      author = author ?? found.author;
+      cover_url = found.cover_url;
+    }
+  }
+  return { title, author, cover_url, proposal_id };
+}
+
 /** The proposer (or an organizer for them) puts forward three books, which opens voting. */
 export async function proposeThree(slug: string, roundId: string, books: ProposedBook[]): Promise<Res> {
   const L = await load(slug);
@@ -69,31 +100,9 @@ export async function proposeThree(slug: string, roundId: string, books: Propose
   if (!Array.isArray(books) || books.length !== 3) return { ok: false, error: "Propose three books." };
   const picked: NewOption[] = [];
   for (const [i, b] of books.entries()) {
-    let title = clean(b.title, 200);
-    let author = clean(b.author, 120) || null;
-    let cover_url: string | null = null;
-    let proposal_id: string | null = null;
-    if (b.proposalId) {
-      const p = await getProposal(String(b.proposalId));
-      if (p && p.chapter_id === L.c.id && p.status === "open") {
-        title = p.title;
-        author = p.author;
-        cover_url = p.cover_url;
-        proposal_id = p.id;
-      }
-    }
-    if (!title) return { ok: false, error: `Choose book ${i + 1}.` };
-    if (!cover_url) {
-      const known = bookByTitle(title);
-      if (known) {
-        author = known.a || author;
-        cover_url = known.c ? `https://covers.openlibrary.org/b/id/${known.c}-M.jpg` : null;
-      } else {
-        const found = await lookupBook(author ? `${title} ${author}` : title);
-        author = author ?? found.author;
-        cover_url = found.cover_url;
-      }
-    }
+    const found = await resolveBook(L.c.id, b);
+    if (!found) return { ok: false, error: `Choose book ${i + 1}.` };
+    const { title, author, cover_url, proposal_id } = found;
     const pages = b.pages != null && Number(b.pages) > 0 ? Math.min(10000, Math.round(Number(b.pages))) : null;
     const hours = b.hours != null && Number(b.hours) > 0 ? Math.min(500, Math.round(Number(b.hours) * 10) / 10) : null;
     picked.push({ position: i + 1, title, author, cover_url, note: clean(b.note, 280) || null, pages, hours, proposal_id });
@@ -151,3 +160,36 @@ export async function bookLength(title: string, author: string): Promise<{ pages
 }
 
 export type { Measure };
+
+// ---------- Spin the wheel ----------
+
+/**
+ * An organizer spins the wheel at the meeting: one of the members who came and haven't picked this time around,
+ * chosen at random on the server. Returns who it landed on, so the page can turn the wheel to them.
+ */
+export async function spinWheel(slug: string): Promise<{ ok: true; picker: string } | { ok: false; error: string }> {
+  const L = await load(slug);
+  if ("error" in L) return { ok: false, error: L.error! };
+  if (L.role !== "organizer") return { ok: false, error: "Only an organizer can spin the wheel." };
+  if (L.raw.book_picking !== "wheel") return { ok: false, error: "Switch the club to spinning the wheel first, in Edit club." };
+  if (L.state.current) return { ok: false, error: "Someone is already choosing the next book." };
+  if (L.state.markFirst != null) return { ok: false, error: `Mark who came to No. ${L.state.markFirst} first. The wheel is filled from who was there.` };
+  const on = L.state.wheel.on;
+  if (!on.length) return { ok: false, error: "Mark who came to the meeting first. The wheel is filled from who was there." };
+  const picker = on[randomInt(on.length)];
+  const r = await startWheel(L.c.id, on, picker.id);
+  return r === "open" ? { ok: false, error: "Someone is already choosing the next book." } : { ok: true, picker: picker.id };
+}
+
+/** Whoever the wheel landed on (or an organizer for them) chooses the next book, which is set straight away. */
+export async function chooseWheelBook(slug: string, roundId: string, book: ProposedBook): Promise<Res> {
+  const L = await load(slug);
+  if ("error" in L) return { ok: false, error: L.error! };
+  const r = L.state.current;
+  if (!r || r.id !== roundId || !isWheel(r) || r.status !== "proposing") return { ok: false, error: "The next book has already been chosen." };
+  if (r.proposer_id !== L.me.id && L.role !== "organizer") return { ok: false, error: "It's someone else's turn to choose." };
+  const found = await resolveBook(L.c.id, book ?? { title: "" });
+  if (!found) return { ok: false, error: "Choose a book." };
+  await chooseBook(L.c, r, { position: 1, ...found, note: clean(book.note, 280) || null, pages: null, hours: null });
+  return { ok: true };
+}

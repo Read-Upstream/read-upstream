@@ -599,7 +599,15 @@ export async function setBannerOn(a: Auth, on: boolean): Promise<Result> {
 export async function setBookPicking(a: Auth, mode: BookPicking): Promise<Result> {
   const v = await organizerAccess(a.slug, a.key);
   if (!v) return NO_ACCESS;
-  await updateClub(v.chapter.id, { book_picking: mode === "vote" || mode === "group" || mode === "turns" ? mode : "organizer" });
+  await updateClub(v.chapter.id, { book_picking: mode === "vote" || mode === "group" || mode === "turns" || mode === "wheel" ? mode : "organizer" });
+  return refreshed(a);
+}
+
+/** David Evans's norm (Jordan, 14 Dec): come even if you didn't finish the book; spoilers are allowed. Shown on the club page. */
+export async function setSpoilersOk(a: Auth, on: boolean): Promise<Result> {
+  const v = await organizerAccess(a.slug, a.key);
+  if (!v) return NO_ACCESS;
+  await updateClub(v.chapter.id, { spoilers_ok: Boolean(on) });
   return refreshed(a);
 }
 
@@ -673,6 +681,7 @@ export async function pickProposal(a: Auth, proposalId: string, newDate?: string
   const v = await organizerAccess(a.slug, a.key);
   if (!v) return NO_ACCESS;
   if (v.bookPicking === "turns") return { ok: false, error: "Your club takes turns: the book pick's vote chooses the next book." };
+  if (v.bookPicking === "wheel") return { ok: false, error: "Your club spins the wheel: whoever it lands on chooses the next book." };
   const p = await getProposal(proposalId);
   if (!p || p.chapter_id !== v.chapter.id || p.status !== "open") return refreshed(a);
   const today = todayISO();
