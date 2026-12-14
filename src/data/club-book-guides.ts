@@ -27,6 +27,7 @@ export const CLUB_BOOK_FACTS: Record<string, { y?: number; pages?: number; isbn?
   "empire-of-the-summer-moon": { y: 2010, pages: 384, isbn: "9781416591061" },
   "the-will-to-change": { y: 2004, pages: 224, isbn: "9780743456081" },
   "cynical-theories": { y: 2020, pages: 352, isbn: "9781634312028" },
+  outlive: { y: 2023, pages: 496, isbn: "9780593236598" },
 };
 
 export const CLUB_BOOK_GUIDES: BookGuide[] = [

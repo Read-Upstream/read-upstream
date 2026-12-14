@@ -350,5 +350,11 @@
     "isbn13": "9780156004800",
     "isbn10": "0156004801",
     "asin": "0156004801"
+  },
+  "outlive": {
+    "_why": "The lookup picked another edition. Harmony hardcover (2023), the edition clubs read, per penguinrandomhouse.com.",
+    "isbn13": "9780593236598",
+    "isbn10": "0593236599",
+    "asin": "0593236599"
   }
 }
