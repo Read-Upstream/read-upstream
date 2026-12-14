@@ -55,7 +55,18 @@
   }
  ],
  "further": [],
- "sources": [],
+ "sources": [
+  {
+   "label": "The Wizard of Oz: An American Fairy Tale",
+   "url": "https://loc.gov/exhibits/oz",
+   "by": "Library of Congress"
+  },
+  {
+   "label": "The Wonderful Wizard of Oz (free ebook)",
+   "url": "https://standardebooks.org/ebooks/l-frank-baum/the-wonderful-wizard-of-oz",
+   "by": "Standard Ebooks"
+  }
+ ],
  "credits": [
   "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
  ],

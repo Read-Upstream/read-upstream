@@ -55,7 +55,13 @@
   }
  ],
  "further": [],
- "sources": [],
+ "sources": [
+  {
+   "label": "Co-Intelligence",
+   "url": "https://www.penguinrandomhouse.com/books/741805/co-intelligence-by-ethan-mollick/9780593716717/",
+   "by": "Penguin Random House"
+  }
+ ],
  "credits": [
   "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
  ],

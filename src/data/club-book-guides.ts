@@ -16,9 +16,10 @@ export const CLUB_BOOK_GENRES: Record<string, string> = {
 
 /**
  * Hand-checked facts for club-added books Open Library gets wrong or misses (first publication year, page count of
- * the usual edition, and its ISBN for the cover). Checked against the publisher's page; these win over the lookup.
+ * the usual edition, and its ISBN for the cover, or a cover picture when there is no ISBN). Checked against the publisher's page;
+ * these win over the lookup.
  */
-export const CLUB_BOOK_FACTS: Record<string, { y?: number; pages?: number; isbn?: string }> = {
+export const CLUB_BOOK_FACTS: Record<string, { y?: number; pages?: number; isbn?: string; cover?: string }> = {
   "confronting-the-presidents": { y: 2024, pages: 432, isbn: "9781250346414" },
   "made-in-america": { y: 1992, pages: 368, isbn: "9780553562835" },
   "marco-polo-from-venice-to-xanadu": { y: 2007, pages: 464, isbn: "9781400078806" },
@@ -28,6 +29,8 @@ export const CLUB_BOOK_FACTS: Record<string, { y?: number; pages?: number; isbn?
   "the-will-to-change": { y: 2004, pages: 224, isbn: "9780743456081" },
   "cynical-theories": { y: 2020, pages: 352, isbn: "9781634312028" },
   outlive: { y: 2023, pages: 496, isbn: "9780593236598" },
+  // A five-part podcast series (2012–13), not a printed book: no ISBN or page count. Cover from the publisher's page.
+  "wrath-of-the-khans": { y: 2012, cover: "https://www.dancarlin.com/wp-content/uploads/2024/04/HardcoreHistory-Khans-Series-Dan-Carlin.jpg" },
 };
 
 export const CLUB_BOOK_GUIDES: BookGuide[] = [

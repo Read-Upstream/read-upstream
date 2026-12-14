@@ -137,7 +137,7 @@ export const clubCatalog = cache(async (): Promise<{ listed: Set<number>; added:
       a,
       y: fix.y ?? ok?.year ?? null,
       pages: fix.pages ?? ok?.pages ?? null,
-      cover: g.find((s) => s.cover)?.cover ?? (ok?.cover_id ? `https://covers.openlibrary.org/b/id/${ok.cover_id}-M.jpg` : null) ?? coverFromIsbn(fix.isbn),
+      cover: g.find((s) => s.cover)?.cover ?? (ok?.cover_id ? `https://covers.openlibrary.org/b/id/${ok.cover_id}-M.jpg` : null) ?? coverFromIsbn(fix.isbn) ?? fix.cover ?? null,
       genre: CLUB_BOOK_GENRES[slug] ?? genreFromSubjects(subjects),
       subjects,
       olWork: ok?.ol_work ?? null,

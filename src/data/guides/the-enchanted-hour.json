@@ -55,7 +55,18 @@
   }
  ],
  "further": [],
- "sources": [],
+ "sources": [
+  {
+   "label": "The Enchanted Hour",
+   "url": "https://www.harpercollins.ca/9780062562838/the-enchanted-hour",
+   "by": "HarperCollins"
+  },
+  {
+   "label": "Review",
+   "url": "https://www.publishersweekly.com/9780062562814",
+   "by": "Publishers Weekly"
+  }
+ ],
  "credits": [
   "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
  ],
