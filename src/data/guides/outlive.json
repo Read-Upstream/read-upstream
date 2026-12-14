@@ -1,0 +1,76 @@
+{
+ "slug": "outlive",
+ "version": "0.1.0",
+ "updated": "2026-12-14",
+ "summary": "Peter Attia, a doctor who trained as a cancer surgeon before turning to preventive medicine, argues that most of us wait too long to fight the diseases that will probably kill us: heart disease, cancer, Alzheimer's and other brain diseases, and the metabolic trouble that leads to type 2 diabetes. He calls for a medicine that starts decades earlier and aims at healthspan, the years we stay strong and clear-headed, not just lifespan. Written with Bill Gifford, the book walks through exercise, which he ranks above everything else, along with nutrition, sleep and, after his own hard-won story, emotional health.",
+ "whyNow": "It turns a vague hope of living well into a plan you can argue about: what you want to be able to do at 90, and what that asks of you now. A club will find plenty to test against its own habits, and plenty to push back on, from his blunt view of standard checkups to how much exercise he thinks is enough.",
+ "setting": {
+  "place": "The doctor's office, the gym and the author's own life",
+  "time": "Today; published 2023"
+ },
+ "themes": [
+  "Longevity",
+  "Prevention",
+  "Exercise",
+  "Habits",
+  "Emotional health"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "A grown-up read; a curious older teen who likes sport or science will get a lot from the exercise chapters.",
+  "notes": [
+   "Frank talk of disease and death.",
+   "The author writes about childhood trauma, anger and his time in treatment."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did Outlive change anything you did this week?",
+    "Which chapter stayed with you, and why?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Attia says medicine steps in too late. Is he fair to ordinary doctors?",
+    "Why does he rank exercise above diet, sleep and medication?",
+    "What is the difference between lifespan and healthspan, and which matters more to you?",
+    "Why does he end with emotional health, and does it belong in a book about living longer?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you want to be able to do with your grandkids at 80 or 90?",
+    "What habits are your kids learning from watching you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Name one thing you will start, and one you will stop."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [
+  {
+   "label": "Outlive, by Peter Attia with Bill Gifford",
+   "url": "https://www.penguinrandomhouse.com/books/705161/outlive-by-peter-attia-md-with-bill-gifford/9780593236598",
+   "by": "Penguin Random House"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-14",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -36,6 +36,8 @@ export type QueueItem = {
   lists: number;
   /** Clubs that added it, for a book that is on no list. */
   clubs: number | null;
+  /** When a club first added it (YYYY-MM-DD), for a book that is on no list, so a page left waiting stands out. */
+  added: string | null;
   missing: Step[];
 };
 
@@ -68,12 +70,12 @@ export async function bookQueue(): Promise<{ generated: string; steps: typeof ST
     if (!c.y || !c.a || !c.pages) missing.push("facts");
     if (!amazonPage(c)) missing.push("store");
     if (!c.olWork && !g?.sources?.length) missing.push("source");
-    clubs.push({ slug: c.slug, title: c.t, author: c.a, url: site + c.slug, why: "clubs", lists: 0, clubs: c.clubs, missing });
+    clubs.push({ slug: c.slug, title: c.t, author: c.a, url: site + c.slug, why: "clubs", lists: 0, clubs: c.clubs, added: c.added, missing });
   }
   const catalog: QueueItem[] = [];
   for (const b of BOOKS) {
     const missing = catalogMissing(b);
-    const item: QueueItem = { slug: b.slug, title: b.t, author: b.a, url: site + b.slug, why: listed.has(b.id) ? "clubs" : "catalog", lists: b.l.length, clubs: null, missing };
+    const item: QueueItem = { slug: b.slug, title: b.t, author: b.a, url: site + b.slug, why: listed.has(b.id) ? "clubs" : "catalog", lists: b.l.length, clubs: null, added: null, missing };
     if (!missing.length) done++;
     else (item.why === "clubs" ? clubs : catalog).push(item);
   }

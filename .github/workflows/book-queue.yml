@@ -23,7 +23,9 @@ jobs:
             if (!res.ok) throw new Error(`book-queue ${res.status}`);
             const q = await res.json();
             const short = { summary: "summary", guide: "guide", cover: "cover", facts: "facts", store: "store link", source: "source" };
-            const count = (b) => (b.clubs ? `added by ${b.clubs} club${b.clubs > 1 ? "s" : ""}` : `on ${b.lists} list${b.lists === 1 ? "" : "s"}`);
+            // A club book shows when it was added, so one left waiting more than a day stands out.
+            const since = (d) => (d ? `, ${new Date(`${d}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric" })}` : "");
+            const count = (b) => (b.clubs ? `added by ${b.clubs} club${b.clubs > 1 ? "s" : ""}${since(b.added)}` : `on ${b.lists} list${b.lists === 1 ? "" : "s"}`);
             const row = (b) => `- [ ] [${b.title}](${b.url})${b.author ? ` by ${b.author}` : ""} (${count(b)}): needs ${b.missing.map((m) => short[m] ?? m).join(", ")}`;
             const mt = new Date(q.generated).toLocaleString("en-US", { timeZone: "America/Denver", dateStyle: "medium", timeStyle: "short" });
             const body = [

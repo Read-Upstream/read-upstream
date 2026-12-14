@@ -11,8 +11,21 @@ always get all the information and book cover and sources and links etc for ever
   on its own once its page is complete.
 - **Order:** books a club here proposed, scheduled or read come first (most clubs first), then the rest of the
   catalog, most-listed first. A book a club proposes today is at the top tomorrow morning.
-- **Who works it:** the scheduled "Prepare book pages" task in Claude, every day. It takes the top books, follows
-  this checklist, and opens one pull request per batch for Jordan to merge. Batches are up to 25 books.
+- **Who works it:** the scheduled "Prepare book pages" task in Claude, every day at 1:23 PM Mountain. It takes the
+  top books, follows this checklist, opens one pull request per batch and merges it once CI passes. Batches are up
+  to 25 books.
+
+## Every new book gets a page (Jordan, 14 Dec)
+
+"Make sure new books added to ReadUpstream.org always have a page. That's one of the key ongoing work items of
+maintaining this website." A book a club proposes, schedules or reads is live at `/books/<slug>` straight away,
+with a cover and facts from the Open Library lookup; the daily run then completes it. So that no club book waits:
+
+- **Club books are never held back.** Every club book in the queue goes into that day's batch, past the 25 cap and
+  even when an earlier book-pages PR is still open (then on its own small PR).
+- **The queue shows when each club book was added**, so one left more than a day stands out.
+- **A club book that can't be completed** (not really a book, an edition that can't be found) is named in the PR
+  and to Jordan, not skipped quietly.
 
 ## The checklist, for every book
 

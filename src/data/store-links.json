@@ -1,11 +1,11 @@
 {
 "_about":"Direct store IDs per book slug, from Wikidata and Open Library (scripts/find_store_links.py). URLs are built in src/lib/store-links.ts. Hand fixes: data/store-links/overrides.json.",
-"updated":"2026-12-13",
+"updated":"2026-12-14",
 "counts":{
 "books":1792,
 "isbn13":1527,
 "isbn10":1480,
-"asin":370,
+"asin":371,
 "goodreads":1016,
 "storygraph":2,
 "librarything":1213
@@ -5403,9 +5403,10 @@
 "checked":"2026-12-11"
 },
 "outlive":{
-"isbn13":"9780593236604",
-"isbn10":"0593236602",
-"checked":"2026-12-13"
+"isbn13":"9780593236598",
+"isbn10":"0593236599",
+"checked":"2026-12-13",
+"asin":"0593236599"
 },
 "outside-in":{
 "isbn13":"9788412314373",
