@@ -1,42 +1,47 @@
 {
  "slug": "the-tale-of-genji",
  "source": {
-  "name": "HathiTrust",
-  "id": "mdp.39015005741742",
-  "title": "The tale of Genji /",
-  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005741742",
-  "edition": "1955"
+  "name": "Project Gutenberg",
+  "id": 66057,
+  "title": "The tale of Genji",
+  "url": "https://www.gutenberg.org/ebooks/66057"
  },
- "method": "word-counts",
+ "method": "full-text",
  "auto": true,
  "role": "page",
  "label": null,
- "words": 102086,
- "sentences": 4889,
- "pages": 276,
- "hours_silent": 6.8,
- "hours_aloud": 11.3,
+ "words": 97984,
+ "sentences": 4208,
+ "hours_silent": 6.5,
+ "hours_aloud": 10.9,
  "difficulty": {
-  "fk_grade": 8.7,
-  "words_per_sentence": 20.9,
-  "median_sentence": null,
-  "long_sentence_share": null,
-  "syllables_per_word": 1.36
+  "fk_grade": 9.5,
+  "words_per_sentence": 23.3,
+  "median_sentence": 20.0,
+  "long_sentence_share": 0.13,
+  "syllables_per_word": 1.35
  },
- "dialogue_share": null,
- "generated": "2026-12-10",
+ "sentence_hist": [
+  0.0485,
+  0.1388,
+  0.1673,
+  0.1633,
+  0.1336,
+  0.0972,
+  0.1307,
+  0.0677,
+  0.053
+ ],
+ "dialogue_share": 0.008,
+ "generated": "2026-12-15",
  "vocabulary": {
-  "unique_words": 7637,
-  "ttr_1000": 0.425,
-  "rare_share": 0.0358,
+  "unique_words": 7373,
+  "ttr_1000": 0.43,
+  "rare_share": 0.0343,
   "distinctive": [
    {
     "w": "gentlewomen",
     "n": 21
-   },
-   {
-    "w": "henceforward",
-    "n": 8
    },
    {
     "w": "acrostic",
@@ -48,7 +53,7 @@
    },
    {
     "w": "recited",
-    "n": 27
+    "n": 29
    },
    {
     "w": "vexed",
@@ -59,11 +64,11 @@
     "n": 11
    },
    {
-    "w": "courtiers",
-    "n": 10
+    "w": "noblemen",
+    "n": 8
    },
    {
-    "w": "noblemen",
+    "w": "courtiers",
     "n": 8
    },
    {
@@ -99,24 +104,16 @@
     "n": 25
    },
    {
-    "w": "attendants",
-    "n": 18
+    "w": "weeping",
+    "n": 23
    },
    {
-    "w": "weeping",
-    "n": 22
+    "w": "maids",
+    "n": 15
    },
    {
     "w": "agreeable",
     "n": 13
-   },
-   {
-    "w": "maids",
-    "n": 14
-   },
-   {
-    "w": "mistress",
-    "n": 56
    },
    {
     "w": "bitterly",
@@ -125,16 +122,32 @@
    {
     "w": "affections",
     "n": 9
+   },
+   {
+    "w": "attendants",
+    "n": 16
+   },
+   {
+    "w": "cloak",
+    "n": 28
+   },
+   {
+    "w": "puzzled",
+    "n": 13
    }
   ],
   "words_to_know": [
    {
     "w": "recited",
-    "n": 27
+    "n": 29
    },
    {
     "w": "longed",
     "n": 17
+   },
+   {
+    "w": "maids",
+    "n": 15
    },
    {
     "w": "desolate",
@@ -146,10 +159,6 @@
    },
    {
     "w": "tiresome",
-    "n": 14
-   },
-   {
-    "w": "maids",
     "n": 14
    },
    {
@@ -173,10 +182,6 @@
     "n": 11
    },
    {
-    "w": "hermit",
-    "n": 11
-   },
-   {
     "w": "astonished",
     "n": 11
    },
@@ -189,10 +194,6 @@
     "n": 10
    },
    {
-    "w": "courtiers",
-    "n": 10
-   },
-   {
     "w": "allusion",
     "n": 10
    },
@@ -202,10 +203,6 @@
    },
    {
     "w": "shutters",
-    "n": 9
-   },
-   {
-    "w": "amuse",
     "n": 9
    },
    {
@@ -233,7 +230,15 @@
     "n": 8
    },
    {
+    "w": "courtiers",
+    "n": 8
+   },
+   {
     "w": "astray",
+    "n": 8
+   },
+   {
+    "w": "amuse",
     "n": 8
    },
    {
@@ -247,166 +252,236 @@
    {
     "w": "portico",
     "n": 7
+   },
+   {
+    "w": "magnificence",
+    "n": 7
    }
   ]
  },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I",
+   "title": "KIRITSUBO[1]",
+   "words": 7257,
+   "aloud_min": 48,
+   "silent_min": 29
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II",
+   "title": "THE BROOM-TREE",
+   "words": 14478,
+   "aloud_min": 97,
+   "silent_min": 58
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III",
+   "title": "UTSUSEMI",
+   "words": 3654,
+   "aloud_min": 24,
+   "silent_min": 15
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV",
+   "title": "YŪGAO",
+   "words": 14941,
+   "aloud_min": 100,
+   "silent_min": 60
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V",
+   "title": "MURASAKI",
+   "words": 15905,
+   "aloud_min": 106,
+   "silent_min": 64
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI",
+   "title": "THE SAFFRON-FLOWER",
+   "words": 10780,
+   "aloud_min": 72,
+   "silent_min": 43
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII",
+   "title": "THE FESTIVAL OF RED LEAVES",
+   "words": 9851,
+   "aloud_min": 66,
+   "silent_min": 39
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII",
+   "title": "THE FLOWER FEAST",
+   "words": 3668,
+   "aloud_min": 24,
+   "silent_min": 15
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX",
+   "title": "AOI",
+   "words": 17450,
+   "aloud_min": 116,
+   "silent_min": 70
+  }
+ ],
+ "first_line": "At the Court of an Emperor (he lived it matters not when) there was among the many gentlewomen of the Wardrobe and Chamber one, who though she was not of very high rank was favoured far beyond all the rest; so that the great ladies of the Palace, each of whom had secretly hoped that she herself would be chosen, looked with scorn and hatred upon the upstart who had…",
  "arc": {
   "points": [
-   0.494,
-   0.352,
-   0.254,
-   0.236,
-   0.262,
-   0.173,
-   0.206,
-   0.25,
-   0.412,
-   0.615,
-   0.874,
-   1.067,
-   1.177,
-   1.213,
-   1.199,
-   1.073,
-   0.967,
+   -0.064,
+   0.195,
+   0.396,
+   0.618,
+   0.809,
+   1.349,
+   1.576,
+   1.702,
+   1.806,
+   1.834,
+   1.743,
+   1.637,
+   1.406,
+   1.153,
    0.757,
-   0.538,
-   0.271,
-   0.084,
-   -0.119,
-   -0.299,
-   -0.371,
-   -0.376,
-   -0.348,
-   -0.287,
-   -0.2,
-   -0.122,
-   -0.079,
-   -0.048,
-   -0.089,
-   -0.281,
-   -0.504,
-   -0.855,
-   -1.243,
-   -1.669,
-   -2.063,
-   -2.366,
-   -2.508,
-   -2.554,
-   -2.452,
-   -2.257,
-   -1.912,
-   -1.448,
-   -0.969,
-   -0.511,
-   -0.19,
-   -0.005,
-   0.148,
-   0.205,
-   0.187,
-   0.089,
-   -0.102,
-   -0.244,
-   -0.428,
-   -0.496,
-   -0.502,
-   -0.46,
-   -0.332,
-   -0.24,
-   -0.129,
-   0.012,
-   0.139,
-   0.366,
-   0.535,
-   0.695,
-   0.861,
-   0.985,
-   1.156,
-   1.264,
-   1.321,
-   1.361,
-   1.369,
-   1.416,
-   1.479,
-   1.461,
-   1.45,
-   1.427,
-   1.49,
-   1.559,
-   1.484,
-   1.309,
-   1.036,
-   0.644,
-   0.318,
-   -0.045,
-   -0.43,
-   -0.869,
-   -1.194,
-   -1.325,
-   -1.337,
-   -1.265,
-   -1.045,
-   -0.826,
-   -0.557,
-   -0.391,
-   -0.149,
-   0.048,
-   0.203
+   0.555,
+   0.315,
+   0.023,
+   -0.164,
+   -0.267,
+   -0.347,
+   -0.306,
+   -0.276,
+   -0.157,
+   -0.105,
+   -0.001,
+   0.101,
+   0.086,
+   -0.049,
+   -0.228,
+   -0.54,
+   -0.892,
+   -1.299,
+   -1.671,
+   -1.952,
+   -2.129,
+   -2.244,
+   -2.244,
+   -2.175,
+   -1.966,
+   -1.607,
+   -1.196,
+   -0.817,
+   -0.551,
+   -0.353,
+   -0.161,
+   -0.015,
+   0.025,
+   0.015,
+   -0.072,
+   -0.155,
+   -0.197,
+   -0.217,
+   -0.215,
+   -0.171,
+   -0.118,
+   0.002,
+   0.028,
+   0.0,
+   -0.026,
+   -0.094,
+   -0.071,
+   -0.021,
+   0.038,
+   0.118,
+   0.242,
+   0.461,
+   0.742,
+   0.965,
+   1.135,
+   1.256,
+   1.336,
+   1.379,
+   1.451,
+   1.435,
+   1.394,
+   1.342,
+   1.349,
+   1.397,
+   1.257,
+   1.095,
+   0.855,
+   0.498,
+   0.173,
+   -0.127,
+   -0.475,
+   -0.879,
+   -1.214,
+   -1.28,
+   -1.322,
+   -1.305,
+   -1.192,
+   -1.043,
+   -0.927,
+   -0.792,
+   -0.6,
+   -0.477,
+   -0.463,
+   -0.439,
+   -0.38
   ],
-  "chapter_marks": [],
-  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+  "chapter_marks": [
+   0.0,
+   7.41,
+   22.18,
+   25.91,
+   41.16,
+   57.39,
+   68.39,
+   78.45,
+   82.19
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
  },
  "cast": {
   "nodes": [
    {
     "id": "Genji",
-    "mentions": 662,
+    "mentions": 634,
     "first_chapter": 1,
     "by_chapter": [
-     28,
-     33,
-     96,
-     72,
-     70,
-     74,
-     71,
+     15,
+     83,
+     30,
+     98,
+     118,
+     76,
      87,
-     67,
-     64
+     23,
+     104
     ]
    },
    {
     "id": "Emperor",
-    "mentions": 150,
+    "mentions": 163,
     "first_chapter": 1,
     "by_chapter": [
-     44,
-     26,
+     57,
      2,
-     5,
-     5,
-     7,
-     5,
-     27,
-     24,
-     5
-    ]
-   },
-   {
-    "id": "Chujo",
-    "mentions": 113,
-    "first_chapter": 1,
-    "by_chapter": [
-     1,
-     16,
+     0,
      10,
      8,
-     9,
-     2,
-     23,
-     28,
      6,
-     10
+     30,
+     11,
+     39
     ]
    },
    {
@@ -417,149 +492,140 @@
      0,
      0,
      0,
-     35,
-     14,
-     22,
+     47,
+     24,
      1,
      1,
-     2,
-     8
+     1,
+     9
     ]
    },
    {
     "id": "Aoi",
-    "mentions": 71,
+    "mentions": 69,
     "first_chapter": 1,
     "by_chapter": [
-     2,
-     3,
-     3,
+     1,
+     5,
      0,
      0,
      6,
      2,
      7,
-     24,
-     24
-    ]
-   },
-   {
-    "id": "Murasaki",
-    "mentions": 68,
-    "first_chapter": 1,
-    "by_chapter": [
-     33,
-     2,
-     1,
-     0,
-     0,
-     4,
-     2,
-     11,
-     4,
-     11
+     3,
+     45
     ]
    },
    {
     "id": "Kami",
-    "mentions": 52,
-    "first_chapter": 1,
-    "by_chapter": [
-     2,
-     14,
-     31,
-     2,
-     0,
-     0,
-     0,
-     2,
-     1,
-     0
-    ]
-   },
-   {
-    "id": "Shonagon",
     "mentions": 50,
-    "first_chapter": 1,
+    "first_chapter": 2,
     "by_chapter": [
+     0,
+     40,
      5,
-     1,
-     0,
-     0,
-     1,
-     33,
-     0,
-     4,
      2,
-     4
-    ]
-   },
-   {
-    "id": "Myobu",
-    "mentions": 48,
-    "first_chapter": 7,
-    "by_chapter": [
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     48,
-     0,
-     0,
-     0
-    ]
-   },
-   {
-    "id": "Fujitsubo",
-    "mentions": 42,
-    "first_chapter": 1,
-    "by_chapter": [
-     3,
-     3,
-     1,
      0,
      2,
-     6,
      0,
-     15,
-     10,
-     2
+     1
     ]
    },
    {
     "id": "Hall",
-    "mentions": 41,
-    "first_chapter": 2,
+    "mentions": 42,
+    "first_chapter": 1,
     "by_chapter": [
-     0,
-     3,
-     3,
+     1,
      5,
-     2,
-     4,
+     0,
      6,
      5,
-     3,
-     10
+     6,
+     5,
+     2,
+     12
     ]
    },
    {
-    "id": "Kokiden",
-    "mentions": 35,
+    "id": "Murasaki",
+    "mentions": 39,
     "first_chapter": 1,
     "by_chapter": [
-     8,
-     4,
-     0,
-     0,
-     0,
-     0,
-     0,
+     1,
      3,
-     17,
+     0,
+     0,
+     5,
+     2,
+     10,
+     2,
+     16
+    ]
+   },
+   {
+    "id": "Fujitsubo",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     0,
+     0,
+     8,
+     0,
+     18,
+     6,
      3
+    ]
+   },
+   {
+    "id": "Ukon",
+    "mentions": 33,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     33,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Chinese",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     6,
+     0,
+     1,
+     2,
+     3,
+     1,
+     4,
+     6
+    ]
+   },
+   {
+    "id": "Ise",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     17
     ]
    }
   ],
@@ -567,77 +633,47 @@
    {
     "a": "Emperor",
     "b": "Genji",
-    "w": 59
-   },
-   {
-    "a": "Chujo",
-    "b": "Genji",
-    "w": 44
-   },
-   {
-    "a": "Aoi",
-    "b": "Genji",
-    "w": 41
-   },
-   {
-    "a": "Genji",
-    "b": "Hall",
-    "w": 34
+    "w": 65
    },
    {
     "a": "Genji",
     "b": "Koremitsu",
-    "w": 34
+    "w": 38
+   },
+   {
+    "a": "Aoi",
+    "b": "Genji",
+    "w": 36
    },
    {
     "a": "Genji",
-    "b": "Murasaki",
-    "w": 32
+    "b": "Hall",
+    "w": 25
    },
    {
     "a": "Fujitsubo",
     "b": "Genji",
-    "w": 28
+    "w": 22
    },
    {
     "a": "Genji",
     "b": "Kami",
-    "w": 22
+    "w": 21
    },
    {
     "a": "Genji",
-    "b": "Shonagon",
-    "w": 22
+    "b": "Murasaki",
+    "w": 21
    },
    {
     "a": "Emperor",
     "b": "Fujitsubo",
-    "w": 20
-   },
-   {
-    "a": "Emperor",
-    "b": "Kokiden",
-    "w": 20
+    "w": 16
    },
    {
     "a": "Genji",
-    "b": "Kokiden",
-    "w": 18
-   },
-   {
-    "a": "Aoi",
-    "b": "Hall",
-    "w": 17
-   },
-   {
-    "a": "Emperor",
-    "b": "Murasaki",
-    "w": 15
-   },
-   {
-    "a": "Genji",
-    "b": "Myobu",
-    "w": 15
+    "b": "Ukon",
+    "w": 14
    },
    {
     "a": "Emperor",
@@ -645,108 +681,63 @@
     "w": 12
    },
    {
-    "a": "Chujo",
-    "b": "Emperor",
+    "a": "Chinese",
+    "b": "Genji",
     "w": 12
    },
    {
     "a": "Aoi",
-    "b": "Emperor",
-    "w": 11
-   },
-   {
-    "a": "Fujitsubo",
-    "b": "Kokiden",
-    "w": 11
-   },
-   {
-    "a": "Murasaki",
-    "b": "Shonagon",
-    "w": 11
-   },
-   {
-    "a": "Chujo",
     "b": "Hall",
-    "w": 10
+    "w": 11
    },
    {
-    "a": "Fujitsubo",
-    "b": "Murasaki",
+    "a": "Aoi",
+    "b": "Emperor",
     "w": 9
    },
    {
-    "a": "Chujo",
-    "b": "Kami",
-    "w": 8
-   },
-   {
     "a": "Koremitsu",
-    "b": "Shonagon",
-    "w": 8
+    "b": "Ukon",
+    "w": 7
    },
    {
-    "a": "Aoi",
+    "a": "Emperor",
+    "b": "Ise",
+    "w": 7
+   },
+   {
+    "a": "Chinese",
+    "b": "Emperor",
+    "w": 6
+   },
+   {
+    "a": "Fujitsubo",
     "b": "Murasaki",
-    "w": 7
-   },
-   {
-    "a": "Hall",
-    "b": "Murasaki",
-    "w": 7
-   },
-   {
-    "a": "Aoi",
-    "b": "Chujo",
-    "w": 7
-   },
-   {
-    "a": "Hall",
-    "b": "Koremitsu",
     "w": 6
    },
    {
     "a": "Emperor",
-    "b": "Kami",
+    "b": "Murasaki",
+    "w": 6
+   },
+   {
+    "a": "Hall",
+    "b": "Murasaki",
     "w": 5
    },
    {
-    "a": "Aoi",
-    "b": "Fujitsubo",
+    "a": "Koremitsu",
+    "b": "Murasaki",
     "w": 5
    },
    {
-    "a": "Aoi",
-    "b": "Shonagon",
+    "a": "Genji",
+    "b": "Ise",
     "w": 5
    },
    {
     "a": "Hall",
-    "b": "Shonagon",
-    "w": 5
-   },
-   {
-    "a": "Chujo",
     "b": "Koremitsu",
-    "w": 5
-   },
-   {
-    "a": "Emperor",
-    "b": "Koremitsu",
-    "w": 5
-   },
-   {
-    "a": "Emperor",
-    "b": "Myobu",
-    "w": 5
-   },
-   {
-    "a": "Chujo",
-    "b": "Fujitsubo",
-    "w": 5
-   },
-   {
-    "a": "Chujo",
-    "b": "Murasaki",
     "w": 4
    },
    {
@@ -755,47 +746,51 @@
     "w": 4
    },
    {
-    "a": "Chujo",
-    "b": "Kokiden",
-    "w": 4
+    "a": "Aoi",
+    "b": "Fujitsubo",
+    "w": 3
    },
    {
-    "a": "Koremitsu",
-    "b": "Murasaki",
-    "w": 4
-   },
-   {
-    "a": "Kami",
+    "a": "Chinese",
     "b": "Murasaki",
     "w": 3
    },
    {
     "a": "Aoi",
-    "b": "Kami",
+    "b": "Murasaki",
     "w": 3
    },
    {
-    "a": "Aoi",
-    "b": "Kokiden",
+    "a": "Chinese",
+    "b": "Fujitsubo",
     "w": 3
    },
    {
     "a": "Emperor",
-    "b": "Shonagon",
-    "w": 3
+    "b": "Kami",
+    "w": 2
    },
    {
     "a": "Hall",
-    "b": "Kami",
-    "w": 3
+    "b": "Ukon",
+    "w": 2
    },
    {
-    "a": "Fujitsubo",
-    "b": "Shonagon",
-    "w": 3
+    "a": "Emperor",
+    "b": "Koremitsu",
+    "w": 2
+   },
+   {
+    "a": "Aoi",
+    "b": "Koremitsu",
+    "w": 2
+   },
+   {
+    "a": "Aoi",
+    "b": "Ise",
+    "w": 2
    }
   ],
-  "slices": 10,
-  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
  }
 }

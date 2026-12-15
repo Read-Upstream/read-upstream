@@ -1,638 +1,553 @@
 {
  "slug": "the-canterbury-tales",
  "source": {
-  "name": "HathiTrust",
-  "id": "mdp.39015047538635",
-  "title": "The Canterbury tales /",
-  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015047538635",
-  "edition": "1952"
+  "name": "Project Gutenberg",
+  "id": 2383,
+  "title": "The Canterbury Tales, and Other Poems",
+  "url": "https://www.gutenberg.org/ebooks/2383"
  },
- "method": "word-counts",
+ "method": "full-text",
  "auto": true,
  "role": "page",
  "label": null,
- "words": 154622,
- "sentences": 7582,
- "pages": 524,
- "hours_silent": 10.3,
- "hours_aloud": 17.2,
+ "words": 278019,
+ "sentences": 7040,
+ "hours_silent": 18.5,
+ "hours_aloud": 30.9,
  "difficulty": {
-  "fk_grade": 7.5,
-  "words_per_sentence": 20.4,
-  "median_sentence": null,
-  "long_sentence_share": null,
-  "syllables_per_word": 1.29
+  "fk_grade": 15.2,
+  "words_per_sentence": 39.5,
+  "median_sentence": 29.0,
+  "long_sentence_share": 0.36,
+  "syllables_per_word": 1.31
  },
- "dialogue_share": null,
- "generated": "2026-12-12",
+ "sentence_hist": [
+  0.0463,
+  0.1192,
+  0.0834,
+  0.1114,
+  0.0858,
+  0.0822,
+  0.1214,
+  0.0847,
+  0.2656
+ ],
+ "dialogue_share": 0.327,
+ "generated": "2026-12-15",
  "vocabulary": {
-  "unique_words": 12009,
+  "unique_words": 18197,
   "ttr_1000": 0.442,
-  "rare_share": 0.0414,
+  "rare_share": 0.0727,
   "distinctive": [
    {
-    "w": "churl",
-    "n": 14
+    "w": "certes",
+    "n": 109
    },
    {
-    "w": "benignity",
-    "n": 8
+    "w": "shoulde",
+    "n": 91
    },
    {
-    "w": "piteous",
+    "w": "saide",
+    "n": 132
+   },
+   {
+    "w": "quoth",
+    "n": 560
+   },
+   {
+    "w": "eyen",
+    "n": 91
+   },
+   {
+    "w": "needeth",
+    "n": 43
+   },
+   {
+    "w": "privily",
+    "n": 60
+   },
+   {
+    "w": "bookes",
+    "n": 41
+   },
+   {
+    "w": "tellen",
+    "n": 34
+   },
+   {
+    "w": "hent",
+    "n": 43
+   },
+   {
+    "w": "telle",
+    "n": 85
+   },
+   {
+    "w": "tway",
+    "n": 49
+   },
+   {
+    "w": "adown",
+    "n": 64
+   },
+   {
+    "w": "muche",
+    "n": 34
+   },
+   {
+    "w": "whilom",
+    "n": 35
+   },
+   {
+    "w": "sweete",
+    "n": 27
+   },
+   {
+    "w": "shapen",
+    "n": 25
+   },
+   {
+    "w": "weened",
+    "n": 20
+   },
+   {
+    "w": "lordes",
+    "n": 41
+   },
+   {
+    "w": "smalle",
     "n": 19
    },
    {
-    "w": "nobleness",
-    "n": 9
+    "w": "wist",
+    "n": 67
    },
    {
-    "w": "summoner",
-    "n": 51
+    "w": "ilke",
+    "n": 30
    },
    {
-    "w": "minstrelsy",
-    "n": 16
+    "w": "disport",
+    "n": 23
    },
    {
-    "w": "lechery",
-    "n": 11
-   },
-   {
-    "w": "vouchsafe",
-    "n": 8
-   },
-   {
-    "w": "bidden",
-    "n": 8
-   },
-   {
-    "w": "smote",
-    "n": 15
-   },
-   {
-    "w": "lecherous",
-    "n": 13
-   },
-   {
-    "w": "friar",
-    "n": 63
-   },
-   {
-    "w": "bade",
-    "n": 24
-   },
-   {
-    "w": "constancy",
-    "n": 11
-   },
-   {
-    "w": "sufficed",
-    "n": 9
-   },
-   {
-    "w": "chanced",
-    "n": 9
-   },
-   {
-    "w": "thereupon",
-    "n": 11
-   },
-   {
-    "w": "proffered",
-    "n": 8
-   },
-   {
-    "w": "befell",
-    "n": 10
-   },
-   {
-    "w": "chaste",
-    "n": 18
-   },
-   {
-    "w": "friars",
-    "n": 24
-   },
-   {
-    "w": "accursed",
-    "n": 12
-   },
-   {
-    "w": "smock",
-    "n": 10
-   },
-   {
-    "w": "wench",
-    "n": 11
+    "w": "muste",
+    "n": 34
    }
   ],
   "words_to_know": [
    {
-    "w": "friar",
-    "n": 63
+    "w": "quoth",
+    "n": 560
    },
    {
-    "w": "summoner",
-    "n": 51
+    "w": "wight",
+    "n": 201
    },
    {
-    "w": "squire",
-    "n": 26
+    "w": "saith",
+    "n": 135
    },
    {
-    "w": "friars",
-    "n": 24
+    "w": "spake",
+    "n": 99
    },
    {
-    "w": "fiend",
-    "n": 23
+    "w": "elles",
+    "n": 99
+   },
+   {
+    "w": "sooth",
+    "n": 95
+   },
+   {
+    "w": "alway",
+    "n": 83
+   },
+   {
+    "w": "devise",
+    "n": 80
+   },
+   {
+    "w": "pleasance",
+    "n": 76
+   },
+   {
+    "w": "longe",
+    "n": 62
+   },
+   {
+    "w": "armes",
+    "n": 60
+   },
+   {
+    "w": "whoso",
+    "n": 59
    },
    {
     "w": "blissful",
-    "n": 23
+    "n": 58
+   },
+   {
+    "w": "nought",
+    "n": 56
+   },
+   {
+    "w": "nightingale",
+    "n": 56
+   },
+   {
+    "w": "hearken",
+    "n": 56
+   },
+   {
+    "w": "gentleness",
+    "n": 53
    },
    {
     "w": "reverence",
-    "n": 21
+    "n": 52
    },
    {
-    "w": "virtuous",
-    "n": 18
-   },
-   {
-    "w": "chaste",
-    "n": 18
-   },
-   {
-    "w": "steed",
-    "n": 15
-   },
-   {
-    "w": "smote",
-    "n": 15
-   },
-   {
-    "w": "shone",
-    "n": 15
-   },
-   {
-    "w": "proverb",
-    "n": 15
-   },
-   {
-    "w": "chastity",
-    "n": 15
-   },
-   {
-    "w": "countenance",
-    "n": 14
-   },
-   {
-    "w": "throng",
-    "n": 13
-   },
-   {
-    "w": "renown",
-    "n": 13
-   },
-   {
-    "w": "lecherous",
-    "n": 13
+    "w": "cuckoo",
+    "n": 52
    },
    {
     "w": "wedded",
-    "n": 12
+    "n": 51
    },
    {
-    "w": "merrily",
-    "n": 12
+    "w": "thereto",
+    "n": 51
    },
    {
-    "w": "crept",
-    "n": 12
+    "w": "truely",
+    "n": 48
    },
    {
-    "w": "accursed",
-    "n": 12
+    "w": "lusty",
+    "n": 46
    },
    {
-    "w": "wickedness",
-    "n": 11
+    "w": "maketh",
+    "n": 45
    },
    {
-    "w": "wench",
-    "n": 11
+    "w": "faire",
+    "n": 45
    },
    {
-    "w": "treachery",
-    "n": 11
+    "w": "countenance",
+    "n": 44
    },
    {
-    "w": "thereupon",
-    "n": 11
+    "w": "sundry",
+    "n": 40
    },
    {
-    "w": "pleases",
-    "n": 11
+    "w": "evermore",
+    "n": 40
    },
    {
-    "w": "gluttony",
-    "n": 11
+    "w": "therewith",
+    "n": 39
    },
    {
-    "w": "constancy",
-    "n": 11
-   },
-   {
-    "w": "wretch",
-    "n": 10
+    "w": "penance",
+    "n": 39
    }
   ]
  },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 278019,
+   "aloud_min": 1853,
+   "silent_min": 1112
+  }
+ ],
+ "first_line": "The Canterbury Tales and Other Poems of Geoffrey Chaucer",
  "arc": {
   "points": [
-   3.214,
-   2.997,
-   2.756,
-   2.518,
-   2.23,
-   1.828,
-   1.314,
-   0.827,
-   0.374,
-   -0.043,
-   -0.373,
-   -0.595,
-   -0.702,
-   -0.637,
-   -0.561,
-   -0.37,
-   -0.243,
-   -0.136,
-   -0.017,
-   0.131,
-   0.223,
-   0.226,
-   0.109,
-   -0.046,
+   0.473,
+   0.362,
+   0.239,
+   0.162,
+   0.086,
+   -0.034,
    -0.235,
-   -0.32,
-   -0.357,
-   -0.34,
-   -0.335,
-   -0.286,
-   -0.244,
-   -0.157,
-   0.036,
-   0.163,
-   0.184,
-   0.157,
-   0.006,
-   -0.147,
-   -0.37,
-   -0.536,
-   -0.693,
-   -0.962,
-   -1.133,
-   -1.234,
-   -1.309,
-   -1.319,
-   -1.362,
-   -1.349,
-   -1.412,
-   -1.438,
-   -1.352,
-   -1.237,
-   -1.128,
-   -1.054,
-   -0.962,
-   -0.885,
-   -0.835,
-   -0.661,
-   -0.487,
-   -0.403,
-   -0.39,
-   -0.335,
-   -0.203,
-   -0.074,
-   0.169,
-   0.449,
-   0.632,
-   0.746,
-   0.912,
-   1.127,
-   1.269,
-   1.36,
-   1.43,
-   1.397,
-   1.338,
-   1.296,
-   1.219,
-   1.132,
-   1.027,
-   0.954,
-   0.876,
-   0.73,
-   0.568,
-   0.375,
-   0.186,
-   0.092,
-   -0.008,
-   -0.178,
-   -0.398,
-   -0.642,
-   -0.752,
-   -0.785,
-   -0.793,
-   -0.815,
-   -0.846,
-   -0.89,
-   -0.899,
-   -0.854,
-   -0.744,
-   -0.704
+   -0.434,
+   -0.615,
+   -0.714,
+   -0.792,
+   -0.852,
+   -0.947,
+   -1.032,
+   -1.138,
+   -1.162,
+   -1.18,
+   -1.216,
+   -1.256,
+   -1.278,
+   -1.292,
+   -1.279,
+   -1.247,
+   -1.144,
+   -1.058,
+   -0.948,
+   -0.79,
+   -0.637,
+   -0.478,
+   -0.276,
+   -0.071,
+   0.153,
+   0.326,
+   0.48,
+   0.607,
+   0.66,
+   0.651,
+   0.573,
+   0.447,
+   0.297,
+   0.11,
+   -0.071,
+   -0.241,
+   -0.439,
+   -0.565,
+   -0.65,
+   -0.65,
+   -0.653,
+   -0.657,
+   -0.688,
+   -0.727,
+   -0.762,
+   -0.731,
+   -0.759,
+   -0.789,
+   -0.858,
+   -0.909,
+   -0.92,
+   -0.939,
+   -0.965,
+   -1.021,
+   -1.094,
+   -1.091,
+   -1.048,
+   -0.97,
+   -0.874,
+   -0.763,
+   -0.521,
+   -0.209,
+   0.131,
+   0.523,
+   0.889,
+   1.232,
+   1.541,
+   1.814,
+   2.029,
+   2.112,
+   2.151,
+   2.209,
+   2.154,
+   2.085,
+   1.947,
+   1.783,
+   1.644,
+   1.525,
+   1.448,
+   1.346,
+   1.193,
+   1.061,
+   0.919,
+   0.821,
+   0.749,
+   0.66,
+   0.57,
+   0.491,
+   0.444,
+   0.409,
+   0.396,
+   0.385,
+   0.382
   ],
-  "chapter_marks": [],
-  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
  },
  "cast": {
   "nodes": [
    {
     "id": "Chaucer",
-    "mentions": 139,
+    "mentions": 382,
     "first_chapter": 1,
     "by_chapter": [
-     79,
-     0,
-     4,
-     7,
-     0,
-     0,
-     0,
-     3,
-     0,
-     46
+     382
+    ]
+   },
+   {
+    "id": "Troilus",
+    "mentions": 182,
+    "first_chapter": 1,
+    "by_chapter": [
+     182
+    ]
+   },
+   {
+    "id": "Cressida",
+    "mentions": 120,
+    "first_chapter": 1,
+    "by_chapter": [
+     120
     ]
    },
    {
     "id": "John",
-    "mentions": 86,
+    "mentions": 112,
     "first_chapter": 1,
     "by_chapter": [
-     7,
-     0,
-     38,
-     25,
-     3,
-     3,
-     4,
-     0,
-     1,
-     5
+     112
     ]
    },
    {
-    "id": "Palamon",
-    "mentions": 65,
+    "id": "Godde",
+    "mentions": 103,
     "first_chapter": 1,
     "by_chapter": [
-     8,
-     53,
-     4,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   {
-    "id": "Constance",
-    "mentions": 58,
-    "first_chapter": 3,
-    "by_chapter": [
-     0,
-     0,
-     17,
-     40,
-     0,
-     0,
-     0,
-     0,
-     0,
-     1
-    ]
-   },
-   {
-    "id": "Emily",
-    "mentions": 47,
-    "first_chapter": 1,
-    "by_chapter": [
-     7,
-     38,
-     2,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   {
-    "id": "Prologue",
-    "mentions": 44,
-    "first_chapter": 1,
-    "by_chapter": [
-     25,
-     0,
-     3,
-     1,
-     1,
-     3,
-     4,
-     1,
-     3,
-     3
-    ]
-   },
-   {
-    "id": "Theseus",
-    "mentions": 44,
-    "first_chapter": 1,
-    "by_chapter": [
-     5,
-     39,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
+     103
     ]
    },
    {
     "id": "Venus",
-    "mentions": 41,
+    "mentions": 98,
     "first_chapter": 1,
     "by_chapter": [
-     2,
-     17,
-     0,
-     1,
-     2,
-     10,
-     0,
-     5,
-     2,
-     2
+     98
+    ]
+   },
+   {
+    "id": "Pandarus",
+    "mentions": 80,
+    "first_chapter": 1,
+    "by_chapter": [
+     80
+    ]
+   },
+   {
+    "id": "Latin",
+    "mentions": 72,
+    "first_chapter": 1,
+    "by_chapter": [
+     72
+    ]
+   },
+   {
+    "id": "Palamon",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     67
+    ]
+   },
+   {
+    "id": "Anglo",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     67
+    ]
+   },
+   {
+    "id": "Saxon",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     66
     ]
    },
    {
     "id": "Arcite",
-    "mentions": 40,
+    "mentions": 63,
     "first_chapter": 1,
     "by_chapter": [
-     3,
-     37,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
+     63
     ]
    },
    {
-    "id": "Arcita",
-    "mentions": 36,
+    "id": "Sompnour",
+    "mentions": 55,
     "first_chapter": 1,
     "by_chapter": [
-     5,
-     30,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     1
+     55
     ]
    },
    {
-    "id": "Mars",
-    "mentions": 35,
+    "id": "Theseus",
+    "mentions": 54,
     "first_chapter": 1,
     "by_chapter": [
-     1,
-     24,
-     2,
-     0,
-     0,
-     4,
-     0,
-     1,
-     0,
-     3
-    ]
-   },
-   {
-    "id": "Nicholas",
-    "mentions": 35,
-    "first_chapter": 3,
-    "by_chapter": [
-     0,
-     0,
-     34,
-     1,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
+     54
     ]
    }
   ],
   "edges": [
    {
-    "a": "Emily",
-    "b": "Palamon",
-    "w": 19
+    "a": "Anglo",
+    "b": "Saxon",
+    "w": 65
+   },
+   {
+    "a": "Cressida",
+    "b": "Troilus",
+    "w": 52
+   },
+   {
+    "a": "Pandarus",
+    "b": "Troilus",
+    "w": 33
    },
    {
     "a": "Arcite",
     "b": "Palamon",
-    "w": 19
+    "w": 23
+   },
+   {
+    "a": "Cressida",
+    "b": "Pandarus",
+    "w": 23
    },
    {
     "a": "Palamon",
-    "b": "Theseus",
-    "w": 18
-   },
-   {
-    "a": "Emily",
     "b": "Theseus",
     "w": 16
    },
    {
-    "a": "Arcita",
-    "b": "Palamon",
-    "w": 15
-   },
-   {
-    "a": "Arcite",
-    "b": "Emily",
-    "w": 13
-   },
-   {
     "a": "Arcite",
     "b": "Theseus",
-    "w": 13
-   },
-   {
-    "a": "Arcita",
-    "b": "Emily",
-    "w": 12
-   },
-   {
-    "a": "Arcita",
-    "b": "Arcite",
-    "w": 12
-   },
-   {
-    "a": "Emily",
-    "b": "Mars",
-    "w": 9
-   },
-   {
-    "a": "Arcita",
-    "b": "Theseus",
-    "w": 9
-   },
-   {
-    "a": "Mars",
-    "b": "Venus",
-    "w": 9
-   },
-   {
-    "a": "Chaucer",
-    "b": "Prologue",
-    "w": 8
+    "w": 16
    },
    {
     "a": "Chaucer",
     "b": "John",
-    "w": 8
+    "w": 14
+   },
+   {
+    "a": "Chaucer",
+    "b": "Troilus",
+    "w": 10
+   },
+   {
+    "a": "Chaucer",
+    "b": "Cressida",
+    "w": 10
+   },
+   {
+    "a": "Godde",
+    "b": "John",
+    "w": 10
    },
    {
     "a": "Palamon",
@@ -640,52 +555,101 @@
     "w": 8
    },
    {
-    "a": "Arcita",
+    "a": "Chaucer",
     "b": "Venus",
     "w": 7
    },
    {
-    "a": "Mars",
-    "b": "Theseus",
+    "a": "Chaucer",
+    "b": "Latin",
     "w": 6
-   },
-   {
-    "a": "Arcita",
-    "b": "Mars",
-    "w": 6
-   },
-   {
-    "a": "Mars",
-    "b": "Palamon",
-    "w": 5
    },
    {
     "a": "Arcite",
     "b": "Venus",
-    "w": 4
+    "w": 5
    },
    {
     "a": "Theseus",
     "b": "Venus",
+    "w": 5
+   },
+   {
+    "a": "Anglo",
+    "b": "Latin",
+    "w": 5
+   },
+   {
+    "a": "Latin",
+    "b": "Saxon",
+    "w": 5
+   },
+   {
+    "a": "Anglo",
+    "b": "Chaucer",
     "w": 4
    },
    {
-    "a": "Emily",
-    "b": "Venus",
+    "a": "Chaucer",
+    "b": "Saxon",
     "w": 4
    },
    {
     "a": "Arcite",
-    "b": "Mars",
+    "b": "Chaucer",
+    "w": 4
+   },
+   {
+    "a": "Troilus",
+    "b": "Venus",
     "w": 3
    },
    {
-    "a": "Constance",
-    "b": "Mars",
+    "a": "Cressida",
+    "b": "Venus",
     "w": 3
+   },
+   {
+    "a": "Arcite",
+    "b": "Godde",
+    "w": 3
+   },
+   {
+    "a": "Godde",
+    "b": "Sompnour",
+    "w": 3
+   },
+   {
+    "a": "John",
+    "b": "Troilus",
+    "w": 2
+   },
+   {
+    "a": "Cressida",
+    "b": "John",
+    "w": 2
+   },
+   {
+    "a": "John",
+    "b": "Venus",
+    "w": 2
+   },
+   {
+    "a": "Godde",
+    "b": "Palamon",
+    "w": 2
+   },
+   {
+    "a": "Godde",
+    "b": "Latin",
+    "w": 2
+   },
+   {
+    "a": "Chaucer",
+    "b": "Palamon",
+    "w": 2
    }
   ],
-  "slices": 10,
-  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
  }
 }
