@@ -55,7 +55,18 @@
   }
  ],
  "further": [],
- "sources": [],
+ "sources": [
+  {
+   "label": "A Time to Build",
+   "url": "https://www.hachettebookgroup.com/titles/yuval-levin/a-time-to-build/9781541699274",
+   "by": "Hachette Book Group"
+  },
+  {
+   "label": "Review",
+   "url": "https://publishersweekly.com/9781541699274",
+   "by": "Publishers Weekly"
+  }
+ ],
  "credits": [
   "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
  ],

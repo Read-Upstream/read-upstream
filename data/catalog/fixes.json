@@ -17,5 +17,7 @@
   "Andersen's Fairy Tales": {"_why": "The sheet had no year. Andersen's first booklet of fairy tales came out in 1835.", "y": 1835},
   "Constitution of the United States": {"_why": "The sheet had no author. Written by the Constitutional Convention in Philadelphia and signed September 17, 1787.", "a": "Constitutional Convention"},
   "The Wonderful Wizard of Oz": {"_why": "The sheet credited Ted Menten, who worked on a Dover edition; the book is L. Frank Baum's, first published in 1900.", "a": "L. Frank Baum", "y": 1900},
-  "Woke: A Young Poet’s Call to Justice": {"_why": "The sheet cut the credit short. Poems by Mahogany L. Browne with Elizabeth Acevedo and Olivia Gatwood (Roaring Brook, 2020).", "a": "Mahogany L. Browne, Elizabeth Acevedo and Olivia Gatwood"}
+  "Woke: A Young Poet’s Call to Justice": {"_why": "The sheet cut the credit short. Poems by Mahogany L. Browne with Elizabeth Acevedo and Olivia Gatwood (Roaring Brook, 2020).", "a": "Mahogany L. Browne, Elizabeth Acevedo and Olivia Gatwood"},
+  "Tales": {"_why": "The sheet had no year. Poe's collection Tales came out in 1845 (Wiley and Putnam).", "y": 1845},
+  "Symbols of Transformation": {"_why": "The sheet had no year. First published in German in 1912 as Wandlungen und Symbole der Libido.", "y": 1912}
 }

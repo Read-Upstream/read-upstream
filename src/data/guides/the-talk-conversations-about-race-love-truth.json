@@ -55,7 +55,18 @@
   }
  ],
  "further": [],
- "sources": [],
+ "sources": [
+  {
+   "label": "The Talk",
+   "url": "https://adl.org/talk-conversations-about-race-love-truth",
+   "by": "ADL"
+  },
+  {
+   "label": "Review",
+   "url": "https://publishersweekly.com/9780593121610",
+   "by": "Publishers Weekly"
+  }
+ ],
  "credits": [
   "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
  ],

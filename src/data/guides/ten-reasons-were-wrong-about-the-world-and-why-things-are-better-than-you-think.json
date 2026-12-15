@@ -54,7 +54,18 @@
   }
  ],
  "further": [],
- "sources": [],
+ "sources": [
+  {
+   "label": "Factfulness",
+   "url": "https://us.macmillan.com/tradebooksforcourses/academictrade/9781250123824/factfulness",
+   "by": "Macmillan"
+  },
+  {
+   "label": "Factfulness",
+   "url": "https://read.macmillan.com/lp/factfulness/",
+   "by": "Flatiron Books"
+  }
+ ],
  "credits": [
   "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
  ],
