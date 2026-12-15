@@ -88,11 +88,29 @@ export async function signUp(_prev: AuthState, form: FormData): Promise<AuthStat
     const p = await createAccount(name, email, password);
     if (p === "exists") return { status: "error", field: "email", message: "There's already an account with that email. Sign in instead." };
     await startSession(p.id);
+    // A short "you're signed up" email (Jordan, 15 Dec). Nothing checks the address at sign-up, so this is how someone
+    // finds out they mistyped it while they can still fix it on My Account, before they need a password reset.
+    after(() => sendWelcome(p.name, p.email).catch((err) => console.error("welcome", err)));
   } catch (e) {
     console.error("signUp", e);
     return { status: "error", message: "We couldn't create your account just now. Please try again." };
   }
   return { status: "ok", message: "", next };
+}
+
+async function sendWelcome(name: string, email: string) {
+  if (!emailOn()) return;
+  const url = `${SITE.url}/me`;
+  await sendEmail({
+    to: email,
+    subject: "You’re signed up for Read Upstream",
+    text: `Hi ${name},\n\nYour Read Upstream account is ready. You'll find your book clubs, meetings and the books you've read here:\n${url}\n\nThis is the address we'll use if you ever need to reset your password, so it's worth keeping.\n\nIf you didn't sign up, you can ignore this email.`,
+    html: simpleHtml(
+      [`Hi ${name},`, "Your Read Upstream account is ready. Your book clubs, meetings and the books you've read are all in one place.", "This is the address we'll use if you ever need to reset your password, so it's worth keeping."],
+      { label: "Open your clubs", url },
+      "If you didn't sign up, you can ignore this email.",
+    ),
+  });
 }
 
 export async function signIn(_prev: AuthState, form: FormData): Promise<AuthState> {
