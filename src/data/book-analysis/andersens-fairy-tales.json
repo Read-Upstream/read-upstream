@@ -1,359 +1,500 @@
 {
  "slug": "andersens-fairy-tales",
  "source": {
-  "name": "HathiTrust",
-  "id": "pst.000050929269",
-  "title": "Andersen's fairy tales /",
-  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000050929269",
-  "edition": "1966"
+  "name": "Project Gutenberg",
+  "id": 1597,
+  "title": "Andersen's Fairy Tales",
+  "url": "https://www.gutenberg.org/ebooks/1597"
  },
- "method": "word-counts",
+ "method": "full-text",
  "auto": true,
  "role": "page",
  "label": null,
- "words": 25492,
- "sentences": 1729,
- "pages": 135,
- "hours_silent": 1.7,
- "hours_aloud": 2.8,
+ "words": 52246,
+ "sentences": 2516,
+ "hours_silent": 3.5,
+ "hours_aloud": 5.8,
  "difficulty": {
-  "fk_grade": 5.3,
-  "words_per_sentence": 14.7,
-  "median_sentence": null,
-  "long_sentence_share": null,
+  "fk_grade": 7.6,
+  "words_per_sentence": 20.8,
+  "median_sentence": 16.0,
+  "long_sentence_share": 0.12,
   "syllables_per_word": 1.28
  },
- "dialogue_share": null,
- "generated": "2026-12-12",
+ "sentence_hist": [
+  0.1093,
+  0.2075,
+  0.157,
+  0.1308,
+  0.1002,
+  0.0692,
+  0.1137,
+  0.058,
+  0.0545
+ ],
+ "dialogue_share": 0.453,
+ "generated": "2026-12-15",
  "vocabulary": {
-  "unique_words": 2936,
-  "ttr_1000": 0.375,
-  "rare_share": 0.0217,
+  "unique_words": 4981,
+  "ttr_1000": 0.389,
+  "rare_share": 0.0274,
   "distinctive": [
    {
-    "w": "cockchafer",
-    "n": 8
-   },
-   {
-    "w": "swineherd",
+    "w": "galoshes",
     "n": 16
    },
    {
-    "w": "swindlers",
-    "n": 10
+    "w": "peeped",
+    "n": 11
    },
    {
-    "w": "nightingale",
-    "n": 50
-   },
-   {
-    "w": "mermaid",
-    "n": 53
-   },
-   {
-    "w": "toad",
-    "n": 17
-   },
-   {
-    "w": "petal",
-    "n": 8
-   },
-   {
-    "w": "swam",
-    "n": 13
+    "w": "pewter",
+    "n": 20
    },
    {
     "w": "shone",
-    "n": 10
+    "n": 33
    },
    {
-    "w": "fishes",
-    "n": 11
-   },
-   {
-    "w": "loom",
-    "n": 9
-   },
-   {
-    "w": "mole",
-    "n": 17
-   },
-   {
-    "w": "swallow",
-    "n": 24
-   },
-   {
-    "w": "danced",
-    "n": 12
-   },
-   {
-    "w": "immortal",
-    "n": 14
-   },
-   {
-    "w": "foam",
-    "n": 13
-   },
-   {
-    "w": "sang",
-    "n": 27
-   },
-   {
-    "w": "splendid",
-    "n": 11
-   },
-   {
-    "w": "kisses",
-    "n": 10
-   },
-   {
-    "w": "cloth",
+    "w": "watchman",
     "n": 18
    },
    {
-    "w": "depths",
+    "w": "hastened",
+    "n": 8
+   },
+   {
+    "w": "sledge",
+    "n": 17
+   },
+   {
+    "w": "sighed",
+    "n": 18
+   },
+   {
+    "w": "nodded",
+    "n": 28
+   },
+   {
+    "w": "maidens",
+    "n": 9
+   },
+   {
+    "w": "wept",
+    "n": 16
+   },
+   {
+    "w": "exclaimed",
     "n": 10
    },
    {
-    "w": "witch",
-    "n": 21
+    "w": "bosom",
+    "n": 9
    },
    {
-    "w": "bells",
+    "w": "robber",
+    "n": 19
+   },
+   {
+    "w": "splendor",
+    "n": 8
+   },
+   {
+    "w": "spectacles",
+    "n": 9
+   },
+   {
+    "w": "maiden",
+    "n": 40
+   },
+   {
+    "w": "blooming",
     "n": 12
    },
    {
-    "w": "shining",
-    "n": 14
+    "w": "lighted",
+    "n": 8
+   },
+   {
+    "w": "danced",
+    "n": 23
+   },
+   {
+    "w": "flakes",
+    "n": 11
+   },
+   {
+    "w": "thou",
+    "n": 64
+   },
+   {
+    "w": "splendid",
+    "n": 22
+   },
+   {
+    "w": "shadow",
+    "n": 84
    }
   ],
   "words_to_know": [
    {
-    "w": "nightingale",
-    "n": 50
-   },
-   {
-    "w": "swindlers",
-    "n": 10
-   },
-   {
     "w": "shone",
-    "n": 10
+    "n": 33
    },
    {
-    "w": "petal",
-    "n": 8
+    "w": "pewter",
+    "n": 20
    },
    {
-    "w": "clapped",
-    "n": 7
+    "w": "watchman",
+    "n": 18
    },
    {
-    "w": "alderman",
-    "n": 7
+    "w": "sighed",
+    "n": 18
    },
    {
-    "w": "steadfast",
-    "n": 6
+    "w": "sledge",
+    "n": 17
    },
    {
-    "w": "loveliest",
-    "n": 6
-   },
-   {
-    "w": "gazed",
-    "n": 6
-   },
-   {
-    "w": "courtiers",
-    "n": 6
-   },
-   {
-    "w": "weavers",
-    "n": 5
-   },
-   {
-    "w": "tinkling",
-    "n": 5
-   },
-   {
-    "w": "prettily",
-    "n": 5
+    "w": "peeped",
+    "n": 11
    },
    {
     "w": "exclaimed",
+    "n": 10
+   },
+   {
+    "w": "spectacles",
+    "n": 9
+   },
+   {
+    "w": "maidens",
+    "n": 9
+   },
+   {
+    "w": "bosom",
+    "n": 9
+   },
+   {
+    "w": "splendor",
+    "n": 8
+   },
+   {
+    "w": "lighted",
+    "n": 8
+   },
+   {
+    "w": "hastened",
+    "n": 8
+   },
+   {
+    "w": "yonder",
+    "n": 7
+   },
+   {
+    "w": "wondrous",
+    "n": 7
+   },
+   {
+    "w": "withered",
+    "n": 7
+   },
+   {
+    "w": "trembled",
+    "n": 7
+   },
+   {
+    "w": "snails",
+    "n": 7
+   },
+   {
+    "w": "garter",
+    "n": 7
+   },
+   {
+    "w": "saloons",
+    "n": 6
+   },
+   {
+    "w": "rejoicing",
+    "n": 6
+   },
+   {
+    "w": "mahogany",
+    "n": 6
+   },
+   {
+    "w": "fluttered",
+    "n": 6
+   },
+   {
+    "w": "fastened",
+    "n": 6
+   },
+   {
+    "w": "fancied",
+    "n": 6
+   },
+   {
+    "w": "whither",
     "n": 5
    },
    {
-    "w": "draught",
+    "w": "tiresome",
     "n": 5
    },
    {
     "w": "swallows",
-    "n": 4
+    "n": 5
    },
    {
-    "w": "slipper",
-    "n": 4
+    "w": "sprite",
+    "n": 5
    },
    {
-    "w": "prettiest",
-    "n": 4
-   },
-   {
-    "w": "musket",
-    "n": 4
-   },
-   {
-    "w": "mermaids",
-    "n": 4
-   },
-   {
-    "w": "lieber",
-    "n": 4
-   },
-   {
-    "w": "gleaming",
-    "n": 4
-   },
-   {
-    "w": "clearest",
-    "n": 4
-   },
-   {
-    "w": "bubbling",
-    "n": 4
-   },
-   {
-    "w": "whirlpools",
-    "n": 3
-   },
-   {
-    "w": "waltzes",
-    "n": 3
-   },
-   {
-    "w": "tulip",
-    "n": 3
-   },
-   {
-    "w": "treading",
-    "n": 3
-   },
-   {
-    "w": "trampled",
-    "n": 3
-   },
-   {
-    "w": "tiresome",
-    "n": 3
+    "w": "splinter",
+    "n": 5
    }
   ]
  },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "I.",
+   "title": "A Beginning",
+   "words": 651,
+   "aloud_min": 4,
+   "silent_min": 3
+  },
+  {
+   "n": 2,
+   "label": "II.",
+   "title": "What Happened to the Councillor",
+   "words": 2561,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 3,
+   "label": "III.",
+   "title": "The Watchman's Adventure",
+   "words": 2440,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 4,
+   "label": "IV.",
+   "title": "A Moment of Head Importance--An Evening's “Dramatic Readings”--A",
+   "words": 2177,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 5,
+   "label": "V.",
+   "title": "Metamorphosis of the Copying-Clerk",
+   "words": 3289,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 6,
+   "label": "VI.",
+   "title": "The Best That the Galoshes Gave",
+   "words": 41128,
+   "aloud_min": 274,
+   "silent_min": 165
+  }
+ ],
+ "first_line": "Every author has some peculiarity in his descriptions or in his style of writing.",
  "arc": {
   "points": [
-   0.443,
-   0.474,
-   0.508,
-   0.426,
-   0.366,
-   0.306,
-   0.155,
-   0.002,
-   -0.178,
-   -0.492,
-   -0.802,
-   -1.166,
-   -1.352,
-   -1.504,
-   -1.599,
-   -1.555,
-   -1.42,
-   -1.298,
-   -1.059,
-   -0.871,
-   -0.562,
-   -0.372,
-   -0.336,
-   -0.377,
-   -0.595,
-   -0.946,
-   -1.324,
-   -1.628,
-   -1.768,
-   -2.03,
-   -2.192,
-   -2.159,
-   -2.061,
-   -1.735,
-   -1.268,
-   -0.731,
-   -0.306,
-   0.092,
-   0.59,
-   1.07,
-   1.477,
-   1.882,
-   2.115,
-   2.191,
-   2.168,
-   2.164,
-   2.013,
-   1.716,
-   1.326,
-   0.931,
-   0.537,
-   0.251,
-   0.07,
-   -0.051,
-   -0.192,
-   -0.258,
-   -0.149,
-   -0.037,
-   0.119,
-   0.27,
-   0.349,
-   0.445,
-   0.573,
-   0.751,
-   0.913,
-   0.952,
-   1.038,
-   1.024,
-   0.972,
-   0.867,
-   0.731,
-   0.569,
-   0.364,
-   0.21,
-   0.122,
-   0.029,
+   -0.43,
+   -0.279,
+   -0.163,
+   -0.039,
+   0.063,
+   0.335,
+   0.664,
+   0.905,
+   1.216,
+   1.418,
+   1.569,
+   1.702,
+   1.852,
+   1.952,
+   1.866,
+   1.726,
+   1.579,
+   1.335,
+   1.158,
+   0.861,
+   0.588,
+   0.228,
    -0.06,
-   -0.147,
-   -0.155,
-   -0.242,
-   -0.394,
-   -0.453,
-   -0.551,
-   -0.648,
-   -0.684,
-   -0.59,
-   -0.432,
-   -0.263,
-   -0.016,
-   0.286,
-   0.479,
-   0.665,
-   0.78,
-   0.792,
-   0.718,
-   0.553,
-   0.477,
-   0.367,
-   0.227,
-   0.096
+   -0.278,
+   -0.428,
+   -0.55,
+   -0.609,
+   -0.679,
+   -0.593,
+   -0.451,
+   -0.305,
+   -0.206,
+   -0.116,
+   -0.097,
+   -0.068,
+   -0.047,
+   0.019,
+   0.041,
+   -0.119,
+   -0.269,
+   -0.396,
+   -0.439,
+   -0.474,
+   -0.523,
+   -0.615,
+   -0.763,
+   -0.864,
+   -0.783,
+   -0.62,
+   -0.414,
+   -0.262,
+   -0.025,
+   0.223,
+   0.495,
+   0.757,
+   0.999,
+   1.222,
+   1.349,
+   1.419,
+   1.467,
+   1.354,
+   1.154,
+   0.916,
+   0.737,
+   0.549,
+   0.173,
+   -0.17,
+   -0.537,
+   -0.989,
+   -1.341,
+   -1.587,
+   -1.782,
+   -2.032,
+   -2.285,
+   -2.303,
+   -2.29,
+   -2.255,
+   -2.0,
+   -1.723,
+   -1.45,
+   -1.208,
+   -0.889,
+   -0.568,
+   -0.347,
+   -0.162,
+   0.103,
+   0.289,
+   0.411,
+   0.531,
+   0.73,
+   0.692,
+   0.646,
+   0.589,
+   0.552,
+   0.398,
+   0.104,
+   0.01,
+   -0.139,
+   -0.423,
+   -0.5
   ],
-  "chapter_marks": [],
-  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+  "chapter_marks": [
+   0.0,
+   1.25,
+   6.15,
+   10.82,
+   14.98,
+   21.28
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Gerda",
+    "mentions": 122,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     122
+    ]
+   },
+   {
+    "id": "Kay",
+    "mentions": 73,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     73
+    ]
+   },
+   {
+    "id": "Raven",
+    "mentions": 30,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     30
+    ]
+   },
+   {
+    "id": "Karen",
+    "mentions": 26,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     26
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Gerda",
+    "b": "Kay",
+    "w": 38
+   },
+   {
+    "a": "Gerda",
+    "b": "Raven",
+    "w": 6
+   },
+   {
+    "a": "Kay",
+    "b": "Raven",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
  }
 }

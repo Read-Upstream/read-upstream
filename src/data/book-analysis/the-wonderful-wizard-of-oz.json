@@ -1,0 +1,1046 @@
+{
+ "slug": "the-wonderful-wizard-of-oz",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 55,
+  "title": "The Wonderful Wizard of Oz",
+  "url": "https://www.gutenberg.org/ebooks/55"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 39265,
+ "sentences": 2046,
+ "hours_silent": 2.6,
+ "hours_aloud": 4.4,
+ "difficulty": {
+  "fk_grade": 6.7,
+  "words_per_sentence": 19.2,
+  "median_sentence": 18.0,
+  "long_sentence_share": 0.053,
+  "syllables_per_word": 1.25
+ },
+ "sentence_hist": [
+  0.0635,
+  0.1867,
+  0.175,
+  0.1628,
+  0.154,
+  0.1119,
+  0.1017,
+  0.0332,
+  0.0112
+ ],
+ "dialogue_share": 0.501,
+ "generated": "2026-12-15",
+ "vocabulary": {
+  "unique_words": 2870,
+  "ttr_1000": 0.363,
+  "rare_share": 0.0206,
+  "distinctive": [
+   {
+    "w": "humbug",
+    "n": 9
+   },
+   {
+    "w": "emeralds",
+    "n": 12
+   },
+   {
+    "w": "bade",
+    "n": 8
+   },
+   {
+    "w": "inquired",
+    "n": 14
+   },
+   {
+    "w": "exclaimed",
+    "n": 13
+   },
+   {
+    "w": "rusted",
+    "n": 9
+   },
+   {
+    "w": "whiskers",
+    "n": 9
+   },
+   {
+    "w": "spectacles",
+    "n": 11
+   },
+   {
+    "w": "anxiously",
+    "n": 8
+   },
+   {
+    "w": "oiled",
+    "n": 8
+   },
+   {
+    "w": "bowed",
+    "n": 11
+   },
+   {
+    "w": "brains",
+    "n": 56
+   },
+   {
+    "w": "cyclone",
+    "n": 15
+   },
+   {
+    "w": "raft",
+    "n": 12
+   },
+   {
+    "w": "crows",
+    "n": 12
+   },
+   {
+    "w": "beasts",
+    "n": 20
+   },
+   {
+    "w": "answered",
+    "n": 78
+   },
+   {
+    "w": "travelers",
+    "n": 24
+   },
+   {
+    "w": "remarked",
+    "n": 13
+   },
+   {
+    "w": "witches",
+    "n": 13
+   },
+   {
+    "w": "straw",
+    "n": 31
+   },
+   {
+    "w": "balloon",
+    "n": 25
+   },
+   {
+    "w": "stuffed",
+    "n": 28
+   },
+   {
+    "w": "cupboard",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "inquired",
+    "n": 14
+   },
+   {
+    "w": "exclaimed",
+    "n": 13
+   },
+   {
+    "w": "emeralds",
+    "n": 12
+   },
+   {
+    "w": "spectacles",
+    "n": 11
+   },
+   {
+    "w": "whiskers",
+    "n": 9
+   },
+   {
+    "w": "rusted",
+    "n": 9
+   },
+   {
+    "w": "humbug",
+    "n": 9
+   },
+   {
+    "w": "oiled",
+    "n": 8
+   },
+   {
+    "w": "anxiously",
+    "n": 8
+   },
+   {
+    "w": "poppies",
+    "n": 7
+   },
+   {
+    "w": "fastened",
+    "n": 7
+   },
+   {
+    "w": "earnestly",
+    "n": 7
+   },
+   {
+    "w": "cornfield",
+    "n": 7
+   },
+   {
+    "w": "thoughtfully",
+    "n": 6
+   },
+   {
+    "w": "milkmaid",
+    "n": 6
+   },
+   {
+    "w": "sprang",
+    "n": 5
+   },
+   {
+    "w": "shone",
+    "n": 5
+   },
+   {
+    "w": "perched",
+    "n": 5
+   },
+   {
+    "w": "growl",
+    "n": 5
+   },
+   {
+    "w": "dashed",
+    "n": 5
+   },
+   {
+    "w": "soundly",
+    "n": 4
+   },
+   {
+    "w": "sorceress",
+    "n": 4
+   },
+   {
+    "w": "shaggy",
+    "n": 4
+   },
+   {
+    "w": "scampered",
+    "n": 4
+   },
+   {
+    "w": "mishap",
+    "n": 4
+   },
+   {
+    "w": "merrily",
+    "n": 4
+   },
+   {
+    "w": "mended",
+    "n": 4
+   },
+   {
+    "w": "joyfully",
+    "n": 4
+   },
+   {
+    "w": "groan",
+    "n": 4
+   },
+   {
+    "w": "gazed",
+    "n": 4
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Chapter I",
+   "title": "The Cyclone",
+   "words": 1144,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 2,
+   "label": "Chapter II",
+   "title": "The Council with the Munchkins",
+   "words": 2010,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 3,
+   "label": "Chapter III",
+   "title": "How Dorothy Saved the Scarecrow",
+   "words": 1963,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 4,
+   "label": "Chapter IV",
+   "title": "The Road Through the Forest",
+   "words": 1439,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 5,
+   "label": "Chapter V",
+   "title": "The Rescue of the Tin Woodman",
+   "words": 2069,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 6,
+   "label": "Chapter VI",
+   "title": "The Cowardly Lion",
+   "words": 1503,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 7,
+   "label": "Chapter VII",
+   "title": "The Journey to the Great Oz",
+   "words": 1805,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 8,
+   "label": "Chapter VIII",
+   "title": "The Deadly Poppy Field",
+   "words": 1936,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 9,
+   "label": "Chapter IX",
+   "title": "The Queen of the Field Mice",
+   "words": 1392,
+   "aloud_min": 9,
+   "silent_min": 6
+  },
+  {
+   "n": 10,
+   "label": "Chapter X",
+   "title": "The Guardian of the Gate",
+   "words": 1957,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 11,
+   "label": "Chapter XI",
+   "title": "The Wonderful City of Oz",
+   "words": 3616,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 12,
+   "label": "Chapter XII",
+   "title": "The Search for the Wicked Witch",
+   "words": 3682,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 13,
+   "label": "Chapter XIII",
+   "title": "The Rescue",
+   "words": 1194,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 14,
+   "label": "Chapter XIV",
+   "title": "The Winged Monkeys",
+   "words": 1897,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 15,
+   "label": "Chapter XV",
+   "title": "The Discovery of Oz, the Terrible",
+   "words": 2767,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 16,
+   "label": "Chapter XVI",
+   "title": "The Magic Art of the Great Humbug",
+   "words": 931,
+   "aloud_min": 6,
+   "silent_min": 4
+  },
+  {
+   "n": 17,
+   "label": "Chapter XVII",
+   "title": "How the Balloon Was Launched",
+   "words": 1158,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 18,
+   "label": "Chapter XVIII",
+   "title": "Away to the South",
+   "words": 1170,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 19,
+   "label": "Chapter XIX",
+   "title": "Attacked by the Fighting Trees",
+   "words": 1019,
+   "aloud_min": 7,
+   "silent_min": 4
+  },
+  {
+   "n": 20,
+   "label": "Chapter XX",
+   "title": "The Dainty China Country",
+   "words": 1509,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 21,
+   "label": "Chapter XXI",
+   "title": "The Lion Becomes the King of Beasts",
+   "words": 900,
+   "aloud_min": 6,
+   "silent_min": 4
+  },
+  {
+   "n": 22,
+   "label": "Chapter XXII",
+   "title": "The Country of the Quadlings",
+   "words": 942,
+   "aloud_min": 6,
+   "silent_min": 4
+  },
+  {
+   "n": 23,
+   "label": "Chapter XXIII",
+   "title": "Glinda The Good Witch Grants Dorothy’s Wish",
+   "words": 1262,
+   "aloud_min": 8,
+   "silent_min": 5
+  }
+ ],
+ "first_line": "Dorothy lived in the midst of the great Kansas prairies, with Uncle Henry, who was a farmer, and Aunt Em, who was the farmer’s wife.",
+ "arc": {
+  "points": [
+   -0.392,
+   -0.334,
+   -0.265,
+   -0.183,
+   -0.194,
+   -0.24,
+   -0.186,
+   -0.05,
+   0.017,
+   0.023,
+   0.01,
+   -0.014,
+   -0.118,
+   -0.096,
+   -0.047,
+   -0.092,
+   -0.186,
+   -0.245,
+   -0.289,
+   -0.369,
+   -0.497,
+   -0.513,
+   -0.588,
+   -0.735,
+   -0.819,
+   -0.829,
+   -0.821,
+   -0.765,
+   -0.673,
+   -0.518,
+   -0.409,
+   -0.295,
+   -0.02,
+   0.254,
+   0.417,
+   0.582,
+   0.754,
+   0.952,
+   1.146,
+   1.333,
+   1.429,
+   1.412,
+   1.386,
+   1.388,
+   1.31,
+   1.133,
+   0.844,
+   0.459,
+   -0.003,
+   -0.354,
+   -0.713,
+   -1.138,
+   -1.65,
+   -2.123,
+   -2.486,
+   -2.711,
+   -2.779,
+   -2.695,
+   -2.596,
+   -2.453,
+   -2.13,
+   -1.627,
+   -1.026,
+   -0.481,
+   -0.043,
+   0.276,
+   0.472,
+   0.636,
+   0.766,
+   0.699,
+   0.605,
+   0.468,
+   0.359,
+   0.319,
+   0.32,
+   0.405,
+   0.453,
+   0.531,
+   0.716,
+   0.797,
+   0.807,
+   0.808,
+   0.76,
+   0.724,
+   0.628,
+   0.596,
+   0.525,
+   0.375,
+   0.317,
+   0.322,
+   0.361,
+   0.468,
+   0.566,
+   0.697,
+   0.816,
+   1.013,
+   1.148,
+   1.272,
+   1.402,
+   1.514
+  ],
+  "chapter_marks": [
+   0.0,
+   2.91,
+   8.03,
+   13.03,
+   16.7,
+   21.97,
+   25.79,
+   30.39,
+   35.32,
+   38.87,
+   43.85,
+   53.06,
+   62.44,
+   65.48,
+   70.31,
+   77.36,
+   79.73,
+   82.68,
+   85.66,
+   88.25,
+   92.09,
+   94.39,
+   96.79
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Dorothy",
+    "mentions": 364,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     30,
+     25,
+     8,
+     13,
+     15,
+     14,
+     19,
+     5,
+     18,
+     33,
+     38,
+     13,
+     16,
+     18,
+     3,
+     10,
+     15,
+     8,
+     22,
+     4,
+     7,
+     13
+    ]
+   },
+   {
+    "id": "Scarecrow",
+    "mentions": 224,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     13,
+     16,
+     18,
+     9,
+     16,
+     20,
+     10,
+     8,
+     14,
+     14,
+     8,
+     6,
+     14,
+     10,
+     3,
+     11,
+     8,
+     10,
+     2,
+     7,
+     7
+    ]
+   },
+   {
+    "id": "Woodman",
+    "mentions": 181,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     16,
+     14,
+     14,
+     17,
+     16,
+     4,
+     15,
+     18,
+     14,
+     5,
+     8,
+     11,
+     2,
+     7,
+     7,
+     6,
+     1,
+     1,
+     5
+    ]
+   },
+   {
+    "id": "Lion",
+    "mentions": 178,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     25,
+     24,
+     16,
+     9,
+     11,
+     13,
+     17,
+     7,
+     3,
+     7,
+     9,
+     1,
+     2,
+     5,
+     5,
+     16,
+     3,
+     5
+    ]
+   },
+   {
+    "id": "Toto",
+    "mentions": 92,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     3,
+     14,
+     3,
+     4,
+     9,
+     4,
+     5,
+     5,
+     6,
+     3,
+     8,
+     1,
+     2,
+     2,
+     0,
+     2,
+     0,
+     2,
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Kansas",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     4,
+     4,
+     2,
+     2,
+     0,
+     1,
+     1,
+     3,
+     3,
+     2,
+     1,
+     0,
+     5,
+     1,
+     4,
+     6,
+     1,
+     1,
+     1,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Monkeys",
+    "mentions": 42,
+    "first_chapter": 12,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     1,
+     14,
+     2,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     7,
+     5
+    ]
+   },
+   {
+    "id": "Wizard",
+    "mentions": 36,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     4,
+     6,
+     0,
+     0,
+     0,
+     11,
+     2,
+     6,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Winkies",
+    "mentions": 29,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Munchkins",
+    "mentions": 20,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     11,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Dorothy",
+    "b": "Scarecrow",
+    "w": 60
+   },
+   {
+    "a": "Dorothy",
+    "b": "Toto",
+    "w": 54
+   },
+   {
+    "a": "Scarecrow",
+    "b": "Woodman",
+    "w": 52
+   },
+   {
+    "a": "Dorothy",
+    "b": "Lion",
+    "w": 48
+   },
+   {
+    "a": "Dorothy",
+    "b": "Woodman",
+    "w": 41
+   },
+   {
+    "a": "Lion",
+    "b": "Scarecrow",
+    "w": 41
+   },
+   {
+    "a": "Lion",
+    "b": "Woodman",
+    "w": 40
+   },
+   {
+    "a": "Dorothy",
+    "b": "Kansas",
+    "w": 25
+   },
+   {
+    "a": "Scarecrow",
+    "b": "Toto",
+    "w": 25
+   },
+   {
+    "a": "Toto",
+    "b": "Woodman",
+    "w": 23
+   },
+   {
+    "a": "Lion",
+    "b": "Toto",
+    "w": 21
+   },
+   {
+    "a": "Dorothy",
+    "b": "Monkeys",
+    "w": 14
+   },
+   {
+    "a": "Dorothy",
+    "b": "Winkies",
+    "w": 8
+   },
+   {
+    "a": "Dorothy",
+    "b": "Munchkins",
+    "w": 7
+   },
+   {
+    "a": "Kansas",
+    "b": "Toto",
+    "w": 7
+   },
+   {
+    "a": "Lion",
+    "b": "Winkies",
+    "w": 7
+   },
+   {
+    "a": "Monkeys",
+    "b": "Scarecrow",
+    "w": 7
+   },
+   {
+    "a": "Kansas",
+    "b": "Scarecrow",
+    "w": 6
+   },
+   {
+    "a": "Dorothy",
+    "b": "Wizard",
+    "w": 6
+   },
+   {
+    "a": "Scarecrow",
+    "b": "Wizard",
+    "w": 6
+   },
+   {
+    "a": "Wizard",
+    "b": "Woodman",
+    "w": 5
+   },
+   {
+    "a": "Monkeys",
+    "b": "Woodman",
+    "w": 5
+   },
+   {
+    "a": "Lion",
+    "b": "Wizard",
+    "w": 4
+   },
+   {
+    "a": "Monkeys",
+    "b": "Toto",
+    "w": 4
+   },
+   {
+    "a": "Scarecrow",
+    "b": "Winkies",
+    "w": 4
+   },
+   {
+    "a": "Lion",
+    "b": "Monkeys",
+    "w": 3
+   },
+   {
+    "a": "Monkeys",
+    "b": "Winkies",
+    "w": 3
+   },
+   {
+    "a": "Winkies",
+    "b": "Woodman",
+    "w": 3
+   },
+   {
+    "a": "Kansas",
+    "b": "Woodman",
+    "w": 2
+   },
+   {
+    "a": "Toto",
+    "b": "Wizard",
+    "w": 2
+   },
+   {
+    "a": "Kansas",
+    "b": "Wizard",
+    "w": 2
+   },
+   {
+    "a": "Kansas",
+    "b": "Lion",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

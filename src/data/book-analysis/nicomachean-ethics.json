@@ -2,358 +2,432 @@
  "slug": "nicomachean-ethics",
  "source": {
   "name": "HathiTrust",
-  "id": "uc1.32106007392985",
-  "title": "The Nicomachean ethics.",
-  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106007392985",
-  "edition": "1959"
+  "id": "coo.31924026674196",
+  "title": "Nicomachean ethics, books V & X,",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=coo.31924026674196",
+  "edition": "1872"
  },
  "method": "word-counts",
  "auto": true,
  "role": "page",
  "label": null,
- "words": 98145,
- "sentences": 3915,
- "pages": 314,
- "hours_silent": 6.5,
- "hours_aloud": 10.9,
+ "words": 33939,
+ "sentences": 2394,
+ "pages": 144,
+ "hours_silent": 2.3,
+ "hours_aloud": 3.8,
  "difficulty": {
-  "fk_grade": 11.1,
-  "words_per_sentence": 25.1,
+  "fk_grade": 6.8,
+  "words_per_sentence": 14.2,
   "median_sentence": null,
   "long_sentence_share": null,
   "syllables_per_word": 1.43
  },
  "dialogue_share": null,
- "generated": "2026-12-12",
+ "generated": "2026-12-15",
  "vocabulary": {
-  "unique_words": 5057,
-  "ttr_1000": 0.318,
-  "rare_share": 0.0231,
+  "unique_words": 3616,
+  "ttr_1000": 0.35,
+  "rare_share": 0.0219,
   "distinctive": [
    {
-    "w": "premiss",
-    "n": 20
+    "w": "interleaved",
+    "n": 14
    },
    {
-    "w": "prodigality",
-    "n": 11
+    "w": "sewed",
+    "n": 30
    },
    {
-    "w": "premisses",
+    "w": "wronged",
+    "n": 25
+   },
+   {
+    "w": "doer",
     "n": 9
    },
    {
-    "w": "contraries",
-    "n": 10
-   },
-   {
-    "w": "incontinently",
-    "n": 8
-   },
-   {
-    "w": "incontinent",
-    "n": 80
-   },
-   {
-    "w": "continence",
-    "n": 32
-   },
-   {
-    "w": "liberality",
-    "n": 23
-   },
-   {
-    "w": "insensibility",
-    "n": 8
-   },
-   {
-    "w": "deliberates",
-    "n": 11
-   },
-   {
-    "w": "pleasantness",
-    "n": 14
-   },
-   {
-    "w": "rashness",
-    "n": 8
-   },
-   {
-    "w": "philosophic",
-    "n": 28
-   },
-   {
-    "w": "incontinence",
-    "n": 78
-   },
-   {
-    "w": "unjustly",
-    "n": 72
-   },
-   {
-    "w": "syllogism",
-    "n": 10
-   },
-   {
-    "w": "habituation",
-    "n": 10
-   },
-   {
-    "w": "arithmetical",
-    "n": 8
-   },
-   {
-    "w": "deliberation",
-    "n": 56
-   },
-   {
-    "w": "badness",
-    "n": 14
+    "w": "unjust",
+    "n": 42
    },
    {
     "w": "pleasures",
-    "n": 146
+    "n": 49
    },
    {
-    "w": "indulgent",
-    "n": 50
+    "w": "injustice",
+    "n": 60
    },
    {
-    "w": "brutish",
-    "n": 15
+    "w": "virtues",
+    "n": 27
    },
    {
-    "w": "justly",
-    "n": 26
+    "w": "reciprocity",
+    "n": 9
+   },
+   {
+    "w": "virtue",
+    "n": 67
+   },
+   {
+    "w": "contemplation",
+    "n": 9
+   },
+   {
+    "w": "equitable",
+    "n": 13
+   },
+   {
+    "w": "renders",
+    "n": 11
+   },
+   {
+    "w": "faculties",
+    "n": 12
+   },
+   {
+    "w": "translators",
+    "n": 9
+   },
+   {
+    "w": "unequal",
+    "n": 9
+   },
+   {
+    "w": "knowingly",
+    "n": 14
+   },
+   {
+    "w": "pleasure",
+    "n": 134
+   },
+   {
+    "w": "oneself",
+    "n": 12
+   },
+   {
+    "w": "cloth",
+    "n": 33
+   },
+   {
+    "w": "peculiar",
+    "n": 14
+   },
+   {
+    "w": "proportion",
+    "n": 37
+   },
+   {
+    "w": "wrongly",
+    "n": 8
+   },
+   {
+    "w": "disposition",
+    "n": 8
    }
   ],
   "words_to_know": [
    {
-    "w": "incontinent",
-    "n": 80
+    "w": "sewed",
+    "n": 30
    },
    {
-    "w": "incontinence",
-    "n": 78
-   },
-   {
-    "w": "unjustly",
-    "n": 72
-   },
-   {
-    "w": "deliberation",
-    "n": 56
-   },
-   {
-    "w": "indulgent",
-    "n": 50
-   },
-   {
-    "w": "virtuous",
-    "n": 47
-   },
-   {
-    "w": "continence",
-    "n": 32
-   },
-   {
-    "w": "temperance",
-    "n": 31
-   },
-   {
-    "w": "philosophic",
-    "n": 28
-   },
-   {
-    "w": "pained",
-    "n": 28
-   },
-   {
-    "w": "indulgence",
-    "n": 27
-   },
-   {
-    "w": "justly",
-    "n": 26
-   },
-   {
-    "w": "appetites",
+    "w": "wronged",
     "n": 25
    },
    {
-    "w": "wickedness",
-    "n": 24
+    "w": "interleaved",
+    "n": 14
    },
    {
-    "w": "contemplative",
-    "n": 22
-   },
-   {
-    "w": "vices",
-    "n": 21
-   },
-   {
-    "w": "contemplation",
-    "n": 20
+    "w": "translators",
+    "n": 9
    },
    {
     "w": "reciprocity",
-    "n": 19
+    "n": 9
    },
    {
-    "w": "compulsion",
-    "n": 18
+    "w": "contemplation",
+    "n": 9
    },
    {
-    "w": "lovable",
-    "n": 17
+    "w": "justly",
+    "n": 7
    },
    {
-    "w": "whence",
-    "n": 16
+    "w": "attaches",
+    "n": 7
+   },
+   {
+    "w": "virtuous",
+    "n": 6
+   },
+   {
+    "w": "unjustly",
+    "n": 6
    },
    {
     "w": "cowardice",
-    "n": 15
+    "n": 6
    },
    {
-    "w": "brutish",
-    "n": 15
+    "w": "sufferer",
+    "n": 5
    },
    {
-    "w": "supremely",
-    "n": 14
+    "w": "proportionate",
+    "n": 5
    },
    {
-    "w": "pursues",
-    "n": 14
+    "w": "interpolation",
+    "n": 5
    },
    {
-    "w": "excesses",
-    "n": 14
+    "w": "forbids",
+    "n": 5
    },
    {
-    "w": "badness",
-    "n": 14
+    "w": "corrective",
+    "n": 5
    },
    {
-    "w": "softness",
-    "n": 13
+    "w": "contemplative",
+    "n": 5
+   },
+   {
+    "w": "wherewith",
+    "n": 4
+   },
+   {
+    "w": "vices",
+    "n": 4
+   },
+   {
+    "w": "tradesman",
+    "n": 4
+   },
+   {
+    "w": "sofas",
+    "n": 4
+   },
+   {
+    "w": "shoemaker",
+    "n": 4
+   },
+   {
+    "w": "severally",
+    "n": 4
+   },
+   {
+    "w": "reckoned",
+    "n": 4
    },
    {
     "w": "inasmuch",
-    "n": 13
+    "n": 4
    },
    {
-    "w": "prodigal",
-    "n": 12
+    "w": "enactment",
+    "n": 4
+   },
+   {
+    "w": "drunkenness",
+    "n": 4
+   },
+   {
+    "w": "crowning",
+    "n": 4
+   },
+   {
+    "w": "constraint",
+    "n": 4
+   },
+   {
+    "w": "barter",
+    "n": 4
    }
   ]
  },
  "arc": {
   "points": [
-   0.644,
-   0.651,
-   0.698,
-   0.746,
-   0.794,
-   0.9,
-   0.982,
-   1.07,
-   1.13,
-   1.18,
-   1.199,
-   1.158,
-   1.068,
-   0.944,
-   0.742,
-   0.531,
-   0.25,
-   -0.04,
-   -0.304,
-   -0.549,
-   -0.786,
-   -0.983,
-   -1.177,
-   -1.3,
-   -1.381,
-   -1.364,
-   -1.317,
-   -1.291,
-   -1.173,
-   -0.988,
-   -0.787,
-   -0.571,
-   -0.409,
-   -0.265,
-   -0.179,
-   -0.117,
-   -0.074,
-   -0.159,
+   -0.21,
+   -0.204,
+   -0.173,
+   -0.144,
+   -0.102,
+   -0.104,
+   -0.101,
+   -0.114,
+   -0.116,
+   -0.108,
+   -0.125,
+   -0.192,
+   -0.255,
    -0.329,
-   -0.544,
-   -0.744,
-   -0.956,
-   -1.222,
-   -1.446,
-   -1.689,
-   -1.858,
-   -1.942,
-   -1.965,
-   -1.917,
-   -1.838,
-   -1.635,
-   -1.315,
-   -1.033,
-   -0.697,
-   -0.417,
-   -0.203,
-   -0.083,
-   -0.064,
-   -0.131,
-   -0.29,
-   -0.527,
-   -0.733,
-   -0.931,
-   -1.088,
-   -1.163,
-   -1.085,
-   -0.87,
-   -0.573,
-   -0.261,
-   0.085,
-   0.429,
-   0.757,
-   1.04,
-   1.247,
-   1.351,
-   1.351,
-   1.307,
-   1.281,
-   1.224,
-   1.165,
-   1.086,
-   1.011,
-   0.965,
-   0.938,
-   0.966,
-   0.988,
-   0.981,
-   0.981,
-   0.968,
-   0.956,
-   0.957,
-   0.965,
-   0.97,
-   0.929,
-   0.901,
-   0.874,
-   0.863,
-   0.852,
-   0.848,
-   0.839
+   -0.309,
+   -0.316,
+   -0.268,
+   -0.243,
+   -0.248,
+   -0.233,
+   -0.182,
+   -0.146,
+   -0.142,
+   -0.21,
+   -0.26,
+   -0.324,
+   -0.359,
+   -0.393,
+   -0.464,
+   -0.568,
+   -0.704,
+   -0.835,
+   -0.957,
+   -1.099,
+   -1.317,
+   -1.567,
+   -1.799,
+   -1.981,
+   -2.095,
+   -2.132,
+   -2.102,
+   -2.033,
+   -1.908,
+   -1.728,
+   -1.555,
+   -1.385,
+   -1.229,
+   -1.118,
+   -1.025,
+   -0.989,
+   -0.951,
+   -0.952,
+   -0.891,
+   -0.769,
+   -0.6,
+   -0.402,
+   -0.171,
+   0.056,
+   0.309,
+   0.553,
+   0.815,
+   1.025,
+   1.211,
+   1.34,
+   1.441,
+   1.503,
+   1.537,
+   1.532,
+   1.506,
+   1.488,
+   1.431,
+   1.357,
+   1.323,
+   1.283,
+   1.243,
+   1.207,
+   1.19,
+   1.178,
+   1.14,
+   1.153,
+   1.16,
+   1.107,
+   1.055,
+   1.014,
+   0.982,
+   0.947,
+   0.891,
+   0.834,
+   0.779,
+   0.717,
+   0.685,
+   0.642,
+   0.588,
+   0.533,
+   0.475,
+   0.45,
+   0.44,
+   0.402,
+   0.373,
+   0.341
   ],
   "chapter_marks": [],
   "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Williams",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     4,
+     5,
+     5,
+     6,
+     7,
+     6,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Aristotle",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     0,
+     2,
+     3,
+     2,
+     2,
+     2,
+     1,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Chase",
+    "mentions": 15,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     1,
+     3,
+     1,
+     1,
+     2,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Chase",
+    "b": "Williams",
+    "w": 9
+   },
+   {
+    "a": "Aristotle",
+    "b": "Williams",
+    "w": 6
+   },
+   {
+    "a": "Aristotle",
+    "b": "Chase",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
  }
 }

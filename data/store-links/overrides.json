@@ -458,5 +458,143 @@
     "isbn13": "9780060736255",
     "isbn10": "0060736259",
     "asin": "0060736259"
+  },
+  "we-are-not-free": {
+    "_why": "Open data had no ISBN. Clarion/HMH paperback (2022).",
+    "isbn13": "9780358668107",
+    "isbn10": "0358668107",
+    "asin": "0358668107"
+  },
+  "watchers": {
+    "_why": "Open data had no ISBN. Berkley paperback.",
+    "isbn13": "9780425188804",
+    "isbn10": "0425188809",
+    "asin": "0425188809"
+  },
+  "walk-two-moons": {
+    "_why": "Open data had no ISBN. HarperCollins paperback.",
+    "isbn13": "9780064405171",
+    "isbn10": "0064405176",
+    "asin": "0064405176"
+  },
+  "vicky-angel": {
+    "_why": "Open data had no ISBN. Delacorte (US) edition, per Publishers Weekly.",
+    "isbn13": "9780440418085",
+    "isbn10": "0440418089",
+    "asin": "0440418089"
+  },
+  "the-velveteen-rabbit": {
+    "_why": "Open data had no ISBN. Doubleday hardcover with William Nicholson's illustrations, per penguinrandomhouse.com.",
+    "isbn13": "9780385077255",
+    "isbn10": "0385077254",
+    "asin": "0385077254"
+  },
+  "the-varieties-of-religious-experience": {
+    "_why": "Open data had no ISBN. Penguin Classics, edited by Martin E. Marty, per penguinrandomhouse.com.",
+    "isbn13": "9780140390346",
+    "isbn10": "0140390340",
+    "asin": "0140390340"
+  },
+  "the-underground-railroad": {
+    "_why": "Open data had no ISBN. Anchor paperback, per penguinrandomhouse.com.",
+    "isbn13": "9780345804327",
+    "isbn10": "0345804325",
+    "asin": "0345804325"
+  },
+  "tuesdays-with-morrie": {
+    "_why": "Open data had no ISBN. Broadway Books paperback, per penguinrandomhouse.com.",
+    "isbn13": "9780767905923",
+    "isbn10": "076790592X",
+    "asin": "076790592X"
+  },
+  "the-trumpet-of-the-swan": {
+    "_why": "Open data had no ISBN. HarperCollins 50th anniversary paperback, per harpercollins.ca.",
+    "isbn13": "9780064408677",
+    "isbn10": "0064408671",
+    "asin": "0064408671"
+  },
+  "tolstoy": {
+    "_why": "Open data had no ISBN. Grove Press paperback, per groveatlantic.com.",
+    "isbn13": "9780802137685",
+    "isbn10": "0802137687",
+    "asin": "0802137687"
+  },
+  "thus-spoke-zarathustra": {
+    "_why": "Open data had no ISBN. Penguin Classics, R. J. Hollingdale translation.",
+    "isbn13": "9780140441185",
+    "isbn10": "0140441182",
+    "asin": "0140441182"
+  },
+  "thimble-summer": {
+    "_why": "Open data had no ISBN. Square Fish paperback.",
+    "isbn13": "9780312380021",
+    "isbn10": "031238002X",
+    "asin": "031238002X"
+  },
+  "tenth-of-december": {
+    "_why": "Open data had no ISBN. Random House paperback, per penguinrandomhouse.com.",
+    "isbn13": "9780812984255",
+    "isbn10": "0812984250",
+    "asin": "0812984250"
+  },
+  "the-tao-of-physics": {
+    "_why": "Open data had no ISBN. Shambhala paperback, per shambhala.com.",
+    "isbn13": "9781590308356",
+    "isbn10": "1590308352",
+    "asin": "1590308352"
+  },
+  "systemantics-how-systems-work-and-especially-how-they-fail": {
+    "_why": "Open data had no ISBN. General Systemantics Press, third edition (published as The Systems Bible).",
+    "isbn13": "9780961825171",
+    "isbn10": "0961825170",
+    "asin": "0961825170"
+  },
+  "summer-of-the-monkeys": {
+    "_why": "Open data had no ISBN. Yearling paperback, per penguinrandomhouse.com.",
+    "isbn13": "9780440415800",
+    "isbn10": "0440415802",
+    "asin": "0440415802"
+  },
+  "stories": {
+    "_why": "Open data had no ISBN. Bantam Classics, Pevear and Volokhonsky translation, per penguinrandomhouse.com.",
+    "isbn13": "9780553381009",
+    "isbn10": "0553381008",
+    "asin": "0553381008"
+  },
+  "a-thousand-questions": {
+    "_why": "Open data had no ISBN. HarperCollins paperback.",
+    "isbn13": "9780062943217",
+    "isbn10": "0062943219",
+    "asin": "0062943219"
+  },
+  "ten-reasons-were-wrong-about-the-world-and-why-things-are-better-than-you-think": {
+    "_why": "Open data had no ISBN. Flatiron paperback (Factfulness), per us.macmillan.com.",
+    "isbn13": "9781250123824",
+    "isbn10": "1250123828",
+    "asin": "1250123828"
+  },
+  "a-time-to-build": {
+    "_why": "Open data had no ISBN. Basic Books hardcover, per hachettebookgroup.com.",
+    "isbn13": "9781541699274",
+    "isbn10": "1541699270",
+    "asin": "1541699270"
+  },
+  "a-very-large-expanse-of-sea": {
+    "_why": "Open data had no ISBN. HarperCollins paperback (2019).",
+    "isbn13": "9780062866578",
+    "isbn10": "0062866575",
+    "asin": "0062866575"
+  },
+  "the-talk-conversations-about-race-love-truth": {
+    "_why": "Open data had no ISBN. Crown Books for Young Readers paperback.",
+    "isbn13": "9780593121641",
+    "isbn10": "0593121643",
+    "asin": "0593121643"
+  },
+  "symbols-of-transformation": {
+    "_why": "Open data had no ISBN. Princeton paperback, Collected Works volume 5.",
+    "isbn13": "9780691018157",
+    "isbn10": "0691018154",
+    "asin": "0691018154"
   }
 }

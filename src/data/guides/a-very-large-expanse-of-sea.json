@@ -55,7 +55,18 @@
   }
  ],
  "further": [],
- "sources": [],
+ "sources": [
+  {
+   "label": "Review",
+   "url": "https://kirkusreviews.com/book-reviews/tahereh-mafi/a-very-large-expanse-of-sea/print",
+   "by": "Kirkus Reviews"
+  },
+  {
+   "label": "Review",
+   "url": "https://publishersweekly.com/9780062866561",
+   "by": "Publishers Weekly"
+  }
+ ],
  "credits": [
   "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
  ],

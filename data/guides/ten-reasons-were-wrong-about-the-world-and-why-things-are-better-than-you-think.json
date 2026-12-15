@@ -35,5 +35,17 @@
  ],
  "last": [
   "Look up one world statistic at gapminder.org."
+ ],
+ "sources": [
+  {
+   "label": "Factfulness",
+   "url": "https://us.macmillan.com/tradebooksforcourses/academictrade/9781250123824/factfulness",
+   "by": "Macmillan"
+  },
+  {
+   "label": "Factfulness",
+   "url": "https://read.macmillan.com/lp/factfulness/",
+   "by": "Flatiron Books"
+  }
  ]
 }

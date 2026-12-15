@@ -577,15 +577,9 @@
   ]
  },
  "andersens-fairy-tales": {
-  "htid": "mdp.39015003754440",
+  "gutenberg": 1597,
   "how": "title",
-  "matched": "Andersen's Fairy tales / by Hans Christian Andersen, translated by Mrs. E.V. Lucas [i.e. Mrs. Edgar Lucas] & Mrs. H.B. P",
-  "year": 1945,
-  "alternates": [
-   "pst.000050929269",
-   "mdp.39015008280904",
-   "uva.x000303631"
-  ]
+  "matched": "Andersen's Fairy Tales"
  },
  "angels-demons": {
   "htid": "mdp.39015058018162",
@@ -3364,14 +3358,14 @@
   "alternates": []
  },
  "nicomachean-ethics": {
-  "htid": "uva.x000499477",
+  "htid": "coo.31924026674196",
   "how": "title",
-  "matched": "Nicomachean ethics, book 1 : Politics, book 1 / Aristotle.",
-  "year": 1948,
+  "matched": "Nicomachean ethics, books V & X, translated, with a revised Greek text and brief explanatory notes by F.A. Paley.",
+  "year": 1872,
   "alternates": [
-   "uc1.32106007392985",
-   "uc1.32106005496390",
-   "mdp.39015002964131"
+   "hvd.32044085095651",
+   "mdp.39015012155175",
+   "uc2.ark:/13960/t9q23t861"
   ]
  },
  "night-un-di-velt-hot-geshvign": {
@@ -3466,14 +3460,14 @@
   "matched": "Novum organum"
  },
  "oedipus-the-king": {
-  "htid": "uc1.31158007546780",
+  "htid": "hvd.hn1m1e",
   "how": "title",
-  "matched": "Oedipus the king ; Antigone / Sophocles.",
-  "year": 1949,
+  "matched": "Oedipus the king / translated from the Greek of Sophocles into English verse by E.D.A. Morshead.",
+  "year": 1885,
   "alternates": [
-   "uc1.$b62388",
-   "pst.000012625949",
-   "iau.31858024928263"
+   "cub.p104132104002",
+   "hvd.32044085167500",
+   "uc1.$b62388"
   ]
  },
  "of-human-bondage": {
@@ -4585,15 +4579,8 @@
   ]
  },
  "symbols-of-transformation": {
-  "htid": "mdp.39076000958004",
-  "how": "title",
-  "matched": "Symbols of transformation : an analysis of the prelude to a case of schizophrenia / C.G. Jung ; translated by R.F.C. Hul",
-  "year": 1956,
-  "alternates": [
-   "ien.35556001145184",
-   "uc1.32106006015298",
-   "mdp.49015002205608"
-  ]
+  "gutenberg": 65903,
+  "how": "wikidata"
  },
  "systemantics-how-systems-work-and-especially-how-they-fail": {
   "htid": "mdp.39015039850139",
@@ -4607,14 +4594,14 @@
   ]
  },
  "tales": {
-  "htid": "mdp.39015028095803",
+  "htid": "nc01.ark:/13960/t2q53sx9p",
   "how": "title",
-  "matched": "Tales. With 16 full-page illus. of the author, his family, and environment, and reproductions from previous editions, to",
-  "year": 1952,
+  "matched": "Tales, by Edgar A. Poe.",
+  "year": 1845,
   "alternates": [
-   "pst.000003068625",
-   "inu.30000001715634",
-   "uva.x000178888"
+   "uc2.ark:/13960/t1jh3d897",
+   "uiug.30112003429583",
+   "uiug.30112003429591"
   ]
  },
  "tales-from-silver-lands": {
@@ -4935,15 +4922,8 @@
   "how": "wikidata"
  },
  "the-canterbury-tales": {
-  "htid": "rul.39030005959111",
-  "how": "title",
-  "matched": "Canterbury tales,",
-  "year": 1949,
-  "alternates": [
-   "mdp.39015047538635",
-   "mdp.39076000795554",
-   "uva.x000598815"
-  ]
+  "gutenberg": 2383,
+  "how": "wikidata"
  },
  "the-castle": {
   "htid": "uiug.30112049691188",
@@ -6563,15 +6543,8 @@
   "alternates": []
  },
  "the-republic": {
-  "htid": "mdp.39015000357510",
-  "how": "title",
-  "matched": "The Republic / Translated, with an introd, by A.D. Lindsay.",
-  "year": 1950,
-  "alternates": [
-   "mdp.39015000519317",
-   "mdp.39015001813990",
-   "mdp.39015005632396"
-  ]
+  "gutenberg": 150,
+  "how": "openlibrary"
  },
  "the-revolt-of-mamie-stover": {
   "htid": "osu.32435069208767",
@@ -6992,15 +6965,9 @@
   "alternates": []
  },
  "the-tale-of-genji": {
-  "htid": "mdp.39015005741742",
+  "gutenberg": 66057,
   "how": "title",
-  "matched": "The tale of Genji / Translated from the Japaneseby Arthur Waley.",
-  "year": 1955,
-  "alternates": [
-   "pst.000029549214",
-   "mdp.39015067924681",
-   "mdp.39015049259701"
-  ]
+  "matched": "The tale of Genji"
  },
  "the-tale-of-peter-rabbit": {
   "gutenberg": 14838,
@@ -7253,6 +7220,11 @@
    "mdp.39015029968826",
    "uc1.32106018248598"
   ]
+ },
+ "the-wonderful-wizard-of-oz": {
+  "gutenberg": 55,
+  "how": "title",
+  "matched": "The Wonderful Wizard of Oz"
  },
  "the-year-of-magical-thinking": {
   "htid": "mdp.39015062555282",

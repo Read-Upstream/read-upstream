@@ -776,78 +776,79 @@ import a772 from "./the-wings-of-the-dove.json";
 import a773 from "./the-witch-of-blackbird-pond.json";
 import a774 from "./the-woman-in-white.json";
 import a775 from "./the-womens-room.json";
-import a776 from "./the-year-of-magical-thinking.json";
-import a777 from "./the-young-guard.json";
-import a778 from "./their-eyes-were-watching-god.json";
-import a779 from "./them.json";
-import a780 from "./thimble-summer.json";
-import a781 from "./things-fall-apart.json";
-import a782 from "./this-present-darkness.json";
-import a783 from "./this-time-is-different.json";
-import a784 from "./thoughts-on-government.json";
-import a785 from "./thus-spoke-zarathustra.json";
-import a786 from "./to-kill-a-mockingbird.json";
-import a787 from "./to-the-lighthouse.json";
-import a788 from "./tobacco-road.json";
-import a789 from "./tolstoy.json";
-import a790 from "./tom-sawyer.json";
-import a791 from "./totto-chan-the-little-girl-at-the-window.json";
-import a792 from "./treasure-island.json";
-import a793 from "./tree-of-smoke.json";
-import a794 from "./tristram-shandy.json";
-import a795 from "./tropic-of-cancer.json";
-import a796 from "./tuck-everlasting.json";
-import a797 from "./tuesdays-with-morrie.json";
-import a798 from "./twas-the-night-before-christmas.json";
-import a799 from "./twenty-thousand-leagues-under-the-sea.json";
-import a800 from "./two-essays-on-analytical-psychology.json";
-import a801 from "./two-new-sciences.json";
-import a802 from "./u-s-a.json";
-import a803 from "./ubik.json";
-import a804 from "./ulysses.json";
-import a805 from "./uncle-toms-cabin.json";
-import a806 from "./under-the-net.json";
-import a807 from "./under-the-volcano.json";
-import a808 from "./up-a-road-slowly.json";
-import a809 from "./up-from-slavery.json";
-import a810 from "./utopia.json";
-import a811 from "./valley-of-the-dolls.json";
-import a812 from "./vanity-fair.json";
-import a813 from "./vermeer.json";
-import a814 from "./veronica.json";
-import a815 from "./vicky-angel.json";
-import a816 from "./virgin-soil-upturned.json";
-import a817 from "./walden.json";
-import a818 from "./war-and-peace.json";
-import a819 from "./watchers.json";
-import a820 from "./watchmen.json";
-import a821 from "./waterless-mountain.json";
-import a822 from "./watership-down.json";
-import a823 from "./wayward-lives-beautiful-experiments.json";
-import a824 from "./we-are-the-ship.json";
-import a825 from "./were-going-on-a-bear-hunt.json";
-import a826 from "./west-with-the-night.json";
-import a827 from "./what-color-is-your-parachute.json";
-import a828 from "./what-to-expect-when-youre-expecting.json";
-import a829 from "./when-you-reach-me.json";
-import a830 from "./where-the-red-fern-grows.json";
-import a831 from "./where-the-sidewalk-ends.json";
-import a832 from "./white-fang.json";
-import a833 from "./white-noise.json";
-import a834 from "./who-moved-my-cheese.json";
-import a835 from "./why-we-cant-wait.json";
-import a836 from "./wide-sargasso-sea.json";
-import a837 from "./wild-swans.json";
-import a838 from "./winesburg-ohio.json";
-import a839 from "./winnie-the-pooh.json";
-import a840 from "./with-the-old-breed.json";
-import a841 from "./women-in-love.json";
-import a842 from "./words-with-power.json";
-import a843 from "./wuthering-heights.json";
-import a844 from "./young-fu-of-the-upper-yangtze.json";
-import a845 from "./zen-and-the-art-of-motorcycle-maintenance.json";
-import a846 from "./zorba-the-greek.json";
-import a847 from "./zuleika-dobson.json";
+import a776 from "./the-wonderful-wizard-of-oz.json";
+import a777 from "./the-year-of-magical-thinking.json";
+import a778 from "./the-young-guard.json";
+import a779 from "./their-eyes-were-watching-god.json";
+import a780 from "./them.json";
+import a781 from "./thimble-summer.json";
+import a782 from "./things-fall-apart.json";
+import a783 from "./this-present-darkness.json";
+import a784 from "./this-time-is-different.json";
+import a785 from "./thoughts-on-government.json";
+import a786 from "./thus-spoke-zarathustra.json";
+import a787 from "./to-kill-a-mockingbird.json";
+import a788 from "./to-the-lighthouse.json";
+import a789 from "./tobacco-road.json";
+import a790 from "./tolstoy.json";
+import a791 from "./tom-sawyer.json";
+import a792 from "./totto-chan-the-little-girl-at-the-window.json";
+import a793 from "./treasure-island.json";
+import a794 from "./tree-of-smoke.json";
+import a795 from "./tristram-shandy.json";
+import a796 from "./tropic-of-cancer.json";
+import a797 from "./tuck-everlasting.json";
+import a798 from "./tuesdays-with-morrie.json";
+import a799 from "./twas-the-night-before-christmas.json";
+import a800 from "./twenty-thousand-leagues-under-the-sea.json";
+import a801 from "./two-essays-on-analytical-psychology.json";
+import a802 from "./two-new-sciences.json";
+import a803 from "./u-s-a.json";
+import a804 from "./ubik.json";
+import a805 from "./ulysses.json";
+import a806 from "./uncle-toms-cabin.json";
+import a807 from "./under-the-net.json";
+import a808 from "./under-the-volcano.json";
+import a809 from "./up-a-road-slowly.json";
+import a810 from "./up-from-slavery.json";
+import a811 from "./utopia.json";
+import a812 from "./valley-of-the-dolls.json";
+import a813 from "./vanity-fair.json";
+import a814 from "./vermeer.json";
+import a815 from "./veronica.json";
+import a816 from "./vicky-angel.json";
+import a817 from "./virgin-soil-upturned.json";
+import a818 from "./walden.json";
+import a819 from "./war-and-peace.json";
+import a820 from "./watchers.json";
+import a821 from "./watchmen.json";
+import a822 from "./waterless-mountain.json";
+import a823 from "./watership-down.json";
+import a824 from "./wayward-lives-beautiful-experiments.json";
+import a825 from "./we-are-the-ship.json";
+import a826 from "./were-going-on-a-bear-hunt.json";
+import a827 from "./west-with-the-night.json";
+import a828 from "./what-color-is-your-parachute.json";
+import a829 from "./what-to-expect-when-youre-expecting.json";
+import a830 from "./when-you-reach-me.json";
+import a831 from "./where-the-red-fern-grows.json";
+import a832 from "./where-the-sidewalk-ends.json";
+import a833 from "./white-fang.json";
+import a834 from "./white-noise.json";
+import a835 from "./who-moved-my-cheese.json";
+import a836 from "./why-we-cant-wait.json";
+import a837 from "./wide-sargasso-sea.json";
+import a838 from "./wild-swans.json";
+import a839 from "./winesburg-ohio.json";
+import a840 from "./winnie-the-pooh.json";
+import a841 from "./with-the-old-breed.json";
+import a842 from "./women-in-love.json";
+import a843 from "./words-with-power.json";
+import a844 from "./wuthering-heights.json";
+import a845 from "./young-fu-of-the-upper-yangtze.json";
+import a846 from "./zen-and-the-art-of-motorcycle-maintenance.json";
+import a847 from "./zorba-the-greek.json";
+import a848 from "./zuleika-dobson.json";
 
 export const ANALYSES: Record<string, TextAnalysis> = {
   "10-04": a0 as unknown as TextAnalysis,
@@ -1626,76 +1627,77 @@ export const ANALYSES: Record<string, TextAnalysis> = {
   "the-witch-of-blackbird-pond": a773 as unknown as TextAnalysis,
   "the-woman-in-white": a774 as unknown as TextAnalysis,
   "the-womens-room": a775 as unknown as TextAnalysis,
-  "the-year-of-magical-thinking": a776 as unknown as TextAnalysis,
-  "the-young-guard": a777 as unknown as TextAnalysis,
-  "their-eyes-were-watching-god": a778 as unknown as TextAnalysis,
-  "them": a779 as unknown as TextAnalysis,
-  "thimble-summer": a780 as unknown as TextAnalysis,
-  "things-fall-apart": a781 as unknown as TextAnalysis,
-  "this-present-darkness": a782 as unknown as TextAnalysis,
-  "this-time-is-different": a783 as unknown as TextAnalysis,
-  "thoughts-on-government": a784 as unknown as TextAnalysis,
-  "thus-spoke-zarathustra": a785 as unknown as TextAnalysis,
-  "to-kill-a-mockingbird": a786 as unknown as TextAnalysis,
-  "to-the-lighthouse": a787 as unknown as TextAnalysis,
-  "tobacco-road": a788 as unknown as TextAnalysis,
-  "tolstoy": a789 as unknown as TextAnalysis,
-  "tom-sawyer": a790 as unknown as TextAnalysis,
-  "totto-chan-the-little-girl-at-the-window": a791 as unknown as TextAnalysis,
-  "treasure-island": a792 as unknown as TextAnalysis,
-  "tree-of-smoke": a793 as unknown as TextAnalysis,
-  "tristram-shandy": a794 as unknown as TextAnalysis,
-  "tropic-of-cancer": a795 as unknown as TextAnalysis,
-  "tuck-everlasting": a796 as unknown as TextAnalysis,
-  "tuesdays-with-morrie": a797 as unknown as TextAnalysis,
-  "twas-the-night-before-christmas": a798 as unknown as TextAnalysis,
-  "twenty-thousand-leagues-under-the-sea": a799 as unknown as TextAnalysis,
-  "two-essays-on-analytical-psychology": a800 as unknown as TextAnalysis,
-  "two-new-sciences": a801 as unknown as TextAnalysis,
-  "u-s-a": a802 as unknown as TextAnalysis,
-  "ubik": a803 as unknown as TextAnalysis,
-  "ulysses": a804 as unknown as TextAnalysis,
-  "uncle-toms-cabin": a805 as unknown as TextAnalysis,
-  "under-the-net": a806 as unknown as TextAnalysis,
-  "under-the-volcano": a807 as unknown as TextAnalysis,
-  "up-a-road-slowly": a808 as unknown as TextAnalysis,
-  "up-from-slavery": a809 as unknown as TextAnalysis,
-  "utopia": a810 as unknown as TextAnalysis,
-  "valley-of-the-dolls": a811 as unknown as TextAnalysis,
-  "vanity-fair": a812 as unknown as TextAnalysis,
-  "vermeer": a813 as unknown as TextAnalysis,
-  "veronica": a814 as unknown as TextAnalysis,
-  "vicky-angel": a815 as unknown as TextAnalysis,
-  "virgin-soil-upturned": a816 as unknown as TextAnalysis,
-  "walden": a817 as unknown as TextAnalysis,
-  "war-and-peace": a818 as unknown as TextAnalysis,
-  "watchers": a819 as unknown as TextAnalysis,
-  "watchmen": a820 as unknown as TextAnalysis,
-  "waterless-mountain": a821 as unknown as TextAnalysis,
-  "watership-down": a822 as unknown as TextAnalysis,
-  "wayward-lives-beautiful-experiments": a823 as unknown as TextAnalysis,
-  "we-are-the-ship": a824 as unknown as TextAnalysis,
-  "were-going-on-a-bear-hunt": a825 as unknown as TextAnalysis,
-  "west-with-the-night": a826 as unknown as TextAnalysis,
-  "what-color-is-your-parachute": a827 as unknown as TextAnalysis,
-  "what-to-expect-when-youre-expecting": a828 as unknown as TextAnalysis,
-  "when-you-reach-me": a829 as unknown as TextAnalysis,
-  "where-the-red-fern-grows": a830 as unknown as TextAnalysis,
-  "where-the-sidewalk-ends": a831 as unknown as TextAnalysis,
-  "white-fang": a832 as unknown as TextAnalysis,
-  "white-noise": a833 as unknown as TextAnalysis,
-  "who-moved-my-cheese": a834 as unknown as TextAnalysis,
-  "why-we-cant-wait": a835 as unknown as TextAnalysis,
-  "wide-sargasso-sea": a836 as unknown as TextAnalysis,
-  "wild-swans": a837 as unknown as TextAnalysis,
-  "winesburg-ohio": a838 as unknown as TextAnalysis,
-  "winnie-the-pooh": a839 as unknown as TextAnalysis,
-  "with-the-old-breed": a840 as unknown as TextAnalysis,
-  "women-in-love": a841 as unknown as TextAnalysis,
-  "words-with-power": a842 as unknown as TextAnalysis,
-  "wuthering-heights": a843 as unknown as TextAnalysis,
-  "young-fu-of-the-upper-yangtze": a844 as unknown as TextAnalysis,
-  "zen-and-the-art-of-motorcycle-maintenance": a845 as unknown as TextAnalysis,
-  "zorba-the-greek": a846 as unknown as TextAnalysis,
-  "zuleika-dobson": a847 as unknown as TextAnalysis,
+  "the-wonderful-wizard-of-oz": a776 as unknown as TextAnalysis,
+  "the-year-of-magical-thinking": a777 as unknown as TextAnalysis,
+  "the-young-guard": a778 as unknown as TextAnalysis,
+  "their-eyes-were-watching-god": a779 as unknown as TextAnalysis,
+  "them": a780 as unknown as TextAnalysis,
+  "thimble-summer": a781 as unknown as TextAnalysis,
+  "things-fall-apart": a782 as unknown as TextAnalysis,
+  "this-present-darkness": a783 as unknown as TextAnalysis,
+  "this-time-is-different": a784 as unknown as TextAnalysis,
+  "thoughts-on-government": a785 as unknown as TextAnalysis,
+  "thus-spoke-zarathustra": a786 as unknown as TextAnalysis,
+  "to-kill-a-mockingbird": a787 as unknown as TextAnalysis,
+  "to-the-lighthouse": a788 as unknown as TextAnalysis,
+  "tobacco-road": a789 as unknown as TextAnalysis,
+  "tolstoy": a790 as unknown as TextAnalysis,
+  "tom-sawyer": a791 as unknown as TextAnalysis,
+  "totto-chan-the-little-girl-at-the-window": a792 as unknown as TextAnalysis,
+  "treasure-island": a793 as unknown as TextAnalysis,
+  "tree-of-smoke": a794 as unknown as TextAnalysis,
+  "tristram-shandy": a795 as unknown as TextAnalysis,
+  "tropic-of-cancer": a796 as unknown as TextAnalysis,
+  "tuck-everlasting": a797 as unknown as TextAnalysis,
+  "tuesdays-with-morrie": a798 as unknown as TextAnalysis,
+  "twas-the-night-before-christmas": a799 as unknown as TextAnalysis,
+  "twenty-thousand-leagues-under-the-sea": a800 as unknown as TextAnalysis,
+  "two-essays-on-analytical-psychology": a801 as unknown as TextAnalysis,
+  "two-new-sciences": a802 as unknown as TextAnalysis,
+  "u-s-a": a803 as unknown as TextAnalysis,
+  "ubik": a804 as unknown as TextAnalysis,
+  "ulysses": a805 as unknown as TextAnalysis,
+  "uncle-toms-cabin": a806 as unknown as TextAnalysis,
+  "under-the-net": a807 as unknown as TextAnalysis,
+  "under-the-volcano": a808 as unknown as TextAnalysis,
+  "up-a-road-slowly": a809 as unknown as TextAnalysis,
+  "up-from-slavery": a810 as unknown as TextAnalysis,
+  "utopia": a811 as unknown as TextAnalysis,
+  "valley-of-the-dolls": a812 as unknown as TextAnalysis,
+  "vanity-fair": a813 as unknown as TextAnalysis,
+  "vermeer": a814 as unknown as TextAnalysis,
+  "veronica": a815 as unknown as TextAnalysis,
+  "vicky-angel": a816 as unknown as TextAnalysis,
+  "virgin-soil-upturned": a817 as unknown as TextAnalysis,
+  "walden": a818 as unknown as TextAnalysis,
+  "war-and-peace": a819 as unknown as TextAnalysis,
+  "watchers": a820 as unknown as TextAnalysis,
+  "watchmen": a821 as unknown as TextAnalysis,
+  "waterless-mountain": a822 as unknown as TextAnalysis,
+  "watership-down": a823 as unknown as TextAnalysis,
+  "wayward-lives-beautiful-experiments": a824 as unknown as TextAnalysis,
+  "we-are-the-ship": a825 as unknown as TextAnalysis,
+  "were-going-on-a-bear-hunt": a826 as unknown as TextAnalysis,
+  "west-with-the-night": a827 as unknown as TextAnalysis,
+  "what-color-is-your-parachute": a828 as unknown as TextAnalysis,
+  "what-to-expect-when-youre-expecting": a829 as unknown as TextAnalysis,
+  "when-you-reach-me": a830 as unknown as TextAnalysis,
+  "where-the-red-fern-grows": a831 as unknown as TextAnalysis,
+  "where-the-sidewalk-ends": a832 as unknown as TextAnalysis,
+  "white-fang": a833 as unknown as TextAnalysis,
+  "white-noise": a834 as unknown as TextAnalysis,
+  "who-moved-my-cheese": a835 as unknown as TextAnalysis,
+  "why-we-cant-wait": a836 as unknown as TextAnalysis,
+  "wide-sargasso-sea": a837 as unknown as TextAnalysis,
+  "wild-swans": a838 as unknown as TextAnalysis,
+  "winesburg-ohio": a839 as unknown as TextAnalysis,
+  "winnie-the-pooh": a840 as unknown as TextAnalysis,
+  "with-the-old-breed": a841 as unknown as TextAnalysis,
+  "women-in-love": a842 as unknown as TextAnalysis,
+  "words-with-power": a843 as unknown as TextAnalysis,
+  "wuthering-heights": a844 as unknown as TextAnalysis,
+  "young-fu-of-the-upper-yangtze": a845 as unknown as TextAnalysis,
+  "zen-and-the-art-of-motorcycle-maintenance": a846 as unknown as TextAnalysis,
+  "zorba-the-greek": a847 as unknown as TextAnalysis,
+  "zuleika-dobson": a848 as unknown as TextAnalysis,
 };
