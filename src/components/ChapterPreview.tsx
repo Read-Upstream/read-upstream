@@ -52,7 +52,7 @@ export function ChapterPreview({ chapter }: { chapter?: ChapterWithMeetings | nu
   const c = chapter ? publicClub(chapter) : null;
 
   return (
-    <div className="grid items-start gap-10 md:grid-cols-[320px_1fr] md:gap-14">
+    <div className="grid grid-cols-1 items-start gap-10 md:grid-cols-[320px_1fr] md:gap-14">
       {c && (
         <DemoPhone label={`Example: the ${c.name} page, as a member sees it on a phone`} className="mx-auto">
           <ClubPageView c={c} signedIn role={null} member={DEMO_MEMBER} nextDetails={null} nextAddress={null} nextRsvp={DEMO_RSVP} demo />

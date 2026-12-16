@@ -468,7 +468,7 @@ type ScoreRow = { id: string; title: string; author: string | null; score: numbe
 /** Each book's first and last choices and its weighted score, highest first. */
 function Scores({ books, winnerId }: { books: ScoreRow[]; winnerId: string | null }) {
   return (
-    <div className="mt-3 overflow-x-auto">
+    <div className="mt-3 relative overflow-x-auto">
       <table className="w-full text-sm">
         <thead>
           <tr className="border-b border-line text-left" /* section-edge */>
@@ -500,7 +500,7 @@ function Scores({ books, winnerId }: { books: ScoreRow[]; winnerId: string | nul
 function Ballots({ ballots, meId }: { ballots: Ballot[]; meId: string }) {
   if (!ballots.length) return null;
   return (
-    <div className="mt-5 overflow-x-auto">
+    <div className="mt-5 relative overflow-x-auto">
       <table className="w-full text-sm">
         <thead>
           <tr className="border-b border-line text-left" /* section-edge */>
@@ -557,7 +557,7 @@ function Weights({ v }: { v: PickView }) {
       {!v.marked && (
         <p className="mt-3 text-sm font-semibold">No attendance is marked yet, so every vote counts the same. Mark who came on each meeting&rsquo;s page.</p>
       )}
-      <div className="mt-4 overflow-x-auto">
+      <div className="mt-4 relative overflow-x-auto">
         <table className="w-full text-sm">
           <thead>
             <tr className="border-b border-line text-left" /* section-edge */>

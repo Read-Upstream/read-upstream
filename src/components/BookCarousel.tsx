@@ -165,12 +165,14 @@ export function BookCarousel({
   return (
     // Edge to edge of the device: --device-w is the window (100vw) on the site and the phone's screen inside <DemoPhone>.
     <div className="relative mx-[calc(50%-var(--device-w,100vw)/2)]">
+      {/* relative: hidden screen-reader text in a book (absolutely placed) stays inside the scroller. Without it, it
+          hung off the right of the page, so phones could scroll sideways past the content (Jordan, 16 Dec). */}
       <div
         ref={ref}
         role="region"
         aria-label={label}
         tabIndex={0}
-        className={`overflow-x-auto pb-3 [scrollbar-width:none] focus-visible:outline-2 focus-visible:outline-accent ${ready ? "opacity-100" : "opacity-0"} transition-opacity duration-300`}
+        className={`relative overflow-x-auto pb-3 [scrollbar-width:none] focus-visible:outline-2 focus-visible:outline-accent ${ready ? "opacity-100" : "opacity-0"} transition-opacity duration-300`}
       >
         {/* Edge to edge but only a few books: start them where the page's text starts, not at the window's edge. */}
         <ol className={`flex w-max gap-4 ${once ? "pr-2 pl-[max(1rem,calc((var(--device-w,100vw)_-_var(--container-page))_/_2_+_1rem))]" : "px-2"}`}>

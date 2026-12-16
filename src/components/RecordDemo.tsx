@@ -63,7 +63,7 @@ export async function RecordDemo({ chapter, aside }: { chapter?: ChapterWithMeet
   const next = recorded ? meetings.find((m) => m.number === recorded.number + 1) ?? null : null;
 
   return (
-    <div className="grid items-start gap-10 md:grid-cols-[320px_1fr] md:gap-14">
+    <div className="grid grid-cols-1 items-start gap-10 md:grid-cols-[320px_1fr] md:gap-14">
       <DemoPhone label={`Example: the meeting record for ${meeting.book_title ?? "a book"}, as it looks on a phone`} className="mx-auto">
         <div className="page page-form pb-16 pt-6">
           <p className="eyebrow">{clubName} · Meeting record</p>

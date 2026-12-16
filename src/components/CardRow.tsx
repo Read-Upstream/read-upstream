@@ -35,7 +35,7 @@ export function CardRow({ heading, label, action, children }: { heading: ReactNo
 
   return (
     <div>
-      <div className="flex items-end justify-between gap-4">
+      <div className="flex flex-wrap items-end justify-between gap-x-4 gap-y-2">
         {heading}
         <div className="flex shrink-0 items-center gap-2">
           {action}
@@ -55,7 +55,7 @@ export function CardRow({ heading, label, action, children }: { heading: ReactNo
         ref={row}
         aria-label={label}
         onScroll={measure}
-        className="mt-4 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        className="mt-4 flex snap-x snap-mandatory gap-4 relative overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
       >
         {cards.map((card, i) => (
           <li key={isValidElement(card) && card.key != null ? card.key : i} className="w-[85%] shrink-0 snap-start sm:w-[calc((100%-1rem)/2)] lg:w-[calc((100%-2rem)/3)]">
