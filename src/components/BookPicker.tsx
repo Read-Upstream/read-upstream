@@ -181,7 +181,7 @@ export function BookPicker({
       ) : showTop && (
         <div className="mt-4">
           <p className="text-sm font-semibold">On the most lists {forKids ? "for kids" : "for grown-ups"}</p>
-          <ul className="mt-2 flex gap-3 overflow-x-auto pb-2">
+          <ul className="mt-2 flex gap-3 relative overflow-x-auto pb-2">
             {top.map((b) => (
               <li key={b.t} className="w-24 shrink-0">
                 <button type="button" onClick={() => onPick({ title: b.t, author: b.a })} className="block w-full text-left">

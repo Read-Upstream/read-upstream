@@ -651,7 +651,7 @@ export function PresenceModule({ ctx }: ModuleProps) {
   return (
     <div>
       <Heading sub={`Darker squares: named more often in that ${unit === "chapter" ? "chapter" : "part"}. Spoils who comes and goes.`}>Who appears when</Heading>
-      <figure className="mt-4 overflow-x-auto">
+      <figure className="mt-4 relative overflow-x-auto">
         <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} role="img" aria-label="Character presence by chapter">
           {nodes.map((n, r) => (
             <g key={n.id}>

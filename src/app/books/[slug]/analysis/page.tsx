@@ -206,7 +206,7 @@ export default async function AnalysisPage({ params }: PageProps<"/books/[slug]/
 function ChapterTable({ chapters }: { chapters: NonNullable<NonNullable<Awaited<ReturnType<typeof bookContext>>["analysis"]>["chapters"]> }) {
   const max = Math.max(...chapters.map((c) => c.words));
   return (
-    <div className="overflow-x-auto">
+    <div className="relative overflow-x-auto">
       <table className="w-full min-w-[32rem] text-sm">
         <thead>
           <tr /* section-edge */ className="border-b border-line text-left text-fg-muted">

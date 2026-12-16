@@ -144,7 +144,7 @@ export default async function ModulesPage() {
       <section id="kinds" className="mt-12 scroll-mt-20" aria-labelledby="kinds-h">
         <h2 id="kinds-h" className="text-headline">Kinds of book</h2>
         <p className="mt-2 max-w-2xl text-fg-muted">What a page looks like depends mostly on two things: whether the book is public domain (so we can analyze the text) and whether it has a club guide.</p>
-        <div className="mt-5 overflow-x-auto">
+        <div className="mt-5 relative overflow-x-auto">
           <table className="w-full text-sm">
             <thead>
               <tr /* section-edge */ className="border-b border-line text-left text-fg-muted">

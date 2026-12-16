@@ -19,7 +19,7 @@ export function SampleHistoryImport() {
         Paste the list you already keep, from a spreadsheet, an old email or your notes. We find each book, you check the
         month you read it, and every one becomes a past meeting on your club page.
       </p>
-      <div className="mt-4 grid gap-6 md:grid-cols-2">
+      <div className="mt-4 grid gap-6 md:grid-cols-2 [&>*]:min-w-0">
         <div>
           <p className="eyebrow">1. Paste your list</p>
           <pre className="field mt-2 min-h-40 overflow-x-auto whitespace-pre font-mono text-sm">{SAMPLE_PASTE}</pre>

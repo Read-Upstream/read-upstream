@@ -389,7 +389,7 @@ function Members({ d, idp }: { d: Dashboard; idp: string }) {
       {d.members.length === 0 ? (
         <p className="mt-2 text-fg-muted">No one has joined yet.</p>
       ) : (
-        <div className="mt-3 overflow-x-auto">
+        <div className="mt-3 relative overflow-x-auto">
           <table className="w-full text-left text-sm">
             <thead className="text-xs text-fg-muted">
               <tr>

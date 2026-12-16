@@ -30,7 +30,7 @@ const SCALE = SCREEN_W / DEMO_PHONE.viewport;
 export function DemoPhone({ label, children, className = "" }: { label: string; children: ReactNode; className?: string }) {
   return (
     <div
-      className={`shrink-0 overflow-hidden rounded-device border-fg bg-band shadow-lg ${className}`}
+      className={`max-w-full shrink-0 overflow-hidden rounded-device border-fg bg-band shadow-lg ${className}`}
       style={{ width: DEMO_PHONE.width, borderWidth: DEMO_PHONE.bezel }}
     >
       <div className="relative overflow-hidden rounded-screen bg-page" style={{ height: DEMO_PHONE.screenHeight }}>
