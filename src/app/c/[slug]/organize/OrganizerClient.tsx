@@ -23,6 +23,7 @@ import {
   setOpenJoin,
   setBannerOn,
   setSpoilersOk,
+  setNoMeetingPlanned,
   setBookPicking,
   setPickRules,
   setMix,
@@ -744,6 +745,7 @@ function Meetings({ auth, view, setView }: { auth: Auth; view: OrganizerView; se
           </li>
         ))}
       </ol>
+      <NoMeetingPlanned auth={auth} view={view} setView={setView} />
       {editing === newNumber ? (
         <div className="card mt-3 p-4">
           <MeetingEditor
@@ -776,6 +778,43 @@ function Meetings({ auth, view, setView }: { auth: Auth; view: OrganizerView; se
         </button>
       )}
     </section>
+  );
+}
+
+/**
+ * No upcoming meeting planned (Jordan, 16 Dec): a club needn't always have a next meeting. Ticked, the club page and
+ * My Book Clubs say so instead of asking for one. Only while nothing is on the calendar; adding a meeting unticks it.
+ */
+function NoMeetingPlanned({ auth, view, setView }: { auth: Auth; view: OrganizerView; setView: (v: OrganizerView) => void }) {
+  const c = view.chapter;
+  const act = useAction(auth, setView);
+  const ahead = c.meetings.find((m) => m.date >= todayISO());
+  return (
+    <div className="mt-4">
+      <label className={`flex items-start gap-3 ${ahead ? "" : "cursor-pointer"}`}>
+        <input
+          type="checkbox"
+          checked={Boolean(c.no_meeting_planned) && !ahead}
+          disabled={Boolean(ahead) || act.pending}
+          onChange={(e) => act.run(() => setNoMeetingPlanned(auth, e.target.checked))}
+          className="check mt-1"
+        />
+        <span>
+          <span className="font-semibold">No upcoming meeting planned</span>
+          <span className="block text-sm text-fg-muted">
+            {ahead ? (
+              <>
+                No. {ahead.number} is on the calendar. To clear it,{" "}
+                <Link href={`/c/${c.slug}/m/${ahead.number}/cancel`} className="underline">cancel No. {ahead.number}</Link> first.
+              </>
+            ) : (
+              "Your club page and members’ My Book Clubs say no meeting is planned, instead of a next meeting. Adding a meeting clears this."
+            )}
+          </span>
+        </span>
+      </label>
+      {act.error && <p role="alert" className="mt-2 font-semibold">{act.error}</p>}
+    </div>
   );
 }
 

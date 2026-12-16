@@ -359,6 +359,8 @@ export async function saveMeetingAction(a: Auth, input: MeetingInput): Promise<R
   // A real date replaces a placeholder like "February 2027".
   const precision = existing?.date_precision === "month" && input.date !== existing.date ? { date_precision: "day" as const } : {};
   await saveMeeting(v.chapter.id, { number, date: input.date, ...book, ...precision });
+  // A new upcoming meeting ends "No upcoming meeting planned".
+  if (v.chapter.no_meeting_planned && input.date >= todayISO()) await updateClub(v.chapter.id, { no_meeting_planned: false });
   if (book.book_title && book.book_title !== existing?.book_title) after(() => autoAnnounce(v.chapter.slug).catch((e) => console.error("autoAnnounce", e)));
   return refreshed(a);
 }
@@ -600,6 +602,20 @@ export async function setBookPicking(a: Auth, mode: BookPicking): Promise<Result
   const v = await organizerAccess(a.slug, a.key);
   if (!v) return NO_ACCESS;
   await updateClub(v.chapter.id, { book_picking: mode === "vote" || mode === "group" || mode === "turns" || mode === "wheel" ? mode : "organizer" });
+  return refreshed(a);
+}
+
+/**
+ * No upcoming meeting planned (Jordan, 16 Dec): the club page and My Book Clubs say so plainly instead of asking for a
+ * next meeting. Only while nothing is on the calendar, so cancel or remove an upcoming meeting first.
+ */
+export async function setNoMeetingPlanned(a: Auth, on: boolean): Promise<Result> {
+  const v = await organizerAccess(a.slug, a.key);
+  if (!v) return NO_ACCESS;
+  const today = todayISO();
+  const ahead = v.chapter.meetings.find((m) => m.date >= today);
+  if (on && ahead) return { ok: false, error: `No. ${ahead.number} is still on the calendar. Cancel or remove it first.` };
+  await updateClub(v.chapter.id, { no_meeting_planned: Boolean(on) });
   return refreshed(a);
 }
 

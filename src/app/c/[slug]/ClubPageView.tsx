@@ -14,7 +14,7 @@ import { HomeScreenSteps } from "@/components/HomeScreenSteps";
 import { AudienceIcon, CalendarIcon, MembersIcon, PinIcon, RecordIcon, ShelfIcon, VideoIcon } from "@/components/ClubIcons";
 import { initials } from "@/lib/names";
 import { videoLabel, zoneShort } from "@/lib/where";
-import { AUDIENCE_LABEL, cityOf, nextSession, placeName, rsvpable, publicClub, publicWhere, takesNewMembers } from "@/lib/clubs";
+import { AUDIENCE_LABEL, cityOf, nextSession, nothingPlanned, placeName, rsvpable, publicClub, publicWhere, takesNewMembers } from "@/lib/clubs";
 import { PlaceLines } from "@/components/PlaceLines";
 import { SITE } from "@/lib/site";
 import { meetingDateLabel, monthLabel, publicDateLabel } from "@/lib/history";
@@ -173,7 +173,10 @@ export function ClubPageView({ c: club, signedIn, role, member, memberCount = 0,
       )}
 
       {next && (
-        <section className="card mt-8 p-5" aria-labelledby="next">
+        <section className="card-link relative mt-8 p-5" aria-labelledby="next">
+          {/* The whole card opens the meeting's page (Jordan, 16 Dec): a link stretched over it, under the card's
+              own links and buttons, which sit above it with relative z-10. */}
+          <Link href={`/c/${c.slug}/m/${next.number}`} className="absolute inset-0 rounded-[inherit]" aria-label={`Open meeting No. ${next.number}`} tabIndex={-1} />
           <h2 id="next" className="mb-4 text-subheading">
             {tonight ? "Today" : "Next meeting"}
           </h2>
@@ -186,7 +189,7 @@ export function ClubPageView({ c: club, signedIn, role, member, memberCount = 0,
                 address={nextAddress}
                 town={c.town}
                 size={20}
-                className="mt-3"
+                className="relative z-10 mt-3"
               />
             </MeetingHeader>
             <div className="@2xl:min-w-64">
@@ -196,7 +199,7 @@ export function ClubPageView({ c: club, signedIn, role, member, memberCount = 0,
                   {nextRsvp.count.yes > 0 && <span className="text-fg-muted"> · {nextRsvp.count.yes} coming</span>}
                 </p>
               )}
-              <div className={`${nextRsvp ? "mt-3" : ""} flex flex-wrap gap-2`}>
+              <div className={`${nextRsvp ? "mt-3" : ""} relative z-10 flex flex-wrap gap-2`}>
                 {nextVideo && (
                   <a href={nextVideo} target="_blank" rel="noopener noreferrer" className={`${tonight ? "btn-primary" : "btn-secondary"} gap-2`}>
                     <VideoIcon size={20} />
@@ -208,12 +211,12 @@ export function ClubPageView({ c: club, signedIn, role, member, memberCount = 0,
                 </Link>
               </div>
               {member && !demo && !isUndated(next.date) && (
-                <CalendarButtons slug={c.slug} number={next.number} signedIn={signedIn} dated={next.date_precision === "day"} className="mt-4" />
+                <CalendarButtons slug={c.slug} number={next.number} signedIn={signedIn} dated={next.date_precision === "day"} className="relative z-10 mt-4" />
               )}
             </div>
           </div>
           {tonight && (tonight.results.members_rated > 0 || tonight.notes) ? (
-            <div className="mt-5 pt-4">
+            <div className="relative z-10 mt-5 pt-4">
               <MeetingRecord m={tonight} />
             </div>
           ) : null}
@@ -235,7 +238,14 @@ export function ClubPageView({ c: club, signedIn, role, member, memberCount = 0,
         </Link>
       )}
 
-      {!next && c.meetings.length === 0 && (
+      {!next && nothingPlanned(c, today) && (
+        <section className="card mt-8 p-5" aria-labelledby="next">
+          <h2 id="next" className="text-subheading">No meeting planned right now</h2>
+          <p className="mt-1 text-fg-muted">The next meeting will show here once it&rsquo;s set.</p>
+        </section>
+      )}
+
+      {!next && c.meetings.length === 0 && !nothingPlanned(c, today) && (
         <section className="card mt-8 p-5">
           <p className="serif text-subheading">The first meeting is being planned.</p>
           <p className="mt-1 text-fg-muted">Check back soon for the date and the first book.</p>

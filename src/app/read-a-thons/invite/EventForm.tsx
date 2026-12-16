@@ -260,7 +260,7 @@ export function EventForm({
       <fieldset className="space-y-4">
         <legend className="serif text-heading">Where</legend>
         <Field id="f-placeName" label="Place (optional)">
-          <input id="f-placeName" name="placeName" className="field" defaultValue={d?.placeName} placeholder="e.g. The church building, a home or a cabin" />
+          <textarea id="f-placeName" name="placeName" className="field" rows={2} maxLength={400} defaultValue={d?.placeName} placeholder="e.g. The church building, a home or a cabin" />
         </Field>
         <Field id="f-town" label="City" hint="City and state. Puts your dot on the map in the right town." err={e("town")}>
           <input id="f-town" name="town" className="field" defaultValue={d?.town} autoComplete="address-level2" maxLength={80} required />

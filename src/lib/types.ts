@@ -24,6 +24,8 @@ export type Chapter = {
   open_join: boolean;
   /** Come even if you didn't finish the book; spoilers are allowed (0051). */
   spoilers_ok?: boolean;
+  /** The organizer marked that no meeting is planned (0052). Only counts while nothing is on the calendar: see nothingPlanned. */
+  no_meeting_planned?: boolean;
   /** How the club's times show: "8 PM" (12h, default) or "20:00" (24h). */
   time_format: "12h" | "24h";
 };
