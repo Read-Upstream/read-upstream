@@ -35,6 +35,8 @@ type ChapterRow = Row<Chapter> & {
   book_picking?: BookPicking | null;
   /** Come even if you didn't finish the book; spoilers are allowed (0051). */
   spoilers_ok?: boolean | null;
+  /** No upcoming meeting planned, on purpose (0052). */
+  no_meeting_planned?: boolean | null;
   /** Book picks by turns (0045): how length is measured, the limit (null = none), days voting stays open. */
   pick_measure?: "pages" | "hours" | null;
   pick_limit?: number | null;
@@ -63,7 +65,7 @@ type ChapterRow = Row<Chapter> & {
 export type ChapterPatch = Partial<
   Pick<
     ChapterRow,
-    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "invite_prompt" | "founded" | "listed" | "book_picking" | "spoilers_ok" | "pick_measure" | "pick_limit" | "pick_days" | "pick_length_rule" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "virtual" | "video_url" | "time_zone" | "open_signup" | "open_join" | "banner_on" | "time_format" | "address" | "lat" | "lng" | "shared_status" | "organizer_key_hash" | "held_ratings"
+    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "invite_prompt" | "founded" | "listed" | "book_picking" | "spoilers_ok" | "no_meeting_planned" | "pick_measure" | "pick_limit" | "pick_days" | "pick_length_rule" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "virtual" | "video_url" | "time_zone" | "open_signup" | "open_join" | "banner_on" | "time_format" | "address" | "lat" | "lng" | "shared_status" | "organizer_key_hash" | "held_ratings"
   >
 >;
 export type SharedStatus = "auto" | "approved";
@@ -559,6 +561,7 @@ function strip(c: ChapterRow): Chapter {
     open_signup: Boolean(c.open_signup),
     open_join: Boolean(c.open_join),
     spoilers_ok: Boolean(c.spoilers_ok),
+    no_meeting_planned: Boolean(c.no_meeting_planned),
     time_format: c.time_format === "24h" ? "24h" : "12h",
   };
 }

@@ -196,6 +196,14 @@ export function scheduleText(weekday: number, time: string, freq: string, format
  * the site other than month and city"). Members see everything. Dates keep their real value for
  * ordering; only how precisely they're shown changes.
  */
+/**
+ * The organizer said no meeting is planned (Jordan, 16 Dec) and nothing is on the calendar: show that, not a next
+ * meeting or a prompt to add one. An upcoming meeting always wins, so the mark can never hide one.
+ */
+export function nothingPlanned(c: { no_meeting_planned?: boolean; meetings: { date: string }[] }, today: string) {
+  return Boolean(c.no_meeting_planned) && !c.meetings.some((m) => m.date >= today);
+}
+
 export function publicClub<C extends ChapterWithMeetings>(c: C): C {
   return {
     ...c,

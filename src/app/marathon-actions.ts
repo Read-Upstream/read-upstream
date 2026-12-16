@@ -165,7 +165,7 @@ function parseEvent(form: FormData, isNew: boolean, accountEmail?: string): { de
       audienceNote,
       dates,
       days,
-      placeName: clean(form.get("placeName"), 100),
+      placeName: cleanBlock(form.get("placeName"), 400),
       town: clean(form.get("town"), 80),
       overnight,
       sleeping: overnight ? cleanBlock(form.get("sleeping"), 500) : "",
