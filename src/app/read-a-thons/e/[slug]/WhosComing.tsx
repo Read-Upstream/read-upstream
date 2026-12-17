@@ -11,7 +11,8 @@ const short = (iso: string) => fmtDate(iso, { weekday: "short", month: "short", 
  * Once the date is set, anyone who said no to it drops off the list.
  *
  * Jordan, 17 Dec: "show more and say less". Date totals are a bar per date (yes in ink, maybe in salmon, the
- * same colours as RsvpSummary), and each person's answers are icons in a grid, one column per date.
+ * same colours as RsvpSummary), and each person's answers are icons in a grid, one column per date. The second-night
+ * moon goes by whoever the form asked about: the kids' names on a family RSVP, the name on a chaperone sign-up.
  */
 export function WhosComing({ roster, dates, finalDate }: { roster: RosterEntry[]; dates: string[]; finalDate: string | null }) {
   const shown = finalDate ? roster.filter((r) => r.dates[finalDate] !== "no") : roster;
@@ -62,10 +63,16 @@ export function WhosComing({ roster, dates, finalDate }: { roster: RosterEntry[]
                       <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
                         <span className="font-semibold">{r.name}</span>
                         {r.chaperone && <span className="badge">Chaperone</span>}
-                        {r.secondNight && <IconNight />}
+                        {/* The family form asks whether the kids are staying; the chaperone sign-up asks about the adult (Jordan, 17 Dec). */}
+                        {r.secondNight && r.kids.length === 0 && <IconNight />}
                         {finalDate && r.dates[finalDate] === "maybe" && <AnswerIcon a="maybe" />}
                       </span>
-                      {r.kids.length > 0 && <span className="block text-sm text-fg-muted">{r.kids.join(", ")}</span>}
+                      {r.kids.length > 0 && (
+                        <span className="flex items-center gap-1.5 text-sm text-fg-muted">
+                          {r.kids.join(", ")}
+                          {r.secondNight && <IconNight label="Kids staying the second night" small />}
+                        </span>
+                      )}
                     </th>
                     {cols.map((d) => (
                       <td key={d} className="px-1 text-center align-middle">
@@ -164,13 +171,13 @@ function AnswerIcon({ a, date, decorative }: { a?: Answer; date?: string; decora
 }
 
 /** A crescent moon: staying the second night. */
-function IconNight({ decorative }: { decorative?: boolean }) {
+function IconNight({ decorative, label = "Staying the second night", small }: { decorative?: boolean; label?: string; small?: boolean }) {
   return (
     <svg
       viewBox="0 0 24 24"
-      className="inline-block size-5 align-middle"
+      className={`inline-block align-middle ${small ? "size-4" : "size-5"}`}
       role={decorative ? undefined : "img"}
-      aria-label={decorative ? undefined : "Staying the second night"}
+      aria-label={decorative ? undefined : label}
       aria-hidden={decorative ? true : undefined}
     >
       <path d="M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.5 9.5z" fill="none" stroke="var(--fg)" strokeWidth="1.7" strokeLinejoin="round" />
