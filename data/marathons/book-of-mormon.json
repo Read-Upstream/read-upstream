@@ -14,26 +14,26 @@
   "chunks": [
     {
       "from": "1 Nephi 1",
-      "to": "1 Nephi 11",
+      "to": "1 Nephi 9",
       "difficulty": 2
     },
     {
-      "from": "1 Nephi 12",
-      "to": "1 Nephi 22",
+      "from": "1 Nephi 10",
+      "to": "1 Nephi 18",
       "difficulty": 3,
-      "setup": "Chapters 20 and 21 quote Isaiah: poems about a scattered family gathered home."
+      "setup": "Nephi's vision of what the tree means (chapters 11 to 14), then the journey through Arabia and the ship."
     },
     {
-      "from": "2 Nephi 1",
-      "to": "2 Nephi 11",
+      "from": "1 Nephi 19",
+      "to": "2 Nephi 5",
       "difficulty": 3,
-      "setup": "Lehi's last words to his sons, then Jacob's sermon. Listen for one line about choice in chapter 2."
+      "setup": "1 Nephi 20 and 21 quote Isaiah. Then Lehi's last words to his sons: listen for one line about choice in 2 Nephi 2."
     },
     {
-      "from": "2 Nephi 12",
+      "from": "2 Nephi 6",
       "to": "2 Nephi 24",
       "difficulty": 5,
-      "setup": "Thirteen chapters of Isaiah: Hebrew poetry. Listen for pictures, not every sentence."
+      "setup": "Jacob's sermon, then thirteen chapters of Isaiah: Hebrew poetry. Listen for pictures, not every sentence."
     },
     {
       "from": "2 Nephi 25",
@@ -43,108 +43,141 @@
     },
     {
       "from": "Jacob 1",
-      "to": "Jacob 4",
-      "difficulty": 3
-    },
-    {
-      "from": "Jacob 5",
-      "to": "Jacob 7",
-      "difficulty": 5,
-      "setup": "One long allegory of an olive vineyard tended over generations. Track the tame tree and the wild branches."
-    },
-    {
-      "from": "Enos 1",
-      "to": "Words of Mormon 1",
-      "label": "Enos, Jarom, Omni and Words of Mormon",
-      "difficulty": 2
-    },
-    {
-      "from": "Mosiah 1",
-      "to": "Mosiah 10",
+      "to": "Omni 1",
+      "label": "Jacob, Enos, Jarom and Omni",
       "difficulty": 4,
-      "setup": "King Benjamin speaks from a tower to his whole people (chapters 2 to 5). Notice what he asks and how they answer."
+      "setup": "Jacob 5 is one long allegory of an olive vineyard tended over generations. Track the tame tree and the wild branches."
     },
     {
-      "from": "Mosiah 11",
-      "to": "Mosiah 20",
+      "from": "Words of Mormon 1",
+      "to": "Mosiah 6",
+      "label": "Words of Mormon and Mosiah 1–6",
       "difficulty": 3,
-      "setup": "Abinadi before King Noah. Slow down for chapter 14, Isaiah's suffering servant."
+      "setup": "King Benjamin speaks from a tower to his whole people (Mosiah 2 to 5). Notice what he asks and how they answer."
     },
     {
-      "from": "Mosiah 21",
-      "to": "Mosiah 29",
-      "difficulty": 2
+      "from": "Mosiah 7",
+      "to": "Mosiah 17",
+      "difficulty": 3,
+      "setup": "Ammon finds Limhi's people, then their record goes back in time: Zeniff, King Noah, Abinadi. Slow down for chapter 14, Isaiah's suffering servant."
     },
     {
-      "from": "Alma 1",
-      "to": "Alma 10",
-      "difficulty": 3
+      "from": "Mosiah 18",
+      "to": "Mosiah 28",
+      "difficulty": 2,
+      "setup": "Alma at the waters of Mormon, two escapes from bondage, then Alma's son meets an angel."
     },
     {
-      "from": "Alma 11",
-      "to": "Alma 20",
-      "difficulty": 2
+      "from": "Mosiah 29",
+      "to": "Alma 7",
+      "label": "Mosiah 29 – Alma 7",
+      "difficulty": 3,
+      "setup": "The kings end and the judges begin. Alma gives up the judgment seat to preach."
     },
     {
-      "from": "Alma 21",
-      "to": "Alma 30",
-      "difficulty": 2
+      "from": "Alma 8",
+      "to": "Alma 16",
+      "difficulty": 2,
+      "setup": "The whole Ammonihah story: Alma and Amulek, Zeezrom, the prison, the city's fall."
     },
     {
-      "from": "Alma 31",
+      "from": "Alma 17",
+      "to": "Alma 22",
+      "difficulty": 2,
+      "setup": "The sons of Mosiah go to the Lamanites. Ammon guards the king's sheep; Aaron teaches the king's father."
+    },
+    {
+      "from": "Alma 23",
+      "to": "Alma 29",
+      "difficulty": 2,
+      "setup": "Thousands of Lamanites change and bury their swords. Ends with Alma wishing he were an angel."
+    },
+    {
+      "from": "Alma 30",
+      "to": "Alma 35",
+      "difficulty": 4,
+      "setup": "Korihor argues there is no God, then Alma goes to the Zoramites. Alma 32 compares faith to a seed."
+    },
+    {
+      "from": "Alma 36",
       "to": "Alma 42",
       "difficulty": 4,
-      "setup": "Alma's sermons and his counsel to his three sons: dense, but a father talking to his boys."
+      "setup": "Alma's counsel to his three sons: dense, but a father talking to his boys."
     },
     {
       "from": "Alma 43",
+      "to": "Alma 47",
+      "difficulty": 1,
+      "setup": "The war chapters begin: Captain Moroni and the title of liberty. Fast and vivid. Good turns for newer readers."
+    },
+    {
+      "from": "Alma 48",
       "to": "Alma 52",
       "difficulty": 1,
-      "setup": "The war chapters: fast and vivid. Good turns for newer readers."
+      "setup": "Forts, sieges and the war for the cities. Good turns for newer readers."
     },
     {
       "from": "Alma 53",
-      "to": "Alma 63",
-      "difficulty": 2
+      "to": "Alma 58",
+      "difficulty": 1,
+      "setup": "Helaman and his 2,000 young warriors. Good turns for newer readers."
     },
     {
-      "from": "Helaman 1",
-      "to": "Helaman 16",
+      "from": "Alma 59",
+      "to": "Helaman 4",
+      "label": "Alma 59 – Helaman 4",
+      "difficulty": 2,
+      "setup": "The war ends with letters between Moroni and Pahoran, then the Gadianton robbers rise."
+    },
+    {
+      "from": "Helaman 5",
+      "to": "Helaman 12",
+      "difficulty": 3
+    },
+    {
+      "from": "Helaman 13",
+      "to": "3 Nephi 7",
+      "label": "Helaman 13 – 3 Nephi 7",
       "difficulty": 3,
-      "setup": "Samuel the Lamanite preaches from the city wall in chapters 13 to 15."
+      "setup": "Samuel the Lamanite preaches from the city wall (Helaman 13 to 15), then the signs of Christ's birth."
     },
     {
-      "from": "3 Nephi 1",
-      "to": "3 Nephi 10",
-      "difficulty": 2
-    },
-    {
-      "from": "3 Nephi 11",
-      "to": "3 Nephi 20",
+      "from": "3 Nephi 8",
+      "to": "3 Nephi 17",
       "difficulty": 4,
       "setup": "Christ's visit and temple sermon, which parallels the Sermon on the Mount. Strongest readers."
     },
     {
-      "from": "3 Nephi 21",
-      "to": "4 Nephi 1",
-      "label": "3 Nephi 21–30 and 4 Nephi",
+      "from": "3 Nephi 18",
+      "to": "3 Nephi 30",
       "difficulty": 3,
-      "setup": "Isaiah 54 and Malachi are quoted. 4 Nephi covers two hundred peaceful years in one chapter."
+      "setup": "Isaiah 54 and Malachi 3 and 4 are quoted."
     },
     {
-      "from": "Mormon 1",
+      "from": "4 Nephi 1",
       "to": "Mormon 9",
-      "difficulty": 2
+      "label": "4 Nephi and Mormon",
+      "difficulty": 2,
+      "setup": "4 Nephi covers two hundred peaceful years in one chapter."
     },
     {
       "from": "Ether 1",
+      "to": "Ether 8",
+      "difficulty": 3,
+      "setup": "The brother of Jared, the barges and the crossing, then the first secret oath."
+    },
+    {
+      "from": "Ether 9",
       "to": "Ether 15",
-      "difficulty": 3
+      "difficulty": 3,
+      "setup": "Kings rise and fall. Ether 12 is Moroni on faith; then the last battle."
     },
     {
       "from": "Moroni 1",
       "to": "Moroni 10",
-      "difficulty": 2
+      "label": "Moroni",
+      "difficulty": 2,
+      "setup": "Short chapters: prayers, letters, and the closing promise."
     }
   ],
   "presets": [
@@ -163,7 +196,7 @@
           "end": "20:00"
         }
       ],
-      "nightAfter": 9,
+      "nightAfter": 7,
       "breaks": [
         {
           "after": 2,
@@ -176,7 +209,7 @@
           "minutes": 15
         },
         {
-          "after": 9,
+          "after": 7,
           "label": "Wind down",
           "minutes": 15
         },
@@ -186,17 +219,17 @@
           "minutes": 30
         },
         {
-          "after": 15,
+          "after": 16,
           "label": "Lunch",
           "minutes": 45
         },
         {
-          "after": 18,
+          "after": 19,
           "label": "Activity",
           "minutes": 30
         },
         {
-          "after": 22,
+          "after": 24,
           "label": "Dinner",
           "minutes": 40
         }
