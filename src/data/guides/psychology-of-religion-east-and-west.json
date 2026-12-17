@@ -54,7 +54,13 @@
   }
  ],
  "further": [],
- "sources": [],
+ "sources": [
+  {
+   "label": "Collected Works of C. G. Jung, Volume 11",
+   "url": "https://press.princeton.edu/isbn/9780691097725",
+   "by": "Princeton University Press"
+  }
+ ],
  "credits": [
   "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
  ],
