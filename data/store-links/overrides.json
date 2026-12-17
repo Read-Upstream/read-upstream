@@ -746,5 +746,101 @@
     "isbn13": "9780062662811",
     "isbn10": "0062662813",
     "asin": "0062662813"
+  },
+  "pilgrim-at-tinker-creek": {
+    "_why": "Open data had no ISBN. Harper Perennial Modern Classics paperback.",
+    "isbn13": "9780061233326",
+    "isbn10": "0061233323",
+    "asin": "0061233323"
+  },
+  "owl-babies": {
+    "_why": "Open data had no ISBN. Candlewick board book.",
+    "isbn13": "9780763617103",
+    "isbn10": "0763617105",
+    "asin": "0763617105"
+  },
+  "overground-railroad": {
+    "_why": "Open data had no ISBN. Holiday House hardcover.",
+    "isbn13": "9780823438730",
+    "isbn10": "0823438732",
+    "asin": "0823438732"
+  },
+  "out-the-door": {
+    "_why": "Open data had no ISBN. Holiday House hardcover.",
+    "isbn13": "9780823446445",
+    "isbn10": "0823446441",
+    "asin": "0823446441"
+  },
+  "the-origins-and-history-of-consciousness": {
+    "_why": "Open data had no ISBN. Princeton paperback.",
+    "isbn13": "9780691163598",
+    "isbn10": "0691163596",
+    "asin": "0691163596"
+  },
+  "on-the-genealogy-of-morals": {
+    "_why": "Open data had no ISBN. Oxford World's Classics paperback.",
+    "isbn13": "9780199537082",
+    "isbn10": "0199537089",
+    "asin": "0199537089"
+  },
+  "oliver-twist": {
+    "_why": "Open data had no ISBN. Penguin Classics paperback.",
+    "isbn13": "9780141439747",
+    "isbn10": "0141439742",
+    "asin": "0141439742"
+  },
+  "old-yeller": {
+    "_why": "Open data had no ISBN. Perennial Classics paperback.",
+    "isbn13": "9780060935474",
+    "isbn10": "0060935472",
+    "asin": "0060935472"
+  },
+  "of-human-bondage": {
+    "_why": "Open data had no ISBN. Signet Classics paperback.",
+    "isbn13": "9780451530172",
+    "isbn10": "0451530179",
+    "asin": "0451530179"
+  },
+  "notes-from-underground": {
+    "_why": "Open data had no ISBN. Vintage Classics paperback (Pevear and Volokhonsky).",
+    "isbn13": "9780679734529",
+    "isbn10": "067973452X",
+    "asin": "067973452X"
+  },
+  "norwegian-wood": {
+    "_why": "Open data had no ISBN. Vintage International paperback (Jay Rubin translation).",
+    "isbn13": "9780375704024",
+    "isbn10": "0375704027",
+    "asin": "0375704027"
+  },
+  "psychology-of-religion-east-and-west": {
+    "_why": "Open data had no ISBN. Princeton, Collected Works volume 11.",
+    "isbn13": "9780691097725",
+    "isbn10": "0691097720",
+    "asin": "0691097720"
+  },
+  "packs-strength-in-numbers": {
+    "_why": "Open data had no ISBN. Clarion hardcover.",
+    "isbn13": "9781328577887",
+    "isbn10": "1328577880",
+    "asin": "1328577880"
+  },
+  "the-oldest-student-how-mary-walker-learned-to-read": {
+    "_why": "Open data had no ISBN. Schwartz & Wade hardcover.",
+    "isbn13": "9781524768287",
+    "isbn10": "1524768286",
+    "asin": "1524768286"
+  },
+  "ship-breaker": {
+    "_why": "Open data had no ISBN. Little, Brown edition.",
+    "isbn13": "9780316056199",
+    "isbn10": "0316056197",
+    "asin": "0316056197"
+  },
+  "silver-sword": {
+    "_why": "Open data had no ISBN. Puffin Modern Classics paperback.",
+    "isbn13": "9780140364521",
+    "isbn10": "0140364528",
+    "asin": "0140364528"
   }
 }

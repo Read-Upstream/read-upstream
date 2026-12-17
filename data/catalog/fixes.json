@@ -19,5 +19,10 @@
   "The Wonderful Wizard of Oz": {"_why": "The sheet credited Ted Menten, who worked on a Dover edition; the book is L. Frank Baum's, first published in 1900.", "a": "L. Frank Baum", "y": 1900},
   "Woke: A Young Poet’s Call to Justice": {"_why": "The sheet cut the credit short. Poems by Mahogany L. Browne with Elizabeth Acevedo and Olivia Gatwood (Roaring Brook, 2020).", "a": "Mahogany L. Browne, Elizabeth Acevedo and Olivia Gatwood"},
   "Tales": {"_why": "The sheet had no year. Poe's collection Tales came out in 1845 (Wiley and Putnam).", "y": 1845},
-  "Symbols of Transformation": {"_why": "The sheet had no year. First published in German in 1912 as Wandlungen und Symbole der Libido.", "y": 1912}
+  "Symbols of Transformation": {"_why": "The sheet had no year. First published in German in 1912 as Wandlungen und Symbole der Libido.", "y": 1912},
+  "Rhetoric": {"_why": "The sheet had no year. Aristotle wrote the Rhetoric in the fourth century BC, around 350 BC.", "y": -350},
+  "Politics": {"_why": "The sheet had no year. Aristotle's Politics dates from around 350 BC.", "y": -350},
+  "The Peloponnesian War": {"_why": "The sheet had no year. Thucydides left his history unfinished around 400 BC.", "y": -400},
+  "The Republic and The Laws": {"_why": "The sheet had no year. Cicero finished De re publica in 51 BC.", "y": -51},
+  "Silver Sword": {"_why": "The sheet misspelled the author. Ian Serraillier's The Silver Sword (1956).", "a": "Ian Serraillier"}
 }

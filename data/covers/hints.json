@@ -12,5 +12,7 @@
 "m:new-testament": {"q": "The New Testament", "sources": ["theme"], "theme": "Codex Sinaiticus"},
 "m:genesis": {"q": "Genesis", "sources": ["theme"], "theme": "Rembrandt Moses with the Ten Commandments"},
 "m:gospel-of-mark": {"q": "The Gospel According to Mark", "theme": "Saint Mark the Evangelist painting"},
-"m:psalms": {"q": "The Book of Psalms", "sources": ["theme"], "theme": "King David playing the harp painting"}
+"m:psalms": {"q": "The Book of Psalms", "sources": ["theme"], "theme": "King David playing the harp painting"},
+"1412": {"url": "https://covers.openlibrary.org/b/isbn/9780316056199-L.jpg"},
+"1420": {"url": "https://covers.openlibrary.org/b/isbn/9780140364521-L.jpg"}
 }
