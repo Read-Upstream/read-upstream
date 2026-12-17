@@ -2,18 +2,39 @@
   "readAThon": "book-of-mormon",
   "title": "The Book of Mormon",
   "subtitle": "Read-a-thon edition for kids and families",
-  "about": "The whole book, split into the same 24 sessions as the read-a-thon. Hard words are explained the first time they come up in each session, names show how to say them, and short tidbits add history, word stories and evidence along the way.",
+  "about": "The whole book, split into the same 27 sessions as the read-a-thon, each one story. Hard words are explained the first time they come up, each session lists how to say its new names, and short tidbits add history, word stories and evidence along the way.",
   "textNote": "The text is today's verse wording (the 1920 text with the small 1981 and 2013 corrections). It has none of the Church's study aids: no chapter summaries, footnotes, cross-references or introduction. Chapter and verse numbers match the copy in your home. The headings in italics are part of the original 1830 text.",
   "textSource": "https://github.com/bcbooks/scriptures-json",
   "independent": "This edition is made by Read Upstream, a free program of the 21st Century Parenting Foundation. It is not published or endorsed by The Church of Jesus Christ of Latter-day Saints.",
   "credits": "Definitions, pronunciations, tidbits, story-so-far lines and questions are written fresh for Read Upstream and shared under CC BY 4.0. Many of the evidence notes follow points gathered in Tad R. Callister, A Case for the Book of Mormon (Deseret Book, 2019), retold in our own words with the original research cited. Read his book for the full case.",
   "oldWords": [
-    ["-eth, -th", "Same as -s today: \"he saith\" means \"he says,\" \"it cometh\" means \"it comes.\""],
-    ["-est, -st", "Goes with thou: \"thou knowest\" means \"you know.\""],
-    ["thou, thee, thy, thine", "Old ways to say you and your, when talking to one person."],
-    ["ye", "You, when talking to more than one person."],
-    ["hath, doth, art", "Has, does, are."],
-    ["behold", "Look! Often it just means \"listen to this.\""],
-    ["and it came to pass", "Then; and so. It starts a new part of the story."]
+    [
+      "-eth, -th",
+      "Same as -s today: \"he saith\" means \"he says,\" \"it cometh\" means \"it comes.\""
+    ],
+    [
+      "-est, -st",
+      "Goes with thou: \"thou knowest\" means \"you know.\""
+    ],
+    [
+      "thou, thee, thy, thine",
+      "Old ways to say you and your, when talking to one person."
+    ],
+    [
+      "ye",
+      "You, when talking to more than one person."
+    ],
+    [
+      "hath, doth, art",
+      "Has, does, are."
+    ],
+    [
+      "behold",
+      "Look! Often it just means \"listen to this.\""
+    ],
+    [
+      "and it came to pass",
+      "Then; and so. It starts a new part of the story."
+    ]
   ]
 }

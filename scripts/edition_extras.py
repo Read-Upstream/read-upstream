@@ -13,14 +13,14 @@ def parse_ref(ref):
     return bk, c, v1, v2
 
 
-def journey_svg(stops, width=7.3, height=9.2):
+def journey_svg(stops, width=7.3, max_height=8.9):
     """A story path: the stops in order along a winding road, numbered, with the session each is reached in.
     Two roads: Lehi's family and their descendants, then the Jaredites (an older story Moroni tells near the end)."""
-    W, H = width * 96, height * 96
+    W = width * 96
     first_j = next(i for i, s in enumerate(stops) if s["session"] >= 25)
     roads = [("Lehi's family and the Nephites", stops[:first_j]), ("The Jaredites (an older story, told by Moroni)", stops[first_j:])]
     per_row = 5
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W:.0f} {H:.0f}" width="{width}in" height="{height}in" font-family="Inter, Arial, sans-serif">']
+    out = []
     y = 18
     n = 0
     for title, ss in roads:
@@ -51,5 +51,8 @@ def journey_svg(stops, width=7.3, height=9.2):
                 out.append(f'<text x="{x:.1f}" y="{yy + 28 + j * 11:.1f}" font-size="9" text-anchor="middle">{e(ln)}</text>')
             out.append(f'<text x="{x:.1f}" y="{yy + 28 + len(lines) * 11:.1f}" font-size="7.5" fill="#555" text-anchor="middle">session {s["session"]} · {e(s["ref"])}</text>')
         y += len(rows) * 104 + 18
-    out.append("</svg>")
-    return "".join(out)
+    H = y
+    h_in = min(max_height, H / 96)
+    w_in = W * h_in / H
+    head = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W:.0f} {H:.0f}" width="{w_in:.2f}in" height="{h_in:.2f}in" font-family="Inter, Arial, sans-serif">'
+    return head + "".join(out) + "</svg>"

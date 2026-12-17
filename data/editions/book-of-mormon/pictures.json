@@ -1,0 +1,29 @@
+{
+  "note": "Gospel Art Book (The Church of Jesus Christ of Latter-day Saints, 2008): the Book of Mormon pictures, 67 to 86, each placed after the verse it shows. Titles and numbers from churchofjesuschrist.org/study/manual/gospel-art-book/book-of-mormon. The pictures are not reprinted here; groups hold up their own copy.",
+  "book": "Gospel Art Book",
+  "publisher": "The Church of Jesus Christ of Latter-day Saints",
+  "year": 2008,
+  "online": "churchofjesuschrist.org/study/manual/gospel-art-book",
+  "pictures": [
+    {"n": 67, "title": "Lehi Prophesying to the People of Jerusalem", "ref": "1 Nephi 1:19"},
+    {"n": 69, "title": "Lehi's Dream", "ref": "1 Nephi 8:10"},
+    {"n": 68, "title": "The Liahona", "ref": "1 Nephi 16:10"},
+    {"n": 70, "title": "Nephi Subdues His Rebellious Brothers", "ref": "1 Nephi 17:48"},
+    {"n": 71, "title": "Lehi and His People Arrive in the Promised Land", "ref": "1 Nephi 18:23"},
+    {"n": 72, "title": "Enos Praying", "ref": "Enos 1:4"},
+    {"n": 73, "title": "Mormon Abridging the Plates", "ref": "Words of Mormon 1:3"},
+    {"n": 74, "title": "King Benjamin Addresses His People", "ref": "Mosiah 2:7"},
+    {"n": 75, "title": "Abinadi before King Noah", "ref": "Mosiah 13:3"},
+    {"n": 76, "title": "Alma Baptizes in the Waters of Mormon", "ref": "Mosiah 18:14"},
+    {"n": 77, "title": "Conversion of Alma the Younger", "ref": "Mosiah 27:11"},
+    {"n": 78, "title": "Ammon Defends the Flocks of King Lamoni", "ref": "Alma 17:37"},
+    {"n": 79, "title": "Captain Moroni Raises the Title of Liberty", "ref": "Alma 46:12"},
+    {"n": 80, "title": "Two Thousand Young Warriors", "ref": "Alma 56:47"},
+    {"n": 81, "title": "Samuel the Lamanite on the Wall", "ref": "Helaman 16:2"},
+    {"n": 82, "title": "Jesus Teaching in the Western Hemisphere", "ref": "3 Nephi 11:10"},
+    {"n": 83, "title": "Jesus Healing the Nephites", "ref": "3 Nephi 17:9"},
+    {"n": 84, "title": "Jesus Blesses the Nephite Children", "ref": "3 Nephi 17:21"},
+    {"n": 86, "title": "Moroni Hides the Plates in the Hill Cumorah", "ref": "Mormon 8:4"},
+    {"n": 85, "title": "The Brother of Jared Sees the Finger of the Lord", "ref": "Ether 3:6"}
+  ]
+}
