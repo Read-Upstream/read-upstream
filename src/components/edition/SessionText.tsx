@@ -59,7 +59,7 @@ function BlockView({ b, words, names }: { b: Block; words: Map<number, Session["
                 >
                   {seg[0]}
                 </button>
-                <span id={id} popover="auto" className="m-auto w-[min(22rem,90vw)] rounded-lg border border-line bg-surface p-5 text-fg shadow-md backdrop:bg-fg/20">
+                <span id={id} popover="auto" className="card m-auto w-[min(22rem,90vw)] p-5 text-fg shadow-md backdrop:bg-fg/20">
                   <span className="block font-sans text-subheading font-semibold">{g.word}</span>
                   {g.say && <span className="mt-1 block font-sans text-sm text-fg-muted">Say it: {g.say}</span>}
                   <span className="mt-2 block text-base">{g.def}</span>
