@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useState, useTransition } from "react";
+import { useEffect, useRef, useState, useTransition } from "react";
+import * as Sentry from "@sentry/nextjs";
 import { replyToMarathon, type ReplyState } from "@/app/marathon-actions";
 import { HELPS, shortDateLabel, type Help } from "@/lib/marathon-event-types";
 
@@ -33,13 +34,23 @@ export function ReplyForm({
   secondNight?: string;
 }) {
   const [state, setState] = useState<ReplyState>({ status: "idle", message: "" });
+  const [errors, setErrors] = useState<Errors>({});
   const [pending, startTransition] = useTransition();
   const [kids, setKids] = useState(1);
-  const err = state.status === "error" ? state : null;
+  const done = useRef<HTMLDivElement>(null);
+  const sfx = chaperone ? "-c" : "";
+  const failed = Object.keys(errors).length > 0;
+
+  // A sent RSVP replaces the form, so bring the thank-you into view: on a phone it can start well above the screen.
+  useEffect(() => {
+    if (state.status !== "ok") return;
+    done.current?.scrollIntoView({ block: "center" });
+    done.current?.focus({ preventScroll: true });
+  }, [state.status]);
 
   if (state.status === "ok")
     return (
-      <div aria-live="polite">
+      <div ref={done} tabIndex={-1} aria-live="polite" className="outline-none">
         <p className="serif text-heading">Thanks, {state.name}. {chaperone ? `${host} knows you can chaperone.` : `${host} has your family's RSVP.`}</p>
         <p className="mt-2">Final details will come from {host} directly. Need to change something? Reply again and mention it in the note.</p>
         <p className="mt-4">
@@ -49,11 +60,45 @@ export function ReplyForm({
       </div>
     );
 
+  /**
+   * Jordan, 17 Dec: families tapped Send and nothing happened, because the message about a missing email or phone
+   * showed beside the field, far above the button on a phone. Now required fields say so, every problem shows at its
+   * field and again by the button, the first one is scrolled to, and a failed send says it didn't go through.
+   */
+  function show(found: Errors) {
+    setErrors(found);
+    const first = FIELDS.find((f) => found[f]);
+    if (!first) return;
+    const el = document.getElementById(`r-${first}${sfx}`);
+    el?.scrollIntoView({ block: "center" });
+    el?.focus({ preventScroll: true });
+  }
+
   function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const data = new FormData(e.currentTarget);
-    startTransition(async () => setState(await replyToMarathon(state, data)));
+    const found = check(data, Boolean(chaperone));
+    if (Object.keys(found).length) return show(found);
+    setErrors({});
+    startTransition(async () => {
+      try {
+        const r = await replyToMarathon(state, data);
+        setState(r);
+        if (r.status === "error") show({ [r.field && FIELDS.includes(r.field as Field) ? r.field : "send"]: r.message });
+      } catch (err) {
+        Sentry.captureException(err);
+        show({ send: "Your RSVP didn't go through. Check your connection, then tap the button again. If it keeps failing, reload the page and try once more." });
+      }
+    });
   }
+
+  const fieldError = (f: Field) =>
+    errors[f] && (
+      <p id={`r-${f}${sfx}-err`} role="alert" className="mt-2 rounded-md bg-accent/20 px-3 py-2 font-semibold">
+        {errors[f]}
+      </p>
+    );
+  const invalid = (f: Field) => (errors[f] ? { "aria-invalid": true, "aria-describedby": `r-${f}${sfx}-err` } : {});
 
   return (
     <form onSubmit={submit} className="space-y-6" noValidate>
@@ -91,14 +136,19 @@ export function ReplyForm({
 
       <div className="grid gap-4 @xl:grid-cols-2">
         <div>
-          <label htmlFor={`r-name${chaperone ? "-c" : ""}`} className="label">{chaperone ? "Your name (the chaperone)" : "Your name (parent or guardian)"}</label>
-          <input id={`r-name${chaperone ? "-c" : ""}`} name="name" className="field" autoComplete="name" required />
-          {err?.field === "name" && <p role="alert" className="mt-1 font-semibold">{err.message}</p>}
+          <label htmlFor={`r-name${sfx}`} className="label">
+            {chaperone ? "Your name (the chaperone)" : "Your name (parent or guardian)"} <Required />
+          </label>
+          <input id={`r-name${sfx}`} name="name" className="field" autoComplete="name" required {...invalid("name")} onInput={() => clear("name")} />
+          {fieldError("name")}
         </div>
         <div>
-          <label htmlFor={`r-contact${chaperone ? "-c" : ""}`} className="label">Email or phone</label>
-          <input id={`r-contact${chaperone ? "-c" : ""}`} name="contact" className="field" autoComplete="email" required />
-          {err?.field === "contact" && <p role="alert" className="mt-1 font-semibold">{err.message}</p>}
+          <label htmlFor={`r-contact${sfx}`} className="label">
+            Email or phone <Required />
+          </label>
+          <p className="mb-1 text-sm text-fg-muted">So {host} can send you the final details.</p>
+          <input id={`r-contact${sfx}`} name="contact" className="field" autoComplete="email" inputMode="email" required {...invalid("contact")} onInput={() => clear("contact")} />
+          {fieldError("contact")}
         </div>
       </div>
 
@@ -112,12 +162,22 @@ export function ReplyForm({
       {!chaperone && (
         <>
       <fieldset>
-        <legend className="label">Kids you&rsquo;re replying for</legend>
-        <p className="mb-2 text-sm text-fg-muted">First names only.</p>
+        <legend className="label">
+          Kids you&rsquo;re replying for <Required />
+        </legend>
+        <p className="mb-2 text-sm text-fg-muted">First names only. At least one.</p>
         <ul className="space-y-2">
           {Array.from({ length: kids }, (_, i) => (
             <li key={i}>
-              <input name="kidName" aria-label={`Kid ${i + 1} first name`} placeholder="First name" className="field" />
+              <input
+                id={i === 0 ? "r-kids" : undefined}
+                name="kidName"
+                aria-label={`Kid ${i + 1} first name`}
+                placeholder="First name"
+                className="field"
+                {...(i === 0 ? invalid("kids") : {})}
+                onInput={() => clear("kids")}
+              />
             </li>
           ))}
         </ul>
@@ -131,7 +191,7 @@ export function ReplyForm({
             </button>
           )}
         </div>
-        {err?.field === "kids" && <p role="alert" className="mt-1 font-semibold">{err.message}</p>}
+        {fieldError("kids")}
       </fieldset>
 
       {secondNight && (
@@ -176,16 +236,62 @@ export function ReplyForm({
         <textarea id={`r-note${chaperone ? "-c" : ""}`} name="note" rows={2} className="field" />
       </div>
 
-      <label className="flex items-start gap-2">
-        <input type="checkbox" name="adult" value="yes" className="mt-1" />
-        <span>{chaperone ? "I’m an adult, and I can chaperone." : <>I&rsquo;m a parent or another adult replying for my family.</>}</span>
-      </label>
-      {err?.field === "adult" && <p role="alert" className="font-semibold">{err.message}</p>}
-      {err && !err.field && <p role="alert" className="font-semibold">{err.message}</p>}
+      <div>
+        <label className="flex items-start gap-2">
+          <input id={`r-adult${sfx}`} type="checkbox" name="adult" value="yes" className="mt-1" {...invalid("adult")} onChange={() => clear("adult")} />
+          <span>
+            {chaperone ? "I’m an adult, and I can chaperone." : <>I&rsquo;m a parent or another adult replying for my family.</>} <Required />
+          </span>
+        </label>
+        {fieldError("adult")}
+      </div>
+
+      {failed && (
+        <div role="alert" className="rounded-md bg-accent/20 px-3 py-2">
+          <p className="font-semibold">{errors.send ?? "Your RSVP hasn't been sent yet."}</p>
+          {!errors.send && (
+            <ul className="list-fish mt-1">
+              {FIELDS.filter((f) => f !== "send" && errors[f]).map((f) => (
+                <li key={f}>{errors[f]}</li>
+              ))}
+            </ul>
+          )}
+        </div>
+      )}
 
       <button className="btn-primary w-full @xl:w-auto" disabled={pending}>
         {pending ? "Sending…" : chaperone ? "Sign up to chaperone" : "Send our RSVP"}
       </button>
     </form>
   );
+
+  function clear(f: Field) {
+    if (!errors[f]) return;
+    setErrors((prev) => {
+      const next = { ...prev };
+      delete next[f];
+      delete next.send;
+      return next;
+    });
+  }
+}
+
+/** Fields that can be wrong, top to bottom; "send" is a send that failed. */
+const FIELDS = ["name", "contact", "kids", "adult", "send"] as const;
+type Field = (typeof FIELDS)[number];
+type Errors = Partial<Record<Field, string>>;
+
+function Required() {
+  return <span className="text-sm font-normal text-fg-muted">(required)</span>;
+}
+
+/** The same checks the server makes (replyToMarathon), so a family hears about a gap before anything is sent. */
+function check(data: FormData, chaperone: boolean): Errors {
+  const v = (k: string) => String(data.get(k) ?? "").trim();
+  const e: Errors = {};
+  if (!v("name")) e.name = "Add your name.";
+  if (v("contact").length < 3) e.contact = "Add an email or phone number so the organizer can send final details.";
+  if (!chaperone && !data.getAll("kidName").some((n) => String(n).trim())) e.kids = "Add the first name of at least one kid who's coming.";
+  if (data.get("adult") !== "yes") e.adult = "Tick the box to confirm you're a parent or another adult.";
+  return e;
 }
