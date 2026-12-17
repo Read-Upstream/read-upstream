@@ -26,3 +26,9 @@ Every proposed or added book is queued in the GitHub issue "Book pages to prepar
 2. Enrichment run: GitHub Action pulls Open Library + Wikidata for every book (page counts, setting, awards, adaptations, missing covers), opens a PR.
 3. Text analysis batches of 25 public domain books, most-listed first (add to data/book-analysis/texts.json; the book-analysis Action does the rest).
 4. Club guides in batches of 10–25: books clubs here read or proposed, then the 67 on 4+ lists, then top kids' lists. Drafts until reviewed.
+
+## Read-a-thon editions (data/editions/, scripts/build_editions.py)
+- Book of Mormon kids' edition is live at /read-a-thons/book-of-mormon/edition (24 sessions, word help, name sounds, tidbits, hand-off marks, story so far, a question per break).
+- Before any printed copy: lawyer check on using today's verse wording (1920 text + 1981/2013 word fixes, no study aids) and on the naming; printable PDF (6" x 9") after that.
+- Add 3 quick questions per session; more tidbits where sessions are thin (Ether, 3 Nephi 21-30).
+- Next editions: A Christmas Carol, Treasure Island (public domain, already read-a-thons).
