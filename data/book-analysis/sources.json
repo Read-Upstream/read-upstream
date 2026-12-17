@@ -3868,15 +3868,9 @@
   ]
  },
  "politics": {
-  "htid": "uva.x000492926",
+  "gutenberg": 6762,
   "how": "title",
-  "matched": "Politics, books III-V ; On interpretation, chapters 1-10 / Tr. by Edward Walford.  Translation based on that of Octavius",
-  "year": 1949,
-  "alternates": [
-   "mdp.39015000058308",
-   "pst.000045147159",
-   "inu.30000042730592"
-  ]
+  "matched": "Politics: A Treatise on Government"
  },
  "pollyanna": {
   "gutenberg": 1450,
@@ -4056,14 +4050,14 @@
   "alternates": []
  },
  "rhetoric": {
-  "htid": "uc1.32106001650149",
+  "htid": "nnc2.ark:/13960/t9s196n43",
   "how": "title",
-  "matched": "Rhetoric; translated by W. Rhys Roberts. Poetics; translated by Ingram Bywater. Introd. by Friedrich Solmsen.",
-  "year": 1954,
+  "matched": "The rhetoric, poetic, and Nicomachean ethics of Aristotle, translated from Greek. By Thomas Taylor.",
+  "year": 1818,
   "alternates": [
+   "uc1.32106001650149",
    "uc1.32106006480633",
-   "pst.000030626522",
-   "ufl.31262032589383"
+   "pst.000030626522"
   ]
  },
  "rifles-for-watie": {
