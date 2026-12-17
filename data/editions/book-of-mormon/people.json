@@ -1,37 +1,294 @@
 {
-  "note": "The 32 people a kid most needs to know, in story order. Role text is our own words. 'icon' names a line drawing in scripts/edition_extras.py, drawn for this edition after the scenes artists most often paint for each person.",
+  "note": "48 people a kid needs to know, in story order. Role text is our own words. 'look' feeds the illustration prompt (see stylePrompt); pictures are made separately and dropped in by name.",
   "people": [
-    {"name": "Lehi", "sessions": "1–3", "icon": "tree", "role": "A prophet who leads his family out of Jerusalem around 600 BC. He dreams of a tree whose fruit is the love of God."},
-    {"name": "Sariah", "sessions": "1", "icon": "tent", "role": "Lehi's wife. She fears her sons have died going back to Jerusalem, then rejoices and knows God sent them."},
-    {"name": "Nephi", "sessions": "1–5", "icon": "ship", "role": "Lehi's faithful son. He gets the brass plates, builds the ship, leads the Nephites and starts this record."},
-    {"name": "Laman and Lemuel", "sessions": "1–3", "icon": "two", "role": "Nephi's older brothers. They complain and rebel again and again; their followers become the Lamanites."},
-    {"name": "Jacob", "sessions": "2–6", "icon": "olive", "role": "Nephi's younger brother, born in the wilderness. He teaches the people and tells the story of the olive tree."},
-    {"name": "Enos", "sessions": "6", "icon": "night", "role": "Jacob's son. He prays all day and into the night, is forgiven, then prays for the Lamanites too."},
-    {"name": "King Benjamin", "sessions": "7", "icon": "tower", "role": "A good king who works with his own hands. From a tower he teaches that serving others is serving God."},
-    {"name": "King Noah", "sessions": "8", "icon": "crown", "role": "A wicked king who taxes his people to pay for his palace and has the prophet Abinadi burned."},
-    {"name": "Abinadi", "sessions": "8", "icon": "fire", "role": "A prophet who warns King Noah and dies by fire rather than take back his words."},
-    {"name": "Alma the Elder", "sessions": "8–9", "icon": "water", "role": "One of Noah's priests who believes Abinadi, flees, and baptizes believers at the waters of Mormon."},
-    {"name": "Alma the Younger", "sessions": "9–15", "icon": "wings", "role": "Alma's son. He fights the church until an angel stops him, then leads it and preaches all his life."},
-    {"name": "Ammon", "sessions": "12–13", "icon": "sheep", "role": "A son of King Mosiah who goes to the Lamanites as a servant, defends the king's flocks and teaches him."},
-    {"name": "King Lamoni", "sessions": "12", "icon": "crown2", "role": "A Lamanite king who believes Ammon. He falls as if dead, then wakes to tell of seeing his Redeemer."},
-    {"name": "Abish", "sessions": "12", "icon": "lamp", "role": "A Lamanite servant woman who had secretly believed for years. She gathers the people to see the miracle."},
-    {"name": "Lamoni's father", "sessions": "12–13", "icon": "buried", "role": "King over all the Lamanites. He would give away all his sins to know God; his people bury their swords."},
-    {"name": "Amulek", "sessions": "11", "icon": "house", "role": "A rich man of Ammonihah. An angel sends Alma to his door, and he gives up everything to preach with him."},
-    {"name": "Zeezrom", "sessions": "11", "icon": "coins", "role": "A lawyer who offers Amulek money to deny God. He is caught in his own lie, repents and is healed."},
-    {"name": "Korihor", "sessions": "14", "icon": "silent", "role": "A man who teaches that there is no God. He demands a sign and is struck so that he cannot speak."},
-    {"name": "Helaman", "sessions": "15–18", "icon": "shield", "role": "Alma's son and keeper of the records. He leads 2,000 young warriors, and not one of them dies."},
-    {"name": "Captain Moroni", "sessions": "16–19", "icon": "banner", "role": "The young chief captain who raises the title of liberty and builds forts to protect his people."},
-    {"name": "Amalickiah", "sessions": "16–17", "icon": "dagger", "role": "A proud Nephite who uses tricks and murder to become king of the Lamanites, then leads them to war."},
-    {"name": "Teancum", "sessions": "17–19", "icon": "spear", "role": "A bold Nephite commander. He slips into the enemy camp at night and kills Amalickiah in his tent."},
-    {"name": "Pahoran", "sessions": "19", "icon": "letter", "role": "The chief judge. When Moroni sends him an angry letter, he answers kindly: rebels had driven him out."},
-    {"name": "Gadianton", "sessions": "19", "icon": "mask", "role": "The leader of a secret band of robbers who murder for power. His band nearly destroys the Nephites."},
-    {"name": "Nephi, son of Helaman", "sessions": "20", "icon": "rain", "role": "A prophet who prays on his garden tower. God gives him power to send a famine, then rain when the people repent."},
-    {"name": "Samuel the Lamanite", "sessions": "21", "icon": "wall", "role": "A prophet who preaches from the city wall. Arrows and stones can't hit him. He foretells the signs of Christ's birth."},
-    {"name": "Jesus Christ", "sessions": "22–23", "icon": "light", "role": "After his resurrection he comes down to the people at the temple in Bountiful, teaches, heals and blesses the kids."},
-    {"name": "Mormon", "sessions": "24", "icon": "plates", "role": "A prophet and general. He shortens a thousand years of records into the plates this book comes from."},
-    {"name": "Moroni", "sessions": "24–27", "icon": "hill", "role": "Mormon's son and the last Nephite. He finishes the record, adds the Jaredites, and buries the plates."},
-    {"name": "The brother of Jared", "sessions": "25", "icon": "stones", "role": "A Jaredite prophet. He asks the Lord to touch sixteen stones to light the barges, and sees the Lord's finger."},
-    {"name": "Ether", "sessions": "26", "icon": "cave", "role": "The last Jaredite prophet. He hides in a cave and writes down his people's last war as he watches it."},
-    {"name": "Coriantumr", "sessions": "26", "icon": "broken", "role": "The last Jaredite king. He survives the final battle alone and is later found by the people of Zarahemla."}
-  ]
+    {
+      "name": "Lehi",
+      "sessions": "1–3",
+      "role": "A prophet who leads his family out of Jerusalem around 600 BC. He dreams of a tree whose fruit is the love of God.",
+      "look": "an older Israelite man with a gray beard, robe and head cloth, holding a staff, a desert tent camp behind him"
+    },
+    {
+      "name": "Sariah",
+      "sessions": "1",
+      "role": "Lehi's wife. She fears her sons have died going back to Jerusalem, then rejoices and knows God sent them.",
+      "look": "an Israelite mother in a long robe and head covering, standing at a tent door, looking out with hope"
+    },
+    {
+      "name": "Laban",
+      "sessions": "1",
+      "role": "A powerful man in Jerusalem who keeps the brass plates. He steals the family's gold and tries to kill the sons.",
+      "look": "a powerful man in armor and rich robes, holding a fine sword, in a stone house in Jerusalem"
+    },
+    {
+      "name": "Nephi",
+      "sessions": "1–5",
+      "role": "Lehi's faithful son. He gets the brass plates, builds the ship, leads the Nephites and starts this record.",
+      "look": "a tall, strong young Israelite man in a tunic, holding tools, with a half-built wooden ship behind him"
+    },
+    {
+      "name": "Sam",
+      "sessions": "1–3",
+      "role": "Nephi's brother. He believes Nephi from the start and stays with him when the family splits.",
+      "look": "a quiet, steady young man standing beside his brother, carrying supplies"
+    },
+    {
+      "name": "Laman and Lemuel",
+      "sessions": "1–3",
+      "role": "Nephi's older brothers. They complain and rebel again and again; their followers become the Lamanites.",
+      "look": "two older brothers in desert robes, arms crossed, frowning, standing side by side"
+    },
+    {
+      "name": "Zoram",
+      "sessions": "1–3",
+      "role": "Laban's servant. He swears an oath to join Lehi's family and becomes Nephi's true friend.",
+      "look": "a servant in a household robe holding a ring of keys, choosing to join travelers"
+    },
+    {
+      "name": "Ishmael",
+      "sessions": "1–2",
+      "role": "A man whose family joins Lehi's in the wilderness. He dies on the journey and is buried at Nahom.",
+      "look": "an old father leading his family of daughters out of a city into the desert"
+    },
+    {
+      "name": "Jacob",
+      "sessions": "2–6",
+      "role": "Nephi's younger brother, born in the wilderness. He teaches the people and tells the story of the olive tree.",
+      "look": "a thoughtful young man in a simple robe, teaching, holding an olive branch"
+    },
+    {
+      "name": "Sherem",
+      "sessions": "6",
+      "role": "A man who argues there will be no Christ. He asks Jacob for a sign, is struck down, and confesses.",
+      "look": "a smooth-talking man in fine robes arguing, then falling to the ground"
+    },
+    {
+      "name": "Enos",
+      "sessions": "6",
+      "role": "Jacob's son. He prays all day and into the night, is forgiven, then prays for the Lamanites too.",
+      "look": "a young hunter in a forest, kneeling in prayer at dusk, bow on the ground beside him"
+    },
+    {
+      "name": "King Benjamin",
+      "sessions": "7",
+      "role": "A good king who works with his own hands. From a tower he teaches that serving others is serving God.",
+      "look": "an old king in a plain robe and simple crown, speaking from a wooden tower with arms raised"
+    },
+    {
+      "name": "Mosiah",
+      "sessions": "7–10",
+      "role": "King Benjamin's son. He translates an older record and ends the rule of kings, setting up judges.",
+      "look": "a young king studying two glowing stones beside a stack of old plates"
+    },
+    {
+      "name": "Zeniff",
+      "sessions": "8",
+      "role": "A man who leads a group back to the land of Nephi to live, and is tricked by the Lamanite king.",
+      "look": "a hopeful leader with a small group of settlers arriving at an old city"
+    },
+    {
+      "name": "King Noah",
+      "sessions": "8",
+      "role": "A wicked king who taxes his people to pay for his palace and has the prophet Abinadi burned.",
+      "look": "a heavy king on a grand throne, rich robes and gold, holding a wine cup"
+    },
+    {
+      "name": "Abinadi",
+      "sessions": "8",
+      "role": "A prophet who warns King Noah and dies by fire rather than take back his words.",
+      "look": "an old prophet in rough clothes, bound with cords, standing firm before a king's court"
+    },
+    {
+      "name": "Alma the Elder",
+      "sessions": "8–9",
+      "role": "One of Noah's priests who believes Abinadi, flees, and baptizes believers at the waters of Mormon.",
+      "look": "a young priest in a robe, standing waist-deep in a clear pool in a forest, raising his hand"
+    },
+    {
+      "name": "Limhi",
+      "sessions": "8–9",
+      "role": "King Noah's son. He rules his people while they are slaves, and leads them in a night escape.",
+      "look": "a worried king gathering his people at night to slip past sleeping guards"
+    },
+    {
+      "name": "Gideon",
+      "sessions": "8–10",
+      "role": "A strong, brave man who plans the escape from the Lamanites. Later he is killed by Nehor.",
+      "look": "a strong man with a sword, planning an escape at night with a sleeping guard nearby"
+    },
+    {
+      "name": "Alma the Younger",
+      "sessions": "9–15",
+      "role": "Alma's son. He fights the church until an angel stops him, then leads it and preaches all his life.",
+      "look": "a young man fallen to the ground in fear while a bright angel stands above him"
+    },
+    {
+      "name": "Nehor",
+      "sessions": "10",
+      "role": "A preacher who teaches for money that everyone will be saved. He kills Gideon and is put to death.",
+      "look": "a large man in costly robes preaching to a crowd that hands him money"
+    },
+    {
+      "name": "Amulek",
+      "sessions": "11",
+      "role": "A rich man of Ammonihah. An angel sends Alma to his door, and he gives up everything to preach with him.",
+      "look": "a well-dressed man at the door of a fine house, welcoming a tired traveler"
+    },
+    {
+      "name": "Zeezrom",
+      "sessions": "11",
+      "role": "A lawyer who offers Amulek money to deny God. He is caught in his own lie, repents and is healed.",
+      "look": "a lawyer in fine clothes holding out a handful of silver coins"
+    },
+    {
+      "name": "Ammon",
+      "sessions": "12–13",
+      "role": "A son of King Mosiah who goes to the Lamanites as a servant, defends the king's flocks and teaches him.",
+      "look": "a strong young shepherd with a sling, guarding a flock of sheep by a river"
+    },
+    {
+      "name": "King Lamoni",
+      "sessions": "12",
+      "role": "A Lamanite king who believes Ammon. He falls as if dead, then wakes to tell of seeing his Redeemer.",
+      "look": "a Lamanite king in a feathered headdress and cloak, listening closely"
+    },
+    {
+      "name": "Lamoni's queen",
+      "sessions": "12",
+      "role": "She trusts Ammon that her husband is not dead. When she wakes from the same power, she praises Jesus.",
+      "look": "a Lamanite queen rising from a bed with joy, hands clasped"
+    },
+    {
+      "name": "Abish",
+      "sessions": "12",
+      "role": "A Lamanite servant woman who had secretly believed for years. She gathers the people to see the miracle.",
+      "look": "a young Lamanite servant woman with a lamp, hurrying from house to house"
+    },
+    {
+      "name": "Aaron",
+      "sessions": "12",
+      "role": "A son of King Mosiah. He teaches Lamoni's father about God and the Creation, and the king believes.",
+      "look": "a missionary standing before a Lamanite king, opening scriptures"
+    },
+    {
+      "name": "Lamoni's father",
+      "sessions": "12–13",
+      "role": "King over all the Lamanites. He would give away all his sins to know God; his people bury their swords.",
+      "look": "an older Lamanite king, kneeling and praying, his crown set aside"
+    },
+    {
+      "name": "Korihor",
+      "sessions": "14",
+      "role": "A man who teaches that there is no God. He demands a sign and is struck so that he cannot speak.",
+      "look": "a proud speaker pointing his finger, then silent, his hand over his mouth"
+    },
+    {
+      "name": "Corianton",
+      "sessions": "15",
+      "role": "Alma's youngest son. He leaves his mission and does wrong, then listens to his father and repents.",
+      "look": "a young man looking down with regret while his father speaks to him"
+    },
+    {
+      "name": "Helaman",
+      "sessions": "15–18",
+      "role": "Alma's son and keeper of the records. He leads 2,000 young warriors, and not one of them dies.",
+      "look": "a young commander with a round shield, leading a band of teenage soldiers"
+    },
+    {
+      "name": "Captain Moroni",
+      "sessions": "16–19",
+      "role": "The young chief captain who raises the title of liberty and builds forts to protect his people.",
+      "look": "a young captain in armor holding up a torn coat on a pole as a banner"
+    },
+    {
+      "name": "Amalickiah",
+      "sessions": "16–17",
+      "role": "A proud Nephite who uses tricks and murder to become king of the Lamanites, then leads them to war.",
+      "look": "a scheming man in a dark cloak with a crown, half in shadow"
+    },
+    {
+      "name": "Teancum",
+      "sessions": "17–19",
+      "role": "A bold Nephite commander. He slips into the enemy camp at night and kills Amalickiah in his tent.",
+      "look": "a soldier creeping through a night camp holding a spear"
+    },
+    {
+      "name": "Pahoran",
+      "sessions": "19",
+      "role": "The chief judge. When Moroni sends him an angry letter, he answers kindly: rebels had driven him out.",
+      "look": "a judge at a desk writing a letter calmly by lamplight"
+    },
+    {
+      "name": "Gadianton",
+      "sessions": "19",
+      "role": "The leader of a secret band of robbers who murder for power. His band nearly destroys the Nephites.",
+      "look": "a hooded robber leader in the shadows, making a secret sign"
+    },
+    {
+      "name": "Nephi, son of Helaman",
+      "sessions": "20",
+      "role": "A prophet who prays on his garden tower. God gives him power to send a famine, then rain when the people repent.",
+      "look": "a prophet praying on a small tower in a garden while a crowd gathers"
+    },
+    {
+      "name": "Samuel the Lamanite",
+      "sessions": "21",
+      "role": "A prophet who preaches from the city wall. Arrows and stones can't hit him. He foretells the signs of Christ's birth.",
+      "look": "a Lamanite prophet standing on top of a city wall, arms raised, arrows flying past him"
+    },
+    {
+      "name": "Nephi, the disciple",
+      "sessions": "21–23",
+      "role": "He prays all day for his people, who are about to be killed, and hears that the sign of Christ's birth comes tonight.",
+      "look": "a man praying all day on the ground as the sun sets and a bright new star appears"
+    },
+    {
+      "name": "Gidgiddoni",
+      "sessions": "21",
+      "role": "A prophet and chief captain. He gathers the people in one place and defeats the Gadianton robbers.",
+      "look": "a prophet-captain in armor directing an army to gather and fortify"
+    },
+    {
+      "name": "Jesus Christ",
+      "sessions": "22–23",
+      "role": "After his resurrection he comes down to the people at the temple in Bountiful, teaches, heals and blesses the kids.",
+      "look": "Jesus Christ in a white robe, descending from heaven with arms outstretched toward a crowd"
+    },
+    {
+      "name": "Mormon",
+      "sessions": "24",
+      "role": "A prophet and general. He shortens a thousand years of records into the plates this book comes from.",
+      "look": "a gray-haired general engraving gold plates by lamplight, armor set aside"
+    },
+    {
+      "name": "Moroni",
+      "sessions": "24–27",
+      "role": "Mormon's son and the last Nephite. He finishes the record, adds the Jaredites, and buries the plates.",
+      "look": "a lone man burying a stone box on a wooded hillside"
+    },
+    {
+      "name": "Jared",
+      "sessions": "25",
+      "role": "He asks his brother to pray that their families' language not be confused at the tower, and leads them away.",
+      "look": "a man at the foot of a great tower, worried, asking his brother to pray"
+    },
+    {
+      "name": "The brother of Jared",
+      "sessions": "25",
+      "role": "A Jaredite prophet. He asks the Lord to touch sixteen stones to light the barges, and sees the Lord's finger.",
+      "look": "a man on a mountain holding up sixteen small clear stones that glow with light"
+    },
+    {
+      "name": "Ether",
+      "sessions": "26",
+      "role": "The last Jaredite prophet. He hides in a cave and writes down his people's last war as he watches it.",
+      "look": "an old prophet in a rock cave, writing on plates as he watches distant smoke"
+    },
+    {
+      "name": "Coriantumr",
+      "sessions": "26",
+      "role": "The last Jaredite king. He survives the final battle alone and is later found by the people of Zarahemla.",
+      "look": "a wounded king alone on a battlefield, leaning on a broken sword"
+    }
+  ],
+  "stylePrompt": "Workbook illustration for a kids' scripture book: clean black ink line art with light gray wash, friendly but dignified, simple background, ancient Near East and ancient American setting, no text, square frame, white background."
 }

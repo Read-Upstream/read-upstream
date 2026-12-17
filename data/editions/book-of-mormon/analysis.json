@@ -1,0 +1,2248 @@
+{
+ "note": "Counted from the verse text only (1981 wording). Made by scripts/edition_analysis.py.",
+ "totalWords": 267446,
+ "totalVerses": 6604,
+ "books": [
+  {
+   "book": "1 Nephi",
+   "words": 25142,
+   "verses": 618,
+   "cameToPass": 200,
+   "divine": 495
+  },
+  {
+   "book": "2 Nephi",
+   "words": 29455,
+   "verses": 779,
+   "cameToPass": 16,
+   "divine": 667
+  },
+  {
+   "book": "Jacob",
+   "words": 9142,
+   "verses": 203,
+   "cameToPass": 47,
+   "divine": 161
+  },
+  {
+   "book": "Enos",
+   "words": 1161,
+   "verses": 27,
+   "cameToPass": 6,
+   "divine": 24
+  },
+  {
+   "book": "Jarom",
+   "words": 734,
+   "verses": 15,
+   "cameToPass": 4,
+   "divine": 9
+  },
+  {
+   "book": "Omni",
+   "words": 1398,
+   "verses": 30,
+   "cameToPass": 13,
+   "divine": 21
+  },
+  {
+   "book": "Words of Mormon",
+   "words": 857,
+   "verses": 18,
+   "cameToPass": 5,
+   "divine": 14
+  },
+  {
+   "book": "Mosiah",
+   "words": 31185,
+   "verses": 785,
+   "cameToPass": 153,
+   "divine": 501
+  },
+  {
+   "book": "Alma",
+   "words": 85140,
+   "verses": 1975,
+   "cameToPass": 416,
+   "divine": 1032
+  },
+  {
+   "book": "Helaman",
+   "words": 20436,
+   "verses": 497,
+   "cameToPass": 120,
+   "divine": 225
+  },
+  {
+   "book": "3 Nephi",
+   "words": 28648,
+   "verses": 785,
+   "cameToPass": 130,
+   "divine": 499
+  },
+  {
+   "book": "4 Nephi",
+   "words": 1949,
+   "verses": 49,
+   "cameToPass": 20,
+   "divine": 45
+  },
+  {
+   "book": "Mormon",
+   "words": 9444,
+   "verses": 227,
+   "cameToPass": 60,
+   "divine": 202
+  },
+  {
+   "book": "Ether",
+   "words": 16636,
+   "verses": 433,
+   "cameToPass": 165,
+   "divine": 240
+  },
+  {
+   "book": "Moroni",
+   "words": 6119,
+   "verses": 163,
+   "cameToPass": 0,
+   "divine": 208
+  }
+ ],
+ "chapters": [
+  {
+   "book": "1 Nephi",
+   "n": 1,
+   "words": 908,
+   "war": 2,
+   "mood": 0.302
+  },
+  {
+   "book": "1 Nephi",
+   "n": 2,
+   "words": 879,
+   "war": 0,
+   "mood": 0.223
+  },
+  {
+   "book": "1 Nephi",
+   "n": 3,
+   "words": 1066,
+   "war": 0,
+   "mood": 0.125
+  },
+  {
+   "book": "1 Nephi",
+   "n": 4,
+   "words": 1262,
+   "war": 7,
+   "mood": 0.124
+  },
+  {
+   "book": "1 Nephi",
+   "n": 5,
+   "words": 761,
+   "war": 0,
+   "mood": 0.356
+  },
+  {
+   "book": "1 Nephi",
+   "n": 6,
+   "words": 202,
+   "war": 0,
+   "mood": 0.345
+  },
+  {
+   "book": "1 Nephi",
+   "n": 7,
+   "words": 992,
+   "war": 0,
+   "mood": 0.212
+  },
+  {
+   "book": "1 Nephi",
+   "n": 8,
+   "words": 1221,
+   "war": 0,
+   "mood": 0.045
+  },
+  {
+   "book": "1 Nephi",
+   "n": 9,
+   "words": 259,
+   "war": 2,
+   "mood": 0.212
+  },
+  {
+   "book": "1 Nephi",
+   "n": 10,
+   "words": 922,
+   "war": 2,
+   "mood": 0.067
+  },
+  {
+   "book": "1 Nephi",
+   "n": 11,
+   "words": 1315,
+   "war": 5,
+   "mood": 0.373
+  },
+  {
+   "book": "1 Nephi",
+   "n": 12,
+   "words": 860,
+   "war": 10,
+   "mood": -0.066
+  },
+  {
+   "book": "1 Nephi",
+   "n": 13,
+   "words": 1899,
+   "war": 3,
+   "mood": 0.369
+  },
+  {
+   "book": "1 Nephi",
+   "n": 14,
+   "words": 1284,
+   "war": 5,
+   "mood": 0.121
+  },
+  {
+   "book": "1 Nephi",
+   "n": 15,
+   "words": 1489,
+   "war": 0,
+   "mood": 0.144
+  },
+  {
+   "book": "1 Nephi",
+   "n": 16,
+   "words": 1633,
+   "war": 2,
+   "mood": 0.036
+  },
+  {
+   "book": "1 Nephi",
+   "n": 17,
+   "words": 2523,
+   "war": 1,
+   "mood": 0.16
+  },
+  {
+   "book": "1 Nephi",
+   "n": 18,
+   "words": 1217,
+   "war": 0,
+   "mood": 0.067
+  },
+  {
+   "book": "1 Nephi",
+   "n": 19,
+   "words": 1292,
+   "war": 1,
+   "mood": 0.172
+  },
+  {
+   "book": "1 Nephi",
+   "n": 20,
+   "words": 697,
+   "war": 0,
+   "mood": 0.127
+  },
+  {
+   "book": "1 Nephi",
+   "n": 21,
+   "words": 955,
+   "war": 1,
+   "mood": 0.114
+  },
+  {
+   "book": "1 Nephi",
+   "n": 22,
+   "words": 1506,
+   "war": 5,
+   "mood": 0.11
+  },
+  {
+   "book": "2 Nephi",
+   "n": 1,
+   "words": 1543,
+   "war": 1,
+   "mood": 0.205
+  },
+  {
+   "book": "2 Nephi",
+   "n": 2,
+   "words": 1456,
+   "war": 0,
+   "mood": 0.209
+  },
+  {
+   "book": "2 Nephi",
+   "n": 3,
+   "words": 1170,
+   "war": 0,
+   "mood": 0.503
+  },
+  {
+   "book": "2 Nephi",
+   "n": 4,
+   "words": 1300,
+   "war": 0,
+   "mood": 0.197
+  },
+  {
+   "book": "2 Nephi",
+   "n": 5,
+   "words": 1168,
+   "war": 3,
+   "mood": 0.124
+  },
+  {
+   "book": "2 Nephi",
+   "n": 6,
+   "words": 895,
+   "war": 3,
+   "mood": 0.268
+  },
+  {
+   "book": "2 Nephi",
+   "n": 7,
+   "words": 404,
+   "war": 0,
+   "mood": -0.016
+  },
+  {
+   "book": "2 Nephi",
+   "n": 8,
+   "words": 812,
+   "war": 1,
+   "mood": 0.18
+  },
+  {
+   "book": "2 Nephi",
+   "n": 9,
+   "words": 2392,
+   "war": 0,
+   "mood": 0.035
+  },
+  {
+   "book": "2 Nephi",
+   "n": 10,
+   "words": 966,
+   "war": 0,
+   "mood": 0.441
+  },
+  {
+   "book": "2 Nephi",
+   "n": 11,
+   "words": 338,
+   "war": 0,
+   "mood": 0.417
+  },
+  {
+   "book": "2 Nephi",
+   "n": 12,
+   "words": 646,
+   "war": 3,
+   "mood": 0.005
+  },
+  {
+   "book": "2 Nephi",
+   "n": 13,
+   "words": 587,
+   "war": 3,
+   "mood": -0.013
+  },
+  {
+   "book": "2 Nephi",
+   "n": 14,
+   "words": 203,
+   "war": 0,
+   "mood": 0.302
+  },
+  {
+   "book": "2 Nephi",
+   "n": 15,
+   "words": 857,
+   "war": 0,
+   "mood": 0.058
+  },
+  {
+   "book": "2 Nephi",
+   "n": 16,
+   "words": 370,
+   "war": 0,
+   "mood": 0.032
+  },
+  {
+   "book": "2 Nephi",
+   "n": 17,
+   "words": 683,
+   "war": 1,
+   "mood": -0.111
+  },
+  {
+   "book": "2 Nephi",
+   "n": 18,
+   "words": 568,
+   "war": 0,
+   "mood": -0.074
+  },
+  {
+   "book": "2 Nephi",
+   "n": 19,
+   "words": 587,
+   "war": 1,
+   "mood": -0.044
+  },
+  {
+   "book": "2 Nephi",
+   "n": 20,
+   "words": 928,
+   "war": 1,
+   "mood": 0.016
+  },
+  {
+   "book": "2 Nephi",
+   "n": 21,
+   "words": 519,
+   "war": 0,
+   "mood": 0.142
+  },
+  {
+   "book": "2 Nephi",
+   "n": 22,
+   "words": 134,
+   "war": 0,
+   "mood": 0.396
+  },
+  {
+   "book": "2 Nephi",
+   "n": 23,
+   "words": 586,
+   "war": 2,
+   "mood": -0.047
+  },
+  {
+   "book": "2 Nephi",
+   "n": 24,
+   "words": 889,
+   "war": 3,
+   "mood": -0.191
+  },
+  {
+   "book": "2 Nephi",
+   "n": 25,
+   "words": 1699,
+   "war": 3,
+   "mood": 0.257
+  },
+  {
+   "book": "2 Nephi",
+   "n": 26,
+   "words": 1483,
+   "war": 2,
+   "mood": 0.055
+  },
+  {
+   "book": "2 Nephi",
+   "n": 27,
+   "words": 1460,
+   "war": 2,
+   "mood": 0.188
+  },
+  {
+   "book": "2 Nephi",
+   "n": 28,
+   "words": 1239,
+   "war": 0,
+   "mood": 0.092
+  },
+  {
+   "book": "2 Nephi",
+   "n": 29,
+   "words": 804,
+   "war": 1,
+   "mood": 0.083
+  },
+  {
+   "book": "2 Nephi",
+   "n": 30,
+   "words": 708,
+   "war": 0,
+   "mood": 0.219
+  },
+  {
+   "book": "2 Nephi",
+   "n": 31,
+   "words": 988,
+   "war": 0,
+   "mood": 0.277
+  },
+  {
+   "book": "2 Nephi",
+   "n": 32,
+   "words": 426,
+   "war": 0,
+   "mood": 0.033
+  },
+  {
+   "book": "2 Nephi",
+   "n": 33,
+   "words": 647,
+   "war": 0,
+   "mood": 0.576
+  },
+  {
+   "book": "Jacob",
+   "n": 1,
+   "words": 718,
+   "war": 1,
+   "mood": 0.162
+  },
+  {
+   "book": "Jacob",
+   "n": 2,
+   "words": 1365,
+   "war": 0,
+   "mood": 0.321
+  },
+  {
+   "book": "Jacob",
+   "n": 3,
+   "words": 619,
+   "war": 1,
+   "mood": -0.014
+  },
+  {
+   "book": "Jacob",
+   "n": 4,
+   "words": 929,
+   "war": 0,
+   "mood": 0.636
+  },
+  {
+   "book": "Jacob",
+   "n": 5,
+   "words": 3758,
+   "war": 0,
+   "mood": 0.113
+  },
+  {
+   "book": "Jacob",
+   "n": 6,
+   "words": 511,
+   "war": 0,
+   "mood": 0.082
+  },
+  {
+   "book": "Jacob",
+   "n": 7,
+   "words": 1242,
+   "war": 2,
+   "mood": -0.026
+  },
+  {
+   "book": "Enos",
+   "n": 1,
+   "words": 1161,
+   "war": 2,
+   "mood": 0.17
+  },
+  {
+   "book": "Jarom",
+   "n": 1,
+   "words": 734,
+   "war": 5,
+   "mood": 0.091
+  },
+  {
+   "book": "Omni",
+   "n": 1,
+   "words": 1398,
+   "war": 10,
+   "mood": -0.009
+  },
+  {
+   "book": "Words of Mormon",
+   "n": 1,
+   "words": 857,
+   "war": 6,
+   "mood": 0.209
+  },
+  {
+   "book": "Mosiah",
+   "n": 1,
+   "words": 966,
+   "war": 1,
+   "mood": 0.217
+  },
+  {
+   "book": "Mosiah",
+   "n": 2,
+   "words": 2111,
+   "war": 0,
+   "mood": 0.193
+  },
+  {
+   "book": "Mosiah",
+   "n": 3,
+   "words": 1117,
+   "war": 0,
+   "mood": 0.014
+  },
+  {
+   "book": "Mosiah",
+   "n": 4,
+   "words": 1605,
+   "war": 1,
+   "mood": 0.341
+  },
+  {
+   "book": "Mosiah",
+   "n": 5,
+   "words": 740,
+   "war": 0,
+   "mood": 0.599
+  },
+  {
+   "book": "Mosiah",
+   "n": 6,
+   "words": 308,
+   "war": 0,
+   "mood": -0.036
+  },
+  {
+   "book": "Mosiah",
+   "n": 7,
+   "words": 1554,
+   "war": 2,
+   "mood": 0.142
+  },
+  {
+   "book": "Mosiah",
+   "n": 8,
+   "words": 938,
+   "war": 1,
+   "mood": 0.149
+  },
+  {
+   "book": "Mosiah",
+   "n": 9,
+   "words": 865,
+   "war": 10,
+   "mood": -0.069
+  },
+  {
+   "book": "Mosiah",
+   "n": 10,
+   "words": 957,
+   "war": 11,
+   "mood": -0.126
+  },
+  {
+   "book": "Mosiah",
+   "n": 11,
+   "words": 1271,
+   "war": 1,
+   "mood": 0.098
+  },
+  {
+   "book": "Mosiah",
+   "n": 12,
+   "words": 1291,
+   "war": 1,
+   "mood": 0.034
+  },
+  {
+   "book": "Mosiah",
+   "n": 13,
+   "words": 1070,
+   "war": 0,
+   "mood": 0.107
+  },
+  {
+   "book": "Mosiah",
+   "n": 14,
+   "words": 391,
+   "war": 0,
+   "mood": -0.145
+  },
+  {
+   "book": "Mosiah",
+   "n": 15,
+   "words": 1057,
+   "war": 1,
+   "mood": 0.078
+  },
+  {
+   "book": "Mosiah",
+   "n": 16,
+   "words": 560,
+   "war": 0,
+   "mood": -0.277
+  },
+  {
+   "book": "Mosiah",
+   "n": 17,
+   "words": 650,
+   "war": 1,
+   "mood": -0.421
+  },
+  {
+   "book": "Mosiah",
+   "n": 18,
+   "words": 1380,
+   "war": 2,
+   "mood": 0.278
+  },
+  {
+   "book": "Mosiah",
+   "n": 19,
+   "words": 978,
+   "war": 7,
+   "mood": 0.108
+  },
+  {
+   "book": "Mosiah",
+   "n": 20,
+   "words": 962,
+   "war": 8,
+   "mood": -0.191
+  },
+  {
+   "book": "Mosiah",
+   "n": 21,
+   "words": 1328,
+   "war": 6,
+   "mood": -0.011
+  },
+  {
+   "book": "Mosiah",
+   "n": 22,
+   "words": 619,
+   "war": 2,
+   "mood": 0.09
+  },
+  {
+   "book": "Mosiah",
+   "n": 23,
+   "words": 1186,
+   "war": 4,
+   "mood": 0.17
+  },
+  {
+   "book": "Mosiah",
+   "n": 24,
+   "words": 953,
+   "war": 0,
+   "mood": 0.262
+  },
+  {
+   "book": "Mosiah",
+   "n": 25,
+   "words": 837,
+   "war": 1,
+   "mood": 0.165
+  },
+  {
+   "book": "Mosiah",
+   "n": 26,
+   "words": 1199,
+   "war": 0,
+   "mood": 0.075
+  },
+  {
+   "book": "Mosiah",
+   "n": 27,
+   "words": 1601,
+   "war": 0,
+   "mood": 0.262
+  },
+  {
+   "book": "Mosiah",
+   "n": 28,
+   "words": 812,
+   "war": 0,
+   "mood": 0.108
+  },
+  {
+   "book": "Mosiah",
+   "n": 29,
+   "words": 1879,
+   "war": 5,
+   "mood": 0.033
+  },
+  {
+   "book": "Alma",
+   "n": 1,
+   "words": 1496,
+   "war": 6,
+   "mood": 0.142
+  },
+  {
+   "book": "Alma",
+   "n": 2,
+   "words": 1434,
+   "war": 22,
+   "mood": 0.062
+  },
+  {
+   "book": "Alma",
+   "n": 3,
+   "words": 1016,
+   "war": 16,
+   "mood": -0.131
+  },
+  {
+   "book": "Alma",
+   "n": 4,
+   "words": 1033,
+   "war": 1,
+   "mood": 0.044
+  },
+  {
+   "book": "Alma",
+   "n": 5,
+   "words": 2787,
+   "war": 0,
+   "mood": 0.105
+  },
+  {
+   "book": "Alma",
+   "n": 6,
+   "words": 390,
+   "war": 2,
+   "mood": 0.169
+  },
+  {
+   "book": "Alma",
+   "n": 7,
+   "words": 1444,
+   "war": 0,
+   "mood": 0.475
+  },
+  {
+   "book": "Alma",
+   "n": 8,
+   "words": 1231,
+   "war": 0,
+   "mood": 0.1
+  },
+  {
+   "book": "Alma",
+   "n": 9,
+   "words": 1511,
+   "war": 1,
+   "mood": 0.047
+  },
+  {
+   "book": "Alma",
+   "n": 10,
+   "words": 1442,
+   "war": 3,
+   "mood": 0.08
+  },
+  {
+   "book": "Alma",
+   "n": 11,
+   "words": 1466,
+   "war": 0,
+   "mood": 0.076
+  },
+  {
+   "book": "Alma",
+   "n": 12,
+   "words": 1857,
+   "war": 1,
+   "mood": -0.127
+  },
+  {
+   "book": "Alma",
+   "n": 13,
+   "words": 1347,
+   "war": 0,
+   "mood": 0.344
+  },
+  {
+   "book": "Alma",
+   "n": 14,
+   "words": 1526,
+   "war": 3,
+   "mood": -0.305
+  },
+  {
+   "book": "Alma",
+   "n": 15,
+   "words": 711,
+   "war": 1,
+   "mood": 0.136
+  },
+  {
+   "book": "Alma",
+   "n": 16,
+   "words": 1010,
+   "war": 9,
+   "mood": 0.035
+  },
+  {
+   "book": "Alma",
+   "n": 17,
+   "words": 1848,
+   "war": 9,
+   "mood": 0.3
+  },
+  {
+   "book": "Alma",
+   "n": 18,
+   "words": 1621,
+   "war": 8,
+   "mood": 0.352
+  },
+  {
+   "book": "Alma",
+   "n": 19,
+   "words": 1701,
+   "war": 8,
+   "mood": 0.15
+  },
+  {
+   "book": "Alma",
+   "n": 20,
+   "words": 1279,
+   "war": 3,
+   "mood": -0.124
+  },
+  {
+   "book": "Alma",
+   "n": 21,
+   "words": 955,
+   "war": 0,
+   "mood": 0.153
+  },
+  {
+   "book": "Alma",
+   "n": 22,
+   "words": 1868,
+   "war": 1,
+   "mood": 0.186
+  },
+  {
+   "book": "Alma",
+   "n": 23,
+   "words": 764,
+   "war": 2,
+   "mood": 0.158
+  },
+  {
+   "book": "Alma",
+   "n": 24,
+   "words": 1507,
+   "war": 21,
+   "mood": 0.153
+  },
+  {
+   "book": "Alma",
+   "n": 25,
+   "words": 752,
+   "war": 9,
+   "mood": -0.267
+  },
+  {
+   "book": "Alma",
+   "n": 26,
+   "words": 1665,
+   "war": 3,
+   "mood": 0.356
+  },
+  {
+   "book": "Alma",
+   "n": 27,
+   "words": 1260,
+   "war": 6,
+   "mood": 0.027
+  },
+  {
+   "book": "Alma",
+   "n": 28,
+   "words": 575,
+   "war": 7,
+   "mood": -0.148
+  },
+  {
+   "book": "Alma",
+   "n": 29,
+   "words": 708,
+   "war": 0,
+   "mood": 0.51
+  },
+  {
+   "book": "Alma",
+   "n": 30,
+   "words": 2663,
+   "war": 1,
+   "mood": -0.005
+  },
+  {
+   "book": "Alma",
+   "n": 31,
+   "words": 1478,
+   "war": 1,
+   "mood": 0.318
+  },
+  {
+   "book": "Alma",
+   "n": 32,
+   "words": 1838,
+   "war": 0,
+   "mood": 0.447
+  },
+  {
+   "book": "Alma",
+   "n": 33,
+   "words": 855,
+   "war": 0,
+   "mood": -0.041
+  },
+  {
+   "book": "Alma",
+   "n": 34,
+   "words": 1576,
+   "war": 0,
+   "mood": 0.121
+  },
+  {
+   "book": "Alma",
+   "n": 35,
+   "words": 699,
+   "war": 7,
+   "mood": -0.247
+  },
+  {
+   "book": "Alma",
+   "n": 36,
+   "words": 1229,
+   "war": 0,
+   "mood": 0.103
+  },
+  {
+   "book": "Alma",
+   "n": 37,
+   "words": 2027,
+   "war": 0,
+   "mood": 0.234
+  },
+  {
+   "book": "Alma",
+   "n": 38,
+   "words": 650,
+   "war": 0,
+   "mood": 0.492
+  },
+  {
+   "book": "Alma",
+   "n": 39,
+   "words": 793,
+   "war": 0,
+   "mood": 0.118
+  },
+  {
+   "book": "Alma",
+   "n": 40,
+   "words": 1153,
+   "war": 0,
+   "mood": -0.203
+  },
+  {
+   "book": "Alma",
+   "n": 41,
+   "words": 701,
+   "war": 0,
+   "mood": 0.138
+  },
+  {
+   "book": "Alma",
+   "n": 42,
+   "words": 1229,
+   "war": 2,
+   "mood": 0.014
+  },
+  {
+   "book": "Alma",
+   "n": 43,
+   "words": 2220,
+   "war": 40,
+   "mood": 0.042
+  },
+  {
+   "book": "Alma",
+   "n": 44,
+   "words": 1242,
+   "war": 23,
+   "mood": -0.333
+  },
+  {
+   "book": "Alma",
+   "n": 45,
+   "words": 911,
+   "war": 2,
+   "mood": 0.285
+  },
+  {
+   "book": "Alma",
+   "n": 46,
+   "words": 1809,
+   "war": 7,
+   "mood": 0.288
+  },
+  {
+   "book": "Alma",
+   "n": 47,
+   "words": 1578,
+   "war": 24,
+   "mood": -0.004
+  },
+  {
+   "book": "Alma",
+   "n": 48,
+   "words": 1073,
+   "war": 8,
+   "mood": 0.253
+  },
+  {
+   "book": "Alma",
+   "n": 49,
+   "words": 1345,
+   "war": 19,
+   "mood": 0.074
+  },
+  {
+   "book": "Alma",
+   "n": 50,
+   "words": 1734,
+   "war": 14,
+   "mood": 0.147
+  },
+  {
+   "book": "Alma",
+   "n": 51,
+   "words": 1682,
+   "war": 24,
+   "mood": 0.116
+  },
+  {
+   "book": "Alma",
+   "n": 52,
+   "words": 1757,
+   "war": 38,
+   "mood": -0.193
+  },
+  {
+   "book": "Alma",
+   "n": 53,
+   "words": 1084,
+   "war": 13,
+   "mood": -0.064
+  },
+  {
+   "book": "Alma",
+   "n": 54,
+   "words": 988,
+   "war": 14,
+   "mood": -0.48
+  },
+  {
+   "book": "Alma",
+   "n": 55,
+   "words": 1218,
+   "war": 12,
+   "mood": -0.152
+  },
+  {
+   "book": "Alma",
+   "n": 56,
+   "words": 2177,
+   "war": 39,
+   "mood": 0.07
+  },
+  {
+   "book": "Alma",
+   "n": 57,
+   "words": 1517,
+   "war": 22,
+   "mood": -0.003
+  },
+  {
+   "book": "Alma",
+   "n": 58,
+   "words": 1748,
+   "war": 19,
+   "mood": 0.083
+  },
+  {
+   "book": "Alma",
+   "n": 59,
+   "words": 489,
+   "war": 4,
+   "mood": 0.125
+  },
+  {
+   "book": "Alma",
+   "n": 60,
+   "words": 1777,
+   "war": 23,
+   "mood": 0.142
+  },
+  {
+   "book": "Alma",
+   "n": 61,
+   "words": 854,
+   "war": 5,
+   "mood": 0.338
+  },
+  {
+   "book": "Alma",
+   "n": 62,
+   "words": 2220,
+   "war": 36,
+   "mood": 0.094
+  },
+  {
+   "book": "Alma",
+   "n": 63,
+   "words": 622,
+   "war": 3,
+   "mood": -0.155
+  },
+  {
+   "book": "Helaman",
+   "n": 1,
+   "words": 1418,
+   "war": 19,
+   "mood": -0.011
+  },
+  {
+   "book": "Helaman",
+   "n": 2,
+   "words": 599,
+   "war": 0,
+   "mood": -0.389
+  },
+  {
+   "book": "Helaman",
+   "n": 3,
+   "words": 1527,
+   "war": 4,
+   "mood": 0.247
+  },
+  {
+   "book": "Helaman",
+   "n": 4,
+   "words": 1075,
+   "war": 10,
+   "mood": -0.112
+  },
+  {
+   "book": "Helaman",
+   "n": 5,
+   "words": 2083,
+   "war": 2,
+   "mood": -0.057
+  },
+  {
+   "book": "Helaman",
+   "n": 6,
+   "words": 1804,
+   "war": 1,
+   "mood": -0.007
+  },
+  {
+   "book": "Helaman",
+   "n": 7,
+   "words": 1142,
+   "war": 0,
+   "mood": 0.17
+  },
+  {
+   "book": "Helaman",
+   "n": 8,
+   "words": 1210,
+   "war": 3,
+   "mood": -0.054
+  },
+  {
+   "book": "Helaman",
+   "n": 9,
+   "words": 1480,
+   "war": 2,
+   "mood": -0.26
+  },
+  {
+   "book": "Helaman",
+   "n": 10,
+   "words": 720,
+   "war": 1,
+   "mood": 0.042
+  },
+  {
+   "book": "Helaman",
+   "n": 11,
+   "words": 1561,
+   "war": 8,
+   "mood": -0.106
+  },
+  {
+   "book": "Helaman",
+   "n": 12,
+   "words": 872,
+   "war": 1,
+   "mood": 0.177
+  },
+  {
+   "book": "Helaman",
+   "n": 13,
+   "words": 1854,
+   "war": 7,
+   "mood": 0.152
+  },
+  {
+   "book": "Helaman",
+   "n": 14,
+   "words": 1241,
+   "war": 0,
+   "mood": -0.14
+  },
+  {
+   "book": "Helaman",
+   "n": 15,
+   "words": 825,
+   "war": 3,
+   "mood": 0.216
+  },
+  {
+   "book": "Helaman",
+   "n": 16,
+   "words": 1025,
+   "war": 0,
+   "mood": 0.183
+  },
+  {
+   "book": "3 Nephi",
+   "n": 1,
+   "words": 1341,
+   "war": 0,
+   "mood": 0.194
+  },
+  {
+   "book": "3 Nephi",
+   "n": 2,
+   "words": 769,
+   "war": 4,
+   "mood": -0.019
+  },
+  {
+   "book": "3 Nephi",
+   "n": 3,
+   "words": 1353,
+   "war": 11,
+   "mood": 0.009
+  },
+  {
+   "book": "3 Nephi",
+   "n": 4,
+   "words": 1518,
+   "war": 27,
+   "mood": 0.018
+  },
+  {
+   "book": "3 Nephi",
+   "n": 5,
+   "words": 931,
+   "war": 1,
+   "mood": 0.143
+  },
+  {
+   "book": "3 Nephi",
+   "n": 6,
+   "words": 1200,
+   "war": 0,
+   "mood": 0.115
+  },
+  {
+   "book": "3 Nephi",
+   "n": 7,
+   "words": 1132,
+   "war": 2,
+   "mood": 0.048
+  },
+  {
+   "book": "3 Nephi",
+   "n": 8,
+   "words": 871,
+   "war": 2,
+   "mood": 0.117
+  },
+  {
+   "book": "3 Nephi",
+   "n": 9,
+   "words": 965,
+   "war": 1,
+   "mood": -0.056
+  },
+  {
+   "book": "3 Nephi",
+   "n": 10,
+   "words": 807,
+   "war": 2,
+   "mood": -0.002
+  },
+  {
+   "book": "3 Nephi",
+   "n": 11,
+   "words": 1434,
+   "war": 1,
+   "mood": 0.04
+  },
+  {
+   "book": "3 Nephi",
+   "n": 12,
+   "words": 1295,
+   "war": 0,
+   "mood": 0.169
+  },
+  {
+   "book": "3 Nephi",
+   "n": 13,
+   "words": 834,
+   "war": 0,
+   "mood": 0.211
+  },
+  {
+   "book": "3 Nephi",
+   "n": 14,
+   "words": 625,
+   "war": 0,
+   "mood": 0.061
+  },
+  {
+   "book": "3 Nephi",
+   "n": 15,
+   "words": 731,
+   "war": 0,
+   "mood": 0.1
+  },
+  {
+   "book": "3 Nephi",
+   "n": 16,
+   "words": 913,
+   "war": 1,
+   "mood": -0.029
+  },
+  {
+   "book": "3 Nephi",
+   "n": 17,
+   "words": 879,
+   "war": 0,
+   "mood": 0.136
+  },
+  {
+   "book": "3 Nephi",
+   "n": 18,
+   "words": 1344,
+   "war": 0,
+   "mood": 0.197
+  },
+  {
+   "book": "3 Nephi",
+   "n": 19,
+   "words": 1232,
+   "war": 0,
+   "mood": 0.315
+  },
+  {
+   "book": "3 Nephi",
+   "n": 20,
+   "words": 1538,
+   "war": 1,
+   "mood": 0.247
+  },
+  {
+   "book": "3 Nephi",
+   "n": 21,
+   "words": 1155,
+   "war": 0,
+   "mood": -0.087
+  },
+  {
+   "book": "3 Nephi",
+   "n": 22,
+   "words": 507,
+   "war": 0,
+   "mood": 0.127
+  },
+  {
+   "book": "3 Nephi",
+   "n": 23,
+   "words": 415,
+   "war": 0,
+   "mood": 0.125
+  },
+  {
+   "book": "3 Nephi",
+   "n": 24,
+   "words": 618,
+   "war": 0,
+   "mood": 0.145
+  },
+  {
+   "book": "3 Nephi",
+   "n": 25,
+   "words": 183,
+   "war": 0,
+   "mood": -0.055
+  },
+  {
+   "book": "3 Nephi",
+   "n": 26,
+   "words": 793,
+   "war": 0,
+   "mood": 0.249
+  },
+  {
+   "book": "3 Nephi",
+   "n": 27,
+   "words": 1287,
+   "war": 0,
+   "mood": 0.06
+  },
+  {
+   "book": "3 Nephi",
+   "n": 28,
+   "words": 1454,
+   "war": 0,
+   "mood": 0.368
+  },
+  {
+   "book": "3 Nephi",
+   "n": 29,
+   "words": 394,
+   "war": 1,
+   "mood": 0.221
+  },
+  {
+   "book": "3 Nephi",
+   "n": 30,
+   "words": 130,
+   "war": 0,
+   "mood": -0.35
+  },
+  {
+   "book": "4 Nephi",
+   "n": 1,
+   "words": 1949,
+   "war": 0,
+   "mood": 0.139
+  },
+  {
+   "book": "Mormon",
+   "n": 1,
+   "words": 705,
+   "war": 4,
+   "mood": 0.027
+  },
+  {
+   "book": "Mormon",
+   "n": 2,
+   "words": 1262,
+   "war": 12,
+   "mood": -0.073
+  },
+  {
+   "book": "Mormon",
+   "n": 3,
+   "words": 939,
+   "war": 12,
+   "mood": -0.108
+  },
+  {
+   "book": "Mormon",
+   "n": 4,
+   "words": 822,
+   "war": 10,
+   "mood": -0.081
+  },
+  {
+   "book": "Mormon",
+   "n": 5,
+   "words": 1068,
+   "war": 2,
+   "mood": 0.015
+  },
+  {
+   "book": "Mormon",
+   "n": 6,
+   "words": 914,
+   "war": 8,
+   "mood": -0.066
+  },
+  {
+   "book": "Mormon",
+   "n": 7,
+   "words": 454,
+   "war": 2,
+   "mood": -0.085
+  },
+  {
+   "book": "Mormon",
+   "n": 8,
+   "words": 1719,
+   "war": 8,
+   "mood": -0.044
+  },
+  {
+   "book": "Mormon",
+   "n": 9,
+   "words": 1561,
+   "war": 0,
+   "mood": 0.13
+  },
+  {
+   "book": "Ether",
+   "n": 1,
+   "words": 901,
+   "war": 0,
+   "mood": 0.046
+  },
+  {
+   "book": "Ether",
+   "n": 2,
+   "words": 1370,
+   "war": 0,
+   "mood": 0.196
+  },
+  {
+   "book": "Ether",
+   "n": 3,
+   "words": 1253,
+   "war": 0,
+   "mood": 0.15
+  },
+  {
+   "book": "Ether",
+   "n": 4,
+   "words": 892,
+   "war": 0,
+   "mood": 0.254
+  },
+  {
+   "book": "Ether",
+   "n": 5,
+   "words": 226,
+   "war": 0,
+   "mood": 0.344
+  },
+  {
+   "book": "Ether",
+   "n": 6,
+   "words": 1048,
+   "war": 0,
+   "mood": 0.098
+  },
+  {
+   "book": "Ether",
+   "n": 7,
+   "words": 912,
+   "war": 9,
+   "mood": -0.103
+  },
+  {
+   "book": "Ether",
+   "n": 8,
+   "words": 1231,
+   "war": 8,
+   "mood": 0.0
+  },
+  {
+   "book": "Ether",
+   "n": 9,
+   "words": 1424,
+   "war": 3,
+   "mood": -0.024
+  },
+  {
+   "book": "Ether",
+   "n": 10,
+   "words": 1414,
+   "war": 9,
+   "mood": -0.096
+  },
+  {
+   "book": "Ether",
+   "n": 11,
+   "words": 762,
+   "war": 4,
+   "mood": -0.22
+  },
+  {
+   "book": "Ether",
+   "n": 12,
+   "words": 1536,
+   "war": 0,
+   "mood": 0.412
+  },
+  {
+   "book": "Ether",
+   "n": 13,
+   "words": 1220,
+   "war": 17,
+   "mood": -0.086
+  },
+  {
+   "book": "Ether",
+   "n": 14,
+   "words": 1132,
+   "war": 35,
+   "mood": -0.226
+  },
+  {
+   "book": "Ether",
+   "n": 15,
+   "words": 1315,
+   "war": 39,
+   "mood": -0.206
+  },
+  {
+   "book": "Moroni",
+   "n": 1,
+   "words": 147,
+   "war": 1,
+   "mood": -0.167
+  },
+  {
+   "book": "Moroni",
+   "n": 2,
+   "words": 119,
+   "war": 0,
+   "mood": -0.256
+  },
+  {
+   "book": "Moroni",
+   "n": 3,
+   "words": 120,
+   "war": 0,
+   "mood": -0.026
+  },
+  {
+   "book": "Moroni",
+   "n": 4,
+   "words": 153,
+   "war": 0,
+   "mood": 0.504
+  },
+  {
+   "book": "Moroni",
+   "n": 5,
+   "words": 91,
+   "war": 0,
+   "mood": 0.386
+  },
+  {
+   "book": "Moroni",
+   "n": 6,
+   "words": 335,
+   "war": 0,
+   "mood": 0.303
+  },
+  {
+   "book": "Moroni",
+   "n": 7,
+   "words": 1929,
+   "war": 0,
+   "mood": 0.468
+  },
+  {
+   "book": "Moroni",
+   "n": 8,
+   "words": 1064,
+   "war": 0,
+   "mood": -0.03
+  },
+  {
+   "book": "Moroni",
+   "n": 9,
+   "words": 1012,
+   "war": 7,
+   "mood": 0.001
+  },
+  {
+   "book": "Moroni",
+   "n": 10,
+   "words": 1149,
+   "war": 0,
+   "mood": 0.37
+  }
+ ],
+ "topWords": [
+  [
+   "the",
+   19076
+  ],
+  [
+   "and",
+   16294
+  ],
+  [
+   "of",
+   11664
+  ],
+  [
+   "that",
+   6870
+  ],
+  [
+   "to",
+   6427
+  ],
+  [
+   "they",
+   4478
+  ],
+  [
+   "in",
+   3688
+  ],
+  [
+   "unto",
+   3624
+  ],
+  [
+   "i",
+   3316
+  ],
+  [
+   "he",
+   3173
+  ],
+  [
+   "it",
+   3078
+  ],
+  [
+   "their",
+   2798
+  ]
+ ],
+ "divine": [
+  [
+   "God",
+   1577
+  ],
+  [
+   "Lord",
+   1565
+  ],
+  [
+   "Christ",
+   315
+  ],
+  [
+   "Father",
+   271
+  ],
+  [
+   "Jesus",
+   118
+  ],
+  [
+   "Holy Ghost",
+   94
+  ],
+  [
+   "Jesus Christ",
+   66
+  ],
+  [
+   "Son",
+   65
+  ],
+  [
+   "Son of God",
+   51
+  ],
+  [
+   "Redeemer",
+   41
+  ],
+  [
+   "Holy One of Israel",
+   40
+  ],
+  [
+   "Lamb of God",
+   35
+  ],
+  [
+   "Lamb",
+   35
+  ],
+  [
+   "Messiah",
+   32
+  ],
+  [
+   "Holy Spirit",
+   16
+  ],
+  [
+   "Savior",
+   12
+  ],
+  [
+   "Creator",
+   10
+  ]
+ ],
+ "isaiah": {
+  "chapters": [
+   {
+    "n": 1,
+    "verses": 31,
+    "quoted": 0
+   },
+   {
+    "n": 2,
+    "verses": 22,
+    "quoted": 14
+   },
+   {
+    "n": 3,
+    "verses": 26,
+    "quoted": 20
+   },
+   {
+    "n": 4,
+    "verses": 6,
+    "quoted": 5
+   },
+   {
+    "n": 5,
+    "verses": 30,
+    "quoted": 28
+   },
+   {
+    "n": 6,
+    "verses": 13,
+    "quoted": 13
+   },
+   {
+    "n": 7,
+    "verses": 25,
+    "quoted": 25
+   },
+   {
+    "n": 8,
+    "verses": 22,
+    "quoted": 22
+   },
+   {
+    "n": 9,
+    "verses": 21,
+    "quoted": 20
+   },
+   {
+    "n": 10,
+    "verses": 34,
+    "quoted": 34
+   },
+   {
+    "n": 11,
+    "verses": 16,
+    "quoted": 16
+   },
+   {
+    "n": 12,
+    "verses": 6,
+    "quoted": 6
+   },
+   {
+    "n": 13,
+    "verses": 22,
+    "quoted": 21
+   },
+   {
+    "n": 14,
+    "verses": 32,
+    "quoted": 30
+   },
+   {
+    "n": 15,
+    "verses": 9,
+    "quoted": 0
+   },
+   {
+    "n": 16,
+    "verses": 14,
+    "quoted": 0
+   },
+   {
+    "n": 17,
+    "verses": 14,
+    "quoted": 0
+   },
+   {
+    "n": 18,
+    "verses": 7,
+    "quoted": 0
+   },
+   {
+    "n": 19,
+    "verses": 25,
+    "quoted": 0
+   },
+   {
+    "n": 20,
+    "verses": 6,
+    "quoted": 0
+   },
+   {
+    "n": 21,
+    "verses": 17,
+    "quoted": 0
+   },
+   {
+    "n": 22,
+    "verses": 25,
+    "quoted": 0
+   },
+   {
+    "n": 23,
+    "verses": 18,
+    "quoted": 0
+   },
+   {
+    "n": 24,
+    "verses": 23,
+    "quoted": 0
+   },
+   {
+    "n": 25,
+    "verses": 12,
+    "quoted": 0
+   },
+   {
+    "n": 26,
+    "verses": 21,
+    "quoted": 0
+   },
+   {
+    "n": 27,
+    "verses": 13,
+    "quoted": 0
+   },
+   {
+    "n": 28,
+    "verses": 29,
+    "quoted": 0
+   },
+   {
+    "n": 29,
+    "verses": 24,
+    "quoted": 7
+   },
+   {
+    "n": 30,
+    "verses": 33,
+    "quoted": 0
+   },
+   {
+    "n": 31,
+    "verses": 9,
+    "quoted": 0
+   },
+   {
+    "n": 32,
+    "verses": 20,
+    "quoted": 0
+   },
+   {
+    "n": 33,
+    "verses": 24,
+    "quoted": 0
+   },
+   {
+    "n": 34,
+    "verses": 17,
+    "quoted": 0
+   },
+   {
+    "n": 35,
+    "verses": 10,
+    "quoted": 0
+   },
+   {
+    "n": 36,
+    "verses": 22,
+    "quoted": 0
+   },
+   {
+    "n": 37,
+    "verses": 38,
+    "quoted": 0
+   },
+   {
+    "n": 38,
+    "verses": 22,
+    "quoted": 0
+   },
+   {
+    "n": 39,
+    "verses": 8,
+    "quoted": 0
+   },
+   {
+    "n": 40,
+    "verses": 31,
+    "quoted": 0
+   },
+   {
+    "n": 41,
+    "verses": 29,
+    "quoted": 0
+   },
+   {
+    "n": 42,
+    "verses": 25,
+    "quoted": 0
+   },
+   {
+    "n": 43,
+    "verses": 28,
+    "quoted": 0
+   },
+   {
+    "n": 44,
+    "verses": 28,
+    "quoted": 0
+   },
+   {
+    "n": 45,
+    "verses": 25,
+    "quoted": 0
+   },
+   {
+    "n": 46,
+    "verses": 13,
+    "quoted": 0
+   },
+   {
+    "n": 47,
+    "verses": 15,
+    "quoted": 0
+   },
+   {
+    "n": 48,
+    "verses": 22,
+    "quoted": 13
+   },
+   {
+    "n": 49,
+    "verses": 26,
+    "quoted": 23
+   },
+   {
+    "n": 50,
+    "verses": 11,
+    "quoted": 7
+   },
+   {
+    "n": 51,
+    "verses": 23,
+    "quoted": 20
+   },
+   {
+    "n": 52,
+    "verses": 15,
+    "quoted": 12
+   },
+   {
+    "n": 53,
+    "verses": 12,
+    "quoted": 12
+   },
+   {
+    "n": 54,
+    "verses": 17,
+    "quoted": 17
+   },
+   {
+    "n": 55,
+    "verses": 13,
+    "quoted": 1
+   },
+   {
+    "n": 56,
+    "verses": 12,
+    "quoted": 0
+   },
+   {
+    "n": 57,
+    "verses": 21,
+    "quoted": 0
+   },
+   {
+    "n": 58,
+    "verses": 14,
+    "quoted": 0
+   },
+   {
+    "n": 59,
+    "verses": 21,
+    "quoted": 0
+   },
+   {
+    "n": 60,
+    "verses": 22,
+    "quoted": 0
+   },
+   {
+    "n": 61,
+    "verses": 11,
+    "quoted": 0
+   },
+   {
+    "n": 62,
+    "verses": 12,
+    "quoted": 0
+   },
+   {
+    "n": 63,
+    "verses": 19,
+    "quoted": 0
+   },
+   {
+    "n": 64,
+    "verses": 12,
+    "quoted": 0
+   },
+   {
+    "n": 65,
+    "verses": 25,
+    "quoted": 0
+   },
+   {
+    "n": 66,
+    "verses": 24,
+    "quoted": 0
+   }
+  ],
+  "bomVerses": {
+   "1 Nephi": 36,
+   "2 Nephi": 302,
+   "Mosiah": 19,
+   "3 Nephi": 33
+  },
+  "totalIsaiahVersesQuoted": 366
+ }
+}

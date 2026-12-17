@@ -1,763 +1,6787 @@
 {
-  "note": "Listening bingo: one 3x3 card per session per level. Each square is a question with three answers; listeners circle the answer when they hear it. Three right in a row is a bingo, checked at the break. 'right' is the correct answer; the print script shuffles the order.",
-  "levels": {
-    "1": "Younger readers (about 8 to 11)",
-    "2": "Ages 12 to 14",
-    "3": "Ages 15 and up"
-  },
-  "sessions": {
-    "1": {
-      "1": [
-        {
-          "q": "Where did Lehi's family live at the start?",
-          "right": "Jerusalem",
-          "wrong": [
-            "Egypt",
-            "Babylon"
-          ],
-          "ref": "1 Nephi 1:4"
-        },
-        {
-          "q": "What did the family take into the wilderness?",
-          "right": "Tents and food",
-          "wrong": [
-            "Gold and silver",
-            "Horses and chariots"
-          ],
-          "ref": "1 Nephi 2:4"
-        },
-        {
-          "q": "What did the brothers go back to get?",
-          "right": "The brass plates",
-          "wrong": [
-            "More food",
-            "A ship"
-          ],
-          "ref": "1 Nephi 3:2-4"
-        },
-        {
-          "q": "Who had the brass plates?",
-          "right": "Laban",
-          "wrong": [
-            "Ishmael",
-            "Zoram"
-          ],
-          "ref": "1 Nephi 3:3"
-        },
-        {
-          "q": "Who was Laban's servant who joined the family?",
-          "right": "Zoram",
-          "wrong": [
-            "Sam",
-            "Jacob"
-          ],
-          "ref": "1 Nephi 4:35"
-        },
-        {
-          "q": "Which family came with them from Jerusalem?",
-          "right": "Ishmael's",
-          "wrong": [
-            "Laban's",
-            "Zoram's"
-          ],
-          "ref": "1 Nephi 7:2-5"
-        },
-        {
-          "q": "In Lehi's dream, what was the fruit like?",
-          "right": "White and sweet",
-          "wrong": [
-            "Red and sour",
-            "Hard and bitter"
-          ],
-          "ref": "1 Nephi 8:11"
-        },
-        {
-          "q": "What did people hold onto to reach the tree?",
-          "right": "A rod of iron",
-          "wrong": [
-            "A rope",
-            "A wall"
-          ],
-          "ref": "1 Nephi 8:24"
-        },
-        {
-          "q": "What was across the river from the tree?",
-          "right": "A great and spacious building",
-          "wrong": [
-            "A ship",
-            "A tall mountain"
-          ],
-          "ref": "1 Nephi 8:26"
-        }
-      ],
-      "2": [
-        {
-          "q": "Why did people in Jerusalem get angry at Lehi?",
-          "right": "He told them to repent",
-          "wrong": [
-            "He took their gold",
-            "He left the city"
-          ],
-          "ref": "1 Nephi 1:19-20"
-        },
-        {
-          "q": "What did Lehi name the river?",
-          "right": "Laman",
-          "wrong": [
-            "Lemuel",
-            "Sidon"
-          ],
-          "ref": "1 Nephi 2:8"
-        },
-        {
-          "q": "How many times did the brothers try to get the plates?",
-          "right": "Three",
-          "wrong": [
-            "One",
-            "Two"
-          ],
-          "ref": "1 Nephi 3-4"
-        },
-        {
-          "q": "What did they offer Laban the second time?",
-          "right": "Their family's gold and silver",
-          "wrong": [
-            "Their tents",
-            "Their swords"
-          ],
-          "ref": "1 Nephi 3:22-24"
-        },
-        {
-          "q": "Who stopped Laman and Lemuel from beating Nephi and Sam?",
-          "right": "An angel",
-          "wrong": [
-            "Lehi",
-            "Laban's guards"
-          ],
-          "ref": "1 Nephi 3:29"
-        },
-        {
-          "q": "How did Sariah feel when her sons came back?",
-          "right": "She had feared they were dead, then rejoiced",
-          "wrong": [
-            "She was angry they took so long",
-            "She didn't know they had gone"
-          ],
-          "ref": "1 Nephi 5:1-7"
-        },
-        {
-          "q": "What did the family do after the plates came?",
-          "right": "Offered sacrifice and gave thanks",
-          "wrong": [
-            "Went back to Jerusalem",
-            "Hid the plates"
-          ],
-          "ref": "1 Nephi 5:9"
-        },
-        {
-          "q": "In the dream, who would not eat the fruit?",
-          "right": "Laman and Lemuel",
-          "wrong": [
-            "Sam",
-            "Sariah"
-          ],
-          "ref": "1 Nephi 8:17-18"
-        },
-        {
-          "q": "What did the people in the building do?",
-          "right": "Mocked and pointed fingers",
-          "wrong": [
-            "Sang songs",
-            "Slept"
-          ],
-          "ref": "1 Nephi 8:27"
-        }
-      ],
-      "3": [
-        {
-          "q": "What was Lehi given to read in his first vision?",
-          "right": "A book",
-          "wrong": [
-            "A letter",
-            "A stone tablet"
-          ],
-          "ref": "1 Nephi 1:11"
-        },
-        {
-          "q": "Whom does Nephi say the Lord's tender mercies are over?",
-          "right": "All he has chosen because of their faith",
-          "wrong": [
-            "Only the rich",
-            "Only the people of Jerusalem"
-          ],
-          "ref": "1 Nephi 1:20"
-        },
-        {
-          "q": "How did Nephi go into the city the last time?",
-          "right": "Led by the Spirit, not knowing what he would do",
-          "wrong": [
-            "With a plan from his father",
-            "With an army of servants"
-          ],
-          "ref": "1 Nephi 4:6"
-        },
-        {
-          "q": "The Spirit said it was better that one man perish than what?",
-          "right": "A nation dwindle in unbelief",
-          "wrong": [
-            "The family go hungry",
-            "Laban become king"
-          ],
-          "ref": "1 Nephi 4:13"
-        },
-        {
-          "q": "How did Nephi get Zoram to give him the plates?",
-          "right": "He wore Laban's clothes and spoke in his voice",
-          "wrong": [
-            "He paid him in gold",
-            "He showed him a vision"
-          ],
-          "ref": "1 Nephi 4:19-20"
-        },
-        {
-          "q": "Lehi's family line went back to which son of Jacob?",
-          "right": "Joseph",
-          "wrong": [
-            "Judah",
-            "Levi"
-          ],
-          "ref": "1 Nephi 5:14"
-        },
-        {
-          "q": "What did Lehi say the plates would never do?",
-          "right": "Perish or be dimmed by time",
-          "wrong": [
-            "Leave Jerusalem",
-            "Be read by his sons"
-          ],
-          "ref": "1 Nephi 5:19"
-        },
-        {
-          "q": "In the dream, what made people lose their way?",
-          "right": "A mist of darkness",
-          "wrong": [
-            "A great flood",
-            "A tall wall"
-          ],
-          "ref": "1 Nephi 8:23"
-        },
-        {
-          "q": "Why did Nephi make two sets of plates?",
-          "right": "For a wise purpose the Lord knew",
-          "wrong": [
-            "Because the first set ran out",
-            "To give one to his brothers"
-          ],
-          "ref": "1 Nephi 9:5"
-        }
-      ]
+ "note": "Listening bingo: one 3x3 card per session per level. Each square is a question with three answers; listeners circle the answer when they hear it. Three right in a row is a bingo, checked at the break. 'right' is the correct answer; the print script shuffles the order.",
+ "levels": {
+  "1": "Younger readers (about 8 to 11)",
+  "2": "Ages 12 to 14",
+  "3": "Ages 15 and up"
+ },
+ "sessions": {
+  "1": {
+   "1": [
+    {
+     "q": "Where did Lehi's family live at the start?",
+     "right": "Jerusalem",
+     "wrong": [
+      "Egypt",
+      "Babylon"
+     ],
+     "ref": "1 Nephi 1:4"
     },
-    "2": {
-      "1": [
-        {
-          "q": "Whom did Nephi see baptized in his vision?",
-          "right": "The Lamb of God, Jesus",
-          "wrong": [
-            "Lehi",
-            "Laman"
-          ],
-          "ref": "1 Nephi 11:27"
-        },
-        {
-          "q": "What did Lehi find outside his tent one morning?",
-          "right": "A round brass ball",
-          "wrong": [
-            "A sword",
-            "A map"
-          ],
-          "ref": "1 Nephi 16:10"
-        },
-        {
-          "q": "What broke while Nephi was hunting?",
-          "right": "His steel bow",
-          "wrong": [
-            "His sword",
-            "His tent"
-          ],
-          "ref": "1 Nephi 16:18"
-        },
-        {
-          "q": "What did Nephi make his new bow from?",
-          "right": "Wood",
-          "wrong": [
-            "Iron",
-            "Bone"
-          ],
-          "ref": "1 Nephi 16:23"
-        },
-        {
-          "q": "Who died and was buried at Nahom?",
-          "right": "Ishmael",
-          "wrong": [
-            "Lehi",
-            "Zoram"
-          ],
-          "ref": "1 Nephi 16:34"
-        },
-        {
-          "q": "What did Nephi build at Bountiful?",
-          "right": "A ship",
-          "wrong": [
-            "A tower",
-            "A temple"
-          ],
-          "ref": "1 Nephi 17:8"
-        },
-        {
-          "q": "What did the brothers say when Nephi said he'd build a ship?",
-          "right": "Our brother is a fool",
-          "wrong": [
-            "We'll help right away",
-            "Let's go home"
-          ],
-          "ref": "1 Nephi 17:17"
-        },
-        {
-          "q": "What came when the brothers tied Nephi up on the ship?",
-          "right": "A terrible storm",
-          "wrong": [
-            "A whale",
-            "Pirates"
-          ],
-          "ref": "1 Nephi 18:13"
-        },
-        {
-          "q": "Where did the ship finally land?",
-          "right": "The promised land",
-          "wrong": [
-            "Jerusalem",
-            "Egypt"
-          ],
-          "ref": "1 Nephi 18:23"
-        }
-      ],
-      "2": [
-        {
-          "q": "The angel says the tree stands for what?",
-          "right": "The love of God",
-          "wrong": [
-            "A strong king",
-            "Wealth"
-          ],
-          "ref": "1 Nephi 11:21-22"
-        },
-        {
-          "q": "What does the rod of iron stand for?",
-          "right": "The word of God",
-          "wrong": [
-            "An army",
-            "The law of Moses"
-          ],
-          "ref": "1 Nephi 11:25"
-        },
-        {
-          "q": "What does the great and spacious building stand for?",
-          "right": "The pride of the world",
-          "wrong": [
-            "A temple",
-            "Jerusalem"
-          ],
-          "ref": "1 Nephi 11:36"
-        },
-        {
-          "q": "How did the Liahona's pointers work?",
-          "right": "By faith and paying attention",
-          "wrong": [
-            "By the sun",
-            "By magnets"
-          ],
-          "ref": "1 Nephi 16:28"
-        },
-        {
-          "q": "Who complained when Nephi's bow broke, besides his brothers?",
-          "right": "Even Lehi",
-          "wrong": [
-            "Only Sam",
-            "No one"
-          ],
-          "ref": "1 Nephi 16:20"
-        },
-        {
-          "q": "Whom did Nephi ask where to hunt with his new bow?",
-          "right": "His father",
-          "wrong": [
-            "Laman",
-            "Zoram"
-          ],
-          "ref": "1 Nephi 16:23"
-        },
-        {
-          "q": "How did Nephi make fire for his tools?",
-          "right": "By striking two stones",
-          "wrong": [
-            "With a magnifying glass",
-            "He brought coals from home"
-          ],
-          "ref": "1 Nephi 17:11"
-        },
-        {
-          "q": "What happened when the brothers tried to touch Nephi?",
-          "right": "The Lord shook them",
-          "wrong": [
-            "They fell asleep",
-            "Nephi ran away"
-          ],
-          "ref": "1 Nephi 17:53-54"
-        },
-        {
-          "q": "Which two sons were born in the wilderness?",
-          "right": "Jacob and Joseph",
-          "wrong": [
-            "Sam and Nephi",
-            "Laman and Lemuel"
-          ],
-          "ref": "1 Nephi 18:7"
-        }
-      ],
-      "3": [
-        {
-          "q": "What did Nephi want before his vision?",
-          "right": "To see what his father saw",
-          "wrong": [
-            "To go back to Jerusalem",
-            "To be king"
-          ],
-          "ref": "1 Nephi 11:1-3"
-        },
-        {
-          "q": "What did Nephi say he didn't know?",
-          "right": "The meaning of all things",
-          "wrong": [
-            "Where to find food",
-            "How to build a ship"
-          ],
-          "ref": "1 Nephi 11:17"
-        },
-        {
-          "q": "What did Nephi see go out from the Jews in his vision?",
-          "right": "A book",
-          "wrong": [
-            "A great army",
-            "A ship"
-          ],
-          "ref": "1 Nephi 13:23"
-        },
-        {
-          "q": "What had been taken out of that book?",
-          "right": "Plain and precious things",
-          "wrong": [
-            "The names of kings",
-            "All the maps"
-          ],
-          "ref": "1 Nephi 13:28"
-        },
-        {
-          "q": "Why didn't Laman and Lemuel understand Lehi's words?",
-          "right": "They hadn't asked the Lord",
-          "wrong": [
-            "They couldn't read",
-            "They were too young"
-          ],
-          "ref": "1 Nephi 15:8-9"
-        },
-        {
-          "q": "How long were they in the wilderness before Bountiful?",
-          "right": "Eight years",
-          "wrong": [
-            "Eight months",
-            "Forty years"
-          ],
-          "ref": "1 Nephi 17:4"
-        },
-        {
-          "q": "What story did Nephi tell to show God could help them?",
-          "right": "Moses crossing the Red Sea",
-          "wrong": [
-            "Noah's ark",
-            "David and Goliath"
-          ],
-          "ref": "1 Nephi 17:23-27"
-        },
-        {
-          "q": "How long were they driven back by the storm?",
-          "right": "Four days",
-          "wrong": [
-            "Forty days",
-            "One night"
-          ],
-          "ref": "1 Nephi 18:15"
-        },
-        {
-          "q": "What did they find in the promised land?",
-          "right": "Animals and ore of gold, silver and copper",
-          "wrong": [
-            "An empty city",
-            "Other ships"
-          ],
-          "ref": "1 Nephi 18:25"
-        }
-      ]
+    {
+     "q": "What did the family take into the wilderness?",
+     "right": "Tents and food",
+     "wrong": [
+      "Gold and silver",
+      "Horses and chariots"
+     ],
+     "ref": "1 Nephi 2:4"
     },
-    "3": {
-      "1": [
-        {
-          "q": "Which prophet's words did Nephi read to his brothers?",
-          "right": "Isaiah",
-          "wrong": [
-            "Moses",
-            "Elijah"
-          ],
-          "ref": "1 Nephi 19:23"
-        },
-        {
-          "q": "What did Lehi do for his sons before he died?",
-          "right": "Blessed them",
-          "wrong": [
-            "Gave them gold",
-            "Sent them away"
-          ],
-          "ref": "2 Nephi 1-4"
-        },
-        {
-          "q": "What did Laman and Lemuel want to do after Lehi died?",
-          "right": "Kill Nephi",
-          "wrong": [
-            "Go back to Jerusalem",
-            "Build a ship"
-          ],
-          "ref": "2 Nephi 5:2-3"
-        },
-        {
-          "q": "Who warned Nephi to leave?",
-          "right": "The Lord",
-          "wrong": [
-            "Sam",
-            "Zoram"
-          ],
-          "ref": "2 Nephi 5:5"
-        },
-        {
-          "q": "What did Nephi's people call themselves?",
-          "right": "The people of Nephi",
-          "wrong": [
-            "Lamanites",
-            "Zoramites"
-          ],
-          "ref": "2 Nephi 5:9"
-        },
-        {
-          "q": "What weapon did Nephi make copies of?",
-          "right": "The sword of Laban",
-          "wrong": [
-            "His steel bow",
-            "A spear"
-          ],
-          "ref": "2 Nephi 5:14"
-        },
-        {
-          "q": "What did Nephi build in the new land?",
-          "right": "A temple",
-          "wrong": [
-            "A ship",
-            "A tower to heaven"
-          ],
-          "ref": "2 Nephi 5:16"
-        },
-        {
-          "q": "What did Nephi teach his people to do?",
-          "right": "Work hard with their hands",
-          "wrong": [
-            "Fight every day",
-            "Leave the land"
-          ],
-          "ref": "2 Nephi 5:17"
-        },
-        {
-          "q": "What did the people want Nephi to be?",
-          "right": "Their king",
-          "wrong": [
-            "Their captain",
-            "Their judge"
-          ],
-          "ref": "2 Nephi 5:18"
-        }
-      ],
-      "2": [
-        {
-          "q": "Why did Nephi read Isaiah to his brothers?",
-          "right": "To liken the scriptures to them",
-          "wrong": [
-            "To teach them to read",
-            "To make them sleep"
-          ],
-          "ref": "1 Nephi 19:23"
-        },
-        {
-          "q": "Lehi says there must be opposition in what?",
-          "right": "All things",
-          "wrong": [
-            "Only war",
-            "Only the family"
-          ],
-          "ref": "2 Nephi 2:11"
-        },
-        {
-          "q": "Lehi says men are that they might have what?",
-          "right": "Joy",
-          "wrong": [
-            "Riches",
-            "Power"
-          ],
-          "ref": "2 Nephi 2:25"
-        },
-        {
-          "q": "Who did ancient Joseph say the Lord would raise up?",
-          "right": "A seer",
-          "wrong": [
-            "A king",
-            "A captain"
-          ],
-          "ref": "2 Nephi 3:6"
-        },
-        {
-          "q": "What did Lehi promise Laman's and Lemuel's kids?",
-          "right": "God would be merciful to them",
-          "wrong": [
-            "They would rule",
-            "They would be rich"
-          ],
-          "ref": "2 Nephi 4:7"
-        },
-        {
-          "q": "What does Nephi call himself in his psalm?",
-          "right": "A wretched man",
-          "wrong": [
-            "A mighty man",
-            "A wise man"
-          ],
-          "ref": "2 Nephi 4:17"
-        },
-        {
-          "q": "Whom did Nephi make priests?",
-          "right": "Jacob and Joseph",
-          "wrong": [
-            "Sam and Zoram",
-            "Laman and Lemuel"
-          ],
-          "ref": "2 Nephi 5:26"
-        },
-        {
-          "q": "How long since they left Jerusalem by the end of 2 Nephi 5?",
-          "right": "Thirty years",
-          "wrong": [
-            "Ten years",
-            "Seventy years"
-          ],
-          "ref": "2 Nephi 5:28"
-        },
-        {
-          "q": "What other plates did the Lord tell Nephi to make?",
-          "right": "A second record of his people",
-          "wrong": [
-            "Copper plates for coins",
-            "Plates for the temple doors"
-          ],
-          "ref": "2 Nephi 5:30"
-        }
-      ],
-      "3": [
-        {
-          "q": "Where does the Lord say he has written Israel's name?",
-          "right": "On the palms of his hands",
-          "wrong": [
-            "On stone tablets",
-            "On the temple wall"
-          ],
-          "ref": "1 Nephi 21:16"
-        },
-        {
-          "q": "Lehi says people are free to choose liberty and eternal life, or what?",
-          "right": "Captivity and death",
-          "wrong": [
-            "Riches and fame",
-            "Work and rest"
-          ],
-          "ref": "2 Nephi 2:27"
-        },
-        {
-          "q": "Lehi says no one can come back into God's presence except through whom?",
-          "right": "The Holy Messiah",
-          "wrong": [
-            "The prophets",
-            "Their parents"
-          ],
-          "ref": "2 Nephi 2:8"
-        },
-        {
-          "q": "What did ancient Joseph say the seer's name would be?",
-          "right": "Joseph",
-          "wrong": [
-            "Nephi",
-            "Moses"
-          ],
-          "ref": "2 Nephi 3:15"
-        },
-        {
-          "q": "What does Lehi call Jacob?",
-          "right": "His firstborn in the wilderness",
-          "wrong": [
-            "His heir",
-            "His captain"
-          ],
-          "ref": "2 Nephi 2:2"
-        },
-        {
-          "q": "Nephi says, I have trusted in thee, and I will trust in thee how long?",
-          "right": "Forever",
-          "wrong": [
-            "Until I die",
-            "Until the war ends"
-          ],
-          "ref": "2 Nephi 4:34"
-        },
-        {
-          "q": "What does Nephi say his soul delights in?",
-          "right": "The things of the Lord",
-          "wrong": [
-            "His own strength",
-            "Gold and silver"
-          ],
-          "ref": "2 Nephi 4:16"
-        },
-        {
-          "q": "Nephi's temple was built after the manner of whose temple?",
-          "right": "Solomon's",
-          "wrong": [
-            "Moses'",
-            "Lehi's"
-          ],
-          "ref": "2 Nephi 5:16"
-        },
-        {
-          "q": "What did Nephi do when the people wanted a king?",
-          "right": "He was against it, but did what he could for them",
-          "wrong": [
-            "He crowned Jacob",
-            "He left the land"
-          ],
-          "ref": "2 Nephi 5:18"
-        }
-      ]
+    {
+     "q": "What did the brothers go back to get?",
+     "right": "The brass plates",
+     "wrong": [
+      "More food",
+      "A ship"
+     ],
+     "ref": "1 Nephi 3:2-4"
+    },
+    {
+     "q": "Who had the brass plates?",
+     "right": "Laban",
+     "wrong": [
+      "Ishmael",
+      "Zoram"
+     ],
+     "ref": "1 Nephi 3:3"
+    },
+    {
+     "q": "Who was Laban's servant who joined the family?",
+     "right": "Zoram",
+     "wrong": [
+      "Sam",
+      "Jacob"
+     ],
+     "ref": "1 Nephi 4:35"
+    },
+    {
+     "q": "Which family came with them from Jerusalem?",
+     "right": "Ishmael's",
+     "wrong": [
+      "Laban's",
+      "Zoram's"
+     ],
+     "ref": "1 Nephi 7:2-5"
+    },
+    {
+     "q": "In Lehi's dream, what was the fruit like?",
+     "right": "White and sweet",
+     "wrong": [
+      "Red and sour",
+      "Hard and bitter"
+     ],
+     "ref": "1 Nephi 8:11"
+    },
+    {
+     "q": "What did people hold onto to reach the tree?",
+     "right": "A rod of iron",
+     "wrong": [
+      "A rope",
+      "A wall"
+     ],
+     "ref": "1 Nephi 8:24"
+    },
+    {
+     "q": "What was across the river from the tree?",
+     "right": "A great and spacious building",
+     "wrong": [
+      "A ship",
+      "A tall mountain"
+     ],
+     "ref": "1 Nephi 8:26"
     }
+   ],
+   "2": [
+    {
+     "q": "Why did people in Jerusalem get angry at Lehi?",
+     "right": "He told them to repent",
+     "wrong": [
+      "He took their gold",
+      "He left the city"
+     ],
+     "ref": "1 Nephi 1:19-20"
+    },
+    {
+     "q": "What did Lehi name the river?",
+     "right": "Laman",
+     "wrong": [
+      "Lemuel",
+      "Sidon"
+     ],
+     "ref": "1 Nephi 2:8"
+    },
+    {
+     "q": "How many times did the brothers try to get the plates?",
+     "right": "Three",
+     "wrong": [
+      "One",
+      "Two"
+     ],
+     "ref": "1 Nephi 4:1"
+    },
+    {
+     "q": "What did they offer Laban the second time?",
+     "right": "Their family's gold and silver",
+     "wrong": [
+      "Their tents",
+      "Their swords"
+     ],
+     "ref": "1 Nephi 3:22-24"
+    },
+    {
+     "q": "Who stopped Laman and Lemuel from beating Nephi and Sam?",
+     "right": "An angel",
+     "wrong": [
+      "Lehi",
+      "Laban's guards"
+     ],
+     "ref": "1 Nephi 3:29"
+    },
+    {
+     "q": "How did Sariah feel when her sons came back?",
+     "right": "She had feared they were dead, then rejoiced",
+     "wrong": [
+      "She was angry they took so long",
+      "She didn't know they had gone"
+     ],
+     "ref": "1 Nephi 5:1-7"
+    },
+    {
+     "q": "What did the family do after the plates came?",
+     "right": "Offered sacrifice and gave thanks",
+     "wrong": [
+      "Went back to Jerusalem",
+      "Hid the plates"
+     ],
+     "ref": "1 Nephi 5:9"
+    },
+    {
+     "q": "In the dream, who would not eat the fruit?",
+     "right": "Laman and Lemuel",
+     "wrong": [
+      "Sam",
+      "Sariah"
+     ],
+     "ref": "1 Nephi 8:17-18"
+    },
+    {
+     "q": "What did the people in the building do?",
+     "right": "Mocked and pointed fingers",
+     "wrong": [
+      "Sang songs",
+      "Slept"
+     ],
+     "ref": "1 Nephi 8:27"
+    }
+   ],
+   "3": [
+    {
+     "q": "What was Lehi given to read in his first vision?",
+     "right": "A book",
+     "wrong": [
+      "A letter",
+      "A stone tablet"
+     ],
+     "ref": "1 Nephi 1:11"
+    },
+    {
+     "q": "Whom does Nephi say the Lord's tender mercies are over?",
+     "right": "All he has chosen because of their faith",
+     "wrong": [
+      "Only the rich",
+      "Only the people of Jerusalem"
+     ],
+     "ref": "1 Nephi 1:20"
+    },
+    {
+     "q": "How did Nephi go into the city the last time?",
+     "right": "Led by the Spirit, not knowing what he would do",
+     "wrong": [
+      "With a plan from his father",
+      "With an army of servants"
+     ],
+     "ref": "1 Nephi 4:6"
+    },
+    {
+     "q": "The Spirit said it was better that one man perish than what?",
+     "right": "A nation dwindle in unbelief",
+     "wrong": [
+      "The family go hungry",
+      "Laban become king"
+     ],
+     "ref": "1 Nephi 4:13"
+    },
+    {
+     "q": "How did Nephi get Zoram to give him the plates?",
+     "right": "He wore Laban's clothes and spoke in his voice",
+     "wrong": [
+      "He paid him in gold",
+      "He showed him a vision"
+     ],
+     "ref": "1 Nephi 4:19-20"
+    },
+    {
+     "q": "Lehi's family line went back to which son of Jacob?",
+     "right": "Joseph",
+     "wrong": [
+      "Judah",
+      "Levi"
+     ],
+     "ref": "1 Nephi 5:14"
+    },
+    {
+     "q": "What did Lehi say the plates would never do?",
+     "right": "Perish or be dimmed by time",
+     "wrong": [
+      "Leave Jerusalem",
+      "Be read by his sons"
+     ],
+     "ref": "1 Nephi 5:19"
+    },
+    {
+     "q": "In the dream, what made people lose their way?",
+     "right": "A mist of darkness",
+     "wrong": [
+      "A great flood",
+      "A tall wall"
+     ],
+     "ref": "1 Nephi 8:23"
+    },
+    {
+     "q": "Why did Nephi make two sets of plates?",
+     "right": "For a wise purpose the Lord knew",
+     "wrong": [
+      "Because the first set ran out",
+      "To give one to his brothers"
+     ],
+     "ref": "1 Nephi 9:5"
+    }
+   ]
+  },
+  "2": {
+   "1": [
+    {
+     "q": "Whom did Nephi see baptized in his vision?",
+     "right": "The Lamb of God, Jesus",
+     "wrong": [
+      "Lehi",
+      "Laman"
+     ],
+     "ref": "1 Nephi 11:27"
+    },
+    {
+     "q": "What did Lehi find outside his tent one morning?",
+     "right": "A round brass ball",
+     "wrong": [
+      "A sword",
+      "A map"
+     ],
+     "ref": "1 Nephi 16:10"
+    },
+    {
+     "q": "What broke while Nephi was hunting?",
+     "right": "His steel bow",
+     "wrong": [
+      "His sword",
+      "His tent"
+     ],
+     "ref": "1 Nephi 16:18"
+    },
+    {
+     "q": "What did Nephi make his new bow from?",
+     "right": "Wood",
+     "wrong": [
+      "Iron",
+      "Bone"
+     ],
+     "ref": "1 Nephi 16:23"
+    },
+    {
+     "q": "Who died and was buried at Nahom?",
+     "right": "Ishmael",
+     "wrong": [
+      "Lehi",
+      "Zoram"
+     ],
+     "ref": "1 Nephi 16:34"
+    },
+    {
+     "q": "What did Nephi build at Bountiful?",
+     "right": "A ship",
+     "wrong": [
+      "A tower",
+      "A temple"
+     ],
+     "ref": "1 Nephi 17:8"
+    },
+    {
+     "q": "What did the brothers say when Nephi said he'd build a ship?",
+     "right": "Our brother is a fool",
+     "wrong": [
+      "We'll help right away",
+      "Let's go home"
+     ],
+     "ref": "1 Nephi 17:17"
+    },
+    {
+     "q": "What came when the brothers tied Nephi up on the ship?",
+     "right": "A terrible storm",
+     "wrong": [
+      "A whale",
+      "Pirates"
+     ],
+     "ref": "1 Nephi 18:13"
+    },
+    {
+     "q": "Where did the ship finally land?",
+     "right": "The promised land",
+     "wrong": [
+      "Jerusalem",
+      "Egypt"
+     ],
+     "ref": "1 Nephi 18:23"
+    }
+   ],
+   "2": [
+    {
+     "q": "The angel says the tree stands for what?",
+     "right": "The love of God",
+     "wrong": [
+      "A strong king",
+      "Wealth"
+     ],
+     "ref": "1 Nephi 11:21-22"
+    },
+    {
+     "q": "What does the rod of iron stand for?",
+     "right": "The word of God",
+     "wrong": [
+      "An army",
+      "The law of Moses"
+     ],
+     "ref": "1 Nephi 11:25"
+    },
+    {
+     "q": "What does the great and spacious building stand for?",
+     "right": "The pride of the world",
+     "wrong": [
+      "A temple",
+      "Jerusalem"
+     ],
+     "ref": "1 Nephi 11:36"
+    },
+    {
+     "q": "How did the Liahona's pointers work?",
+     "right": "By faith and paying attention",
+     "wrong": [
+      "By the sun",
+      "By magnets"
+     ],
+     "ref": "1 Nephi 16:28"
+    },
+    {
+     "q": "Who complained when Nephi's bow broke, besides his brothers?",
+     "right": "Even Lehi",
+     "wrong": [
+      "Only Sam",
+      "No one"
+     ],
+     "ref": "1 Nephi 16:20"
+    },
+    {
+     "q": "Whom did Nephi ask where to hunt with his new bow?",
+     "right": "His father",
+     "wrong": [
+      "Laman",
+      "Zoram"
+     ],
+     "ref": "1 Nephi 16:23"
+    },
+    {
+     "q": "How did Nephi make fire for his tools?",
+     "right": "By striking two stones",
+     "wrong": [
+      "With a magnifying glass",
+      "He brought coals from home"
+     ],
+     "ref": "1 Nephi 17:11"
+    },
+    {
+     "q": "What happened when the brothers tried to touch Nephi?",
+     "right": "The Lord shook them",
+     "wrong": [
+      "They fell asleep",
+      "Nephi ran away"
+     ],
+     "ref": "1 Nephi 17:53-54"
+    },
+    {
+     "q": "Which two sons were born in the wilderness?",
+     "right": "Jacob and Joseph",
+     "wrong": [
+      "Sam and Nephi",
+      "Laman and Lemuel"
+     ],
+     "ref": "1 Nephi 18:7"
+    }
+   ],
+   "3": [
+    {
+     "q": "What did Nephi want before his vision?",
+     "right": "To see what his father saw",
+     "wrong": [
+      "To go back to Jerusalem",
+      "To be king"
+     ],
+     "ref": "1 Nephi 11:1-3"
+    },
+    {
+     "q": "What did Nephi say he didn't know?",
+     "right": "The meaning of all things",
+     "wrong": [
+      "Where to find food",
+      "How to build a ship"
+     ],
+     "ref": "1 Nephi 11:17"
+    },
+    {
+     "q": "What did Nephi see go out from the Jews in his vision?",
+     "right": "A book",
+     "wrong": [
+      "A great army",
+      "A ship"
+     ],
+     "ref": "1 Nephi 13:23"
+    },
+    {
+     "q": "What had been taken out of that book?",
+     "right": "Plain and precious things",
+     "wrong": [
+      "The names of kings",
+      "All the maps"
+     ],
+     "ref": "1 Nephi 13:28"
+    },
+    {
+     "q": "Why didn't Laman and Lemuel understand Lehi's words?",
+     "right": "They hadn't asked the Lord",
+     "wrong": [
+      "They couldn't read",
+      "They were too young"
+     ],
+     "ref": "1 Nephi 15:8-9"
+    },
+    {
+     "q": "How long were they in the wilderness before Bountiful?",
+     "right": "Eight years",
+     "wrong": [
+      "Eight months",
+      "Forty years"
+     ],
+     "ref": "1 Nephi 17:4"
+    },
+    {
+     "q": "What story did Nephi tell to show God could help them?",
+     "right": "Moses crossing the Red Sea",
+     "wrong": [
+      "Noah's ark",
+      "David and Goliath"
+     ],
+     "ref": "1 Nephi 17:23-27"
+    },
+    {
+     "q": "How long were they driven back by the storm?",
+     "right": "Four days",
+     "wrong": [
+      "Forty days",
+      "One night"
+     ],
+     "ref": "1 Nephi 18:15"
+    },
+    {
+     "q": "What did they find in the promised land?",
+     "right": "Animals and ore of gold, silver and copper",
+     "wrong": [
+      "An empty city",
+      "Other ships"
+     ],
+     "ref": "1 Nephi 18:25"
+    }
+   ]
+  },
+  "3": {
+   "1": [
+    {
+     "q": "Which prophet's words did Nephi read to his brothers?",
+     "right": "Isaiah",
+     "wrong": [
+      "Moses",
+      "Elijah"
+     ],
+     "ref": "1 Nephi 19:23"
+    },
+    {
+     "q": "What did Lehi do for his sons before he died?",
+     "right": "Blessed them",
+     "wrong": [
+      "Gave them gold",
+      "Sent them away"
+     ],
+     "ref": "2 Nephi 4:3"
+    },
+    {
+     "q": "What did Laman and Lemuel want to do after Lehi died?",
+     "right": "Kill Nephi",
+     "wrong": [
+      "Go back to Jerusalem",
+      "Build a ship"
+     ],
+     "ref": "2 Nephi 5:2-3"
+    },
+    {
+     "q": "Who warned Nephi to leave?",
+     "right": "The Lord",
+     "wrong": [
+      "Sam",
+      "Zoram"
+     ],
+     "ref": "2 Nephi 5:5"
+    },
+    {
+     "q": "What did Nephi's people call themselves?",
+     "right": "The people of Nephi",
+     "wrong": [
+      "Lamanites",
+      "Zoramites"
+     ],
+     "ref": "2 Nephi 5:9"
+    },
+    {
+     "q": "What weapon did Nephi make copies of?",
+     "right": "The sword of Laban",
+     "wrong": [
+      "His steel bow",
+      "A spear"
+     ],
+     "ref": "2 Nephi 5:14"
+    },
+    {
+     "q": "What did Nephi build in the new land?",
+     "right": "A temple",
+     "wrong": [
+      "A ship",
+      "A tower to heaven"
+     ],
+     "ref": "2 Nephi 5:16"
+    },
+    {
+     "q": "What did Nephi teach his people to do?",
+     "right": "Work hard with their hands",
+     "wrong": [
+      "Fight every day",
+      "Leave the land"
+     ],
+     "ref": "2 Nephi 5:17"
+    },
+    {
+     "q": "What did the people want Nephi to be?",
+     "right": "Their king",
+     "wrong": [
+      "Their captain",
+      "Their judge"
+     ],
+     "ref": "2 Nephi 5:18"
+    }
+   ],
+   "2": [
+    {
+     "q": "Why did Nephi read Isaiah to his brothers?",
+     "right": "To liken the scriptures to them",
+     "wrong": [
+      "To teach them to read",
+      "To make them sleep"
+     ],
+     "ref": "1 Nephi 19:23"
+    },
+    {
+     "q": "Lehi says there must be opposition in what?",
+     "right": "All things",
+     "wrong": [
+      "Only war",
+      "Only the family"
+     ],
+     "ref": "2 Nephi 2:11"
+    },
+    {
+     "q": "Lehi says men are that they might have what?",
+     "right": "Joy",
+     "wrong": [
+      "Riches",
+      "Power"
+     ],
+     "ref": "2 Nephi 2:25"
+    },
+    {
+     "q": "Who did ancient Joseph say the Lord would raise up?",
+     "right": "A seer",
+     "wrong": [
+      "A king",
+      "A captain"
+     ],
+     "ref": "2 Nephi 3:6"
+    },
+    {
+     "q": "What did Lehi promise Laman's and Lemuel's kids?",
+     "right": "God would be merciful to them",
+     "wrong": [
+      "They would rule",
+      "They would be rich"
+     ],
+     "ref": "2 Nephi 4:7"
+    },
+    {
+     "q": "What does Nephi call himself in his psalm?",
+     "right": "A wretched man",
+     "wrong": [
+      "A mighty man",
+      "A wise man"
+     ],
+     "ref": "2 Nephi 4:17"
+    },
+    {
+     "q": "Whom did Nephi make priests?",
+     "right": "Jacob and Joseph",
+     "wrong": [
+      "Sam and Zoram",
+      "Laman and Lemuel"
+     ],
+     "ref": "2 Nephi 5:26"
+    },
+    {
+     "q": "How long since they left Jerusalem by the end of 2 Nephi 5?",
+     "right": "Thirty years",
+     "wrong": [
+      "Ten years",
+      "Seventy years"
+     ],
+     "ref": "2 Nephi 5:28"
+    },
+    {
+     "q": "What other plates did the Lord tell Nephi to make?",
+     "right": "A second record of his people",
+     "wrong": [
+      "Copper plates for coins",
+      "Plates for the temple doors"
+     ],
+     "ref": "2 Nephi 5:30"
+    }
+   ],
+   "3": [
+    {
+     "q": "Where does the Lord say he has written Israel's name?",
+     "right": "On the palms of his hands",
+     "wrong": [
+      "On stone tablets",
+      "On the temple wall"
+     ],
+     "ref": "1 Nephi 21:16"
+    },
+    {
+     "q": "Lehi says people are free to choose liberty and eternal life, or what?",
+     "right": "Captivity and death",
+     "wrong": [
+      "Riches and fame",
+      "Work and rest"
+     ],
+     "ref": "2 Nephi 2:27"
+    },
+    {
+     "q": "Lehi says no one can come back into God's presence except through whom?",
+     "right": "The Holy Messiah",
+     "wrong": [
+      "The prophets",
+      "Their parents"
+     ],
+     "ref": "2 Nephi 2:8"
+    },
+    {
+     "q": "What did ancient Joseph say the seer's name would be?",
+     "right": "Joseph",
+     "wrong": [
+      "Nephi",
+      "Moses"
+     ],
+     "ref": "2 Nephi 3:15"
+    },
+    {
+     "q": "What does Lehi call Jacob?",
+     "right": "His firstborn in the wilderness",
+     "wrong": [
+      "His heir",
+      "His captain"
+     ],
+     "ref": "2 Nephi 2:2"
+    },
+    {
+     "q": "Nephi says, I have trusted in thee, and I will trust in thee how long?",
+     "right": "Forever",
+     "wrong": [
+      "Until I die",
+      "Until the war ends"
+     ],
+     "ref": "2 Nephi 4:34"
+    },
+    {
+     "q": "What does Nephi say his soul delights in?",
+     "right": "The things of the Lord",
+     "wrong": [
+      "His own strength",
+      "Gold and silver"
+     ],
+     "ref": "2 Nephi 4:16"
+    },
+    {
+     "q": "Nephi's temple was built after the manner of whose temple?",
+     "right": "Solomon's",
+     "wrong": [
+      "Moses'",
+      "Lehi's"
+     ],
+     "ref": "2 Nephi 5:16"
+    },
+    {
+     "q": "What did Nephi do when the people wanted a king?",
+     "right": "He was against it, but did what he could for them",
+     "wrong": [
+      "He crowned Jacob",
+      "He left the land"
+     ],
+     "ref": "2 Nephi 5:18"
+    }
+   ]
+  },
+  "4": {
+   "1": [
+    {
+     "q": "Who gives the long sermon at the start of this session?",
+     "right": "Jacob",
+     "wrong": [
+      "Laman",
+      "Lehi"
+     ],
+     "ref": "2 Nephi 6:1"
+    },
+    {
+     "q": "Whose words does Jacob read to the people?",
+     "right": "Isaiah's",
+     "wrong": [
+      "Moses'",
+      "Laban's"
+     ],
+     "ref": "2 Nephi 6:4"
+    },
+    {
+     "q": "Jacob says God made a way to escape death. Who is the way?",
+     "right": "The Holy One of Israel",
+     "wrong": [
+      "A great king",
+      "An army"
+     ],
+     "ref": "2 Nephi 9:10-12"
+    },
+    {
+     "q": "In Isaiah, what will people make their swords into?",
+     "right": "Plowshares",
+     "wrong": [
+      "Crowns",
+      "Bells"
+     ],
+     "ref": "2 Nephi 12:4"
+    },
+    {
+     "q": "In Isaiah, the wolf will live with what animal?",
+     "right": "The lamb",
+     "wrong": [
+      "The lion",
+      "The bear"
+     ],
+     "ref": "2 Nephi 21:6"
+    },
+    {
+     "q": "Who will lead the wild animals in Isaiah's picture?",
+     "right": "A little child",
+     "wrong": [
+      "A king",
+      "A shepherd"
+     ],
+     "ref": "2 Nephi 21:6"
+    },
+    {
+     "q": "Isaiah saw the Lord sitting on what?",
+     "right": "A throne",
+     "wrong": [
+      "A mountain",
+      "A cloud"
+     ],
+     "ref": "2 Nephi 16:1"
+    },
+    {
+     "q": "What touched Isaiah's lips?",
+     "right": "A live coal",
+     "wrong": [
+      "Water",
+      "A feather"
+     ],
+     "ref": "2 Nephi 16:6-7"
+    },
+    {
+     "q": "Isaiah says a child will be born and called what?",
+     "right": "Wonderful",
+     "wrong": [
+      "Mighty Ruler",
+      "Little King"
+     ],
+     "ref": "2 Nephi 19:6"
+    }
+   ],
+   "2": [
+    {
+     "q": "Jacob says without the Atonement our bodies would do what?",
+     "right": "Stay in the grave forever",
+     "wrong": [
+      "Turn to stone",
+      "Float away"
+     ],
+     "ref": "2 Nephi 9:7"
+    },
+    {
+     "q": "Who keeps the gate, says Jacob?",
+     "right": "The Holy One of Israel",
+     "wrong": [
+      "An angel",
+      "Moses"
+     ],
+     "ref": "2 Nephi 9:41"
+    },
+    {
+     "q": "Jacob says being learned is good if you do what?",
+     "right": "Listen to God's counsel",
+     "wrong": [
+      "Get rich",
+      "Grow old"
+     ],
+     "ref": "2 Nephi 9:29"
+    },
+    {
+     "q": "Jacob says \"wo\" to the rich who do what?",
+     "right": "Despise the poor",
+     "wrong": [
+      "Work hard",
+      "Pray often"
+     ],
+     "ref": "2 Nephi 9:30"
+    },
+    {
+     "q": "Where will the mountain of the Lord's house be?",
+     "right": "In the top of the mountains",
+     "wrong": [
+      "Under the sea",
+      "In a desert"
+     ],
+     "ref": "2 Nephi 12:2"
+    },
+    {
+     "q": "When the Lord asked whom to send, what did Isaiah say?",
+     "right": "Here am I; send me",
+     "wrong": [
+      "Not me",
+      "Send Moses"
+     ],
+     "ref": "2 Nephi 16:8"
+    },
+    {
+     "q": "Isaiah says a son will be born and called what?",
+     "right": "Immanuel",
+     "wrong": [
+      "Jacob",
+      "David"
+     ],
+     "ref": "2 Nephi 17:14"
+    },
+    {
+     "q": "Nephi says his soul delights in proving what?",
+     "right": "That Christ will come",
+     "wrong": [
+      "That he is strong",
+      "That Isaiah was rich"
+     ],
+     "ref": "2 Nephi 11:4-6"
+    },
+    {
+     "q": "Isaiah says a rod will come from the stem of whom?",
+     "right": "Jesse",
+     "wrong": [
+      "Laban",
+      "Pharaoh"
+     ],
+     "ref": "2 Nephi 21:1"
+    }
+   ],
+   "3": [
+    {
+     "q": "Jacob says the Atonement had to be what?",
+     "right": "Infinite",
+     "wrong": [
+      "Temporary",
+      "Small"
+     ],
+     "ref": "2 Nephi 9:7"
+    },
+    {
+     "q": "What does Jacob call death and hell?",
+     "right": "An awful monster",
+     "wrong": [
+      "A long night",
+      "A dry desert"
+     ],
+     "ref": "2 Nephi 9:10"
+    },
+    {
+     "q": "Jacob: to be carnally-minded is death; to be spiritually-minded is what?",
+     "right": "Life eternal",
+     "wrong": [
+      "Wisdom",
+      "Peace"
+     ],
+     "ref": "2 Nephi 9:39"
+    },
+    {
+     "q": "Jacob says the Holy One keeps the gate and employs what there?",
+     "right": "No servant",
+     "wrong": [
+      "Many angels",
+      "A guard"
+     ],
+     "ref": "2 Nephi 9:41"
+    },
+    {
+     "q": "Jacob says we are free to choose everlasting death or what?",
+     "right": "Eternal life",
+     "wrong": [
+      "Riches",
+      "Power"
+     ],
+     "ref": "2 Nephi 10:23"
+    },
+    {
+     "q": "Why does Nephi include Isaiah's words?",
+     "right": "So his people can lift up their hearts and rejoice",
+     "wrong": [
+      "To fill the plates",
+      "To teach war"
+     ],
+     "ref": "2 Nephi 11:8"
+    },
+    {
+     "q": "In Isaiah's song, what did the vineyard grow?",
+     "right": "Wild grapes",
+     "wrong": [
+      "Only thorns",
+      "Nothing at all"
+     ],
+     "ref": "2 Nephi 15:2"
+    },
+    {
+     "q": "Isaiah warns those who call evil what?",
+     "right": "Good",
+     "wrong": [
+      "Bad",
+      "Old"
+     ],
+     "ref": "2 Nephi 15:20"
+    },
+    {
+     "q": "Whom does Isaiah describe falling from heaven?",
+     "right": "Lucifer, son of the morning",
+     "wrong": [
+      "The king of Egypt",
+      "A bright star of Jacob"
+     ],
+     "ref": "2 Nephi 24:12"
+    }
+   ]
+  },
+  "5": {
+   "1": [
+    {
+     "q": "Nephi says, we talk of whom?",
+     "right": "Christ",
+     "wrong": [
+      "Kings",
+      "Armies"
+     ],
+     "ref": "2 Nephi 25:26"
+    },
+    {
+     "q": "Nephi says Christ will come how many years after they left Jerusalem?",
+     "right": "600",
+     "wrong": [
+      "100",
+      "1,000"
+     ],
+     "ref": "2 Nephi 25:19"
+    },
+    {
+     "q": "What does Nephi say his soul delights in?",
+     "right": "Plainness",
+     "wrong": [
+      "Riches",
+      "War"
+     ],
+     "ref": "2 Nephi 25:4"
+    },
+    {
+     "q": "Nephi saw that Jesus would be what, to show us the way?",
+     "right": "Baptized",
+     "wrong": [
+      "Crowned king",
+      "Made a soldier"
+     ],
+     "ref": "2 Nephi 31:5-6"
+    },
+    {
+     "q": "What came down on Jesus like a dove?",
+     "right": "The Holy Ghost",
+     "wrong": [
+      "A cloud",
+      "An angel"
+     ],
+     "ref": "2 Nephi 31:8"
+    },
+    {
+     "q": "After the gate of baptism, what kind of path are you on?",
+     "right": "Strait and narrow",
+     "wrong": [
+      "Wide and easy",
+      "Rocky and dark"
+     ],
+     "ref": "2 Nephi 31:18-19"
+    },
+    {
+     "q": "Nephi says we should feast on what?",
+     "right": "The words of Christ",
+     "wrong": [
+      "Bread",
+      "Honey"
+     ],
+     "ref": "2 Nephi 32:3"
+    },
+    {
+     "q": "How often does Nephi say we should pray?",
+     "right": "Always",
+     "wrong": [
+      "Once a year",
+      "Only on holy days"
+     ],
+     "ref": "2 Nephi 32:9"
+    },
+    {
+     "q": "What does Nephi say wets his pillow at night?",
+     "right": "His tears",
+     "wrong": [
+      "Rain",
+      "Spilled water"
+     ],
+     "ref": "2 Nephi 33:3"
+    }
+   ],
+   "2": [
+    {
+     "q": "Why do they talk of Christ? So their children know where to look for what?",
+     "right": "Forgiveness of their sins",
+     "wrong": [
+      "Gold",
+      "A new land"
+     ],
+     "ref": "2 Nephi 25:26"
+    },
+    {
+     "q": "Nephi says we are saved by grace after what?",
+     "right": "All we can do",
+     "wrong": [
+      "We get old",
+      "We are rich"
+     ],
+     "ref": "2 Nephi 25:23"
+    },
+    {
+     "q": "What will some people say when the new book comes?",
+     "right": "A Bible! We have got a Bible",
+     "wrong": [
+      "We have no time",
+      "It is too long"
+     ],
+     "ref": "2 Nephi 29:3"
+    },
+    {
+     "q": "The Lord teaches line upon line and what?",
+     "right": "Precept upon precept",
+     "wrong": [
+      "Year upon year",
+      "Stone upon stone"
+     ],
+     "ref": "2 Nephi 28:30"
+    },
+    {
+     "q": "After baptism you must press forward with what?",
+     "right": "Steadfastness in Christ",
+     "wrong": [
+      "A sword",
+      "Great speed"
+     ],
+     "ref": "2 Nephi 31:20"
+    },
+    {
+     "q": "Nephi says the evil spirit teaches a man not to do what?",
+     "right": "Pray",
+     "wrong": [
+      "Work",
+      "Sleep"
+     ],
+     "ref": "2 Nephi 32:8"
+    },
+    {
+     "q": "Nephi says the Holy Ghost will show you what?",
+     "right": "All things you should do",
+     "wrong": [
+      "The future of every nation",
+      "Where gold is hidden"
+     ],
+     "ref": "2 Nephi 32:5"
+    },
+    {
+     "q": "Whom does the Lord turn away who come to him?",
+     "right": "No one",
+     "wrong": [
+      "The poor",
+      "Strangers"
+     ],
+     "ref": "2 Nephi 26:33"
+    },
+    {
+     "q": "What does the learned man say about the sealed book?",
+     "right": "I cannot read a sealed book",
+     "wrong": [
+      "It is too old",
+      "Bring it to the king"
+     ],
+     "ref": "2 Nephi 27:15-18"
+    }
+   ],
+   "3": [
+    {
+     "q": "Isaiah is plain to those filled with what?",
+     "right": "The spirit of prophecy",
+     "wrong": [
+      "Great learning",
+      "Hebrew poetry"
+     ],
+     "ref": "2 Nephi 25:4"
+    },
+    {
+     "q": "Nephi calls preaching for money and praise what?",
+     "right": "Priestcraft",
+     "wrong": [
+      "Sorcery",
+      "Idolatry"
+     ],
+     "ref": "2 Nephi 26:29"
+    },
+    {
+     "q": "How does the devil lead people, says Nephi?",
+     "right": "By the neck with a flaxen cord",
+     "wrong": [
+      "With a chain of gold",
+      "With a whip"
+     ],
+     "ref": "2 Nephi 26:22"
+    },
+    {
+     "q": "Some will say God will justify what?",
+     "right": "Committing a little sin",
+     "wrong": [
+      "Any war",
+      "Every lie"
+     ],
+     "ref": "2 Nephi 28:8"
+    },
+    {
+     "q": "Nephi says wo to him who is at ease in what place?",
+     "right": "Zion",
+     "wrong": [
+      "Egypt",
+      "Babylon"
+     ],
+     "ref": "2 Nephi 28:24"
+    },
+    {
+     "q": "Nephi says the testimony of two nations is what?",
+     "right": "A witness that God is God",
+     "wrong": [
+      "A law for kings",
+      "A cause for war"
+     ],
+     "ref": "2 Nephi 29:8"
+    },
+    {
+     "q": "What comes after baptism by water, says Nephi?",
+     "right": "A baptism of fire and the Holy Ghost",
+     "wrong": [
+      "A second baptism by water",
+      "A feast"
+     ],
+     "ref": "2 Nephi 31:13-17"
+    },
+    {
+     "q": "Angels speak by what power?",
+     "right": "The Holy Ghost",
+     "wrong": [
+      "Their own",
+      "The law of Moses"
+     ],
+     "ref": "2 Nephi 32:3"
+    },
+    {
+     "q": "Nephi glories in plainness, in truth, and in whom?",
+     "right": "My Jesus",
+     "wrong": [
+      "My father",
+      "My people"
+     ],
+     "ref": "2 Nephi 33:6"
+    }
+   ]
+  },
+  "6": {
+   "1": [
+    {
+     "q": "What does Jacob warn the people about loving too much?",
+     "right": "Riches",
+     "wrong": [
+      "Dancing",
+      "Farming"
+     ],
+     "ref": "Jacob 2:12-13"
+    },
+    {
+     "q": "Jacob tells a long story about what kind of tree?",
+     "right": "Olive",
+     "wrong": [
+      "Apple",
+      "Fig"
+     ],
+     "ref": "Jacob 5:3"
+    },
+    {
+     "q": "Who argued that there would be no Christ?",
+     "right": "Sherem",
+     "wrong": [
+      "Laban",
+      "Enos"
+     ],
+     "ref": "Jacob 7:1-2"
+    },
+    {
+     "q": "Who prayed all day and into the night?",
+     "right": "Enos",
+     "wrong": [
+      "Jarom",
+      "Omni"
+     ],
+     "ref": "Enos 1:4"
+    },
+    {
+     "q": "What was Enos doing in the forest when he began to pray?",
+     "right": "Hunting animals",
+     "wrong": [
+      "Building a house",
+      "Chopping wood"
+     ],
+     "ref": "Enos 1:3"
+    },
+    {
+     "q": "What did the voice tell Enos?",
+     "right": "His sins were forgiven",
+     "wrong": [
+      "Go to Jerusalem",
+      "Build a ship"
+     ],
+     "ref": "Enos 1:5"
+    },
+    {
+     "q": "Where did Mosiah lead the Nephites?",
+     "right": "Zarahemla",
+     "wrong": [
+      "Jerusalem",
+      "Bountiful"
+     ],
+     "ref": "Omni 1:12-13"
+    },
+    {
+     "q": "Whom did Mosiah's people find there?",
+     "right": "The people of Zarahemla",
+     "wrong": [
+      "A Lamanite army",
+      "The Jaredites"
+     ],
+     "ref": "Omni 1:14"
+    },
+    {
+     "q": "Whom did the people of Zarahemla find, the last of an older people?",
+     "right": "Coriantumr",
+     "wrong": [
+      "Laban",
+      "Sherem"
+     ],
+     "ref": "Omni 1:21"
+    }
+   ],
+   "2": [
+    {
+     "q": "Jacob says to think of your brothers like whom?",
+     "right": "Yourselves",
+     "wrong": [
+      "Strangers",
+      "Servants"
+     ],
+     "ref": "Jacob 2:17"
+    },
+    {
+     "q": "Jacob says some Jews looked where?",
+     "right": "Beyond the mark",
+     "wrong": [
+      "At the ground",
+      "Toward Egypt"
+     ],
+     "ref": "Jacob 4:14"
+    },
+    {
+     "q": "Who works in the vineyard in Jacob's story?",
+     "right": "The Lord of the vineyard and his servant",
+     "wrong": [
+      "A king and his army",
+      "Two brothers"
+     ],
+     "ref": "Jacob 5:7"
+    },
+    {
+     "q": "What does the Lord of the vineyard do with bad branches?",
+     "right": "Plucks them off and burns them",
+     "wrong": [
+      "Paints them",
+      "Leaves them alone"
+     ],
+     "ref": "Jacob 5:7-9"
+    },
+    {
+     "q": "What did Sherem ask Jacob for?",
+     "right": "A sign",
+     "wrong": [
+      "Money",
+      "A ship"
+     ],
+     "ref": "Jacob 7:13"
+    },
+    {
+     "q": "What happened to Sherem?",
+     "right": "He fell to the earth",
+     "wrong": [
+      "He became king",
+      "He ran away"
+     ],
+     "ref": "Jacob 7:15"
+    },
+    {
+     "q": "Enos was forgiven because of his faith in whom?",
+     "right": "Christ",
+     "wrong": [
+      "His father",
+      "Himself"
+     ],
+     "ref": "Enos 1:8"
+    },
+    {
+     "q": "Jarom says they kept the law of Moses and looked forward to what?",
+     "right": "The coming of the Messiah",
+     "wrong": [
+      "A new king",
+      "Leaving the land"
+     ],
+     "ref": "Jarom 1:11"
+    },
+    {
+     "q": "The people of Zarahemla had no records, so their language was what?",
+     "right": "Changed and mixed up",
+     "wrong": [
+      "Lost forever",
+      "Perfect"
+     ],
+     "ref": "Omni 1:17"
+    }
+   ],
+   "3": [
+    {
+     "q": "Jacob says seek the kingdom of God before what?",
+     "right": "Riches",
+     "wrong": [
+      "Marriage",
+      "Learning"
+     ],
+     "ref": "Jacob 2:18"
+    },
+    {
+     "q": "What does Jacob praise about the Lamanites?",
+     "right": "Their husbands and wives love each other and their kids",
+     "wrong": [
+      "Their gold",
+      "Their temples"
+     ],
+     "ref": "Jacob 3:7"
+    },
+    {
+     "q": "Jacob says don't counsel the Lord, but do what?",
+     "right": "Take counsel from his hand",
+     "wrong": [
+      "Ask a king",
+      "Read the law"
+     ],
+     "ref": "Jacob 4:10"
+    },
+    {
+     "q": "Jacob says in the name of Jesus even what obeys them?",
+     "right": "The trees, mountains and waves",
+     "wrong": [
+      "Wild animals only",
+      "Kings"
+     ],
+     "ref": "Jacob 4:6"
+    },
+    {
+     "q": "What does the Lord of the vineyard keep asking?",
+     "right": "What could I have done more for my vineyard?",
+     "wrong": [
+      "Who planted this tree?",
+      "Where are my servants?"
+     ],
+     "ref": "Jacob 5:41"
+    },
+    {
+     "q": "Jacob says their lives passed away like what?",
+     "right": "A dream",
+     "wrong": [
+      "A storm",
+      "A river"
+     ],
+     "ref": "Jacob 7:26"
+    },
+    {
+     "q": "Enos asks the Lord to keep what safe for the Lamanites?",
+     "right": "A record of the Nephites",
+     "wrong": [
+      "Their land",
+      "The sword of Laban"
+     ],
+     "ref": "Enos 1:13"
+    },
+    {
+     "q": "To whom does Amaleki give the plates?",
+     "right": "King Benjamin",
+     "wrong": [
+      "Mosiah",
+      "Zarahemla"
+     ],
+     "ref": "Omni 1:25"
+    },
+    {
+     "q": "Amaleki asks us to offer what to Christ?",
+     "right": "Our whole souls",
+     "wrong": [
+      "Our gold",
+      "Our crops"
+     ],
+     "ref": "Omni 1:26"
+    }
+   ]
+  },
+  "7": {
+   "1": [
+    {
+     "q": "Who made a shorter version of the records?",
+     "right": "Mormon",
+     "wrong": [
+      "Nephi",
+      "Benjamin"
+     ],
+     "ref": "Words of Mormon 1:3"
+    },
+    {
+     "q": "King Benjamin spoke from what?",
+     "right": "A tower",
+     "wrong": [
+      "A rock",
+      "A ship"
+     ],
+     "ref": "Mosiah 2:7"
+    },
+    {
+     "q": "Which way did the families face their tent doors?",
+     "right": "Toward the temple",
+     "wrong": [
+      "Toward the sea",
+      "Toward the forest"
+     ],
+     "ref": "Mosiah 2:6"
+    },
+    {
+     "q": "When you serve others, whom are you serving?",
+     "right": "God",
+     "wrong": [
+      "The king",
+      "Yourself"
+     ],
+     "ref": "Mosiah 2:17"
+    },
+    {
+     "q": "Who will be king after Benjamin?",
+     "right": "His son Mosiah",
+     "wrong": [
+      "Alma",
+      "Zarahemla"
+     ],
+     "ref": "Mosiah 2:30"
+    },
+    {
+     "q": "Benjamin says he worked with his own what?",
+     "right": "Hands",
+     "wrong": [
+      "Sword",
+      "Servants"
+     ],
+     "ref": "Mosiah 2:14"
+    },
+    {
+     "q": "Benjamin says we must become like whom?",
+     "right": "A child",
+     "wrong": [
+      "A king",
+      "An angel"
+     ],
+     "ref": "Mosiah 3:19"
+    },
+    {
+     "q": "How did the people answer Benjamin?",
+     "right": "All with one voice",
+     "wrong": [
+      "They walked away",
+      "They argued"
+     ],
+     "ref": "Mosiah 5:2"
+    },
+    {
+     "q": "Whose name did the people take on?",
+     "right": "Christ's",
+     "wrong": [
+      "Benjamin's",
+      "Mosiah's"
+     ],
+     "ref": "Mosiah 5:7-8"
+    }
+   ],
+   "2": [
+    {
+     "q": "What did Mormon find among the records?",
+     "right": "The small plates of Nephi",
+     "wrong": [
+      "A map",
+      "A sword"
+     ],
+     "ref": "Words of Mormon 1:3"
+    },
+    {
+     "q": "What did Benjamin give Mosiah along with the plates?",
+     "right": "The sword of Laban and the Liahona",
+     "wrong": [
+      "A crown and a horse",
+      "A ship"
+     ],
+     "ref": "Mosiah 1:16"
+    },
+    {
+     "q": "Even if we serve God with all our souls, we are what?",
+     "right": "Unprofitable servants",
+     "wrong": [
+      "Perfect",
+      "Kings"
+     ],
+     "ref": "Mosiah 2:21"
+    },
+    {
+     "q": "Not everyone could hear Benjamin, so what did he do?",
+     "right": "Had his words written and sent out",
+     "wrong": [
+      "Spoke louder",
+      "Gave up"
+     ],
+     "ref": "Mosiah 2:8"
+    },
+    {
+     "q": "What did the angel say Jesus' mother would be named?",
+     "right": "Mary",
+     "wrong": [
+      "Sarah",
+      "Ruth"
+     ],
+     "ref": "Mosiah 3:8"
+    },
+    {
+     "q": "Benjamin says the natural man is an enemy to whom?",
+     "right": "God",
+     "wrong": [
+      "The king",
+      "The Lamanites"
+     ],
+     "ref": "Mosiah 3:19"
+    },
+    {
+     "q": "Benjamin says don't run faster than you have what?",
+     "right": "Strength",
+     "wrong": [
+      "Friends",
+      "Light"
+     ],
+     "ref": "Mosiah 4:27"
+    },
+    {
+     "q": "Benjamin asks: are we not all what?",
+     "right": "Beggars",
+     "wrong": [
+      "Kings",
+      "Servants of men"
+     ],
+     "ref": "Mosiah 4:19"
+    },
+    {
+     "q": "What did Benjamin write down after the covenant?",
+     "right": "The names of everyone who made it",
+     "wrong": [
+      "The laws of the land",
+      "A new song"
+     ],
+     "ref": "Mosiah 6:1"
+    }
+   ],
+   "3": [
+    {
+     "q": "Why did Mormon add the small plates to his record?",
+     "right": "For a wise purpose",
+     "wrong": [
+      "To make it longer",
+      "To please the king"
+     ],
+     "ref": "Words of Mormon 1:7"
+    },
+    {
+     "q": "What did King Benjamin fight with against the Lamanites?",
+     "right": "The sword of Laban",
+     "wrong": [
+      "A bow of steel",
+      "A sling"
+     ],
+     "ref": "Words of Mormon 1:13"
+    },
+    {
+     "q": "What does God ask in return for all he gives us?",
+     "right": "That we keep his commandments",
+     "wrong": [
+      "That we build temples",
+      "That we pay a tax"
+     ],
+     "ref": "Mosiah 2:22"
+    },
+    {
+     "q": "What does Benjamin call the body Christ will live in?",
+     "right": "A tabernacle of clay",
+     "wrong": [
+      "A house of gold",
+      "A tent of skins"
+     ],
+     "ref": "Mosiah 3:5"
+    },
+    {
+     "q": "Benjamin says Christ's anguish would be so great that blood would come from where?",
+     "right": "Every pore",
+     "wrong": [
+      "His hands only",
+      "His heart"
+     ],
+     "ref": "Mosiah 3:7"
+    },
+    {
+     "q": "How does the natural man become a saint?",
+     "right": "By yielding to the Holy Spirit and through Christ's Atonement",
+     "wrong": [
+      "By hard work alone",
+      "By the law of Moses"
+     ],
+     "ref": "Mosiah 3:19"
+    },
+    {
+     "q": "What should we not say about a beggar?",
+     "right": "He brought his misery on himself",
+     "wrong": [
+      "He is a child of God",
+      "He is hungry"
+     ],
+     "ref": "Mosiah 4:17"
+    },
+    {
+     "q": "Benjamin says all things should be done in wisdom and what?",
+     "right": "Order",
+     "wrong": [
+      "Haste",
+      "Secret"
+     ],
+     "ref": "Mosiah 4:27"
+    },
+    {
+     "q": "Benjamin's last plea: be steadfast and what?",
+     "right": "Immovable",
+     "wrong": [
+      "Wealthy",
+      "Silent"
+     ],
+     "ref": "Mosiah 5:15"
+    }
+   ]
+  },
+  "8": {
+   "1": [
+    {
+     "q": "Who led the search for the lost people?",
+     "right": "Ammon",
+     "wrong": [
+      "Alma",
+      "Gideon"
+     ],
+     "ref": "Mosiah 7:2-3"
+    },
+    {
+     "q": "Who was king of the people they found?",
+     "right": "Limhi",
+     "wrong": [
+      "Noah",
+      "Zeniff"
+     ],
+     "ref": "Mosiah 7:9"
+    },
+    {
+     "q": "Limhi's people were slaves to whom?",
+     "right": "The Lamanites",
+     "wrong": [
+      "The Nephites",
+      "The Jaredites"
+     ],
+     "ref": "Mosiah 7:15"
+    },
+    {
+     "q": "Who was Limhi's father?",
+     "right": "King Noah",
+     "wrong": [
+      "King Benjamin",
+      "Ammon"
+     ],
+     "ref": "Mosiah 7:9"
+    },
+    {
+     "q": "What did King Noah build?",
+     "right": "A palace and a tall tower",
+     "wrong": [
+      "A ship",
+      "A wall around the land"
+     ],
+     "ref": "Mosiah 11:9-12"
+    },
+    {
+     "q": "Which prophet warned King Noah?",
+     "right": "Abinadi",
+     "wrong": [
+      "Alma",
+      "Gideon"
+     ],
+     "ref": "Mosiah 11:20"
+    },
+    {
+     "q": "What happened to Abinadi's face?",
+     "right": "It shone",
+     "wrong": [
+      "It turned red",
+      "He hid it"
+     ],
+     "ref": "Mosiah 13:5"
+    },
+    {
+     "q": "Which priest believed Abinadi?",
+     "right": "Alma",
+     "wrong": [
+      "Amulon",
+      "Noah"
+     ],
+     "ref": "Mosiah 17:2"
+    },
+    {
+     "q": "How did Abinadi die?",
+     "right": "By fire",
+     "wrong": [
+      "In a flood",
+      "In battle"
+     ],
+     "ref": "Mosiah 17:20"
+    }
+   ],
+   "2": [
+    {
+     "q": "What did Limhi's men find in a land full of bones?",
+     "right": "Twenty-four gold plates",
+     "wrong": [
+      "A Liahona",
+      "A sword of steel only"
+     ],
+     "ref": "Mosiah 8:9"
+    },
+    {
+     "q": "Who can translate the plates, says Ammon?",
+     "right": "A seer",
+     "wrong": [
+      "A judge",
+      "A soldier"
+     ],
+     "ref": "Mosiah 8:13"
+    },
+    {
+     "q": "Where did Zeniff want to go back to live?",
+     "right": "The land of Nephi",
+     "wrong": [
+      "Jerusalem",
+      "Zarahemla"
+     ],
+     "ref": "Mosiah 9:1"
+    },
+    {
+     "q": "What was the name of the Lamanite king who tricked Zeniff?",
+     "right": "Laman",
+     "wrong": [
+      "Lamoni",
+      "Amulon"
+     ],
+     "ref": "Mosiah 9:10"
+    },
+    {
+     "q": "How much did Noah tax his people?",
+     "right": "One fifth of all they had",
+     "wrong": [
+      "Nothing",
+      "Half"
+     ],
+     "ref": "Mosiah 11:3"
+    },
+    {
+     "q": "How long until Abinadi came back in disguise?",
+     "right": "Two years",
+     "wrong": [
+      "Two days",
+      "Twenty years"
+     ],
+     "ref": "Mosiah 12:1"
+    },
+    {
+     "q": "What did Abinadi read to the priests?",
+     "right": "The Ten Commandments",
+     "wrong": [
+      "The story of Noah's ark",
+      "Nephi's psalm"
+     ],
+     "ref": "Mosiah 13:12-24"
+    },
+    {
+     "q": "Abinadi quoted which prophet about a suffering servant?",
+     "right": "Isaiah",
+     "wrong": [
+      "Moses",
+      "Lehi"
+     ],
+     "ref": "Mosiah 14:1-12"
+    },
+    {
+     "q": "Who almost let Abinadi go?",
+     "right": "King Noah",
+     "wrong": [
+      "Amulon",
+      "Alma"
+     ],
+     "ref": "Mosiah 17:11"
+    }
+   ],
+   "3": [
+    {
+     "q": "Ammon says a seer is greater than what?",
+     "right": "A prophet",
+     "wrong": [
+      "A king",
+      "An angel"
+     ],
+     "ref": "Mosiah 8:15"
+    },
+    {
+     "q": "What does Zeniff call himself?",
+     "right": "Over-zealous to inherit the land",
+     "wrong": [
+      "A great warrior",
+      "A wise king"
+     ],
+     "ref": "Mosiah 9:3"
+    },
+    {
+     "q": "What did Noah's priests rest on while they spoke?",
+     "right": "A breastwork of gold",
+     "wrong": [
+      "A stone wall",
+      "Soft pillows"
+     ],
+     "ref": "Mosiah 11:11"
+    },
+    {
+     "q": "What did Abinadi warn would happen if they touched him?",
+     "right": "God would smite them",
+     "wrong": [
+      "He would run",
+      "The tower would fall"
+     ],
+     "ref": "Mosiah 13:3"
+    },
+    {
+     "q": "Abinadi says salvation doesn't come by what alone?",
+     "right": "The law",
+     "wrong": [
+      "Faith",
+      "Prayer"
+     ],
+     "ref": "Mosiah 13:28"
+    },
+    {
+     "q": "Abinadi says Christ will be called both what?",
+     "right": "The Father and the Son",
+     "wrong": [
+      "King and Judge",
+      "Prophet and Priest"
+     ],
+     "ref": "Mosiah 15:2"
+    },
+    {
+     "q": "Abinadi: how beautiful upon the mountains are the feet of whom?",
+     "right": "Those who bring good news",
+     "wrong": [
+      "Kings",
+      "Soldiers"
+     ],
+     "ref": "Mosiah 15:15-18"
+    },
+    {
+     "q": "Abinadi prophesied his killers would die how?",
+     "right": "By fire",
+     "wrong": [
+      "By famine",
+      "At sea"
+     ],
+     "ref": "Mosiah 17:18"
+    },
+    {
+     "q": "What were Abinadi's last words?",
+     "right": "O God, receive my soul",
+     "wrong": [
+      "I forgive you",
+      "Remember me"
+     ],
+     "ref": "Mosiah 17:19"
+    }
+   ]
+  },
+  "9": {
+   "1": [
+    {
+     "q": "Where did Alma hide and teach?",
+     "right": "The waters of Mormon",
+     "wrong": [
+      "Jerusalem",
+      "A cave"
+     ],
+     "ref": "Mosiah 18:4-5"
+    },
+    {
+     "q": "Who was the first person Alma baptized?",
+     "right": "Helam",
+     "wrong": [
+      "Gideon",
+      "Limhi"
+     ],
+     "ref": "Mosiah 18:12-14"
+    },
+    {
+     "q": "About how many were baptized that day?",
+     "right": "About 200",
+     "wrong": [
+      "Twelve",
+      "Two thousand"
+     ],
+     "ref": "Mosiah 18:16"
+    },
+    {
+     "q": "Who sent soldiers after Alma's people?",
+     "right": "King Noah",
+     "wrong": [
+      "King Benjamin",
+      "Ammon"
+     ],
+     "ref": "Mosiah 18:32-33"
+    },
+    {
+     "q": "How did Limhi's people get past the guards?",
+     "right": "The guards were drunk on wine",
+     "wrong": [
+      "They flew",
+      "They dug a tunnel"
+     ],
+     "ref": "Mosiah 22:7-10"
+    },
+    {
+     "q": "Whom did Alma's people end up serving as slaves?",
+     "right": "Amulon and the Lamanites",
+     "wrong": [
+      "King Noah",
+      "The Jaredites"
+     ],
+     "ref": "Mosiah 23:37-39"
+    },
+    {
+     "q": "What did the Lord make light for Alma's people?",
+     "right": "Their burdens",
+     "wrong": [
+      "Their homes",
+      "Their swords"
+     ],
+     "ref": "Mosiah 24:15"
+    },
+    {
+     "q": "Whom did God send to stop Alma's son?",
+     "right": "An angel",
+     "wrong": [
+      "A king",
+      "A storm"
+     ],
+     "ref": "Mosiah 27:11"
+    },
+    {
+     "q": "How long could Alma's son not speak or move?",
+     "right": "Two days and two nights",
+     "wrong": [
+      "Two weeks",
+      "One hour"
+     ],
+     "ref": "Mosiah 27:23"
+    }
+   ],
+   "2": [
+    {
+     "q": "What did Alma's people promise to do for each other?",
+     "right": "Bear one another's burdens",
+     "wrong": [
+      "Pay each other",
+      "Fight for each other"
+     ],
+     "ref": "Mosiah 18:8"
+    },
+    {
+     "q": "Whom did Noah's runaway priests kidnap?",
+     "right": "Daughters of the Lamanites",
+     "wrong": [
+      "Alma's family",
+      "The king's guards"
+     ],
+     "ref": "Mosiah 20:5"
+    },
+    {
+     "q": "What happened to King Noah?",
+     "right": "His own people burned him",
+     "wrong": [
+      "He became a farmer",
+      "He was made a judge"
+     ],
+     "ref": "Mosiah 19:20"
+    },
+    {
+     "q": "Who planned Limhi's escape?",
+     "right": "Gideon",
+     "wrong": [
+      "Ammon",
+      "Alma"
+     ],
+     "ref": "Mosiah 22:3-9"
+    },
+    {
+     "q": "How did the Lord help Alma's people escape?",
+     "right": "He put the guards into a deep sleep",
+     "wrong": [
+      "He sent a storm",
+      "He made them invisible"
+     ],
+     "ref": "Mosiah 24:19"
+    },
+    {
+     "q": "Who were the four sons of Mosiah?",
+     "right": "Ammon, Aaron, Omner and Himni",
+     "wrong": [
+      "Nephi, Sam, Jacob and Joseph",
+      "Alma, Amulek, Zeezrom and Gideon"
+     ],
+     "ref": "Mosiah 27:34"
+    },
+    {
+     "q": "Alma's son says he has been what?",
+     "right": "Born of God",
+     "wrong": [
+      "Made a king",
+      "Sent away"
+     ],
+     "ref": "Mosiah 27:24-25"
+    },
+    {
+     "q": "What did the sons of Mosiah ask to do?",
+     "right": "Preach to the Lamanites",
+     "wrong": [
+      "Become kings",
+      "Leave for Jerusalem"
+     ],
+     "ref": "Mosiah 28:1"
+    },
+    {
+     "q": "How did Mosiah translate the 24 gold plates?",
+     "right": "With two stones",
+     "wrong": [
+      "With a dictionary",
+      "With help from Ammon"
+     ],
+     "ref": "Mosiah 28:13"
+    }
+   ],
+   "3": [
+    {
+     "q": "When should God's people stand as witnesses, says Alma?",
+     "right": "At all times, in all things, in all places",
+     "wrong": [
+      "Only on holy days",
+      "Only at church"
+     ],
+     "ref": "Mosiah 18:9"
+    },
+    {
+     "q": "Alma ordained one priest for every how many people?",
+     "right": "Fifty",
+     "wrong": [
+      "Ten",
+      "A thousand"
+     ],
+     "ref": "Mosiah 18:18"
+    },
+    {
+     "q": "Why did Alma refuse to be king?",
+     "right": "It isn't right to have a king",
+     "wrong": [
+      "He was too old",
+      "He was afraid"
+     ],
+     "ref": "Mosiah 23:7"
+    },
+    {
+     "q": "What did Amulon forbid Alma's people to do?",
+     "right": "Pray out loud",
+     "wrong": [
+      "Eat bread",
+      "Sing"
+     ],
+     "ref": "Mosiah 24:11"
+    },
+    {
+     "q": "Why did the Lord ease their burdens instead of freeing them at once?",
+     "right": "So they would know he visits his people in their troubles",
+     "wrong": [
+      "To punish them",
+      "Because he forgot"
+     ],
+     "ref": "Mosiah 24:14"
+    },
+    {
+     "q": "How many days did Alma's people travel to Zarahemla?",
+     "right": "Twelve",
+     "wrong": [
+      "Forty",
+      "Three"
+     ],
+     "ref": "Mosiah 24:25"
+    },
+    {
+     "q": "Who were the unbelievers in Mosiah 26?",
+     "right": "Kids too young to understand King Benjamin's speech",
+     "wrong": [
+      "Lamanite soldiers",
+      "Noah's priests"
+     ],
+     "ref": "Mosiah 26:1"
+    },
+    {
+     "q": "Alma says his soul was redeemed from the gall of what?",
+     "right": "Bitterness",
+     "wrong": [
+      "Pride",
+      "Sorrow"
+     ],
+     "ref": "Mosiah 27:29"
+    },
+    {
+     "q": "The sons of Mosiah couldn't bear that any soul should what?",
+     "right": "Perish",
+     "wrong": [
+      "Be poor",
+      "Be a slave"
+     ],
+     "ref": "Mosiah 28:3"
+    }
+   ]
+  },
+  "10": {
+   "1": [
+    {
+     "q": "Instead of kings, what did Mosiah set up?",
+     "right": "Judges",
+     "wrong": [
+      "Captains",
+      "Priests"
+     ],
+     "ref": "Mosiah 29:11"
+    },
+    {
+     "q": "Who became the first chief judge?",
+     "right": "Alma the Younger",
+     "wrong": [
+      "Nehor",
+      "Amlici"
+     ],
+     "ref": "Mosiah 29:42"
+    },
+    {
+     "q": "Who taught for money and killed Gideon?",
+     "right": "Nehor",
+     "wrong": [
+      "Amlici",
+      "Korihor"
+     ],
+     "ref": "Alma 1:3-9"
+    },
+    {
+     "q": "Who wanted to be king and started a war?",
+     "right": "Amlici",
+     "wrong": [
+      "Alma",
+      "Gideon"
+     ],
+     "ref": "Alma 2:2"
+    },
+    {
+     "q": "Near what river did the armies fight?",
+     "right": "Sidon",
+     "wrong": [
+      "Laman",
+      "Jordan"
+     ],
+     "ref": "Alma 2:15"
+    },
+    {
+     "q": "What mark did the Amlicites put on their foreheads?",
+     "right": "A red mark",
+     "wrong": [
+      "A star",
+      "A cross"
+     ],
+     "ref": "Alma 3:4"
+    },
+    {
+     "q": "Why did Alma give up being chief judge?",
+     "right": "To preach",
+     "wrong": [
+      "He was sick",
+      "He lost a vote"
+     ],
+     "ref": "Alma 4:19"
+    },
+    {
+     "q": "Alma asks if they have been born of whom?",
+     "right": "God",
+     "wrong": [
+      "Kings",
+      "Angels"
+     ],
+     "ref": "Alma 5:14"
+    },
+    {
+     "q": "Alma tells the people of Gideon Jesus' mother's name. What is it?",
+     "right": "Mary",
+     "wrong": [
+      "Sariah",
+      "Ruth"
+     ],
+     "ref": "Alma 7:10"
+    }
+   ],
+   "2": [
+    {
+     "q": "Mosiah says kings would be best if kings were always what?",
+     "right": "Just and good",
+     "wrong": [
+      "Rich",
+      "Strong"
+     ],
+     "ref": "Mosiah 29:13"
+    },
+    {
+     "q": "Nehor taught that all people will have what?",
+     "right": "Eternal life no matter what",
+     "wrong": [
+      "Riches",
+      "Long lives"
+     ],
+     "ref": "Alma 1:4"
+    },
+    {
+     "q": "What happened to Nehor?",
+     "right": "He was put to death",
+     "wrong": [
+      "He became king",
+      "He ran away"
+     ],
+     "ref": "Alma 1:15"
+    },
+    {
+     "q": "Whom did the humble church members share with?",
+     "right": "The poor, needy and sick",
+     "wrong": [
+      "Only their family",
+      "The king"
+     ],
+     "ref": "Alma 1:27"
+    },
+    {
+     "q": "How did the Amlicite war end for Amlici?",
+     "right": "Alma killed him in battle",
+     "wrong": [
+      "He was made a judge",
+      "He sailed away"
+     ],
+     "ref": "Alma 2:31"
+    },
+    {
+     "q": "To whom did Alma give the judgment seat?",
+     "right": "Nephihah",
+     "wrong": [
+      "Amulek",
+      "Helaman"
+     ],
+     "ref": "Alma 4:17"
+    },
+    {
+     "q": "Alma asks if they can still feel to sing what song?",
+     "right": "The song of redeeming love",
+     "wrong": [
+      "A song of war",
+      "A song of harvest"
+     ],
+     "ref": "Alma 5:26"
+    },
+    {
+     "q": "Alma says the good shepherd calls you in whose name?",
+     "right": "His own name",
+     "wrong": [
+      "Alma's name",
+      "The king's name"
+     ],
+     "ref": "Alma 5:38"
+    },
+    {
+     "q": "Alma says Christ will take on our pains, sicknesses and what?",
+     "right": "Infirmities",
+     "wrong": [
+      "Riches",
+      "Wars"
+     ],
+     "ref": "Alma 7:11-12"
+    }
+   ],
+   "3": [
+    {
+     "q": "Mosiah says the voice of the people usually chooses what?",
+     "right": "What is right",
+     "wrong": [
+      "What is easy",
+      "What is popular"
+     ],
+     "ref": "Mosiah 29:26"
+    },
+    {
+     "q": "Nehor said priests should not do what?",
+     "right": "Work with their own hands",
+     "wrong": [
+      "Preach",
+      "Pray"
+     ],
+     "ref": "Alma 1:3"
+    },
+    {
+     "q": "In the church, the preacher was no better than whom?",
+     "right": "The hearer",
+     "wrong": [
+      "The king",
+      "The judge"
+     ],
+     "ref": "Alma 1:26"
+    },
+    {
+     "q": "Before facing Amlici, Alma prayed to be what?",
+     "right": "An instrument to save his people",
+     "wrong": [
+      "Made king",
+      "Hidden"
+     ],
+     "ref": "Alma 2:30"
+    },
+    {
+     "q": "What did Alma see growing in the church?",
+     "right": "Great inequality",
+     "wrong": [
+      "Great humility",
+      "Great wealth for all"
+     ],
+     "ref": "Alma 4:12"
+    },
+    {
+     "q": "Alma asks if you have received God's image in your what?",
+     "right": "Countenance",
+     "wrong": [
+      "Heart only",
+      "House"
+     ],
+     "ref": "Alma 5:14"
+    },
+    {
+     "q": "How did Alma come to know these things for himself?",
+     "right": "He fasted and prayed many days",
+     "wrong": [
+      "An angel wrote them down",
+      "His father told him"
+     ],
+     "ref": "Alma 5:46"
+    },
+    {
+     "q": "Alma lists: humble, submissive, gentle, easy to be what?",
+     "right": "Entreated",
+     "wrong": [
+      "Pleased",
+      "Forgotten"
+     ],
+     "ref": "Alma 7:23"
+    },
+    {
+     "q": "Why will Christ take our pains on himself?",
+     "right": "So he will know how to help us",
+     "wrong": [
+      "To be famous",
+      "To win a war"
+     ],
+     "ref": "Alma 7:12"
+    }
+   ]
+  },
+  "11": {
+   "1": [
+    {
+     "q": "What did the people of Ammonihah do to Alma at first?",
+     "right": "Spat on him and threw him out",
+     "wrong": [
+      "Made him king",
+      "Gave him a feast"
+     ],
+     "ref": "Alma 8:13"
+    },
+    {
+     "q": "Who told Alma to go back?",
+     "right": "An angel",
+     "wrong": [
+      "Amulek",
+      "His father"
+     ],
+     "ref": "Alma 8:14-16"
+    },
+    {
+     "q": "Who took Alma in and fed him?",
+     "right": "Amulek",
+     "wrong": [
+      "Zeezrom",
+      "The chief judge"
+     ],
+     "ref": "Alma 8:19-21"
+    },
+    {
+     "q": "What did Zeezrom offer Amulek to deny God?",
+     "right": "Silver",
+     "wrong": [
+      "A horse",
+      "A house"
+     ],
+     "ref": "Alma 11:22"
+    },
+    {
+     "q": "What did the wicked people do with the believers' books?",
+     "right": "Burned them",
+     "wrong": [
+      "Read them",
+      "Hid them"
+     ],
+     "ref": "Alma 14:8"
+    },
+    {
+     "q": "What happened when Alma and Amulek prayed in prison?",
+     "right": "The walls fell down",
+     "wrong": [
+      "It rained",
+      "A door opened slowly"
+     ],
+     "ref": "Alma 14:27"
+    },
+    {
+     "q": "Who was sick with a fever and was healed?",
+     "right": "Zeezrom",
+     "wrong": [
+      "Amulek",
+      "The chief judge"
+     ],
+     "ref": "Alma 15:3-11"
+    },
+    {
+     "q": "Whom did Alma baptize after he was healed?",
+     "right": "Zeezrom",
+     "wrong": [
+      "Korihor",
+      "Nehor"
+     ],
+     "ref": "Alma 15:12"
+    },
+    {
+     "q": "What happened to Ammonihah?",
+     "right": "It was destroyed in one day",
+     "wrong": [
+      "It became a capital",
+      "It moved away"
+     ],
+     "ref": "Alma 16:9-10"
+    }
+   ],
+   "2": [
+    {
+     "q": "Who was the angel who came to Alma?",
+     "right": "The same angel who had visited him before",
+     "wrong": [
+      "Moroni",
+      "Gabriel"
+     ],
+     "ref": "Alma 8:15"
+    },
+    {
+     "q": "Where was Amulek going when the angel stopped him?",
+     "right": "To visit a close relative",
+     "wrong": [
+      "To the market",
+      "To war"
+     ],
+     "ref": "Alma 10:7"
+    },
+    {
+     "q": "Zeezrom asked: is there more than one God? What did Amulek say?",
+     "right": "No",
+     "wrong": [
+      "Yes",
+      "He didn't know"
+     ],
+     "ref": "Alma 11:28-29"
+    },
+    {
+     "q": "Amulek says Christ will not save people in what?",
+     "right": "Their sins",
+     "wrong": [
+      "Their homes",
+      "Their wars"
+     ],
+     "ref": "Alma 11:34-37"
+    },
+    {
+     "q": "When did Zeezrom begin to tremble?",
+     "right": "When Alma showed he knew Zeezrom's thoughts",
+     "wrong": [
+      "When the walls fell",
+      "When he was arrested"
+     ],
+     "ref": "Alma 12:7"
+    },
+    {
+     "q": "Alma teaches about the high priesthood. Which king of Salem does he name?",
+     "right": "Melchizedek",
+     "wrong": [
+      "David",
+      "Solomon"
+     ],
+     "ref": "Alma 13:14-18"
+    },
+    {
+     "q": "What did the chief judge do to Alma and Amulek?",
+     "right": "Struck them on the cheek",
+     "wrong": [
+      "Gave them gold",
+      "Let them go"
+     ],
+     "ref": "Alma 14:14"
+    },
+    {
+     "q": "Whom did the Nephite captain Zoram ask before rescuing the captives?",
+     "right": "Alma",
+     "wrong": [
+      "Moroni",
+      "The king"
+     ],
+     "ref": "Alma 16:5-6"
+    },
+    {
+     "q": "The Lamanites who destroyed Ammonihah took what?",
+     "right": "Captives",
+     "wrong": [
+      "The plates",
+      "The temple"
+     ],
+     "ref": "Alma 16:3"
+    }
+   ],
+   "3": [
+    {
+     "q": "Ammonihah followed the teachings of whom?",
+     "right": "Nehor",
+     "wrong": [
+      "Korihor",
+      "Laban"
+     ],
+     "ref": "Alma 15:15"
+    },
+    {
+     "q": "Amulek says he was called many times but what?",
+     "right": "Would not hear",
+     "wrong": [
+      "Went right away",
+      "Was too sick"
+     ],
+     "ref": "Alma 10:6"
+    },
+    {
+     "q": "Amulek says what keeps the city from being destroyed?",
+     "right": "The prayers of the righteous",
+     "wrong": [
+      "Its strong walls",
+      "The chief judge"
+     ],
+     "ref": "Alma 10:23"
+    },
+    {
+     "q": "Alma says our words, works and thoughts will do what?",
+     "right": "Condemn us",
+     "wrong": [
+      "Be forgotten",
+      "Make us rich"
+     ],
+     "ref": "Alma 12:14"
+    },
+    {
+     "q": "Alma says this life became a time to do what?",
+     "right": "Prepare to meet God",
+     "wrong": [
+      "Rest",
+      "Get gain"
+     ],
+     "ref": "Alma 12:24"
+    },
+    {
+     "q": "Melchizedek was king of what city?",
+     "right": "Salem",
+     "wrong": [
+      "Zarahemla",
+      "Babylon"
+     ],
+     "ref": "Alma 13:17-18"
+    },
+    {
+     "q": "Why didn't Alma stop the burning?",
+     "right": "The Spirit held him back; the Lord receives them in glory",
+     "wrong": [
+      "He had no power",
+      "He wasn't there"
+     ],
+     "ref": "Alma 14:11"
+    },
+    {
+     "q": "Alma prays: give us strength according to what?",
+     "right": "Our faith in Christ",
+     "wrong": [
+      "Our size",
+      "Our anger"
+     ],
+     "ref": "Alma 14:26"
+    },
+    {
+     "q": "What was Ammonihah called after it was destroyed?",
+     "right": "The Desolation of Nehors",
+     "wrong": [
+      "New Ammonihah",
+      "The City of Alma"
+     ],
+     "ref": "Alma 16:11"
+    }
+   ]
+  },
+  "12": {
+   "1": [
+    {
+     "q": "Which son of Mosiah went to King Lamoni?",
+     "right": "Ammon",
+     "wrong": [
+      "Aaron",
+      "Omner"
+     ],
+     "ref": "Alma 17:21"
+    },
+    {
+     "q": "What did Ammon offer to be for the king?",
+     "right": "A servant",
+     "wrong": [
+      "A general",
+      "A judge"
+     ],
+     "ref": "Alma 17:25"
+    },
+    {
+     "q": "What were robbers scattering at the water?",
+     "right": "The king's sheep",
+     "wrong": [
+      "The king's horses",
+      "The king's gold"
+     ],
+     "ref": "Alma 17:27"
+    },
+    {
+     "q": "What did Ammon use against the robbers?",
+     "right": "A sling and a sword",
+     "wrong": [
+      "A bow",
+      "A net"
+     ],
+     "ref": "Alma 17:36-37"
+    },
+    {
+     "q": "What did the servants bring to show the king?",
+     "right": "The arms Ammon cut off",
+     "wrong": [
+      "A lost sheep",
+      "A crown"
+     ],
+     "ref": "Alma 17:39"
+    },
+    {
+     "q": "Whom did Lamoni think Ammon was?",
+     "right": "The Great Spirit",
+     "wrong": [
+      "A spy",
+      "A Nephite king"
+     ],
+     "ref": "Alma 18:2-4"
+    },
+    {
+     "q": "What happened to Lamoni after he prayed?",
+     "right": "He fell as if dead",
+     "wrong": [
+      "He flew",
+      "He ran away"
+     ],
+     "ref": "Alma 18:42"
+    },
+    {
+     "q": "Who was the servant woman who gathered the people?",
+     "right": "Abish",
+     "wrong": [
+      "Sariah",
+      "Isabel"
+     ],
+     "ref": "Alma 19:16-17"
+    },
+    {
+     "q": "Whom did Ammon and Lamoni meet on the road?",
+     "right": "Lamoni's father",
+     "wrong": [
+      "Alma",
+      "Aaron"
+     ],
+     "ref": "Alma 20:8"
+    }
+   ],
+   "2": [
+    {
+     "q": "How had the sons of Mosiah prepared?",
+     "right": "Searched the scriptures, prayed and fasted",
+     "wrong": [
+      "Trained for war",
+      "Saved money"
+     ],
+     "ref": "Alma 17:2-3"
+    },
+    {
+     "q": "How long did Ammon say he wanted to live among the Lamanites?",
+     "right": "Perhaps until he died",
+     "wrong": [
+      "One year",
+      "A week"
+     ],
+     "ref": "Alma 17:23"
+    },
+    {
+     "q": "What did the king first offer Ammon?",
+     "right": "One of his daughters in marriage",
+     "wrong": [
+      "His crown",
+      "A palace"
+     ],
+     "ref": "Alma 17:24"
+    },
+    {
+     "q": "What was Ammon doing when the king asked for him?",
+     "right": "Getting the king's horses ready",
+     "wrong": [
+      "Sleeping",
+      "Eating"
+     ],
+     "ref": "Alma 18:9"
+    },
+    {
+     "q": "How long did Lamoni lie as if dead?",
+     "right": "Two days and two nights",
+     "wrong": [
+      "An hour",
+      "A week"
+     ],
+     "ref": "Alma 19:1"
+    },
+    {
+     "q": "What happened to the man who tried to kill Ammon?",
+     "right": "He fell dead",
+     "wrong": [
+      "He was jailed",
+      "He ran away"
+     ],
+     "ref": "Alma 19:22"
+    },
+    {
+     "q": "Where were Ammon's brothers in prison?",
+     "right": "Middoni",
+     "wrong": [
+      "Zarahemla",
+      "Ammonihah"
+     ],
+     "ref": "Alma 20:2"
+    },
+    {
+     "q": "Whom did Aaron teach?",
+     "right": "Lamoni's father",
+     "wrong": [
+      "Lamoni",
+      "Abish"
+     ],
+     "ref": "Alma 22:1"
+    },
+    {
+     "q": "What did Lamoni's father offer to give up to know God?",
+     "right": "All his sins",
+     "wrong": [
+      "Half his kingdom",
+      "His crown"
+     ],
+     "ref": "Alma 22:18"
+    }
+   ],
+   "3": [
+    {
+     "q": "The sons of Mosiah had grown strong in the knowledge of what?",
+     "right": "The truth",
+     "wrong": [
+      "War",
+      "Lamanite language only"
+     ],
+     "ref": "Alma 17:2"
+    },
+    {
+     "q": "Lamoni asked if Ammon was sent from whom?",
+     "right": "God",
+     "wrong": [
+      "The Nephite king",
+      "Middoni"
+     ],
+     "ref": "Alma 18:18"
+    },
+    {
+     "q": "Where did Ammon begin when he taught Lamoni?",
+     "right": "At the Creation",
+     "wrong": [
+      "At Abinadi",
+      "At the law of Moses"
+     ],
+     "ref": "Alma 18:36"
+    },
+    {
+     "q": "Why did the queen believe Lamoni wasn't dead?",
+     "right": "He didn't smell",
+     "wrong": [
+      "He was breathing loudly",
+      "A dream told her"
+     ],
+     "ref": "Alma 19:5"
+    },
+    {
+     "q": "How had Abish come to believe?",
+     "right": "Her father's remarkable vision",
+     "wrong": [
+      "A book",
+      "Ammon's sling"
+     ],
+     "ref": "Alma 19:16"
+    },
+    {
+     "q": "Why was Lamoni's father angry on the road?",
+     "right": "Lamoni was with a Nephite",
+     "wrong": [
+      "Lamoni missed a feast",
+      "Lamoni was late"
+     ],
+     "ref": "Alma 20:9-13"
+    },
+    {
+     "q": "How were Aaron and his brothers found in prison?",
+     "right": "Naked, and worn by the cords",
+     "wrong": [
+      "Asleep",
+      "Free and preaching"
+     ],
+     "ref": "Alma 20:29"
+    },
+    {
+     "q": "Aaron teaches that man was created in whose image?",
+     "right": "God's",
+     "wrong": [
+      "An angel's",
+      "The king's"
+     ],
+     "ref": "Alma 22:12"
+    },
+    {
+     "q": "Who lifted the king up from the ground?",
+     "right": "Aaron",
+     "wrong": [
+      "The queen",
+      "Ammon"
+     ],
+     "ref": "Alma 22:22"
+    }
+   ]
+  },
+  "13": {
+   "1": [
+    {
+     "q": "What did the converted Lamanites call themselves?",
+     "right": "Anti-Nephi-Lehies",
+     "wrong": [
+      "Zoramites",
+      "Amlicites"
+     ],
+     "ref": "Alma 23:17"
+    },
+    {
+     "q": "What did they do with their swords?",
+     "right": "Buried them",
+     "wrong": [
+      "Sharpened them",
+      "Sold them"
+     ],
+     "ref": "Alma 24:17"
+    },
+    {
+     "q": "What did they do when they were attacked?",
+     "right": "Lay down and prayed",
+     "wrong": [
+      "Fought back",
+      "Ran away"
+     ],
+     "ref": "Alma 24:21"
+    },
+    {
+     "q": "Who said, in God's strength I can do all things?",
+     "right": "Ammon",
+     "wrong": [
+      "Laman",
+      "Korihor"
+     ],
+     "ref": "Alma 26:12"
+    },
+    {
+     "q": "What did Ammon do when he met Alma again?",
+     "right": "Fell to the ground with joy",
+     "wrong": [
+      "Ran away",
+      "Cried with anger"
+     ],
+     "ref": "Alma 27:17"
+    },
+    {
+     "q": "Where did the Nephites give them land?",
+     "right": "Jershon",
+     "wrong": [
+      "Ammonihah",
+      "Zarahemla"
+     ],
+     "ref": "Alma 27:22"
+    },
+    {
+     "q": "Whom did the Nephites protect them from?",
+     "right": "The Lamanites",
+     "wrong": [
+      "The Jaredites",
+      "Wild animals"
+     ],
+     "ref": "Alma 27:23"
+    },
+    {
+     "q": "What were the converts called after that?",
+     "right": "The people of Ammon",
+     "wrong": [
+      "The people of Alma",
+      "The king-men"
+     ],
+     "ref": "Alma 27:26"
+    },
+    {
+     "q": "Alma wished he were what?",
+     "right": "An angel",
+     "wrong": [
+      "A king",
+      "A bird"
+     ],
+     "ref": "Alma 29:1"
+    }
+   ],
+   "2": [
+    {
+     "q": "The king made a law that no one should do what to the missionaries?",
+     "right": "Lay hands on them",
+     "wrong": [
+      "Feed them",
+      "Listen to them"
+     ],
+     "ref": "Alma 23:2"
+    },
+    {
+     "q": "What did the converts promise never to do again?",
+     "right": "Shed blood",
+     "wrong": [
+      "Eat meat",
+      "Travel"
+     ],
+     "ref": "Alma 24:18"
+    },
+    {
+     "q": "How many converts were killed that day?",
+     "right": "1,005",
+     "wrong": [
+      "12",
+      "10,000"
+     ],
+     "ref": "Alma 24:22"
+    },
+    {
+     "q": "What did many of the attackers do?",
+     "right": "Stopped and joined the converts",
+     "wrong": [
+      "Kept fighting",
+      "Went home"
+     ],
+     "ref": "Alma 24:23-26"
+    },
+    {
+     "q": "Ammon says he boasts not of himself but of whom?",
+     "right": "His God",
+     "wrong": [
+      "His brothers",
+      "His sword"
+     ],
+     "ref": "Alma 26:12"
+    },
+    {
+     "q": "Who told Ammon he was boasting?",
+     "right": "Aaron",
+     "wrong": [
+      "Alma",
+      "Lamoni"
+     ],
+     "ref": "Alma 26:10"
+    },
+    {
+     "q": "What did the Lord tell Ammon to do with the people?",
+     "right": "Get them out of the land",
+     "wrong": [
+      "Make them fight",
+      "Leave them"
+     ],
+     "ref": "Alma 27:12"
+    },
+    {
+     "q": "What did the people of Ammon give in return for protection?",
+     "right": "Food and goods for the armies",
+     "wrong": [
+      "Soldiers",
+      "Gold"
+     ],
+     "ref": "Alma 27:24"
+    },
+    {
+     "q": "What did the great battle in Alma 28 bring?",
+     "right": "Great mourning",
+     "wrong": [
+      "A new king",
+      "Peace forever"
+     ],
+     "ref": "Alma 28:2-11"
+    }
+   ],
+   "3": [
+    {
+     "q": "What did the people the missionaries converted never do?",
+     "right": "Fall away",
+     "wrong": [
+      "Pray",
+      "Work"
+     ],
+     "ref": "Alma 23:6"
+    },
+    {
+     "q": "The king says their swords have become what since God cleaned them?",
+     "right": "Bright",
+     "wrong": [
+      "Rusty",
+      "Sharp"
+     ],
+     "ref": "Alma 24:12"
+    },
+    {
+     "q": "Ammon asks who can glory too much in whom?",
+     "right": "The Lord",
+     "wrong": [
+      "Himself",
+      "The king"
+     ],
+     "ref": "Alma 26:16"
+    },
+    {
+     "q": "What did the king offer to become to the Nephites?",
+     "right": "Their slaves",
+     "wrong": [
+      "Their rulers",
+      "Their teachers"
+     ],
+     "ref": "Alma 27:8"
+    },
+    {
+     "q": "The people of Ammon never looked on death with what?",
+     "right": "Any terror",
+     "wrong": [
+      "Joy",
+      "Anger"
+     ],
+     "ref": "Alma 27:28"
+    },
+    {
+     "q": "Alma says he should be content with what?",
+     "right": "What the Lord has given him",
+     "wrong": [
+      "Being a judge",
+      "Silence"
+     ],
+     "ref": "Alma 29:3"
+    },
+    {
+     "q": "Alma says God grants people according to what?",
+     "right": "Their desire",
+     "wrong": [
+      "Their wealth",
+      "Their age"
+     ],
+     "ref": "Alma 29:4"
+    },
+    {
+     "q": "God gives every nation his word how?",
+     "right": "In their own language, by their own teachers",
+     "wrong": [
+      "Only in Hebrew",
+      "Only through kings"
+     ],
+     "ref": "Alma 29:8"
+    },
+    {
+     "q": "Alma's joy is full when he sees what?",
+     "right": "His brothers truly repent",
+     "wrong": [
+      "A great army",
+      "Gold"
+     ],
+     "ref": "Alma 29:10"
+    }
+   ]
+  },
+  "14": {
+   "1": [
+    {
+     "q": "Who taught that there is no God?",
+     "right": "Korihor",
+     "wrong": [
+      "Alma",
+      "Amulek"
+     ],
+     "ref": "Alma 30:12"
+    },
+    {
+     "q": "What did Korihor ask Alma for?",
+     "right": "A sign",
+     "wrong": [
+      "Money",
+      "A house"
+     ],
+     "ref": "Alma 30:43"
+    },
+    {
+     "q": "What sign did Korihor get?",
+     "right": "He could not speak",
+     "wrong": [
+      "He went blind",
+      "Fire fell"
+     ],
+     "ref": "Alma 30:50"
+    },
+    {
+     "q": "What happened to Korihor in the end?",
+     "right": "He was trampled to death",
+     "wrong": [
+      "He became a judge",
+      "He went to Zarahemla"
+     ],
+     "ref": "Alma 30:59"
+    },
+    {
+     "q": "Where did the Zoramites pray?",
+     "right": "On a tall stand",
+     "wrong": [
+      "In a river",
+      "In their homes"
+     ],
+     "ref": "Alma 31:13-14"
+    },
+    {
+     "q": "Whom did Alma teach on the hill?",
+     "right": "The poor",
+     "wrong": [
+      "The rich",
+      "The soldiers"
+     ],
+     "ref": "Alma 32:2-3"
+    },
+    {
+     "q": "What does Alma compare the word of God to?",
+     "right": "A seed",
+     "wrong": [
+      "A sword",
+      "A river"
+     ],
+     "ref": "Alma 32:28"
+    },
+    {
+     "q": "Where does Alma say to plant the seed?",
+     "right": "In your heart",
+     "wrong": [
+      "In a garden",
+      "In a pot"
+     ],
+     "ref": "Alma 32:28"
+    },
+    {
+     "q": "Who taught next about Christ's sacrifice?",
+     "right": "Amulek",
+     "wrong": [
+      "Korihor",
+      "Zeezrom"
+     ],
+     "ref": "Alma 34:1"
+    }
+   ],
+   "2": [
+    {
+     "q": "Korihor said you can't know about things you can't what?",
+     "right": "See",
+     "wrong": [
+      "Buy",
+      "Hear"
+     ],
+     "ref": "Alma 30:15"
+    },
+    {
+     "q": "Who did Korihor say had deceived him?",
+     "right": "The devil, dressed as an angel",
+     "wrong": [
+      "Alma",
+      "His father"
+     ],
+     "ref": "Alma 30:53"
+    },
+    {
+     "q": "What was the Zoramites' prayer stand called?",
+     "right": "Rameumptom",
+     "wrong": [
+      "Antionum",
+      "Zarahemla"
+     ],
+     "ref": "Alma 31:21"
+    },
+    {
+     "q": "What did the Zoramites thank God for?",
+     "right": "That they were chosen to be saved",
+     "wrong": [
+      "Rain",
+      "Their kids"
+     ],
+     "ref": "Alma 31:16-17"
+    },
+    {
+     "q": "Why were the poor thrown out of the synagogues?",
+     "right": "Their coarse clothes",
+     "wrong": [
+      "Their singing",
+      "They were late"
+     ],
+     "ref": "Alma 32:2-3"
+    },
+    {
+     "q": "If the seed swells and grows, Alma says it is what?",
+     "right": "Good",
+     "wrong": [
+      "Old",
+      "Poisoned"
+     ],
+     "ref": "Alma 32:30"
+    },
+    {
+     "q": "Zenos and Zenock were who?",
+     "right": "Prophets",
+     "wrong": [
+      "Kings",
+      "Soldiers"
+     ],
+     "ref": "Alma 33:3-15"
+    },
+    {
+     "q": "Amulek says to pray over your crops, flocks and what?",
+     "right": "Households",
+     "wrong": [
+      "Swords",
+      "Gold"
+     ],
+     "ref": "Alma 34:20-25"
+    },
+    {
+     "q": "Amulek says this life is the time to prepare to do what?",
+     "right": "Meet God",
+     "wrong": [
+      "Rest",
+      "Get rich"
+     ],
+     "ref": "Alma 34:32"
+    }
+   ],
+   "3": [
+    {
+     "q": "What did Korihor call belief in Christ?",
+     "right": "The effect of a frenzied mind",
+     "wrong": [
+      "A good tradition",
+      "A secret"
+     ],
+     "ref": "Alma 30:16"
+    },
+    {
+     "q": "Alma says the earth and planets moving in order show what?",
+     "right": "There is a God",
+     "wrong": [
+      "Nothing",
+      "Korihor is right"
+     ],
+     "ref": "Alma 30:44"
+    },
+    {
+     "q": "What did Korihor write after he lost his voice?",
+     "right": "He had always known there was a God",
+     "wrong": [
+      "He forgave Alma",
+      "He wanted money"
+     ],
+     "ref": "Alma 30:52"
+    },
+    {
+     "q": "Whom did Alma take to the Zoramites?",
+     "right": "Amulek, Zeezrom, two of his sons and sons of Mosiah",
+     "wrong": [
+      "Only Amulek",
+      "An army"
+     ],
+     "ref": "Alma 31:6-7"
+    },
+    {
+     "q": "Faith is hoping for things not seen which are what?",
+     "right": "True",
+     "wrong": [
+      "Pretty",
+      "Far away"
+     ],
+     "ref": "Alma 32:21"
+    },
+    {
+     "q": "If you neglect the tree, what happens?",
+     "right": "It withers",
+     "wrong": [
+      "It grows anyway",
+      "It moves"
+     ],
+     "ref": "Alma 32:38"
+    },
+    {
+     "q": "Zenos says God heard his prayers where?",
+     "right": "In the wilderness, field, house and closet",
+     "wrong": [
+      "Only in the temple",
+      "Only at night"
+     ],
+     "ref": "Alma 33:4-11"
+    },
+    {
+     "q": "What did Moses lift up as a sign of Christ?",
+     "right": "A brass serpent",
+     "wrong": [
+      "A golden calf",
+      "A tablet"
+     ],
+     "ref": "Alma 33:19"
+    },
+    {
+     "q": "Amulek calls Christ's sacrifice what?",
+     "right": "Infinite and eternal",
+     "wrong": [
+      "Small and quick",
+      "Temporary"
+     ],
+     "ref": "Alma 34:10"
+    }
+   ]
+  },
+  "15": {
+   "1": [
+    {
+     "q": "Which son does Alma talk to first?",
+     "right": "Helaman",
+     "wrong": [
+      "Shiblon",
+      "Corianton"
+     ],
+     "ref": "Alma 36:1"
+    },
+    {
+     "q": "On whose name did Alma call to be saved?",
+     "right": "Jesus",
+     "wrong": [
+      "Ammon",
+      "Moses"
+     ],
+     "ref": "Alma 36:18"
+    },
+    {
+     "q": "After he called on Jesus, what did Alma feel?",
+     "right": "Great joy",
+     "wrong": [
+      "Fear",
+      "Anger"
+     ],
+     "ref": "Alma 36:20"
+    },
+    {
+     "q": "What does Alma give Helaman to keep?",
+     "right": "The records",
+     "wrong": [
+      "His sword",
+      "His house"
+     ],
+     "ref": "Alma 37:1-2"
+    },
+    {
+     "q": "By small and simple things, great things do what?",
+     "right": "Come to pass",
+     "wrong": [
+      "Fall apart",
+      "Go away"
+     ],
+     "ref": "Alma 37:6"
+    },
+    {
+     "q": "What ball does Alma compare to the word of Christ?",
+     "right": "The Liahona",
+     "wrong": [
+      "A ball of fire",
+      "A pearl"
+     ],
+     "ref": "Alma 37:38-45"
+    },
+    {
+     "q": "Which son was faithful even when stoned?",
+     "right": "Shiblon",
+     "wrong": [
+      "Corianton",
+      "Ammon"
+     ],
+     "ref": "Alma 38:2-4"
+    },
+    {
+     "q": "Which son had made serious mistakes?",
+     "right": "Corianton",
+     "wrong": [
+      "Helaman",
+      "Shiblon"
+     ],
+     "ref": "Alma 39:2-3"
+    },
+    {
+     "q": "Wickedness never was what?",
+     "right": "Happiness",
+     "wrong": [
+      "Hard",
+      "Fun"
+     ],
+     "ref": "Alma 41:10"
+    }
+   ],
+   "2": [
+    {
+     "q": "How long was Alma in torment?",
+     "right": "Three days and three nights",
+     "wrong": [
+      "Three hours",
+      "Three years"
+     ],
+     "ref": "Alma 36:10"
+    },
+    {
+     "q": "Alma saw God on his throne surrounded by what?",
+     "right": "Countless angels",
+     "wrong": [
+      "Soldiers",
+      "Clouds only"
+     ],
+     "ref": "Alma 36:22"
+    },
+    {
+     "q": "Alma tells Helaman to learn wisdom when?",
+     "right": "In his youth",
+     "wrong": [
+      "When he is old",
+      "After the war"
+     ],
+     "ref": "Alma 37:35"
+    },
+    {
+     "q": "Alma says counsel with the Lord in all your what?",
+     "right": "Doings",
+     "wrong": [
+      "Battles",
+      "Meals"
+     ],
+     "ref": "Alma 37:37"
+    },
+    {
+     "q": "Alma tells Shiblon to bridle all his what?",
+     "right": "Passions",
+     "wrong": [
+      "Horses",
+      "Words only"
+     ],
+     "ref": "Alma 38:12"
+    },
+    {
+     "q": "Alma tells Shiblon not to pray like whom?",
+     "right": "The Zoramites",
+     "wrong": [
+      "The Lamanites",
+      "Moses"
+     ],
+     "ref": "Alma 38:13"
+    },
+    {
+     "q": "Corianton left his mission to follow whom?",
+     "right": "A woman named Isabel",
+     "wrong": [
+      "Korihor",
+      "Amalickiah"
+     ],
+     "ref": "Alma 39:3"
+    },
+    {
+     "q": "At the resurrection the soul joins what again?",
+     "right": "The body",
+     "wrong": [
+      "The angels",
+      "The earth"
+     ],
+     "ref": "Alma 40:23"
+    },
+    {
+     "q": "Alma says justice and what else both have their claim?",
+     "right": "Mercy",
+     "wrong": [
+      "Riches",
+      "Power"
+     ],
+     "ref": "Alma 42:24"
+    }
+   ],
+   "3": [
+    {
+     "q": "Whoever trusts God will be supported in what?",
+     "right": "Trials, troubles and afflictions",
+     "wrong": [
+      "Wealth",
+      "Wars only"
+     ],
+     "ref": "Alma 36:3"
+    },
+    {
+     "q": "Alma says he wished his soul and body would become what?",
+     "right": "Extinct",
+     "wrong": [
+      "Strong",
+      "Famous"
+     ],
+     "ref": "Alma 36:15"
+    },
+    {
+     "q": "What does Alma tell Helaman to keep hidden from the people?",
+     "right": "The secret oaths and plans of the destroyed people",
+     "wrong": [
+      "The location of Zarahemla",
+      "His own sins"
+     ],
+     "ref": "Alma 37:27-29"
+    },
+    {
+     "q": "How did the Liahona work?",
+     "right": "According to their faith",
+     "wrong": [
+      "By the sun",
+      "By magnets"
+     ],
+     "ref": "Alma 37:40"
+    },
+    {
+     "q": "Alma warns Shiblon not to be lifted up unto what?",
+     "right": "Pride",
+     "wrong": [
+      "Anger",
+      "Fear"
+     ],
+     "ref": "Alma 38:11"
+    },
+    {
+     "q": "Alma says Christ will come to take away what?",
+     "right": "The sins of the world",
+     "wrong": [
+      "The law",
+      "The Lamanites"
+     ],
+     "ref": "Alma 39:15"
+    },
+    {
+     "q": "Where do the spirits of the righteous go after death?",
+     "right": "Paradise",
+     "wrong": [
+      "Outer darkness",
+      "The earth"
+     ],
+     "ref": "Alma 40:12"
+    },
+    {
+     "q": "Restoration brings back good for good and what for evil?",
+     "right": "Evil",
+     "wrong": [
+      "Good",
+      "Nothing"
+     ],
+     "ref": "Alma 41:13"
+    },
+    {
+     "q": "Why was life made a time of probation?",
+     "right": "So people could repent",
+     "wrong": [
+      "So people could rest",
+      "So people could fight"
+     ],
+     "ref": "Alma 42:4"
+    }
+   ]
+  },
+  "16": {
+   "1": [
+    {
+     "q": "Who was the chief captain of the Nephites, only 25 years old?",
+     "right": "Moroni",
+     "wrong": [
+      "Helaman",
+      "Teancum"
+     ],
+     "ref": "Alma 43:16-17"
+    },
+    {
+     "q": "What did Moroni's army wear that the Lamanites didn't?",
+     "right": "Armor and thick clothing",
+     "wrong": [
+      "Crowns",
+      "Nothing"
+     ],
+     "ref": "Alma 43:19-21"
+    },
+    {
+     "q": "Who led the Lamanites against Moroni first?",
+     "right": "Zerahemnah",
+     "wrong": [
+      "Amalickiah",
+      "Ammoron"
+     ],
+     "ref": "Alma 43:5"
+    },
+    {
+     "q": "What did a soldier cut off of Zerahemnah's head?",
+     "right": "His scalp",
+     "wrong": [
+      "His crown",
+      "His beard"
+     ],
+     "ref": "Alma 44:12"
+    },
+    {
+     "q": "What did Moroni write on his coat?",
+     "right": "The title of liberty",
+     "wrong": [
+      "A map",
+      "His name"
+     ],
+     "ref": "Alma 46:12-13"
+    },
+    {
+     "q": "What did Moroni make the coat into?",
+     "right": "A flag on a pole",
+     "wrong": [
+      "A tent",
+      "A blanket"
+     ],
+     "ref": "Alma 46:12-13"
+    },
+    {
+     "q": "Who wanted to be king over the Nephites?",
+     "right": "Amalickiah",
+     "wrong": [
+      "Moroni",
+      "Pahoran"
+     ],
+     "ref": "Alma 46:4"
+    },
+    {
+     "q": "Where did Amalickiah run to?",
+     "right": "The Lamanites",
+     "wrong": [
+      "Zarahemla",
+      "The sea"
+     ],
+     "ref": "Alma 46:29"
+    },
+    {
+     "q": "How did Amalickiah become king of the Lamanites?",
+     "right": "By lies and murder",
+     "wrong": [
+      "By election",
+      "By a contest"
+     ],
+     "ref": "Alma 47:35"
+    }
+   ],
+   "2": [
+    {
+     "q": "Where did Moroni send to ask how to find the enemy?",
+     "right": "To Alma the prophet",
+     "wrong": [
+      "To the king",
+      "To the judges"
+     ],
+     "ref": "Alma 43:23"
+    },
+    {
+     "q": "What did the Nephites fight for?",
+     "right": "Homes, liberty, families and religion",
+     "wrong": [
+      "Gold",
+      "Land of others"
+     ],
+     "ref": "Alma 43:45"
+    },
+    {
+     "q": "What did Moroni ask the Lamanites to promise?",
+     "right": "To never fight them again",
+     "wrong": [
+      "To pay tribute",
+      "To leave forever"
+     ],
+     "ref": "Alma 44:6"
+    },
+    {
+     "q": "What did Alma tell Helaman to do with the records?",
+     "right": "Keep them and pass them on",
+     "wrong": [
+      "Bury them",
+      "Burn them"
+     ],
+     "ref": "Alma 45:2-8"
+    },
+    {
+     "q": "What happened to Alma at the end?",
+     "right": "He left and was never heard of again",
+     "wrong": [
+      "He was killed in war",
+      "He became king"
+     ],
+     "ref": "Alma 45:18"
+    },
+    {
+     "q": "What did the people do when they saw the title of liberty?",
+     "right": "Ran together and made a covenant",
+     "wrong": [
+      "Laughed",
+      "Hid"
+     ],
+     "ref": "Alma 46:21"
+    },
+    {
+     "q": "What did they throw at Moroni's feet?",
+     "right": "Their torn clothes",
+     "wrong": [
+      "Their swords",
+      "Their crowns"
+     ],
+     "ref": "Alma 46:21-22"
+    },
+    {
+     "q": "Who was the Lamanite leader Amalickiah tricked?",
+     "right": "Lehonti",
+     "wrong": [
+      "Lamoni",
+      "Gid"
+     ],
+     "ref": "Alma 47:10"
+    },
+    {
+     "q": "How did Amalickiah kill Lehonti?",
+     "right": "Slow poison",
+     "wrong": [
+      "A sword",
+      "A fall"
+     ],
+     "ref": "Alma 47:18"
+    }
+   ],
+   "3": [
+    {
+     "q": "What did Moroni use to prepare his people?",
+     "right": "Breastplates, shields and head-plates",
+     "wrong": [
+      "Horses and chariots",
+      "Walls only"
+     ],
+     "ref": "Alma 43:19"
+    },
+    {
+     "q": "Why did the Lamanites fight with such fury?",
+     "right": "Their leaders stirred up their anger",
+     "wrong": [
+      "They were hungry",
+      "They loved war"
+     ],
+     "ref": "Alma 43:44"
+    },
+    {
+     "q": "Moroni says God will support people as long as they are what?",
+     "right": "Faithful to him",
+     "wrong": [
+      "Rich",
+      "Strong"
+     ],
+     "ref": "Alma 44:4"
+    },
+    {
+     "q": "Alma prophesied that the Nephites would eventually do what?",
+     "right": "Dwindle in unbelief and be destroyed",
+     "wrong": [
+      "Rule forever",
+      "Return to Jerusalem"
+     ],
+     "ref": "Alma 45:10-11"
+    },
+    {
+     "q": "What remnant does Moroni compare the Nephites to?",
+     "right": "Joseph's coat",
+     "wrong": [
+      "Noah's ark",
+      "Moses' staff"
+     ],
+     "ref": "Alma 46:23-24"
+    },
+    {
+     "q": "What did Moroni call the land?",
+     "right": "A land of liberty",
+     "wrong": [
+      "A land of kings",
+      "A land of gold"
+     ],
+     "ref": "Alma 46:17"
+    },
+    {
+     "q": "How did Amalickiah get the Lamanite army?",
+     "right": "Got their leader killed",
+     "wrong": [
+      "Bought it",
+      "Won a duel"
+     ],
+     "ref": "Alma 47:18-19"
+    },
+    {
+     "q": "How did Amalickiah blame the Lamanite king's death?",
+     "right": "On the king's servants",
+     "wrong": [
+      "On Moroni",
+      "On a storm"
+     ],
+     "ref": "Alma 47:26-27"
+    },
+    {
+     "q": "Whom did Amalickiah marry?",
+     "right": "The Lamanite queen",
+     "wrong": [
+      "Moroni's sister",
+      "No one"
+     ],
+     "ref": "Alma 47:35"
+    }
+   ]
+  },
+  "17": {
+   "1": [
+    {
+     "q": "What did Amalickiah do from high towers?",
+     "right": "Stirred up the Lamanites to anger",
+     "wrong": [
+      "Prayed",
+      "Watched the stars"
+     ],
+     "ref": "Alma 48:1"
+    },
+    {
+     "q": "What did Moroni build around his cities?",
+     "right": "Walls and ditches of earth",
+     "wrong": [
+      "Moats of fire",
+      "Glass walls"
+     ],
+     "ref": "Alma 48:8"
+    },
+    {
+     "q": "If all men were like Moroni, what would happen to the devil?",
+     "right": "He would have no power",
+     "wrong": [
+      "He would win",
+      "Nothing"
+     ],
+     "ref": "Alma 48:17"
+    },
+    {
+     "q": "Which city did the Lamanites attack and lose?",
+     "right": "Noah",
+     "wrong": [
+      "Zarahemla",
+      "Bountiful"
+     ],
+     "ref": "Alma 49:12-25"
+    },
+    {
+     "q": "What did the angry Lamanite leader swear to do?",
+     "right": "Drink Moroni's blood",
+     "wrong": [
+      "Leave forever",
+      "Make peace"
+     ],
+     "ref": "Alma 49:27"
+    },
+    {
+     "q": "Who were the king-men?",
+     "right": "People who wanted a king",
+     "wrong": [
+      "Moroni's soldiers",
+      "Lamanite judges"
+     ],
+     "ref": "Alma 51:5"
+    },
+    {
+     "q": "Who killed Amalickiah in his tent?",
+     "right": "Teancum",
+     "wrong": [
+      "Moroni",
+      "Lehi"
+     ],
+     "ref": "Alma 51:34"
+    },
+    {
+     "q": "How did Teancum kill him?",
+     "right": "A javelin to the heart",
+     "wrong": [
+      "A sword",
+      "An arrow"
+     ],
+     "ref": "Alma 51:34"
+    },
+    {
+     "q": "Whom did the Lamanites make king after Amalickiah?",
+     "right": "His brother Ammoron",
+     "wrong": [
+      "Lehonti",
+      "Zerahemnah"
+     ],
+     "ref": "Alma 52:3"
+    }
+   ],
+   "2": [
+    {
+     "q": "Moroni taught people never to give up what?",
+     "right": "Their freedom",
+     "wrong": [
+      "Their land",
+      "Their weapons"
+     ],
+     "ref": "Alma 48:11"
+    },
+    {
+     "q": "What did Moroni build on top of the earth walls?",
+     "right": "Timbers and pickets",
+     "wrong": [
+      "Gold",
+      "Towers of fire"
+     ],
+     "ref": "Alma 50:2-3"
+    },
+    {
+     "q": "What did the Lamanites find at the city of Ammonihah?",
+     "right": "It was stronger than before",
+     "wrong": [
+      "It was empty",
+      "It was rich"
+     ],
+     "ref": "Alma 49:4"
+    },
+    {
+     "q": "Who was the chief judge who died, and his son Pahoran took over?",
+     "right": "Nephihah",
+     "wrong": [
+      "Alma",
+      "Helaman"
+     ],
+     "ref": "Alma 50:37-40"
+    },
+    {
+     "q": "What did the king-men refuse to do?",
+     "right": "Fight for their country",
+     "wrong": [
+      "Pay taxes",
+      "Pray"
+     ],
+     "ref": "Alma 51:13"
+    },
+    {
+     "q": "What did Moroni do to the king-men?",
+     "right": "Made them fight or face death",
+     "wrong": [
+      "Sent them away",
+      "Made one king"
+     ],
+     "ref": "Alma 51:15-20"
+    },
+    {
+     "q": "While Nephites were fighting each other, what did the Lamanites take?",
+     "right": "Many cities",
+     "wrong": [
+      "The plates",
+      "The temple"
+     ],
+     "ref": "Alma 51:26"
+    },
+    {
+     "q": "Teancum slipped into the camp at night to do what?",
+     "right": "Kill the enemy king",
+     "wrong": [
+      "Steal food",
+      "Find his brother"
+     ],
+     "ref": "Alma 51:33-34"
+    },
+    {
+     "q": "How did Moroni get the Lamanites out of the city of Mulek?",
+     "right": "Tricked them into chasing a small army",
+     "wrong": [
+      "Burned it",
+      "Asked nicely"
+     ],
+     "ref": "Alma 52:21-24"
+    }
+   ],
+   "3": [
+    {
+     "q": "Moroni was a man who did not delight in what?",
+     "right": "Bloodshed",
+     "wrong": [
+      "Peace",
+      "Prayer"
+     ],
+     "ref": "Alma 48:11"
+    },
+    {
+     "q": "The Nephites were taught to defend themselves but never to do what?",
+     "right": "Strike first unless defending",
+     "wrong": [
+      "Pray",
+      "Build walls"
+     ],
+     "ref": "Alma 48:14"
+    },
+    {
+     "q": "Besides Moroni, who else were men of God preaching?",
+     "right": "Helaman and his brothers",
+     "wrong": [
+      "The king-men",
+      "Amalickiah"
+     ],
+     "ref": "Alma 48:19"
+    },
+    {
+     "q": "Why did the Lamanites' chief captains get angry at the city of Noah?",
+     "right": "They couldn't get in",
+     "wrong": [
+      "They lost their map",
+      "They were tired"
+     ],
+     "ref": "Alma 49:13-25"
+    },
+    {
+     "q": "What did Moroni say about times of peace for the Nephites?",
+     "right": "Never a happier time",
+     "wrong": [
+      "They were all rich",
+      "No one prayed"
+     ],
+     "ref": "Alma 50:23"
+    },
+    {
+     "q": "What did Morianton's people fight over with the people of Lehi?",
+     "right": "Land",
+     "wrong": [
+      "Gold",
+      "Water"
+     ],
+     "ref": "Alma 50:26"
+    },
+    {
+     "q": "Who brought Morianton's people back?",
+     "right": "Teancum",
+     "wrong": [
+      "Moroni himself",
+      "Helaman"
+     ],
+     "ref": "Alma 50:35"
+    },
+    {
+     "q": "What were the free-men?",
+     "right": "People who wanted to keep the judges",
+     "wrong": [
+      "A Lamanite army",
+      "Former slaves"
+     ],
+     "ref": "Alma 51:6"
+    },
+    {
+     "q": "How did Moroni's plan at Mulek trap the Lamanites?",
+     "right": "Between two Nephite armies",
+     "wrong": [
+      "In a river",
+      "In a cave"
+     ],
+     "ref": "Alma 52:31-34"
+    }
+   ]
+  },
+  "18": {
+   "1": [
+    {
+     "q": "How many young men did Helaman lead?",
+     "right": "2,000",
+     "wrong": [
+      "200",
+      "20,000"
+     ],
+     "ref": "Alma 53:22"
+    },
+    {
+     "q": "Whose sons were they?",
+     "right": "The people of Ammon",
+     "wrong": [
+      "The king-men",
+      "Moroni"
+     ],
+     "ref": "Alma 53:16"
+    },
+    {
+     "q": "Who taught the young men to have faith?",
+     "right": "Their mothers",
+     "wrong": [
+      "Their teachers",
+      "Their kings"
+     ],
+     "ref": "Alma 56:47"
+    },
+    {
+     "q": "What did the mothers teach would happen if they did not doubt?",
+     "right": "God would deliver them",
+     "wrong": [
+      "They would get rich",
+      "They would be kings"
+     ],
+     "ref": "Alma 56:47"
+    },
+    {
+     "q": "What did Helaman call them?",
+     "right": "His sons",
+     "wrong": [
+      "His soldiers",
+      "His servants"
+     ],
+     "ref": "Alma 56:46"
+    },
+    {
+     "q": "How many of the 2,000 died in the first big battle?",
+     "right": "None",
+     "wrong": [
+      "Half",
+      "100"
+     ],
+     "ref": "Alma 56:56"
+    },
+    {
+     "q": "How many more young men joined later?",
+     "right": "60",
+     "wrong": [
+      "600",
+      "6"
+     ],
+     "ref": "Alma 57:6"
+    },
+    {
+     "q": "After the hardest battle, how many were wounded?",
+     "right": "All of them",
+     "wrong": [
+      "None",
+      "Ten"
+     ],
+     "ref": "Alma 57:25"
+    },
+    {
+     "q": "How many of them were killed?",
+     "right": "Not one",
+     "wrong": [
+      "200",
+      "Half"
+     ],
+     "ref": "Alma 57:25"
+    }
+   ],
+   "2": [
+    {
+     "q": "Why didn't the fathers fight?",
+     "right": "They had promised never to shed blood",
+     "wrong": [
+      "They were too old",
+      "They were sick"
+     ],
+     "ref": "Alma 53:13-15"
+    },
+    {
+     "q": "What kind of young men were they?",
+     "right": "Brave, strong and true at all times",
+     "wrong": [
+      "Rich and lazy",
+      "Tired"
+     ],
+     "ref": "Alma 53:20-21"
+    },
+    {
+     "q": "What did Moroni and Ammoron trade letters about?",
+     "right": "Trading prisoners",
+     "wrong": [
+      "Food",
+      "Gold"
+     ],
+     "ref": "Alma 54:1-2"
+    },
+    {
+     "q": "How did Moroni free the prisoners in Gid?",
+     "right": "Gave the guards wine",
+     "wrong": [
+      "Climbed the walls",
+      "Dug a tunnel"
+     ],
+     "ref": "Alma 55:8-16"
+    },
+    {
+     "q": "Who brought the wine to the guards?",
+     "right": "Laman, a Nephite who had been a Lamanite",
+     "wrong": [
+      "Teancum",
+      "Moroni"
+     ],
+     "ref": "Alma 55:5"
+    },
+    {
+     "q": "Where did Helaman's sons lead the Lamanite army away from?",
+     "right": "Antiparah",
+     "wrong": [
+      "Zarahemla",
+      "Nephi"
+     ],
+     "ref": "Alma 56:30-36"
+    },
+    {
+     "q": "What city did Helaman's army take back?",
+     "right": "Cumeni",
+     "wrong": [
+      "Bountiful",
+      "Jershon"
+     ],
+     "ref": "Alma 57:7-12"
+    },
+    {
+     "q": "What were Helaman's soldiers short of?",
+     "right": "Food and soldiers",
+     "wrong": [
+      "Swords",
+      "Shoes"
+     ],
+     "ref": "Alma 58:7"
+    },
+    {
+     "q": "How did they take Manti?",
+     "right": "Tricked the Lamanites into leaving it",
+     "wrong": [
+      "Fought at the gate",
+      "Waited for them to starve"
+     ],
+     "ref": "Alma 58:16-28"
+    }
+   ],
+   "3": [
+    {
+     "q": "What did the young men covenant to fight for?",
+     "right": "The liberty of the Nephites",
+     "wrong": [
+      "Gold",
+      "Their own land"
+     ],
+     "ref": "Alma 53:17"
+    },
+    {
+     "q": "What was Ammoron's claim in his letter?",
+     "right": "The Nephites stole the right to rule",
+     "wrong": [
+      "He wanted peace",
+      "He was sorry"
+     ],
+     "ref": "Alma 54:17"
+    },
+    {
+     "q": "Moroni would trade prisoners only if what?",
+     "right": "A man, his wife and kids for one soldier",
+     "wrong": [
+      "Gold was added",
+      "They gave up the land"
+     ],
+     "ref": "Alma 54:11"
+    },
+    {
+     "q": "Why did Moroni refuse to kill the drunk guards?",
+     "right": "He did not delight in murder",
+     "wrong": [
+      "He forgot",
+      "They escaped"
+     ],
+     "ref": "Alma 55:19"
+    },
+    {
+     "q": "The young men thought more of their fathers' liberty than of what?",
+     "right": "Their lives",
+     "wrong": [
+      "Gold",
+      "Fame"
+     ],
+     "ref": "Alma 56:47"
+    },
+    {
+     "q": "Helaman says the young men obeyed every command with what?",
+     "right": "Exactness",
+     "wrong": [
+      "Fear",
+      "Complaints"
+     ],
+     "ref": "Alma 57:21"
+    },
+    {
+     "q": "Why were the prisoners at Cumeni a problem?",
+     "right": "Too many to guard and feed",
+     "wrong": [
+      "They were sick",
+      "They were kings"
+     ],
+     "ref": "Alma 57:13-16"
+    },
+    {
+     "q": "What did Helaman's army receive when they prayed for help?",
+     "right": "Peace and assurance",
+     "wrong": [
+      "An army of angels",
+      "Food from heaven"
+     ],
+     "ref": "Alma 58:11"
+    },
+    {
+     "q": "Helaman's letter is written to whom?",
+     "right": "Moroni",
+     "wrong": [
+      "Pahoran",
+      "Ammon"
+     ],
+     "ref": "Alma 56:1"
+    }
+   ]
+  },
+  "19": {
+   "1": [
+    {
+     "q": "Moroni wrote an angry letter to whom?",
+     "right": "Pahoran",
+     "wrong": [
+      "Helaman",
+      "Ammoron"
+     ],
+     "ref": "Alma 60:1"
+    },
+    {
+     "q": "Why was Moroni angry?",
+     "right": "The armies got no food or soldiers",
+     "wrong": [
+      "He lost a battle",
+      "He was sick"
+     ],
+     "ref": "Alma 60:2-9"
+    },
+    {
+     "q": "Why couldn't Pahoran send help?",
+     "right": "Rebels had taken Zarahemla",
+     "wrong": [
+      "He was asleep",
+      "He didn't care"
+     ],
+     "ref": "Alma 61:3-8"
+    },
+    {
+     "q": "How did Pahoran answer Moroni's anger?",
+     "right": "He was not angry",
+     "wrong": [
+      "He yelled back",
+      "He quit"
+     ],
+     "ref": "Alma 61:9"
+    },
+    {
+     "q": "Who died after throwing a javelin at Ammoron?",
+     "right": "Teancum",
+     "wrong": [
+      "Moroni",
+      "Lehi"
+     ],
+     "ref": "Alma 62:36"
+    },
+    {
+     "q": "Who sailed north in ships?",
+     "right": "Hagoth's people",
+     "wrong": [
+      "Moroni",
+      "Helaman"
+     ],
+     "ref": "Alma 63:5-6"
+    },
+    {
+     "q": "Who was killed while sitting as chief judge?",
+     "right": "Pahoran's son Pacumeni",
+     "wrong": [
+      "Moroni",
+      "Helaman"
+     ],
+     "ref": "Helaman 1:21"
+    },
+    {
+     "q": "Who was the founder of the secret band of robbers?",
+     "right": "Gadianton",
+     "wrong": [
+      "Teancum",
+      "Lehi"
+     ],
+     "ref": "Helaman 2:4"
+    },
+    {
+     "q": "What did Helaman's servant stop?",
+     "right": "A plan to murder Helaman",
+     "wrong": [
+      "A war",
+      "A flood"
+     ],
+     "ref": "Helaman 2:6-9"
+    }
+   ],
+   "2": [
+    {
+     "q": "What did Moroni threaten to do if help didn't come?",
+     "right": "March on the government",
+     "wrong": [
+      "Quit",
+      "Join the Lamanites"
+     ],
+     "ref": "Alma 60:25-30"
+    },
+    {
+     "q": "What did the rebels in Zarahemla want?",
+     "right": "A king",
+     "wrong": [
+      "Peace",
+      "More gold"
+     ],
+     "ref": "Alma 61:4-8"
+    },
+    {
+     "q": "Who was the rebels' king?",
+     "right": "Pachus",
+     "wrong": [
+      "Ammoron",
+      "Amalickiah"
+     ],
+     "ref": "Alma 62:6"
+    },
+    {
+     "q": "What happened at the end of the long war?",
+     "right": "Peace, and many were humble",
+     "wrong": [
+      "Nephites lost",
+      "A new king"
+     ],
+     "ref": "Alma 62:41-42"
+    },
+    {
+     "q": "What did Moroni do after the war?",
+     "right": "Went home to live in peace",
+     "wrong": [
+      "Became king",
+      "Sailed away"
+     ],
+     "ref": "Alma 62:43"
+    },
+    {
+     "q": "Who received the sacred records after Helaman?",
+     "right": "Shiblon",
+     "wrong": [
+      "Moroni",
+      "Pahoran"
+     ],
+     "ref": "Alma 63:1"
+    },
+    {
+     "q": "Who was the Gadianton who murdered the chief judge?",
+     "right": "Kishkumen",
+     "wrong": [
+      "Moronihah",
+      "Coriantumr"
+     ],
+     "ref": "Helaman 1:9"
+    },
+    {
+     "q": "Which Lamanite army leader marched into Zarahemla?",
+     "right": "Coriantumr",
+     "wrong": [
+      "Amalickiah",
+      "Zerahemnah"
+     ],
+     "ref": "Helaman 1:15-22"
+    },
+    {
+     "q": "Which son of Helaman became chief judge?",
+     "right": "Nephi",
+     "wrong": [
+      "Lehi",
+      "Moroni"
+     ],
+     "ref": "Helaman 3:37"
+    }
+   ],
+   "3": [
+    {
+     "q": "Moroni says God will not let the righteous be slain for what?",
+     "right": "Nothing; they enter his rest",
+     "wrong": [
+      "Their mistakes",
+      "Their money"
+     ],
+     "ref": "Alma 60:13"
+    },
+    {
+     "q": "Pahoran says he is glad in what part of Moroni's letter?",
+     "right": "The greatness of his heart",
+     "wrong": [
+      "His threats",
+      "His fame"
+     ],
+     "ref": "Alma 61:9"
+    },
+    {
+     "q": "What did the long war do to many people?",
+     "right": "Some hardened, some softened",
+     "wrong": [
+      "All became humble",
+      "All became wicked"
+     ],
+     "ref": "Alma 62:41"
+    },
+    {
+     "q": "What does Moroni's son lead after Moroni?",
+     "right": "The armies",
+     "wrong": [
+      "The church",
+      "The ships"
+     ],
+     "ref": "Alma 62:43"
+    },
+    {
+     "q": "What did Pahoran's sons fight over?",
+     "right": "The judgment seat",
+     "wrong": [
+      "Land",
+      "The plates"
+     ],
+     "ref": "Helaman 1:2-4"
+    },
+    {
+     "q": "The Gadiantons kept their secrets by what?",
+     "right": "Oaths and covenants",
+     "wrong": [
+      "Locks",
+      "Money"
+     ],
+     "ref": "Helaman 1:11"
+    },
+    {
+     "q": "The book says Gadianton would prove the overthrow of whom?",
+     "right": "The Nephites",
+     "wrong": [
+      "The Lamanites",
+      "The Jaredites"
+     ],
+     "ref": "Helaman 2:13"
+    },
+    {
+     "q": "Many people moved where in Helaman 3?",
+     "right": "The land northward",
+     "wrong": [
+      "Across the sea",
+      "Jerusalem"
+     ],
+     "ref": "Helaman 3:3-4"
+    },
+    {
+     "q": "Why did the Nephites lose half their land?",
+     "right": "Pride and wickedness",
+     "wrong": [
+      "No soldiers",
+      "A flood"
+     ],
+     "ref": "Helaman 4:11-13"
+    }
+   ]
+  },
+  "20": {
+   "1": [
+    {
+     "q": "Helaman told his sons to remember what?",
+     "right": "Their names, from good ancestors",
+     "wrong": [
+      "A secret",
+      "A song"
+     ],
+     "ref": "Helaman 5:6"
+    },
+    {
+     "q": "On what rock must we build our foundation?",
+     "right": "Christ",
+     "wrong": [
+      "Sand",
+      "The temple"
+     ],
+     "ref": "Helaman 5:12"
+    },
+    {
+     "q": "What surrounded Nephi and Lehi in prison?",
+     "right": "Fire",
+     "wrong": [
+      "Water",
+      "Snakes"
+     ],
+     "ref": "Helaman 5:23"
+    },
+    {
+     "q": "What covered the people in the prison?",
+     "right": "A cloud of darkness",
+     "wrong": [
+      "Snow",
+      "Smoke from a fire"
+     ],
+     "ref": "Helaman 5:28"
+    },
+    {
+     "q": "What voice did they hear?",
+     "right": "A still voice of perfect mildness",
+     "wrong": [
+      "A loud shout",
+      "Thunder"
+     ],
+     "ref": "Helaman 5:30"
+    },
+    {
+     "q": "Where did Nephi pray in his garden?",
+     "right": "On a tower",
+     "wrong": [
+      "Under a tree",
+      "In a cave"
+     ],
+     "ref": "Helaman 7:10"
+    },
+    {
+     "q": "Nephi said the chief judge was killed by whom?",
+     "right": "His brother",
+     "wrong": [
+      "A Lamanite",
+      "A lion"
+     ],
+     "ref": "Helaman 8:27"
+    },
+    {
+     "q": "What did God give Nephi the power to do?",
+     "right": "Seal and loose on earth and heaven",
+     "wrong": [
+      "Fly",
+      "Become king"
+     ],
+     "ref": "Helaman 10:7"
+    },
+    {
+     "q": "What did Nephi ask God to send to stop the war?",
+     "right": "A famine",
+     "wrong": [
+      "A flood",
+      "Fire"
+     ],
+     "ref": "Helaman 11:4"
+    }
+   ],
+   "2": [
+    {
+     "q": "What were Helaman's two sons named?",
+     "right": "Nephi and Lehi",
+     "wrong": [
+      "Ammon and Aaron",
+      "Alma and Amulek"
+     ],
+     "ref": "Helaman 5:6"
+    },
+    {
+     "q": "How many Lamanites were converted after the prison?",
+     "right": "About 300",
+     "wrong": [
+      "Three",
+      "3,000,000"
+     ],
+     "ref": "Helaman 5:49"
+    },
+    {
+     "q": "Who explained to the Lamanites what to do?",
+     "right": "Aminadab",
+     "wrong": [
+      "Ammon",
+      "Abish"
+     ],
+     "ref": "Helaman 5:35-41"
+    },
+    {
+     "q": "What did the Lamanites do with their weapons?",
+     "right": "Laid them down",
+     "wrong": [
+      "Kept them",
+      "Sold them"
+     ],
+     "ref": "Helaman 5:51-52"
+    },
+    {
+     "q": "When Nephi prayed on his tower, who gathered?",
+     "right": "A crowd of people",
+     "wrong": [
+      "An army",
+      "Angels"
+     ],
+     "ref": "Helaman 7:11"
+    },
+    {
+     "q": "Who was murdered at the judgment seat?",
+     "right": "Seezoram",
+     "wrong": [
+      "Pahoran",
+      "Kishkumen"
+     ],
+     "ref": "Helaman 9:3"
+    },
+    {
+     "q": "What did Nephi say they would find on Seantum's cloak?",
+     "right": "Blood",
+     "wrong": [
+      "Mud",
+      "Gold"
+     ],
+     "ref": "Helaman 9:31"
+    },
+    {
+     "q": "Why did God trust Nephi with great power?",
+     "right": "He would not ask anything against God's will",
+     "wrong": [
+      "He was rich",
+      "He was strong"
+     ],
+     "ref": "Helaman 10:5"
+    },
+    {
+     "q": "How long did the famine last before Nephi asked for rain?",
+     "right": "About two to three years",
+     "wrong": [
+      "Two days",
+      "Ten years"
+     ],
+     "ref": "Helaman 11:5-17"
+    }
+   ],
+   "3": [
+    {
+     "q": "Helaman says the devil's mighty winds will have no power over whom?",
+     "right": "Those built on Christ",
+     "wrong": [
+      "Kings",
+      "The rich"
+     ],
+     "ref": "Helaman 5:12"
+    },
+    {
+     "q": "Why couldn't the Lamanites move from the prison?",
+     "right": "Fear held them",
+     "wrong": [
+      "Chains",
+      "They were asleep"
+     ],
+     "ref": "Helaman 5:34"
+    },
+    {
+     "q": "What did Aminadab tell the people to do?",
+     "right": "Repent and cry unto the voice",
+     "wrong": [
+      "Run away",
+      "Fight"
+     ],
+     "ref": "Helaman 5:41"
+    },
+    {
+     "q": "In Helaman 6, which people became more righteous?",
+     "right": "The Lamanites",
+     "wrong": [
+      "The Nephites",
+      "The Jaredites"
+     ],
+     "ref": "Helaman 6:34-36"
+    },
+    {
+     "q": "Nephi said the Lamanites would be better off at judgment because why?",
+     "right": "They hadn't sinned against so much light",
+     "wrong": [
+      "They were richer",
+      "They were older"
+     ],
+     "ref": "Helaman 7:23-24"
+    },
+    {
+     "q": "Why were the five men sent to the judgment seat arrested?",
+     "right": "People thought they did the murder",
+     "wrong": [
+      "They stole",
+      "They were Lamanites"
+     ],
+     "ref": "Helaman 9:7-9"
+    },
+    {
+     "q": "The book says people are less than the dust because what?",
+     "right": "The dust obeys God",
+     "wrong": [
+      "It's older",
+      "It's heavier"
+     ],
+     "ref": "Helaman 12:7-8"
+    },
+    {
+     "q": "When people prosper, the book says they often forget whom?",
+     "right": "God",
+     "wrong": [
+      "Their names",
+      "Their kings"
+     ],
+     "ref": "Helaman 12:2"
+    },
+    {
+     "q": "Nephi asks God to turn away what after the famine?",
+     "right": "His anger",
+     "wrong": [
+      "The rain",
+      "The Lamanites"
+     ],
+     "ref": "Helaman 11:11"
+    }
+   ]
+  },
+  "21": {
+   "1": [
+    {
+     "q": "Who preached from the city wall?",
+     "right": "Samuel the Lamanite",
+     "wrong": [
+      "Nephi",
+      "Alma"
+     ],
+     "ref": "Helaman 13:4"
+    },
+    {
+     "q": "What did the people shoot at Samuel?",
+     "right": "Arrows and stones",
+     "wrong": [
+      "Water",
+      "Nothing"
+     ],
+     "ref": "Helaman 16:2"
+    },
+    {
+     "q": "Did the arrows hit him?",
+     "right": "No",
+     "wrong": [
+      "Yes",
+      "Only one"
+     ],
+     "ref": "Helaman 16:2"
+    },
+    {
+     "q": "Samuel said there would be no darkness for how long when Christ was born?",
+     "right": "A day, a night and a day",
+     "wrong": [
+      "A week",
+      "A year"
+     ],
+     "ref": "Helaman 14:4"
+    },
+    {
+     "q": "What new thing would appear in the sky?",
+     "right": "A new star",
+     "wrong": [
+      "A new moon",
+      "A rainbow"
+     ],
+     "ref": "Helaman 14:5"
+    },
+    {
+     "q": "What did the unbelievers plan to do if the sign didn't come?",
+     "right": "Kill the believers",
+     "wrong": [
+      "Leave",
+      "Have a party"
+     ],
+     "ref": "3 Nephi 1:9"
+    },
+    {
+     "q": "Who prayed all day for his people?",
+     "right": "Nephi",
+     "wrong": [
+      "Mormon",
+      "Samuel"
+     ],
+     "ref": "3 Nephi 1:11-12"
+    },
+    {
+     "q": "What did the Lord tell Nephi?",
+     "right": "Tomorrow I come into the world",
+     "wrong": [
+      "Wait ten years",
+      "Hide"
+     ],
+     "ref": "3 Nephi 1:13"
+    },
+    {
+     "q": "Who led the robbers against the Nephites?",
+     "right": "Giddianhi",
+     "wrong": [
+      "Moroni",
+      "Samuel"
+     ],
+     "ref": "3 Nephi 3:1"
+    }
+   ],
+   "2": [
+    {
+     "q": "Samuel says the people's riches would become what?",
+     "right": "Slippery",
+     "wrong": [
+      "Gold",
+      "Heavy"
+     ],
+     "ref": "Helaman 13:31"
+    },
+    {
+     "q": "In how many years would Christ be born, Samuel said?",
+     "right": "Five",
+     "wrong": [
+      "Fifty",
+      "Five hundred"
+     ],
+     "ref": "Helaman 14:2"
+    },
+    {
+     "q": "What sign of Christ's death would come?",
+     "right": "Three days of darkness",
+     "wrong": [
+      "A big star",
+      "A rainbow"
+     ],
+     "ref": "Helaman 14:20-27"
+    },
+    {
+     "q": "Who was baptized after believing Samuel?",
+     "right": "Many people, by Nephi",
+     "wrong": [
+      "No one",
+      "Only kings"
+     ],
+     "ref": "Helaman 16:1"
+    },
+    {
+     "q": "What did Samuel do after the arrows failed?",
+     "right": "Jumped down and fled home",
+     "wrong": [
+      "Stayed and fought",
+      "Gave up"
+     ],
+     "ref": "Helaman 16:7"
+    },
+    {
+     "q": "Who gathered all the Nephites into one place?",
+     "right": "Lachoneus",
+     "wrong": [
+      "Giddianhi",
+      "Nephi"
+     ],
+     "ref": "3 Nephi 3:13-22"
+    },
+    {
+     "q": "Who was the Nephite general against the robbers?",
+     "right": "Gidgiddoni",
+     "wrong": [
+      "Moroni",
+      "Teancum"
+     ],
+     "ref": "3 Nephi 3:18"
+    },
+    {
+     "q": "Who was hanged after the robbers lost?",
+     "right": "Zemnarihah",
+     "wrong": [
+      "Giddianhi",
+      "Lachoneus"
+     ],
+     "ref": "3 Nephi 4:28"
+    },
+    {
+     "q": "Why did the people split into tribes in 3 Nephi 7?",
+     "right": "Wicked leaders destroyed the government",
+     "wrong": [
+      "A flood",
+      "A new king"
+     ],
+     "ref": "3 Nephi 7:2"
+    }
+   ],
+   "3": [
+    {
+     "q": "Samuel says the Lamanites are a more what people now?",
+     "right": "Righteous",
+     "wrong": [
+      "Wicked",
+      "Rich"
+     ],
+     "ref": "Helaman 15:5-6"
+    },
+    {
+     "q": "Why did Samuel say people receive prophets who flatter them?",
+     "right": "They tell them their wickedness is fine",
+     "wrong": [
+      "They are prophets",
+      "They are rich"
+     ],
+     "ref": "Helaman 13:27-28"
+    },
+    {
+     "q": "Samuel says you are free to act for what?",
+     "right": "Yourselves",
+     "wrong": [
+      "Your king",
+      "Your judge"
+     ],
+     "ref": "Helaman 14:30"
+    },
+    {
+     "q": "Why did some say the signs were just guesses?",
+     "right": "To keep people from believing",
+     "wrong": [
+      "They were scientists",
+      "Samuel told them"
+     ],
+     "ref": "Helaman 16:15-22"
+    },
+    {
+     "q": "What did Nephi hear the day before Christ's birth?",
+     "right": "The voice of the Lord",
+     "wrong": [
+      "An earthquake",
+      "An angel's song"
+     ],
+     "ref": "3 Nephi 1:12-13"
+    },
+    {
+     "q": "After the sign, what began the Nephite calendar?",
+     "right": "The sign of Christ's birth",
+     "wrong": [
+      "A war",
+      "A new king"
+     ],
+     "ref": "3 Nephi 2:8"
+    },
+    {
+     "q": "Giddianhi's letter praised whose firmness?",
+     "right": "The Nephites'",
+     "wrong": [
+      "His own men's",
+      "The Lamanites'"
+     ],
+     "ref": "3 Nephi 3:2"
+    },
+    {
+     "q": "Why did the robbers lose in 3 Nephi 4?",
+     "right": "They had no food to stay",
+     "wrong": [
+      "They got lost",
+      "They were afraid of horses"
+     ],
+     "ref": "3 Nephi 4:3-20"
+    },
+    {
+     "q": "After the robbers were beaten, the people did what?",
+     "right": "Praised God",
+     "wrong": [
+      "Made a king",
+      "Moved away"
+     ],
+     "ref": "3 Nephi 4:31-33"
+    }
+   ]
+  },
+  "22": {
+   "1": [
+    {
+     "q": "What happened when Christ died?",
+     "right": "Storms, earthquakes and darkness",
+     "wrong": [
+      "A big party",
+      "Nothing"
+     ],
+     "ref": "3 Nephi 8:5-6"
+    },
+    {
+     "q": "How long was the darkness?",
+     "right": "Three days",
+     "wrong": [
+      "Three hours",
+      "Three weeks"
+     ],
+     "ref": "3 Nephi 8:23"
+    },
+    {
+     "q": "Where did the people gather?",
+     "right": "Around the temple in Bountiful",
+     "wrong": [
+      "At the sea",
+      "In Zarahemla"
+     ],
+     "ref": "3 Nephi 11:1"
+    },
+    {
+     "q": "Who came down out of heaven?",
+     "right": "Jesus Christ",
+     "wrong": [
+      "Moses",
+      "An eagle"
+     ],
+     "ref": "3 Nephi 11:8"
+    },
+    {
+     "q": "What did the people feel in his hands and feet?",
+     "right": "The prints of the nails",
+     "wrong": [
+      "Gold rings",
+      "Nothing"
+     ],
+     "ref": "3 Nephi 11:14-15"
+    },
+    {
+     "q": "How many disciples did Jesus choose?",
+     "right": "Twelve",
+     "wrong": [
+      "Two",
+      "Seven"
+     ],
+     "ref": "3 Nephi 12:1"
+    },
+    {
+     "q": "Jesus says you are the light of what?",
+     "right": "This people / the world",
+     "wrong": [
+      "The moon",
+      "The sea"
+     ],
+     "ref": "3 Nephi 12:14"
+    },
+    {
+     "q": "Whom did Jesus bless one by one?",
+     "right": "The little ones",
+     "wrong": [
+      "Only kings",
+      "Only the twelve"
+     ],
+     "ref": "3 Nephi 17:21"
+    },
+    {
+     "q": "Who came down to circle the little ones?",
+     "right": "Angels",
+     "wrong": [
+      "Birds",
+      "Soldiers"
+     ],
+     "ref": "3 Nephi 17:24"
+    }
+   ],
+   "2": [
+    {
+     "q": "Which great city sank into the depths of the sea?",
+     "right": "Moroni",
+     "wrong": [
+      "Zarahemla",
+      "Bountiful"
+     ],
+     "ref": "3 Nephi 9:4"
+    },
+    {
+     "q": "Which city was burned?",
+     "right": "Zarahemla",
+     "wrong": [
+      "Bountiful",
+      "Gideon"
+     ],
+     "ref": "3 Nephi 9:3"
+    },
+    {
+     "q": "How many times did the people hear the voice before understanding?",
+     "right": "Three",
+     "wrong": [
+      "One",
+      "Ten"
+     ],
+     "ref": "3 Nephi 11:3-6"
+    },
+    {
+     "q": "What did the Father say about Jesus?",
+     "right": "This is my Beloved Son",
+     "wrong": [
+      "Go home",
+      "Be quiet"
+     ],
+     "ref": "3 Nephi 11:7"
+    },
+    {
+     "q": "Whom did Jesus call first and give power to baptize?",
+     "right": "Nephi",
+     "wrong": [
+      "Mormon",
+      "Samuel"
+     ],
+     "ref": "3 Nephi 11:18-21"
+    },
+    {
+     "q": "Jesus says there should be no what among them?",
+     "right": "Disputations",
+     "wrong": [
+      "Prayer",
+      "Songs"
+     ],
+     "ref": "3 Nephi 11:28"
+    },
+    {
+     "q": "How did Jesus heal people?",
+     "right": "He healed every one brought to him",
+     "wrong": [
+      "Only a few",
+      "With medicine"
+     ],
+     "ref": "3 Nephi 17:9"
+    },
+    {
+     "q": "What happened when Jesus prayed for the people?",
+     "right": "No tongue could speak it",
+     "wrong": [
+      "It rained",
+      "They slept"
+     ],
+     "ref": "3 Nephi 17:15-17"
+    },
+    {
+     "q": "What did Jesus do when he finished blessing the kids?",
+     "right": "Wept",
+     "wrong": [
+      "Left",
+      "Laughed"
+     ],
+     "ref": "3 Nephi 17:21-22"
+    }
+   ],
+   "3": [
+    {
+     "q": "The voice in the darkness said the more righteous were what?",
+     "right": "Spared",
+     "wrong": [
+      "Lost",
+      "Taken"
+     ],
+     "ref": "3 Nephi 9:13"
+    },
+    {
+     "q": "Christ says he will receive the sacrifice of what kind of heart?",
+     "right": "A broken heart and contrite spirit",
+     "wrong": [
+      "A rich heart",
+      "A proud heart"
+     ],
+     "ref": "3 Nephi 9:20"
+    },
+    {
+     "q": "Jesus says the law of Moses is what?",
+     "right": "Fulfilled in him",
+     "wrong": [
+      "Gone forever",
+      "Forgotten"
+     ],
+     "ref": "3 Nephi 15:4-5"
+    },
+    {
+     "q": "Who were the 'other sheep' Jesus mentioned to the Jews?",
+     "right": "The people in the Americas",
+     "wrong": [
+      "Lamanite flocks",
+      "Angels"
+     ],
+     "ref": "3 Nephi 15:21"
+    },
+    {
+     "q": "Jesus asks the people to go home and do what?",
+     "right": "Ponder and pray",
+     "wrong": [
+      "Sleep",
+      "Build"
+     ],
+     "ref": "3 Nephi 17:3"
+    },
+    {
+     "q": "Why did Jesus stay longer?",
+     "right": "He saw they wanted him to",
+     "wrong": [
+      "He was tired",
+      "It rained"
+     ],
+     "ref": "3 Nephi 17:5-6"
+    },
+    {
+     "q": "What does Jesus say is his doctrine?",
+     "right": "Repent, be baptized, believe",
+     "wrong": [
+      "Build temples",
+      "Fight"
+     ],
+     "ref": "3 Nephi 11:32-35"
+    },
+    {
+     "q": "Jesus tells them to love whom?",
+     "right": "Their enemies",
+     "wrong": [
+      "Only friends",
+      "Only family"
+     ],
+     "ref": "3 Nephi 12:44"
+    },
+    {
+     "q": "Jesus told the people to be perfect, like whom?",
+     "right": "Him and the Father",
+     "wrong": [
+      "The twelve",
+      "Moses"
+     ],
+     "ref": "3 Nephi 12:48"
+    }
+   ]
+  },
+  "23": {
+   "1": [
+    {
+     "q": "What did Jesus give the people to eat and drink?",
+     "right": "Bread and wine",
+     "wrong": [
+      "Fish",
+      "Honey"
+     ],
+     "ref": "3 Nephi 18:1-8"
+    },
+    {
+     "q": "Jesus says to pray to the Father in whose name?",
+     "right": "Jesus'",
+     "wrong": [
+      "Moses'",
+      "Nephi's"
+     ],
+     "ref": "3 Nephi 18:19"
+    },
+    {
+     "q": "The disciples were baptized and filled with what?",
+     "right": "The Holy Ghost and fire",
+     "wrong": [
+      "Water",
+      "Food"
+     ],
+     "ref": "3 Nephi 19:13"
+    },
+    {
+     "q": "What did the faces of the disciples do when Jesus prayed?",
+     "right": "Shone white",
+     "wrong": [
+      "Turned red",
+      "Hid"
+     ],
+     "ref": "3 Nephi 19:25"
+    },
+    {
+     "q": "Who missed writing about Samuel's prophecy?",
+     "right": "Nephi was reminded to add it",
+     "wrong": [
+      "Mormon",
+      "No one"
+     ],
+     "ref": "3 Nephi 23:9-13"
+    },
+    {
+     "q": "What did Jesus name the church?",
+     "right": "After his own name",
+     "wrong": [
+      "After Nephi",
+      "After Mormon"
+     ],
+     "ref": "3 Nephi 27:7-8"
+    },
+    {
+     "q": "How many disciples asked to stay on earth until Jesus comes again?",
+     "right": "Three",
+     "wrong": [
+      "Nine",
+      "Twelve"
+     ],
+     "ref": "3 Nephi 28:6"
+    },
+    {
+     "q": "What could not hurt the Three Nephites?",
+     "right": "Prisons, fire and wild beasts",
+     "wrong": [
+      "Nothing",
+      "Only water"
+     ],
+     "ref": "3 Nephi 28:19-22"
+    },
+    {
+     "q": "What did the other nine want?",
+     "right": "To come to Jesus when they died",
+     "wrong": [
+      "Riches",
+      "To be kings"
+     ],
+     "ref": "3 Nephi 28:2"
+    }
+   ],
+   "2": [
+    {
+     "q": "Jesus says the sacrament is a testimony that you always do what?",
+     "right": "Remember him",
+     "wrong": [
+      "Fast",
+      "Sing"
+     ],
+     "ref": "3 Nephi 18:7"
+    },
+    {
+     "q": "Jesus says hold up your light, which is what?",
+     "right": "Him",
+     "wrong": [
+      "A lamp",
+      "The sun"
+     ],
+     "ref": "3 Nephi 18:24"
+    },
+    {
+     "q": "Into how many groups did the disciples divide the crowd?",
+     "right": "Twelve",
+     "wrong": [
+      "Two",
+      "Three"
+     ],
+     "ref": "3 Nephi 19:5"
+    },
+    {
+     "q": "What did the people do all night after the first day?",
+     "right": "Spread the word",
+     "wrong": [
+      "Slept",
+      "Fought"
+     ],
+     "ref": "3 Nephi 19:2-3"
+    },
+    {
+     "q": "Which book of the prophets did Jesus tell them to search?",
+     "right": "Isaiah",
+     "wrong": [
+      "Ezra",
+      "Ruth"
+     ],
+     "ref": "3 Nephi 23:1"
+    },
+    {
+     "q": "Which prophet's words about tithing did Jesus give them?",
+     "right": "Malachi",
+     "wrong": [
+      "Isaiah",
+      "Jonah"
+     ],
+     "ref": "3 Nephi 24:1"
+    },
+    {
+     "q": "What did Jesus say about his gospel?",
+     "right": "Built on his gospel the church stands",
+     "wrong": [
+      "It is secret",
+      "It is new"
+     ],
+     "ref": "3 Nephi 27:10"
+    },
+    {
+     "q": "What does Jesus say they should be like?",
+     "right": "Even as he is",
+     "wrong": [
+      "Like kings",
+      "Like angels"
+     ],
+     "ref": "3 Nephi 27:27"
+    },
+    {
+     "q": "Were the Three Nephites taken up to heaven?",
+     "right": "They were changed so they would not die",
+     "wrong": [
+      "Yes, at once",
+      "No"
+     ],
+     "ref": "3 Nephi 28:7-8"
+    }
+   ],
+   "3": [
+    {
+     "q": "Jesus says to pray in your families so that whom are blessed?",
+     "right": "Your wives and kids",
+     "wrong": [
+      "Only you",
+      "Only kings"
+     ],
+     "ref": "3 Nephi 18:21"
+    },
+    {
+     "q": "Jesus says not to forbid anyone from coming to what?",
+     "right": "Your meetings",
+     "wrong": [
+      "Your house",
+      "Your town"
+     ],
+     "ref": "3 Nephi 18:22"
+    },
+    {
+     "q": "What did the disciples pray for most?",
+     "right": "The Holy Ghost",
+     "wrong": [
+      "Food",
+      "Safety"
+     ],
+     "ref": "3 Nephi 19:9"
+    },
+    {
+     "q": "The bread and wine at the second time came from where?",
+     "right": "Jesus provided it miraculously",
+     "wrong": [
+      "The people",
+      "A store"
+     ],
+     "ref": "3 Nephi 20:6-7"
+    },
+    {
+     "q": "What sign shows that the Father's work has begun?",
+     "right": "These words coming forth to the Gentiles",
+     "wrong": [
+      "A war",
+      "A star"
+     ],
+     "ref": "3 Nephi 21:1-7"
+    },
+    {
+     "q": "Jesus says to bring all your tithes where?",
+     "right": "Into the storehouse",
+     "wrong": [
+      "To him",
+      "To the king"
+     ],
+     "ref": "3 Nephi 24:10"
+    },
+    {
+     "q": "What does Jesus call the church built on his gospel?",
+     "right": "His church",
+     "wrong": [
+      "Nephi's church",
+      "A new law"
+     ],
+     "ref": "3 Nephi 27:8"
+    },
+    {
+     "q": "The Three Nephites have power over what?",
+     "right": "Death",
+     "wrong": [
+      "Kings",
+      "Weather"
+     ],
+     "ref": "3 Nephi 28:8"
+    },
+    {
+     "q": "Mormon closes 3 Nephi asking the Gentiles to do what?",
+     "right": "Turn from wickedness and come to Christ",
+     "wrong": [
+      "Go home",
+      "Leave"
+     ],
+     "ref": "3 Nephi 30:2"
+    }
+   ]
+  },
+  "24": {
+   "1": [
+    {
+     "q": "After Jesus came, how long was there peace?",
+     "right": "About 200 years",
+     "wrong": [
+      "Two days",
+      "20 years"
+     ],
+     "ref": "4 Nephi 1:22-24"
+    },
+    {
+     "q": "What did the people share?",
+     "right": "All things in common",
+     "wrong": [
+      "Nothing",
+      "Only food"
+     ],
+     "ref": "4 Nephi 1:3"
+    },
+    {
+     "q": "Were there any '-ites' in the peaceful time?",
+     "right": "No",
+     "wrong": [
+      "Yes, many",
+      "Only Lamanites"
+     ],
+     "ref": "4 Nephi 1:17"
+    },
+    {
+     "q": "How old was Mormon when Ammaron spoke to him?",
+     "right": "Ten",
+     "wrong": [
+      "Thirty",
+      "Two"
+     ],
+     "ref": "Mormon 1:2"
+    },
+    {
+     "q": "Who visited Mormon when he was fifteen?",
+     "right": "The Lord",
+     "wrong": [
+      "An enemy",
+      "A king"
+     ],
+     "ref": "Mormon 1:15"
+    },
+    {
+     "q": "At what age did Mormon lead the Nephite army?",
+     "right": "Sixteen",
+     "wrong": [
+      "Forty",
+      "Eighty"
+     ],
+     "ref": "Mormon 2:1-2"
+    },
+    {
+     "q": "Where was the last great battle?",
+     "right": "Cumorah",
+     "wrong": [
+      "Zarahemla",
+      "Bountiful"
+     ],
+     "ref": "Mormon 6:2"
+    },
+    {
+     "q": "Who was left to finish the record?",
+     "right": "Moroni",
+     "wrong": [
+      "Mormon",
+      "Ammaron"
+     ],
+     "ref": "Mormon 8:1"
+    },
+    {
+     "q": "Moroni says God is a God of what?",
+     "right": "Miracles",
+     "wrong": [
+      "Silence",
+      "War"
+     ],
+     "ref": "Mormon 9:11"
+    }
+   ],
+   "2": [
+    {
+     "q": "What made people stop sharing in 4 Nephi?",
+     "right": "Pride",
+     "wrong": [
+      "Hunger",
+      "War"
+     ],
+     "ref": "4 Nephi 1:24-25"
+    },
+    {
+     "q": "Where did Ammaron hide the records?",
+     "right": "In the hill Shim",
+     "wrong": [
+      "In a river",
+      "In a temple"
+     ],
+     "ref": "Mormon 1:3"
+    },
+    {
+     "q": "What did Mormon do when the people would not repent?",
+     "right": "Refused to lead the army for a while",
+     "wrong": [
+      "Left forever",
+      "Became king"
+     ],
+     "ref": "Mormon 3:11"
+    },
+    {
+     "q": "Why did the Nephites mourn, but not repent?",
+     "right": "They could not take pleasure in sin",
+     "wrong": [
+      "They were sorry",
+      "They forgot"
+     ],
+     "ref": "Mormon 2:13"
+    },
+    {
+     "q": "How many Nephites survived Cumorah with Mormon?",
+     "right": "24",
+     "wrong": [
+      "2,000",
+      "Half"
+     ],
+     "ref": "Mormon 6:11"
+    },
+    {
+     "q": "Mormon hid all the records except which?",
+     "right": "The few plates he gave Moroni",
+     "wrong": [
+      "None",
+      "The Liahona"
+     ],
+     "ref": "Mormon 6:6"
+    },
+    {
+     "q": "Mormon's last words urge the Lamanites to do what?",
+     "right": "Believe in Christ",
+     "wrong": [
+      "Fight",
+      "Leave"
+     ],
+     "ref": "Mormon 7:5"
+    },
+    {
+     "q": "Moroni says he writes as if speaking to whom?",
+     "right": "Us, as if we were there",
+     "wrong": [
+      "His father",
+      "His enemies"
+     ],
+     "ref": "Mormon 8:35"
+    },
+    {
+     "q": "Moroni asks, why do you pray but not do what?",
+     "right": "Believe God still works miracles",
+     "wrong": [
+      "Sing",
+      "Fast"
+     ],
+     "ref": "Mormon 9:15-20"
+    }
+   ],
+   "3": [
+    {
+     "q": "What was the first thing to divide the people after 200 years?",
+     "right": "Pride and fine clothes",
+     "wrong": [
+      "Language",
+      "War"
+     ],
+     "ref": "4 Nephi 1:24"
+    },
+    {
+     "q": "The book says there could not be a happier people because of what?",
+     "right": "The love of God in their hearts",
+     "wrong": [
+      "Gold",
+      "Kings"
+     ],
+     "ref": "4 Nephi 1:15-16"
+    },
+    {
+     "q": "Why couldn't Mormon preach as a young man?",
+     "right": "The Lord forbade it; the people were wicked",
+     "wrong": [
+      "He was afraid",
+      "He was sick"
+     ],
+     "ref": "Mormon 1:16"
+    },
+    {
+     "q": "Mormon says the Nephites' sorrow was not unto what?",
+     "right": "Repentance",
+     "wrong": [
+      "Death",
+      "Joy"
+     ],
+     "ref": "Mormon 2:13"
+    },
+    {
+     "q": "Mormon cries: O ye fair ones, how could you have done what?",
+     "right": "Departed from the ways of the Lord",
+     "wrong": [
+      "Lost the war",
+      "Moved"
+     ],
+     "ref": "Mormon 6:17"
+    },
+    {
+     "q": "Moroni says the record will come forth by whose power?",
+     "right": "God's",
+     "wrong": [
+      "Kings'",
+      "Soldiers'"
+     ],
+     "ref": "Mormon 8:16"
+    },
+    {
+     "q": "Moroni warns of a day when people say miracles are what?",
+     "right": "Done away",
+     "wrong": [
+      "Fake",
+      "Common"
+     ],
+     "ref": "Mormon 8:26"
+    },
+    {
+     "q": "Moroni says God is the same yesterday, today and what?",
+     "right": "Forever",
+     "wrong": [
+      "Tomorrow only",
+      "Never"
+     ],
+     "ref": "Mormon 9:9"
+    },
+    {
+     "q": "Moroni asks us not to condemn the record because of what?",
+     "right": "Its human mistakes",
+     "wrong": [
+      "Its length",
+      "Its language"
+     ],
+     "ref": "Mormon 8:17"
+    }
+   ]
+  },
+  "25": {
+   "1": [
+    {
+     "q": "Whose story does Moroni tell in the book of Ether?",
+     "right": "The Jaredites",
+     "wrong": [
+      "The Nephites",
+      "The Mulekites"
+     ],
+     "ref": "Ether 1:1"
+    },
+    {
+     "q": "When did the Jaredites leave?",
+     "right": "At the great tower",
+     "wrong": [
+      "After the flood of Noah",
+      "With Lehi"
+     ],
+     "ref": "Ether 1:33"
+    },
+    {
+     "q": "What did the brother of Jared ask the Lord?",
+     "right": "Not to confuse their language",
+     "wrong": [
+      "For gold",
+      "For a king"
+     ],
+     "ref": "Ether 1:34-35"
+    },
+    {
+     "q": "What did the Jaredites build to cross the sea?",
+     "right": "Barges",
+     "wrong": [
+      "Rafts",
+      "Bridges"
+     ],
+     "ref": "Ether 2:16"
+    },
+    {
+     "q": "What problem did the barges have?",
+     "right": "No light",
+     "wrong": [
+      "No doors",
+      "No food"
+     ],
+     "ref": "Ether 2:22-23"
+    },
+    {
+     "q": "How many stones did the brother of Jared bring?",
+     "right": "Sixteen",
+     "wrong": [
+      "Two",
+      "Seven"
+     ],
+     "ref": "Ether 3:1"
+    },
+    {
+     "q": "What did he see touch the stones?",
+     "right": "The finger of the Lord",
+     "wrong": [
+      "Lightning",
+      "A bird"
+     ],
+     "ref": "Ether 3:6"
+    },
+    {
+     "q": "How long were they on the sea?",
+     "right": "344 days",
+     "wrong": [
+      "Ten days",
+      "Ten years"
+     ],
+     "ref": "Ether 6:11"
+    },
+    {
+     "q": "What did the Jaredites ask for in the new land, against advice?",
+     "right": "A king",
+     "wrong": [
+      "A temple",
+      "A boat"
+     ],
+     "ref": "Ether 6:22"
+    }
+   ],
+   "2": [
+    {
+     "q": "What did the Lord ask the brother of Jared to remember?",
+     "right": "To call on him; he forgot for four years",
+     "wrong": [
+      "His name",
+      "The way"
+     ],
+     "ref": "Ether 2:14"
+    },
+    {
+     "q": "What pushed the barges across the sea?",
+     "right": "A furious wind",
+     "wrong": [
+      "Oars",
+      "Fish"
+     ],
+     "ref": "Ether 6:5"
+    },
+    {
+     "q": "What did the brother of Jared see after the finger?",
+     "right": "The Lord's spirit body",
+     "wrong": [
+      "An angel",
+      "A ship"
+     ],
+     "ref": "Ether 3:13-16"
+    },
+    {
+     "q": "What did the brother of Jared write that was sealed?",
+     "right": "What he saw",
+     "wrong": [
+      "A map",
+      "His name"
+     ],
+     "ref": "Ether 4:1-5"
+    },
+    {
+     "q": "What were the Jaredites' first king's name?",
+     "right": "Orihah",
+     "wrong": [
+      "Jared",
+      "Akish"
+     ],
+     "ref": "Ether 6:27"
+    },
+    {
+     "q": "Who did Jared's daughter plot with?",
+     "right": "Akish",
+     "wrong": [
+      "Omer",
+      "Ether"
+     ],
+     "ref": "Ether 8:9-10"
+    },
+    {
+     "q": "What did Akish form?",
+     "right": "A secret combination",
+     "wrong": [
+      "An army of angels",
+      "A school"
+     ],
+     "ref": "Ether 8:13-16"
+    },
+    {
+     "q": "What did the Jaredites take with them?",
+     "right": "Animals, seeds and bees",
+     "wrong": [
+      "Gold only",
+      "Nothing"
+     ],
+     "ref": "Ether 2:3"
+    },
+    {
+     "q": "Who was the brother of Jared's brother?",
+     "right": "Jared",
+     "wrong": [
+      "Moroni",
+      "Coriantumr"
+     ],
+     "ref": "Ether 1:34"
+    }
+   ],
+   "3": [
+    {
+     "q": "The Lord said the new land was choice above all others, but people must serve whom?",
+     "right": "God",
+     "wrong": [
+      "Kings",
+      "The Jaredites"
+     ],
+     "ref": "Ether 2:12"
+    },
+    {
+     "q": "Why did the brother of Jared fall?",
+     "right": "He saw the finger of the Lord and was afraid",
+     "wrong": [
+      "He tripped",
+      "He was sick"
+     ],
+     "ref": "Ether 3:6"
+    },
+    {
+     "q": "Why could the brother of Jared see the Lord?",
+     "right": "His great faith",
+     "wrong": [
+      "His power",
+      "His age"
+     ],
+     "ref": "Ether 3:9"
+    },
+    {
+     "q": "When asked about light for the barges, what did the Lord ask?",
+     "right": "What will ye that I should do?",
+     "wrong": [
+      "Where is your fire?",
+      "Why did you build them?"
+     ],
+     "ref": "Ether 2:23"
+    },
+    {
+     "q": "Why didn't the brother of Jared want a king?",
+     "right": "It leads to captivity",
+     "wrong": [
+      "He wanted to be king",
+      "No one cared"
+     ],
+     "ref": "Ether 6:23"
+    },
+    {
+     "q": "Moroni warns that when you see secret combinations among you, what?",
+     "right": "Awake to your awful situation",
+     "wrong": [
+      "Join them",
+      "Ignore them"
+     ],
+     "ref": "Ether 8:24"
+    },
+    {
+     "q": "Who was the first son who refused to be king?",
+     "right": "Pagag",
+     "wrong": [
+      "Orihah",
+      "Akish"
+     ],
+     "ref": "Ether 6:25"
+    },
+    {
+     "q": "What made Jared's daughter's plan wicked?",
+     "right": "She wanted her father to get the kingdom by murder",
+     "wrong": [
+      "She was lazy",
+      "She lied about a dance"
+     ],
+     "ref": "Ether 8:9-10"
+    },
+    {
+     "q": "Moroni says Ether's words are written for whom?",
+     "right": "Us, the Gentiles",
+     "wrong": [
+      "Only Jaredites",
+      "Kings"
+     ],
+     "ref": "Ether 8:23"
+    }
+   ]
+  },
+  "26": {
+   "1": [
+    {
+     "q": "What animals were sent when people were wicked?",
+     "right": "Poisonous snakes",
+     "wrong": [
+      "Lions",
+      "Bees"
+     ],
+     "ref": "Ether 9:31"
+    },
+    {
+     "q": "Who was the last Jaredite prophet?",
+     "right": "Ether",
+     "wrong": [
+      "Jared",
+      "Moroni"
+     ],
+     "ref": "Ether 12:2"
+    },
+    {
+     "q": "Where did Ether hide?",
+     "right": "In a cave",
+     "wrong": [
+      "In a tower",
+      "On a boat"
+     ],
+     "ref": "Ether 13:13-14"
+    },
+    {
+     "q": "Who was the last king of the Jaredites?",
+     "right": "Coriantumr",
+     "wrong": [
+      "Shiz",
+      "Orihah"
+     ],
+     "ref": "Ether 13:20"
+    },
+    {
+     "q": "Who chased Coriantumr to kill him?",
+     "right": "Shiz",
+     "wrong": [
+      "Ether",
+      "Moroni"
+     ],
+     "ref": "Ether 14:17"
+    },
+    {
+     "q": "What does Ether say makes weak things become strong?",
+     "right": "Humility and faith in the Lord",
+     "wrong": [
+      "Exercise",
+      "Gold"
+     ],
+     "ref": "Ether 12:27"
+    },
+    {
+     "q": "Who was left standing at the very end?",
+     "right": "Coriantumr",
+     "wrong": [
+      "Shiz",
+      "No one"
+     ],
+     "ref": "Ether 15:29-32"
+    },
+    {
+     "q": "What did Ether do with his record at the end?",
+     "right": "Hid it",
+     "wrong": [
+      "Burned it",
+      "Sent it by ship"
+     ],
+     "ref": "Ether 15:33"
+    },
+    {
+     "q": "What does Moroni say faith is?",
+     "right": "Things hoped for and not seen",
+     "wrong": [
+      "A song",
+      "Gold"
+     ],
+     "ref": "Ether 12:6"
+    }
+   ],
+   "2": [
+    {
+     "q": "What did the snakes do?",
+     "right": "Drove the flocks and stopped people passing",
+     "wrong": [
+      "Nothing",
+      "Helped"
+     ],
+     "ref": "Ether 9:31-33"
+    },
+    {
+     "q": "Which king was humble and good?",
+     "right": "Emer",
+     "wrong": [
+      "Akish",
+      "Shiz"
+     ],
+     "ref": "Ether 9:21-22"
+    },
+    {
+     "q": "What did Ether prophesy about a New Jerusalem?",
+     "right": "It would be built on this land",
+     "wrong": [
+      "It would fall",
+      "It's in Egypt"
+     ],
+     "ref": "Ether 13:4-6"
+    },
+    {
+     "q": "What did Ether tell Coriantumr he must do?",
+     "right": "Repent, or all would die but him",
+     "wrong": [
+      "Hide",
+      "Fight"
+     ],
+     "ref": "Ether 13:20-21"
+    },
+    {
+     "q": "What did the people do at night after battles?",
+     "right": "Howled and mourned",
+     "wrong": [
+      "Slept well",
+      "Feasted"
+     ],
+     "ref": "Ether 15:16-17"
+    },
+    {
+     "q": "How many were killed in the wars, says Coriantumr?",
+     "right": "Two million and their families",
+     "wrong": [
+      "200",
+      "Twenty"
+     ],
+     "ref": "Ether 15:2"
+    },
+    {
+     "q": "Who prayed for grace for the Gentiles?",
+     "right": "Moroni",
+     "wrong": [
+      "Ether",
+      "Coriantumr"
+     ],
+     "ref": "Ether 12:36"
+    },
+    {
+     "q": "What does Moroni say is given to make people humble?",
+     "right": "Weakness",
+     "wrong": [
+      "Riches",
+      "Power"
+     ],
+     "ref": "Ether 12:27"
+    },
+    {
+     "q": "How did Coriantumr end Shiz?",
+     "right": "Smote off his head",
+     "wrong": [
+      "Poisoned him",
+      "Captured him"
+     ],
+     "ref": "Ether 15:30"
+    }
+   ],
+   "3": [
+    {
+     "q": "The good king Emer saw whom?",
+     "right": "The Son of Righteousness",
+     "wrong": [
+      "An enemy",
+      "Moroni"
+     ],
+     "ref": "Ether 9:22"
+    },
+    {
+     "q": "Ether says the Jaredites could not see what because of wickedness?",
+     "right": "Their great danger",
+     "wrong": [
+      "The sun",
+      "The sea"
+     ],
+     "ref": "Ether 12:5"
+    },
+    {
+     "q": "Moroni says miracles don't come until after what?",
+     "right": "The trial of your faith",
+     "wrong": [
+      "Wealth",
+      "Prayer only"
+     ],
+     "ref": "Ether 12:6"
+    },
+    {
+     "q": "Name a prophet Moroni lists who acted by faith.",
+     "right": "Alma and Amulek",
+     "wrong": [
+      "Korihor",
+      "Akish"
+     ],
+     "ref": "Ether 12:13"
+    },
+    {
+     "q": "Why did Moroni worry about his writing?",
+     "right": "He felt weak in writing",
+     "wrong": [
+      "It was too long",
+      "He had no ink"
+     ],
+     "ref": "Ether 12:23-25"
+    },
+    {
+     "q": "What did Moroni hope would 'abound' in us?",
+     "right": "Charity",
+     "wrong": [
+      "Gold",
+      "War"
+     ],
+     "ref": "Ether 12:34"
+    },
+    {
+     "q": "Why did Coriantumr want to give up the kingdom?",
+     "right": "To save his people",
+     "wrong": [
+      "He was tired",
+      "Shiz asked"
+     ],
+     "ref": "Ether 15:4"
+    },
+    {
+     "q": "What happened to Shiz's people's hearts?",
+     "right": "They were full of anger and the Spirit left",
+     "wrong": [
+      "They repented",
+      "They slept"
+     ],
+     "ref": "Ether 15:19"
+    },
+    {
+     "q": "How does the book of Ether end?",
+     "right": "Ether doesn't know his own fate",
+     "wrong": [
+      "With a wedding",
+      "With a new temple"
+     ],
+     "ref": "Ether 15:33-34"
+    }
+   ]
+  },
+  "27": {
+   "1": [
+    {
+     "q": "Who wrote the book of Moroni?",
+     "right": "Moroni",
+     "wrong": [
+      "Mormon",
+      "Ether"
+     ],
+     "ref": "Moroni 1:1"
+    },
+    {
+     "q": "What did Jesus give the twelve when he touched them?",
+     "right": "Power to give the Holy Ghost",
+     "wrong": [
+      "Gold",
+      "Swords"
+     ],
+     "ref": "Moroni 2:2"
+    },
+    {
+     "q": "What does Moroni write the words of?",
+     "right": "The sacrament prayers",
+     "wrong": [
+      "A song",
+      "A map"
+     ],
+     "ref": "Moroni 4:3"
+    },
+    {
+     "q": "What does the sacrament bread help us remember?",
+     "right": "Jesus' body",
+     "wrong": [
+      "Our breakfast",
+      "The harvest"
+     ],
+     "ref": "Moroni 4:3"
+    },
+    {
+     "q": "Who should be baptized?",
+     "right": "Those old enough to repent",
+     "wrong": [
+      "Babies",
+      "Only adults"
+     ],
+     "ref": "Moroni 6:2"
+    },
+    {
+     "q": "What does Moroni say about the people who met together?",
+     "right": "They met often",
+     "wrong": [
+      "Never met",
+      "Only once a year"
+     ],
+     "ref": "Moroni 6:5"
+    },
+    {
+     "q": "What does Moroni say charity is?",
+     "right": "The pure love of Christ",
+     "wrong": [
+      "Money",
+      "A song"
+     ],
+     "ref": "Moroni 7:47"
+    },
+    {
+     "q": "Moroni asks us to ask God if the book is what?",
+     "right": "True",
+     "wrong": [
+      "Long",
+      "Old"
+     ],
+     "ref": "Moroni 10:4"
+    },
+    {
+     "q": "What does Moroni say to come to?",
+     "right": "Christ",
+     "wrong": [
+      "The sea",
+      "The hill"
+     ],
+     "ref": "Moroni 10:32"
+    }
+   ],
+   "2": [
+    {
+     "q": "Why wasn't Moroni killed?",
+     "right": "He hid and would not deny Christ",
+     "wrong": [
+      "He was a king",
+      "He ran away"
+     ],
+     "ref": "Moroni 1:2-3"
+    },
+    {
+     "q": "Who did Moroni's father write a letter to?",
+     "right": "Moroni",
+     "wrong": [
+      "Pahoran",
+      "The Lamanites"
+     ],
+     "ref": "Moroni 8:1"
+    },
+    {
+     "q": "Why don't babies need baptism?",
+     "right": "They are alive in Christ",
+     "wrong": [
+      "They are too small",
+      "They can't stand"
+     ],
+     "ref": "Moroni 8:8-12"
+    },
+    {
+     "q": "What does every good thing invite people to do?",
+     "right": "Believe in Christ",
+     "wrong": [
+      "Get rich",
+      "Sleep"
+     ],
+     "ref": "Moroni 7:16"
+    },
+    {
+     "q": "How do we judge good and evil?",
+     "right": "By the Spirit of Christ",
+     "wrong": [
+      "By rules only",
+      "By guessing"
+     ],
+     "ref": "Moroni 7:16"
+    },
+    {
+     "q": "Faith, hope and what?",
+     "right": "Charity",
+     "wrong": [
+      "Courage",
+      "Patience"
+     ],
+     "ref": "Moroni 7:44"
+    },
+    {
+     "q": "What does Moroni list in chapter 10?",
+     "right": "Gifts of the Spirit",
+     "wrong": [
+      "Weapons",
+      "Kings"
+     ],
+     "ref": "Moroni 10:8-17"
+    },
+    {
+     "q": "In Moroni 10:5, you may know the truth of all things by what?",
+     "right": "The Holy Ghost",
+     "wrong": [
+      "Reading only",
+      "A judge"
+     ],
+     "ref": "Moroni 10:5"
+    },
+    {
+     "q": "How does Moroni end the book?",
+     "right": "Saying farewell, until we meet",
+     "wrong": [
+      "With a war",
+      "With a map"
+     ],
+     "ref": "Moroni 10:34"
+    }
+   ],
+   "3": [
+    {
+     "q": "What did people promise in the sacrament prayer?",
+     "right": "To take his name and always remember him",
+     "wrong": [
+      "To give money",
+      "To fight"
+     ],
+     "ref": "Moroni 4:3"
+    },
+    {
+     "q": "Why was it important to know who joined the church?",
+     "right": "So they would be remembered and nourished",
+     "wrong": [
+      "To count money",
+      "For taxes"
+     ],
+     "ref": "Moroni 6:4"
+    },
+    {
+     "q": "Mormon says a gift given with what kind of heart counts for nothing?",
+     "right": "A grudging one",
+     "wrong": [
+      "A happy one",
+      "A sad one"
+     ],
+     "ref": "Moroni 7:8"
+    },
+    {
+     "q": "Mormon says charity never does what?",
+     "right": "Fails",
+     "wrong": [
+      "Rests",
+      "Grows"
+     ],
+     "ref": "Moroni 7:46"
+    },
+    {
+     "q": "Mormon says perfect love casts out what?",
+     "right": "Fear",
+     "wrong": [
+      "Joy",
+      "Faith"
+     ],
+     "ref": "Moroni 8:16"
+    },
+    {
+     "q": "What does Mormon say in his sad last letter to Moroni?",
+     "right": "Be faithful in Christ despite the wickedness",
+     "wrong": [
+      "Give up",
+      "Join the Lamanites"
+     ],
+     "ref": "Moroni 9:25"
+    },
+    {
+     "q": "Moroni says we must ask with a sincere heart and with what?",
+     "right": "Real intent, having faith in Christ",
+     "wrong": [
+      "Loud voices",
+      "Money"
+     ],
+     "ref": "Moroni 10:4"
+    },
+    {
+     "q": "Moroni says if there were miracles once, God has not done what?",
+     "right": "Ceased to be a God of miracles",
+     "wrong": [
+      "Kept them",
+      "Forgotten us"
+     ],
+     "ref": "Moroni 7:35"
+    },
+    {
+     "q": "Moroni says by grace you may be what in Christ?",
+     "right": "Perfect",
+     "wrong": [
+      "Rich",
+      "Famous"
+     ],
+     "ref": "Moroni 10:32"
+    }
+   ]
   }
+ }
 }
