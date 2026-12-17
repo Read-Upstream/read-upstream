@@ -1418,22 +1418,22 @@
        "minutes": 15
       },
       {
-       "after": 11,
+       "after": 12,
        "label": "Speed hike",
        "minutes": 30
       },
       {
-       "after": 14,
+       "after": 16,
        "label": "Lunch",
        "minutes": 45
       },
       {
-       "after": 17,
+       "after": 19,
        "label": "Activity",
        "minutes": 30
       },
       {
-       "after": 22,
+       "after": 24,
        "label": "Dinner",
        "minutes": 40
       }
@@ -1462,7 +1462,7 @@
        "minutes": 45
       },
       {
-       "after": 9,
+       "after": 10,
        "label": "Dinner",
        "minutes": 45
       }
@@ -1490,7 +1490,7 @@
        "minutes": 45
       },
       {
-       "after": 10,
+       "after": 11,
        "label": "Dinner",
        "minutes": 45
       }
@@ -1508,7 +1508,7 @@
      ],
      "breaks": [
       {
-       "after": 12,
+       "after": 14,
        "label": "Lunch",
        "minutes": 45
       }
@@ -1531,7 +1531,7 @@
      ],
      "breaks": [
       {
-       "after": 6,
+       "after": 7,
        "label": "Lunch",
        "minutes": 45
       }
@@ -1606,92 +1606,116 @@
     },
     {
      "n": 7,
-     "label": "Words of Mormon and Mosiah 1–10",
+     "label": "Words of Mormon and Mosiah 1–6",
      "from": "Words of Mormon 1",
-     "to": "Mosiah 10",
-     "words": 11989,
-     "verses": 251,
-     "difficulty": 4,
+     "to": "Mosiah 6",
+     "words": 7693,
+     "verses": 156,
+     "difficulty": 3,
      "setup": "King Benjamin speaks from a tower to his whole people (Mosiah 2 to 5). Notice what he asks and how they answer."
     },
     {
      "n": 8,
-     "label": "Mosiah 11–24",
-     "from": "Mosiah 11",
-     "to": "Mosiah 24",
-     "words": 13678,
-     "verses": 385,
+     "label": "Mosiah 7–17",
+     "from": "Mosiah 7",
+     "to": "Mosiah 17",
+     "words": 10574,
+     "verses": 274,
      "difficulty": 3,
-     "setup": "Abinadi before King Noah, then Alma at the waters of Mormon. Slow down for chapter 14, Isaiah's suffering servant."
+     "setup": "Ammon finds Limhi's people, then their record goes back in time: Zeniff, King Noah, Abinadi. Slow down for chapter 14, Isaiah's suffering servant."
     },
     {
      "n": 9,
-     "label": "Mosiah 25 – Alma 4",
-     "from": "Mosiah 25",
-     "to": "Alma 4",
-     "words": 11289,
-     "verses": 285,
-     "difficulty": 2
+     "label": "Mosiah 18–28",
+     "from": "Mosiah 18",
+     "to": "Mosiah 28",
+     "words": 11846,
+     "verses": 326,
+     "difficulty": 2,
+     "setup": "Alma at the waters of Mormon, two escapes from bondage, then Alma's son meets an angel."
     },
     {
      "n": 10,
-     "label": "Alma 5–12",
-     "from": "Alma 5",
-     "to": "Alma 12",
-     "words": 12101,
-     "verses": 278,
-     "difficulty": 3
+     "label": "Mosiah 29 – Alma 7",
+     "from": "Mosiah 29",
+     "to": "Alma 7",
+     "words": 11452,
+     "verses": 262,
+     "difficulty": 3,
+     "setup": "The kings end and the judges begin. Alma gives up the judgment seat to preach."
     },
     {
      "n": 11,
-     "label": "Alma 13–20",
-     "from": "Alma 13",
-     "to": "Alma 20",
-     "words": 11027,
-     "verses": 248,
-     "difficulty": 2
+     "label": "Alma 8–16",
+     "from": "Alma 8",
+     "to": "Alma 16",
+     "words": 12077,
+     "verses": 281,
+     "difficulty": 2,
+     "setup": "The whole Ammonihah story: Alma and Amulek, Zeezrom, the prison, the city's fall."
     },
     {
      "n": 12,
-     "label": "Alma 21–30",
-     "from": "Alma 21",
-     "to": "Alma 30",
-     "words": 12675,
-     "verses": 281,
-     "difficulty": 2
+     "label": "Alma 17–22",
+     "from": "Alma 17",
+     "to": "Alma 22",
+     "words": 9260,
+     "verses": 206,
+     "difficulty": 2,
+     "setup": "The sons of Mosiah go to the Lamanites. Ammon guards the king's sheep; Aaron teaches the king's father."
     },
     {
      "n": 13,
-     "label": "Alma 31–38",
-     "from": "Alma 31",
-     "to": "Alma 38",
-     "words": 10329,
-     "verses": 253,
-     "difficulty": 4,
-     "setup": "Alma's sermons to the Zoramites, then his counsel to his sons Helaman and Shiblon: dense, but a father talking to his boys."
+     "label": "Alma 23–29",
+     "from": "Alma 23",
+     "to": "Alma 29",
+     "words": 7201,
+     "verses": 163,
+     "difficulty": 2,
+     "setup": "Thousands of Lamanites change and bury their swords. Ends with Alma wishing he were an angel."
     },
     {
      "n": 14,
-     "label": "Alma 39–46",
-     "from": "Alma 39",
-     "to": "Alma 46",
-     "words": 10019,
-     "verses": 234,
-     "difficulty": 3,
-     "setup": "Alma's counsel to Corianton, then the war chapters begin."
+     "label": "Alma 30–35",
+     "from": "Alma 30",
+     "to": "Alma 35",
+     "words": 9087,
+     "verses": 221,
+     "difficulty": 4,
+     "setup": "Korihor argues there is no God, then Alma goes to the Zoramites. Alma 32 compares faith to a seed."
     },
     {
      "n": 15,
-     "label": "Alma 47–52",
-     "from": "Alma 47",
-     "to": "Alma 52",
-     "words": 9151,
-     "verses": 208,
-     "difficulty": 1,
-     "setup": "The war chapters: fast and vivid. Good turns for newer readers."
+     "label": "Alma 36–42",
+     "from": "Alma 36",
+     "to": "Alma 42",
+     "words": 7757,
+     "verses": 183,
+     "difficulty": 4,
+     "setup": "Alma's counsel to his three sons: dense, but a father talking to his boys."
     },
     {
      "n": 16,
+     "label": "Alma 43–47",
+     "from": "Alma 43",
+     "to": "Alma 47",
+     "words": 7735,
+     "verses": 179,
+     "difficulty": 1,
+     "setup": "The war chapters begin: Captain Moroni and the title of liberty. Fast and vivid. Good turns for newer readers."
+    },
+    {
+     "n": 17,
+     "label": "Alma 48–52",
+     "from": "Alma 48",
+     "to": "Alma 52",
+     "words": 7576,
+     "verses": 172,
+     "difficulty": 1,
+     "setup": "Forts, sieges and the war for the cities. Good turns for newer readers."
+    },
+    {
+     "n": 18,
      "label": "Alma 53–58",
      "from": "Alma 53",
      "to": "Alma 58",
@@ -1701,16 +1725,17 @@
      "setup": "Helaman and his 2,000 young warriors. Good turns for newer readers."
     },
     {
-     "n": 17,
+     "n": 19,
      "label": "Alma 59 – Helaman 4",
      "from": "Alma 59",
      "to": "Helaman 4",
      "words": 10548,
      "verses": 250,
-     "difficulty": 2
+     "difficulty": 2,
+     "setup": "The war ends with letters between Moroni and Pahoran, then the Gadianton robbers rise."
     },
     {
-     "n": 18,
+     "n": 20,
      "label": "Helaman 5–12",
      "from": "Helaman 5",
      "to": "Helaman 12",
@@ -1719,7 +1744,7 @@
      "difficulty": 3
     },
     {
-     "n": 19,
+     "n": 21,
      "label": "Helaman 13 – 3 Nephi 7",
      "from": "Helaman 13",
      "to": "3 Nephi 7",
@@ -1729,7 +1754,7 @@
      "setup": "Samuel the Lamanite preaches from the city wall (Helaman 13 to 15), then the signs of Christ's birth."
     },
     {
-     "n": 20,
+     "n": 22,
      "label": "3 Nephi 8–17",
      "from": "3 Nephi 8",
      "to": "3 Nephi 17",
@@ -1739,7 +1764,7 @@
      "setup": "Christ's visit and temple sermon, which parallels the Sermon on the Mount. Strongest readers."
     },
     {
-     "n": 21,
+     "n": 23,
      "label": "3 Nephi 18–30",
      "from": "3 Nephi 18",
      "to": "3 Nephi 30",
@@ -1749,7 +1774,7 @@
      "setup": "Isaiah 54 and Malachi 3 and 4 are quoted."
     },
     {
-     "n": 22,
+     "n": 24,
      "label": "4 Nephi and Mormon",
      "from": "4 Nephi 1",
      "to": "Mormon 9",
@@ -1759,22 +1784,34 @@
      "setup": "4 Nephi covers two hundred peaceful years in one chapter."
     },
     {
-     "n": 23,
-     "label": "Ether 1–11",
+     "n": 25,
+     "label": "Ether 1–8",
      "from": "Ether 1",
-     "to": "Ether 11",
-     "words": 11418,
-     "verses": 296,
-     "difficulty": 3
+     "to": "Ether 8",
+     "words": 7826,
+     "verses": 204,
+     "difficulty": 3,
+     "setup": "The brother of Jared, the barges and the crossing, then the first secret oath."
     },
     {
-     "n": 24,
-     "label": "Ether 12–15 and Moroni",
-     "from": "Ether 12",
+     "n": 26,
+     "label": "Ether 9–15",
+     "from": "Ether 9",
+     "to": "Ether 15",
+     "words": 8787,
+     "verses": 229,
+     "difficulty": 3,
+     "setup": "Kings rise and fall. Ether 12 is Moroni on faith; then the last battle."
+    },
+    {
+     "n": 27,
+     "label": "Moroni",
+     "from": "Moroni 1",
      "to": "Moroni 10",
-     "words": 11309,
-     "verses": 300,
-     "difficulty": 2
+     "words": 6114,
+     "verses": 163,
+     "difficulty": 2,
+     "setup": "Short chapters: prayers, letters, and the closing promise."
     }
    ]
   },

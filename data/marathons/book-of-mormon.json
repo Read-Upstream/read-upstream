@@ -50,55 +50,71 @@
     },
     {
       "from": "Words of Mormon 1",
-      "to": "Mosiah 10",
-      "label": "Words of Mormon and Mosiah 1–10",
-      "difficulty": 4,
+      "to": "Mosiah 6",
+      "label": "Words of Mormon and Mosiah 1–6",
+      "difficulty": 3,
       "setup": "King Benjamin speaks from a tower to his whole people (Mosiah 2 to 5). Notice what he asks and how they answer."
     },
     {
-      "from": "Mosiah 11",
-      "to": "Mosiah 24",
+      "from": "Mosiah 7",
+      "to": "Mosiah 17",
       "difficulty": 3,
-      "setup": "Abinadi before King Noah, then Alma at the waters of Mormon. Slow down for chapter 14, Isaiah's suffering servant."
+      "setup": "Ammon finds Limhi's people, then their record goes back in time: Zeniff, King Noah, Abinadi. Slow down for chapter 14, Isaiah's suffering servant."
     },
     {
-      "from": "Mosiah 25",
-      "to": "Alma 4",
-      "label": "Mosiah 25 – Alma 4",
-      "difficulty": 2
+      "from": "Mosiah 18",
+      "to": "Mosiah 28",
+      "difficulty": 2,
+      "setup": "Alma at the waters of Mormon, two escapes from bondage, then Alma's son meets an angel."
     },
     {
-      "from": "Alma 5",
-      "to": "Alma 12",
-      "difficulty": 3
+      "from": "Mosiah 29",
+      "to": "Alma 7",
+      "label": "Mosiah 29 – Alma 7",
+      "difficulty": 3,
+      "setup": "The kings end and the judges begin. Alma gives up the judgment seat to preach."
     },
     {
-      "from": "Alma 13",
-      "to": "Alma 20",
-      "difficulty": 2
+      "from": "Alma 8",
+      "to": "Alma 16",
+      "difficulty": 2,
+      "setup": "The whole Ammonihah story: Alma and Amulek, Zeezrom, the prison, the city's fall."
     },
     {
-      "from": "Alma 21",
-      "to": "Alma 30",
-      "difficulty": 2
+      "from": "Alma 17",
+      "to": "Alma 22",
+      "difficulty": 2,
+      "setup": "The sons of Mosiah go to the Lamanites. Ammon guards the king's sheep; Aaron teaches the king's father."
     },
     {
-      "from": "Alma 31",
-      "to": "Alma 38",
+      "from": "Alma 23",
+      "to": "Alma 29",
+      "difficulty": 2,
+      "setup": "Thousands of Lamanites change and bury their swords. Ends with Alma wishing he were an angel."
+    },
+    {
+      "from": "Alma 30",
+      "to": "Alma 35",
       "difficulty": 4,
-      "setup": "Alma's sermons to the Zoramites, then his counsel to his sons Helaman and Shiblon: dense, but a father talking to his boys."
+      "setup": "Korihor argues there is no God, then Alma goes to the Zoramites. Alma 32 compares faith to a seed."
     },
     {
-      "from": "Alma 39",
-      "to": "Alma 46",
-      "difficulty": 3,
-      "setup": "Alma's counsel to Corianton, then the war chapters begin."
+      "from": "Alma 36",
+      "to": "Alma 42",
+      "difficulty": 4,
+      "setup": "Alma's counsel to his three sons: dense, but a father talking to his boys."
     },
     {
-      "from": "Alma 47",
+      "from": "Alma 43",
+      "to": "Alma 47",
+      "difficulty": 1,
+      "setup": "The war chapters begin: Captain Moroni and the title of liberty. Fast and vivid. Good turns for newer readers."
+    },
+    {
+      "from": "Alma 48",
       "to": "Alma 52",
       "difficulty": 1,
-      "setup": "The war chapters: fast and vivid. Good turns for newer readers."
+      "setup": "Forts, sieges and the war for the cities. Good turns for newer readers."
     },
     {
       "from": "Alma 53",
@@ -110,7 +126,8 @@
       "from": "Alma 59",
       "to": "Helaman 4",
       "label": "Alma 59 – Helaman 4",
-      "difficulty": 2
+      "difficulty": 2,
+      "setup": "The war ends with letters between Moroni and Pahoran, then the Gadianton robbers rise."
     },
     {
       "from": "Helaman 5",
@@ -145,14 +162,22 @@
     },
     {
       "from": "Ether 1",
-      "to": "Ether 11",
-      "difficulty": 3
+      "to": "Ether 8",
+      "difficulty": 3,
+      "setup": "The brother of Jared, the barges and the crossing, then the first secret oath."
     },
     {
-      "from": "Ether 12",
+      "from": "Ether 9",
+      "to": "Ether 15",
+      "difficulty": 3,
+      "setup": "Kings rise and fall. Ether 12 is Moroni on faith; then the last battle."
+    },
+    {
+      "from": "Moroni 1",
       "to": "Moroni 10",
-      "label": "Ether 12–15 and Moroni",
-      "difficulty": 2
+      "label": "Moroni",
+      "difficulty": 2,
+      "setup": "Short chapters: prayers, letters, and the closing promise."
     }
   ],
   "presets": [
@@ -189,22 +214,22 @@
           "minutes": 15
         },
         {
-          "after": 11,
+          "after": 12,
           "label": "Speed hike",
           "minutes": 30
         },
         {
-          "after": 14,
+          "after": 16,
           "label": "Lunch",
           "minutes": 45
         },
         {
-          "after": 17,
+          "after": 19,
           "label": "Activity",
           "minutes": 30
         },
         {
-          "after": 22,
+          "after": 24,
           "label": "Dinner",
           "minutes": 40
         }
