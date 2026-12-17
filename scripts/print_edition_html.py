@@ -9,7 +9,7 @@ Usage: python scripts/print_edition_html.py src/data/editions/<id> out.html data
 import json, html, os, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from edition_extras import journey_svg, parse_ref  # noqa: E402
+from edition_extras import icon_svg, journey_svg, parse_ref  # noqa: E402
 
 D, OUT, SRC = sys.argv[1], sys.argv[2], sys.argv[3]
 ix = json.load(open(f"{D}/index.json"))
@@ -24,6 +24,7 @@ for ss in treasures:
         bk, c, v1, v2 = parse_ref(t["ref"])
         for v in range(v1, v2 + 1):
             STAR[(bk, c, v)] = v == v1
+people = json.load(open(f"{SRC}/people.json"))["people"] if os.path.exists(f"{SRC}/people.json") else []
 pics = json.load(open(f"{SRC}/pictures.json")) if os.path.exists(f"{SRC}/pictures.json") else None
 PIC = {}  # (book, chapter, verse) -> picture shown after that verse
 for pc in (pics or {}).get("pictures", []):
@@ -86,6 +87,15 @@ table.toc td { padding: 1pt 0; }
 .mapnote { font-family: Inter, sans-serif; font-size: 7.5pt; font-weight: 600; margin: 1.5pt 0 0 6pt; }
 .mappage { break-before: page; break-after: page; }
 .mappage svg { display: block; margin: 0 auto; }
+.people { break-before: page; }
+.people h2 { font-size: 14pt; margin-bottom: 6pt; }
+.pgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10pt 12pt; }
+.person { break-inside: avoid; text-align: center; font-family: Inter, sans-serif; }
+.person .ic { border: 1pt solid #111; border-radius: 50%; width: 0.95in; height: 0.95in; margin: 0 auto 3pt; display: flex; align-items: center; justify-content: center; }
+.person .nm { font-family: Newsreader, Georgia, serif; font-size: 10.5pt; font-weight: 600; line-height: 1.15; }
+.person .say { font-size: 6.5pt; color: #555; }
+.person .rl { font-size: 7pt; line-height: 1.35; margin-top: 2pt; text-align: left; }
+.person .ss { font-size: 6pt; color: #555; margin-top: 2pt; }
 .pic { border: 1.6pt solid #111; border-radius: 3pt; padding: 5pt 7pt; margin: 6pt 0; break-inside: avoid; font-family: Inter, sans-serif; display: flex; gap: 7pt; align-items: center; }
 .pic .num { font-size: 16pt; font-weight: 600; line-height: 1; min-width: 26pt; text-align: center; }
 .pic .k { font-size: 5.5pt; letter-spacing: .12em; text-transform: uppercase; color: #444; }
@@ -100,8 +110,8 @@ o = [f"""<!doctype html><html><head><meta charset="utf-8">
 o.append(f'<section class="title"><h1>{e(ix["title"])}</h1><p>Read-a-thon edition for kids and families</p><p class="sans small" style="margin-top:3in">{e(DRAFT)} · not for sale</p></section>')
 
 if pics:
-    bring = (f'<div class="bring" style="column-span: all"><div class="kicker">Bring this book with you</div><p style="font-size:10pt;margin:3pt 0"><b>{e(pics["book"])}</b> ({e(pics["publisher"])}, {pics["year"]}). Free online at {e(pics["online"])}.</p><p class="small" style="margin:0">The text shows a box with a number, like <b>67</b>, where a picture fits. That is the number of that picture in the {e(pics["book"])}, printed with each picture. The book is numbered by picture, not by page. Hold it up, or show it on a screen, while that part is read.</p></div>')
-o.append('<section class="front cols">' + (bring if pics else "") + '<h2>How to use this book</h2>')
+    bring = (f'<div class="bring" style="margin-top:10pt"><div class="kicker">Bring this book with you</div><p style="font-size:10pt;margin:3pt 0"><b>{e(pics["book"])}</b> ({e(pics["publisher"])}, {pics["year"]}). Free online at {e(pics["online"])}.</p><p class="small" style="margin:0">The text shows a box with a number, like <b>67</b>, where a picture fits. That is the number of that picture in the {e(pics["book"])}, printed with each picture. The book is numbered by picture, not by page. Hold it up, or show it on a screen, while that part is read.</p></div>')
+o.append('<section class="front cols"><h2>How to use this book</h2>')
 o.append(f'<p>{e(ix["about"])}</p><p>Each session opens with the story so far and the new names in it. Each session ends with a question for the kids.</p>'
          '<h2 style="margin-top:10pt">Treasure verses</h2><p>Each session names two or three treasure verses before you start. They are marked ★ and set in bold in the text. Listen for them, then talk about them at the break.</p>'
          '<h2 style="margin-top:10pt">The journey map</h2><p>The map after this page shows every place the story goes. Put a marker on stop 1. Move it only when the story moves to a new place; the text says ▸ Map where that happens.</p>')
@@ -113,14 +123,25 @@ o.append('<h2 style="margin-top:10pt">The sessions</h2><table class="toc">')
 for s in ix["sessions"]:
     o.append(f'<tr><td>{s["n"]}.</td><td>{e(s["label"])}</td><td style="text-align:right">about {s["minutes"]} min</td></tr>')
 o.append("</table>")
-tp = ix.get("titlePage")
-if tp:
-    o.append(f'<h2 style="margin-top:10pt">From the front of the book</h2><p style="font-size:9.5pt">{e(tp["subtitle"])}</p>' + "".join(f"<p>{e(t)}</p>" for t in tp["text"]))
-    for w in ix["witnesses"]:
-        o.append(f'<h3 style="font-size:9pt;margin-top:6pt">{e(w["title"])}</h3><p>{e(w["text"])}</p>')
+if pics:
+    o.append(bring)
 o.append("</section>")
 if stops:
     o.append(f'<section class="mappage"><h2>The journey map</h2>{journey_svg(stops, max_height=8.9)}</section>')
+if people:
+    def say(nm):
+        if " and " in nm:
+            return ", ".join(x for x in (say(part) for part in nm.split(" and ")) if x)
+        for k in sorted(names, key=len, reverse=True):
+            if k in nm:
+                return names[k]
+        return ""
+    for half in (people[:16], people[16:]):
+        o.append('<section class="people"><h2>Who\'s who</h2><div class="pgrid">')
+        for p in half:
+            sy = say(p["name"])
+            o.append(f'<div class="person"><div class="ic">{icon_svg(p["icon"])}</div><div class="nm">{e(p["name"])}</div>' + (f'<div class="say">say {e(sy)}</div>' if sy and p["name"] != "Jesus Christ" else "") + f'<div class="rl">{e(p["role"])}</div><div class="ss">Sessions {e(p["sessions"])}</div></div>')
+        o.append("</div></section>")
 
 for s0 in ix["sessions"]:
     s = json.load(open(f'{D}/{s0["n"]}.json'))
@@ -139,6 +160,11 @@ for s0 in ix["sessions"]:
     tv = ('<div class="tv"><b>★ Treasure verses</b><br>' + " · ".join(e(t["ref"]) for t in tl) + f'<br><span style="color:#444">{mp}</span>{pl}</div>') if tl else ""
     o.append(f'<div class="top">{sofar}<div>{nm}{tv}</div></div><div class="cols">')
     cur = {"book": None, "ch": None}
+    tp = ix.get("titlePage")
+    if s["n"] == 1 and tp:  # the book's own front pages are read aloud at the start of session 1
+        o.append(f'<div class="book"><h3>The title page</h3></div><p class="v" style="font-style:italic">{e(tp["subtitle"])}</p>' + "".join(f'<p class="v">{e(t)}</p>' for t in tp["text"]))
+        for w in ix["witnesses"]:
+            o.append(f'<div class="book"><h3>{e(w["title"])}</h3></div><p class="v">{e(w["text"])}</p>')
     para = []  # verses waiting to be closed into one paragraph
 
     def close():
