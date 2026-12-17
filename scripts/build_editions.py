@@ -1,12 +1,12 @@
 """Build read-a-thon editions: the full text of a book, split into the same sessions as its
-read-a-thon, with kid-friendly word help, name pronunciations, tidbits, a "story so far"
-to open each session, a question at each break and reader hand-off marks.
+read-a-thon, with kid-friendly word help and name pronunciations (each once, at first use in
+the book), tidbits, a "story so far" to open each session and a question at each break.
 
 Source files, all in data/editions/<id>/ (CC BY 4.0, except the text, which is public domain):
   edition.json   title, which read-a-thon it follows, notes on the text and credits
   text.json      the text: books > chapters > verses (made once with --import-bom)
-  words.json     [{word, forms, def, say?}]   hard words, defined at first use in each session
-  names.json     {names: {Name: respelling}}  names, respelled at first use in each session
+  words.json     [{word, forms, def, say?}]   hard words, defined at first use in the book
+  names.json     {names: {Name: respelling}}  names, respelled at first use in the book
   sessions.json  {sessions: [{storySoFar, question: {q, a}}]}, one per read-a-thon chunk
   tidbits.json   {tidbits: [{ref, kind, title, text, sources}]}
 
@@ -30,7 +30,6 @@ MARATHONS = os.path.join(ROOT, "data", "marathons")
 SITE_MARATHONS = os.path.join(ROOT, "src", "data", "marathons.json")  # run build_marathons.py first
 
 WPM = 160  # keep in step with STEADY_WPM in src/lib/marathons.ts
-HANDOFF_WORDS = 480  # about three minutes aloud: pass the book on at the first verse end after this
 
 
 def load(path):
@@ -156,12 +155,13 @@ def build(eid):
     rx, keys = matcher(words, names["names"])
     name_list = names["names"]
     sessions, placed = [], 0
+    seen = set()  # first use in the whole book: each word is explained and each name respelled once
     for n, (c, s) in enumerate(zip(chunks, sess), 1):
         a, b = parse_ref(c["from"])[:2], parse_ref(c["to"])[:2]
         if a not in order or b not in order:
             sys.exit(f"{eid}: chunk {n} ({c['from']} to {c['to']}) isn't in the text")
         chapters = flat[order[a]:order[b] + 1]
-        blocks, seen, total, since, reader = [], set(), 0, 0, 1
+        blocks, total = [], 0
         used_words, used_names = [], []
         last_book = None
         for bk, ch in chapters:
@@ -181,15 +181,7 @@ def build(eid):
                 for tb in by_ref.get(ref, []):
                     blocks.append({"t": "tidbit", **tb})
                     placed += 1
-                w = count(v)
-                total += w
-                since += w
-                if since >= HANDOFF_WORDS:
-                    reader += 1
-                    blocks.append({"t": "pass", "reader": reader, "minute": round(total / WPM)})
-                    since = 0
-        if blocks and blocks[-1]["t"] == "pass":
-            blocks.pop()
+                total += count(v)
         sessions.append({
             "n": n,
             "label": labels[n - 1],
@@ -199,7 +191,6 @@ def build(eid):
             "question": s["question"],
             "words": total,
             "minutes": round(total / WPM),
-            "handoffs": reader - 1,
             "names": [{"name": nm, "say": name_list[nm]} for nm in used_names],
             "glossary": [{"id": i, **{k: words[i][k] for k in ("word", "def", "say") if k in words[i]}} for i in used_words],
             "blocks": blocks,
