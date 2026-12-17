@@ -6,13 +6,28 @@ respelled, each once in the whole book) or a tidbit follows it, and at each chap
 Usage: python scripts/print_edition_html.py src/data/editions/<id> out.html data/editions/<id>
        node scripts/print_edition_pdf.js out.html out.pdf
 """
-import json, html, sys
+import json, html, os, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from edition_extras import journey_svg, parse_ref  # noqa: E402
 
 D, OUT, SRC = sys.argv[1], sys.argv[2], sys.argv[3]
 ix = json.load(open(f"{D}/index.json"))
 words = json.load(open(f"{SRC}/words.json"))
 names = json.load(open(f"{SRC}/names.json"))["names"]
 DRAFT = sys.argv[4] if len(sys.argv) > 4 else "DRAFT"
+treasures = json.load(open(f"{SRC}/treasures.json"))["sessions"] if os.path.exists(f"{SRC}/treasures.json") else []
+stops = json.load(open(f"{SRC}/journey.json"))["stops"] if os.path.exists(f"{SRC}/journey.json") else []
+STAR = {}  # (book, chapter, verse) -> True for the first verse of each treasure verse
+for ss in treasures:
+    for t in ss:
+        bk, c, v1, v2 = parse_ref(t["ref"])
+        for v in range(v1, v2 + 1):
+            STAR[(bk, c, v)] = v == v1
+MOVE = {}  # (book, chapter, verse) -> stop number where the map marker moves
+for k, st in enumerate(stops, 1):
+    bk, c, v1, _ = parse_ref(st["ref"])
+    MOVE[(bk, c, v1)] = k
 LABEL = {"history": "Real history", "word": "Word story", "look": "Look closer", "evidence": "Evidence"}
 e = html.escape
 
@@ -60,6 +75,12 @@ dl.gl { font-size: 7.5pt; } dl.gl dt { font-weight: 600; display: inline; } dl.g
 .small { font-size: 7pt; }
 table.toc { width: 100%; border-collapse: collapse; font-family: Inter, sans-serif; font-size: 7.5pt; }
 table.toc td { padding: 1pt 0; }
+.star { font-weight: 600; }
+.star sup { color: #111; font-weight: 600; }
+.tv { font-family: Inter, sans-serif; font-size: 6.5pt; line-height: 1.45; margin-top: 5pt; }
+.mapnote { font-family: Inter, sans-serif; font-size: 6pt; font-weight: 600; margin: 1.5pt 0 0 6pt; }
+.mappage { break-before: page; }
+.mappage h2 { font-size: 14pt; margin-bottom: 2pt; }
 """
 
 o = [f"""<!doctype html><html><head><meta charset="utf-8">
@@ -68,7 +89,9 @@ o = [f"""<!doctype html><html><head><meta charset="utf-8">
 o.append(f'<section class="title"><h1>{e(ix["title"])}</h1><p>Read-a-thon edition for kids and families</p><p class="sans small" style="margin-top:3in">{e(DRAFT)} · not for sale</p></section>')
 
 o.append('<section class="front cols"><h2>How to use this book</h2>')
-o.append(f'<p>{e(ix["about"])}</p><p>Each session opens with the story so far and the new names in it. Each session ends with a question for the kids.</p>')
+o.append(f'<p>{e(ix["about"])}</p><p>Each session opens with the story so far and the new names in it. Each session ends with a question for the kids.</p>'
+         '<h2 style="margin-top:10pt">Treasure verses</h2><p>Each session names two or three treasure verses before you start. They are marked ★ and set in bold in the text. Listen for them, then talk about them at the break.</p>'
+         '<h2 style="margin-top:10pt">The journey map</h2><p>The map after this page shows every place the story goes. Put a marker on stop 1. Move it only when the story moves to a new place; the text says ▸ Map where that happens.</p>')
 o.append('<h2 style="margin-top:10pt">How the old words work</h2><dl class="gl">')
 for k, v in ix["oldWords"]:
     o.append(f"<div><dt>{e(k)}:</dt> <dd>{e(v)}</dd></div>")
@@ -83,6 +106,8 @@ if tp:
     for w in ix["witnesses"]:
         o.append(f'<h3 style="font-size:9pt;margin-top:6pt">{e(w["title"])}</h3><p>{e(w["text"])}</p>')
 o.append("</section>")
+if stops:
+    o.append(f'<section class="mappage"><h2>The journey map</h2><p class="small">No one knows where most of these places were. This is a path through the story, not a map of real land.</p>{journey_svg(stops)}</section>')
 
 for s0 in ix["sessions"]:
     s = json.load(open(f'{D}/{s0["n"]}.json'))
@@ -91,7 +116,14 @@ for s0 in ix["sessions"]:
     o.append(f'<section class="session"><div class="session-head"><div class="kicker">Session {s["n"]} of {len(ix["sessions"])}</div><h2>{e(s["label"])}</h2><div class="meta">About {s["minutes"]} minutes aloud{hard}</div></div>')
     sofar = f'<div class="box sofar"><div class="k">The story so far</div><p>{e(s["storySoFar"])}</p>' + (f'<p class="setup">{e(s["setup"])}</p>' if s["setup"] else "") + "</div>"
     nm = ('<div class="names"><b>New names in this session</b>' + "<br>".join(f'{e(n["name"])}: {e(n["say"])}' for n in s["names"]) + "</div>") if s["names"] else ""
-    o.append(f'<div class="top">{sofar}{nm}</div><div class="cols">')
+    tl = treasures[s["n"] - 1] if len(treasures) >= s["n"] else []
+    here = [k for k, st in enumerate(stops, 1) if st["session"] < s["n"]]
+    moves = [k for k, st in enumerate(stops, 1) if st["session"] == s["n"] and k > 1]
+    start = f'the marker starts at stop {here[-1]}' if here else 'put the marker on stop 1'
+    mp = f'Map: {start}' + (f', then moves to {", ".join(map(str, moves))}.' if moves else '. The story stays put this session.')
+    tv = ('<div class="tv"><b>★ Treasure verses</b><br>' + " · ".join(e(t["ref"]) for t in tl) + f'<br><span style="color:#444">{mp}</span></div>') if tl else ""
+    o.append(f'<div class="top">{sofar}<div>{nm}{tv}</div></div><div class="cols">')
+    cur = {"book": None, "ch": None}
     para = []  # verses waiting to be closed into one paragraph
 
     def close():
@@ -107,6 +139,7 @@ for s0 in ix["sessions"]:
             o.append(f'<div class="book"><h3>{e(b["title"])}</h3>' + (f'<p class="hd">{e(b["heading"])}</p>' if b["heading"] else "") + "</div>")
         elif t == "chapter":
             close()
+            cur["book"], cur["ch"] = b["book"], b["n"]
             o.append(f'<div class="chap"><h4>{e(b["book"])} {b["n"]}</h4>' + (f'<p class="hd">{e(b["heading"])}</p>' if b["heading"] else "") + "</div>")
         elif t == "v":
             parts, notes = [], []
@@ -120,7 +153,13 @@ for s0 in ix["sessions"]:
                     w = g[sg[2]]
                     parts.append(f'<span class="w">{e(sg[0])}</span>')
                     notes.append(f'<b>{e(sg[0])}</b>{" (say " + e(w["say"]) + ")" if w.get("say") else ""}: {e(w["def"])}')
-            para.append(f'<sup>{b["v"]}</sup>{"".join(parts)}')
+            key = (cur["book"], cur["ch"], b["v"])
+            if key in MOVE and MOVE[key] > 1:
+                notes.append(f'▸ Map: move to stop {MOVE[key]}, {e(stops[MOVE[key] - 1]["place"])}')
+            if key in STAR:
+                para.append(f'<span class="star">{"★ " if STAR[key] else ""}<sup>{b["v"]}</sup>{"".join(parts)}</span>')
+            else:
+                para.append(f'<sup>{b["v"]}</sup>{"".join(parts)}')
             nxt = blocks[i + 1]["t"] if i + 1 < len(blocks) else None
             if notes or nxt == "tidbit":
                 close()
@@ -131,7 +170,8 @@ for s0 in ix["sessions"]:
             src = f'<div class="src">Source: {e("; ".join(b["sources"]))}</div>' if b["sources"] else ""
             o.append(f'<div class="box tb"><div class="k">{LABEL[b["kind"]]}</div><div class="t">{e(b["title"])}</div><div>{e(b["text"])}</div>{src}</div>')
     close()
-    o.append(f'<div class="box q"><div class="k">Good place to stop · question for the kids</div><p>{e(s["question"]["q"])}</p><p class="a"><i>An answer:</i> {e(s["question"]["a"])}</p></div></div></section>')
+    talk = "".join(f'<p><b>★ {e(t["ref"])}</b> {e(t["talk"])}</p>' for t in tl)
+    o.append(f'<div class="box q"><div class="k">Good place to stop · question for the kids</div><p>{e(s["question"]["q"])}</p><p class="a"><i>An answer:</i> {e(s["question"]["a"])}</p>' + (f'<div class="k" style="margin-top:5pt">Talk about the treasure verses</div>{talk}' if talk else "") + '</div></div></section>')
 
 o.append('<section class="front cols"><h2>Words explained in this book</h2><dl class="gl">')
 for w in sorted(words, key=lambda x: x["word"].lower()):

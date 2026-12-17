@@ -1,0 +1,763 @@
+{
+  "note": "Listening bingo: one 3x3 card per session per level. Each square is a question with three answers; listeners circle the answer when they hear it. Three right in a row is a bingo, checked at the break. 'right' is the correct answer; the print script shuffles the order.",
+  "levels": {
+    "1": "Younger readers (about 8 to 11)",
+    "2": "Ages 12 to 14",
+    "3": "Ages 15 and up"
+  },
+  "sessions": {
+    "1": {
+      "1": [
+        {
+          "q": "Where did Lehi's family live at the start?",
+          "right": "Jerusalem",
+          "wrong": [
+            "Egypt",
+            "Babylon"
+          ],
+          "ref": "1 Nephi 1:4"
+        },
+        {
+          "q": "What did the family take into the wilderness?",
+          "right": "Tents and food",
+          "wrong": [
+            "Gold and silver",
+            "Horses and chariots"
+          ],
+          "ref": "1 Nephi 2:4"
+        },
+        {
+          "q": "What did the brothers go back to get?",
+          "right": "The brass plates",
+          "wrong": [
+            "More food",
+            "A ship"
+          ],
+          "ref": "1 Nephi 3:2-4"
+        },
+        {
+          "q": "Who had the brass plates?",
+          "right": "Laban",
+          "wrong": [
+            "Ishmael",
+            "Zoram"
+          ],
+          "ref": "1 Nephi 3:3"
+        },
+        {
+          "q": "Who was Laban's servant who joined the family?",
+          "right": "Zoram",
+          "wrong": [
+            "Sam",
+            "Jacob"
+          ],
+          "ref": "1 Nephi 4:35"
+        },
+        {
+          "q": "Which family came with them from Jerusalem?",
+          "right": "Ishmael's",
+          "wrong": [
+            "Laban's",
+            "Zoram's"
+          ],
+          "ref": "1 Nephi 7:2-5"
+        },
+        {
+          "q": "In Lehi's dream, what was the fruit like?",
+          "right": "White and sweet",
+          "wrong": [
+            "Red and sour",
+            "Hard and bitter"
+          ],
+          "ref": "1 Nephi 8:11"
+        },
+        {
+          "q": "What did people hold onto to reach the tree?",
+          "right": "A rod of iron",
+          "wrong": [
+            "A rope",
+            "A wall"
+          ],
+          "ref": "1 Nephi 8:24"
+        },
+        {
+          "q": "What was across the river from the tree?",
+          "right": "A great and spacious building",
+          "wrong": [
+            "A ship",
+            "A tall mountain"
+          ],
+          "ref": "1 Nephi 8:26"
+        }
+      ],
+      "2": [
+        {
+          "q": "Why did people in Jerusalem get angry at Lehi?",
+          "right": "He told them to repent",
+          "wrong": [
+            "He took their gold",
+            "He left the city"
+          ],
+          "ref": "1 Nephi 1:19-20"
+        },
+        {
+          "q": "What did Lehi name the river?",
+          "right": "Laman",
+          "wrong": [
+            "Lemuel",
+            "Sidon"
+          ],
+          "ref": "1 Nephi 2:8"
+        },
+        {
+          "q": "How many times did the brothers try to get the plates?",
+          "right": "Three",
+          "wrong": [
+            "One",
+            "Two"
+          ],
+          "ref": "1 Nephi 3-4"
+        },
+        {
+          "q": "What did they offer Laban the second time?",
+          "right": "Their family's gold and silver",
+          "wrong": [
+            "Their tents",
+            "Their swords"
+          ],
+          "ref": "1 Nephi 3:22-24"
+        },
+        {
+          "q": "Who stopped Laman and Lemuel from beating Nephi and Sam?",
+          "right": "An angel",
+          "wrong": [
+            "Lehi",
+            "Laban's guards"
+          ],
+          "ref": "1 Nephi 3:29"
+        },
+        {
+          "q": "How did Sariah feel when her sons came back?",
+          "right": "She had feared they were dead, then rejoiced",
+          "wrong": [
+            "She was angry they took so long",
+            "She didn't know they had gone"
+          ],
+          "ref": "1 Nephi 5:1-7"
+        },
+        {
+          "q": "What did the family do after the plates came?",
+          "right": "Offered sacrifice and gave thanks",
+          "wrong": [
+            "Went back to Jerusalem",
+            "Hid the plates"
+          ],
+          "ref": "1 Nephi 5:9"
+        },
+        {
+          "q": "In the dream, who would not eat the fruit?",
+          "right": "Laman and Lemuel",
+          "wrong": [
+            "Sam",
+            "Sariah"
+          ],
+          "ref": "1 Nephi 8:17-18"
+        },
+        {
+          "q": "What did the people in the building do?",
+          "right": "Mocked and pointed fingers",
+          "wrong": [
+            "Sang songs",
+            "Slept"
+          ],
+          "ref": "1 Nephi 8:27"
+        }
+      ],
+      "3": [
+        {
+          "q": "What was Lehi given to read in his first vision?",
+          "right": "A book",
+          "wrong": [
+            "A letter",
+            "A stone tablet"
+          ],
+          "ref": "1 Nephi 1:11"
+        },
+        {
+          "q": "Whom does Nephi say the Lord's tender mercies are over?",
+          "right": "All he has chosen because of their faith",
+          "wrong": [
+            "Only the rich",
+            "Only the people of Jerusalem"
+          ],
+          "ref": "1 Nephi 1:20"
+        },
+        {
+          "q": "How did Nephi go into the city the last time?",
+          "right": "Led by the Spirit, not knowing what he would do",
+          "wrong": [
+            "With a plan from his father",
+            "With an army of servants"
+          ],
+          "ref": "1 Nephi 4:6"
+        },
+        {
+          "q": "The Spirit said it was better that one man perish than what?",
+          "right": "A nation dwindle in unbelief",
+          "wrong": [
+            "The family go hungry",
+            "Laban become king"
+          ],
+          "ref": "1 Nephi 4:13"
+        },
+        {
+          "q": "How did Nephi get Zoram to give him the plates?",
+          "right": "He wore Laban's clothes and spoke in his voice",
+          "wrong": [
+            "He paid him in gold",
+            "He showed him a vision"
+          ],
+          "ref": "1 Nephi 4:19-20"
+        },
+        {
+          "q": "Lehi's family line went back to which son of Jacob?",
+          "right": "Joseph",
+          "wrong": [
+            "Judah",
+            "Levi"
+          ],
+          "ref": "1 Nephi 5:14"
+        },
+        {
+          "q": "What did Lehi say the plates would never do?",
+          "right": "Perish or be dimmed by time",
+          "wrong": [
+            "Leave Jerusalem",
+            "Be read by his sons"
+          ],
+          "ref": "1 Nephi 5:19"
+        },
+        {
+          "q": "In the dream, what made people lose their way?",
+          "right": "A mist of darkness",
+          "wrong": [
+            "A great flood",
+            "A tall wall"
+          ],
+          "ref": "1 Nephi 8:23"
+        },
+        {
+          "q": "Why did Nephi make two sets of plates?",
+          "right": "For a wise purpose the Lord knew",
+          "wrong": [
+            "Because the first set ran out",
+            "To give one to his brothers"
+          ],
+          "ref": "1 Nephi 9:5"
+        }
+      ]
+    },
+    "2": {
+      "1": [
+        {
+          "q": "Whom did Nephi see baptized in his vision?",
+          "right": "The Lamb of God, Jesus",
+          "wrong": [
+            "Lehi",
+            "Laman"
+          ],
+          "ref": "1 Nephi 11:27"
+        },
+        {
+          "q": "What did Lehi find outside his tent one morning?",
+          "right": "A round brass ball",
+          "wrong": [
+            "A sword",
+            "A map"
+          ],
+          "ref": "1 Nephi 16:10"
+        },
+        {
+          "q": "What broke while Nephi was hunting?",
+          "right": "His steel bow",
+          "wrong": [
+            "His sword",
+            "His tent"
+          ],
+          "ref": "1 Nephi 16:18"
+        },
+        {
+          "q": "What did Nephi make his new bow from?",
+          "right": "Wood",
+          "wrong": [
+            "Iron",
+            "Bone"
+          ],
+          "ref": "1 Nephi 16:23"
+        },
+        {
+          "q": "Who died and was buried at Nahom?",
+          "right": "Ishmael",
+          "wrong": [
+            "Lehi",
+            "Zoram"
+          ],
+          "ref": "1 Nephi 16:34"
+        },
+        {
+          "q": "What did Nephi build at Bountiful?",
+          "right": "A ship",
+          "wrong": [
+            "A tower",
+            "A temple"
+          ],
+          "ref": "1 Nephi 17:8"
+        },
+        {
+          "q": "What did the brothers say when Nephi said he'd build a ship?",
+          "right": "Our brother is a fool",
+          "wrong": [
+            "We'll help right away",
+            "Let's go home"
+          ],
+          "ref": "1 Nephi 17:17"
+        },
+        {
+          "q": "What came when the brothers tied Nephi up on the ship?",
+          "right": "A terrible storm",
+          "wrong": [
+            "A whale",
+            "Pirates"
+          ],
+          "ref": "1 Nephi 18:13"
+        },
+        {
+          "q": "Where did the ship finally land?",
+          "right": "The promised land",
+          "wrong": [
+            "Jerusalem",
+            "Egypt"
+          ],
+          "ref": "1 Nephi 18:23"
+        }
+      ],
+      "2": [
+        {
+          "q": "The angel says the tree stands for what?",
+          "right": "The love of God",
+          "wrong": [
+            "A strong king",
+            "Wealth"
+          ],
+          "ref": "1 Nephi 11:21-22"
+        },
+        {
+          "q": "What does the rod of iron stand for?",
+          "right": "The word of God",
+          "wrong": [
+            "An army",
+            "The law of Moses"
+          ],
+          "ref": "1 Nephi 11:25"
+        },
+        {
+          "q": "What does the great and spacious building stand for?",
+          "right": "The pride of the world",
+          "wrong": [
+            "A temple",
+            "Jerusalem"
+          ],
+          "ref": "1 Nephi 11:36"
+        },
+        {
+          "q": "How did the Liahona's pointers work?",
+          "right": "By faith and paying attention",
+          "wrong": [
+            "By the sun",
+            "By magnets"
+          ],
+          "ref": "1 Nephi 16:28"
+        },
+        {
+          "q": "Who complained when Nephi's bow broke, besides his brothers?",
+          "right": "Even Lehi",
+          "wrong": [
+            "Only Sam",
+            "No one"
+          ],
+          "ref": "1 Nephi 16:20"
+        },
+        {
+          "q": "Whom did Nephi ask where to hunt with his new bow?",
+          "right": "His father",
+          "wrong": [
+            "Laman",
+            "Zoram"
+          ],
+          "ref": "1 Nephi 16:23"
+        },
+        {
+          "q": "How did Nephi make fire for his tools?",
+          "right": "By striking two stones",
+          "wrong": [
+            "With a magnifying glass",
+            "He brought coals from home"
+          ],
+          "ref": "1 Nephi 17:11"
+        },
+        {
+          "q": "What happened when the brothers tried to touch Nephi?",
+          "right": "The Lord shook them",
+          "wrong": [
+            "They fell asleep",
+            "Nephi ran away"
+          ],
+          "ref": "1 Nephi 17:53-54"
+        },
+        {
+          "q": "Which two sons were born in the wilderness?",
+          "right": "Jacob and Joseph",
+          "wrong": [
+            "Sam and Nephi",
+            "Laman and Lemuel"
+          ],
+          "ref": "1 Nephi 18:7"
+        }
+      ],
+      "3": [
+        {
+          "q": "What did Nephi want before his vision?",
+          "right": "To see what his father saw",
+          "wrong": [
+            "To go back to Jerusalem",
+            "To be king"
+          ],
+          "ref": "1 Nephi 11:1-3"
+        },
+        {
+          "q": "What did Nephi say he didn't know?",
+          "right": "The meaning of all things",
+          "wrong": [
+            "Where to find food",
+            "How to build a ship"
+          ],
+          "ref": "1 Nephi 11:17"
+        },
+        {
+          "q": "What did Nephi see go out from the Jews in his vision?",
+          "right": "A book",
+          "wrong": [
+            "A great army",
+            "A ship"
+          ],
+          "ref": "1 Nephi 13:23"
+        },
+        {
+          "q": "What had been taken out of that book?",
+          "right": "Plain and precious things",
+          "wrong": [
+            "The names of kings",
+            "All the maps"
+          ],
+          "ref": "1 Nephi 13:28"
+        },
+        {
+          "q": "Why didn't Laman and Lemuel understand Lehi's words?",
+          "right": "They hadn't asked the Lord",
+          "wrong": [
+            "They couldn't read",
+            "They were too young"
+          ],
+          "ref": "1 Nephi 15:8-9"
+        },
+        {
+          "q": "How long were they in the wilderness before Bountiful?",
+          "right": "Eight years",
+          "wrong": [
+            "Eight months",
+            "Forty years"
+          ],
+          "ref": "1 Nephi 17:4"
+        },
+        {
+          "q": "What story did Nephi tell to show God could help them?",
+          "right": "Moses crossing the Red Sea",
+          "wrong": [
+            "Noah's ark",
+            "David and Goliath"
+          ],
+          "ref": "1 Nephi 17:23-27"
+        },
+        {
+          "q": "How long were they driven back by the storm?",
+          "right": "Four days",
+          "wrong": [
+            "Forty days",
+            "One night"
+          ],
+          "ref": "1 Nephi 18:15"
+        },
+        {
+          "q": "What did they find in the promised land?",
+          "right": "Animals and ore of gold, silver and copper",
+          "wrong": [
+            "An empty city",
+            "Other ships"
+          ],
+          "ref": "1 Nephi 18:25"
+        }
+      ]
+    },
+    "3": {
+      "1": [
+        {
+          "q": "Which prophet's words did Nephi read to his brothers?",
+          "right": "Isaiah",
+          "wrong": [
+            "Moses",
+            "Elijah"
+          ],
+          "ref": "1 Nephi 19:23"
+        },
+        {
+          "q": "What did Lehi do for his sons before he died?",
+          "right": "Blessed them",
+          "wrong": [
+            "Gave them gold",
+            "Sent them away"
+          ],
+          "ref": "2 Nephi 1-4"
+        },
+        {
+          "q": "What did Laman and Lemuel want to do after Lehi died?",
+          "right": "Kill Nephi",
+          "wrong": [
+            "Go back to Jerusalem",
+            "Build a ship"
+          ],
+          "ref": "2 Nephi 5:2-3"
+        },
+        {
+          "q": "Who warned Nephi to leave?",
+          "right": "The Lord",
+          "wrong": [
+            "Sam",
+            "Zoram"
+          ],
+          "ref": "2 Nephi 5:5"
+        },
+        {
+          "q": "What did Nephi's people call themselves?",
+          "right": "The people of Nephi",
+          "wrong": [
+            "Lamanites",
+            "Zoramites"
+          ],
+          "ref": "2 Nephi 5:9"
+        },
+        {
+          "q": "What weapon did Nephi make copies of?",
+          "right": "The sword of Laban",
+          "wrong": [
+            "His steel bow",
+            "A spear"
+          ],
+          "ref": "2 Nephi 5:14"
+        },
+        {
+          "q": "What did Nephi build in the new land?",
+          "right": "A temple",
+          "wrong": [
+            "A ship",
+            "A tower to heaven"
+          ],
+          "ref": "2 Nephi 5:16"
+        },
+        {
+          "q": "What did Nephi teach his people to do?",
+          "right": "Work hard with their hands",
+          "wrong": [
+            "Fight every day",
+            "Leave the land"
+          ],
+          "ref": "2 Nephi 5:17"
+        },
+        {
+          "q": "What did the people want Nephi to be?",
+          "right": "Their king",
+          "wrong": [
+            "Their captain",
+            "Their judge"
+          ],
+          "ref": "2 Nephi 5:18"
+        }
+      ],
+      "2": [
+        {
+          "q": "Why did Nephi read Isaiah to his brothers?",
+          "right": "To liken the scriptures to them",
+          "wrong": [
+            "To teach them to read",
+            "To make them sleep"
+          ],
+          "ref": "1 Nephi 19:23"
+        },
+        {
+          "q": "Lehi says there must be opposition in what?",
+          "right": "All things",
+          "wrong": [
+            "Only war",
+            "Only the family"
+          ],
+          "ref": "2 Nephi 2:11"
+        },
+        {
+          "q": "Lehi says men are that they might have what?",
+          "right": "Joy",
+          "wrong": [
+            "Riches",
+            "Power"
+          ],
+          "ref": "2 Nephi 2:25"
+        },
+        {
+          "q": "Who did ancient Joseph say the Lord would raise up?",
+          "right": "A seer",
+          "wrong": [
+            "A king",
+            "A captain"
+          ],
+          "ref": "2 Nephi 3:6"
+        },
+        {
+          "q": "What did Lehi promise Laman's and Lemuel's kids?",
+          "right": "God would be merciful to them",
+          "wrong": [
+            "They would rule",
+            "They would be rich"
+          ],
+          "ref": "2 Nephi 4:7"
+        },
+        {
+          "q": "What does Nephi call himself in his psalm?",
+          "right": "A wretched man",
+          "wrong": [
+            "A mighty man",
+            "A wise man"
+          ],
+          "ref": "2 Nephi 4:17"
+        },
+        {
+          "q": "Whom did Nephi make priests?",
+          "right": "Jacob and Joseph",
+          "wrong": [
+            "Sam and Zoram",
+            "Laman and Lemuel"
+          ],
+          "ref": "2 Nephi 5:26"
+        },
+        {
+          "q": "How long since they left Jerusalem by the end of 2 Nephi 5?",
+          "right": "Thirty years",
+          "wrong": [
+            "Ten years",
+            "Seventy years"
+          ],
+          "ref": "2 Nephi 5:28"
+        },
+        {
+          "q": "What other plates did the Lord tell Nephi to make?",
+          "right": "A second record of his people",
+          "wrong": [
+            "Copper plates for coins",
+            "Plates for the temple doors"
+          ],
+          "ref": "2 Nephi 5:30"
+        }
+      ],
+      "3": [
+        {
+          "q": "Where does the Lord say he has written Israel's name?",
+          "right": "On the palms of his hands",
+          "wrong": [
+            "On stone tablets",
+            "On the temple wall"
+          ],
+          "ref": "1 Nephi 21:16"
+        },
+        {
+          "q": "Lehi says people are free to choose liberty and eternal life, or what?",
+          "right": "Captivity and death",
+          "wrong": [
+            "Riches and fame",
+            "Work and rest"
+          ],
+          "ref": "2 Nephi 2:27"
+        },
+        {
+          "q": "Lehi says no one can come back into God's presence except through whom?",
+          "right": "The Holy Messiah",
+          "wrong": [
+            "The prophets",
+            "Their parents"
+          ],
+          "ref": "2 Nephi 2:8"
+        },
+        {
+          "q": "What did ancient Joseph say the seer's name would be?",
+          "right": "Joseph",
+          "wrong": [
+            "Nephi",
+            "Moses"
+          ],
+          "ref": "2 Nephi 3:15"
+        },
+        {
+          "q": "What does Lehi call Jacob?",
+          "right": "His firstborn in the wilderness",
+          "wrong": [
+            "His heir",
+            "His captain"
+          ],
+          "ref": "2 Nephi 2:2"
+        },
+        {
+          "q": "Nephi says, I have trusted in thee, and I will trust in thee how long?",
+          "right": "Forever",
+          "wrong": [
+            "Until I die",
+            "Until the war ends"
+          ],
+          "ref": "2 Nephi 4:34"
+        },
+        {
+          "q": "What does Nephi say his soul delights in?",
+          "right": "The things of the Lord",
+          "wrong": [
+            "His own strength",
+            "Gold and silver"
+          ],
+          "ref": "2 Nephi 4:16"
+        },
+        {
+          "q": "Nephi's temple was built after the manner of whose temple?",
+          "right": "Solomon's",
+          "wrong": [
+            "Moses'",
+            "Lehi's"
+          ],
+          "ref": "2 Nephi 5:16"
+        },
+        {
+          "q": "What did Nephi do when the people wanted a king?",
+          "right": "He was against it, but did what he could for them",
+          "wrong": [
+            "He crowned Jacob",
+            "He left the land"
+          ],
+          "ref": "2 Nephi 5:18"
+        }
+      ]
+    }
+  }
+}

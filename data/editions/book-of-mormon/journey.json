@@ -1,0 +1,191 @@
+{
+  "note": "Journey map stops, in story order. The marker moves only when the story moves to a new place. No one knows where most of these places were; the map is a story path, not geography.",
+  "stops": [
+    {
+      "place": "Jerusalem",
+      "ref": "1 Nephi 1:4",
+      "session": 1,
+      "what": "Lehi warns the people and is told to leave."
+    },
+    {
+      "place": "Valley of Lemuel, by the Red Sea",
+      "ref": "1 Nephi 2:6-8",
+      "session": 1,
+      "what": "The family camps by a river. The brothers go back to Jerusalem from here."
+    },
+    {
+      "place": "Shazer",
+      "ref": "1 Nephi 16:13",
+      "session": 2,
+      "what": "Four days' travel. They hunt for food."
+    },
+    {
+      "place": "Nahom",
+      "ref": "1 Nephi 16:34",
+      "session": 2,
+      "what": "Ishmael dies and is buried."
+    },
+    {
+      "place": "Bountiful, by the sea",
+      "ref": "1 Nephi 17:5-6",
+      "session": 2,
+      "what": "After eight years in the wilderness. Nephi builds the ship."
+    },
+    {
+      "place": "The promised land",
+      "ref": "1 Nephi 18:23",
+      "session": 2,
+      "what": "The ship lands. They plant seeds and find animals and ore."
+    },
+    {
+      "place": "Land of Nephi",
+      "ref": "2 Nephi 5:7-8",
+      "session": 3,
+      "what": "Nephi's followers flee from Laman and Lemuel and build a city and a temple."
+    },
+    {
+      "place": "Zarahemla",
+      "ref": "Omni 1:13-14",
+      "session": 6,
+      "what": "Mosiah leads the Nephites north and finds the people of Zarahemla."
+    },
+    {
+      "place": "City of Lehi-Nephi",
+      "ref": "Mosiah 7:1-7",
+      "session": 8,
+      "what": "Ammon and fifteen men find Limhi's people, who went back to the land of Nephi."
+    },
+    {
+      "place": "Waters of Mormon",
+      "ref": "Mosiah 18:4-8",
+      "session": 9,
+      "what": "Alma hides and baptizes believers in the forest."
+    },
+    {
+      "place": "Land of Helam",
+      "ref": "Mosiah 23:3-4",
+      "session": 9,
+      "what": "Alma's people build a city, then are made slaves."
+    },
+    {
+      "place": "Zarahemla",
+      "ref": "Mosiah 24:25",
+      "session": 9,
+      "what": "Alma's people and Limhi's people both escape home."
+    },
+    {
+      "place": "Gideon",
+      "ref": "Alma 6:7",
+      "session": 10,
+      "what": "Alma preaches in a valley east of the river Sidon."
+    },
+    {
+      "place": "Ammonihah",
+      "ref": "Alma 8:6-8",
+      "session": 11,
+      "what": "Alma is cast out, meets Amulek, and is thrown in prison."
+    },
+    {
+      "place": "Land of Ishmael",
+      "ref": "Alma 17:19",
+      "session": 12,
+      "what": "Ammon is taken to King Lamoni and offers to be his servant."
+    },
+    {
+      "place": "Middoni",
+      "ref": "Alma 20:2-7",
+      "session": 12,
+      "what": "Ammon goes to free his brothers from prison."
+    },
+    {
+      "place": "Jershon",
+      "ref": "Alma 27:22-26",
+      "session": 13,
+      "what": "The converted Lamanites are given a land of their own."
+    },
+    {
+      "place": "Antionum, land of the Zoramites",
+      "ref": "Alma 31:3-6",
+      "session": 14,
+      "what": "Alma and his companions go to teach the Zoramites."
+    },
+    {
+      "place": "Manti and the river Sidon",
+      "ref": "Alma 43:24-35",
+      "session": 16,
+      "what": "Moroni traps the Lamanite army at the river."
+    },
+    {
+      "place": "City of Mulek",
+      "ref": "Alma 52:16-26",
+      "session": 17,
+      "what": "Moroni lures the Lamanites out and wins the city back."
+    },
+    {
+      "place": "City of Judea",
+      "ref": "Alma 56:9-10",
+      "session": 18,
+      "what": "Helaman and the 2,000 join Antipus to hold the city."
+    },
+    {
+      "place": "Gideon, then Zarahemla",
+      "ref": "Alma 62:3-8",
+      "session": 19,
+      "what": "Moroni marches to help Pahoran win back the capital."
+    },
+    {
+      "place": "Zarahemla: Nephi's garden tower",
+      "ref": "Helaman 7:10",
+      "session": 20,
+      "what": "Nephi prays on his tower, and a crowd gathers."
+    },
+    {
+      "place": "Zarahemla: the city wall",
+      "ref": "Helaman 13:4",
+      "session": 21,
+      "what": "Samuel the Lamanite climbs the wall to preach."
+    },
+    {
+      "place": "The temple in Bountiful",
+      "ref": "3 Nephi 11:1",
+      "session": 22,
+      "what": "The people gather, and Jesus comes down."
+    },
+    {
+      "place": "Hill Cumorah",
+      "ref": "Mormon 6:2-6",
+      "session": 24,
+      "what": "The last battle. Mormon hides the records in the hill."
+    },
+    {
+      "place": "The great tower",
+      "ref": "Ether 1:33",
+      "session": 25,
+      "what": "Moroni goes back in time: the Jaredites start at the tower where languages were confused."
+    },
+    {
+      "place": "Valley of Nimrod",
+      "ref": "Ether 2:1",
+      "session": 25,
+      "what": "They gather animals, seeds and bees."
+    },
+    {
+      "place": "Shore of the sea: Moriancumer",
+      "ref": "Ether 2:13",
+      "session": 25,
+      "what": "Four years in tents. The barges are built."
+    },
+    {
+      "place": "The promised land, again",
+      "ref": "Ether 6:12",
+      "session": 25,
+      "what": "The barges land after 344 days."
+    },
+    {
+      "place": "Hill Ramah",
+      "ref": "Ether 15:11",
+      "session": 26,
+      "what": "The last Jaredite battle, at the same hill as Cumorah."
+    }
+  ]
+}
