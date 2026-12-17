@@ -1,173 +1,194 @@
 {
- "note": "One entry per read-a-thon chunk, in order (data/marathons/book-of-mormon.json). storySoFar opens the session; question is asked at the break after it.",
- "sessions": [
-  {
-   "storySoFar": "This is where it begins. Around 600 BC, in Jerusalem, a man named Lehi is warned by God that the city will be destroyed.",
-   "question": {
-    "q": "What did Nephi and his brothers go back to Jerusalem to get?",
-    "a": "The brass plates, a record of their people and the scriptures, kept by Laban."
-   }
-  },
-  {
-   "storySoFar": "Lehi's family has left Jerusalem, gotten the brass plates, and brought Ishmael's family along. Lehi has dreamed of a tree with fruit sweeter than anything.",
-   "question": {
-    "q": "How did the family get across the ocean?",
-    "a": "Nephi built a ship the way the Lord showed him."
-   }
-  },
-  {
-   "storySoFar": "Nephi has built a ship, and the family has crossed the ocean to a new land.",
-   "question": {
-    "q": "Why did Nephi and his followers leave Laman and Lemuel?",
-    "a": "Laman and Lemuel wanted to kill Nephi, so the Lord warned Nephi to flee."
-   }
-  },
-  {
-   "storySoFar": "Lehi has died, and his family has split into two peoples: Nephites and Lamanites. Nephi asks his brother Jacob to teach the people.",
-   "question": {
-    "q": "Isaiah writes in pictures. Which picture from this session do you remember?",
-    "a": "Any answer works: a wolf and lamb together, a rod from the stem of Jesse, a mountain where all nations gather."
-   }
-  },
-  {
-   "storySoFar": "Jacob has taught the people, and Nephi has shared Isaiah's poems about the future. Now Nephi explains them in plain words and ends his record.",
-   "question": {
-    "q": "Nephi calls something the \"doctrine of Christ.\" What steps did he list?",
-    "a": "Faith in Christ, repentance, baptism, receiving the Holy Ghost, and enduring to the end."
-   }
-  },
-  {
-   "storySoFar": "Nephi has died and passed the plates to his younger brother Jacob, who is now a teacher of the Nephites.",
-   "question": {
-    "q": "What did Enos pray for all day and into the night?",
-    "a": "Forgiveness for himself, then help for the Nephites, and then even for the Lamanites."
-   }
-  },
-  {
-   "storySoFar": "The small plates have passed from father to son for generations. The Nephites have joined the people of Zarahemla, and Mosiah is their king.",
-   "question": {
-    "q": "What new name did King Benjamin's people take on?",
-    "a": "The name of Christ. They became his sons and daughters by covenant."
-   }
-  },
-  {
-   "storySoFar": "A group led by Zeniff has gone back to live among the Lamanites. His son Noah is now king, and he is wicked.",
-   "question": {
-    "q": "What did Abinadi do when King Noah told him to take back his words?",
-    "a": "He refused, and he was put to death by fire."
-   }
-  },
-  {
-   "storySoFar": "Alma's people and Limhi's people have both escaped the Lamanites and made it home to Zarahemla.",
-   "question": {
-    "q": "Why did Alma give up being chief judge?",
-    "a": "To spend all his time preaching to his people."
-   }
-  },
-  {
-   "storySoFar": "Alma the Younger, changed by an angel's visit, has stepped down as chief judge to preach full time.",
-   "question": {
-    "q": "Who joined Alma in the city of Ammonihah, and why?",
-    "a": "Amulek. An angel told him to take Alma into his home."
-   }
-  },
-  {
-   "storySoFar": "In Ammonihah, Alma and Amulek are preaching, and a lawyer named Zeezrom has tried to trap them with questions.",
-   "question": {
-    "q": "What happened to Alma and Amulek in the prison?",
-    "a": "The walls fell down after they prayed, and they walked out unharmed."
-   }
-  },
-  {
-   "storySoFar": "Ammon has served King Lamoni and taught him. Lamoni's father has promised to free Ammon's brothers from prison.",
-   "question": {
-    "q": "What did the people of Anti-Nephi-Lehi do with their weapons?",
-    "a": "They buried them deep in the earth and promised never to use them again."
-   }
-  },
-  {
-   "storySoFar": "Korihor, who preached that there is no God, has been silenced. Now Alma goes to teach the Zoramites, who pray on a tall tower.",
-   "question": {
-    "q": "Alma compares the word of God to a seed. What do you have to do so it grows?",
-    "a": "Plant it in your heart and nourish it with faith, patience and care."
-   }
-  },
-  {
-   "storySoFar": "Alma has given counsel to his sons Helaman and Shiblon. Now he speaks to his son Corianton, who has gone astray.",
-   "question": {
-    "q": "What did Captain Moroni write on the title of liberty?",
-    "a": "In memory of our God, our religion, and freedom, and our peace, our wives, and our children."
-   }
-  },
-  {
-   "storySoFar": "War has come. Captain Moroni has raised the title of liberty against Amalickiah, a Nephite who wants to be king.",
-   "question": {
-    "q": "How did Amalickiah become king of the Lamanites?",
-    "a": "By tricks: he had the Lamanite leader Lehonti poisoned and the king killed, then married the queen."
-   }
-  },
-  {
-   "storySoFar": "Amalickiah is dead, but his brother Ammoron keeps the war going, and the Nephites are short of soldiers.",
-   "question": {
-    "q": "Why did the 2,000 young warriors say they weren't afraid?",
-    "a": "Their mothers had taught them that God would deliver them."
-   }
-  },
-  {
-   "storySoFar": "Helaman's young warriors have won back cities without losing a single one of them. Captain Moroni is still waiting for help from the government.",
-   "question": {
-    "q": "What did Pahoran do when Moroni sent him an angry letter?",
-    "a": "He answered calmly. He wasn't angry, because rebels had driven him out of the capital."
-   }
-  },
-  {
-   "storySoFar": "The great war is over and Moroni has died. The Nephites have grown proud, and a secret band of robbers is rising.",
-   "question": {
-    "q": "What surrounded Nephi and Lehi in the prison?",
-    "a": "Fire that didn't burn them, and then a voice from heaven spoke to everyone there."
-   }
-  },
-  {
-   "storySoFar": "Nephi has prayed for a famine to stop a war, and the people repented, then forgot again.",
-   "question": {
-    "q": "What sign did Samuel the Lamanite say would come before Christ's birth?",
-    "a": "A day, a night and a day with no darkness, and a new star."
-   }
-  },
-  {
-   "storySoFar": "The signs of Christ's birth came, just as Samuel said. Now, more than thirty years later, the people watch for the sign of his death.",
-   "question": {
-    "q": "What did Jesus do with the little kids?",
-    "a": "He blessed them one by one, prayed for them, and angels surrounded them."
-   }
-  },
-  {
-   "storySoFar": "Jesus has come down to the people at the temple in Bountiful, taught them, and blessed their little kids.",
-   "question": {
-    "q": "What did Jesus give the people to remember him by?",
-    "a": "The sacrament: bread and wine, to eat and drink in remembrance of him."
-   }
-  },
-  {
-   "storySoFar": "Jesus has finished teaching and left twelve disciples to lead. The people are ready to live together in peace.",
-   "question": {
-    "q": "How long did the people live in peace after Christ's visit?",
-    "a": "About two hundred years, with no contention and no rich or poor."
-   }
-  },
-  {
-   "storySoFar": "Moroni is alone, the last Nephite. He now shares a much older record: the Jaredites, who left the tower of Babel.",
-   "question": {
-    "q": "How did the brother of Jared light the barges?",
-    "a": "He made sixteen clear stones and asked the Lord to touch them, and they shone."
-   }
-  },
-  {
-   "storySoFar": "The Jaredites have crossed the sea and grown into a great nation, but their kings keep fighting. Moroni pauses the story to write about faith.",
-   "question": {
-    "q": "What does Moroni promise to anyone who reads and asks God?",
-    "a": "That God will show them the truth of it by the power of the Holy Ghost."
-   }
-  }
- ]
+  "note": "One entry per read-a-thon chunk, in order (data/marathons/book-of-mormon.json). storySoFar opens the session; question is asked at the break after it.",
+  "sessions": [
+    {
+      "storySoFar": "This is where it begins. Around 600 BC, in Jerusalem, a man named Lehi is warned by God that the city will be destroyed.",
+      "question": {
+        "q": "What did Nephi and his brothers go back to Jerusalem to get?",
+        "a": "The brass plates, a record of their people and the scriptures, kept by Laban."
+      }
+    },
+    {
+      "storySoFar": "Lehi's family has left Jerusalem, gotten the brass plates, and brought Ishmael's family along. Lehi has dreamed of a tree with fruit sweeter than anything.",
+      "question": {
+        "q": "How did the family get across the ocean?",
+        "a": "Nephi built a ship the way the Lord showed him."
+      }
+    },
+    {
+      "storySoFar": "Nephi has built a ship, and the family has crossed the ocean to a new land.",
+      "question": {
+        "q": "Why did Nephi and his followers leave Laman and Lemuel?",
+        "a": "Laman and Lemuel wanted to kill Nephi, so the Lord warned Nephi to flee."
+      }
+    },
+    {
+      "storySoFar": "Lehi has died, and his family has split into two peoples: Nephites and Lamanites. Nephi asks his brother Jacob to teach the people.",
+      "question": {
+        "q": "Isaiah writes in pictures. Which picture from this session do you remember?",
+        "a": "Any answer works: a wolf and lamb together, a rod from the stem of Jesse, a mountain where all nations gather."
+      }
+    },
+    {
+      "storySoFar": "Jacob has taught the people, and Nephi has shared Isaiah's poems about the future. Now Nephi explains them in plain words and ends his record.",
+      "question": {
+        "q": "Nephi calls something the \"doctrine of Christ.\" What steps did he list?",
+        "a": "Faith in Christ, repentance, baptism, receiving the Holy Ghost, and enduring to the end."
+      }
+    },
+    {
+      "storySoFar": "Nephi has died and passed the plates to his younger brother Jacob, who is now a teacher of the Nephites.",
+      "question": {
+        "q": "What did Enos pray for all day and into the night?",
+        "a": "Forgiveness for himself, then help for the Nephites, and then even for the Lamanites."
+      }
+    },
+    {
+      "storySoFar": "The small plates have passed from father to son for generations. The Nephites have joined the people of Zarahemla, and Mosiah is their king.",
+      "question": {
+        "q": "What new name did King Benjamin's people take on?",
+        "a": "The name of Christ. They became his sons and daughters by covenant."
+      }
+    },
+    {
+      "storySoFar": "King Benjamin has given his last great speech, and his son Mosiah is now king. Long ago, a group of Nephites went back to live in the land of Nephi, and no one has heard from them since.",
+      "question": {
+        "q": "What did Abinadi do when King Noah told him to take back his words?",
+        "a": "He refused, and he was put to death by fire."
+      }
+    },
+    {
+      "storySoFar": "Abinadi has died for his words, but one of King Noah's priests, a young man named Alma, believed him and ran away.",
+      "question": {
+        "q": "Who stopped Alma's son when he was trying to destroy the church?",
+        "a": "An angel, who spoke with a voice like thunder."
+      }
+    },
+    {
+      "storySoFar": "Alma's son has been changed by an angel's visit, and the four sons of King Mosiah have gone to teach the Lamanites. Mosiah is getting old, and none of his sons wants to be king.",
+      "question": {
+        "q": "Why did Alma give up being chief judge?",
+        "a": "To spend all his time preaching to his people."
+      }
+    },
+    {
+      "storySoFar": "Alma has stepped down as chief judge to preach full time. He has taught in Zarahemla and Gideon, and now he heads for the city of Ammonihah.",
+      "question": {
+        "q": "What happened to Alma and Amulek in the prison?",
+        "a": "The walls fell down after they prayed, and they walked out unharmed."
+      }
+    },
+    {
+      "storySoFar": "Ammonihah has been destroyed, just as Alma warned. Meanwhile, the four sons of Mosiah have spent years far away among the Lamanites.",
+      "question": {
+        "q": "How did Ammon save King Lamoni's sheep?",
+        "a": "He stood alone against the robbers, killed some with his sling, and cut off the arms of those who swung clubs at him."
+      }
+    },
+    {
+      "storySoFar": "King Lamoni and his father, the king over all the Lamanites, have both believed. The king has sent out a law that the missionaries may teach anywhere.",
+      "question": {
+        "q": "What did the people of Anti-Nephi-Lehi do with their weapons?",
+        "a": "They buried them deep in the earth and promised never to use them again."
+      }
+    },
+    {
+      "storySoFar": "The converted Lamanites now live safely among the Nephites. Alma rejoices for his friends, the sons of Mosiah.",
+      "question": {
+        "q": "Alma compares the word of God to a seed. What do you have to do so it grows?",
+        "a": "Plant it in your heart and nourish it with faith, patience and care."
+      }
+    },
+    {
+      "storySoFar": "Korihor has been silenced, and Alma has come home from teaching the Zoramites. Now he calls in his three sons one at a time.",
+      "question": {
+        "q": "Which son had gone after a woman named Isabel and left his mission?",
+        "a": "Corianton, Alma's youngest son."
+      }
+    },
+    {
+      "storySoFar": "Alma has given counsel to his three sons. Now the Zoramites and the Lamanites are coming to war, and the Nephites have a young new chief captain named Moroni.",
+      "question": {
+        "q": "What did Captain Moroni write on the title of liberty?",
+        "a": "In memory of our God, our religion, and freedom, and our peace, our wives, and our children."
+      }
+    },
+    {
+      "storySoFar": "Amalickiah, a proud Nephite, has fled to the Lamanites and made himself their king by tricks. Captain Moroni has spent years making the Nephites ready.",
+      "question": {
+        "q": "How did Amalickiah die?",
+        "a": "Teancum crept into his tent at night and killed him in his sleep."
+      }
+    },
+    {
+      "storySoFar": "Amalickiah is dead, but his brother Ammoron keeps the war going, and the Nephites are short of soldiers.",
+      "question": {
+        "q": "Why did the 2,000 young warriors say they weren't afraid?",
+        "a": "Their mothers had taught them that God would deliver them."
+      }
+    },
+    {
+      "storySoFar": "Helaman's young warriors have won back cities without losing a single one of them. Captain Moroni is still waiting for help from the government.",
+      "question": {
+        "q": "What did Pahoran do when Moroni sent him an angry letter?",
+        "a": "He answered calmly. He wasn't angry, because rebels had driven him out of the capital."
+      }
+    },
+    {
+      "storySoFar": "The great war is over and Moroni has died. The Nephites have grown proud, and a secret band of robbers is rising.",
+      "question": {
+        "q": "What surrounded Nephi and Lehi in the prison?",
+        "a": "Fire that didn't burn them, and then a voice from heaven spoke to everyone there."
+      }
+    },
+    {
+      "storySoFar": "Nephi has prayed for a famine to stop a war, and the people repented, then forgot again.",
+      "question": {
+        "q": "What sign did Samuel the Lamanite say would come before Christ's birth?",
+        "a": "A day, a night and a day with no darkness, and a new star."
+      }
+    },
+    {
+      "storySoFar": "The signs of Christ's birth came, just as Samuel said. Now, more than thirty years later, the people watch for the sign of his death.",
+      "question": {
+        "q": "What did Jesus do with the little kids?",
+        "a": "He blessed them one by one, prayed for them, and angels surrounded them."
+      }
+    },
+    {
+      "storySoFar": "Jesus has come down to the people at the temple in Bountiful, taught them, and blessed their little kids.",
+      "question": {
+        "q": "What did Jesus give the people to remember him by?",
+        "a": "The sacrament: bread and wine, to eat and drink in remembrance of him."
+      }
+    },
+    {
+      "storySoFar": "Jesus has finished teaching and left twelve disciples to lead. The people are ready to live together in peace.",
+      "question": {
+        "q": "How long did the people live in peace after Christ's visit?",
+        "a": "About two hundred years, with no contention and no rich or poor."
+      }
+    },
+    {
+      "storySoFar": "Moroni is alone, the last Nephite. He now shares a much older record: the Jaredites, who left the tower of Babel.",
+      "question": {
+        "q": "How did the brother of Jared light the barges?",
+        "a": "He made sixteen clear stones and asked the Lord to touch them, and they shone."
+      }
+    },
+    {
+      "storySoFar": "The Jaredites have crossed the sea and crowned their first kings. Already a secret oath to get power has crept in.",
+      "question": {
+        "q": "Moroni pauses the story to write about faith. What does he say comes only after faith is tried?",
+        "a": "A witness from God. He says, \"ye receive no witness until after the trial of your faith.\""
+      }
+    },
+    {
+      "storySoFar": "The Jaredites destroyed themselves, just as the prophet Ether warned. Moroni has finished his father's record and is still alone, so he adds a few last things.",
+      "question": {
+        "q": "What does Moroni promise to anyone who reads and asks God?",
+        "a": "That God will show them the truth of it by the power of the Holy Ghost."
+      }
+    }
+  ]
 }
