@@ -842,5 +842,161 @@
     "isbn13": "9780140364521",
     "isbn10": "0140364528",
     "asin": "0140364528"
+  },
+  "no-longer-human": {
+    "_why": "Open data had no ISBN. New Directions paperback (Donald Keene translation).",
+    "isbn13": "9780811204811",
+    "isbn10": "0811204812",
+    "asin": "0811204812"
+  },
+  "nana-akua-goes-to-school": {
+    "_why": "Open data ISBN was not a print edition. Schwartz & Wade hardcover.",
+    "isbn13": "9780525581130",
+    "isbn10": "0525581138",
+    "asin": "0525581138"
+  },
+  "myths-dreams-and-mysteries": {
+    "_why": "Open data had no ISBN. Harper Torchbooks paperback.",
+    "isbn13": "9780061313202",
+    "isbn10": "0061313203",
+    "asin": "0061313203"
+  },
+  "the-mystery-of-capital-why-capitalism-triumphs-in-the-west-and-fails-everywhere-": {
+    "_why": "Open data had no ISBN. Basic Books paperback.",
+    "isbn13": "9780465016150",
+    "isbn10": "0465016154",
+    "asin": "0465016154"
+  },
+  "my-brilliant-friend": {
+    "_why": "Open data had no ISBN. Europa Editions paperback.",
+    "isbn13": "9781609450786",
+    "isbn10": "1609450787",
+    "asin": "1609450787"
+  },
+  "mommys-khimar": {
+    "_why": "Open data ISBN was not a print edition. Salaam Reads hardcover.",
+    "isbn13": "9781534400597",
+    "isbn10": "1534400591",
+    "asin": "1534400591"
+  },
+  "missing-may": {
+    "_why": "Open data had no ISBN. Scholastic paperback.",
+    "isbn13": "9780439613835",
+    "isbn10": "0439613833",
+    "asin": "0439613833"
+  },
+  "the-mirror-and-the-lamp": {
+    "_why": "Open data had no ISBN. Oxford paperback.",
+    "isbn13": "9780195014716",
+    "isbn10": "0195014715",
+    "asin": "0195014715"
+  },
+  "mercy-watson-to-the-rescue-mercy-watson-book-1": {
+    "_why": "Open data had no ISBN. Candlewick paperback.",
+    "isbn13": "9780763645045",
+    "isbn10": "0763645044",
+    "asin": "0763645044"
+  },
+  "mephistopheles-the-devil-in-the-modern-world": {
+    "_why": "Open data had no ISBN. Cornell paperback.",
+    "isbn13": "9780801497186",
+    "isbn10": "0801497183",
+    "asin": "0801497183"
+  },
+  "may-i-bring-a-friend": {
+    "_why": "Open data had no ISBN. Aladdin paperback.",
+    "isbn13": "9780689713538",
+    "isbn10": "0689713533",
+    "asin": "0689713533"
+  },
+  "mary-underwater": {
+    "_why": "Open data ISBN was not a print edition. Amulet hardcover.",
+    "isbn13": "9781419740800",
+    "isbn10": "1419740806",
+    "asin": "1419740806"
+  },
+  "lucky-jim": {
+    "_why": "Open data had no ISBN. Penguin Modern Classics paperback.",
+    "isbn13": "9780141182599",
+    "isbn10": "0141182598",
+    "asin": "0141182598"
+  },
+  "looking-for-alaska": {
+    "_why": "Open data had no ISBN. Speak paperback.",
+    "isbn13": "9780142402511",
+    "isbn10": "0142402516",
+    "asin": "0142402516"
+  },
+  "little-lord-fauntleroy": {
+    "_why": "Open data had no ISBN. Puffin Classics paperback.",
+    "isbn13": "9780141330143",
+    "isbn10": "0141330147",
+    "asin": "0141330147"
+  },
+  "the-little-island": {
+    "_why": "Open data had no ISBN. Dell Picture Yearling paperback.",
+    "isbn13": "9780440408307",
+    "isbn10": "044040830X",
+    "asin": "044040830X"
+  },
+  "like-the-moon-loves-the-sky": {
+    "_why": "Open data ISBN was not a print edition. Chronicle hardcover.",
+    "isbn13": "9781452180199",
+    "isbn10": "1452180199",
+    "asin": "1452180199"
+  },
+  "lightfall-the-girl-and-the-galdurian": {
+    "_why": "Open data had no ISBN. HarperAlley edition.",
+    "isbn13": "9780062990464",
+    "isbn10": "0062990462",
+    "asin": "0062990462"
+  },
+  "lift": {
+    "_why": "Open data ISBN was not a print edition. Little, Brown hardcover.",
+    "isbn13": "9781368036924",
+    "isbn10": "1368036929",
+    "asin": "1368036929"
+  },
+  "life-after-life-moody": {
+    "_why": "Open data had no ISBN. HarperOne paperback.",
+    "isbn13": "9780062428905",
+    "isbn10": "006242890X",
+    "asin": "006242890X"
+  },
+  "land-of-the-cranes": {
+    "_why": "Open data ISBN was not a print edition. Scholastic hardcover.",
+    "isbn13": "9781338343809",
+    "isbn10": "1338343807",
+    "asin": "1338343807"
+  },
+  "kon-tiki-across-the-pacific-in-a-raft-kon-tiki-ekspedisjonen": {
+    "_why": "Open data had no ISBN. Washington Square Press paperback.",
+    "isbn13": "9780671726522",
+    "isbn10": "0671726528",
+    "asin": "0671726528"
+  },
+  "the-known-world": {
+    "_why": "Open data had no ISBN. Amistad paperback.",
+    "isbn13": "9780061159176",
+    "isbn10": "0061159174",
+    "asin": "0061159174"
+  },
+  "the-kite-runner": {
+    "_why": "Open data had no ISBN. Riverhead paperback.",
+    "isbn13": "9781594631931",
+    "isbn10": "159463193X",
+    "asin": "159463193X"
+  },
+  "king-solomons-mines": {
+    "_why": "Open data had no ISBN. Penguin Classics paperback.",
+    "isbn13": "9780141439525",
+    "isbn10": "0141439521",
+    "asin": "0141439521"
+  },
+  "king-of-the-wind": {
+    "_why": "Open data had no ISBN. Aladdin paperback.",
+    "isbn13": "9781416927860",
+    "isbn10": "1416927867",
+    "asin": "1416927867"
   }
 }
