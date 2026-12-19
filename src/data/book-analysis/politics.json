@@ -1,359 +1,576 @@
 {
  "slug": "politics",
  "source": {
-  "name": "HathiTrust",
-  "id": "uva.x000492926",
-  "title": "Politics, books III-V ; On interpretation, chapters 1-10 /",
-  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000492926",
-  "edition": "1949"
+  "name": "Project Gutenberg",
+  "id": 6762,
+  "title": "Politics: A Treatise on Government",
+  "url": "https://www.gutenberg.org/ebooks/6762"
  },
- "method": "word-counts",
+ "method": "full-text",
  "auto": true,
  "role": "page",
  "label": null,
- "words": 49895,
- "sentences": 1291,
- "pages": 153,
- "hours_silent": 3.3,
- "hours_aloud": 5.5,
+ "words": 97157,
+ "sentences": 1454,
+ "hours_silent": 6.5,
+ "hours_aloud": 10.8,
  "difficulty": {
-  "fk_grade": 16.6,
-  "words_per_sentence": 38.6,
-  "median_sentence": null,
-  "long_sentence_share": null,
-  "syllables_per_word": 1.45
+  "fk_grade": 27.7,
+  "words_per_sentence": 66.8,
+  "median_sentence": 53.0,
+  "long_sentence_share": 0.649,
+  "syllables_per_word": 1.46
  },
- "dialogue_share": null,
- "generated": "2026-12-10",
+ "sentence_hist": [
+  0.0007,
+  0.0227,
+  0.0378,
+  0.0591,
+  0.0591,
+  0.066,
+  0.1204,
+  0.1087,
+  0.5254
+ ],
+ "dialogue_share": 0.002,
+ "generated": "2026-12-19",
  "vocabulary": {
-  "unique_words": 3664,
-  "ttr_1000": 0.333,
-  "rare_share": 0.0269,
+  "unique_words": 4968,
+  "ttr_1000": 0.346,
+  "rare_share": 0.0239,
   "distinctive": [
    {
     "w": "seditions",
-    "n": 24
-   },
-   {
-    "w": "oligarchies",
-    "n": 36
-   },
-   {
-    "w": "aristocracies",
-    "n": 14
+    "n": 26
    },
    {
     "w": "husbandmen",
-    "n": 8
+    "n": 37
+   },
+   {
+    "w": "democratical",
+    "n": 10
+   },
+   {
+    "w": "oligarchies",
+    "n": 41
+   },
+   {
+    "w": "aristocracies",
+    "n": 13
+   },
+   {
+    "w": "employments",
+    "n": 29
+   },
+   {
+    "w": "husbandman",
+    "n": 12
    },
    {
     "w": "tyrannies",
-    "n": 17
+    "n": 22
+   },
+   {
+    "w": "kingly",
+    "n": 49
+   },
+   {
+    "w": "oligarchy",
+    "n": 178
+   },
+   {
+    "w": "thereunto",
+    "n": 9
    },
    {
     "w": "commotions",
     "n": 8
    },
    {
-    "w": "oligarchy",
-    "n": 136
-   },
-   {
-    "w": "kingly",
-    "n": 32
-   },
-   {
-    "w": "employments",
-    "n": 10
+    "w": "artificers",
+    "n": 9
    },
    {
     "w": "demagogues",
-    "n": 18
-   },
-   {
-    "w": "negation",
-    "n": 51
+    "n": 26
    },
    {
     "w": "freemen",
+    "n": 31
+   },
+   {
+    "w": "desirous",
+    "n": 27
+   },
+   {
+    "w": "gymnastic",
+    "n": 21
+   },
+   {
+    "w": "endeavoured",
+    "n": 13
+   },
+   {
+    "w": "servile",
+    "n": 12
+   },
+   {
+    "w": "despotic",
+    "n": 15
+   },
+   {
+    "w": "generality",
     "n": 13
    },
    {
     "w": "aristocracy",
-    "n": 51
-   },
-   {
-    "w": "tyrants",
-    "n": 28
-   },
-   {
-    "w": "polity",
-    "n": 22
-   },
-   {
-    "w": "affirmation",
-    "n": 47
-   },
-   {
-    "w": "despotic",
-    "n": 10
-   },
-   {
-    "w": "subsist",
-    "n": 8
-   },
-   {
-    "w": "democracies",
-    "n": 41
-   },
-   {
-    "w": "justly",
-    "n": 15
-   },
-   {
-    "w": "magistrates",
     "n": 65
    },
    {
-    "w": "conspire",
-    "n": 12
+    "w": "magistrates",
+    "n": 133
    },
    {
-    "w": "tyranny",
-    "n": 59
-   },
-   {
-    "w": "monarchies",
-    "n": 10
+    "w": "particulars",
+    "n": 55
    }
   ],
   "words_to_know": [
    {
     "w": "oligarchy",
-    "n": 136
-   },
-   {
-    "w": "negation",
-    "n": 51
+    "n": 178
    },
    {
     "w": "aristocracy",
-    "n": 51
-   },
-   {
-    "w": "affirmation",
-    "n": 47
+    "n": 65
    },
    {
     "w": "democracies",
-    "n": 41
-   },
-   {
-    "w": "kingly",
-    "n": 32
-   },
-   {
-    "w": "tyrants",
-    "n": 28
-   },
-   {
-    "w": "polity",
-    "n": 22
-   },
-   {
-    "w": "particulars",
-    "n": 20
-   },
-   {
-    "w": "demagogues",
-    "n": 18
-   },
-   {
-    "w": "signifies",
-    "n": 16
-   },
-   {
-    "w": "sedition",
-    "n": 16
-   },
-   {
-    "w": "justly",
-    "n": 15
-   },
-   {
-    "w": "virtuous",
-    "n": 13
-   },
-   {
-    "w": "signify",
-    "n": 13
-   },
-   {
-    "w": "freemen",
-    "n": 13
-   },
-   {
-    "w": "conspire",
-    "n": 12
-   },
-   {
-    "w": "propositions",
-    "n": 11
-   },
-   {
-    "w": "partake",
-    "n": 11
-   },
-   {
-    "w": "monarchies",
-    "n": 10
-   },
-   {
-    "w": "employments",
-    "n": 10
-   },
-   {
-    "w": "despotic",
-    "n": 10
-   },
-   {
-    "w": "wherefore",
-    "n": 9
-   },
-   {
-    "w": "whence",
-    "n": 9
-   },
-   {
-    "w": "subsist",
-    "n": 8
-   },
-   {
-    "w": "nouns",
-    "n": 8
+    "n": 58
    },
    {
     "w": "legislator",
-    "n": 8
+    "n": 56
    },
    {
-    "w": "conspired",
-    "n": 8
+    "w": "particulars",
+    "n": 55
    },
    {
-    "w": "universals",
-    "n": 7
+    "w": "kingly",
+    "n": 49
+   },
+   {
+    "w": "whence",
+    "n": 37
+   },
+   {
+    "w": "freemen",
+    "n": 31
+   },
+   {
+    "w": "partake",
+    "n": 30
+   },
+   {
+    "w": "virtuous",
+    "n": 29
+   },
+   {
+    "w": "employments",
+    "n": 29
+   },
+   {
+    "w": "desirous",
+    "n": 27
+   },
+   {
+    "w": "tyrants",
+    "n": 26
+   },
+   {
+    "w": "demagogues",
+    "n": 26
+   },
+   {
+    "w": "sedition",
+    "n": 25
+   },
+   {
+    "w": "gymnastic",
+    "n": 21
+   },
+   {
+    "w": "allotted",
+    "n": 21
+   },
+   {
+    "w": "procure",
+    "n": 20
+   },
+   {
+    "w": "justly",
+    "n": 20
+   },
+   {
+    "w": "despotic",
+    "n": 15
+   },
+   {
+    "w": "monarchies",
+    "n": 14
+   },
+   {
+    "w": "conspire",
+    "n": 14
+   },
+   {
+    "w": "generality",
+    "n": 13
+   },
+   {
+    "w": "endeavoured",
+    "n": 13
+   },
+   {
+    "w": "agreeable",
+    "n": 13
+   },
+   {
+    "w": "temperance",
+    "n": 12
+   },
+   {
+    "w": "servile",
+    "n": 12
+   },
+   {
+    "w": "prevails",
+    "n": 12
+   },
+   {
+    "w": "serviceable",
+    "n": 11
    },
    {
     "w": "quarrels",
-    "n": 7
+    "n": 11
    }
   ]
  },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "BOOK I",
+   "title": null,
+   "words": 9312,
+   "aloud_min": 62,
+   "silent_min": 37
+  },
+  {
+   "n": 2,
+   "label": "BOOK II",
+   "title": null,
+   "words": 15027,
+   "aloud_min": 100,
+   "silent_min": 60
+  },
+  {
+   "n": 3,
+   "label": "BOOK III",
+   "title": null,
+   "words": 15003,
+   "aloud_min": 100,
+   "silent_min": 60
+  },
+  {
+   "n": 4,
+   "label": "BOOK IV",
+   "title": null,
+   "words": 13392,
+   "aloud_min": 89,
+   "silent_min": 54
+  },
+  {
+   "n": 5,
+   "label": "BOOK V",
+   "title": null,
+   "words": 15387,
+   "aloud_min": 103,
+   "silent_min": 62
+  },
+  {
+   "n": 6,
+   "label": "BOOK VI",
+   "title": null,
+   "words": 6497,
+   "aloud_min": 43,
+   "silent_min": 26
+  },
+  {
+   "n": 7,
+   "label": "BOOK VII",
+   "title": null,
+   "words": 14000,
+   "aloud_min": 93,
+   "silent_min": 56
+  },
+  {
+   "n": 8,
+   "label": "BOOK VIII",
+   "title": null,
+   "words": 8539,
+   "aloud_min": 57,
+   "silent_min": 34
+  }
+ ],
+ "first_line": "As we see that every city is a society, and every society Ed. is established for some good purpose; for an apparent [Bekker 1252a] good is the spring of all human actions; it is evident that this is the principle upon which they are every one founded, and this is more especially true of that which has for its object the best possible, and is itself the most excellent, and…",
  "arc": {
   "points": [
-   0.073,
-   0.149,
-   0.238,
-   0.345,
-   0.448,
-   0.642,
-   0.748,
-   0.798,
-   0.798,
-   0.781,
-   0.797,
-   0.777,
-   0.742,
-   0.694,
-   0.663,
-   0.65,
-   0.652,
-   0.703,
-   0.752,
-   0.748,
-   0.732,
-   0.701,
-   0.696,
-   0.694,
-   0.77,
-   0.855,
-   0.913,
-   0.972,
-   1.059,
-   1.183,
-   1.276,
-   1.309,
-   1.328,
-   1.268,
-   1.251,
-   1.26,
-   1.257,
-   1.234,
-   1.2,
-   1.193,
-   1.23,
-   1.249,
-   1.219,
-   1.118,
-   0.946,
-   0.805,
-   0.69,
-   0.564,
-   0.469,
-   0.31,
-   0.151,
-   0.097,
-   0.032,
-   -0.0,
-   -0.106,
-   -0.244,
-   -0.425,
-   -0.688,
-   -0.892,
-   -1.039,
-   -1.212,
-   -1.336,
-   -1.452,
-   -1.476,
-   -1.502,
-   -1.423,
-   -1.294,
-   -1.152,
-   -1.045,
-   -0.964,
-   -0.883,
-   -0.831,
-   -0.877,
-   -0.868,
-   -0.979,
-   -1.118,
-   -1.284,
-   -1.471,
-   -1.658,
-   -1.869,
-   -1.969,
-   -1.94,
-   -1.946,
-   -1.848,
-   -1.697,
-   -1.519,
-   -1.313,
-   -1.07,
-   -0.822,
-   -0.632,
-   -0.486,
-   -0.318,
-   -0.182,
+   0.374,
+   0.39,
+   0.409,
+   0.413,
+   0.432,
+   0.465,
+   0.416,
+   0.339,
+   0.236,
+   0.098,
    -0.055,
-   0.049,
-   0.189,
-   0.241,
-   0.318,
-   0.396,
-   0.463
+   -0.236,
+   -0.42,
+   -0.676,
+   -0.919,
+   -1.078,
+   -1.224,
+   -1.341,
+   -1.438,
+   -1.485,
+   -1.444,
+   -1.349,
+   -1.136,
+   -0.848,
+   -0.613,
+   -0.316,
+   0.042,
+   0.452,
+   0.789,
+   1.028,
+   1.191,
+   1.285,
+   1.277,
+   1.293,
+   1.232,
+   1.071,
+   0.831,
+   0.672,
+   0.564,
+   0.493,
+   0.419,
+   0.38,
+   0.33,
+   0.282,
+   0.269,
+   0.275,
+   0.207,
+   0.073,
+   -0.086,
+   -0.286,
+   -0.512,
+   -0.733,
+   -0.933,
+   -1.159,
+   -1.334,
+   -1.473,
+   -1.567,
+   -1.661,
+   -1.704,
+   -1.725,
+   -1.73,
+   -1.743,
+   -1.705,
+   -1.697,
+   -1.66,
+   -1.629,
+   -1.507,
+   -1.329,
+   -1.122,
+   -0.891,
+   -0.631,
+   -0.343,
+   -0.055,
+   0.211,
+   0.524,
+   0.739,
+   0.866,
+   0.964,
+   1.005,
+   1.051,
+   1.025,
+   0.968,
+   0.879,
+   0.765,
+   0.708,
+   0.699,
+   0.735,
+   0.775,
+   0.783,
+   0.812,
+   0.928,
+   1.037,
+   1.131,
+   1.198,
+   1.275,
+   1.285,
+   1.308,
+   1.343,
+   1.398,
+   1.358
   ],
-  "chapter_marks": [],
-  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+  "chapter_marks": [
+   0.0,
+   9.58,
+   25.05,
+   40.49,
+   54.28,
+   70.11,
+   76.8,
+   91.21
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Lacedaemonians",
+    "mentions": 30,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     14,
+     1,
+     0,
+     6,
+     0,
+     3,
+     6
+    ]
+   },
+   {
+    "id": "Lacedaemon",
+    "mentions": 23,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     11,
+     1,
+     2,
+     5,
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Crete",
+    "mentions": 22,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     13,
+     0,
+     0,
+     0,
+     0,
+     3,
+     6
+    ]
+   },
+   {
+    "id": "Athens",
+    "mentions": 21,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     1,
+     2,
+     9,
+     3,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Socrates",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     13,
+     1,
+     1,
+     2,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Plato",
+    "mentions": 17,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     10,
+     0,
+     2,
+     2,
+     0,
+     0,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Lacedaemon",
+    "b": "Lacedaemonians",
+    "w": 7
+   },
+   {
+    "a": "Crete",
+    "b": "Lacedaemon",
+    "w": 7
+   },
+   {
+    "a": "Crete",
+    "b": "Lacedaemonians",
+    "w": 6
+   },
+   {
+    "a": "Plato",
+    "b": "Socrates",
+    "w": 5
+   },
+   {
+    "a": "Athens",
+    "b": "Lacedaemon",
+    "w": 3
+   },
+   {
+    "a": "Lacedaemon",
+    "b": "Plato",
+    "w": 2
+   },
+   {
+    "a": "Athens",
+    "b": "Lacedaemonians",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
  }
 }
