@@ -2027,15 +2027,9 @@
   "how": "wikidata"
  },
  "grimms-fairy-tales": {
-  "htid": "pst.000027672358",
+  "gutenberg": 2591,
   "how": "title",
-  "matched": "Grimm's fairy tales / Illustrated with line drawings and 8 colour plates by Charles Folkard.",
-  "year": 1949,
-  "alternates": [
-   "wu.89073532996",
-   "pst.000006637286",
-   "uva.x000196695"
-  ]
+  "matched": "Grimms' Fairy Tales"
  },
  "guess-how-much-i-love-you": {
   "htid": "pst.000026620275",
@@ -3036,14 +3030,14 @@
   ]
  },
  "medea": {
-  "htid": "uva.x000028963",
+  "htid": "hvd.32044015187396",
   "how": "title",
-  "matched": "Medea / [translated by Frederic Prokosch]. Hippolytus ; The Trojan women.",
-  "year": 1951,
+  "matched": "Medea, literally translated into English prose, from the text of Porson, with the original Greek ... To which are subjoi",
+  "year": 1840,
   "alternates": [
-   "uc1.32106008314814",
-   "uc1.31970004784481",
-   "pst.000023347328"
+   "coo.31924026468821",
+   "wu.89097873194",
+   "mdp.39015005180289"
   ]
  },
  "meditations": {
@@ -3117,14 +3111,14 @@
   ]
  },
  "metamorphoses": {
-  "htid": "pst.000009553866",
+  "htid": "hvd.hn3rtz",
   "how": "title",
-  "matched": "Metamorphoses : an English version / by A.E. Watts ; With the etchings of Pablo Picasso.",
-  "year": 1954,
+  "matched": "Metamorphoses, in fifteen books with the arguments and notes of John Minellius, tr. into English, to which is marginally",
+  "year": 1756,
   "alternates": [
-   "pst.000029868506",
-   "rul.39030010968552",
-   "mdp.39015019380941"
+   "cub.p102031607005",
+   "mdp.39015005567469",
+   "hvd.32044014337067"
   ]
  },
  "middlemarch": {
@@ -3868,15 +3862,9 @@
   ]
  },
  "politics": {
-  "htid": "uva.x000492926",
+  "gutenberg": 6762,
   "how": "title",
-  "matched": "Politics, books III-V ; On interpretation, chapters 1-10 / Tr. by Edward Walford.  Translation based on that of Octavius",
-  "year": 1949,
-  "alternates": [
-   "mdp.39015000058308",
-   "pst.000045147159",
-   "inu.30000042730592"
-  ]
+  "matched": "Politics: A Treatise on Government"
  },
  "pollyanna": {
   "gutenberg": 1450,
@@ -4056,14 +4044,14 @@
   "alternates": []
  },
  "rhetoric": {
-  "htid": "uc1.32106001650149",
+  "htid": "nnc2.ark:/13960/t9s196n43",
   "how": "title",
-  "matched": "Rhetoric; translated by W. Rhys Roberts. Poetics; translated by Ingram Bywater. Introd. by Friedrich Solmsen.",
-  "year": 1954,
+  "matched": "The rhetoric, poetic, and Nicomachean ethics of Aristotle, translated from Greek. By Thomas Taylor.",
+  "year": 1818,
   "alternates": [
+   "uc1.32106001650149",
    "uc1.32106006480633",
-   "pst.000030626522",
-   "ufl.31262032589383"
+   "pst.000030626522"
   ]
  },
  "rifles-for-watie": {
@@ -5699,13 +5687,13 @@
   "alternates": []
  },
  "the-histories": {
-  "htid": "uc1.32106010313002",
+  "htid": "uiuo.ark:/13960/t18m2fw4g",
   "how": "title",
-  "matched": "The histories / Herodotus ; translated by Aubrey de Sélincourt, revised, with an introduction and notes by A.R. Burn.",
-  "year": 1972,
+  "matched": "Histories. Books 7 to 9 / tr. by G. Woodrouffe Harris.",
+  "year": 1907,
   "alternates": [
+   "uc1.32106010313002",
    "mdp.39076000953252",
-   "uiuo.ark:/13960/t18m2fw4g",
    "mdp.39076001720825"
   ]
  },
