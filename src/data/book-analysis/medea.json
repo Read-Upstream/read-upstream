@@ -2,356 +2,356 @@
  "slug": "medea",
  "source": {
   "name": "HathiTrust",
-  "id": "uva.x000028963",
-  "title": "Medea /",
-  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000028963",
-  "edition": "1951"
+  "id": "coo.31924026468821",
+  "title": "The Medea, Alcestis, and Hippolytus;",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=coo.31924026468821",
+  "edition": "1871"
  },
  "method": "word-counts",
  "auto": true,
  "role": "page",
  "label": null,
- "words": 39944,
- "sentences": 3204,
- "pages": 131,
- "hours_silent": 2.7,
- "hours_aloud": 4.4,
+ "words": 37596,
+ "sentences": 3090,
+ "pages": 158,
+ "hours_silent": 2.5,
+ "hours_aloud": 4.2,
  "difficulty": {
-  "fk_grade": 4.8,
-  "words_per_sentence": 12.5,
+  "fk_grade": 4.2,
+  "words_per_sentence": 12.2,
   "median_sentence": null,
   "long_sentence_share": null,
-  "syllables_per_word": 1.31
+  "syllables_per_word": 1.27
  },
  "dialogue_share": null,
- "generated": "2026-12-10",
+ "generated": "2026-12-19",
  "vocabulary": {
-  "unique_words": 4402,
-  "ttr_1000": 0.408,
-  "rare_share": 0.0523,
+  "unique_words": 5209,
+  "ttr_1000": 0.459,
+  "rare_share": 0.0603,
   "distinctive": [
    {
-    "w": "didst",
-    "n": 23
+    "w": "hadst",
+    "n": 13
    },
    {
     "w": "blest",
-    "n": 8
+    "n": 23
    },
    {
-    "w": "nuptials",
-    "n": 17
-   },
-   {
-    "w": "hast",
-    "n": 55
+    "w": "didst",
+    "n": 42
    },
    {
     "w": "dost",
-    "n": 32
+    "n": 94
    },
    {
-    "w": "wherefore",
-    "n": 18
-   },
-   {
-    "w": "beheld",
-    "n": 8
-   },
-   {
-    "w": "wretched",
-    "n": 56
-   },
-   {
-    "w": "thou",
-    "n": 329
-   },
-   {
-    "w": "wilt",
-    "n": 37
-   },
-   {
-    "w": "ills",
-    "n": 20
-   },
-   {
-    "w": "chaste",
-    "n": 12
-   },
-   {
-    "w": "mortals",
-    "n": 27
-   },
-   {
-    "w": "hither",
-    "n": 10
-   },
-   {
-    "w": "banishment",
-    "n": 9
-   },
-   {
-    "w": "calamity",
-    "n": 25
-   },
-   {
-    "w": "hapless",
+    "w": "steeds",
     "n": 11
    },
    {
-    "w": "thyself",
-    "n": 10
-   },
-   {
-    "w": "thee",
-    "n": 146
-   },
-   {
-    "w": "thine",
-    "n": 22
-   },
-   {
-    "w": "sufferings",
+    "w": "gainst",
     "n": 9
    },
    {
-    "w": "oaths",
-    "n": 8
+    "w": "canst",
+    "n": 15
    },
    {
-    "w": "chariot",
-    "n": 19
+    "w": "hapless",
+    "n": 50
    },
    {
-    "w": "perish",
-    "n": 19
+    "w": "doth",
+    "n": 86
+   },
+   {
+    "w": "hast",
+    "n": 83
+   },
+   {
+    "w": "entreat",
+    "n": 11
+   },
+   {
+    "w": "aught",
+    "n": 14
+   },
+   {
+    "w": "thou",
+    "n": 572
+   },
+   {
+    "w": "thyself",
+    "n": 28
+   },
+   {
+    "w": "corse",
+    "n": 9
+   },
+   {
+    "w": "needful",
+    "n": 12
+   },
+   {
+    "w": "fain",
+    "n": 12
+   },
+   {
+    "w": "wilt",
+    "n": 52
+   },
+   {
+    "w": "repute",
+    "n": 13
+   },
+   {
+    "w": "thee",
+    "n": 310
+   },
+   {
+    "w": "hath",
+    "n": 103
+   },
+   {
+    "w": "neath",
+    "n": 16
+   },
+   {
+    "w": "ills",
+    "n": 22
+   },
+   {
+    "w": "naught",
+    "n": 17
    }
   ],
   "words_to_know": [
    {
-    "w": "mortals",
-    "n": 27
-   },
-   {
-    "w": "calamity",
-    "n": 25
+    "w": "hapless",
+    "n": 50
    },
    {
     "w": "didst",
-    "n": 23
-   },
-   {
-    "w": "chariot",
-    "n": 19
-   },
-   {
-    "w": "wherefore",
-    "n": 18
-   },
-   {
-    "w": "nuptials",
-    "n": 17
-   },
-   {
-    "w": "chaste",
-    "n": 12
-   },
-   {
-    "w": "hapless",
-    "n": 11
+    "n": 42
    },
    {
     "w": "thyself",
-    "n": 10
-   },
-   {
-    "w": "hither",
-    "n": 10
-   },
-   {
-    "w": "sufferings",
-    "n": 9
-   },
-   {
-    "w": "banishment",
-    "n": 9
-   },
-   {
-    "w": "virgins",
-    "n": 8
-   },
-   {
-    "w": "oaths",
-    "n": 8
+    "n": 28
    },
    {
     "w": "blest",
-    "n": 8
+    "n": 23
    },
    {
-    "w": "beheld",
-    "n": 8
-   },
-   {
-    "w": "whence",
-    "n": 7
-   },
-   {
-    "w": "raving",
-    "n": 7
+    "w": "abode",
+    "n": 18
    },
    {
     "w": "naught",
-    "n": 7
+    "n": 17
    },
    {
-    "w": "wedded",
-    "n": 6
+    "w": "neath",
+    "n": 16
    },
    {
-    "w": "toils",
-    "n": 6
+    "w": "canst",
+    "n": 15
+   },
+   {
+    "w": "oaths",
+    "n": 14
+   },
+   {
+    "w": "aught",
+    "n": 14
+   },
+   {
+    "w": "repute",
+    "n": 13
+   },
+   {
+    "w": "needful",
+    "n": 12
    },
    {
     "w": "steeds",
-    "n": 6
+    "n": 11
    },
    {
-    "w": "sooth",
-    "n": 6
+    "w": "entreat",
+    "n": 11
    },
    {
-    "w": "pitiful",
-    "n": 6
+    "w": "childless",
+    "n": 11
    },
    {
-    "w": "misfortunes",
-    "n": 6
+    "w": "calamity",
+    "n": 11
    },
    {
-    "w": "knowest",
-    "n": 6
+    "w": "sorrows",
+    "n": 10
    },
    {
-    "w": "implore",
-    "n": 6
+    "w": "hearth",
+    "n": 10
+   },
+   {
+    "w": "gainst",
+    "n": 9
+   },
+   {
+    "w": "fraught",
+    "n": 9
+   },
+   {
+    "w": "corse",
+    "n": 9
+   },
+   {
+    "w": "chariot",
+    "n": 9
+   },
+   {
+    "w": "whence",
+    "n": 8
+   },
+   {
+    "w": "desist",
+    "n": 8
+   },
+   {
+    "w": "wronged",
+    "n": 7
+   },
+   {
+    "w": "womankind",
+    "n": 7
+   },
+   {
+    "w": "reproach",
+    "n": 7
+   },
+   {
+    "w": "mansions",
+    "n": 7
    },
    {
     "w": "groan",
-    "n": 6
+    "n": 7
    },
    {
-    "w": "fated",
-    "n": 6
-   },
-   {
-    "w": "enmity",
-    "n": 6
+    "w": "banishment",
+    "n": 7
    }
   ]
  },
  "arc": {
   "points": [
-   -0.543,
-   -0.601,
-   -0.606,
-   -0.629,
-   -0.608,
-   -0.524,
-   -0.38,
-   -0.285,
-   -0.141,
-   0.062,
-   0.399,
-   0.733,
-   1.081,
-   1.45,
-   1.716,
-   1.958,
-   2.243,
-   2.448,
-   2.541,
-   2.507,
-   2.405,
-   2.324,
-   2.068,
-   1.816,
-   1.45,
-   0.988,
-   0.574,
-   0.161,
+   -0.015,
    -0.167,
-   -0.414,
-   -0.647,
-   -0.682,
-   -0.659,
-   -0.505,
-   -0.235,
-   0.034,
-   0.386,
-   0.631,
-   0.825,
-   0.989,
-   1.087,
-   1.091,
-   1.066,
-   0.991,
-   0.87,
-   0.706,
-   0.616,
-   0.468,
-   0.259,
-   -0.052,
-   -0.216,
-   -0.412,
-   -0.563,
-   -0.693,
-   -0.806,
-   -0.967,
-   -1.034,
-   -1.045,
-   -0.925,
-   -0.938,
-   -0.961,
-   -1.08,
-   -1.105,
-   -1.173,
-   -1.172,
-   -1.204,
-   -1.276,
+   -0.341,
+   -0.467,
+   -0.543,
+   -0.655,
+   -0.715,
+   -0.759,
+   -0.698,
+   -0.53,
+   -0.254,
+   0.138,
+   0.532,
+   0.962,
+   1.315,
+   1.638,
+   1.977,
+   2.184,
+   2.317,
+   2.331,
+   2.219,
+   2.114,
+   1.858,
+   1.624,
+   1.314,
+   0.882,
+   0.481,
+   0.047,
+   -0.337,
+   -0.641,
+   -1.003,
+   -1.177,
    -1.371,
-   -1.382,
-   -1.249,
-   -1.042,
-   -0.946,
-   -0.835,
-   -0.753,
-   -0.605,
+   -1.466,
+   -1.475,
+   -1.391,
+   -1.221,
+   -1.059,
+   -0.932,
+   -0.736,
+   -0.727,
+   -0.609,
+   -0.485,
+   -0.351,
+   -0.335,
    -0.421,
-   -0.311,
-   -0.237,
-   -0.297,
-   -0.378,
-   -0.408,
-   -0.408,
-   -0.409,
-   -0.466,
-   -0.386,
-   -0.258,
-   -0.093,
-   0.023,
-   0.161,
-   0.235,
-   0.265,
-   0.265,
-   0.242,
-   -0.002,
-   -0.245,
-   -0.582,
-   -0.697,
-   -0.87,
+   -0.467,
+   -0.534,
+   -0.639,
+   -0.617,
+   -0.758,
+   -0.921,
    -1.03,
-   -1.208
+   -1.075,
+   -1.032,
+   -0.964,
+   -0.781,
+   -0.513,
+   -0.222,
+   0.188,
+   0.593,
+   0.92,
+   1.209,
+   1.476,
+   1.622,
+   1.651,
+   1.6,
+   1.458,
+   1.294,
+   1.093,
+   0.918,
+   0.793,
+   0.66,
+   0.624,
+   0.578,
+   0.488,
+   0.383,
+   0.26,
+   0.15,
+   0.048,
+   -0.067,
+   -0.22,
+   -0.381,
+   -0.485,
+   -0.551,
+   -0.57,
+   -0.593,
+   -0.636,
+   -0.76,
+   -0.926,
+   -0.98,
+   -0.981,
+   -0.944,
+   -0.855,
+   -0.733,
+   -0.632,
+   -0.582,
+   -0.433,
+   -0.19,
+   0.016
   ],
   "chapter_marks": [],
   "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
@@ -359,251 +359,199 @@
  "cast": {
   "nodes": [
    {
-    "id": "Troy",
-    "mentions": 53,
-    "first_chapter": 8,
-    "by_chapter": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     16,
-     22,
-     15
-    ]
-   },
-   {
-    "id": "Medea",
-    "mentions": 49,
+    "id": "Zeus",
+    "mentions": 30,
     "first_chapter": 1,
     "by_chapter": [
-     11,
-     13,
-     15,
-     10,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   {
-    "id": "Jove",
-    "mentions": 36,
-    "first_chapter": 4,
-    "by_chapter": [
-     0,
-     0,
-     0,
      5,
+     1,
+     2,
+     4,
+     2,
+     1,
+     6,
      3,
-     5,
-     5,
-     5,
-     9,
+     2,
      4
     ]
    },
    {
-    "id": "Jason",
-    "mentions": 35,
-    "first_chapter": 1,
+    "id": "Admetus",
+    "mentions": 27,
+    "first_chapter": 4,
     "by_chapter": [
-     8,
-     8,
+     0,
+     0,
+     0,
+     7,
      11,
-     8,
-     0,
-     0,
-     0,
+     6,
+     3,
      0,
      0,
      0
     ]
    },
    {
-    "id": "Venus",
-    "mentions": 34,
-    "first_chapter": 4,
+    "id": "Cypris",
+    "mentions": 23,
+    "first_chapter": 2,
     "by_chapter": [
      0,
-     0,
-     0,
-     6,
-     11,
-     4,
-     7,
      1,
      0,
-     5
+     0,
+     0,
+     1,
+     5,
+     10,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Jason",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     5,
+     6,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
     ]
    },
    {
     "id": "Theseus",
-    "mentions": 22,
-    "first_chapter": 4,
-    "by_chapter": [
-     0,
-     0,
-     0,
-     6,
-     2,
-     7,
-     4,
-     3,
-     0,
-     0
-    ]
-   },
-   {
-    "id": "Greece",
-    "mentions": 20,
-    "first_chapter": 1,
-    "by_chapter": [
-     1,
-     1,
-     0,
-     1,
-     1,
-     0,
-     0,
-     1,
-     7,
-     8
-    ]
-   },
-   {
-    "id": "Hector",
-    "mentions": 20,
-    "first_chapter": 8,
-    "by_chapter": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     2,
-     11,
-     7
-    ]
-   },
-   {
-    "id": "Kreon",
     "mentions": 19,
-    "first_chapter": 1,
+    "first_chapter": 7,
     "by_chapter": [
-     12,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
      3,
-     2,
-     2,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
+     6,
+     5
     ]
    },
    {
-    "id": "Hippolytus",
+    "id": "Cuorvs",
     "mentions": 18,
     "first_chapter": 1,
     "by_chapter": [
-     3,
-     0,
-     0,
-     6,
-     3,
      2,
-     4,
+     1,
+     2,
+     1,
+     2,
+     2,
+     1,
+     2,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Adm",
+    "mentions": 16,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     9,
+     1,
+     6,
      0,
      0,
      0
+    ]
+   },
+   {
+    "id": "Creon",
+    "mentions": 15,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     3,
+     2,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Hades",
+    "mentions": 15,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     2,
+     4,
+     4,
+     0,
+     0,
+     2,
+     2
     ]
    }
   ],
   "edges": [
    {
-    "a": "Jason",
-    "b": "Medea",
-    "w": 17
-   },
-   {
-    "a": "Jove",
-    "b": "Troy",
-    "w": 12
-   },
-   {
-    "a": "Kreon",
-    "b": "Medea",
-    "w": 9
-   },
-   {
-    "a": "Jason",
-    "b": "Kreon",
-    "w": 8
-   },
-   {
-    "a": "Jove",
-    "b": "Venus",
-    "w": 8
-   },
-   {
-    "a": "Jove",
-    "b": "Theseus",
-    "w": 8
-   },
-   {
-    "a": "Hector",
-    "b": "Troy",
-    "w": 8
-   },
-   {
-    "a": "Theseus",
-    "b": "Venus",
+    "a": "Creon",
+    "b": "Jason",
     "w": 6
    },
    {
-    "a": "Greece",
-    "b": "Jove",
-    "w": 6
+    "a": "Cuorvs",
+    "b": "Zeus",
+    "w": 5
    },
    {
-    "a": "Greece",
-    "b": "Troy",
-    "w": 6
+    "a": "Admetus",
+    "b": "Hades",
+    "w": 5
    },
    {
-    "a": "Hippolytus",
+    "a": "Cypris",
     "b": "Theseus",
     "w": 5
    },
    {
-    "a": "Greece",
-    "b": "Hector",
-    "w": 5
-   },
-   {
-    "a": "Hippolytus",
-    "b": "Venus",
+    "a": "Admetus",
+    "b": "Zeus",
     "w": 4
    },
    {
-    "a": "Hippolytus",
-    "b": "Jove",
+    "a": "Cypris",
+    "b": "Zeus",
     "w": 4
    },
    {
-    "a": "Greece",
-    "b": "Venus",
-    "w": 4
+    "a": "Hades",
+    "b": "Zeus",
+    "w": 3
+   },
+   {
+    "a": "Cuorvs",
+    "b": "Cypris",
+    "w": 3
    }
   ],
   "slices": 10,
