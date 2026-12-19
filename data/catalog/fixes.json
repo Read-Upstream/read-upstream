@@ -27,5 +27,7 @@
   "Silver Sword": {"_why": "The sheet misspelled the author. Ian Serraillier's The Silver Sword (1956).", "a": "Ian Serraillier"},
   "Metamorphoses": {"_why": "The sheet had no year. Ovid finished the Metamorphoses around AD 8.", "y": 8},
   "Medea": {"_why": "The sheet had no year. Euripides' Medea was first staged in Athens in 431 BC.", "y": -431},
-  "The Man Without Qualities": {"_why": "The sheet had no year. The first volume came out in 1930.", "y": 1930}
+  "The Man Without Qualities": {"_why": "The sheet had no year. The first volume came out in 1930.", "y": 1930},
+  "The Histories": {"_why": "The sheet had no year. Herodotus finished his Histories around 430 BC.", "y": -430},
+  "Grimm’s Fairy Tales": {"_why": "The sheet had no year. The Grimms' first volume of tales came out in 1812.", "y": 1812}
 }

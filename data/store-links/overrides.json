@@ -998,5 +998,125 @@
     "isbn13": "9781416927860",
     "isbn10": "1416927867",
     "asin": "1416927867"
+  },
+  "julieta-and-the-diamond-enigma": {
+    "_why": "Open data ISBN was not a print edition. Lee & Low hardcover.",
+    "isbn13": "9781643790466",
+    "isbn10": "1643790463",
+    "asin": "1643790463"
+  },
+  "jonathan-livingston-seagull": {
+    "_why": "Open data had no ISBN. Scribner paperback, the complete edition.",
+    "isbn13": "9781476793313",
+    "isbn10": "147679331X",
+    "asin": "147679331X"
+  },
+  "jacob-have-i-loved": {
+    "_why": "Open data had no ISBN. HarperTrophy paperback.",
+    "isbn13": "9780064403689",
+    "isbn10": "0064403688",
+    "asin": "0064403688"
+  },
+  "in-the-night-kitchen": {
+    "_why": "Open data had no ISBN. HarperCollins hardcover.",
+    "isbn13": "9780060266684",
+    "isbn10": "0060266686",
+    "asin": "0060266686"
+  },
+  "interpreter-of-maladies": {
+    "_why": "Open data had no ISBN. Mariner paperback.",
+    "isbn13": "9780395927205",
+    "isbn10": "039592720X",
+    "asin": "039592720X"
+  },
+  "the-illustrated-mum": {
+    "_why": "Open data had no ISBN. Yearling paperback.",
+    "isbn13": "9780440867814",
+    "isbn10": "0440867819",
+    "asin": "0440867819"
+  },
+  "i-capture-the-castle": {
+    "_why": "Open data had no ISBN. St. Martin's Griffin paperback.",
+    "isbn13": "9780312201654",
+    "isbn10": "0312201656",
+    "asin": "0312201656"
+  },
+  "i-am-every-good-thing": {
+    "_why": "Open data ISBN was not a print edition. Nancy Paulsen Books hardcover.",
+    "isbn13": "9780525518778",
+    "isbn10": "0525518770",
+    "asin": "0525518770"
+  },
+  "the-hunt-for-red-october": {
+    "_why": "Open data had no ISBN. Berkley paperback.",
+    "isbn13": "9780425240335",
+    "isbn10": "0425240339",
+    "asin": "0425240339"
+  },
+  "how-i-live-now": {
+    "_why": "Open data had no ISBN. Wendy Lamb Books paperback.",
+    "isbn13": "9780553376050",
+    "isbn10": "0553376055",
+    "asin": "0553376055"
+  },
+  "the-house-of-morgan": {
+    "_why": "Open data had no ISBN. Grove Press paperback.",
+    "isbn13": "9780802144652",
+    "isbn10": "0802144659",
+    "asin": "0802144659"
+  },
+  "hot-dog": {
+    "_why": "Open data ISBN was not a print edition. Knopf hardcover.",
+    "isbn13": "9780593308431",
+    "isbn10": "0593308433",
+    "asin": "0593308433"
+  },
+  "the-hiding-place": {
+    "_why": "Open data had no ISBN. Chosen Books paperback, 35th anniversary edition.",
+    "isbn13": "9780800794057",
+    "isbn10": "0800794052",
+    "asin": "0800794052"
+  },
+  "hello-universe": {
+    "_why": "Open data had no ISBN. Greenwillow paperback.",
+    "isbn13": "9780062414168",
+    "isbn10": "006241416X",
+    "asin": "006241416X"
+  },
+  "the-happy-hooker-my-own-story": {
+    "_why": "Open data had no ISBN. HarperCollins paperback, 30th anniversary edition.",
+    "isbn13": "9780060014162",
+    "isbn10": "0060014164",
+    "asin": "0060014164"
+  },
+  "the-guns-of-august": {
+    "_why": "Open data had no ISBN. Ballantine paperback.",
+    "isbn13": "9780345476098",
+    "isbn10": "0345476093",
+    "asin": "0345476093"
+  },
+  "guess-how-much-i-love-you": {
+    "_why": "Open data had no ISBN. Candlewick hardcover.",
+    "isbn13": "9781564024732",
+    "isbn10": "1564024733",
+    "asin": "1564024733"
+  },
+  "graceling": {
+    "_why": "Open data had no ISBN. Harcourt paperback.",
+    "isbn13": "9780547258300",
+    "isbn10": "0547258305",
+    "asin": "0547258305"
+  },
+  "good-energy": {
+    "_why": "Open data ISBN was not a print edition. Avery hardcover.",
+    "isbn13": "9780593712641",
+    "isbn10": "0593712641",
+    "asin": "0593712641"
+  },
+  "goodbye-to-all-that": {
+    "_why": "Open data had no ISBN. Anchor paperback.",
+    "isbn13": "9780385093309",
+    "isbn10": "0385093306",
+    "asin": "0385093306"
   }
 }
