@@ -1118,5 +1118,83 @@
     "isbn13": "9780385093309",
     "isbn10": "0385093306",
     "asin": "0385093306"
+  },
+  "the-god-of-small-things": {
+    "_why": "Open Library gave no English print edition. Random House trade paperback, per bookshop listings.",
+    "isbn13": "9780812979657",
+    "isbn10": "0812979656",
+    "asin": "0812979656"
+  },
+  "girls-in-love": {
+    "_why": "Open Library gave no English print edition. Corgi paperback, per UK bookshop listings.",
+    "isbn13": "9780552557337",
+    "isbn10": "0552557331",
+    "asin": "0552557331"
+  },
+  "girl-on-a-motorcycle": {
+    "_why": "Open data ISBN was not a print edition. Viking hardcover, per penguinrandomhouse.com.",
+    "isbn13": "9780593116296",
+    "isbn10": "0593116291",
+    "asin": "0593116291"
+  },
+  "the-girl-and-the-ghost": {
+    "_why": "Open data ISBN was not a print edition. HarperCollins hardcover, per publisher listings.",
+    "isbn13": "9780062940957",
+    "isbn10": "0062940953",
+    "asin": "0062940953"
+  },
+  "fungus-the-bogeyman": {
+    "_why": "Open Library gave no English print edition. Puffin paperback, per penguin.co.uk.",
+    "isbn13": "9780141342696",
+    "isbn10": "0141342692",
+    "asin": "0141342692"
+  },
+  "freewater": {
+    "_why": "Open data ISBN was not a print edition. Little, Brown hardcover, per publisher listings.",
+    "isbn13": "9780316056618",
+    "isbn10": "0316056618",
+    "asin": "0316056618"
+  },
+  "the-front-runner": {
+    "_why": "Open Library gave no English print edition. Wildcat Press paperback, per bookseller listings.",
+    "isbn13": "9780964109957",
+    "isbn10": "0964109956",
+    "asin": "0964109956"
+  },
+  "the-fratricides": {
+    "_why": "Open Library gave no English print edition. Faber paperback, per bookseller listings.",
+    "isbn13": "9780571105069",
+    "isbn10": "0571105068",
+    "asin": "0571105068"
+  },
+  "follow-your-heart-va-dove-ti-porta-il-cuore": {
+    "_why": "Open Library gave no English print edition. Delta paperback, per penguinrandomhouse.com.",
+    "isbn13": "9780385316576",
+    "isbn10": "0385316577",
+    "asin": "0385316577"
+  },
+  "the-first-circle": {
+    "_why": "Open Library gave no English print edition. Harper Perennial paperback (In the First Circle), per publishersweekly.com.",
+    "isbn13": "9780061479014",
+    "isbn10": "0061479012",
+    "asin": "0061479012"
+  },
+  "finn-family-moomintroll": {
+    "_why": "Open Library gave no English print edition. Square Fish paperback, per bookshop listings.",
+    "isbn13": "9780312608897",
+    "isbn10": "0312608896",
+    "asin": "0312608896"
+  },
+  "the-fellowship-of-the-ring": {
+    "_why": "Open Library gave no English print edition. Mariner paperback, per bookshop.org.",
+    "isbn13": "9780547928210",
+    "isbn10": "0547928211",
+    "asin": "0547928211"
+  },
+  "feathered-serpent-and-the-five-suns": {
+    "_why": "Open data ISBN was not a print edition. Abrams hardcover, per abramsbooks.com.",
+    "isbn13": "9781419746772",
+    "isbn10": "1419746774",
+    "asin": "1419746774"
   }
 }
