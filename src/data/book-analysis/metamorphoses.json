@@ -2,356 +2,356 @@
  "slug": "metamorphoses",
  "source": {
   "name": "HathiTrust",
-  "id": "pst.000009553866",
-  "title": "Metamorphoses : an English version /",
-  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000009553866",
-  "edition": "1954"
+  "id": "cub.p102031607005",
+  "title": "The Metamorphoses /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=cub.p102031607005",
+  "edition": "1871"
  },
  "method": "word-counts",
  "auto": true,
  "role": "page",
  "label": null,
- "words": 127992,
- "sentences": 4363,
- "pages": 425,
- "hours_silent": 8.5,
- "hours_aloud": 14.2,
+ "words": 121970,
+ "sentences": 7421,
+ "pages": 554,
+ "hours_silent": 8.1,
+ "hours_aloud": 13.6,
  "difficulty": {
-  "fk_grade": 11.0,
-  "words_per_sentence": 29.3,
+  "fk_grade": 6.0,
+  "words_per_sentence": 16.4,
   "median_sentence": null,
   "long_sentence_share": null,
-  "syllables_per_word": 1.29
+  "syllables_per_word": 1.28
  },
  "dialogue_share": null,
- "generated": "2026-12-10",
+ "generated": "2026-12-20",
  "vocabulary": {
-  "unique_words": 11517,
-  "ttr_1000": 0.51,
-  "rare_share": 0.0748,
+  "unique_words": 10872,
+  "ttr_1000": 0.52,
+  "rare_share": 0.0841,
   "distinctive": [
    {
+    "w": "erst",
+    "n": 59
+   },
+   {
+    "w": "founts",
+    "n": 12
+   },
+   {
     "w": "suppliant",
-    "n": 11
+    "n": 21
    },
    {
-    "w": "pinions",
-    "n": 14
-   },
-   {
-    "w": "wonted",
-    "n": 8
-   },
-   {
-    "w": "grandsire",
-    "n": 15
-   },
-   {
-    "w": "selfsame",
+    "w": "blent",
     "n": 13
    },
    {
-    "w": "steeds",
-    "n": 19
+    "w": "wonted",
+    "n": 23
    },
    {
-    "w": "whereon",
+    "w": "reft",
     "n": 9
    },
    {
-    "w": "bade",
-    "n": 54
+    "w": "unwonted",
+    "n": 8
    },
    {
-    "w": "nymphs",
-    "n": 72
+    "w": "adown",
+    "n": 19
    },
    {
-    "w": "luckless",
-    "n": 14
-   },
-   {
-    "w": "nought",
-    "n": 28
-   },
-   {
-    "w": "boughs",
-    "n": 20
-   },
-   {
-    "w": "blest",
-    "n": 12
-   },
-   {
-    "w": "nymph",
-    "n": 58
-   },
-   {
-    "w": "toils",
+    "w": "plenteous",
     "n": 11
    },
    {
-    "w": "lightnings",
-    "n": 11
+    "w": "guerdon",
+    "n": 10
    },
    {
-    "w": "clasped",
+    "w": "outspread",
+    "n": 10
+   },
+   {
+    "w": "darksome",
+    "n": 9
+   },
+   {
+    "w": "girt",
     "n": 24
    },
    {
-    "w": "tresses",
-    "n": 18
-   },
-   {
-    "w": "smote",
+    "w": "unhallowed",
     "n": 10
    },
    {
-    "w": "loosed",
+    "w": "seest",
+    "n": 17
+   },
+   {
+    "w": "festal",
+    "n": 9
+   },
+   {
+    "w": "pinions",
+    "n": 13
+   },
+   {
+    "w": "plaint",
     "n": 12
    },
    {
-    "w": "vainly",
+    "w": "hest",
+    "n": 14
+   },
+   {
+    "w": "athwart",
     "n": 10
    },
    {
-    "w": "wooed",
-    "n": 14
+    "w": "steeds",
+    "n": 30
    },
    {
-    "w": "rend",
-    "n": 11
+    "w": "piteous",
+    "n": 12
    },
    {
-    "w": "spake",
-    "n": 14
+    "w": "fount",
+    "n": 32
+   },
+   {
+    "w": "twined",
+    "n": 9
    }
   ],
   "words_to_know": [
    {
-    "w": "nymphs",
-    "n": 72
+    "w": "bosom",
+    "n": 54
    },
    {
-    "w": "nymph",
-    "n": 58
+    "w": "strove",
+    "n": 53
    },
    {
-    "w": "personified",
+    "w": "thrice",
+    "n": 50
+   },
+   {
+    "w": "sprang",
+    "n": 50
+   },
+   {
+    "w": "spake",
+    "n": 49
+   },
+   {
+    "w": "corse",
+    "n": 40
+   },
+   {
+    "w": "thence",
+    "n": 37
+   },
+   {
+    "w": "trembling",
+    "n": 36
+   },
+   {
+    "w": "aloft",
+    "n": 34
+   },
+   {
+    "w": "thyself",
+    "n": 33
+   },
+   {
+    "w": "fount",
+    "n": 32
+   },
+   {
+    "w": "steeds",
+    "n": 30
+   },
+   {
+    "w": "smote",
     "n": 29
    },
    {
-    "w": "nought",
+    "w": "tresses",
     "n": 28
    },
    {
-    "w": "incense",
-    "n": 24
+    "w": "headlong",
+    "n": 28
+   },
+   {
+    "w": "beheld",
+    "n": 28
+   },
+   {
+    "w": "whence",
+    "n": 27
+   },
+   {
+    "w": "javelin",
+    "n": 25
+   },
+   {
+    "w": "hurled",
+    "n": 25
+   },
+   {
+    "w": "boughs",
+    "n": 25
    },
    {
     "w": "clasped",
     "n": 24
    },
    {
-    "w": "fates",
+    "w": "swelled",
     "n": 23
    },
    {
-    "w": "curving",
+    "w": "maids",
+    "n": 23
+   },
+   {
+    "w": "gazed",
+    "n": 23
+   },
+   {
+    "w": "incense",
     "n": 22
    },
    {
-    "w": "altars",
+    "w": "hapless",
+    "n": 22
+   },
+   {
+    "w": "chariot",
     "n": 21
    },
    {
-    "w": "utterance",
+    "w": "yonder",
     "n": 20
    },
    {
-    "w": "boughs",
+    "w": "veiled",
     "n": 20
    },
    {
-    "w": "watery",
-    "n": 19
-   },
-   {
-    "w": "steeds",
-    "n": 19
-   },
-   {
-    "w": "whence",
-    "n": 18
-   },
-   {
-    "w": "tresses",
-    "n": 18
-   },
-   {
-    "w": "sprang",
-    "n": 18
-   },
-   {
-    "w": "bosom",
-    "n": 18
-   },
-   {
-    "w": "shone",
-    "n": 17
-   },
-   {
-    "w": "throng",
-    "n": 16
-   },
-   {
-    "w": "thence",
-    "n": 16
-   },
-   {
-    "w": "thrice",
-    "n": 15
-   },
-   {
-    "w": "sighed",
-    "n": 15
-   },
-   {
-    "w": "plucked",
-    "n": 15
-   },
-   {
-    "w": "clasp",
-    "n": 15
-   },
-   {
-    "w": "bloodless",
-    "n": 15
-   },
-   {
-    "w": "wooed",
-    "n": 14
-   },
-   {
-    "w": "wondrous",
-    "n": 14
-   },
-   {
-    "w": "strove",
-    "n": 14
-   },
-   {
-    "w": "spake",
-    "n": 14
-   },
-   {
-    "w": "shafts",
-    "n": 14
+    "w": "soared",
+    "n": 20
    }
   ]
  },
  "arc": {
   "points": [
-   0.526,
-   0.291,
-   0.249,
-   0.174,
-   0.214,
-   0.284,
-   0.147,
-   0.144,
-   0.013,
-   -0.142,
-   -0.105,
-   -0.12,
-   -0.034,
-   -0.053,
+   0.918,
+   0.652,
+   0.469,
+   0.347,
+   0.282,
+   0.001,
+   -0.224,
+   -0.533,
+   -0.745,
+   -0.785,
+   -0.778,
+   -0.714,
+   -0.634,
+   -0.545,
+   -0.513,
+   -0.436,
+   -0.273,
    -0.174,
-   -0.181,
-   -0.216,
-   -0.247,
-   -0.293,
-   -0.268,
-   -0.339,
-   -0.487,
-   -0.711,
-   -0.73,
-   -0.809,
-   -0.912,
-   -0.968,
-   -0.948,
-   -0.972,
-   -0.866,
-   -0.766,
-   -0.538,
-   -0.434,
-   -0.189,
-   0.039,
-   0.256,
-   0.482,
-   0.579,
-   0.54,
-   0.568,
-   0.491,
-   0.474,
-   0.277,
-   0.057,
+   -0.175,
+   -0.092,
+   -0.113,
+   -0.229,
+   -0.404,
+   -0.27,
+   -0.137,
+   -0.202,
+   -0.258,
+   -0.246,
+   -0.418,
+   -0.519,
+   -0.412,
+   -0.258,
+   -0.343,
+   -0.5,
+   -0.352,
+   -0.219,
    -0.032,
-   -0.174,
-   -0.119,
-   -0.006,
-   0.055,
-   0.175,
-   0.188,
-   0.377,
-   0.565,
-   0.578,
-   0.709,
+   0.329,
+   0.619,
+   0.635,
+   0.58,
+   0.66,
+   0.842,
+   0.87,
+   0.852,
+   0.735,
+   0.629,
+   0.607,
+   0.751,
+   0.933,
+   1.004,
+   1.077,
+   1.129,
+   1.228,
+   1.403,
+   1.499,
+   1.469,
+   1.419,
+   1.386,
+   1.344,
+   1.19,
+   0.952,
+   0.741,
+   0.366,
+   0.021,
+   -0.191,
+   -0.483,
+   -0.825,
+   -1.057,
+   -1.222,
+   -1.116,
+   -1.034,
+   -0.885,
+   -0.693,
+   -0.527,
+   -0.188,
+   0.24,
+   0.545,
+   0.906,
+   0.932,
+   1.014,
+   1.24,
+   1.344,
+   1.375,
+   1.218,
+   0.92,
    0.663,
-   0.593,
-   0.453,
-   0.288,
-   0.199,
-   -0.063,
-   -0.278,
-   -0.46,
-   -0.866,
-   -1.192,
-   -1.478,
-   -1.618,
-   -1.744,
-   -1.89,
-   -1.948,
-   -1.951,
-   -1.871,
-   -1.65,
-   -1.455,
-   -1.29,
-   -1.258,
-   -1.065,
-   -0.792,
-   -0.469,
-   -0.251,
-   -0.187,
-   -0.173,
-   -0.093,
-   0.088,
-   0.364,
-   0.464,
-   0.531,
-   0.541,
-   0.661,
-   0.894,
-   1.197,
-   1.526,
-   1.722,
-   1.944,
-   2.165,
-   2.371,
-   2.526,
-   2.639,
-   2.756,
-   2.84
+   0.296,
+   0.22,
+   0.171,
+   -0.165,
+   -0.657,
+   -1.132,
+   -1.57,
+   -1.933,
+   -2.204,
+   -2.319,
+   -2.619,
+   -3.135,
+   -3.529
   ],
   "chapter_marks": [],
   "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
@@ -360,206 +360,206 @@
   "nodes": [
    {
     "id": "Jove",
-    "mentions": 192,
+    "mentions": 138,
     "first_chapter": 1,
     "by_chapter": [
-     25,
-     40,
-     17,
-     9,
+     24,
+     21,
+     20,
+     6,
+     12,
+     20,
+     5,
+     13,
+     6,
+     11
+    ]
+   },
+   {
+    "id": "Goddess",
+    "mentions": 112,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     15,
      15,
      17,
-     9,
-     16,
      3,
-     41
+     12,
+     11,
+     8,
+     14,
+     5
     ]
    },
    {
     "id": "Troy",
-    "mentions": 71,
-    "first_chapter": 1,
+    "mentions": 63,
+    "first_chapter": 5,
     "by_chapter": [
-     3,
+     0,
      0,
      0,
      0,
      1,
-     0,
-     7,
-     33,
-     10,
-     17
-    ]
-   },
-   {
-    "id": "Phoebus",
-    "mentions": 71,
-    "first_chapter": 1,
-    "by_chapter": [
+     1,
+     1,
+     36,
      13,
-     7,
-     1,
-     6,
-     3,
-     6,
-     12,
-     5,
-     5,
-     13
-    ]
-   },
-   {
-    "id": "Ulysses",
-    "mentions": 64,
-    "first_chapter": 1,
-    "by_chapter": [
-     4,
-     0,
-     0,
-     0,
-     0,
-     0,
-     1,
-     20,
-     8,
-     31
+     11
     ]
    },
    {
     "id": "Juno",
-    "mentions": 63,
+    "mentions": 43,
     "first_chapter": 1,
     "by_chapter": [
-     6,
-     11,
+     5,
      7,
-     6,
-     2,
-     9,
+     4,
      5,
      1,
-     6,
-     10
+     9,
+     3,
+     0,
+     2,
+     7
     ]
    },
    {
-    "id": "Bacchus",
-    "mentions": 59,
+    "id": "Rome",
+    "mentions": 40,
     "first_chapter": 1,
     "by_chapter": [
-     2,
-     13,
-     6,
-     4,
-     1,
+     3,
      0,
-     6,
-     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
      2,
-     21
+     35
     ]
    },
    {
     "id": "Achilles",
-    "mentions": 55,
-    "first_chapter": 1,
+    "mentions": 33,
+    "first_chapter": 5,
     "by_chapter": [
-     2,
+     0,
      0,
      0,
      0,
      1,
      0,
-     17,
-     26,
-     0,
-     9
-    ]
-   },
-   {
-    "id": "Venus",
-    "mentions": 54,
-    "first_chapter": 1,
-    "by_chapter": [
-     3,
-     2,
-     5,
-     0,
      1,
-     13,
-     1,
-     2,
-     11,
-     16
-    ]
-   },
-   {
-    "id": "Perseus",
-    "mentions": 50,
-    "first_chapter": 1,
-    "by_chapter": [
-     2,
-     1,
-     34,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     13
-    ]
-   },
-   {
-    "id": "Phineus",
-    "mentions": 50,
-    "first_chapter": 1,
-    "by_chapter": [
-     1,
-     0,
-     10,
-     1,
-     0,
-     0,
-     0,
-     0,
-     0,
-     38
+     22,
+     4,
+     5
     ]
    },
    {
     "id": "Pallas",
-    "mentions": 44,
-    "first_chapter": 1,
+    "mentions": 30,
+    "first_chapter": 2,
     "by_chapter": [
-     3,
-     8,
-     7,
-     10,
-     4,
      0,
-     1,
-     2,
-     1,
-     8
+     8,
+     5,
+     6,
+     7,
+     0,
+     0,
+     3,
+     0,
+     1
     ]
    },
    {
-    "id": "Hercules",
-    "mentions": 41,
+    "id": "Ajax",
+    "mentions": 29,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     29,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Venus",
+    "mentions": 28,
     "first_chapter": 1,
     "by_chapter": [
-     3,
-     0,
-     0,
-     0,
-     3,
-     6,
      1,
-     3,
+     0,
      4,
-     21
+     0,
+     2,
+     5,
+     4,
+     0,
+     9,
+     3
+    ]
+   },
+   {
+    "id": "Hector",
+    "mentions": 26,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     24,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Bacchus",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     9,
+     4,
+     1,
+     0,
+     0,
+     2,
+     0,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "Greece",
+    "mentions": 24,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     15,
+     3,
+     1
     ]
    }
   ],
@@ -567,301 +567,166 @@
    {
     "a": "Jove",
     "b": "Juno",
-    "w": 23
-   },
-   {
-    "a": "Jove",
-    "b": "Phoebus",
-    "w": 21
-   },
-   {
-    "a": "Jove",
-    "b": "Ulysses",
-    "w": 19
-   },
-   {
-    "a": "Troy",
-    "b": "Ulysses",
-    "w": 17
-   },
-   {
-    "a": "Bacchus",
-    "b": "Jove",
-    "w": 16
-   },
-   {
-    "a": "Jove",
-    "b": "Perseus",
-    "w": 16
-   },
-   {
-    "a": "Hercules",
-    "b": "Jove",
-    "w": 16
-   },
-   {
-    "a": "Perseus",
-    "b": "Phineus",
-    "w": 15
-   },
-   {
-    "a": "Achilles",
-    "b": "Troy",
-    "w": 15
-   },
-   {
-    "a": "Achilles",
-    "b": "Ulysses",
-    "w": 15
-   },
-   {
-    "a": "Jove",
-    "b": "Phineus",
-    "w": 15
-   },
-   {
-    "a": "Jove",
-    "b": "Troy",
-    "w": 15
-   },
-   {
-    "a": "Achilles",
-    "b": "Jove",
-    "w": 15
-   },
-   {
-    "a": "Jove",
-    "b": "Pallas",
     "w": 14
    },
    {
-    "a": "Phineus",
-    "b": "Ulysses",
+    "a": "Goddess",
+    "b": "Jove",
     "w": 14
    },
    {
-    "a": "Hercules",
-    "b": "Ulysses",
+    "a": "Hector",
+    "b": "Troy",
     "w": 13
    },
    {
     "a": "Jove",
-    "b": "Venus",
-    "w": 13
+    "b": "Troy",
+    "w": 11
    },
    {
-    "a": "Bacchus",
-    "b": "Phineus",
-    "w": 9
+    "a": "Greece",
+    "b": "Troy",
+    "w": 11
    },
    {
-    "a": "Phoebus",
-    "b": "Venus",
-    "w": 9
+    "a": "Ajax",
+    "b": "Troy",
+    "w": 10
    },
    {
-    "a": "Phoebus",
+    "a": "Achilles",
     "b": "Troy",
     "w": 9
    },
    {
-    "a": "Hercules",
-    "b": "Phineus",
-    "w": 9
-   },
-   {
-    "a": "Pallas",
-    "b": "Phoebus",
+    "a": "Goddess",
+    "b": "Pallas",
     "w": 8
    },
    {
-    "a": "Hercules",
+    "a": "Goddess",
+    "b": "Juno",
+    "w": 7
+   },
+   {
+    "a": "Goddess",
     "b": "Troy",
-    "w": 8
-   },
-   {
-    "a": "Juno",
-    "b": "Venus",
-    "w": 8
-   },
-   {
-    "a": "Bacchus",
-    "b": "Phoebus",
-    "w": 8
-   },
-   {
-    "a": "Phoebus",
-    "b": "Ulysses",
-    "w": 8
-   },
-   {
-    "a": "Bacchus",
-    "b": "Ulysses",
-    "w": 8
-   },
-   {
-    "a": "Bacchus",
-    "b": "Hercules",
-    "w": 8
-   },
-   {
-    "a": "Bacchus",
-    "b": "Venus",
-    "w": 7
-   },
-   {
-    "a": "Bacchus",
-    "b": "Perseus",
-    "w": 7
-   },
-   {
-    "a": "Pallas",
-    "b": "Perseus",
-    "w": 7
-   },
-   {
-    "a": "Perseus",
-    "b": "Ulysses",
     "w": 7
    },
    {
     "a": "Achilles",
-    "b": "Phineus",
+    "b": "Hector",
     "w": 7
    },
    {
-    "a": "Phineus",
-    "b": "Phoebus",
+    "a": "Achilles",
+    "b": "Greece",
     "w": 7
    },
    {
-    "a": "Ulysses",
-    "b": "Venus",
+    "a": "Ajax",
+    "b": "Greece",
     "w": 7
    },
    {
-    "a": "Bacchus",
+    "a": "Jove",
     "b": "Pallas",
     "w": 6
    },
    {
-    "a": "Phineus",
+    "a": "Goddess",
     "b": "Venus",
     "w": 6
    },
    {
-    "a": "Pallas",
-    "b": "Venus",
+    "a": "Greece",
+    "b": "Hector",
     "w": 6
-   },
-   {
-    "a": "Troy",
-    "b": "Venus",
-    "w": 6
-   },
-   {
-    "a": "Perseus",
-    "b": "Phoebus",
-    "w": 6
-   },
-   {
-    "a": "Perseus",
-    "b": "Venus",
-    "w": 5
-   },
-   {
-    "a": "Pallas",
-    "b": "Phineus",
-    "w": 5
-   },
-   {
-    "a": "Hercules",
-    "b": "Venus",
-    "w": 5
    },
    {
     "a": "Achilles",
-    "b": "Hercules",
-    "w": 5
-   },
-   {
-    "a": "Bacchus",
-    "b": "Juno",
-    "w": 5
-   },
-   {
-    "a": "Hercules",
-    "b": "Juno",
-    "w": 5
+    "b": "Ajax",
+    "w": 6
    },
    {
     "a": "Achilles",
-    "b": "Phoebus",
+    "b": "Jove",
+    "w": 6
+   },
+   {
+    "a": "Jove",
+    "b": "Rome",
     "w": 5
    },
    {
-    "a": "Pallas",
-    "b": "Ulysses",
+    "a": "Ajax",
+    "b": "Jove",
     "w": 5
    },
    {
-    "a": "Pallas",
+    "a": "Juno",
     "b": "Troy",
     "w": 5
    },
    {
     "a": "Bacchus",
-    "b": "Troy",
-    "w": 5
+    "b": "Jove",
+    "w": 4
+   },
+   {
+    "a": "Bacchus",
+    "b": "Juno",
+    "w": 4
+   },
+   {
+    "a": "Jove",
+    "b": "Venus",
+    "w": 4
+   },
+   {
+    "a": "Greece",
+    "b": "Jove",
+    "w": 4
+   },
+   {
+    "a": "Juno",
+    "b": "Venus",
+    "w": 4
    },
    {
     "a": "Achilles",
-    "b": "Perseus",
-    "w": 5
+    "b": "Goddess",
+    "w": 4
    },
    {
-    "a": "Perseus",
-    "b": "Troy",
-    "w": 5
+    "a": "Ajax",
+    "b": "Hector",
+    "w": 4
    },
    {
-    "a": "Phineus",
-    "b": "Troy",
-    "w": 5
-   },
-   {
-    "a": "Hercules",
-    "b": "Perseus",
-    "w": 5
-   },
-   {
-    "a": "Juno",
+    "a": "Bacchus",
     "b": "Troy",
     "w": 4
    },
    {
-    "a": "Hercules",
-    "b": "Phoebus",
-    "w": 4
-   },
-   {
-    "a": "Hercules",
-    "b": "Pallas",
-    "w": 4
-   },
-   {
-    "a": "Juno",
-    "b": "Ulysses",
-    "w": 4
-   },
-   {
-    "a": "Juno",
-    "b": "Phoebus",
+    "a": "Hector",
+    "b": "Jove",
     "w": 3
    },
    {
     "a": "Achilles",
     "b": "Pallas",
+    "w": 3
+   },
+   {
+    "a": "Troy",
+    "b": "Venus",
+    "w": 3
+   },
+   {
+    "a": "Goddess",
+    "b": "Rome",
     "w": 3
    }
   ],
