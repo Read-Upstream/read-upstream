@@ -54,7 +54,13 @@
   }
  ],
  "further": [],
- "sources": [],
+ "sources": [
+  {
+   "label": "Our Culture, What's Left of It, Manhattan Institute",
+   "url": "https://manhattan.institute/book/our-culture-whats-left-of-it",
+   "by": "Manhattan Institute"
+  }
+ ],
  "credits": [
   "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
  ],
