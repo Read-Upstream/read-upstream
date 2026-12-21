@@ -54,7 +54,13 @@
   }
  ],
  "further": [],
- "sources": [],
+ "sources": [
+  {
+   "label": "Honeybee, Holiday House",
+   "url": "https://holidayhouse.com/book/honeybee/",
+   "by": "Holiday House"
+  }
+ ],
  "credits": [
   "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
  ],

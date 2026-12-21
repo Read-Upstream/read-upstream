@@ -54,7 +54,13 @@
   }
  ],
  "further": [],
- "sources": [],
+ "sources": [
+  {
+   "label": "Publishers Weekly listing",
+   "url": "https://www.publishersweekly.com/9781771473637",
+   "by": "Publishers Weekly"
+  }
+ ],
  "credits": [
   "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
  ],

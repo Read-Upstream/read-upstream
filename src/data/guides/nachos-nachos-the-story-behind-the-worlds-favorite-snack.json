@@ -54,7 +54,13 @@
   }
  ],
  "further": [],
- "sources": [],
+ "sources": [
+  {
+   "label": "Nacho's Nachos, Lee & Low Books",
+   "url": "https://leeandlow.com/books/nacho-s-nachos",
+   "by": "Lee & Low Books"
+  }
+ ],
  "credits": [
   "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
  ],

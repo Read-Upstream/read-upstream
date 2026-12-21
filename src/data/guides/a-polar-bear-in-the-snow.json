@@ -54,7 +54,13 @@
   }
  ],
  "further": [],
- "sources": [],
+ "sources": [
+  {
+   "label": "A Polar Bear in the Snow, Penguin Random House",
+   "url": "https://penguinrandomhouse.com/books/653693/a-polar-bear-in-the-snow-by-mac-barnett-illustrated-by-shawn-harris",
+   "by": "Penguin Random House"
+  }
+ ],
  "credits": [
   "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
  ],

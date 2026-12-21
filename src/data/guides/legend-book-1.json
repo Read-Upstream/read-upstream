@@ -54,7 +54,13 @@
   }
  ],
  "further": [],
- "sources": [],
+ "sources": [
+  {
+   "label": "Legend, Penguin Random House",
+   "url": "https://www.penguinrandomhouse.com/books/309223/legend-by-marie-lu/9780142422076/",
+   "by": "Penguin Random House"
+  }
+ ],
  "credits": [
   "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
  ],
