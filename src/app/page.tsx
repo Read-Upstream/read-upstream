@@ -28,14 +28,14 @@ import { RecordDemo } from "@/components/RecordDemo";
 import { FeatureCallouts, type Callout } from "@/components/FeatureCallouts";
 import { AudienceIcon, PinIcon, RecordIcon, ShelfIcon } from "@/components/ClubIcons";
 import { homepageClubs } from "@/lib/db";
-import { todayISO } from "@/lib/dates";
+import { isUndated, todayISO } from "@/lib/dates";
 import { catalogCover, cachedCover } from "@/lib/covers";
 import { bookByTitle, bookCover, bookHref, titleKey } from "@/lib/books";
 import { clubCatalog, type ClubBook } from "@/lib/club-books";
 import { ClubsMap } from "@/components/ClubsMap";
 import { listedMarathonEvents, pendingLabel } from "@/lib/marathon-events";
 import { dateLabel } from "@/lib/marathon-event-types";
-import { AUDIENCE_LABEL } from "@/lib/clubs";
+import { AUDIENCE_LABEL, hidesWhere } from "@/lib/clubs";
 import { topGenres } from "@/lib/tags";
 import { GenreTags } from "@/components/GenreIcons";
 import { monthLabel } from "@/lib/history";
@@ -540,14 +540,14 @@ export default async function Home() {
                     {shownClubs.map(({ c, start }) => {
                       const upcoming = stats.upcoming.some((u) => u.c === c);
                       const focus = topGenres([...c.meetings].reverse().map((m) => m.book_title));
-                      const where = c.online ? "Virtual" : stats.placeOf(c) || "Somewhere new";
-                      const when = upcoming ? `Starting ${monthLabel(start!)}` : `Since ${monthLabel(start!)}`;
+                      const where = c.online ? "Virtual" : stats.placeOf(c) || (hidesWhere(c) ? null : "Somewhere new");
+                      const when = upcoming ? (isUndated(start) ? "Starting soon" : `Starting ${monthLabel(start!)}`) : `Since ${monthLabel(start!)}`;
                       return (
                         <li key={c.slug} className={`flex items-center gap-3 py-3 ${ROW_H}`}>
                           <AudienceIcon audience={c.audience} size={32} />
                           <div className="min-w-0 flex-1">
                             <Link href={`/c/${c.slug}`} className="serif text-subheading leading-tight hover:underline">{c.name}</Link>
-                            <p className="text-sm text-fg-muted">{AUDIENCE_LABEL[c.audience]} · {where} · {when}</p>
+                            <p className="text-sm text-fg-muted">{[AUDIENCE_LABEL[c.audience], where, when].filter(Boolean).join(" · ")}</p>
                             <GenreTags codes={focus} className="mt-1.5" />
                           </div>
                           {upcoming && c.open_signup && (

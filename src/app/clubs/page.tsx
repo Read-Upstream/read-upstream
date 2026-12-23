@@ -4,7 +4,7 @@ import { shareMeta } from "@/lib/share";
 import { getListedChapters, homepageClubs } from "@/lib/db";
 import { listedMarathonEvents } from "@/lib/marathon-events";
 import { todayISO } from "@/lib/dates";
-import { AUDIENCE_LABEL, cityOf, nextSession, publicWhere, rsvpable, takesNewMembers } from "@/lib/clubs";
+import { AUDIENCE_LABEL, MEMBERS_SEE_WHERE, cityOf, hidesWhere, isKidsClub, nextSession, publicWhere, rsvpable, takesNewMembers } from "@/lib/clubs";
 import { meetingDateLabel, publicDateLabel, monthLabel } from "@/lib/history";
 import { AudienceIcon } from "@/components/ClubIcons";
 import { Cover } from "@/components/Cover";
@@ -258,13 +258,13 @@ export default async function ClubsPage() {
                   <div className="mt-4 flex gap-3">
                     <Cover src={next.book_cover_url} title={next.book_title ?? "Book to be chosen"} author={next.book_author} className="w-12 shrink-0" />
                     <div className="min-w-0">
-                      <p className="text-sm font-semibold">Next session · {meetingDateLabel(next)}{rsvpable(next) ? "" : ", date pending"}</p>
+                      <p className="text-sm font-semibold">Next session · {meetingDateLabel(next)}{rsvpable(next) || isKidsClub(club.audience) ? "" : ", date pending"}</p>
                       <p className="serif text-subheading leading-tight">{next.book_title ?? "Book to be chosen"}</p>
                       {next.book_author && <p className="text-sm text-fg-muted">{next.book_author}</p>}
                     </div>
                   </div>
                 ) : (
-                  <p className="mt-4 text-sm">Next session to be set.</p>
+                  <p className="mt-4 text-sm">{hidesWhere(club) ? `${MEMBERS_SEE_WHERE}.` : "Next session to be set."}</p>
                 )}
                 <div className="mt-auto pt-5">
                   <Link href={`/c/${club.slug}/join`} className="btn-primary btn-sm">

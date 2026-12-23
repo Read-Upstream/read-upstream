@@ -4,7 +4,7 @@ import { redirect } from "next/navigation";
 import { chapterForPage, getChapter, rawChapter } from "@/lib/db";
 import { shareMeta } from "@/lib/share";
 import { currentPerson, roleIn } from "@/lib/members";
-import { AUDIENCE_LABEL, isKidsClub, nextSession, publicClub, rsvpable, publicWhere, takesNewMembers } from "@/lib/clubs";
+import { AUDIENCE_LABEL, MEMBERS_SEE_WHERE, hidesWhere, isKidsClub, nextSession, publicClub, rsvpable, publicWhere, takesNewMembers } from "@/lib/clubs";
 import { todayISO } from "@/lib/dates";
 import { AudienceIcon } from "@/components/ClubIcons";
 import { AuthForm } from "@/components/AuthForm";
@@ -45,11 +45,14 @@ export default async function Join({ params, searchParams }: PageProps<"/c/[slug
   const valid = open || Boolean(code && raw.invite_code && code === raw.invite_code);
   // Someone with a working invite, or joining an open club, sees when it meets; anyone else sees only the month.
   // The venue's name and address stay for members either way.
-  const c = open ? { ...club, place: null } : valid ? club : publicClub(club);
+  // Where and when a kids' or family club meets is for its members, invite or not (Jordan, 22 Dec).
+  const hidden = hidesWhere(club);
+  const c = isKidsClub(club.audience) ? publicClub(club) : open ? { ...club, place: null } : valid ? club : publicClub(club);
   const today = todayISO();
-  const next = open ? nextSession(c.meetings, today) ?? c.meetings.find((m) => m.date >= today) : c.meetings.find((m) => m.date >= today);
-  const rsvpTo = open && rsvpable(next) ? next : null;
-  const pending = open && next && !rsvpable(next);
+  const upcoming = (open ? nextSession(club.meetings, today) : null) ?? club.meetings.find((m) => m.date >= today);
+  const rsvpTo = open && rsvpable(upcoming) ? upcoming : null;
+  const pending = open && upcoming && !rsvpable(upcoming);
+  const next = c.meetings.find((m) => m.id === upcoming?.id);
   const qs = (extra: Record<string, string>) => {
     const p = new URLSearchParams({ ...(code ? { i: code } : {}), ...extra });
     const t = p.toString();
@@ -70,6 +73,7 @@ export default async function Join({ params, searchParams }: PageProps<"/c/[slug
           {c.schedule ? ` · ${c.schedule}` : ""}
           {open ? (publicWhere(c) ? ` · ${publicWhere(c)}` : "") : c.virtual ? " · Virtual" : ""}
         </p>
+        {hidden && <p className="mt-2 text-fg-muted">{MEMBERS_SEE_WHERE}.</p>}
       </PageTitle>
       {next && (
         <div className="card mt-6 p-4">

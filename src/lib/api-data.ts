@@ -3,7 +3,8 @@ import { getChapter, getListedChapters } from "./db";
 import { BOOKS, LISTS, bookBySlug, coverFor, titleKey } from "./books";
 import { MARATHONS } from "./marathons";
 import { clubShape, meetingShape, siteUrl } from "./connections";
-import { todayISO } from "./dates";
+import { publicClub as visitorView } from "./clubs";
+import { isUndated, todayISO } from "./dates";
 import { clubsOf, roleIn } from "./members";
 import { detailsFor, historyOf, myRsvps, reviewsFor, setReview, setRsvp, type Answer } from "./meetings";
 import { trackMeeting } from "./connections";
@@ -12,16 +13,26 @@ import type { Grant } from "./api";
 
 /** Shapes for /api/v1 (docs/api.md). Only what the site already shows publicly, or the member's own data. */
 
-export function publicMeeting(c: ChapterWithMeetings, m: Meeting) {
+/** A date known only to its month is sent as the 1st, so the real day never leaves the site. */
+function monthOnly<M extends Pick<Meeting, "date" | "date_precision">>(m: M): M {
+  return m.date_precision === "month" && !isUndated(m.date) ? { ...m, date: `${m.date.slice(0, 7)}-01` } : m;
+}
+
+function publicMeeting(c: ChapterWithMeetings, m: Meeting) {
   return {
-    ...meetingShape(c, m),
+    ...meetingShape(c, monthOnly(m)),
     date_precision: m.date_precision ?? "day",
     results: m.results,
   };
 }
 
-export function publicClub(c: ChapterWithMeetings, withMeetings = false) {
+/**
+ * A club as visitors see it: its city and the month of each meeting, never the day, time or schedule
+ * (Jordan, 10 Dec; clubs.ts publicClub). Members' apps get exact dates from /me/meetings and webhooks.
+ */
+function publicClub(club: ChapterWithMeetings, withMeetings = false) {
   const today = todayISO();
+  const c = visitorView(club);
   const past = c.meetings.filter((m) => m.date <= today);
   const next = c.meetings.find((m) => m.date > today && !m.imported) ?? null;
   return {

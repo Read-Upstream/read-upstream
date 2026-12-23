@@ -258,11 +258,9 @@ export async function replyToMarathon(_prev: ReplyState, form: FormData): Promis
   const name = clean(form.get("name"), 80);
   const contact = clean(form.get("contact"), 254);
   const adults = Math.max(0, Math.min(20, Number(form.get("adults")) || 0));
-  const kids = form
-    .getAll("kidName")
-    .map((n) => ({ name: clean(n, 40), strength: 3 }))
-    .filter((k) => k.name)
-    .slice(0, 12);
+  // A count, never names (Jordan, 22 Dec). A page opened before the change still sends names: count them and drop them.
+  const named = form.getAll("kidName").filter((n) => String(n).trim()).length;
+  const kids = Math.max(0, Math.min(12, Math.floor(Number(form.get("kids")) || named)));
   const dates: Record<string, Answer> = {};
   for (const [k, v] of form.entries()) {
     if (k.startsWith("ans:") && isValidISODate(k.slice(4)) && (v === "yes" || v === "maybe" || v === "no")) dates[k.slice(4)] = v;
@@ -274,7 +272,7 @@ export async function replyToMarathon(_prev: ReplyState, form: FormData): Promis
   if (contact.length < 3) return { status: "error", field: "contact", message: "Add an email or phone number so the organizer can send final details." };
   if (form.get("adult") !== "yes")
     return { status: "error", field: "adult", message: "Replies come from a parent or another adult. Tick the box to confirm that's you." };
-  if (adults + kids.length === 0) return { status: "error", field: "kids", message: "Add at least one person who's coming." };
+  if (adults + kids === 0) return { status: "error", field: "kids", message: "Add at least one person who's coming." };
 
   const r = await addResponse(
     slug,
@@ -283,6 +281,6 @@ export async function replyToMarathon(_prev: ReplyState, form: FormData): Promis
   );
   if (r === "missing") return { status: "error", message: "This read-a-thon isn't open any more." };
   if (r === "rate_limited") return { status: "error", message: "That's a lot of replies from here. Please try again later." };
-  await trackMarathonReply(slug, dates);
+  await trackMarathonReply(slug, dates, kids);
   return { status: "ok", name };
 }

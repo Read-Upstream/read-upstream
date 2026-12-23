@@ -6,6 +6,7 @@ import { MARATHONS } from "@/lib/marathons";
 import { firstName, publicReviewsFor } from "@/lib/meetings";
 import { todayISO } from "@/lib/dates";
 import { cachedChapters } from "@/lib/db";
+import { forEveryone } from "@/lib/clubs";
 import { enrichmentFor } from "@/lib/book-enrichment";
 import { amazonPage } from "@/lib/store-links";
 import {
@@ -50,7 +51,8 @@ export async function clubRecordsFor(b: Book): Promise<ClubRecord[]> {
   const chapters = await cachedChapters().catch(() => []);
   const today = todayISO();
   const thisYear = Number(today.slice(0, 4));
-  for (const c of chapters) {
+  for (const club of chapters) {
+    const c = forEveryone(club);
     for (const m of c.meetings) {
       if (!m.book_title || titleKey(m.book_title) !== key) continue;
       // Only meetings that have happened (or are today). A club's planned meetings aren't what clubs thought.

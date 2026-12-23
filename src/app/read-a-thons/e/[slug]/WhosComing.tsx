@@ -7,17 +7,18 @@ const short = (iso: string) => fmtDate(iso, { weekday: "short", month: "short", 
 
 /**
  * Who's replied, near the top of the invite (Jordan, 12 Dec: "I want people to know which families, kids,
- * chaperones have signed up ... and which dates they can make work"). First names only, never contact details.
+ * chaperones have signed up ... and which dates they can make work"). First names of the adults who replied and a
+ * count of kids, never kids' names (Jordan, 22 Dec) or contact details.
  * Once the date is set, anyone who said no to it drops off the list.
  *
  * Jordan, 17 Dec: "show more and say less". Date totals are a bar per date (yes in ink, maybe in salmon, the
  * same colours as RsvpSummary), and each person's answers are icons in a grid, one column per date. The second-night
- * moon goes by whoever the form asked about: the kids' names on a family RSVP, the name on a chaperone sign-up.
+ * moon goes by whoever the form asked about: the kids' count on a family RSVP, the name on a chaperone sign-up.
  */
 export function WhosComing({ roster, dates, finalDate }: { roster: RosterEntry[]; dates: string[]; finalDate: string | null }) {
   const shown = finalDate ? roster.filter((r) => r.dates[finalDate] !== "no") : roster;
-  const families = shown.filter((r) => r.kids.length > 0);
-  const kids = families.reduce((a, r) => a + r.kids.length, 0);
+  const families = shown.filter((r) => r.kids > 0);
+  const kids = families.reduce((a, r) => a + r.kids, 0);
   const chaperones = shown.filter((r) => r.chaperone).length;
   const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
   const cols = finalDate ? [] : dates;
@@ -64,12 +65,12 @@ export function WhosComing({ roster, dates, finalDate }: { roster: RosterEntry[]
                         <span className="font-semibold">{r.name}</span>
                         {r.chaperone && <span className="badge">Chaperone</span>}
                         {/* The family form asks whether the kids are staying; the chaperone sign-up asks about the adult (Jordan, 17 Dec). */}
-                        {r.secondNight && r.kids.length === 0 && <IconNight />}
+                        {r.secondNight && r.kids === 0 && <IconNight />}
                         {finalDate && r.dates[finalDate] === "maybe" && <AnswerIcon a="maybe" />}
                       </span>
-                      {r.kids.length > 0 && (
+                      {r.kids > 0 && (
                         <span className="flex items-center gap-1.5 text-sm text-fg-muted">
-                          {r.kids.join(", ")}
+                          {plural(r.kids, "kid", "kids")}
                           {r.secondNight && <IconNight label="Kids staying the second night" small />}
                         </span>
                       )}

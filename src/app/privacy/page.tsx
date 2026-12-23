@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 /** Plain-language privacy page (Jordan, 10 Dec). Update UPDATED whenever what we collect changes. */
-const UPDATED = "12 December 2026";
+const UPDATED = "23 December 2026";
 
 function Bullets({ items }: { items: React.ReactNode[] }) {
   return (
@@ -41,7 +41,7 @@ export default function Privacy() {
       <Bullets
         items={[
           <><strong>Your email.</strong> Your club is tied to your account, so your email is how you sign in to run it, how you reset a forgotten password, and how we reach you about your club. A read-a-thon made while signed in goes on your account the same way; one made signed out keeps a private organizer link, and its email is how you get that link back. It is never shown on your club&rsquo;s page.</>,
-          <><strong>Your club&rsquo;s details:</strong> its name, city, who it&rsquo;s for, and when and where it meets. These are on your club&rsquo;s page for anyone to see, like a sign on the door. If you meet at home, the street address is never on the public page.</>,
+          <><strong>Your club&rsquo;s details:</strong> its name, city, who it&rsquo;s for, and when and where it meets. These are on your club&rsquo;s page for anyone to see, like a sign on the door. A kids&rsquo; or family club starts with its city and coming meeting dates shown to members only; its organizer can change that. If you meet at home, the street address is never on the public page.</>,
           <><strong>Your zip code</strong>, if you give it, so we can point people near you toward your club. It is never shown.</>,
         ]}
       />
