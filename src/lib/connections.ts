@@ -813,7 +813,7 @@ export async function trackMembership(personId: string, chapterId: string, chang
 }
 
 /** A signed-in member replied to a marathon invite. Replies don't need an account, so only these sync. */
-export async function trackMarathonReply(slug: string, dates: Record<string, "yes" | "maybe" | "no">) {
+export async function trackMarathonReply(slug: string, dates: Record<string, "yes" | "maybe" | "no">, kids: number) {
   try {
     const { currentPerson } = await import("./members");
     const me = await currentPerson();
@@ -835,6 +835,7 @@ export async function trackMarathonReply(slug: string, dates: Record<string, "ye
         date: e.finalDate,
       },
       answer,
+      kids,
     });
   } catch (err) {
     console.error("connections marathon", err);

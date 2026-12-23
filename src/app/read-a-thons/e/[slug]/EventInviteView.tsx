@@ -178,7 +178,7 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
         </div>
         <div className="p-5 @xl:p-6">
           <p className="text-fg-muted">
-            Takes a minute. Only {d.host} sees your contact details; your first name, your kids&rsquo; first names and your dates show under Who&rsquo;s coming.
+            Takes a minute. Only {d.host} sees your contact details; your first name, how many kids are coming and your dates show under Who&rsquo;s coming.
             {chaperoneSignup && <> Volunteering to supervise? Use <a href="#chaperone" className="link">Sign up to chaperone</a> instead.</>}
           </p>
           <div className="mt-5">
