@@ -78,7 +78,7 @@ export function EventOrganizer({
           const a = r.dates[date];
           if (a) t[a] += 1;
           if (a === "yes") {
-            t.kids += r.kids.length;
+            t.kids += r.kids;
             t.adults += r.adults;
           }
         }
@@ -88,7 +88,7 @@ export function EventOrganizer({
   );
   const best = tally.reduce((b, t) => (t.yes + t.maybe / 2 > b.yes + b.maybe / 2 ? t : b), tally[0]);
   const coming = ev.responses.filter((r) => going(r, ev.finalDate));
-  const kidsCount = coming.reduce((a, r) => a + r.kids.length, 0);
+  const kidsCount = coming.reduce((a, r) => a + r.kids, 0);
   const adultsCount = coming.reduce((a, r) => a + r.adults, 0);
 
   const refresh = () => startTransition(async () => setEv((await getOrganizerEvent(slug, orgKey)) ?? ev));
@@ -284,7 +284,7 @@ export function EventOrganizer({
                 </a>
               </div>
               <p className="mt-1 text-sm">
-                {r.kids.length > 0 ? `Kids: ${r.kids.map((k) => k.name).join(", ")}. ` : ""}
+                {r.kids > 0 ? `Kids: ${r.kids}. ` : ""}
                 Adults: {r.adults}.
               </p>
               <p className="text-sm">

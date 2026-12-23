@@ -75,7 +75,8 @@ export type PublicEvent = {
   chaperoneSignups?: number;
   /**
    * Who's replied, as the invite shows it (Jordan, 12 Dec: "I want people to know which families, kids, chaperones
-   * have signed up"). First names and date answers only: never contact details, notes or food needs.
+   * have signed up"). The replier's first name, a count of kids and date answers only: never kids' names (Jordan, 22 Dec),
+   * contact details, notes or food needs.
    */
   roster?: RosterEntry[];
 };
@@ -83,8 +84,8 @@ export type PublicEvent = {
 export type RosterEntry = {
   /** The replier's first name. */
   name: string;
-  /** Kids' first names (a family RSVP). */
-  kids: string[];
+  /** How many kids are coming (a family RSVP). Never their names. */
+  kids: number;
   chaperone: boolean;
   secondNight: boolean;
   dates: Record<string, Answer>;
@@ -126,7 +127,8 @@ export type Response = {
   name: string;
   contact: string;
   adults: number;
-  kids: { name: string; strength: number }[];
+  /** How many kids are coming. */
+  kids: number;
   dates: Record<string, Answer>;
   helps: Help[];
   foodNeeds: string | null;

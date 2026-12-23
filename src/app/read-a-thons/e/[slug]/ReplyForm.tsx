@@ -36,7 +36,6 @@ export function ReplyForm({
   const [state, setState] = useState<ReplyState>({ status: "idle", message: "" });
   const [errors, setErrors] = useState<Errors>({});
   const [pending, startTransition] = useTransition();
-  const [kids, setKids] = useState(1);
   const done = useRef<HTMLDivElement>(null);
   const sfx = chaperone ? "-c" : "";
   const failed = Object.keys(errors).length > 0;
@@ -161,38 +160,14 @@ export function ReplyForm({
 
       {!chaperone && (
         <>
-      <fieldset>
-        <legend className="label">
-          Kids you&rsquo;re replying for <Required />
-        </legend>
-        <p className="mb-2 text-sm text-fg-muted">First names only. At least one.</p>
-        <ul className="space-y-2">
-          {Array.from({ length: kids }, (_, i) => (
-            <li key={i}>
-              <input
-                id={i === 0 ? "r-kids" : undefined}
-                name="kidName"
-                aria-label={`Kid ${i + 1} first name`}
-                placeholder="First name"
-                className="field"
-                {...(i === 0 ? invalid("kids") : {})}
-                onInput={() => clear("kids")}
-              />
-            </li>
-          ))}
-        </ul>
-        <div className="mt-2 flex gap-4">
-          <button type="button" className="link text-sm" onClick={() => setKids((k) => Math.min(12, k + 1))}>
-            Add another kid
-          </button>
-          {kids > 1 && (
-            <button type="button" className="link text-sm" onClick={() => setKids((k) => k - 1)}>
-              Remove one
-            </button>
-          )}
-        </div>
+      <div>
+        <label htmlFor="r-kids" className="label">
+          How many kids are coming? <Required />
+        </label>
+        <p className="mb-1 text-sm text-fg-muted">Just the number, no names.</p>
+        <input id="r-kids" name="kids" type="number" inputMode="numeric" min={1} max={12} className="field w-24" required {...invalid("kids")} onInput={() => clear("kids")} />
         {fieldError("kids")}
-      </fieldset>
+      </div>
 
       {secondNight && (
       <fieldset>
@@ -291,7 +266,8 @@ function check(data: FormData, chaperone: boolean): Errors {
   const e: Errors = {};
   if (!v("name")) e.name = "Add your name.";
   if (v("contact").length < 3) e.contact = "Add an email or phone number so the organizer can send final details.";
-  if (!chaperone && !data.getAll("kidName").some((n) => String(n).trim())) e.kids = "Add the first name of at least one kid who's coming.";
+  const kids = Number(v("kids"));
+  if (!chaperone && !(Number.isInteger(kids) && kids >= 1 && kids <= 12)) e.kids = "Add how many kids are coming, from 1 to 12.";
   if (data.get("adult") !== "yes") e.adult = "Tick the box to confirm you're a parent or another adult.";
   return e;
 }

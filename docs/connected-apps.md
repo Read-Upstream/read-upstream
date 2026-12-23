@@ -140,7 +140,7 @@ be the first one your app sees for that meeting.
 | `book.finished` | `books` | Member says whether they finished the book | `{ club, meeting, finished: boolean, stars?: 1-5, review?: string }` (stars and review only with the `reviews` topic) |
 | `meeting.hosted` | `hosting` | Member is made host of a meeting, or no longer is | `{ club, meeting, hosting: boolean }` |
 | `question.added` | `questions` | Member adds a discussion question | `{ club, meeting, question: string }` |
-| `marathon.joined` | `marathons` | Member replies to a read-aloud marathon invite while signed in | `{ marathon: { id, slug, name, book: { id, title }, url, date }, answer: "yes" \| "maybe" \| "no" }`. `id` is stable; `name` is the group's name; `date` is the organizer's chosen date or null. A later reply of `no` means the member isn't going |
+| `marathon.joined` | `marathons` | Member replies to a read-aloud marathon invite while signed in | `{ marathon: { id, slug, name, book: { id, title }, url, date }, answer: "yes" \| "maybe" \| "no", kids: number }`. `kids` is how many kids the member said are coming, never their names. `id` is stable; `name` is the group's name; `date` is the organizer's chosen date or null. A later reply of `no` means the member isn't going |
 | `connection.test` | always | Right after linking | `{}` |
 
 ### Topics (scopes)

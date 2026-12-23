@@ -39,7 +39,9 @@ type ResponseRow = {
   name: string;
   contact: string;
   adults: number;
-  kids: { name: string; strength: number }[];
+  /** One entry per kid; only the length is used. Replies before 22 Dec 2026 hold a first name, which never leaves the
+   *  server; newer ones are empty objects. */
+  kids: { name?: string; strength?: number }[];
   dates: Record<string, Answer>;
   helps: Help[];
   food_needs: string | null;
@@ -104,7 +106,7 @@ function toResponse(r: ResponseRow): Response {
     name: r.name,
     contact: r.contact,
     adults: r.adults,
-    kids: r.kids ?? [],
+    kids: r.kids?.length ?? 0,
     dates: r.dates ?? {},
     helps: r.helps ?? [],
     foodNeeds: r.food_needs,
@@ -119,8 +121,8 @@ export async function getEvent(slug: string): Promise<PublicEvent | null> {
 }
 
 /**
- * The invite as families see it, plus who's replied: first names, kids' first names, chaperones and date answers
- * (Jordan, 12 Dec). Contact details, notes and food needs never leave the organizer view.
+ * The invite as families see it, plus who's replied: first names, how many kids, chaperones and date answers
+ * (Jordan, 12 Dec; a count instead of kids' names, 22 Dec). Contact details, notes and food needs never leave the organizer view.
  */
 export async function getInvite(slug: string): Promise<PublicEvent | null> {
   const e = await eventBySlug(slug);
@@ -131,7 +133,7 @@ export async function getInvite(slug: string): Promise<PublicEvent | null> {
     : (await loadLocal()).responses.filter((r) => r.event_id === e.id);
   const roster: RosterEntry[] = rows.map((r) => ({
     name: firstName(r.name),
-    kids: (r.kids ?? []).map((k) => firstName(k.name)).filter(Boolean),
+    kids: r.kids?.length ?? 0,
     chaperone: (r.helps ?? []).some((h) => (CHAPERONE_HELPS as readonly string[]).includes(h)),
     secondNight: (r.helps ?? []).includes("secondNight"),
     dates: r.dates ?? {},
@@ -281,7 +283,7 @@ export async function addResponse(slug: string, r: NewResponse, ipHash: string):
     name: r.name,
     contact: r.contact,
     adults: r.adults,
-    kids: r.kids,
+    kids: Array.from({ length: r.kids }, () => ({})),
     dates: r.dates,
     helps: r.helps,
     food_needs: r.foodNeeds,
