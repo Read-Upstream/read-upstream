@@ -1,6 +1,7 @@
 import { getChapter } from "@/lib/db";
 import { todayISO } from "@/lib/dates";
-import { slugify } from "@/lib/clubs";
+import { publicClub, slugify } from "@/lib/clubs";
+import { currentPerson, roleIn } from "@/lib/members";
 import type { Meeting } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
@@ -24,14 +25,17 @@ function dateCell(m: Meeting) {
 }
 
 /**
- * A club's whole record as a CSV file that opens in any spreadsheet. Everything in
- * it is already public on the club page. The columns match what "Paste in past
- * books" reads, so a club can always take its history with it.
+ * A club's whole record as a CSV file that opens in any spreadsheet. Members get each
+ * meeting's exact date; visitors get the month, as on the club page (Jordan, 10 Dec).
+ * The columns match what "Paste in past books" reads, so a club can always take its
+ * history with it.
  */
 export async function GET(_req: Request, ctx: RouteContext<"/c/[slug]/download">) {
   const { slug } = await ctx.params;
-  const c = await getChapter(slug);
-  if (!c) return new Response("Not found", { status: 404 });
+  const club = await getChapter(slug);
+  if (!club) return new Response("Not found", { status: 404 });
+  const me = await currentPerson();
+  const c = me && (await roleIn(club.id, me.id)) ? club : publicClub(club);
   const today = todayISO();
   const head = ["No.", "Date", "Title", "Author", "Club rating", "Members rated", "Finished", "Average rating", "Questions it raised", "Who should read it", "Books mentioned"];
   const rows = c.meetings

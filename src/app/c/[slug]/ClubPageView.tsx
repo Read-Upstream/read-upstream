@@ -14,7 +14,7 @@ import { HomeScreenSteps } from "@/components/HomeScreenSteps";
 import { AudienceIcon, CalendarIcon, MembersIcon, PinIcon, RecordIcon, ShelfIcon, VideoIcon } from "@/components/ClubIcons";
 import { initials } from "@/lib/names";
 import { videoLabel, zoneShort } from "@/lib/where";
-import { AUDIENCE_LABEL, cityOf, nextSession, nothingPlanned, placeName, rsvpable, publicClub, publicWhere, takesNewMembers } from "@/lib/clubs";
+import { AUDIENCE_LABEL, MEMBERS_SEE_WHERE, cityOf, forEveryone, hidesWhere, nextSession, nothingPlanned, placeName, rsvpable, publicClub, publicWhere, takesNewMembers } from "@/lib/clubs";
 import { PlaceLines } from "@/components/PlaceLines";
 import { SITE } from "@/lib/site";
 import { meetingDateLabel, monthLabel, publicDateLabel } from "@/lib/history";
@@ -61,6 +61,7 @@ export type ClubPageViewProps = {
 export function ClubPageView({ c: club, signedIn, role, member, memberCount = 0, myId = null, nextDetails: details, nextAddress, nextRsvp, memberArea, homeScreen = false, demo = false, takes }: ClubPageViewProps) {
   // Visitors see the city and the month; the venue, schedule and times are for members.
   const c = member ? club : publicClub(club);
+  const hidden = !member && hidesWhere(club);
   const nextDetails = member ? details : null;
   const today = todayISO();
   const upcoming = c.meetings.filter((m) => m.date >= today);
@@ -112,6 +113,12 @@ export function ClubPageView({ c: club, signedIn, role, member, memberCount = 0,
             ) : (
               <span className="text-base">{where}</span>
             )}
+          </li>
+        )}
+        {hidden && (
+          <li className="flex items-center gap-2">
+            <PinIcon size={22} />
+            <span>{MEMBERS_SEE_WHERE}</span>
           </li>
         )}
         {c.schedule && (
@@ -419,14 +426,17 @@ function Takes({ takes }: { takes: Take[] }) {
 /** For visitors to a club taking new members: the next session and one button to join and RSVP. */
 function JoinCard({ club }: { club: ChapterWithMeetings }) {
   const next = nextSession(club.meetings, todayISO());
+  // The day of a kids' or family club's meeting is for its members: visitors see the month at most.
+  const hidden = hidesWhere(club);
+  const shown = forEveryone(club).meetings.find((m) => m.id === next?.id) ?? next;
   return (
     <section id="sign-up" className="card mt-8 scroll-mt-20 border-accent p-5" aria-labelledby="join-h">
       <h2 id="join-h" className="text-heading">Taking new members</h2>
       <p className="mt-1">
-        {next ? (
+        {next && shown ? (
           <>
-            Next session <b>{meetingDateLabel(next)}{rsvpable(next) ? "" : ", date pending"}</b>
-            {next.book_title ? <> · <em>{next.book_title}</em></> : null}.{" "}
+            Next session{hidden ? null : <> <b>{meetingDateLabel(shown)}{rsvpable(next) ? "" : ", date pending"}</b></>}
+            {next.book_title ? <> · <em>{next.book_title}</em></> : null}.{hidden ? " Members see the date. " : " "}
             {rsvpable(next) ? "Join the club and RSVP in one step." : "Join the club now and RSVP once the day is set."}
           </>
         ) : (

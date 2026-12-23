@@ -109,7 +109,7 @@ Club:
 ```jsonc
 { "id": "uuid", "slug": "provo-dads", "name": "Dad Book Club, Provo",
   "url": "https://readupstream.org/c/provo-dads", "audience": "dads",
-  "schedule": "Saturdays at 8 PM, about once a month", "virtual": false,
+  "schedule": null, "virtual": false,
   "town": "Provo, Utah", "about": null, "ages": null, "founded": "2025-01-01",
   "criteria": [], "format": [], "books_read": 12,
   "next_meeting": { /* Meeting */ },
@@ -119,14 +119,23 @@ Club:
 Meeting:
 
 ```jsonc
-{ "id": "uuid", "number": 12, "date": "2027-01-07", "date_precision": "day",
-  "start_time": "7 PM", "url": "https://readupstream.org/c/provo-dads/m/12",
+{ "id": "uuid", "number": 12, "date": "2027-01-01", "date_precision": "month",
+  "start_time": null, "url": "https://readupstream.org/c/provo-dads/m/12",
   "book": { "title": "The Hobbit", "author": "J.R.R. Tolkien", "cover_url": "..." },
   "results": { "members_rated": 6, "finished_count": 5, "avg_stars": 4.2 } }
 ```
 
-`date_precision` is `day`, `month`, `year` or `none` (old records pasted in
-without dates keep only their order).
+Public endpoints show what a visitor sees on the site: the city and the month of
+each meeting. `date` is the 1st of the month with `date_precision` `month`, so
+show it as "January 2027", never as a day. `schedule` and `start_time` are always
+`null`. Use `next_meeting`, not a comparison with today, to find what's coming up.
+An app a member approves gets exact dates and times from `/me/meetings` and
+webhooks.
+
+`date_precision` can also be `year` or `none` (old records pasted in without
+dates keep only their order). A `date` of `9999-12-31` means the date is not
+decided yet, or, for a kids' or family club, that only its members see it. Those
+clubs also have `town` as `null`, unless the organizer shows it.
 
 ## Member endpoints
 

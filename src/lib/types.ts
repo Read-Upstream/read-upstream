@@ -26,6 +26,8 @@ export type Chapter = {
   spoilers_ok?: boolean;
   /** The organizer marked that no meeting is planned (0052). Only counts while nothing is on the calendar: see nothingPlanned. */
   no_meeting_planned?: boolean;
+  /** Kids' and family clubs: the organizer shows visitors the city and meeting months (0054). Off by default: see hidesWhere. */
+  shows_where?: boolean;
   /** How the club's times show: "8 PM" (12h, default) or "20:00" (24h). */
   time_format: "12h" | "24h";
 };
@@ -57,6 +59,8 @@ export type Meeting = {
   book_cover_url: string | null;
   /** How precise `date` is. "none": the club never recorded it; the date only keeps the order. */
   date_precision: DatePrecision;
+  /** A visitor's copy of a meeting whose date only members see (clubs.ts publicClub). `date` is then a stand-in. */
+  date_hidden?: boolean;
   /** The club's own rating from before it moved here, e.g. 4.5. */
   club_rating: number | null;
   /** Pasted in from the club's old list. */
