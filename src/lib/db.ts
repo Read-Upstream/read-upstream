@@ -10,6 +10,7 @@ import { SEED_ADDRESS_HISTORY, SEED_CHAPTERS, SEED_MEETINGS } from "./seed";
 import { numbered } from "./club-address";
 import { mergeRatings } from "./rating-merge";
 import { UNDATED, todayISO } from "./dates";
+import { forEveryone, hidesWhere } from "./clubs";
 import { bookCover } from "./books";
 
 /**
@@ -37,6 +38,8 @@ type ChapterRow = Row<Chapter> & {
   spoilers_ok?: boolean | null;
   /** No upcoming meeting planned, on purpose (0052). */
   no_meeting_planned?: boolean | null;
+  /** Kids' and family clubs: visitors may see the city and meeting months (0054). Missing = hidden. */
+  shows_where?: boolean | null;
   /** Book picks by turns (0045): how length is measured, the limit (null = none), days voting stays open. */
   pick_measure?: "pages" | "hours" | null;
   pick_limit?: number | null;
@@ -65,7 +68,7 @@ type ChapterRow = Row<Chapter> & {
 export type ChapterPatch = Partial<
   Pick<
     ChapterRow,
-    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "invite_prompt" | "founded" | "listed" | "book_picking" | "spoilers_ok" | "no_meeting_planned" | "pick_measure" | "pick_limit" | "pick_days" | "pick_length_rule" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "virtual" | "video_url" | "time_zone" | "open_signup" | "open_join" | "banner_on" | "time_format" | "address" | "lat" | "lng" | "shared_status" | "organizer_key_hash" | "held_ratings"
+    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "invite_prompt" | "founded" | "listed" | "book_picking" | "spoilers_ok" | "no_meeting_planned" | "shows_where" | "pick_measure" | "pick_limit" | "pick_days" | "pick_length_rule" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "virtual" | "video_url" | "time_zone" | "open_signup" | "open_join" | "banner_on" | "time_format" | "address" | "lat" | "lng" | "shared_status" | "organizer_key_hash" | "held_ratings"
   >
 >;
 export type SharedStatus = "auto" | "approved";
@@ -562,6 +565,7 @@ function strip(c: ChapterRow): Chapter {
     open_join: Boolean(c.open_join),
     spoilers_ok: Boolean(c.spoilers_ok),
     no_meeting_planned: Boolean(c.no_meeting_planned),
+    shows_where: Boolean(c.shows_where),
     time_format: c.time_format === "24h" ? "24h" : "12h",
   };
 }
@@ -676,10 +680,13 @@ export function chaptersFor(slugs: string[]) {
   return chaptersBySlug([...new Set(slugs)].sort().join(","));
 }
 
-/** Clubs on "What clubs are reading": set up, listed, trusted on the shared pages, with at least one meeting. */
+/**
+ * Clubs on "What clubs are reading": set up, listed, trusted on the shared pages, with at least one meeting. A kids' or
+ * family club comes without where and when it meets, unless its organizer shows them.
+ */
 export async function getListedChapters(): Promise<ChapterWithMeetings[]> {
   const rows = (await store().chapters()).filter((c) => c.listed !== false && c.setup_done !== false);
-  return (await withTrust(rows)).map((x) => x.chapter).filter((c) => c.meetings.length > 0);
+  return (await withTrust(rows)).map((x) => forEveryone(x.chapter)).filter((c) => c.meetings.length > 0);
 }
 
 // ---------- Shared pages (0034) ----------
@@ -949,9 +956,9 @@ export async function homepageClubs(): Promise<(ChapterWithMeetings & { pin: { l
   return (await withTrust(rows)).map(({ chapter }) => {
     const c = byId.get(chapter.id)!;
     return {
-      ...chapter,
+      ...forEveryone(chapter),
       online: Boolean(c.virtual),
-      pin: !c.virtual && c.lat != null && c.lng != null ? { lat: round(c.lat), lng: round(c.lng) } : null,
+      pin: !hidesWhere(chapter) && !c.virtual && c.lat != null && c.lng != null ? { lat: round(c.lat), lng: round(c.lng) } : null,
     };
   });
 }
@@ -959,7 +966,7 @@ export async function homepageClubs(): Promise<(ChapterWithMeetings & { pin: { l
 /** Featured clubs whose announcement bar is on, with their meetings: one read of the clubs, then only theirs. */
 export async function bannerChapters(): Promise<ChapterWithMeetings[]> {
   const rows = (await store().chapters()).filter((c) => c.featured && c.banner_on !== false && c.setup_done !== false);
-  return rows.length ? assembleMany(rows) : [];
+  return rows.length ? (await assembleMany(rows)).map(forEveryone) : [];
 }
 
 export async function rawChapter(slug: string) {

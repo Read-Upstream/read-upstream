@@ -134,7 +134,8 @@ webhooks.
 
 `date_precision` can also be `year` or `none` (old records pasted in without
 dates keep only their order). A `date` of `9999-12-31` means the date is not
-decided yet.
+decided yet, or, for a kids' or family club, that only its members see it. Those
+clubs also have `town` as `null`, unless the organizer shows it.
 
 ## Member endpoints
 
