@@ -14,11 +14,11 @@ export const SITE = {
   editorsClub: "virtual-21st-century-parenting-book-club",
   supporters: [
     {
-      name: "Patrol Family",
+      name: "Kapow",
       role: "Founding supporter",
-      url: "https://patrolfamily.com",
-      host: "patrolfamily.com",
-      blurb: "A free parenting system for raising high-agency kids.",
+      url: "https://kapow.family",
+      host: "kapow.family",
+      blurb: "A family app where crews beat their villains and build their powers.",
     },
   ],
 };
@@ -41,14 +41,14 @@ export const FIXED_ADDRESS_CLUBS: readonly string[] = [SITE.editorsClub, ...OPEN
  */
 export const INTEGRATED_APPS = [
   {
-    id: "patrol-family",
-    name: "Patrol Family",
-    url: "https://patrolfamily.com",
-    blurb: "A free parenting system for raising high-agency kids.",
+    id: "kapow",
+    name: "Kapow",
+    url: "https://kapow.family",
+    blurb: "A family app where crews beat their villains and build their powers.",
     sees: "your clubs, the books you finish, and the meetings you go to or host",
     /** Why connect, in plain words. Shown as fish bullets on My Events. */
     benefits: [
-      "Your book club meetings show up in Patrol Family, next to the rest of your family's week.",
+      "Your book club meetings show up in Kapow, next to the rest of your family's week.",
       "Books you finish are logged there for you, with no typing anything twice.",
       "The meetings you go to or host are recorded there too, so your family keeps one record.",
       "You choose what's shared, club by club, and you can disconnect any time.",
