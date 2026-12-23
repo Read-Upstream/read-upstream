@@ -1,5 +1,7 @@
 "use client";
 
+import { BackToApp } from "@/components/FromApp";
+import type { WayBack } from "@/lib/app-return";
 import { EditActions, Fact, SavedFacts } from "@/components/Saved";
 import { useEffect, useMemo, useState, useSyncExternalStore, useTransition } from "react";
 import Link from "next/link";
@@ -58,7 +60,15 @@ import { TIME_ZONES, isTimeZone } from "@/lib/where";
 import { PageTitle } from "@/components/PageTitle";
 import { WeightedVotingTip } from "@/components/WeightedVoting";
 
-type Props = { slug: string; initial: OrganizerView; startInSetup: boolean };
+type Props = {
+  slug: string;
+  initial: OrganizerView;
+  startInSetup: boolean;
+  /** The app that sent them to start this club, to go back to (docs/api.md). */
+  back: WayBack | null;
+  /** The first book that app filled in. */
+  firstBook: PickedBook | null;
+};
 type Auth = { slug: string; key: string };
 
 const noop = () => () => {};
@@ -111,7 +121,7 @@ function useAction(auth: Auth, setView: (v: OrganizerView) => void) {
   return { pending, error, saved, run, auth };
 }
 
-export function OrganizerClient({ slug, initial, startInSetup }: Props) {
+export function OrganizerClient({ slug, initial, startInSetup, back, firstBook }: Props) {
   const [view, setView] = useState(initial);
   const [mode, setMode] = useState<"setup" | "dashboard">(startInSetup ? "setup" : "dashboard");
   // Organizers get in by signing in, so the actions carry no key (Jordan, 12 Dec).
@@ -124,13 +134,13 @@ export function OrganizerClient({ slug, initial, startInSetup }: Props) {
   const router = useRouter();
   const now = view.chapter.slug;
   useEffect(() => {
-    if (now !== slug) router.replace(`/c/${now}/organize#details`);
+    if (now !== slug) router.replace(`/c/${now}/organize${window.location.search}#details`);
   }, [now, slug, router]);
 
   return mode === "setup" ? (
-    <Setup auth={auth} view={view} setView={setView} onDone={() => setMode("dashboard")} />
+    <Setup auth={auth} view={view} setView={setView} onDone={() => setMode("dashboard")} back={back} firstBook={firstBook} />
   ) : (
-    <Dashboard auth={auth} view={view} setView={setView} />
+    <Dashboard auth={auth} view={view} setView={setView} back={back} />
   );
 }
 
@@ -213,11 +223,15 @@ function Setup({
   view,
   setView,
   onDone,
+  back,
+  firstBook,
 }: {
   auth: Auth;
   view: OrganizerView;
   setView: (v: OrganizerView) => void;
   onDone: () => void;
+  back: WayBack | null;
+  firstBook: PickedBook | null;
 }) {
   const c = view.chapter;
   const kids = isKidsClub(c.audience);
@@ -254,7 +268,7 @@ function Setup({
   const [custom, setCustom] = useState("");
   // Step 4
   const [book, setBook] = useState<PickedBook | null>(
-    first?.book_title ? { title: first.book_title, author: first.book_author ?? "" } : null,
+    first?.book_title ? { title: first.book_title, author: first.book_author ?? "" } : firstBook,
   );
 
   const next = () => setStep((s) => Math.min(s + 1, STEPS.length - 1));
@@ -322,6 +336,12 @@ function Setup({
       </p>
 
       <PageTitle title={STEPS[step]} className="mt-4" />
+
+      {back && step === 4 && (
+        <div className="mb-8">
+          <BackToApp back={back} text="Your club is ready." />
+        </div>
+      )}
 
       <div className="space-y-5">
         {step === 0 && (
@@ -543,6 +563,11 @@ function Setup({
                 Back
               </button>
             )}
+            {back && (
+              <a href={back.href} className="link" rel="noreferrer">
+                Finish later, go back to {back.name}
+              </a>
+            )}
           </>
         ) : (
           <>
@@ -587,7 +612,7 @@ function ShareStep({ view }: { view: OrganizerView }) {
 // Dashboard: everything an organizer does after setup.
 // ---------------------------------------------------------------------------
 
-function Dashboard({ auth, view, setView }: { auth: Auth; view: OrganizerView; setView: (v: OrganizerView) => void }) {
+function Dashboard({ auth, view, setView, back }: { auth: Auth; view: OrganizerView; setView: (v: OrganizerView) => void; back: WayBack | null }) {
   const c = view.chapter;
   const origin = useOrigin();
   const url = `${origin}/c/${c.slug}`;
@@ -610,6 +635,11 @@ function Dashboard({ auth, view, setView }: { auth: Auth; view: OrganizerView; s
         }
       />
 
+      {back && (
+        <div className="mb-4">
+          <BackToApp back={back} text="Your club is ready." />
+        </div>
+      )}
       <div className="grid gap-4 sm:grid-cols-2">
         <section className="card p-5" aria-labelledby="invite">
           <div className="flex items-center gap-2">

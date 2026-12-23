@@ -7,6 +7,7 @@ import {
   deleteConnection,
   getConnection,
   notifyRevoke,
+  syncMarathons,
   syncUpcoming,
   topicsFrom,
   updateConnection,
@@ -31,6 +32,7 @@ export async function setConnectionTopic(topic: Topic, on: boolean): Promise<Res
   else set.delete(topic);
   await updateConnection(x.me.id, x.app.id, { topics: topicsFrom(Array.from(set)) });
   if (on && topic === "clubs") await syncUpcoming(x.me.id);
+  if (on && topic === "marathons") await syncMarathons(x.me.id);
   return { ok: true };
 }
 

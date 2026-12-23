@@ -982,6 +982,11 @@ export async function updateClub(chapterId: string, patch: ChapterPatch) {
   await store().updateChapter(chapterId, patch);
 }
 
+/** The apps members connected hear about a club's meetings as they change. Imported here because connections.ts reads this file. */
+async function tellApps(chapterId: string) {
+  (await import("./connections")).trackClubDates(chapterId);
+}
+
 export async function saveMeeting(
   chapterId: string,
   m: {
@@ -994,6 +999,7 @@ export async function saveMeeting(
   },
 ) {
   await store().upsertMeeting({ chapter_id: chapterId, ...m });
+  await tellApps(chapterId);
 }
 
 /**
@@ -1012,10 +1018,12 @@ export async function placeHistory(
   for (const m of o.move) await s.renumberMeeting(chapterId, m.from, m.from + TEMP);
   await s.insertMeetings(o.rows.map((r) => ({ chapter_id: chapterId, ...r })));
   for (const m of o.move) await s.renumberMeeting(chapterId, m.from + TEMP, m.to);
+  await tellApps(chapterId);
 }
 
 export async function removeMeeting(chapterId: string, number: number) {
   await store().deleteMeeting(chapterId, number);
+  await tellApps(chapterId);
 }
 
 /** A cancelled meeting (Jordan, 11 Dec): it comes off the calendar and the meetings after it move down a
@@ -1024,4 +1032,5 @@ export async function cancelMeetingRow(chapterId: string, number: number, later:
   const s = store();
   await s.deleteMeeting(chapterId, number);
   for (const n of [...later].sort((a, b) => a - b)) await s.renumberMeeting(chapterId, n, n - 1);
+  await tellApps(chapterId);
 }

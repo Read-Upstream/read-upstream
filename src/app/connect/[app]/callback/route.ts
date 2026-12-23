@@ -9,7 +9,7 @@ import {
   saveConnection,
   sealToken,
   siteUrl,
-  syncUpcoming,
+  syncAll,
   DEFAULT_TOPICS,
 } from "@/lib/connections";
 
@@ -76,7 +76,7 @@ export async function GET(req: Request, { params }: { params: Promise<{ app: str
     backfilled_at: existing?.backfilled_at ?? null,
   });
   await emit(me.id, "connection.test", {});
-  await syncUpcoming(me.id);
+  await syncAll(me.id);
   await deliverPending(me.id);
   return back(existing?.backfilled_at ? "connected=1" : "connected=1&ask=history");
 }
