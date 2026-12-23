@@ -275,7 +275,8 @@ export function placeDates(rows: HistoryRow[], founded: string | null, yesterday
 }
 
 /** "Jun 15, 2019", "June 2019", "2019", or "" for a meeting whose date the club never recorded. */
-export function meetingDateLabel(m: Pick<Meeting, "date" | "date_precision">, opts: { weekday?: boolean } = {}) {
+export function meetingDateLabel(m: Pick<Meeting, "date" | "date_precision" | "date_hidden">, opts: { weekday?: boolean } = {}) {
+  if (m.date_hidden) return "Members see the date";
   if (isUndated(m.date)) return "Date to be decided";
   const d = new Date(m.date + "T12:00:00Z");
   switch (m.date_precision) {
