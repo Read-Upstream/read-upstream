@@ -23,6 +23,7 @@ import {
   setWhoCanInvite,
   setInvitePrompt,
   setOpenJoin,
+  setShowsWhere,
   setBannerOn,
   setSpoilersOk,
   setNoMeetingPlanned,
@@ -41,6 +42,7 @@ import {
   CRITERIA_SUGGESTIONS,
   FREQUENCIES,
   WEEKDAYS,
+  hidesWhere,
   isKidsClub,
   parseTime,
 } from "@/lib/clubs";
@@ -1160,7 +1162,7 @@ function DetailsForm({ auth, view, setView, onDone }: { auth: Auth; view: Organi
           <p className="mt-1 text-sm text-fg-muted">
             Old links keep working: they take people to the new address.{" "}
             {(() => {
-              const suggested = clubAddress(f.name, meets.virtual ? null : f.town, meets.virtual);
+              const suggested = clubAddress(f.name, meets.virtual || hidesWhere(c) ? null : f.town, meets.virtual);
               return suggested !== f.slug ? (
                 <button type="button" className="link" onClick={() => setF((x) => ({ ...x, slug: suggested }))}>
                   Use {suggested}
@@ -1409,6 +1411,23 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
             </span>
           </span>
         </label>
+        {isKidsClub(c.audience) && (
+          <label className="flex cursor-pointer items-start gap-3">
+            <input
+              type="checkbox"
+              checked={Boolean(c.shows_where)}
+              onChange={(e) => act.run(() => setShowsWhere(auth, e.target.checked))}
+              className="check mt-1"
+            />
+            <span>
+              <span className="font-semibold">Show visitors your city and meeting months</span>
+              <span className="block text-sm text-fg-muted">
+                Off, only members see where and when you meet. On, your city and the month of each meeting show on your club
+                page and the Book Clubs page. The address, day and time are for members either way.
+              </span>
+            </span>
+          </label>
+        )}
         {view.featured && (
           <label className="flex cursor-pointer items-start gap-3">
             <input

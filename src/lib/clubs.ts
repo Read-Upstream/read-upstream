@@ -1,4 +1,5 @@
 import type { Audience, ChapterWithMeetings } from "./types";
+import { UNDATED, todayISO } from "./dates";
 import { OPEN_CLUBS } from "./site";
 
 /** Who a club is for. The order is the order shown on /start. */
@@ -205,22 +206,48 @@ export function nothingPlanned(c: { no_meeting_planned?: boolean; meetings: { da
 }
 
 export function publicClub<C extends ChapterWithMeetings>(c: C): C {
+  const hidden = hidesWhere(c);
+  const today = todayISO();
   return {
     ...c,
     place: null,
     schedule: null,
     meeting_time: null,
+    ...(hidden ? { town: null, time_zone: null } : {}),
     meetings: c.meetings.map((m) => ({
       ...m,
-      date_precision: m.date_precision === "day" ? "month" : m.date_precision,
+      ...(hidden && m.date >= today
+        ? { date: UNDATED, date_precision: "none" as const, date_hidden: true }
+        : { date_precision: m.date_precision === "day" ? ("month" as const) : m.date_precision }),
       notes: m.notes ? { ...m.notes, next_date: null } : m.notes,
     })),
   };
 }
 
+/**
+ * Kids' and family clubs start with where and when they meet hidden from visitors (Jordan, 22 Dec): no city, no pin on
+ * the map and no date for what's coming up, until the organizer switches it on in Edit club. Books already read keep
+ * their month.
+ */
+export function hidesWhere(c: { audience: Audience; shows_where?: boolean | null }) {
+  return isKidsClub(c.audience) && !c.shows_where;
+}
+
+/**
+ * A club for the pages every visitor shares. A kids' or family club comes as visitors see it, so its day and time never
+ * go out, even with the city switched on; any other club comes as it is.
+ */
+export function forEveryone<C extends ChapterWithMeetings>(c: C): C {
+  return isKidsClub(c.audience) ? publicClub(c) : c;
+}
+
+/** Stands where the city would, for visitors to a club that hides it. */
+export const MEMBERS_SEE_WHERE = "Members see where and when we meet";
+
 /** A club's public one-line description: who it's for and its town. */
-export function publicWhere(c: { virtual: boolean; town: string | null }) {
-  return c.virtual ? `Meets virtually${c.town ? `, from ${c.town}` : ""}` : c.town;
+export function publicWhere(c: { virtual: boolean; town: string | null; audience: Audience; shows_where?: boolean | null }) {
+  const town = hidesWhere(c) ? null : c.town;
+  return c.virtual ? `Meets virtually${town ? `, from ${town}` : ""}` : town;
 }
 
 /**

@@ -135,7 +135,8 @@ export async function startClub(_prev: StartState, form: FormData): Promise<Star
       format: existing ? [] : FORMAT_DEFAULTS[audience],
       founded: existing ? founded : null,
       existing,
-      baseSlug: clubAddress(clubName, town || null, virtual),
+      // A kids' or family club starts with its city hidden, so its web address leaves the city out too.
+      baseSlug: clubAddress(clubName, isKidsClub(audience) ? null : town || null, virtual),
       zip: zip || null,
       email,
       ip_hash: await ipHash(),
@@ -588,6 +589,14 @@ export async function setOpenJoin(a: Auth, on: boolean): Promise<Result> {
   const v = await organizerAccess(a.slug, a.key);
   if (!v) return NO_ACCESS;
   await updateClub(v.chapter.id, { open_join: Boolean(on) });
+  return refreshed(a);
+}
+
+/** Kids' and family clubs (Jordan, 22 Dec): whether visitors see the city and the month of each meeting. */
+export async function setShowsWhere(a: Auth, on: boolean): Promise<Result> {
+  const v = await organizerAccess(a.slug, a.key);
+  if (!v) return NO_ACCESS;
+  await updateClub(v.chapter.id, { shows_where: Boolean(on) });
   return refreshed(a);
 }
 
