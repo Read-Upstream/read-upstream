@@ -2,6 +2,7 @@
 
 Newest first. One line per change that visitors can see, plus setup milestones.
 
+- 2026-12-22: The open API and the "Download our record" file now show visitors only the month of each meeting, like the club pages (Jordan, 10 Dec). The API's public club data also leaves out the schedule and start time. Members still get exact dates in the download, and in apps they connect.
 - 2026-12-14: Spin the wheel, a new way for a club to pick its next book (David Evans's family book club, running since 2000). Members at the meeting who haven't picked yet this time around go on the wheel; an organizer spins it on the book pick page, and whoever it lands on chooses the next book, set straight away. Once every member has had a turn, everyone goes back on. Clubs can also say on their club page that people should come even if they didn't finish the book, and that spoilers are allowed (Edit club). Migration 0051.
 - 2026-12-12: My Account loads faster. My Book Clubs, Events, My Reviews and Organizer load every club you're in together (three database rounds however many clubs) instead of a string of queries per club, and Settings no longer waits on a connected app's sync before showing (it runs after the page is sent).
 - 2026-12-12: Books lists its books by genre: a shelf of the six most-listed books in each of the 12 genres, each with a See all that turns that genre's filter on. The "With a club guide" and "On the most lists" sections and the Club guide filter are gone, since every book now has a club guide.
