@@ -291,17 +291,18 @@ export async function grantsOf(personId: string): Promise<(Grant & { app: ApiApp
   return out;
 }
 
+/** Ends the link. What was sent goes too, so an app they connect again starts from what they have coming up now. */
 export async function revokeGrants(personId: string, appId: string) {
   const now = new Date().toISOString();
   const db = serviceClient();
   if (db) {
     must(await db.from("api_grants").update({ revoked_at: now }).eq("person_id", personId).eq("app_id", appId).is("revoked_at", null));
-    must(await db.from("connection_events").delete().eq("person_id", personId).eq("app", `api:${appId}`).eq("status", "pending"));
+    must(await db.from("connection_events").delete().eq("person_id", personId).eq("app", `api:${appId}`));
     return;
   }
   await mutate((l) => {
     for (const g of l.api_grants ?? []) if (g.person_id === personId && g.app_id === appId && !g.revoked_at) g.revoked_at = now;
-    l.connection_events = (l.connection_events ?? []).filter((e) => !(e.person_id === personId && e.app === `api:${appId}` && e.status === "pending"));
+    l.connection_events = (l.connection_events ?? []).filter((e) => !(e.person_id === personId && e.app === `api:${appId}`));
   });
 }
 

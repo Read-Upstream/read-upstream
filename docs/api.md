@@ -84,13 +84,70 @@ token=rut_...
 
 | Scope | Lets your app |
 |---|---|
-| `reading:read` (default) | Read the member's clubs, meetings, RSVPs, attendance and finished books, and receive those webhooks |
+| `reading:read` (default) | Read the member's clubs, meetings, RSVPs, attendance and finished books, hear about their read-a-thons and dates, and receive those webhooks |
 | `reviews:read` | Also read their star ratings, and receive reviews and discussion questions in webhooks |
 | `reading:write` | RSVP and mark books finished (with a rating and a review) for them |
 
 Your app always sees the member's id and display name. It never sees their
 email, their password, other members' names or reviews, organizer links or
 street addresses.
+
+## Start a club or a read-a-thon from your app
+
+Send a parent to Read Upstream with details filled in, and get them back when
+it's made. They don't need to have connected your app first, and nothing is
+made until they press the button on Read Upstream.
+
+```
+https://readupstream.org/start
+  ?audience=family&town=Provo, Utah&name=The Hobbit Crew&book=The Hobbit&author=J.R.R. Tolkien
+  &client_id=ruc_...
+  &redirect_uri=https://yourapp.example/back
+  &state=<random>
+```
+
+| `GET /start` | Fills in |
+|---|---|
+| `audience` | Who it's for: `adults`, `parents`, `dads`, `moms`, `kids` or `family` |
+| `name` | The club's name. Left out, Read Upstream suggests one |
+| `town`, `zip` | City and state; US zip code |
+| `virtual=1` | Meets by video call |
+| `ages` | The kids' ages, for a kids' or family club, such as `Ages 8 to 12` |
+| `book`, `author` | The first book. The parent confirms it during setup |
+| `existing=1` | A club that already meets |
+
+| `GET /read-a-thons/invite` | Fills in |
+|---|---|
+| `book` | A book's `id` from `GET /marathons` |
+
+Everything is optional, and the parent can change all of it. Unknown values are
+ignored.
+
+**Getting them back.** Add all of these to either link:
+
+- `client_id`: your app's.
+- `redirect_uri`: exactly one of the redirect URIs you registered. With any other
+  address the page still works, but says it can't send them back and shows no
+  link to it.
+- `state` (optional, up to 500 characters): returned unchanged. Check it.
+
+Once the club or read-a-thon exists, the parent sees **Go back to <your app>**
+and returns when they're ready:
+
+```
+https://yourapp.example/back?result=created&club=<club id>&state=...
+https://yourapp.example/back?result=created&read_a_thon=<read-a-thon id>&state=...
+https://yourapp.example/back?result=cancelled&state=...
+```
+
+`club` and `read_a_thon` are there only if the member has connected your app with
+`reading:read`, because a read-a-thon's id opens its invite, which can be
+private. They match `club.id` and `marathon.id` in webhooks. A parent can also
+close the tab, so don't count on the return: the webhooks (`club.joined`,
+`marathon.scheduled`) are the record.
+
+To try it, `node scripts/mock-registered-app.mjs` runs a small app that does all
+of this against a local copy of the site.
 
 ## Public endpoints
 
@@ -164,8 +221,8 @@ X-ReadUpstream-Signature: sha256=<hex HMAC-SHA256 of "<timestamp>.<raw body>" ke
 There's no Bearer header on webhooks; check the signature and reject
 timestamps more than 5 minutes old. Event types: `club.joined`, `club.left`,
 `meeting.scheduled`, `meeting.cancelled`, `rsvp.set`, `meeting.attended`,
-`book.finished`, `meeting.hosted`, `question.added`, `marathon.joined`,
-`connection.test` (sent right after a member approves). Shapes are in
+`book.finished`, `meeting.hosted`, `question.added`, `marathon.joined`, `marathon.scheduled`,
+`marathon.cancelled`, `connection.test` (sent right after a member approves). Shapes are in
 [connected-apps.md](connected-apps.md).
 
 Answer `2xx` quickly. Each member's events come one at a time, oldest first.

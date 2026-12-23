@@ -21,13 +21,30 @@ const MEETS = [
 /** Who is starting the club: the signed-in account, or null (the form asks for name, email and password). */
 export type Starter = { name: string; email: string } | null;
 
-export function StartForm({ initialKind = "new", me }: { initialKind?: "new" | "existing"; me: Starter }) {
+/** Details filled in by the link that opened the form (docs/api.md). */
+export type Prefill = { name: string; audience: Audience | null; ages: string; town: string; zip: string; virtual: boolean };
+
+export function StartForm({
+  initialKind = "new",
+  me,
+  fill,
+  carry,
+  here,
+}: {
+  initialKind?: "new" | "existing";
+  me: Starter;
+  fill: Prefill;
+  /** Query to take along to the club's setup: its first book, and the way back to an app. */
+  carry: string;
+  /** This page's own address, to come back to after signing in. */
+  here: string;
+}) {
   // A plain submit handler (not a form action) so a validation error never clears what was typed.
   const [state, setState] = useState<StartState>({ status: "idle", message: "" });
   const [pending, startTransition] = useTransition();
-  const [audience, setAudience] = useState<Audience | null>(null);
-  const [town, setTown] = useState("");
-  const [online, setOnline] = useState(false);
+  const [audience, setAudience] = useState<Audience | null>(fill.audience);
+  const [town, setTown] = useState(fill.town);
+  const [online, setOnline] = useState(fill.virtual);
   const [kind, setKind] = useState<"new" | "existing">(initialKind);
   const existing = kind === "existing";
   const router = useRouter();
@@ -40,13 +57,15 @@ export function StartForm({ initialKind = "new", me }: { initialKind?: "new" | "
       const r = await startClub(state, data);
       setState(r);
       if (r.status === "ok") {
-        router.push(`/c/${r.slug}/organize?setup=1`);
+        router.push(`/c/${r.slug}/organize?setup=1${carry ? `&${carry}` : ""}`);
         router.refresh();
       }
     });
   }
 
   const kids = audience ? isKidsClub(audience) : false;
+  const givenName = fill.name.length < 3 ? "" : fill.name;
+  const newName = givenName || (audience ? suggestName(audience, town, online) : "");
   const err = state.status === "error" ? state : null;
 
   return (
@@ -68,6 +87,7 @@ export function StartForm({ initialKind = "new", me }: { initialKind?: "new" | "
               <input
                 id="name"
                 name="name"
+                defaultValue={fill.name}
                 placeholder="e.g. Tuesday Night Book Club"
                 maxLength={80}
                 className="field"
@@ -82,6 +102,8 @@ export function StartForm({ initialKind = "new", me }: { initialKind?: "new" | "
           </div>
         </fieldset>
       )}
+
+      {!existing && fill.name && <input type="hidden" name="name" value={fill.name} />}
 
       <AudiencePicker value={audience} onChange={setAudience} error={err?.field === "audience" ? err.message : undefined} />
 
@@ -104,7 +126,7 @@ export function StartForm({ initialKind = "new", me }: { initialKind?: "new" | "
           {err?.field === "parent" && <p role="alert" className="font-semibold">{err.message}</p>}
           <div>
             <label htmlFor="ages" className="label">Kids&rsquo; ages (optional)</label>
-            <input id="ages" name="ages" placeholder="e.g. Ages 8 to 12" maxLength={40} className="field sm:max-w-xs" />
+            <input id="ages" name="ages" defaultValue={fill.ages} placeholder="e.g. Ages 8 to 12" maxLength={40} className="field sm:max-w-xs" />
           </div>
         </div>
       )}
@@ -131,7 +153,7 @@ export function StartForm({ initialKind = "new", me }: { initialKind?: "new" | "
           </div>
           <div>
             <label htmlFor="zip" className="label">Zip code <span className="font-normal text-fg-muted">(optional)</span></label>
-            <input id="zip" name="zip" inputMode="numeric" autoComplete="postal-code" maxLength={5} className="field" />
+            <input id="zip" name="zip" defaultValue={fill.zip} inputMode="numeric" autoComplete="postal-code" maxLength={5} className="field" />
             {err?.field === "zip" && <p role="alert" className="mt-1 font-semibold">{err.message}</p>}
           </div>
         </div>
@@ -142,7 +164,7 @@ export function StartForm({ initialKind = "new", me }: { initialKind?: "new" | "
         </p>
       </fieldset>
 
-      <YourAccount me={me} kind={kind} err={err} />
+      <YourAccount me={me} here={here} err={err} />
 
       <div aria-hidden="true" className="absolute -left-[9999px]">
         <label htmlFor="website">Leave this empty</label>
@@ -157,7 +179,7 @@ export function StartForm({ initialKind = "new", me }: { initialKind?: "new" | "
         </button>
         {!existing && audience && (online || town.trim().length > 1) && (
           <p className="text-fg-muted">
-            We&rsquo;ll call it <span className="serif text-subheading text-fg">{suggestName(audience, town, online)}</span>. You can
+            We&rsquo;ll call it <span className="serif text-subheading text-fg">{newName}</span>. You can
             rename it next.
           </p>
         )}
@@ -172,8 +194,7 @@ export function StartForm({ initialKind = "new", me }: { initialKind?: "new" | "
  * The organizer's account. The club is tied to it, so they get back to their club tools by signing in anywhere, with
  * no private link to keep (Jordan, 12 Dec).
  */
-function YourAccount({ me, kind, err }: { me: Starter; kind: "new" | "existing"; err: { field?: string; message: string } | null }) {
-  const back = kind === "existing" ? "/start?existing=1" : "/start";
+function YourAccount({ me, here, err }: { me: Starter; here: string; err: { field?: string; message: string } | null }) {
   const e = (f: string) => (err?.field === f ? <p role="alert" className="mt-1 font-semibold">{err.message}</p> : null);
   if (me)
     return (
@@ -191,7 +212,7 @@ function YourAccount({ me, kind, err }: { me: Starter; kind: "new" | "existing";
       <p className="text-fg-muted">
         Your club goes on this account. Sign in on any phone or computer to run it; forgot your password? We&rsquo;ll email you
         a link. Already have an account?{" "}
-        <Link href={`/signin?next=${encodeURIComponent(back)}`} className="link">Sign in first</Link>.
+        <Link href={`/signin?next=${encodeURIComponent(here)}`} className="link">Sign in first</Link>.
       </p>
       <div className="grid gap-4 sm:grid-cols-2">
         <div>

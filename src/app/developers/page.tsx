@@ -106,10 +106,23 @@ export default function Developers() {
       </section>
 
       <section className="mt-10">
+        <h2 className="text-heading">Start a club or a read-a-thon from your app</h2>
+        <p className="mt-2">
+          Link to <code className="text-sm">/start</code> or <code className="text-sm">/read-a-thons/invite</code> with details filled
+          in. Add your client ID and a redirect URI you registered, and the parent gets a button back to your app once it&rsquo;s made.
+        </p>
+        <pre className="card mt-3 overflow-x-auto p-4 text-sm">{`${SITE.url}/start?audience=family&town=Provo, Utah&book=The Hobbit
+  &client_id=ruc_…&redirect_uri=https://yourapp.example/back&state=…`}</pre>
+        <p className="mt-3">
+          <a href={`${DOCS}#start-a-club-or-a-read-a-thon-from-your-app`} className="link">Every detail you can fill in</a>
+        </p>
+      </section>
+
+      <section className="mt-10">
         <h2 className="text-heading">Webhooks</h2>
         <p className="mt-2">
           Add a webhook URL and we&rsquo;ll POST each member&rsquo;s activity as it happens: clubs joined, upcoming meetings,
-          RSVPs, attendance, books finished, hosting and read-aloud marathons. Each is signed with your secret
+          RSVPs, attendance, books finished, hosting, and read-a-thons with every date change. Each is signed with your secret
           (HMAC-SHA256), comes one at a time per member, and is retried if your server is down.
         </p>
       </section>
