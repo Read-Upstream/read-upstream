@@ -2,6 +2,7 @@
 
 Newest first. One line per change that visitors can see, plus setup milestones.
 
+- 2026-12-28: A meeting link shared by a member now shows the day and time in its preview, in the title and on the picture (Jordan, 28 Dec). The meeting page has a Share meeting button, and the address in a member's browser is the same link. The plain meeting address still previews with only the month, and kids' and family clubs are unchanged.
 - 2026-12-23: Kids' and family clubs start with where and when they meet hidden (Jordan, 22 Dec). Visitors see no city, no pin on the map and no date for coming meetings on the club page, invite page, Book Clubs, homepage, book pages, link previews or the open API; members see everything as before. An organizer can show the city and months with a switch in Edit club. New kids' and family clubs get a web address without the city.
 - 2026-12-22: Read-a-thon invites show how many kids are coming, not their first names, and the RSVP form asks only for the number. Names families already gave no longer show on any invite or on the organizer's page; they are still stored until Jordan decides whether to delete them. Connected apps get the count too, never names.
 - 2026-12-22: The open API and the "Download our record" file now show visitors only the month of each meeting, like the club pages (Jordan, 10 Dec). The API's public club data also leaves out the schedule and start time. Members still get exact dates in the download, and in apps they connect.
