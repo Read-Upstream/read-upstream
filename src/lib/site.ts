@@ -16,8 +16,8 @@ export const SITE = {
     {
       name: "Kapow",
       role: "Founding supporter",
-      url: "https://kapow.family",
-      host: "kapow.family",
+      url: "https://kapowfamily.com",
+      host: "kapowfamily.com",
       blurb: "A family app where crews beat their villains and build their powers.",
     },
   ],
@@ -43,7 +43,7 @@ export const INTEGRATED_APPS = [
   {
     id: "kapow",
     name: "Kapow",
-    url: "https://kapow.family",
+    url: "https://kapowfamily.com",
     blurb: "A family app where crews beat their villains and build their powers.",
     sees: "your clubs, the books you finish, and the meetings you go to or host",
     /** Why connect, in plain words. Shown as fish bullets on My Events. */
