@@ -26,6 +26,7 @@ export function QuoteCarousel({ cover, slides, label }: { cover: ReactNode; slid
             <figure
               key={n}
               aria-hidden={n !== i}
+              inert={n !== i}
               className={`col-start-1 row-start-1 transition-opacity duration-500 ${n === i ? "opacity-100" : "pointer-events-none opacity-0"}`}
             >
               <blockquote className="serif text-subheading leading-snug sm:text-heading">{s.quote}</blockquote>
