@@ -20,7 +20,7 @@ const PUBLIC = [
   ["GET /books?q=&list=", "Search the book catalog"],
   ["GET /books/{slug}", "One book"],
   ["GET /lists", "The book lists, with credits"],
-  ["GET /marathons", "Read-aloud marathon books"],
+  ["GET /marathons", "Read-a-thon books"],
 ];
 const MEMBER = [
   ["GET /me", "Who approved you, and your scopes"],
@@ -75,7 +75,7 @@ export default function Developers() {
         <h2 className="text-heading">A member&rsquo;s reading, with their permission</h2>
         <p className="mt-2">
           Members approve your app on Read Upstream (OAuth 2.0 with PKCE). They see exactly what you asked for, and can disconnect
-          any time from My clubs. You never see their email or anyone else&rsquo;s data. Up to {LIMIT_TOKEN} requests a minute per
+          any time from My Account › Settings. You never see their email or anyone else&rsquo;s data. Up to {LIMIT_TOKEN} requests a minute per
           member.
         </p>
         <ol className="mt-4 list-decimal space-y-2 pl-5">
@@ -109,7 +109,7 @@ export default function Developers() {
         <h2 className="text-heading">Webhooks</h2>
         <p className="mt-2">
           Add a webhook URL and we&rsquo;ll POST each member&rsquo;s activity as it happens: clubs joined, upcoming meetings,
-          RSVPs, attendance, books finished, hosting and read-aloud marathons. Each is signed with your secret
+          RSVPs, attendance, books finished, hosting and read-a-thons. Each is signed with your secret
           (HMAC-SHA256), comes one at a time per member, and is retried if your server is down.
         </p>
       </section>
