@@ -251,7 +251,7 @@ export function FilterBar({ picked, counts, toggles, pick, clearFilter, filterin
           title={t.title}
         >
           {t.label}
-          <span className="text-xs font-normal opacity-75">{t.count.toLocaleString()}</span>
+          <span className={`text-xs font-normal ${t.on ? "text-page" : "text-fg-muted"}`}>{t.count.toLocaleString()}</span>
         </button>
       ))}
       {filtering && (
