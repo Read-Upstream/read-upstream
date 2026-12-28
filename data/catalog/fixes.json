@@ -33,5 +33,11 @@
   "Gargantua and Pantagruel": {"_why": "The sheet had no year. Rabelais published the first book, Pantagruel, in 1532.", "y": 1532},
   "Ficciones": {"_why": "The sheet had no year. Borges' Ficciones was first published in 1944.", "y": 1944},
   "Geographia": {"_why": "The sheet had no year. Ptolemy wrote his Geography around AD 150.", "y": 150},
-  "Independent People": {"_why": "The sheet had no year. Laxness published the first volume in 1934.", "y": 1934}
+  "Independent People": {"_why": "The sheet had no year. Laxness published the first volume in 1934.", "y": 1934},
+  "Life at the Bottom: The Worldview That Makes the Underclass": {"_why": "The sheet misspelled the author. Theodore Dalrymple's book came out in 2001.", "a": "Theodore Dalrymple"},
+  "Our Culture: What’s Left of It": {"_why": "The sheet misspelled the author. Theodore Dalrymple's book came out in 2005.", "a": "Theodore Dalrymple"},
+  "Notes from Underground": {"_why": "The sheet misspelled the author. Fyodor Dostoevsky's novella came out in 1864.", "a": "Fyodor Dostoevsky"},
+  "The Devils": {"_why": "The sheet misspelled the author. Fyodor Dostoevsky's novel came out in 1872.", "a": "Fyodor Dostoevsky"},
+  "All Thirteen": {"_why": "The sheet misspelled the author. Christina Soontornvat's book came out in 2020.", "a": "Christina Soontornvat"},
+  "Steppenwolf": {"_why": "The sheet misspelled the author. Hermann Hesse's novel came out in 1927.", "a": "Hermann Hesse"}
 }
