@@ -3,7 +3,7 @@
  * typed it, or the first name and last initial. Visitors never see a club's member list, only how many there are.
  */
 
-/** "JC" for Jordan Clive; one letter for a one-word name. */
+/** "JC" for Jordan Clive; two letters for a one-word name. */
 export function initials(name: string) {
   const parts = name.trim().split(/\s+/).filter(Boolean);
   if (!parts.length) return "?";
