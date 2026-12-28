@@ -17,7 +17,7 @@ Rules every Claude agent follows when working on this repo. Adapted from the Fir
 
 ## What needs Jordan's ruling first
 - New visible design he hasn't already described or approved (the brand is set: see the brand board).
-- Anything published about a real person or chapter beyond what's ruled (for example, Bentonville data stays unpublished until Micah Roberts approves).
+- Anything published about a real person or chapter beyond what's ruled.
 - Anything sent in his name, any money, any new account.
 
 ## Content rules
