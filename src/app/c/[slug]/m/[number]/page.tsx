@@ -19,6 +19,12 @@ import { bookPageForTitle } from "@/lib/club-books";
 import { RecordClient } from "./RecordClient";
 import { MeetingClient } from "./MeetingClient";
 import { OpenRsvp } from "./OpenRsvp";
+import { ShareableAddress } from "./ShareableAddress";
+import { CopyShare } from "@/components/CopyShare";
+import { shareMeta } from "@/lib/share";
+import { OG_SIZE } from "@/lib/og";
+import { SITE } from "@/lib/site";
+import { meetingImageUrl, meetingKeyMatches, meetingWhenText, memberMeetingPath } from "@/lib/meeting-share";
 
 import booksData from "@/data/books.json";
 import { PageTitle } from "@/components/PageTitle";
@@ -30,11 +36,29 @@ const TITLES = Array.from(new Set((booksData.books as { t: string }[]).map((b) =
 
 export const dynamic = "force-dynamic";
 
-export async function generateMetadata({ params }: PageProps<"/c/[slug]/m/[number]">): Promise<Metadata> {
-  const { slug, number } = await params;
-  const c = await chapterForPage(slug).catch(() => null);
+/**
+ * A link a member shared (src/lib/meeting-share.ts) previews with the day and time, first in the title because iMessage
+ * shows only the title and the picture. Members get the same on the plain address, since a phone's own Share sends the
+ * canonical address. Anyone else on the plain address gets the club's picture and no date.
+ */
+export async function generateMetadata({ params, searchParams }: PageProps<"/c/[slug]/m/[number]">): Promise<Metadata> {
+  const [{ slug, number }, { s }] = await Promise.all([params, searchParams]);
+  const [c, me] = await Promise.all([chapterForPage(slug).catch(() => null), currentPerson().catch(() => null)]);
   const m = c?.meetings.find((x) => x.number === Number(number));
-  return c && m ? { title: `${m.book_title ?? `No. ${m.number}`} · ${c.name}`, robots: { index: false } } : {};
+  if (!c || !m) return {};
+  const title = `${m.book_title ?? `No. ${m.number}`} · ${c.name}`;
+  const path = memberMeetingPath(c, m);
+  const shared = path && (meetingKeyMatches(c, m, s) || (me && (await roleIn(c.id, me.id).catch(() => null))));
+  if (!shared) return { title, robots: { index: false } };
+  const when = meetingWhenText(c, m, (await detailsFor([m.id]))[m.id].start_time);
+  const meta = shareMeta({
+    path,
+    title: when ? `${when} · ${title}` : title,
+    preview: [when, c.name].filter(Boolean).join(" · "),
+    image: { url: meetingImageUrl(c, m, when), ...OG_SIZE, alt: [c.name, when, m.book_title].filter(Boolean).join(", ") },
+    robots: { index: false },
+  });
+  return { ...meta, title };
 }
 
 export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[number]">) {
@@ -116,12 +140,15 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
   const address = member && !c.virtual ? member.ownAddress || member.clubAddress : "";
   // Virtual clubs: the call link is for members only.
   const video = c.virtual && member ? details.video_url ?? (member.videoUrl || null) : null;
+  // What a member shares: its preview shows the day and time. None for kids' and family clubs.
+  const sharePath = role ? memberMeetingPath(club, found) : null;
   const index = c.meetings.findIndex((x) => x.id === m.id);
   const prev = c.meetings[index - 1];
   const next = c.meetings[index + 1];
 
   return (
     <div className="page py-10">
+      {sharePath && <ShareableAddress path={sharePath} />}
       {/* When it is sits under the title, not in an eyebrow above it (Jordan, 11 Dec). */}
       <PageTitle
         crumbs={[clubRoot(Boolean(role), c.slug), { label: c.name, href: `/c/${c.slug}` }, meetingCrumb(c.slug, m, false)]}
@@ -173,10 +200,15 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
           {role && !past && !isUndated(m.date) && (
             <CalendarButtons slug={c.slug} number={m.number} signedIn={Boolean(me)} dated={m.date_precision === "day"} className="mt-4" />
           )}
-          {!past && member?.canRun && !m.imported && (
-            <Link href={`/c/${c.slug}/email`} className="btn-secondary ml-2 mt-4">
-              Email the club
-            </Link>
+          {!past && (sharePath || (member?.canRun && !m.imported)) && (
+            <div className="mt-4 flex flex-wrap gap-2">
+              {sharePath && <CopyShare url={`${SITE.url}${sharePath}`} shareLabel="Share meeting" copyLabel="Copy meeting link" secondary />}
+              {member?.canRun && !m.imported && (
+                <Link href={`/c/${c.slug}/email`} className="btn-secondary">
+                  Email the club
+                </Link>
+              )}
+            </div>
           )}
       </PageTitle>
 
