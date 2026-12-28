@@ -1,0 +1,23 @@
+name: Fix a book's details
+description: A wrong author, title, year, cover or link on a book page.
+title: "Book: "
+labels: [book data]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: The book's page
+      placeholder: https://readupstream.org/books/...
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: What's wrong, and what should it say?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where can we check it?
+      description: A link to the publisher, a library or the prize's own site.

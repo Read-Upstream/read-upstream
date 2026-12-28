@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security problem
+    url: https://github.com/Read-Upstream/read-upstream/blob/main/SECURITY.md
+    about: Please report it privately. This page says how.
+  - name: How to contribute
+    url: https://github.com/Read-Upstream/read-upstream/blob/main/CONTRIBUTING.md
+    about: Setup, checks and where to start.

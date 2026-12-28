@@ -1,3 +1,5 @@
+import { HAS_FAMILY_APPS } from "@/lib/family-apps";
+
 /** The header's sections and their sub-menu tabs, shared by the header, SubNav and the phone menu (MobileMenu). */
 
 /** `also`: other pages under this tab, so it stays lit on them (Book Clubs on every /c/ club page). */
@@ -11,6 +13,7 @@ export const UPSTREAM_TABS: SubTab[] = [
   { href: "/", label: "Home" },
   { href: "/clubs", label: "Book Clubs", also: ["/c"] },
   { href: "/bring", label: "Bring Your Book Club" },
+  ...(HAS_FAMILY_APPS ? [{ href: "/family", label: "Raise a Reading Family" }] : []),
 ];
 
 export const BOOKS_TABS: SubTab[] = [

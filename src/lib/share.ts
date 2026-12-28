@@ -13,6 +13,7 @@ export function shareMeta({
   title,
   description,
   preview,
+  image,
   ...rest
 }: {
   path: string;
@@ -24,6 +25,8 @@ export function shareMeta({
    * WhatsApp, Slack and Gmail show this above the link: keep it to one short line, never a page's own paragraph.
    */
   preview?: string;
+  /** The picture, for a page whose segment has no `opengraph-image.tsx` that fits. */
+  image?: { url: string; width: number; height: number; alt: string };
 } & Omit<Metadata, "title" | "description" | "openGraph" | "twitter" | "alternates">): Metadata {
   const card = preview ?? description;
   return {
@@ -38,7 +41,13 @@ export function shareMeta({
       url: path,
       ...(title ? { title } : {}),
       ...(card ? { description: card } : {}),
+      ...(image ? { images: [image] } : {}),
     },
-    twitter: { card: "summary_large_image", ...(title ? { title } : {}), ...(card ? { description: card } : {}) },
+    twitter: {
+      card: "summary_large_image",
+      ...(title ? { title } : {}),
+      ...(card ? { description: card } : {}),
+      ...(image ? { images: [image] } : {}),
+    },
   };
 }

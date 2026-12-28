@@ -11,8 +11,9 @@ import { SITE } from "@/lib/site";
  * mark), 1200 × 630, the size every one of those apps crops well. Each page's `opengraph-image.tsx` passes
  * its own words and, where it has one, a book cover.
  *
- * Privacy: these pictures are public, like the page's title. They never carry a meeting's address, venue,
- * day or time; a club shows at most its city and the month of its next meeting (as on its public page).
+ * Privacy: these pictures are public, like the page's title. They never carry a meeting's address or venue. A club
+ * shows at most its city and the month of its next meeting (as on its public page); the day and time appear only on
+ * the picture for a meeting link a member shared (src/lib/meeting-share.ts).
  */
 export const OG_SIZE = { width: 1200, height: 630 };
 export const OG_TYPE = "image/png";
@@ -102,6 +103,8 @@ export type OgCard = {
   title: string;
   /** A line under the title: the author, the city, what the page is for. */
   subtitle?: string | null;
+  /** When it is, large enough to read in a chat's small preview. Only for a link a member shared. */
+  when?: string | null;
   /** One more quiet line (e.g. "On 7 of 30 best-book lists"). */
   detail?: string | null;
   /** Covers (data URLs from coverData), shown on the right: one large, or a fanned stack of up to three. */
@@ -169,8 +172,11 @@ export async function ogImage(card: OgCard) {
             {card.subtitle ? (
               <div style={{ display: "flex", marginTop: 24, fontSize: 32, lineHeight: 1.3, opacity: 0.88 }}>{clip(card.subtitle, wide ? 110 : 70)}</div>
             ) : null}
+            {card.when ? (
+              <div style={{ display: "flex", marginTop: 28, fontSize: wide ? 48 : 44, fontWeight: 600, lineHeight: 1.2 }}>{card.when}</div>
+            ) : null}
             {card.detail ? (
-              <div style={{ display: "flex", marginTop: 14, fontSize: 26, lineHeight: 1.3, color: BRAND.stream }}>{clip(card.detail, wide ? 90 : 56)}</div>
+              <div style={{ display: "flex", marginTop: 14, fontSize: 26, lineHeight: 1.3, color: BRAND.stream }}>{clip(card.detail, wide ? 90 : card.when ? 40 : 56)}</div>
             ) : null}
           </div>
           <div style={{ display: "flex", alignItems: "center" }}>
