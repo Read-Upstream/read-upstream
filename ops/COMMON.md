@@ -13,6 +13,7 @@ Rules every Claude agent follows when working on this repo. Adapted from the Fir
 3. A reviewer pass that did not write the change reads the diff, fixes small issues on the branch, and lands it with `ops/land.sh <pr>`: main is merged into the branch, the `checks` CI must pass, then it squash-merges.
 4. Vercel deploys main to readupstream.org on every merge, and every PR gets a preview link.
 5. Add a line to `ops/LOG.md` for anything that changes what visitors see.
+6. A pull request from outside the project gets a full read before its checks run or it lands, with extra care for `supabase/migrations/`, `.github/`, `package.json` and `scripts/migrate.mjs`, which can touch the live site or its keys. Welcome the person, answer within a few days, and follow `CONTRIBUTING.md`.
 
 ## What needs Jordan's ruling first
 - New visible design he hasn't already described or approved (the brand is set: see the brand board).

@@ -1,0 +1,17 @@
+name: Suggest an idea
+description: Something that would help a book club or a read-a-thon.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Please leave out names, emails, addresses and private links.
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do, and what gets in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?

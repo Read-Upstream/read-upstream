@@ -9,6 +9,8 @@ on:
   schedule:
     - cron: "*/30 * * * *"
   workflow_dispatch:
+permissions:
+  contents: read
 jobs:
   budget:
     runs-on: ubuntu-latest
