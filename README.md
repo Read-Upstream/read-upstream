@@ -8,33 +8,36 @@ Live at [readupstream.org](https://readupstream.org).
 
 ## What it does
 
-- **Book lists you can toggle.** Sixteen well-known best-book lists plus the foundation's own list. Turn lists on and off; books rank by how many of your selected lists include them.
-- **Club pages.** Each club belongs to its organizer. It names itself for its own community and shows where and when it meets, its book criteria, its format, the next book, and everything it has read.
-- **Meeting records.** At the end of a meeting, everyone opens the same link on their phone. Each phone rates the book anonymously (finished or not, 1 to 5 whole stars). Together, the group adds the questions the book raised, who should read it, books mentioned, and the next book and date. The average rating only shows once at least three people have finished. Nothing is ever tied to a name.
-- **Interest sign-up.** People with no club nearby leave a zip code and email. Sign-ups are pooled by area so people can be introduced once there are enough.
+- **Book lists you can toggle.** Well-known best-book lists plus the foundation's own list. Turn lists on and off; books rank by how many of your selected lists include them.
+- **Club pages.** Each club belongs to its organizer. It names itself for its own community and shows its book criteria, its format, the next book, and everything it has read. Visitors see only the club's city and the month of each meeting.
+- **Meetings.** Members RSVP, propose and pick books, and add questions. Afterwards they rate the book and fill in the record together: the questions it raised, who should read it, and what's next. The average rating shows once at least three people have finished.
+- **Read-a-thons.** Plan a day of reading aloud, with a schedule, an invitation and a headcount.
+- **Open data.** A free [public API](docs/api.md) for books, lists and clubs.
 
 ## Start a book club
 
 All it takes is a place, a regular time, a few people, and a first book. Visit [readupstream.org/start](https://readupstream.org/start). Clubs for kids are welcome, always with a parent running the club. The club is yours: you decide how it runs, and Read Upstream gives you the tools.
 
+## Contribute
+
+Help is welcome, with or without code. [CONTRIBUTING.md](CONTRIBUTING.md) covers setup and how changes get in, and the [good first issues](https://github.com/Read-Upstream/read-upstream/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) are a place to start. Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md). Report security problems privately, as [SECURITY.md](SECURITY.md) explains.
+
 ## Run it locally
 
-You need Node.js 20 or later.
+You need Node.js 22.18 or later. No accounts or keys.
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-Open http://localhost:3000. With no Supabase keys set, the app stores data in `.data/local-db.json`, seeded with the Provo club. The local record code for Provo is `dev-provo-key`, so the record form is at
-http://localhost:3000/c/provo-dads/m/2/record?k=dev-provo-key.
+Open http://localhost:3000. With no Supabase keys set, the app saves data in `.data/local-db.json`, seeded with a sample club. [CONTRIBUTING.md](CONTRIBUTING.md#set-up) shows how to sign in and run that club locally.
 
 ## Production setup
 
 - **Hosting:** Vercel, building from this repository.
-- **Database:** Supabase. Run the files in `supabase/migrations/` in order in the Supabase SQL editor (or with the Supabase CLI). Connect Supabase to the Vercel project through Vercel's Supabase integration, which sets `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY`.
-- **Security model:** the service role key is used only on the server. Row Level Security is on for every table. The public key can read clubs (the `chapters` table, without their record codes), meetings, meeting notes and per-meeting results; it can never read individual ratings or interest sign-ups. All writes go through server actions that check the club's record code.
-- **Record codes:** each club has a `record_key`, created at random by the database. Read or change it in the Supabase table editor (`chapters.record_key`). Share it with the club's hosts; the record link is `/c/<club>/m/<meeting number>/record?k=<code>`.
+- **Database:** Supabase, connected to the Vercel project through Vercel's Supabase integration, which sets the keys. New files in `supabase/migrations/` run in order during each production build.
+- **Security model:** the service role key is used only on the server. Row Level Security is on for every table. The public key can read only basic club details; it can never read members, anyone's individual rating, where a club meets or interest sign-ups. All writes go through the server, which checks who is signed in and what they may do.
 - **Interest pooled by area:** `select * from interest_by_area;` in the SQL editor.
 
 ## Book list data
