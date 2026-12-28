@@ -44,6 +44,7 @@ import { BOOK, SOURCES, LEAD_QUOTE, STATS, BOOK_QUOTE, COGNITION_QUOTE, type Sou
 import { QuoteCarousel } from "@/components/QuoteCarousel";
 import { UpstreamNav } from "@/components/SubNav";
 import { StepCards, StepNumber } from "@/components/Steps";
+import { HAS_FAMILY_APPS } from "@/lib/family-apps";
 import { SITE } from "@/lib/site";
 import booksData from "@/data/books.json";
 
@@ -374,8 +375,10 @@ export default async function Home() {
             <Link href="/start" className="btn-primary">Start a book club</Link>
             <Link href="/bring" className="btn-secondary">Bring your existing club</Link>
             <Link href="/read-a-thons" className="btn-secondary">Plan a read-a-thon</Link>
+            {HAS_FAMILY_APPS && <Link href="/family" className="btn-secondary">Raise a reading family</Link>}
           </div>
-          <p className="mt-3 text-fg-muted">No cost. Completely free.</p>
+          {/* A family app may charge, so the line names what's free once one is listed. */}
+          <p className="mt-3 text-fg-muted">{HAS_FAMILY_APPS ? "Read Upstream is completely free." : "No cost. Completely free."}</p>
         </div>
       </section>
 
