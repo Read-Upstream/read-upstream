@@ -387,7 +387,7 @@ function ReviewCard({ slug, number, myId, myName, clubName, reviews, shareLinks 
         </div>
       ) : (
         <>
-          <p className="mt-1 text-sm text-fg-muted">Your stars and review show on Read Upstream with your first name; you can change who sees them after you save. The club&rsquo;s average shows once three people have finished.</p>
+          <p className="mt-1 text-sm text-fg-muted">Your rating and review show on Read Upstream with your first name; you can change who sees them after you save. The club&rsquo;s average shows once three people have finished.</p>
           <form
             className="mt-4 space-y-4"
             onSubmit={(e) => {

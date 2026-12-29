@@ -34,7 +34,7 @@ import { bookByTitle, bookCover, bookHref, titleKey } from "@/lib/books";
 import { clubCatalog, type ClubBook } from "@/lib/club-books";
 import { ClubsMap } from "@/components/ClubsMap";
 import { listedMarathonEvents, pendingLabel } from "@/lib/marathon-events";
-import { dateLabel } from "@/lib/marathon-event-types";
+import { dateLabel, eventTitle } from "@/lib/marathon-event-types";
 import { AUDIENCE_LABEL, hidesWhere } from "@/lib/clubs";
 import { topGenres } from "@/lib/tags";
 import { GenreTags } from "@/components/GenreIcons";
@@ -583,9 +583,9 @@ export default async function Home() {
                       {shownMarathons.map((m, i) => (
                         <li key={m.slug ?? `${m.marathonId}-${i}`} className={`flex flex-col justify-center py-3 ${ROW_H}`}>
                           {m.slug ? (
-                            <Link href={`/read-a-thons/e/${m.slug}`} className="serif text-subheading leading-tight hover:underline">{m.title}</Link>
+                            <Link href={`/read-a-thons/e/${m.slug}`} className="serif text-subheading leading-tight hover:underline">{eventTitle(m.title)}</Link>
                           ) : (
-                            <span className="serif text-subheading leading-tight">{m.title}</span>
+                            <span className="serif text-subheading leading-tight">{eventTitle(m.title)}</span>
                           )}
                           <p className="text-sm text-fg-muted">{m.group} · {m.town}</p>
                           <p className="text-sm text-fg-muted">{m.datePending ? pendingLabel(m.dateOptions, m.days) : m.monthOnly ? dateLabel(m.startDate, 1, true) : marathonDates(m.startDate, m.days)}</p>

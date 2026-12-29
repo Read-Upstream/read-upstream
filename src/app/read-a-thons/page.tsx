@@ -4,7 +4,7 @@ import { shareMeta } from "@/lib/share";
 import { MARATHONS, fmtHours, readingHours, type Marathon } from "@/lib/marathons";
 import { PLAYBOOK_LINE } from "@/data/marathon-content";
 import { listedMarathonEvents, marathonCover, pendingLabel } from "@/lib/marathon-events";
-import { dateLabel } from "@/lib/marathon-event-types";
+import { dateLabel, eventTitle } from "@/lib/marathon-event-types";
 import { bookByTitle } from "@/lib/books";
 import { coverShape, foundCover } from "@/lib/covers";
 import { BookGrid, BookTile } from "@/components/BookTile";
@@ -93,7 +93,7 @@ export default async function MarathonsPage() {
                     href={e.slug ? `/read-a-thons/e/${e.slug}` : undefined}
                     art={<Cover src={e.book ? ownCovers[i] : covers.get(e.marathonId)} title={e.title} author={author} className="w-14" />}
                     eyebrow={`Read-a-thon · ${e.datePending ? pendingLabel(e.dateOptions, e.days) : dateLabel(e.startDate, e.days, e.monthOnly)}`}
-                    title={e.title}
+                    title={eventTitle(e.title)}
                     sub={[e.group, e.town].filter(Boolean).join(" · ")}
                   />
                 </li>
