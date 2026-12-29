@@ -65,9 +65,12 @@ export function daySpan(d: { start: string; end: string }) {
 /** A reading time in minutes on the day's own clock (after midnight counts on past 1440), or null if it's outside the hours. */
 function blockSpan(b: TimeBlock, s: number, e: number) {
   let a = parseTime(b.start);
-  while (a < s) a += 1440;
   let z = parseTime(b.end);
   while (z <= a) z += 1440;
+  if (a < s) {
+    if (z > s) a = s;
+    else { a += 1440; z += 1440; }
+  }
   if (a >= e) return null;
   return { s: a, e: Math.min(z, e) };
 }
