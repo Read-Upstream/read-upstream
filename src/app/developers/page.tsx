@@ -67,7 +67,7 @@ export default function Developers() {
         <p className="mt-2">
           Call it from anywhere, up to {LIMIT_IP} requests a minute. Data is under CC BY 4.0: credit Read Upstream with a link.
         </p>
-        <pre className="card mt-3 overflow-x-auto p-4 text-sm">{`curl ${API}/clubs`}</pre>
+        <pre role="region" aria-label="Example request, scrollable" tabIndex={0} className="card mt-3 overflow-x-auto p-4 text-sm">{`curl ${API}/clubs`}</pre>
         <Table rows={PUBLIC} />
       </section>
 
