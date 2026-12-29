@@ -18,12 +18,15 @@ function withAuth(p: URLSearchParams, auth?: { slug: string; key: string }) {
  */
 export function AddressInput({
   id,
+  name,
   value,
   onChange,
   auth,
   placeholder = "Start typing the street address",
 }: {
   id: string;
+  /** For a form that submits its fields itself. */
+  name?: string;
   value: AddressValue;
   onChange: (v: AddressValue) => void;
   /** The organizer link's club and key, for organizers who aren't signed in. */
@@ -85,6 +88,7 @@ export function AddressInput({
     <div className="relative">
       <input
         id={id}
+        name={name}
         value={q}
         onChange={(e) => {
           typed.current = true;

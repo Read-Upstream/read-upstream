@@ -54,7 +54,8 @@
         "stars"
       ],
       "means": "What a member gives a book, out of 5: rated 4 out of 5. The star icons stay; the words never say stars.",
-      "ruling": "Jordan, 11 Dec"
+      "ruling": "Jordan, 11 Dec",
+      "lint": "\\b(?:your|their|average)\\s+stars?\\b|\\bstars?\\s+(?:and|or)\\s+reviews?\\b|\\b[0-9½]+\\s+stars?\\b"
     },
     {
       "use": "City",
@@ -63,7 +64,8 @@
       ],
       "means": "Where an in-person club meets, as a field label and a saved fact.",
       "ruling": "Jordan, 10 Dec",
-      "checkedBy": "the Town rule in scripts/check_tokens.mjs"
+      "checkedBy": "the Town rule in scripts/check_tokens.mjs, and `lint` for sentences",
+      "lint": "\\b(?:your|their|the\\s+right|same|nearest|name,)\\s+town\\b"
     },
     {
       "use": " · ",

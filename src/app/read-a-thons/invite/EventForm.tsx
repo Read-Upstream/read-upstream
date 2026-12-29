@@ -11,6 +11,7 @@ import { MIN_PAGES, OWN_BOOK_ID, bookMarathon } from "@/lib/book-marathon";
 import { BookChoice, type Choice } from "./BookChoice";
 import { ASKABLE_HELPS, SAMPLE_RULES, type EventDetails, type EventPrivate, type Visibility } from "@/lib/marathon-event-types";
 import { rememberKey } from "@/lib/organizer-key";
+import { AddressInput, type AddressValue } from "@/components/AddressInput";
 import { AudiencePicker, OptionCards, OrganizerEmail } from "@/components/FormChoices";
 import type { Audience } from "@/lib/types";
 
@@ -24,7 +25,7 @@ export const DATE_MODES = [
 export type DateMode = (typeof DATE_MODES)[number][0];
 
 export const VISIBILITY = [
-  ["private", "Private group", "The map shows a dot in your town marked \u201cPrivate group\u201d, with no name or link. Only people you send the link to can see it."],
+  ["private", "Private group", "The map shows a dot in your city marked \u201cPrivate group\u201d, with no name or link. Only people you send the link to can see it."],
   ["listed", "Anyone", "Listed under Coming up on the Read-a-thons page and as a dot on the map. Families can reply."],
   ["hidden", "Only people with the link", "Not listed anywhere on the site."],
 ] as const satisfies readonly (readonly [Visibility, string, string])[];
@@ -87,6 +88,7 @@ export function EventForm({
   const [audience, setAudience] = useState<Audience | null>(d?.audienceKind ?? null);
   const [visibility, setVisibility] = useState<Visibility>(filled?.visibility ?? "private");
   // An invite with one date that's already set was set outright; anything else is still (or was) a choice of dates.
+  const [address, setAddress] = useState<AddressValue>({ address: filled?.priv.address ?? "", lat: null, lng: null });
   const [dateMode, setDateMode] = useState<DateMode | null>(d ? (filled?.finalDate && d.dates.length === 1 ? "set" : "propose") : null);
   const [setDate, setSetDate] = useState(filled?.finalDate ?? "");
   const [dates, setDates] = useState<string[]>(d?.dates.length ? [...d.dates, ...Array(Math.max(0, 3 - d.dates.length)).fill("")] : ["", "", ""]);
@@ -262,7 +264,7 @@ export function EventForm({
         <Field id="f-placeName" label="Place (optional)">
           <textarea id="f-placeName" name="placeName" className="field" rows={2} maxLength={400} defaultValue={d?.placeName} placeholder="e.g. The church building, a home or a cabin" />
         </Field>
-        <Field id="f-town" label="City" hint="City and state. Puts your dot on the map in the right town." err={e("town")}>
+        <Field id="f-town" label="City" hint="City and state. Puts your dot on the map in the right place." err={e("town")}>
           <input id="f-town" name="town" className="field" defaultValue={d?.town} autoComplete="address-level2" maxLength={80} required />
         </Field>
         <Field id="f-address" label="Street address (optional)" hint={
@@ -270,7 +272,7 @@ export function EventForm({
               ? "Shows on the invite once you pick the date. Until then the invite says only the city, so a home address isn't passed around for a day that may not happen."
               : "Shows on the invite."
           }>
-          <input id="f-address" name="address" className="field" defaultValue={filled?.priv.address} autoComplete="street-address" />
+          <AddressInput id="f-address" name="address" value={address} onChange={setAddress} />
         </Field>
         <fieldset>
           <legend className="label">Who can find it</legend>

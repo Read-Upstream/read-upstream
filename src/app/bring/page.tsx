@@ -27,7 +27,7 @@ const CLUB_TOOLS = [
 ];
 
 const STEPS = [
-  ["Your club as it is", "Its own name, town, who it’s for, and the month you started."],
+  ["Your club as it is", "Its own name, city, who it’s for, and the month you started."],
   ["When and where you meet", "Any day, any time, how often, and the place."],
   ["What you’ve read", "Paste your list. Dates, authors and ratings are optional. Check the preview, then save."],
   ["Your next meeting", "The date, and the book if you’ve chosen it."],
