@@ -13,11 +13,12 @@ import {
   createEvent,
   deleteEvent,
   organizerEvent,
+  peopleIn,
   removeResponse,
   updateEvent,
   type OrganizerEvent,
 } from "@/lib/marathon-events";
-import { trackMarathonReply } from "@/lib/connections";
+import { trackMarathonDates, trackMarathonReply } from "@/lib/connections";
 import { ASKABLE_HELPS, audienceText, HELPS, type Answer, type EventDetails, type EventPrivate, type Help, type Where } from "@/lib/marathon-event-types";
 import { townPoint } from "@/lib/address";
 import { AUDIENCE_LABEL, isAudience } from "@/lib/clubs";
@@ -206,6 +207,7 @@ export async function createMarathonEvent(_prev: EventFormState, form: FormData)
   const r = await createEvent({ baseSlug: base, details: p.details, priv: p.priv, finalDate: p.setDate, ipHash: await ipHash(), where: await whereOf(form, p.details.town) });
   if (r === "rate_limited") return { status: "error", message: "That's a lot of new read-a-thons from here today. Please try again tomorrow." };
   refreshListings();
+  trackMarathonDates(r.slug);
   return { status: "ok", slug: r.slug, key: r.key };
 }
 
@@ -221,7 +223,10 @@ export async function saveMarathonEvent(slug: string, key: string, form: FormDat
   const wasPicked = Boolean(before.finalDate) && before.details.dates.length > 1;
   const finalDate = p.setDate ?? (wasPicked && p.details.dates.includes(before.finalDate!) ? before.finalDate : null);
   const ok = await updateEvent(slug, key, { details: p.details, priv: p.priv, finalDate, where: await whereOf(form, p.details.town) });
-  if (ok) refreshListings();
+  if (ok) {
+    refreshListings();
+    trackMarathonDates(slug);
+  }
   return ok ? { status: "ok", slug, key } : { status: "error", message: "That organizer link didn't work." };
 }
 
@@ -235,13 +240,18 @@ export async function setFinalDate(slug: string, key: string, date: string | nul
   if (date !== null && !ev.details.dates.includes(date)) return ev;
   await updateEvent(slug, key, { finalDate: date });
   refreshListings();
+  trackMarathonDates(slug);
   return organizerEvent(slug, key);
 }
 
 /** The organizer deletes the read-a-thon for good, replies and all (Jordan, 11 Dec). The page asks first. */
 export async function deleteMarathonEvent(slug: string, key: string): Promise<boolean> {
+  const who = await peopleIn(slug).catch(() => []);
   const ok = await deleteEvent(slug, key);
-  if (ok) refreshListings();
+  if (ok) {
+    refreshListings();
+    trackMarathonDates(slug, who);
+  }
   return ok;
 }
 
@@ -278,6 +288,7 @@ export async function replyToMarathon(_prev: ReplyState, form: FormData): Promis
     slug,
     { name, contact, adults, kids, dates, helps, foodNeeds: clean(form.get("foodNeeds"), 200) || null, note: cleanBlock(form.get("note"), 500) || null },
     await ipHash(),
+    (await currentPerson())?.id,
   );
   if (r === "missing") return { status: "error", message: "This read-a-thon isn't open any more." };
   if (r === "rate_limited") return { status: "error", message: "That's a lot of replies from here. Please try again later." };

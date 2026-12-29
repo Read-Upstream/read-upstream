@@ -1,5 +1,7 @@
 "use client";
 
+import { BackToApp } from "@/components/FromApp";
+import type { WayBack } from "@/lib/app-return";
 import Link from "next/link";
 import { eventsRoot } from "@/components/Breadcrumbs";
 import { useEffect, useMemo, useState, useSyncExternalStore, useTransition } from "react";
@@ -29,6 +31,7 @@ export function EventOrganizer({
   isNew,
   startEditing = false,
   covers,
+  back,
 }: {
   slug: string;
   orgKey: string;
@@ -39,6 +42,8 @@ export function EventOrganizer({
   startEditing?: boolean;
   /** Popular read-a-thon covers for the edit form's book chooser. */
   covers?: Record<string, string | null>;
+  /** The app that sent them to make this, to go back to (docs/api.md). */
+  back?: WayBack | null;
 }) {
   const [ev, setEv] = useState(initial);
   const [editing, setEditing] = useState(startEditing);
@@ -136,6 +141,11 @@ export function EventOrganizer({
           {ev.onMyAccount ? "Organizer tools. Only you see this page." : "Organizer tools. Only people with your organizer link see this page."}
         </p>
       </PageTitle>
+      {back && (
+        <div className="mb-6">
+          <BackToApp back={back} text="Your read-a-thon is ready. Share the invite from here, or go back." />
+        </div>
+      )}
       <div className="flex flex-wrap gap-3">
         <button type="button" className="btn-secondary" onClick={() => setEditing(true)}>Edit the invite</button>
         <Link href={`/read-a-thons/e/${slug}`} className="btn-quiet">See the invite as families will</Link>

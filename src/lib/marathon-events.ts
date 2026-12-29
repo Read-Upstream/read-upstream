@@ -47,6 +47,8 @@ type ResponseRow = {
   food_needs: string | null;
   note: string | null;
   ip_hash: string | null;
+  /** The account that replied, if signed in (migration 0053). Never leaves the server. */
+  person_id?: string | null;
   created_at: string;
 };
 type Local = { events: EventRow[]; responses: ResponseRow[] };
@@ -275,7 +277,8 @@ export async function updateEvent(
 
 export type NewResponse = Omit<Response, "id" | "createdAt">;
 
-export async function addResponse(slug: string, r: NewResponse, ipHash: string): Promise<"ok" | "missing" | "rate_limited"> {
+/** `personId`: the signed-in account replying, so the apps it connected hear when the date changes. */
+export async function addResponse(slug: string, r: NewResponse, ipHash: string, personId: string | null = null): Promise<"ok" | "missing" | "rate_limited"> {
   const e = await eventBySlug(slug);
   if (!e) return "missing";
   const row = {
@@ -289,6 +292,7 @@ export async function addResponse(slug: string, r: NewResponse, ipHash: string):
     food_needs: r.foodNeeds,
     note: r.note,
     ip_hash: ipHash,
+    ...(personId ? { person_id: personId } : {}),
   };
   const db = serviceClient();
   if (db) {
@@ -540,4 +544,50 @@ export async function replyCountsFor(personId: string): Promise<Record<string, {
     out[e.slug] = { families: mine.length, readers: mine.reduce((n, r) => n + (r.adults ?? 0) + (r.kids?.length ?? 0), 0) };
   }
   return out;
+}
+
+/** A read-a-thon as its organizer's and guests' connected apps hear about it. */
+export type PersonMarathon = { id: string; role: "organizer" | "guest"; event: PublicEvent };
+
+/** Every read-a-thon a person organizes, or replied to while signed in. */
+export async function marathonsOf(personId: string): Promise<PersonMarathon[]> {
+  const db = serviceClient();
+  let mine: EventRow[];
+  let joined: EventRow[];
+  if (db) {
+    const [own, replies] = await Promise.all([
+      db.from("marathon_events").select("*").eq("organizer_id", personId),
+      db.from("marathon_responses").select("marathon_events(*)").eq("person_id", personId),
+    ]);
+    mine = must(own) as EventRow[];
+    joined = (must(replies) as unknown as { marathon_events: EventRow | null }[]).flatMap((r) => r.marathon_events ?? []);
+  } else {
+    const l = await loadLocal();
+    const ids = new Set(l.responses.filter((r) => r.person_id === personId).map((r) => r.event_id));
+    mine = l.events.filter((e) => e.organizer_id === personId);
+    joined = l.events.filter((e) => ids.has(e.id));
+  }
+  const out = new Map<string, PersonMarathon>();
+  for (const e of joined) out.set(e.id, { id: e.id, role: "guest", event: toPublic(e) });
+  for (const e of mine) out.set(e.id, { id: e.id, role: "organizer", event: toPublic(e) });
+  return [...out.values()];
+}
+
+/** The accounts a read-a-thon's date matters to: its organizer, and everyone who replied signed in. */
+export async function peopleIn(slug: string): Promise<string[]> {
+  const e = await eventBySlug(slug);
+  if (!e) return [];
+  const db = serviceClient();
+  const rows: Pick<ResponseRow, "person_id">[] = db
+    ? must(await db.from("marathon_responses").select("person_id").eq("event_id", e.id).not("person_id", "is", null))
+    : (await loadLocal()).responses.filter((r) => r.event_id === e.id);
+  return Array.from(new Set([e.organizer_id, ...rows.map((r) => r.person_id)].filter((x): x is string => Boolean(x))));
+}
+
+/** Which of these read-a-thons still exist. */
+export async function existingMarathons(ids: string[]): Promise<Set<string>> {
+  if (!ids.length) return new Set();
+  const db = serviceClient();
+  const rows: { id: string }[] = db ? must(await db.from("marathon_events").select("id").in("id", ids)) : (await loadLocal()).events.filter((e) => ids.includes(e.id));
+  return new Set(rows.map((r) => r.id));
 }

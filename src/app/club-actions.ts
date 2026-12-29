@@ -120,7 +120,8 @@ export async function startClub(_prev: StartState, form: FormData): Promise<Star
     }
   }
 
-  const clubName = existing ? name : suggestName(audience, town, virtual);
+  // A new club gets a suggested name, unless the link that opened the form brought one (docs/api.md).
+  const clubName = existing || name.length > 2 ? name : suggestName(audience, town, virtual);
   try {
     const r = await createClub({
       name: clubName,

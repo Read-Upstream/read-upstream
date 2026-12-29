@@ -4,6 +4,7 @@ import { authorizeOrganizer, updateClub } from "@/lib/db";
 import { organizerAccess, withExtras } from "@/lib/organizer";
 import { addMember, currentPerson } from "@/lib/members";
 import { releaseHeldRatings } from "@/lib/meetings";
+import { wayBack } from "@/lib/app-return";
 import { OrganizerGate } from "./OrganizerGate";
 import { OrganizerClient } from "./OrganizerClient";
 
@@ -18,7 +19,8 @@ export const metadata: Metadata = {
 
 export default async function OrganizePage({ params, searchParams }: PageProps<"/c/[slug]/organize">) {
   const { slug } = await params;
-  const { k, setup } = await searchParams;
+  const q = await searchParams;
+  const { k, setup, book, author } = q;
   const key = typeof k === "string" ? k : "";
   const me = await currentPerson();
 
@@ -38,5 +40,13 @@ export default async function OrganizePage({ params, searchParams }: PageProps<"
   const view = await organizerAccess(slug, "");
   if (!view) return <OrganizerGate slug={slug} tried={Boolean(key)} signedIn={Boolean(me)} />;
   const data = await withExtras(view);
-  return <OrganizerClient slug={slug} initial={data} startInSetup={setup === "1" || !view.setupDone} />;
+  return (
+    <OrganizerClient
+      slug={slug}
+      initial={data}
+      startInSetup={setup === "1" || !view.setupDone}
+      back={await wayBack(q, { club: view.chapter.id })}
+      firstBook={typeof book === "string" && book.trim() ? { title: book.trim().slice(0, 200), author: typeof author === "string" ? author.trim().slice(0, 120) : "" } : null}
+    />
+  );
 }

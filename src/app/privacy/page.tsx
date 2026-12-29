@@ -51,6 +51,7 @@ export default function Privacy() {
         items={[
           <><strong>Your name, email and password.</strong> Your password is stored scrambled; nobody at Read Upstream can read it.</>,
           <><strong>Your clubs and meetings:</strong> which clubs you&rsquo;re in, whether you&rsquo;re coming, and the books you propose.</>,
+          <><strong>Read-a-thons you reply to while signed in.</strong> Your reply is linked to your account, so an app you connect can hear when the date changes. Only we can see that link, not the organizer or other families.</>,
           <><strong>Who&rsquo;s in your club.</strong> Signed-in members of a club see its member list: each name, organizers marked, and the month they joined. Visitors see only how many members there are. You choose whether members see your full name or your first name and last initial, in <Link href="/me/settings#your-name" className="link">My Account › Settings</Link>. Emails are never shown.</>,
           <><strong>Meeting records:</strong> the ratings, the questions a book raised, and who should read it. These are kept without names.</>,
           <><strong>Your email settings.</strong> Every email we send has a link to stop them, and you can switch them off in <Link href="/me/settings" className="link">My Account › Settings</Link>.</>,

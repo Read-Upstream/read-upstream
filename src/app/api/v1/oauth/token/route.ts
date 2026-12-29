@@ -1,6 +1,7 @@
+import { after } from "next/server";
 import { appByClientId, apiError, guard, json, preflight, redeemCode, secretMatches } from "@/lib/api";
 import { serviceClient, loadLocal } from "@/lib/db";
-import { emit } from "@/lib/connections";
+import { emit, syncAll } from "@/lib/connections";
 
 export const dynamic = "force-dynamic";
 export const OPTIONS = preflight;
@@ -30,7 +31,11 @@ export async function POST(req: Request) {
   const name = db
     ? ((await db.from("people").select("name").eq("id", r.grant.person_id).maybeSingle()).data as { name: string } | null)?.name
     : (await loadLocal()).people?.find((x) => x.id === r.grant.person_id)?.name;
-  if (app.webhook_url) await emit(r.grant.person_id, "connection.test", {}, { only: `api:${app.id}` });
+  if (app.webhook_url) {
+    await emit(r.grant.person_id, "connection.test", {}, { only: `api:${app.id}` });
+    // Then what they have coming up, so the app starts with it.
+    after(() => syncAll(r.grant.person_id).catch((e) => console.error("connections sync", e)));
+  }
   return json(
     { access_token: r.token, token_type: "Bearer", scope: r.grant.scopes.join(" "), member: { id: r.grant.person_id, name: name ?? null } },
     200,

@@ -3,7 +3,8 @@ import { createCipheriv, createDecipheriv, createHash, createHmac, randomBytes, 
 import { after } from "next/server";
 import { chaptersFor, getChapter, loadLocal, mutate, serviceClient } from "./db";
 import { SITE } from "./site";
-import { todayISO } from "./dates";
+import { addDays, isUndated, todayISO } from "./dates";
+import type { PublicEvent } from "./marathon-event-types";
 import type { Chapter, Meeting } from "./types";
 
 /**
@@ -57,7 +58,7 @@ export const TOPICS = [
   { id: "books", label: "Books I finish", on: true },
   { id: "meetings", label: "My RSVPs and the meetings I went to", on: true },
   { id: "hosting", label: "Meetings I host", on: true },
-  { id: "marathons", label: "Read-a-thons I reply to", on: true },
+  { id: "marathons", label: "Read-a-thons I organize or reply to, and their dates", on: true },
   { id: "reviews", label: "My ratings and reviews", on: false },
   { id: "questions", label: "Discussion questions I write", on: false },
 ] as const;
@@ -76,6 +77,8 @@ export type EventType =
   | "meeting.hosted"
   | "question.added"
   | "marathon.joined"
+  | "marathon.scheduled"
+  | "marathon.cancelled"
   | "connection.test";
 
 const TOPIC_OF: Record<EventType, Topic | null> = {
@@ -89,6 +92,8 @@ const TOPIC_OF: Record<EventType, Topic | null> = {
   "meeting.hosted": "hosting",
   "question.added": "questions",
   "marathon.joined": "marathons",
+  "marathon.scheduled": "marathons",
+  "marathon.cancelled": "marathons",
   "connection.test": null,
 };
 
@@ -251,20 +256,43 @@ export async function recentEvents(personId: string, appId: string, limit = 40):
     .slice(0, limit);
 }
 
-async function sentDedupes(personId: string, appId: string, prefix: string): Promise<Set<string>> {
+type Told = Pick<SentEvent, "type" | "dedupe" | "payload" | "created_at">;
+
+/**
+ * What an app has already heard about each meeting or read-a-thon, oldest first, keyed by `idOf`. The last one is what
+ * the app believes now, so a date that moves and then moves back is sent both times.
+ */
+async function toldAbout(personId: string, appId: string, types: EventType[], idOf: (e: Told) => string | undefined): Promise<Map<string, Told[]>> {
   const db = serviceClient();
-  if (db) {
-    const rows = must(
-      await db.from("connection_events").select("dedupe").eq("person_id", personId).eq("app", appId).like("dedupe", `${prefix}%`),
-    ) as { dedupe: string }[];
-    return new Set(rows.map((r) => r.dedupe));
+  const rows: Told[] = db
+    ? must(
+        await db
+          .from("connection_events")
+          .select("type, dedupe, payload, created_at")
+          .eq("person_id", personId)
+          .eq("app", appId)
+          .in("type", types)
+          .order("created_at"),
+      )
+    : ((await loadLocal()).connection_events ?? [])
+        .filter((e) => e.person_id === personId && e.app === appId && types.includes(e.type))
+        .sort((a, b) => a.created_at.localeCompare(b.created_at));
+  const out = new Map<string, Told[]>();
+  for (const e of rows) {
+    const id = idOf(e);
+    if (id) out.set(id, [...(out.get(id) ?? []), e]);
   }
-  return new Set(
-    ((await loadLocal()).connection_events ?? [])
-      .filter((e) => e.person_id === personId && e.app === appId && e.dedupe?.startsWith(prefix))
-      .map((e) => e.dedupe!),
-  );
+  return out;
 }
+
+/** The dedupe key for telling an app `fact`, or null if that's the last thing it heard. "#2" and up mark a repeat. */
+function newsKey(told: Told[] | undefined, fact: string): string | null {
+  if (!told?.length) return fact;
+  if (told[told.length - 1].dedupe?.replace(/#\d+$/, "") === fact) return null;
+  return `${fact}#${told.length + 1}`;
+}
+
+const digest = (s: string) => createHash("sha1").update(s).digest("hex").slice(0, 12);
 
 /** Inserts an event unless one with the same dedupe key exists. Returns whether it was added. */
 async function insertEvent(e: SentEvent): Promise<boolean> {
@@ -344,11 +372,29 @@ export function meetingShape(c: Chapter, m: Meeting, startTime?: string | null) 
   };
 }
 
+/** A read-a-thon. Never its street address, the organizer's link or who else replied. */
+async function marathonShape(e: PublicEvent) {
+  const { eventMarathon } = await import("./book-marathon");
+  const { eventSpan } = await import("./marathon-event-types");
+  const book = eventMarathon(e.details);
+  return {
+    id: e.slug,
+    slug: e.slug,
+    name: e.details.group,
+    book: book ? { id: book.id, title: book.title } : { id: e.details.marathonId, title: null },
+    url: `${siteUrl()}/read-a-thons/e/${e.slug}`,
+    date: e.finalDate,
+    date_precision: e.details.monthOnly ? "month" : "day",
+    days: eventSpan(e.details),
+    date_options: e.finalDate ? [] : [...e.details.dates].sort(),
+  };
+}
+
 // ---------- Destinations ----------
 
 /** Scopes a member grants a developer app (docs/api.md), and the activity topics each one covers. */
 export const SCOPES = {
-  "reading:read": { label: "See your clubs, meetings, RSVPs and the books you've read", topics: ["clubs", "books", "meetings", "hosting", "marathons"] as Topic[] },
+  "reading:read": { label: "See your clubs, meetings, read-a-thons, RSVPs and the books you've read", topics: ["clubs", "books", "meetings", "hosting", "marathons"] as Topic[] },
   "reviews:read": { label: "See your ratings, reviews and discussion questions", topics: ["reviews", "questions"] as Topic[] },
   "reading:write": { label: "RSVP and mark books finished for you", topics: [] as Topic[] },
 } as const;
@@ -674,7 +720,8 @@ const UPCOMING_PER_CLUB = 3;
 
 /**
  * Sends meeting.scheduled for each club's next few meetings (again when the date or
- * book changes), and meeting.cancelled for sent meetings that were deleted.
+ * book changes), and meeting.cancelled for sent meetings that were deleted or lost
+ * their date.
  */
 export async function syncUpcoming(personId: string): Promise<void> {
   const dests = (await destinations(personId)).filter((d) => d.topics.includes("clubs"));
@@ -683,32 +730,71 @@ export async function syncUpcoming(personId: string): Promise<void> {
   const clubs = await myClubIds(personId);
   const loaded = await chaptersFor(clubs.map((c) => c.slug));
   const chapters = clubs.map((c) => loaded.get(c.slug)).filter((c): c is NonNullable<typeof c> => Boolean(c));
-  const live = new Set(chapters.flatMap((c) => c.meetings.map((m) => m.id)));
+  type Data = { club?: { id?: string }; meeting?: { id?: string; number?: number } };
   for (const d of dests) {
-    const sent = await sentDedupes(personId, d.key, "meeting.scheduled:");
-    const cancelled = await sentDedupes(personId, d.key, "meeting.cancelled:");
+    const told = await toldAbout(personId, d.key, ["meeting.scheduled", "meeting.cancelled"], (e) => (e.payload.data as Data).meeting?.id);
+    const isOn = (id: string) => told.get(id)?.at(-1)?.type === "meeting.scheduled";
+    const dated = new Set<string>();
     for (const c of chapters) {
       if (d.clubsOff.includes(c.id)) continue;
-      const next = c.meetings.filter((m) => m.date >= today && !m.imported).slice(0, UPCOMING_PER_CLUB);
-      for (const m of next) {
-        const dedupe = `meeting.scheduled:${m.id}:${c.slug}:${m.number}:${m.date}:${createHash("sha1").update(m.book_title ?? "").digest("hex").slice(0, 8)}`;
-        if (sent.has(dedupe)) continue;
-        await emit(personId, "meeting.scheduled", { club: clubShape(c), meeting: meetingShape(c, m) }, { dedupe, clubId: c.id, only: d.key });
+      const ahead = c.meetings.filter((m) => m.date >= today && !m.imported && !isUndated(m.date));
+      // The next few, and any the app already knows about that moved further out.
+      for (const [i, m] of ahead.entries()) {
+        if (i >= UPCOMING_PER_CLUB && !isOn(m.id)) continue;
+        const fact = `meeting.scheduled:${m.id}:${c.slug}:${m.number}:${m.date}:${createHash("sha1").update(m.book_title ?? "").digest("hex").slice(0, 8)}`;
+        const dedupe = newsKey(told.get(m.id), fact);
+        if (dedupe) await emit(personId, "meeting.scheduled", { club: clubShape(c), meeting: meetingShape(c, m) }, { dedupe, clubId: c.id, only: d.key });
       }
+      for (const m of c.meetings) if (!isUndated(m.date)) dated.add(m.id);
     }
-    // Meetings we told this app about that no longer exist.
-    const told = new Map<string, { club: string; number: number }>();
-    for (const k of sent) {
-      const [, meetingId, slug, number] = k.split(":");
-      if (meetingId && slug) told.set(meetingId, { club: slug, number: Number(number) });
-    }
-    for (const [meetingId, where] of told) {
-      if (live.has(meetingId) || cancelled.has(`meeting.cancelled:${meetingId}`)) continue;
-      const c = chapters.find((x) => x.slug === where.club);
-      if (!c) continue;
-      await emit(personId, "meeting.cancelled", { club: clubShape(c), meeting: { id: meetingId, number: where.number } }, { dedupe: `meeting.cancelled:${meetingId}`, clubId: c.id, only: d.key });
+    // Meetings we told this app about that no longer exist, or are waiting for a new date.
+    for (const [meetingId, events] of told) {
+      if (dated.has(meetingId) || !isOn(meetingId)) continue;
+      const last = events[events.length - 1].payload.data as Data;
+      const c = chapters.find((x) => x.id === last.club?.id);
+      const dedupe = newsKey(events, `meeting.cancelled:${meetingId}`);
+      if (!c || !dedupe) continue;
+      await emit(personId, "meeting.cancelled", { club: clubShape(c), meeting: { id: meetingId, number: last.meeting?.number } }, { dedupe, clubId: c.id, only: d.key });
     }
   }
+}
+
+/**
+ * Sends marathon.scheduled for each upcoming read-a-thon a member organizes or replied to
+ * (again when its date, date options, length, book or name changes), and
+ * marathon.cancelled for ones the organizer deleted.
+ */
+export async function syncMarathons(personId: string): Promise<void> {
+  const dests = (await destinations(personId)).filter((d) => d.topics.includes("marathons"));
+  if (!dests.length) return;
+  const { marathonsOf, existingMarathons } = await import("./marathon-events");
+  const mine = await Promise.all((await marathonsOf(personId)).map(async (x) => ({ ...x, shape: await marathonShape(x.event) })));
+  const yesterday = addDays(todayISO(), -1);
+  for (const d of dests) {
+    // Keys hold the read-a-thon's own id: a deleted one's address can be used again.
+    const told = await toldAbout(personId, d.key, ["marathon.scheduled", "marathon.cancelled"], (e) => e.dedupe?.split(/[:#]/)[1]);
+    for (const { id, role, shape } of mine) {
+      const last = shape.date ?? shape.date_options.at(-1);
+      const upcoming = Boolean(last) && addDays(last!, shape.days - 1) >= yesterday;
+      if (!upcoming && !told.has(id)) continue;
+      const dedupe = newsKey(told.get(id), `marathon.scheduled:${id}:${digest(JSON.stringify([role, shape]))}`);
+      if (dedupe) await emit(personId, "marathon.scheduled", { marathon: shape, role }, { dedupe, only: d.key });
+    }
+    const open = [...told].filter(([, events]) => events[events.length - 1].type === "marathon.scheduled");
+    const live = await existingMarathons(open.map(([id]) => id));
+    for (const [id, events] of open) {
+      if (live.has(id)) continue;
+      const m = (events[events.length - 1].payload.data as { marathon: Record<string, unknown> }).marathon;
+      const dedupe = newsKey(events, `marathon.cancelled:${id}`);
+      if (dedupe) await emit(personId, "marathon.cancelled", { marathon: { id: m.id, slug: m.slug, name: m.name, book: m.book, date: m.date } }, { dedupe, only: d.key });
+    }
+  }
+}
+
+/** Everything a member has coming up: right after they connect an app, and daily. */
+export async function syncAll(personId: string) {
+  await syncUpcoming(personId);
+  await syncMarathons(personId);
 }
 
 /** Sends the member's clubs and past reading once, marked backfill. */
@@ -751,13 +837,19 @@ export async function backfill(personId: string): Promise<number> {
   return n;
 }
 
-/** Daily cron: upcoming meetings for everyone connected, then anything due. */
-export async function dailyConnections() {
+/** Everyone who has connected an app. */
+async function connectedPeople(): Promise<Set<string>> {
   const people = new Set<string>();
   const app = appConfig();
   if (app) for (const c of await activeConnections(app.id)) people.add(c.person_id);
   for (const { g } of await webhookGrants()) people.add(g.person_id);
-  for (const pid of people) await syncUpcoming(pid).catch((e) => console.error("connections sync", e));
+  return people;
+}
+
+/** Daily cron: upcoming meetings and read-a-thons for everyone connected, then anything due. */
+export async function dailyConnections() {
+  const people = await connectedPeople();
+  for (const pid of people) await syncAll(pid).catch((e) => console.error("connections sync", e));
   const db = serviceClient();
   if (db) await db.from("api_hits").delete().lt("minute", new Date(Date.now() - 86_400_000).toISOString());
   return { people: people.size, ...(await deliverPending(undefined, 1000)) };
@@ -812,6 +904,32 @@ export async function trackMembership(personId: string, chapterId: string, chang
   }
 }
 
+/** A club's meetings changed: tell the apps its members connected. Runs after the response and never throws. */
+export function trackClubDates(chapterId: string) {
+  later(async () => {
+    const people = await connectedPeople();
+    if (!people.size) return;
+    const db = serviceClient();
+    const rows: { person_id: string }[] = db
+      ? must(await db.from("memberships").select("person_id").eq("chapter_id", chapterId))
+      : ((await loadLocal()).memberships ?? []).filter((m) => m.chapter_id === chapterId);
+    for (const { person_id } of rows) if (people.has(person_id)) await syncUpcoming(person_id);
+  });
+}
+
+/**
+ * A read-a-thon was made, changed or deleted: tell the apps its organizer and guests connected. For a deleted one, pass
+ * who was in it (`peopleIn`, read before it went). Runs after the response and never throws.
+ */
+export function trackMarathonDates(slug: string, who?: string[]) {
+  later(async () => {
+    const connected = await connectedPeople();
+    if (!connected.size) return;
+    const { peopleIn } = await import("./marathon-events");
+    for (const pid of who ?? (await peopleIn(slug))) if (connected.has(pid)) await syncMarathons(pid);
+  });
+}
+
 /** A signed-in member replied to a marathon invite. Replies don't need an account, so only these sync. */
 export async function trackMarathonReply(slug: string, dates: Record<string, "yes" | "maybe" | "no">, kids: number) {
   try {
@@ -819,24 +937,12 @@ export async function trackMarathonReply(slug: string, dates: Record<string, "ye
     const me = await currentPerson();
     if (!me || !(await destinations(me.id)).length) return;
     const { getEvent } = await import("./marathon-events");
-    const { eventMarathon } = await import("./book-marathon");
     const e = await getEvent(slug);
     if (!e) return;
     const vals = e.finalDate ? [dates[e.finalDate]].filter(Boolean) : Object.values(dates);
     const answer = vals.includes("yes") ? "yes" : vals.includes("maybe") ? "maybe" : "no";
-    const book = eventMarathon(e.details);
-    await emit(me.id, "marathon.joined", {
-      marathon: {
-        id: e.slug,
-        slug: e.slug,
-        name: e.details.group,
-        book: book ? { id: book.id, title: book.title } : { id: e.details.marathonId, title: null },
-        url: `${siteUrl()}/read-a-thons/e/${e.slug}`,
-        date: e.finalDate,
-      },
-      answer,
-      kids,
-    });
+    await emit(me.id, "marathon.joined", { marathon: await marathonShape(e), answer, kids });
+    later(() => syncMarathons(me.id));
   } catch (err) {
     console.error("connections marathon", err);
   }

@@ -113,7 +113,7 @@ past activity sent once, when the member asks for their history.
 // Club
 { "id": "uuid", "slug": "provo-dads", "name": "Provo Dads Book Club",
   "url": "https://readupstream.org/c/provo-dads",
-  "audience": "dads",            // adults | dads | moms | kids | family | ...
+  "audience": "dads",            // adults | parents | dads | moms | kids | family
   "schedule": "First Thursday",  // free text, may be null
   "virtual": false }
 
@@ -127,21 +127,49 @@ past activity sent once, when the member asks for their history.
 Every event about a meeting carries the full Meeting shape, so any of them can
 be the first one your app sees for that meeting.
 
+```jsonc
+// Read-a-thon: one book read aloud together in a day or a weekend
+{ "id": "maple-grove-the-hobbit", "slug": "maple-grove-the-hobbit",
+  "name": "Maple Grove Youth Group",       // the group's name
+  "book": { "id": "the-hobbit", "title": "The Hobbit" }, // id is "own" for a book that isn't in GET /marathons
+  "url": "https://readupstream.org/read-a-thons/e/maple-grove-the-hobbit",
+  "date": "2027-01-15",                    // the first day; null while the date is still being picked
+  "date_precision": "day",                 // or "month": only the month is settled
+  "days": 2,                               // how many days it covers, first to last
+  "date_options": [] }                     // the days families are choosing from, while date is null
+```
+
 ### Types
 
 | Type | Topic | When | `data` |
 |---|---|---|---|
 | `club.joined` | `clubs` | Member joins or starts a club, or their role changes | `{ club, role: "member" \| "organizer" }` |
 | `club.left` | `clubs` | Member leaves or is removed | `{ club }` |
-| `meeting.scheduled` | `clubs` | A club the member is in has an upcoming meeting, or its book/date changed | `{ club, meeting }` |
-| `meeting.cancelled` | `clubs` | A meeting that was sent is deleted | `{ club, meeting: { id, number } }` |
+| `meeting.scheduled` | `clubs` | A club the member is in has an upcoming meeting, or its book/date changed. Also when a cancelled one gets a new date | `{ club, meeting }` |
+| `meeting.cancelled` | `clubs` | A meeting that was sent is deleted, or loses its date | `{ club, meeting: { id, number } }` |
 | `rsvp.set` | `meetings` | Member RSVPs or changes it | `{ club, meeting, answer: "yes" \| "maybe" \| "no" }` |
 | `meeting.attended` | `meetings` | Member is marked present, or the mark is removed | `{ club, meeting, attended: boolean }` |
 | `book.finished` | `books` | Member says whether they finished the book | `{ club, meeting, finished: boolean, stars?: 1-5, review?: string }` (stars and review only with the `reviews` topic) |
 | `meeting.hosted` | `hosting` | Member is made host of a meeting, or no longer is | `{ club, meeting, hosting: boolean }` |
 | `question.added` | `questions` | Member adds a discussion question | `{ club, meeting, question: string }` |
-| `marathon.joined` | `marathons` | Member replies to a read-aloud marathon invite while signed in | `{ marathon: { id, slug, name, book: { id, title }, url, date }, answer: "yes" \| "maybe" \| "no", kids: number }`. `kids` is how many kids the member said are coming, never their names. `id` is stable; `name` is the group's name; `date` is the organizer's chosen date or null. A later reply of `no` means the member isn't going |
+| `marathon.joined` | `marathons` | Member replies to a read-aloud marathon invite while signed in | `{ marathon, answer: "yes" \| "maybe" \| "no", kids: number }`. `kids` is how many kids the member said are coming, never their names. A later reply of `no` means the member isn't going |
+| `marathon.scheduled` | `marathons` | The member makes a read-a-thon, or replies to one, while signed in; then again each time its date is set, changed or reopened, or its date options, length, book or name change | `{ marathon, role: "organizer" \| "guest" }`. `marathon.date` is null until the organizer sets it |
+| `marathon.cancelled` | `marathons` | The organizer deletes a read-a-thon that was sent | `{ marathon: { id, slug, name, book, date } }`, with the last date sent |
 | `connection.test` | always | Right after linking | `{}` |
+
+### Read-a-thon dates
+
+`marathon.scheduled` always carries the whole read-a-thon as it is now, so keep
+the latest one per `marathon.id` and you have the right date. The organizer gets
+it for their own read-a-thon without replying to their own invite. A guest gets
+it whatever they answered, since a new date can change the answer; use
+`marathon.joined` for the answer. Someone who made or replied to a read-a-thon
+while signed out isn't linked to it, so nothing is sent for them. An organizer
+can link it later by opening their private organizer link while signed in.
+
+Right after a member connects your app, you get `marathon.scheduled` for each of
+their upcoming read-a-thons and `meeting.scheduled` for their clubs' next few
+meetings.
 
 ### Topics (scopes)
 
@@ -151,7 +179,7 @@ be the first one your app sees for that meeting.
 | `books` | on | finished or not |
 | `meetings` | on | RSVPs and attendance |
 | `hosting` | on | meetings hosted |
-| `marathons` | on | read-aloud marathons |
+| `marathons` | on | read-a-thons they organize or reply to, and their dates |
 | `reviews` | off | adds the rating and review text to `book.finished` |
 | `questions` | off | discussion questions the member wrote |
 

@@ -46,6 +46,7 @@ export function EventForm({
   covers = {},
   onSaved,
   signedIn = false,
+  carry = "",
 }: {
   initialBook?: string;
   /** Signed in (a new invite), or editing one that's on the viewer's account: no email or private link needed. */
@@ -54,6 +55,8 @@ export function EventForm({
   /** Covers of the popular read-a-thon books, by id, for the book chooser. */
   covers?: Record<string, string | null>;
   onSaved?: () => void;
+  /** The way back to the app that sent them, to take along to the organizer page (docs/api.md). */
+  carry?: string;
 }) {
   const filled = edit;
   const d = filled?.details;
@@ -125,10 +128,11 @@ export function EventForm({
       setState(r);
       if (r.status === "ok") {
         if (edit) return onSaved?.();
+        const along = carry ? `&${carry}` : "";
         // Signed in, it's on the account: open the organizer tools without a private key (Jordan, 12 Dec).
-        if (signedIn) return router.push(`/read-a-thons/e/${r.slug}/organize?new=1`);
+        if (signedIn) return router.push(`/read-a-thons/e/${r.slug}/organize?new=1${along}`);
         rememberKey(`marathon:${r.slug}`, r.key);
-        router.push(`/read-a-thons/e/${r.slug}/organize?k=${encodeURIComponent(r.key)}&new=1`);
+        router.push(`/read-a-thons/e/${r.slug}/organize?k=${encodeURIComponent(r.key)}&new=1${along}`);
       } else {
         document.getElementById(`f-${r.field ?? "top"}`)?.scrollIntoView({ block: "center" });
       }
