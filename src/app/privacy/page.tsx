@@ -68,7 +68,7 @@ export default function Privacy() {
 
       <h2 className="mt-10 text-heading">Kids</h2>
       <p className="mt-2">
-        Kids&rsquo; clubs are always run by a parent. We don&rsquo;t ask children for an email or an account; kids take part through a
+        Kids&rsquo; clubs are always run by a parent. We don&rsquo;t ask kids for an email or an account; kids take part through a
         parent.
       </p>
 
