@@ -13,10 +13,11 @@ Rules every Claude agent follows when working on this repo. Adapted from the Fir
 3. A reviewer pass that did not write the change reads the diff, fixes small issues on the branch, and lands it with `ops/land.sh <pr>`: main is merged into the branch, the `checks` CI must pass, then it squash-merges.
 4. Vercel deploys main to readupstream.org on every merge, and every PR gets a preview link.
 5. Add a line to `ops/LOG.md` for anything that changes what visitors see.
+6. A pull request from outside the project gets a full read before its checks run or it lands, with extra care for `supabase/migrations/`, `.github/`, `package.json` and `scripts/migrate.mjs`, which can touch the live site or its keys. Welcome the person, answer within a few days, and follow `CONTRIBUTING.md`.
 
 ## What needs Jordan's ruling first
 - New visible design he hasn't already described or approved (the brand is set: see the brand board).
-- Anything published about a real person or chapter beyond what's ruled (for example, Bentonville data stays unpublished until Micah Roberts approves).
+- Anything published about a real person or chapter beyond what's ruled.
 - Anything sent in his name, any money, any new account.
 
 ## Content rules
@@ -24,7 +25,7 @@ Rules every Claude agent follows when working on this repo. Adapted from the Fir
 - No affiliate links anywhere. Plain Amazon links only, with `tag=` and `ref=as_li_` stripped.
 - Credit every source list by name and link; link to lists rather than reproducing them.
 - Meeting records are tied to the chapter, never to a member's name.
-- Read Upstream is separate from Patrol Family: no Patrol Family branding, code or private data here.
+- Read Upstream is separate from Kapow (called Patrol Family until 22 Dec 2026): no Kapow branding, code or private data here, beyond the supporter credit and its card in Connected apps. Read Upstream keeps its own voice: none of Kapow's comic style or words.
 
 ## Licences
 Code is Apache-2.0 (`LICENSE`); content is CC BY 4.0 (`LICENSE-CONTENT`).

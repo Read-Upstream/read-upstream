@@ -1,6 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  env: {
+    // Made-up family apps on /family, on preview deployments and local copies only (src/lib/family-apps.ts). Never on the live site.
+    FAMILY_APP_SAMPLES: process.env.VERCEL_ENV !== "production" && (process.env.VERCEL_ENV === "preview" || process.env.FAMILY_APP_SAMPLES === "1") ? "1" : "",
+  },
   experimental: {
     // My Account's tabs are prefetched in full so a click shows the page at once (Jordan, 11 Dec). A prefetched page
     // is reused for a minute (not the default five), so a change made elsewhere shows up soon even without a refresh.

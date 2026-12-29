@@ -2,11 +2,14 @@
 
 Newest first. One line per change that visitors can see, plus setup milestones.
 
+- 2026-12-28: Raise a reading family is built and switched off until a family app is listed (Jordan, 11 Dec). A parent will tap the button on the homepage, pick a family app on /family and set up there; kids' names, ages and reading stay with that app. The standard every family app must meet is at /developers/family-apps, and how to apply is in docs/family-apps.md. Adding the first app to src/lib/family-apps.ts switches on the button, the menu entry and the page.
+- 2026-12-28: A meeting link shared by a member now shows the day and time in its preview, in the title and on the picture (Jordan, 28 Dec). The meeting page has a Share meeting button, and the address in a member's browser is the same link. The plain meeting address still previews with only the month, and kids' and family clubs are unchanged.
 - 2026-12-23: Kids' and family clubs start with where and when they meet hidden (Jordan, 22 Dec). Visitors see no city, no pin on the map and no date for coming meetings on the club page, invite page, Book Clubs, homepage, book pages, link previews or the open API; members see everything as before. An organizer can show the city and months with a switch in Edit club. New kids' and family clubs get a web address without the city.
 - 2026-12-22: Any registered app can send a parent to start a book club or a read-a-thon with details filled in, and the parent gets a button back to that app when it's made (only to an address the app registered at /developers/apps). Connected apps now hear when a read-a-thon's date is set, changed or cancelled, for its organizer as well as families who replied signed in, and hear club date changes right away instead of once a day. A reply made signed in is now linked to the account; Privacy says so. Migration 0053.
+- 2026-12-22: The founding supporter is now Kapow (kapowfamily.com): the footer, the homepage mission section, the privacy page's example of a connected app, and the card in My Account › Settings → Connected apps, which stays on "Coming soon". The steps for the old one-app link are marked as replaced.
 - 2026-12-22: Read-a-thon invites show how many kids are coming, not their first names, and the RSVP form asks only for the number. Names families already gave no longer show on any invite or on the organizer's page; they are still stored until Jordan decides whether to delete them. Connected apps get the count too, never names.
 - 2026-12-22: The open API and the "Download our record" file now show visitors only the month of each meeting, like the club pages (Jordan, 10 Dec). The API's public club data also leaves out the schedule and start time. Members still get exact dates in the download, and in apps they connect.
-- 2026-12-14: Spin the wheel, a new way for a club to pick its next book (David Evans's family book club, running since 2000). Members at the meeting who haven't picked yet this time around go on the wheel; an organizer spins it on the book pick page, and whoever it lands on chooses the next book, set straight away. Once every member has had a turn, everyone goes back on. Clubs can also say on their club page that people should come even if they didn't finish the book, and that spoilers are allowed (Edit club). Migration 0051.
+- 2026-12-14: Spin the wheel, a new way for a club to pick its next book. Members at the meeting who haven't picked yet this time around go on the wheel; an organizer spins it on the book pick page, and whoever it lands on chooses the next book, set straight away. Once every member has had a turn, everyone goes back on. Clubs can also say on their club page that people should come even if they didn't finish the book, and that spoilers are allowed (Edit club). Migration 0051.
 - 2026-12-12: My Account loads faster. My Book Clubs, Events, My Reviews and Organizer load every club you're in together (three database rounds however many clubs) instead of a string of queries per club, and Settings no longer waits on a connected app's sync before showing (it runs after the page is sent).
 - 2026-12-12: Books lists its books by genre: a shelf of the six most-listed books in each of the 12 genres, each with a See all that turns that genre's filter on. The "With a club guide" and "On the most lists" sections and the Club guide filter are gone, since every book now has a club guide.
 - 2026-12-12: Book covers load from Read Upstream's own cache (/cover) instead of straight from Open Library, which took up to 7 seconds for the homepage's covers even from a fast server. Each cover is fetched from Open Library once and then served from Vercel for a year. A new page-budget check times every main page and every cover on Books and the homepage after each deploy and every 30 minutes, and fails when anything takes over 3 seconds (Jordan: every page under 3 seconds).
@@ -32,7 +35,7 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 - 2026-12-08: Supabase connected to Vercel (Jordan). This deploy applies database migrations 0001 to 0003.
 - 2026-12-08: Anyone can start a club at /start (Adults, Dads, Moms, Kids, Kids & family; kids clubs need a parent). A 5-step setup follows (name and place, night, book criteria, first book, share). Organizer tools at /c/[slug]/organize via a private organizer link: invite link, meetings and books, record link with QR code, club details. Chapter pages gain add-to-calendar, invite, and a shelf of books read. Database migrations now apply themselves on production deploys (scripts/migrate.mjs).
 - 2026-12-08: Homepage reworked: fish-and-current band no longer clips, "Find a club near me" removed, all four free tools shown in full, new "Why it matters" section with sourced quotes and stats from The New Dark Ages. Fixed Alice's author (Lewis Carroll).
-- 2026-12-07: Site code moved from Jordan's Mac into GitHub (chapter pages, meeting records, interest sign-up, book lists, final book-and-fish icon). Added `checks` CI, `ops/land.sh` and these ops files.
+- 2026-12-07: Site code moved into GitHub (chapter pages, meeting records, interest sign-up, book lists, final book-and-fish icon). Added `checks` CI, `ops/land.sh` and these ops files.
 
 ## 2026-12-08 · Homepage round 4 (PR 5)
 - Book rows: covers all one size and bottom-aligned; title and author share two lines, cut with "..." after that. Rows scroll edge to edge of the screen while the first book lines up with the text.
@@ -44,12 +47,11 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 - Icons: place and time gets a calendar, go-round arrow moved clear of the people, record shows five stars.
 - Copy: fire pit as a place; "Consider a book that multiple trusted lists agree on"; "Friends who hold you to it"; full New Dark Ages title; first quote full width, cover beside the second.
 - Lists paragraph replaced by four noteworthy lists with sources plus "And N more".
-- Video: only step titles spoken, reading pauses, step 1 example (one Saturday a month at 8pm), new record scene, no "No cost. Completely free." Draft voice is Kokoro; ElevenLabs voice pending Jordan's API key (cloud proxy blocks ElevenLabs, so it runs on his Mac).
+- Video: only step titles spoken, reading pauses, step 1 example (one Saturday a month at 8pm), new record scene, no "No cost. Completely free." Draft voice is Kokoro; ElevenLabs voice pending.
 
 ## 2026-12-08 · Homepage round 7 (PR 8)
-- Third book row "Books existing Read Upstream book clubs have read": The New Dark Ages and How the West Won (Provo) centred, then 41 Man Book Club (Bentonville) reads from 2023 to 2026, best-rated nearest the middle (src/data/club-reads.ts, from Micah's "Man Book Club" sheet). Covers looked up on Open Library at request time, cached for 30 days, streamed in with Suspense.
+- Third book row "Books existing Read Upstream book clubs have read": The New Dark Ages and How the West Won (Provo) centred, then 41 Man Book Club (Bentonville) reads from 2023 to 2026, best-rated nearest the middle (src/data/club-reads.ts). Covers looked up on Open Library at request time, cached for 30 days, streamed in with Suspense.
 - Illustrated lower-48 map (src/components/UsMap.tsx, us-atlas outline, engraved current lines, salmon pins) with the club list (Man Book Club first) and a start button at the bottom of tool 1.
-- Bentonville content needs Micah Roberts's approval before merge (ops/COMMON.md rule).
 
 ## 2026-12-09 Homepage round 8 (traction + quote carousel)
 - Traction strip under hero: Man Book Club (Bentonville, AR) reading together since June 2018; 43 books recorded (CLUB_READS + CENTRE); 2 clubs, linking to the map (#clubs-map).
@@ -107,7 +109,6 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 ## 2026-12-10 Make the organizer dashboard easy to find
 - My Events: an organizer's club card opens the dashboard and shows a Dashboard button; organizer clubs are listed first.
 - Club page: organizers see a "You organize this club" bar with Dashboard and Organizer tools buttons.
-- Migration 0033 links Jordan's account as organizer of provo-dads and read-upstream-parents, and of the two Sundance read-a-thons.
 ## 2026-12-10 Homepage bottom bands
 - Read-a-thons band is navy and the "Start a book club" band is white, and one current runs through both with no break at the seam.
 - The cream strip between the last band and the footer is gone (the homepage cancels the footer's top margin).

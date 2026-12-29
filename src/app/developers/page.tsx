@@ -128,6 +128,14 @@ export default function Developers() {
       </section>
 
       <section className="mt-10">
+        <h2 className="text-heading">Family apps</h2>
+        <p className="mt-2">
+          If your app handles kids&rsquo; reading at home, Read Upstream can list it for parents once it meets our{" "}
+          <Link href="/developers/family-apps" className="link">standard for family apps</Link>.
+        </p>
+      </section>
+
+      <section className="mt-10">
         <h2 className="text-heading">Fair use</h2>
         <p className="mt-2">
           Keep only what you need, never contact members through data you got here, and don&rsquo;t resell it. Apps that mislead
