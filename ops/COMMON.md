@@ -25,7 +25,7 @@ Rules every Claude agent follows when working on this repo. Adapted from the Fir
 - No affiliate links anywhere. Plain Amazon links only, with `tag=` and `ref=as_li_` stripped.
 - Credit every source list by name and link; link to lists rather than reproducing them.
 - Meeting records are tied to the chapter, never to a member's name.
-- Read Upstream is separate from Kapow (called Patrol Family until 22 Dec 2026): no Kapow branding, code or private data here, beyond the supporter credit and its card in Connected apps. Read Upstream keeps its own voice: none of Kapow's comic style or words.
+- Read Upstream is separate from Kapow: no Kapow branding, code or private data here, beyond the supporter credit and its card in Connected apps. Read Upstream keeps its own voice: none of Kapow's comic style or words.
 
 ## Licences
 Code is Apache-2.0 (`LICENSE`); content is CC BY 4.0 (`LICENSE-CONTENT`).
