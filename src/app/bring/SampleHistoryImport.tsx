@@ -22,7 +22,7 @@ export function SampleHistoryImport() {
       <div className="mt-4 grid gap-6 md:grid-cols-2 [&>*]:min-w-0">
         <div>
           <p className="eyebrow">1. Paste your list</p>
-          <pre className="field mt-2 min-h-40 overflow-x-auto whitespace-pre font-mono text-sm">{SAMPLE_PASTE}</pre>
+          <pre role="region" aria-label="Sample list, scrollable" tabIndex={0} className="field mt-2 min-h-40 overflow-x-auto whitespace-pre font-mono text-sm">{SAMPLE_PASTE}</pre>
         </div>
         <div>
           <p className="eyebrow">2. Check your {rows.length} books</p>
