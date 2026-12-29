@@ -5,7 +5,7 @@ import { chaptersFor } from "@/lib/db";
 import { appConfig, getConnection, isScope, SCOPES, syncUpcoming, TOPICS } from "@/lib/connections";
 import { grantsOf } from "@/lib/api";
 import { INTEGRATED_APPS } from "@/lib/site";
-import { PatrolFamilyLogo } from "@/components/PatrolFamilyLogo";
+import { KapowLogo } from "@/components/KapowLogo";
 import { AppDisconnect, ClubSwitch, DisconnectButton, HistoryAsk, TopicSwitch } from "./ConnectionControls";
 
 const ERRORS: Record<string, string> = {
@@ -41,9 +41,9 @@ export async function ConnectedApps({ personId, error }: { personId: string; err
           return (
             <li key={x.id} className="card p-5">
               <div>
-                {/* The logo carries the name: chevrons and the PATROL FAMILY wordmark. */}
+                {/* The mark, with the name beside it. */}
                 <a href={x.url} target="_blank" rel="noopener noreferrer" aria-label={x.name} className="inline-block text-fg">
-                  <PatrolFamilyLogo size={22} />
+                  <KapowLogo />
                 </a>
                 <p className="mt-2 text-sm text-fg-muted">{x.blurb}</p>
               </div>
