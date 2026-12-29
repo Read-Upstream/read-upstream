@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 /** Plain-language privacy page (Jordan, 10 Dec). Update UPDATED whenever what we collect changes. */
-const UPDATED = "23 December 2026";
+const UPDATED = "29 December 2026";
 
 function Bullets({ items }: { items: React.ReactNode[] }) {
   return (
@@ -53,6 +53,7 @@ export default function Privacy() {
           <><strong>Your clubs and meetings:</strong> which clubs you&rsquo;re in, whether you&rsquo;re coming, and the books you propose.</>,
           <><strong>Who&rsquo;s in your club.</strong> Signed-in members of a club see its member list: each name, organizers marked, and the month they joined. Visitors see only how many members there are. You choose whether members see your full name or your first name and last initial, in <Link href="/me/settings#your-name" className="link">My Account › Settings</Link>. Emails are never shown.</>,
           <><strong>Meeting records:</strong> the ratings, the questions a book raised, and who should read it. These are kept without names.</>,
+          <><strong>Your read-aloud log</strong>, if you keep one: for each entry, the day, the book, how many minutes if you say, and which app added it, if one did. It holds nothing about kids, not even how many were listening. Only you see it. An app you connect can add to it only if you approve that, and it sees only the entries it added. You can change, delete or download all of it in <Link href="/me/read-alouds" className="link">My Account › Read-alouds</Link>.</>,
           <><strong>Your email settings.</strong> Every email we send has a link to stop them, and you can switch them off in <Link href="/me/settings" className="link">My Account › Settings</Link>.</>,
         ]}
       />

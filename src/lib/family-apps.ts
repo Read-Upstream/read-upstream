@@ -64,7 +64,7 @@ export const FAMILY_APP_STANDARD: readonly { title: string; body: string }[] = [
   },
   {
     title: "It never sends anything about a kid to Read Upstream",
-    body: "No names, ages or reading. When it looks up a book here, it sends only the book: a title, an author or an ISBN.",
+    body: "No names, ages or reading. When it looks up a book here, it sends only the book: a title, an author or an ISBN. It may add to a parent’s own read-aloud log if the parent approves: the book, the day and the minutes, and nothing about kids, not even how many listened.",
   },
   {
     title: "It connects the way any app can",

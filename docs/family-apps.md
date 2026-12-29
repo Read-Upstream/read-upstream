@@ -56,6 +56,12 @@ can link several apps at once, and disconnect each one separately. Only the
 parent's own activity is sent, never anything about a kid beyond the number a
 parent says are coming to a read-a-thon.
 
+An app may also add to the parent's own read-aloud log, if the parent approves
+`readalouds:write`. An entry is the parent's reading: a book, a day and the
+minutes. It must hold nothing about kids: no names, no ages, no note of who
+listened or how many, in any field or in the entry's key. See
+[Read-alouds](api.md#read-alouds).
+
 ## Coming off the list
 
 An app that stops meeting the standard is removed by pull request, with the

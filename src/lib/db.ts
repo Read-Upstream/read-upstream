@@ -314,6 +314,8 @@ type LocalDB = {
   api_apps?: import("./api").ApiApp[];
   api_codes?: { code_hash: string; app_id: string; person_id: string; scopes: string[]; redirect_uri: string; code_challenge: string; expires_at: string; used_at: string | null }[];
   api_grants?: import("./api").Grant[];
+  // Members' own read-aloud logs (see read-alouds.ts).
+  read_alouds?: import("./read-alouds").ReadAloudRow[];
 };
 export type { LocalDB };
 

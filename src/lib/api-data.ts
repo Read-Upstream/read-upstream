@@ -10,6 +10,7 @@ import { detailsFor, historyOf, myRsvps, reviewsFor, setReview, setRsvp, type An
 import { trackMeeting } from "./connections";
 import type { ChapterWithMeetings, Meeting } from "./types";
 import type { Grant } from "./api";
+import type { ReadAloudRow } from "./read-alouds";
 
 /** Shapes for /api/v1 (docs/api.md). Only what the site already shows publicly, or the member's own data. */
 
@@ -151,6 +152,16 @@ async function memberMeeting(personId: string, meetingId: string) {
     if (ch && m && (await roleIn(ch.id, personId))) return { c: ch, m };
   }
   return null;
+}
+
+/** One entry of the member's read-aloud log, as the app that sent it sees it. */
+export function readAloudShape(r: ReadAloudRow) {
+  return {
+    key: r.app_key,
+    date: r.date,
+    minutes: r.minutes,
+    book: { title: r.title, author: r.author, slug: r.slug, url: r.slug ? `${siteUrl()}/books/${r.slug}` : null },
+  };
 }
 
 type WriteResult = { ok: true; body: unknown } | { ok: false; status: number; error: string; message: string };

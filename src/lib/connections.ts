@@ -351,6 +351,7 @@ export const SCOPES = {
   "reading:read": { label: "See your clubs, meetings, RSVPs and the books you've read", topics: ["clubs", "books", "meetings", "hosting", "marathons"] as Topic[] },
   "reviews:read": { label: "See your ratings, reviews and discussion questions", topics: ["reviews", "questions"] as Topic[] },
   "reading:write": { label: "RSVP and mark books finished for you", topics: [] as Topic[] },
+  "readalouds:write": { label: "Add read-alouds to your reading log", topics: [] as Topic[] },
 } as const;
 export type Scope = keyof typeof SCOPES;
 export const isScope = (s: string): s is Scope => s in SCOPES;

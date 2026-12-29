@@ -12,7 +12,7 @@ Data is under CC BY 4.0: credit Read Upstream with a link.
 
 | | Public data | A member's data |
 |---|---|---|
-| What | Clubs on the network page, club records, the book catalog, book lists, read-aloud marathons | The member's clubs, meetings, RSVPs, reading history; RSVP and mark books finished for them |
+| What | Clubs on the network page, club records, the book catalog, book lists, read-aloud marathons | The member's clubs, meetings, RSVPs, reading history; RSVP, mark books finished and add read-alouds for them |
 | How | Nothing. Just call it | The member approves your app on Read Upstream; you get a token |
 | Limit | 30 requests a minute per visitor | 60 requests a minute per member token |
 
@@ -87,6 +87,7 @@ token=rut_...
 | `reading:read` (default) | Read the member's clubs, meetings, RSVPs, attendance and finished books, and receive those webhooks |
 | `reviews:read` | Also read their star ratings, and receive reviews and discussion questions in webhooks |
 | `reading:write` | RSVP and mark books finished (with a rating and a review) for them |
+| `readalouds:write` | Add read-alouds to the member's own log, and read, change or remove the ones your app added. Nothing else, so ask for it alone if that's all you need |
 
 Your app always sees the member's id and display name. It never sees their
 email, their password, other members' names or reviews, organizer links or
@@ -147,6 +148,48 @@ clubs also have `town` as `null`, unless the organizer shows it.
 | `GET /me/reading` | `reading:read` | The same rows, for books they finished |
 | `POST /me/meetings/{id}/rsvp` | `reading:write` | Body `{ "answer": "yes" \| "maybe" \| "no", "guests": 0 }`. Upcoming meetings only |
 | `POST /me/meetings/{id}/review` | `reading:write` | Body `{ "finished": true, "stars": 4, "review": "..." }`. From the meeting day on. A new review shows on Read Upstream with the member's first name, as on the site; an update keeps who the member chose to show it to |
+| `PUT /me/read-alouds/{key}` | `readalouds:write` | Adds an entry to their read-aloud log, or updates the one you sent with that key. `{ read_aloud }` |
+| `DELETE /me/read-alouds/{key}` | `readalouds:write` | Removes it. `{ "deleted": true }`, or `false` if there was none, so asking twice is fine |
+| `GET /me/read-alouds?from=&to=` | `readalouds:write` | `{ read_alouds: [] }`: the entries your app sent, newest first. `from` and `to` are days, both included, both optional |
+
+### Read-alouds
+
+A member can keep a log of what they read aloud, at My Account → Read-alouds.
+Only they see it. Your app can add to it once they approve `readalouds:write`.
+
+```
+PUT /api/v1/me/read-alouds/routine-42.2026-12-30
+Authorization: Bearer rut_...
+Content-Type: application/json
+
+{ "date": "2026-12-30", "minutes": 60,
+  "book": { "title": "The Hobbit", "author": "J.R.R. Tolkien" } }
+```
+
+```json
+{ "read_aloud": { "key": "routine-42.2026-12-30", "date": "2026-12-30", "minutes": 60,
+  "book": { "title": "The Hobbit", "author": "J.R.R. Tolkien", "slug": "the-hobbit",
+            "url": "https://readupstream.org/books/the-hobbit" } } }
+```
+
+**An entry is the member's own reading, and holds nothing about kids:** no
+names, no ages, no note of who listened or how many. Any field not shown above
+is refused with `400`, and nothing is saved. Don't put anything about a kid in
+the key, the title or the author either.
+
+- **`key`** is yours: up to 100 letters, digits, `.`, `_`, `:` and `-`, starting
+  with a letter or digit. Use the same key for the same entry, so a repeat
+  updates it instead of adding a second. Keys belong to your app and that member.
+- **`date`** is the member's own day, `YYYY-MM-DD`: up to a year back, and no
+  more than one day ahead.
+- **`minutes`** is a whole number from 1 to 1,440. Leave it out if you don't know.
+- **`book`** needs a `title` (up to 300 characters). Send the `author` (up to
+  200) when you have it: with both, a book in the catalog gets its `slug`.
+- A `PUT` replaces the whole entry, so leaving out `minutes` clears it.
+- You see and change only entries your app sent. The member can change or delete
+  any of them; your next `PUT` with that key writes over the change, or adds the
+  entry again.
+- When the member disconnects your app, its entries stay in their log.
 
 ## Webhooks
 
