@@ -32,6 +32,7 @@ export type CarouselBook = {
  * (Jordan, 12 Dec: "a repeated cycle of proposed books ... I don't want that").
  * The drift stops while someone hovers, touches, scrolls or tabs into it, and for anyone who asks for less motion.
  * The list is drawn three times; when you settle in the outer copies we jump, unseen, to the same spot in the middle one.
+ * Only the middle copy is read out and reached with Tab.
  * When every book fits on screen at once there's nothing to scroll: the books sit still in a row, lined up with the page text.
  */
 export function BookCarousel({
@@ -155,6 +156,13 @@ export function BookCarousel({
       el.removeEventListener("wheel", pause);
     };
   }, [ready, once]);
+
+  // Tab visits each book once: links and buttons in the two extra copies leave the tab order, but can still be
+  // clicked and tapped (inert would stop that). No dependencies: a new render can bring new buttons.
+  useEffect(() => {
+    const extra = ref.current?.querySelectorAll<HTMLElement>('li[aria-hidden="true"] :is(a, button, input, select, textarea)');
+    extra?.forEach((control) => { control.tabIndex = -1; });
+  });
 
   const nudge = (dir: 1 | -1) => {
     const el = ref.current;
