@@ -2,6 +2,7 @@
 
 Newest first. One line per change that visitors can see, plus setup milestones.
 
+- 2026-12-30: The Kapow card in My Account › Settings → Connected apps shows Kapow's current logo, flat black lettering on yellow, and the title "Kapow!" (Jordan, 30 Dec).
 - 2026-12-28: Raise a reading family is built and switched off until a family app is listed (Jordan, 11 Dec). A parent will tap the button on the homepage, pick a family app on /family and set up there; kids' names, ages and reading stay with that app. The standard every family app must meet is at /developers/family-apps, and how to apply is in docs/family-apps.md. Adding the first app to src/lib/family-apps.ts switches on the button, the menu entry and the page.
 - 2026-12-28: A meeting link shared by a member now shows the day and time in its preview, in the title and on the picture (Jordan, 28 Dec). The meeting page has a Share meeting button, and the address in a member's browser is the same link. The plain meeting address still previews with only the month, and kids' and family clubs are unchanged.
 - 2026-12-23: Kids' and family clubs start with where and when they meet hidden (Jordan, 22 Dec). Visitors see no city, no pin on the map and no date for coming meetings on the club page, invite page, Book Clubs, homepage, book pages, link previews or the open API; members see everything as before. An organizer can show the city and months with a switch in Edit club. New kids' and family clubs get a web address without the city.
