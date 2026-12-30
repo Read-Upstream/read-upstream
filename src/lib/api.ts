@@ -152,6 +152,8 @@ export async function deleteApp(id: string) {
     l.api_grants = (l.api_grants ?? []).filter((g) => g.app_id !== id);
     l.api_codes = (l.api_codes ?? []).filter((c) => c.app_id !== id);
     l.connection_events = (l.connection_events ?? []).filter((e) => e.app !== `api:${id}`);
+    // What it added to members' read-aloud logs is theirs and stays.
+    for (const r of l.read_alouds ?? []) if (r.app_id === id) r.app_id = null;
   });
 }
 
@@ -357,7 +359,7 @@ export async function clientIp(): Promise<string> {
 const CORS = {
   "Access-Control-Allow-Origin": "*",
   "Access-Control-Allow-Headers": "Authorization, Content-Type",
-  "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
+  "Access-Control-Allow-Methods": "GET, POST, PUT, DELETE, OPTIONS",
   "Access-Control-Expose-Headers": "X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, Retry-After",
 };
 

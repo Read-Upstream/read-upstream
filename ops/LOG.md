@@ -153,3 +153,7 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 - Read-a-thon rows on the homepage and /read-a-thons use each one's full name, "[Book] Read-a-thon", as the invites do.
 - The read-a-thon form's street address drops down suggestions as you type, like the club forms (`AddressInput` takes a `name` for forms that submit themselves).
 - "Weekend lock-in" is now "weekend read-a-thon" in the three plans that still said it. "Your stars" is "Your rating", and "town" is "city"; `npm run lint` now catches both in sentences.
+## 2026-12-29 Read-aloud log
+- My Account has Read-alouds: days, hours and books so far this year, then every entry, newest first. Members add, edit, delete and download their own; only they see it (migration 0055).
+- Apps can add to it with a member's approval: the `readalouds:write` permission and `/api/v1/me/read-alouds`. An entry is a book, a day and minutes, never anything about kids; any other field is refused.
+- The privacy page, /developers and the family app standard say so. The approval screen says "Hear about your reading as it happens" only when the app asked to read it.

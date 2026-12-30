@@ -67,7 +67,7 @@ export default async function Authorize({ searchParams }: { searchParams: Promis
           {scopes.map((s) => (
             <li key={s}>{SCOPES[s].label}</li>
           ))}
-          {app.webhook_url && <li>Hear about your reading as it happens</li>}
+          {app.webhook_url && scopes.some((s) => SCOPES[s].topics.length > 0) && <li>Hear about your reading as it happens</li>}
         </ul>
         <h2 className="serif mt-5 text-subheading">It won&rsquo;t see</h2>
         <p className="mt-1 text-fg-muted">Your email or password, other members&rsquo; names or reviews, organizer links, or meeting addresses.</p>

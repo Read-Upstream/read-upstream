@@ -29,6 +29,9 @@ const MEMBER = [
   ["GET /me/reading", "Books they finished"],
   ["POST /me/meetings/{id}/rsvp", "RSVP for them"],
   ["POST /me/meetings/{id}/review", "Mark the book finished, with a rating"],
+  ["PUT /me/read-alouds/{key}", "Add a read-aloud to their log, or update it"],
+  ["DELETE /me/read-alouds/{key}", "Remove one your app added"],
+  ["GET /me/read-alouds?from=&to=", "The read-alouds your app added"],
 ];
 
 function Table({ rows }: { rows: string[][] }) {
@@ -103,6 +106,10 @@ export default function Developers() {
           ))}
         </ul>
         <Table rows={MEMBER} />
+        <p className="mt-4">
+          A read-aloud is the member&rsquo;s own reading: a book, a day and the minutes. It holds nothing about kids or who
+          listened, and any other field is refused.
+        </p>
       </section>
 
       <section className="mt-10">

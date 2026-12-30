@@ -28,6 +28,7 @@ export function accountTabs(organizer: boolean): SubTab[] {
     ...(organizer ? [{ href: "/organizer", label: "Organizer" }] : []),
     { href: "/me/clubs", label: "My Book Clubs", also: ["/c"] },
     { href: "/me/reviews", label: "My Reviews" },
+    { href: "/me/read-alouds", label: "Read-alouds" },
     { href: "/me/events", label: "My Events", also: ["/read-a-thons/e"] },
     { href: "/me/settings", label: "Settings" },
   ];
