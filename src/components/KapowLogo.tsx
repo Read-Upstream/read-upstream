@@ -1,5 +1,5 @@
 /**
- * Kapow's logo: its own mark (public/kapow-logo.png, supplied by Jordan 30 Dec, used unchanged) with the name beside
+ * Kapow!'s logo: its own mark (public/kapow-logo.png, supplied by Jordan 30 Dec, used unchanged) with the name beside
  * it in the site's own type. Only on My Account › Settings → Connected apps.
  */
 export function KapowLogo() {
