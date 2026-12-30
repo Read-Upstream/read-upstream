@@ -35,7 +35,7 @@ export function Footer() {
           </p>
           <p>
             A free program of the {SITE.foundation}, supported by{" "}
-            <a href={SITE.supporters[0].url} className="text-on-band underline">{SITE.supporters[0].name}</a>. No ads.{" "}
+            <a href={SITE.supporters[0].url} className="text-on-band underline">{SITE.supporters[0].name}</a> No ads.{" "}
             <Link href="/privacy" className="text-on-band underline">Privacy</Link>
           </p>
         </div>

@@ -522,7 +522,7 @@ export default async function Home() {
         </p>
         <p className="mt-3 max-w-2xl text-fg-muted">
           A free program of the {SITE.foundation}, supported by{" "}
-          <a href={SITE.supporters[0].url} className="link">{SITE.supporters[0].name}</a>.
+          <a href={SITE.supporters[0].url} className="link">{SITE.supporters[0].name}</a>
         </p>
       </section>
 
