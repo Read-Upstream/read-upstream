@@ -291,7 +291,7 @@ export function BookMapModule({ ctx }: ModuleProps) {
   if (!g.byId.has(ctx.b.id)) return null;
   return (
     <div>
-      <Heading sub="Every dot is a book on two or more of our lists. Lines join books that are often listed together. Click any dot to visit it.">
+      <Heading sub="Every dot is a book on two or more of our lists. Lines join books that are often listed together. Select a dot or use the list below the map to open a book.">
         Where it sits on the map of books
       </Heading>
       <div className="mt-4"><BookMapSvg g={g} focus={ctx.b.id} /></div>

@@ -22,7 +22,7 @@ export default function BookMapPage() {
           so neighborhoods form: the kids&rsquo; classics, the Great Books, the modern prize-winners. Bigger dots are on more lists.
         </>}
       >
-        <p className="mt-1 text-fg-muted">Hover a dot for its title; click to open its page.</p>
+        <p className="mt-1 text-fg-muted">Hover over a dot for its title. Select a dot or use the list below the map to open a book.</p>
       </PageTitle>
       <div className="mt-6"><BookMapSvg g={g} labelMin={7} /></div>
     </div>
